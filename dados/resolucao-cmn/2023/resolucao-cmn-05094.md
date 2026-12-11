@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5094"
+id: "bcb:resolucao-cmn:5094"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5094"
 titulo: "Resolução CMN N° 5.094"
-data_publicacao: "2023-08-24"
+data: "2023-08-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 4.815, de 4 de maio de 2020, que dispõe sobre condições e procedimentos para a realização de operações de desconto de recebíveis mercantis e de operações de crédito garantidas por esses recebíveis pelas instituições financeiras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5094"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-08-24"
 ementa: "Altera a Resolução nº 4.815, de 4 de maio de 2020, que dispõe sobre condições e procedimentos para a realização de operações de desconto de recebíveis mercantis e de operações de crédito garantidas por esses recebíveis pelas instituições financeiras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5094"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.094
 

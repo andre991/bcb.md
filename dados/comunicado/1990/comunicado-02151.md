@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2151"
+id: "bcb:comunicado:2151"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2151"
 titulo: "COMUNICADO N. 002151"
-data_publicacao: "1990-07-30"
+data: "1990-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O EXTRAVIO DE CERTIFICADOS"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2151"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-30"
 ementa: "COMUNICA O EXTRAVIO DE CERTIFICADOS"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2151"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002151
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1088"
+id: "bcb:ato-do-presidente:1088"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1088"
 titulo: "ATO-PRESI N. 001088"
-data_publicacao: "2005-01-14"
+data: "2005-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES PÚBLICOS MILITARES E DEFESA CIVIL DO ESTADO DO RIO DE JANEIRO - CREDIBOM,(CNPJ 03.626.764/0001-85), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1088"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-01-14"
 ementa: "I - decretar a liquidação extrajudicial da COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES PÚBLICOS MILITARES E DEFESA CIVIL DO ESTADO DO RIO DE JANEIRO - CREDIBOM,(CNPJ 03.626.764/0001-85), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1088"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001088
 

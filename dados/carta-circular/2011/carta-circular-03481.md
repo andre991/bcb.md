@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3481"
+id: "bcb:carta-circular:3481"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3481"
 titulo: "Carta Circular Nº 3.481"
-data_publicacao: "2011-01-04"
+data: "2011-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos a serem observados para a realização de testes de homologação do novo Sistema Integrado de Registro de Operações de Câmbio - Mercado Primário."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3481"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-01-04"
 ementa: "Divulga procedimentos a serem observados para a realização de testes de homologação do novo Sistema Integrado de Registro de Operações de Câmbio - Mercado Primário."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3481"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.481
 

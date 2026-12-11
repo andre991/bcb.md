@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29908"
+id: "bcb:comunicado:29908"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29908"
 titulo: "Comunicado N° 29.908"
-data_publicacao: "2016-09-05"
+data: "2016-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29908"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-09-05"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29908"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.908
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-464"
+id: "bcb:resolucao-bcb:464"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "464"
 titulo: "Resolução BCB N° 464"
-data_publicacao: "2025-04-29"
+data: "2025-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece regras e critérios para o afastamento de servidores integrantes da Carreira de Especialista do Banco Central do Brasil para servir em organismo internacional de que o Brasil participe ou com o qual coopere."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=464"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-04-29"
 ementa: "Estabelece regras e critérios para o afastamento de servidores integrantes da Carreira de Especialista do Banco Central do Brasil para servir em organismo internacional de que o Brasil participe ou com o qual coopere."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=464"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 464
 

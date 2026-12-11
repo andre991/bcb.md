@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23613"
+id: "bcb:comunicado:23613"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23613"
 titulo: "Comunicado Nº 23.613"
-data_publicacao: "2013-03-15"
+data: "2013-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da M. Safra E Co Distribuidora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23613"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-15"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da M. Safra E Co Distribuidora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23613"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.613
 

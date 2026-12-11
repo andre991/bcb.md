@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3235"
+id: "bcb:resolucao:3235"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3235"
 titulo: "Resolução Nº 3.235"
-data_publicacao: "2004-08-31"
+data: "2004-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Promove ajustes complementares na regulamentação sobre Empréstimos do Governo Federal (EGF) para atender a financiamentos da safra 2004/2005."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3235"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-08-31"
 ementa: "Promove ajustes complementares na regulamentação sobre Empréstimos do Governo Federal (EGF) para atender a financiamentos da safra 2004/2005."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3235"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.235
 

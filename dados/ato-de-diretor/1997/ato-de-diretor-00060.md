@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-60"
+id: "bcb:ato-de-diretor:60"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "60"
 titulo: "ATO-DE-DIRETOR N. 000060"
-data_publicacao: "1997-09-24"
+data: "1997-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO na empresa BANCO DO ESTADO DO AMAPA S.A. (CGC n. 34.943.654/0001-70), em liquidacao extrajudicial, com sede em Macapa (AP), COMISSAO composta pelo Sr. WAGNER ORMANES (ma- tricula n. 9.574.230-1), na funcao de Presidente, e pelos Srs. MAURI- CIO ARTHUR RIBEIRO DE SOUZA (matricula n. 7.030.845-4) e REGIS CAVAL- CANTE MARANHAO (matricula n² 8.511.746-3), todos funcionarios do Ban- co Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=60"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-24"
 ementa: "nomear, para proceder a INQUERITO na empresa BANCO DO ESTADO DO AMAPA S.A. (CGC n. 34.943.654/0001-70), em liquidacao extrajudicial, com sede em Macapa (AP), COMISSAO composta pelo Sr. WAGNER ORMANES (ma- tricula n. 9.574.230-1), na funcao de Presidente, e pelos Srs. MAURI- CIO ARTHUR RIBEIRO DE SOUZA (matricula n. 7.030.845-4) e REGIS CAVAL- CANTE MARANHAO (matricula n² 8.511.746-3), todos funcionarios do Ban- co Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=60"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000060
 

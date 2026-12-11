@@ -1,15 +1,20 @@
 ---
-id: "circular-3115"
+id: "bcb:circular:3115"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3115"
 titulo: "Circular Nº 3.115"
-data_publicacao: "2002-04-18"
+data: "2002-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Institui a Transferência Eletrônica Agendada - TEA e a Transferência Eletrônica Disponível - TED."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3115"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-18"
 ementa: "Institui a Transferência Eletrônica Agendada - TEA e a Transferência Eletrônica Disponível - TED."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3115"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.115
 

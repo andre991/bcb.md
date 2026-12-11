@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3796"
+id: "bcb:resolucao:3796"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3796"
 titulo: "Resolução Nº 3.796"
-data_publicacao: "2009-10-15"
+data: "2009-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece prazos e disposições complementares para a efetivação do contido nos arts. 3º e 4° da Lei nº 11.775, de 17 de setembro de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3796"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-10-15"
 ementa: "Estabelece prazos e disposições complementares para a efetivação do contido nos arts. 3º e 4° da Lei nº 11.775, de 17 de setembro de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3796"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.796
 

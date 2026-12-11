@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6148"
+id: "bcb:comunicado:6148"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6148"
 titulo: "COMUNICADO N. 006148"
-data_publicacao: "1998-04-30"
+data: "1998-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financei- ras e Bolsas de Valores comunicacao de autoridade judiciaria, referente a FRANCISCO DE SA NETO (CPF n. 359.663.195-53), ex-administrador da IEP - ITAPIRACEM EMPREENDIMENTOS E PARTICIPACOES S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6148"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-04-30"
 ementa: "Transmite as Instituicoes Financei- ras e Bolsas de Valores comunicacao de autoridade judiciaria, referente a FRANCISCO DE SA NETO (CPF n. 359.663.195-53), ex-administrador da IEP - ITAPIRACEM EMPREENDIMENTOS E PARTICIPACOES S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6148"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006148
 

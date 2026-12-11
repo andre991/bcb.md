@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-363"
+id: "bcb:instrucao-normativa-bcb:363"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "363"
 titulo: "Instrução Normativa BCB N° 363"
-data_publicacao: "2023-03-23"
+data: "2023-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos operacionais sobre o acesso antecipado às estatísticas macroeconômicas oficiais compiladas pelo Departamento de Estatísticas (DSTAT)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=363"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-03-23"
 ementa: "Estabelece os procedimentos operacionais sobre o acesso antecipado às estatísticas macroeconômicas oficiais compiladas pelo Departamento de Estatísticas (DSTAT)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=363"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 363
 

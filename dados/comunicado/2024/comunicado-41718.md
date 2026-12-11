@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41718"
+id: "bcb:comunicado:41718"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41718"
 titulo: "Comunicado N° 41.718"
-data_publicacao: "2024-06-10"
+data: "2024-06-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a substituição de certificado digital wildcard dos sistemas disponíveis na Internet."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41718"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-06-10"
 ementa: "Divulga a substituição de certificado digital wildcard dos sistemas disponíveis na Internet."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41718"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.718
 

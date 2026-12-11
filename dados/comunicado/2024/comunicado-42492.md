@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42492"
+id: "bcb:comunicado:42492"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42492"
 titulo: "Comunicado N° 42.492"
-data_publicacao: "2024-12-04"
+data: "2024-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração da quantidade de datas-bases apresentadas em consultas realizadas pelas Instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil e por outras entidades de registros de clientes no Sistema de Informações de Créditos – SCR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42492"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-04"
 ementa: "Comunica a alteração da quantidade de datas-bases apresentadas em consultas realizadas pelas Instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil e por outras entidades de registros de clientes no Sistema de Informações de Créditos – SCR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42492"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.492
 

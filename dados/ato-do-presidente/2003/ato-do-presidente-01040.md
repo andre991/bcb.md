@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1040"
+id: "bcb:ato-do-presidente:1040"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1040"
 titulo: "ATO-PRESI N. 001040"
-data_publicacao: "2003-09-04"
+data: "2003-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da CONAB CONSÓRCIO NACIONAL DE BENS LTDA. (CNPJ 35.004.522/0001-46), com sede em Fortaleza (CE);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1040"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-09-04"
 ementa: "I - decretar a liquidação extrajudicial da CONAB CONSÓRCIO NACIONAL DE BENS LTDA. (CNPJ 35.004.522/0001-46), com sede em Fortaleza (CE);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1040"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001040
 

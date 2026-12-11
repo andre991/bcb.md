@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35601"
+id: "bcb:comunicado:35601"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35601"
 titulo: "Comunicado N° 35.601"
-data_publicacao: "2020-04-29"
+data: "2020-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a inclusão do novo tipo de normativo Resolução Conjunta no BC Correio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35601"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-29"
 ementa: "Comunica a inclusão do novo tipo de normativo Resolução Conjunta no BC Correio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35601"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.601
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2061"
+id: "bcb:comunicado:2061"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2061"
 titulo: "COMUNICADO N. 002061"
-data_publicacao: "1990-03-23"
+data: "1990-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE PROCEDIMENTOS A SEREM OBSERVADOS NA APLICACAO DO DISPOSTO NOS ARTIGOS 3. E 4. DA CIRCULAR N. 1.601, DE 18.03.90."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2061"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-23"
 ementa: "ESCLARECE SOBRE PROCEDIMENTOS A SEREM OBSERVADOS NA APLICACAO DO DISPOSTO NOS ARTIGOS 3. E 4. DA CIRCULAR N. 1.601, DE 18.03.90."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2061"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002061
 

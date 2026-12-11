@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-155"
+id: "bcb:carta-circular:155"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "155"
 titulo: "Carta Circular Nº 155"
-data_publicacao: "1975-11-14"
+data: "1975-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "BAIXA NORMAS SOBRE O PROGRAMA DE SUBSIDIOS AO PRECO DE FERTILIZANTES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=155"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-11-14"
 ementa: "BAIXA NORMAS SOBRE O PROGRAMA DE SUBSIDIOS AO PRECO DE FERTILIZANTES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=155"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 155
 

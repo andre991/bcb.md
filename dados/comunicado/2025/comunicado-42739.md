@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42739"
+id: "bcb:comunicado:42739"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42739"
 titulo: "Comunicado N° 42.739"
-data_publicacao: "2025-01-23"
+data: "2025-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42739"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-01-23"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42739"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.739
 

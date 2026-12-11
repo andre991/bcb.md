@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23236"
+id: "bcb:comunicado:23236"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23236"
 titulo: "Comunicado Nº 23.236"
-data_publicacao: "2012-12-12"
+data: "2012-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 7 de janeiro de 2013, a autorização para operar no mercado de câmbio detida pela Maistrovicz Câmbio e Turismo Ltda. perderá a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23236"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-12"
 ementa: "Divulga que, em 7 de janeiro de 2013, a autorização para operar no mercado de câmbio detida pela Maistrovicz Câmbio e Turismo Ltda. perderá a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23236"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.236
 

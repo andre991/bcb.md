@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42839"
+id: "bcb:comunicado:42839"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42839"
 titulo: "Comunicado N° 42.839"
-data_publicacao: "2025-02-14"
+data: "2025-02-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga designação de substituto de liquidante, por motivo de afastamento temporário do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42839"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-02-14"
 ementa: "Divulga designação de substituto de liquidante, por motivo de afastamento temporário do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42839"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.839
 

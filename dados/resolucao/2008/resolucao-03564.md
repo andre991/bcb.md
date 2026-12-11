@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3564"
+id: "bcb:resolucao:3564"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3564"
 titulo: "Resolução Nº 3.564"
-data_publicacao: "2008-05-29"
+data: "2008-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre ajustes nas normas do Capítulo 6 do Manual do Crédito Rural (MCR) e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3564"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-29"
 ementa: "Dispõe sobre ajustes nas normas do Capítulo 6 do Manual do Crédito Rural (MCR) e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3564"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.564
 

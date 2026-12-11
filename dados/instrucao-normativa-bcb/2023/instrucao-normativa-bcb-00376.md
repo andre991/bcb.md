@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-376"
+id: "bcb:instrucao-normativa-bcb:376"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "376"
 titulo: "Instrução Normativa BCB N° 376"
-data_publicacao: "2023-04-28"
+data: "2023-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece orientações sobre a participação das entidades registradoras e dos depositários centrais de ativos financeiros no processo de elaboração da convenção que dispõe sobre as normas de autorregulação para o exercício das atividades de registro e de depósito centralizado de recebíveis imobiliários, de que trata o art. 12 da Resolução BCB n° 308, de 28 de março de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=376"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-04-28"
 ementa: "Estabelece orientações sobre a participação das entidades registradoras e dos depositários centrais de ativos financeiros no processo de elaboração da convenção que dispõe sobre as normas de autorregulação para o exercício das atividades de registro e de depósito centralizado de recebíveis imobiliários, de que trata o art. 12 da Resolução BCB n° 308, de 28 de março de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=376"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 376
 

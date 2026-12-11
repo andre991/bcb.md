@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33258"
+id: "bcb:comunicado:33258"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33258"
 titulo: "Comunicado N° 33.258"
-data_publicacao: "2019-03-12"
+data: "2019-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a cessação da liquidação extrajudicial da S. HAYATA Corretora de Câmbio S/A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33258"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-03-12"
 ementa: "Comunica a cessação da liquidação extrajudicial da S. HAYATA Corretora de Câmbio S/A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33258"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.258
 

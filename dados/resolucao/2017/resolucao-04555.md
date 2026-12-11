@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4555"
+id: "bcb:resolucao:4555"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4555"
 titulo: "Resolução N° 4.555"
-data_publicacao: "2017-02-16"
+data: "2017-02-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento anexo à Resolução nº 3.932, de 16 de dezembro de 2010, que consolida as normas sobre direcionamento dos recursos captados em depósitos de poupança pelas entidades integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4555"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-02-16"
 ementa: "Altera o Regulamento anexo à Resolução nº 3.932, de 16 de dezembro de 2010, que consolida as normas sobre direcionamento dos recursos captados em depósitos de poupança pelas entidades integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4555"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.555
 

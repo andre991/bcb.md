@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2629"
+id: "bcb:comunicado:2629"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2629"
 titulo: "COMUNICADO N. 002629"
-data_publicacao: "1991-12-09"
+data: "1991-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA O FATOR DIARIO DE REMUNERACAO DOS SALDOS EM CRUZADOS NOVOS PARA O DIA 11 DE DEZEMBRO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2629"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-09"
 ementa: "DIVULGA O FATOR DIARIO DE REMUNERACAO DOS SALDOS EM CRUZADOS NOVOS PARA O DIA 11 DE DEZEMBRO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2629"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002629
 

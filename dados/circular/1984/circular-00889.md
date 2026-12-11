@@ -1,15 +1,20 @@
 ---
-id: "circular-889"
+id: "bcb:circular:889"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "889"
 titulo: "Circular Nº 889"
-data_publicacao: "1984-09-21"
+data: "1984-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - MEDIDAS DE APOIO AOS AGROPECUARISTAS ATINGIDOS PELAS ENCHENTES NO RIO GRANDE DO SUL E SANTA CATARINA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=889"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-09-21"
 ementa: "CREDITO RURAL - MEDIDAS DE APOIO AOS AGROPECUARISTAS ATINGIDOS PELAS ENCHENTES NO RIO GRANDE DO SUL E SANTA CATARINA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=889"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 889
 

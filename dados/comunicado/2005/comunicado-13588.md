@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13588"
+id: "bcb:comunicado:13588"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13588"
 titulo: "COMUNICADO N. 013588"
-data_publicacao: "2005-08-02"
+data: "2005-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga oferta de venda de títulos com compromisso de revenda assumido pelas instituições credenciadas a operar com o Demab."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13588"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-08-02"
 ementa: "Divulga oferta de venda de títulos com compromisso de revenda assumido pelas instituições credenciadas a operar com o Demab."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13588"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013588
 

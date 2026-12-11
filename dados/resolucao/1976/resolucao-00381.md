@@ -1,15 +1,20 @@
 ---
-id: "resolucao-381"
+id: "bcb:resolucao:381"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "381"
 titulo: "Resolução Nº 381"
-data_publicacao: "1976-06-24"
+data: "1976-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "MECANISMO DE CONVERSAO EM ACOES E EM CERTIFICADOS DE PARTICIPACAO EM REFLORESTAMENTO DAS QUOTAS DOS FUNDOS DE INVESTIMENTOS DA AMAZONIA (FINAM), FUNDO DE INVESTIMENTOS DO NORDESTE (FINOR) E FUNDO DE INVESTIMENTOS SETORIAIS (FISET), CRIADOS PELO DECRETO-LEI 1376, DE 12/12/74 - REGULAMENTO QUE DISCIPLINA AS CONVERSOES. VER VOTO CMN 074/76."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=381"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-06-24"
 ementa: "MECANISMO DE CONVERSAO EM ACOES E EM CERTIFICADOS DE PARTICIPACAO EM REFLORESTAMENTO DAS QUOTAS DOS FUNDOS DE INVESTIMENTOS DA AMAZONIA (FINAM), FUNDO DE INVESTIMENTOS DO NORDESTE (FINOR) E FUNDO DE INVESTIMENTOS SETORIAIS (FISET), CRIADOS PELO DECRETO-LEI 1376, DE 12/12/74 - REGULAMENTO QUE DISCIPLINA AS CONVERSOES. VER VOTO CMN 074/76."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=381"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 381
 

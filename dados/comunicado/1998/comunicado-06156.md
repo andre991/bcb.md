@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6156"
+id: "bcb:comunicado:6156"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6156"
 titulo: "COMUNICADO N. 006156"
-data_publicacao: "1998-05-06"
+data: "1998-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores, a exclusao do nome do Sr. CARLOS FILIZOLA NETO do Comunicado n. 006036."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6156"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-05-06"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores, a exclusao do nome do Sr. CARLOS FILIZOLA NETO do Comunicado n. 006036."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6156"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006156
 

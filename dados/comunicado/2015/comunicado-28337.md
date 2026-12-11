@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28337"
+id: "bcb:comunicado:28337"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28337"
 titulo: "Comunicado Nº 28.337"
-data_publicacao: "2015-08-21"
+data: "2015-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Honda S.A., Honda Leasing S.A. Arrendamento Mercantil e Administradora de Consórcio Nacional Honda Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28337"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-08-21"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Honda S.A., Honda Leasing S.A. Arrendamento Mercantil e Administradora de Consórcio Nacional Honda Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28337"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.337
 

@@ -1,14 +1,18 @@
 ---
-id: "ato-normativo-conjunto-1"
+id: "bcb:ato-normativo-conjunto:1"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato Normativo Conjunto"
 numero: "1"
 titulo: "ATO NORMATIVO CONJUNTO 000001"
-data_publicacao: "2003-04-10"
+data: "2003-04-10"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20Normativo%20Conjunto&numero=1"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-04-10"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20Normativo%20Conjunto&numero=1"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO NORMATIVO CONJUNTO 000001
 

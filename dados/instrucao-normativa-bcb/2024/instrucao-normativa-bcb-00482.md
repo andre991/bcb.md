@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-482"
+id: "bcb:instrucao-normativa-bcb:482"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "482"
 titulo: "Instrução Normativa BCB N° 482"
-data_publicacao: "2024-07-01"
+data: "2024-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece regras gerais para atualização da Cadeia de Valor do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=482"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-07-01"
 ementa: "Estabelece regras gerais para atualização da Cadeia de Valor do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=482"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 482
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9433"
+id: "bcb:comunicado:9433"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9433"
 titulo: "COMUNICADO N. 009433"
-data_publicacao: "2002-04-20"
+data: "2002-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica os códigos de grades e mensagens a elas associadas"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9433"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-20"
 ementa: "Comunica os códigos de grades e mensagens a elas associadas"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9433"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009433
 

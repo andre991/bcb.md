@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15679"
+id: "bcb:comunicado:15679"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15679"
 titulo: "COMUNICADO N. 015679"
-data_publicacao: "2007-05-10"
+data: "2007-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 09 de maio de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15679"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-05-10"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 09 de maio de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15679"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015679
 

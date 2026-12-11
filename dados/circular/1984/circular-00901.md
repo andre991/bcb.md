@@ -1,15 +1,20 @@
 ---
-id: "circular-901"
+id: "bcb:circular:901"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "901"
 titulo: "Circular Nº 901"
-data_publicacao: "1984-12-05"
+data: "1984-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas sobre a limitação de crescimento do saldo das operações das instituições financeiras e sociedades de arrendamento mercantil (até o final de dezembro/1984)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=901"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-12-05"
 ementa: "Baixa normas sobre a limitação de crescimento do saldo das operações das instituições financeiras e sociedades de arrendamento mercantil (até o final de dezembro/1984)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=901"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 901
 

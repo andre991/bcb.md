@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2527"
+id: "bcb:carta-circular:2527"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2527"
 titulo: "Carta Circular Nº 2.527"
-data_publicacao: "1995-01-11"
+data: "1995-01-11"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre as informacoes solicitadas na Carta-Circular n. 2.517, de 15.12.94, com relacao a bens pendentes de entrega."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2527"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-11"
 ementa: "Esclarece sobre as informacoes solicitadas na Carta-Circular n. 2.517, de 15.12.94, com relacao a bens pendentes de entrega."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2527"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.527
 

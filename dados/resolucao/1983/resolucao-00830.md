@@ -1,15 +1,20 @@
 ---
-id: "resolucao-830"
+id: "bcb:resolucao:830"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "830"
 titulo: "Resolução Nº 830"
-data_publicacao: "1983-06-09"
+data: "1983-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - ALTERACAO DE ALIQUOTAS NAS OPERACOES DE CREDITO PREVISTAS NO REGULAMENTO ANEXO A RESOLUCAO 816, DE 06/04/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=830"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-06-09"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - ALTERACAO DE ALIQUOTAS NAS OPERACOES DE CREDITO PREVISTAS NO REGULAMENTO ANEXO A RESOLUCAO 816, DE 06/04/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=830"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 830
 

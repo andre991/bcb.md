@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7019"
+id: "bcb:comunicado:7019"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7019"
 titulo: "COMUNICADO N. 007019"
-data_publicacao: "1999-10-27"
+data: "1999-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de administracao na BCN Leasing Arrendamento Mercantil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7019"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-27"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de administracao na BCN Leasing Arrendamento Mercantil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7019"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007019
 

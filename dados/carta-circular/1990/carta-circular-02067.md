@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2067"
+id: "bcb:carta-circular:2067"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2067"
 titulo: "Carta Circular Nº 2.067"
-data_publicacao: "1990-04-18"
+data: "1990-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições e procedimentos para a contratação de câmbio referente à importação, ao amparo da Circular n° 1.676, de 18.04.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2067"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-18"
 ementa: "Estabelece condições e procedimentos para a contratação de câmbio referente à importação, ao amparo da Circular n° 1.676, de 18.04.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2067"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.067
 

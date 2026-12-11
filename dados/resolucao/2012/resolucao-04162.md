@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4162"
+id: "bcb:resolucao:4162"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4162"
 titulo: "Resolução Nº 4.162"
-data_publicacao: "2012-12-12"
+data: "2012-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o prazo de contratação e de reembolso da composição de dívidas ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), de que trata a Resolução nº 4.028, de 18 de novembro de 2011."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4162"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-12"
 ementa: "Altera o prazo de contratação e de reembolso da composição de dívidas ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), de que trata a Resolução nº 4.028, de 18 de novembro de 2011."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4162"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.162
 

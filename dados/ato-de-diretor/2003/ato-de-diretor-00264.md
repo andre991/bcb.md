@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-264"
+id: "bcb:ato-de-diretor:264"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "264"
 titulo: "ATO-DE-DIRETOR N. 000264"
-data_publicacao: "2003-10-10"
+data: "2003-10-10"
 orgao: "Banco Central do Brasil"
+resumo: "I - nomear, para proceder a INQUÉRITO na empresa CONAB CONSÓRCIO NACIONAL DE BENS LTDA. - Em liquidação extrajudicial - (CNPJ 35.004.522/0001-46), com sede em Fortaleza (CE), COMISSÃO composta por João Bezerra de Freitas (matrícula 4.793.328-3), na função de Presidente, Marconi Pereira de Holanda (matrícula 6.804.860 2), na função de Relator, e Nelson Castelo Branco Eulálio Filho (matrícula 7.382.874-2), como Secretário, todos funcionários do Banco Central do Brasil;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=264"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-10-10"
 ementa: "I - nomear, para proceder a INQUÉRITO na empresa CONAB CONSÓRCIO NACIONAL DE BENS LTDA. - Em liquidação extrajudicial - (CNPJ 35.004.522/0001-46), com sede em Fortaleza (CE), COMISSÃO composta por João Bezerra de Freitas (matrícula 4.793.328-3), na função de Presidente, Marconi Pereira de Holanda (matrícula 6.804.860 2), na função de Relator, e Nelson Castelo Branco Eulálio Filho (matrícula 7.382.874-2), como Secretário, todos funcionários do Banco Central do Brasil;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=264"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000264
 

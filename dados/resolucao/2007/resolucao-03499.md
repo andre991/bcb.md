@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3499"
+id: "bcb:resolucao:3499"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3499"
 titulo: "Resolução Nº 3.499"
-data_publicacao: "2007-09-27"
+data: "2007-09-27"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios para a reclassificação de operações de crédito rural renegociadas ou prorrogadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3499"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-09-27"
 ementa: "Estabelece critérios para a reclassificação de operações de crédito rural renegociadas ou prorrogadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3499"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.499
 

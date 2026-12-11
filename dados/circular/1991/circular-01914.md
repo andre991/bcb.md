@@ -1,15 +1,20 @@
 ---
-id: "circular-1914"
+id: "bcb:circular:1914"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1914"
 titulo: "Circular Nº 1.914"
-data_publicacao: "1991-03-15"
+data: "1991-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "RESOLUCAO 1786, DE 27/02/91 - ALTERACOES NO REGULAMENTO ANEXO. ASSISTENCIA FINANCEIRA PRESTADA PELO BANCO CENTRAL AS INSTITUICOES FINANCEIRAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1914"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-03-15"
 ementa: "RESOLUCAO 1786, DE 27/02/91 - ALTERACOES NO REGULAMENTO ANEXO. ASSISTENCIA FINANCEIRA PRESTADA PELO BANCO CENTRAL AS INSTITUICOES FINANCEIRAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1914"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.914
 

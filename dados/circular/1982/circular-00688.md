@@ -1,15 +1,20 @@
 ---
-id: "circular-688"
+id: "bcb:circular:688"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "688"
 titulo: "Circular Nº 688"
-data_publicacao: "1982-04-22"
+data: "1982-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas sobre os financiamentos de animais de pequeno porte, com a parcela de setenta por cento das exigibilidades a que se referem os itens I e II da Resolução nº 698/1981."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=688"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-04-22"
 ementa: "Baixa normas sobre os financiamentos de animais de pequeno porte, com a parcela de setenta por cento das exigibilidades a que se referem os itens I e II da Resolução nº 698/1981."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=688"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 688
 

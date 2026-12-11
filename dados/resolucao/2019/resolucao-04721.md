@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4721"
+id: "bcb:resolucao:4721"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4721"
 titulo: "Resolução N° 4.721"
-data_publicacao: "2019-05-30"
+data: "2019-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a constituição, a autorização para funcionamento, o funcionamento, as reorganizações societárias e o cancelamento da autorização para funcionamento das Sociedades de Crédito ao Microempreendedor e à Empresa de Pequeno Porte."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4721"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-05-30"
 ementa: "Dispõe sobre a constituição, a autorização para funcionamento, o funcionamento, as reorganizações societárias e o cancelamento da autorização para funcionamento das Sociedades de Crédito ao Microempreendedor e à Empresa de Pequeno Porte."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4721"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.721
 

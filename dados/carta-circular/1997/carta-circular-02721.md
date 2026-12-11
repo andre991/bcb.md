@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2721"
+id: "bcb:carta-circular:2721"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2721"
 titulo: "Carta Circular Nº 2.721"
-data_publicacao: "1997-02-13"
+data: "1997-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relacao de municipios do Estado do Parana, para os efeitos das Resolucoes n. 2.294, de 28.06.96, e 2.311, de 29.08.96 (zoneamento agricola)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2721"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-13"
 ementa: "Divulga relacao de municipios do Estado do Parana, para os efeitos das Resolucoes n. 2.294, de 28.06.96, e 2.311, de 29.08.96 (zoneamento agricola)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2721"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.721
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-599"
+id: "bcb:resolucao:599"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "599"
 titulo: "Resolução Nº 599"
-data_publicacao: "1980-01-24"
+data: "1980-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - REDUCAO DA ALIQUOTA INCIDENTE SOBRE MATERIAS TEXTEIS E SUAS OBRAS, OBRAS DE COURO, BORRACHA, PLASTICO E OUTRAS, EXPORTADAS PARA OS ESTADOS UNIDOS DA AMERICA - FIXACAO DE ALIQUOTA UNICA DE 6,5%."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=599"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-01-24"
 ementa: "IMPOSTO DE EXPORTACAO - REDUCAO DA ALIQUOTA INCIDENTE SOBRE MATERIAS TEXTEIS E SUAS OBRAS, OBRAS DE COURO, BORRACHA, PLASTICO E OUTRAS, EXPORTADAS PARA OS ESTADOS UNIDOS DA AMERICA - FIXACAO DE ALIQUOTA UNICA DE 6,5%."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=599"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 599
 

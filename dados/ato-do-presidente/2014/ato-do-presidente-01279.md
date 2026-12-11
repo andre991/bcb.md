@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1279"
+id: "bcb:ato-do-presidente:1279"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1279"
 titulo: "Ato do Presidente Nº 1.279"
-data_publicacao: "2014-10-15"
+data: "2014-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "Declara cessada a liquidação extrajudicial do Banco BVA S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1279"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-10-15"
 ementa: "Declara cessada a liquidação extrajudicial do Banco BVA S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1279"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente Nº 1.279
 

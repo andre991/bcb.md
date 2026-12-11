@@ -1,15 +1,20 @@
 ---
-id: "circular-809"
+id: "bcb:circular:809"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "809"
 titulo: "Circular Nº 809"
-data_publicacao: "1983-08-11"
+data: "1983-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alterações introduzidas no MCR 33, que trata do Programa de Investimentos Agrícolas (Proinvest)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=809"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-08-11"
 ementa: "Comunica alterações introduzidas no MCR 33, que trata do Programa de Investimentos Agrícolas (Proinvest)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=809"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 809
 

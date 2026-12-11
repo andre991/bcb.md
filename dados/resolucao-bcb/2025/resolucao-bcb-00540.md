@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-540"
+id: "bcb:resolucao-bcb:540"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "540"
 titulo: "Resolução BCB N° 540"
-data_publicacao: "2025-12-18"
+data: "2025-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 339, de 24 de agosto de 2023, que dispõe sobre a atividade de escrituração de duplicata escritural, sobre o sistema eletrônico de escrituração gerido por entidade autorizada a exercer essa atividade e sobre o registro, o depósito centralizado e a negociação desses títulos de crédito escriturais."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=540"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-18"
 ementa: "Altera a Resolução BCB nº 339, de 24 de agosto de 2023, que dispõe sobre a atividade de escrituração de duplicata escritural, sobre o sistema eletrônico de escrituração gerido por entidade autorizada a exercer essa atividade e sobre o registro, o depósito centralizado e a negociação desses títulos de crédito escriturais."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=540"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 540
 

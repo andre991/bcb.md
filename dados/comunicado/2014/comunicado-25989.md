@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25989"
+id: "bcb:comunicado:25989"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25989"
 titulo: "Comunicado Nº 25.989"
-data_publicacao: "2014-06-11"
+data: "2014-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão de Microregiões de Goiânia e Adjacentes Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25989"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-06-11"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão de Microregiões de Goiânia e Adjacentes Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25989"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.989
 

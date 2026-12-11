@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8647"
+id: "bcb:comunicado:8647"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8647"
 titulo: "COMUNICADO N. 008647"
-data_publicacao: "2001-07-16"
+data: "2001-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A ATUACAO DO BANCO CENTRAL DO BRASIL NO MERCADO DE CAMBIO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8647"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-16"
 ementa: "DIVULGA A ATUACAO DO BANCO CENTRAL DO BRASIL NO MERCADO DE CAMBIO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8647"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008647
 

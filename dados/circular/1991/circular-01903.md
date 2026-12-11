@@ -1,15 +1,20 @@
 ---
-id: "circular-1903"
+id: "bcb:circular:1903"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1903"
 titulo: "Circular Nº 1.903"
-data_publicacao: "1991-02-26"
+data: "1991-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTA A CONSTITUIÇÃO E O FUNCIONAMENTO DE FUNDOS DE APLICAÇÃO FINANCEIRA E DE FUNDOS DE INVESTIMENTO EM QUOTAS DE FUNDOS DE APLICAÇÃO FINANCEIRA DE QUE TRATA A RESOLUÇÃO Nº 1.787, DE 1º.02.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1903"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-26"
 ementa: "REGULAMENTA A CONSTITUIÇÃO E O FUNCIONAMENTO DE FUNDOS DE APLICAÇÃO FINANCEIRA E DE FUNDOS DE INVESTIMENTO EM QUOTAS DE FUNDOS DE APLICAÇÃO FINANCEIRA DE QUE TRATA A RESOLUÇÃO Nº 1.787, DE 1º.02.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1903"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.903
 

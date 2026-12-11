@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34490"
+id: "bcb:comunicado:34490"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34490"
 titulo: "Comunicado N° 34.490"
-data_publicacao: "2019-10-23"
+data: "2019-10-23"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a decretação da liquidação extrajudicial da J. ALVES CORRETORA DE CÂMBIO LTDA., a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores daquela instituição."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34490"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-23"
 ementa: "Comunica a decretação da liquidação extrajudicial da J. ALVES CORRETORA DE CÂMBIO LTDA., a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores daquela instituição."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34490"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.490
 

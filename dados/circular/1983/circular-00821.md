@@ -1,15 +1,20 @@
 ---
-id: "circular-821"
+id: "bcb:circular:821"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "821"
 titulo: "Circular Nº 821"
-data_publicacao: "1983-10-13"
+data: "1983-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o Programa Nacional de Assistência a Agroindústria (Pronagri), que se regerá pelas disposições consubstanciadas no capítulo 16 do Manual de Crédito Agroindustrial (MCA)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=821"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-10-13"
 ementa: "Institui o Programa Nacional de Assistência a Agroindústria (Pronagri), que se regerá pelas disposições consubstanciadas no capítulo 16 do Manual de Crédito Agroindustrial (MCA)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=821"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 821
 

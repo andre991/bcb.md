@@ -1,15 +1,20 @@
 ---
-id: "circular-1456"
+id: "bcb:circular:1456"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1456"
 titulo: "Circular Nº 1.456"
-data_publicacao: "1989-03-09"
+data: "1989-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios para os processos de incorporação, fusão ou cisão de instituições financeiras do Sistema Financeiro Nacional."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1456"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-03-09"
 ementa: "Estabelece critérios para os processos de incorporação, fusão ou cisão de instituições financeiras do Sistema Financeiro Nacional."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1456"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.456
 

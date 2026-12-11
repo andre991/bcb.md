@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11754"
+id: "bcb:comunicado:11754"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11754"
 titulo: "COMUNICADO N. 011754"
-data_publicacao: "2004-01-12"
+data: "2004-01-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as instituições relacionadas no art. 1 da Circular 2.852, com exceção dos bancos e cooperativas, instruções para e- efetivar comunicação de operações e situ- açoes com indício de crime previsto na Lei 9.613, de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11754"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-01-12"
 ementa: "Divulga as instituições relacionadas no art. 1 da Circular 2.852, com exceção dos bancos e cooperativas, instruções para e- efetivar comunicação de operações e situ- açoes com indício de crime previsto na Lei 9.613, de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11754"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011754
 

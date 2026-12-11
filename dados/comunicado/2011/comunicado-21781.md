@@ -1,14 +1,18 @@
 ---
-id: "comunicado-21781"
+id: "bcb:comunicado:21781"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21781"
 titulo: "COMUNICADO N. 021781"
-data_publicacao: "2011-12-13"
+data: "2011-12-13"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21781"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-13"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21781"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021781
 

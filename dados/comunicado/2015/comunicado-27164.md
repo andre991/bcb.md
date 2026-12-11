@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27164"
+id: "bcb:comunicado:27164"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27164"
 titulo: "Comunicado Nº 27.164"
-data_publicacao: "2015-01-28"
+data: "2015-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Agência de Fomento de Goiás S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27164"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-01-28"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Agência de Fomento de Goiás S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27164"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.164
 

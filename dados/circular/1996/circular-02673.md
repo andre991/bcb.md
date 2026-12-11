@@ -1,15 +1,20 @@
 ---
-id: "circular-2673"
+id: "bcb:circular:2673"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2673"
 titulo: "Circular Nº 2.673"
-data_publicacao: "1996-03-20"
+data: "1996-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera prazos previstos na Circular nº 2.544, de 23.02.95, para registro de operações no Sistema de Registro de Operações de Crédito com o Setor Público (CADIP)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2673"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-03-20"
 ementa: "Altera prazos previstos na Circular nº 2.544, de 23.02.95, para registro de operações no Sistema de Registro de Operações de Crédito com o Setor Público (CADIP)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2673"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.673
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4533"
+id: "bcb:resolucao:4533"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4533"
 titulo: "Resolução N° 4.533"
-data_publicacao: "2016-11-24"
+data: "2016-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.844, de 23 de março de 2010, que dispõe sobre o capital estrangeiro no País e seu registro no Banco Central do Brasil e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4533"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-11-24"
 ementa: "Altera a Resolução nº 3.844, de 23 de março de 2010, que dispõe sobre o capital estrangeiro no País e seu registro no Banco Central do Brasil e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4533"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.533
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-910"
+id: "bcb:circular:910"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "910"
 titulo: "Circular Nº 910"
-data_publicacao: "1985-01-16"
+data: "1985-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "BAIXA NORMAS SOBRE AS OPERACOES QUE INDICA, REALIZADAS PELAS INSTITUICOES FINANCEIRAS E SOCIEDADES DE ARRENDAMENTO MERCANTIL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=910"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-01-16"
 ementa: "BAIXA NORMAS SOBRE AS OPERACOES QUE INDICA, REALIZADAS PELAS INSTITUICOES FINANCEIRAS E SOCIEDADES DE ARRENDAMENTO MERCANTIL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=910"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 910
 

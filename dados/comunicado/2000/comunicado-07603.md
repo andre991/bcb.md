@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7603"
+id: "bcb:comunicado:7603"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7603"
 titulo: "COMUNICADO N. 007603"
-data_publicacao: "2000-06-06"
+data: "2000-06-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 03, 04 e 05 de junho de 2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7603"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-06"
 ementa: "Divulga as Taxas Basicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 03, 04 e 05 de junho de 2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7603"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007603
 

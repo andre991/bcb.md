@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40758"
+id: "bcb:comunicado:40758"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40758"
 titulo: "Comunicado N° 40.758"
-data_publicacao: "2023-10-05"
+data: "2023-10-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/12/2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40758"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-10-05"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/12/2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40758"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.758
 

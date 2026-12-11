@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2389"
+id: "bcb:carta-circular:2389"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2389"
 titulo: "Carta Circular Nº 2.389"
-data_publicacao: "1993-07-30"
+data: "1993-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE SOBRE A CONTABILIZACAO DA CONVERSAO DE CRUZEIRO PARA CRUZEIRO REAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2389"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-30"
 ementa: "DISPOE SOBRE A CONTABILIZACAO DA CONVERSAO DE CRUZEIRO PARA CRUZEIRO REAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2389"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.389
 

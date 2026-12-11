@@ -1,15 +1,20 @@
 ---
-id: "circular-2725"
+id: "bcb:circular:2725"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2725"
 titulo: "Circular Nº 2.725"
-data_publicacao: "1996-11-01"
+data: "1996-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o demonstrativo das operações de crédito por Antecipação de Receita Orçamentária (ARO) instituído pela Circular nº 2.666, de 28.02.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2725"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-11-01"
 ementa: "Altera o demonstrativo das operações de crédito por Antecipação de Receita Orçamentária (ARO) instituído pela Circular nº 2.666, de 28.02.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2725"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.725
 

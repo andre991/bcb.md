@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-269"
+id: "bcb:resolucao-bcb:269"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "269"
 titulo: "Resolução BCB N° 269"
-data_publicacao: "2022-12-01"
+data: "2022-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento anexo à Resolução BCB nº 1, de 12 de agosto de 2020, que disciplina o funcionamento do arranjo de pagamentos Pix, para ajustar dispositivos sobre os critérios e as condições para terceirização de atividades, sobre a definição de conta transacional, sobre a oferta de Pix Cobrança, sobre a API Pix, sobre o Diretório de Identificadores de Contas Transacionais (DICT), sobre a devolução de transações, sobre a resolução de disputas, sobre a verificação de aderência da atuação dos participantes ao regulamento e as penalidades aplicadas e sobre aspectos relacionados ao Open Finance."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=269"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-12-01"
 ementa: "Altera o Regulamento anexo à Resolução BCB nº 1, de 12 de agosto de 2020, que disciplina o funcionamento do arranjo de pagamentos Pix, para ajustar dispositivos sobre os critérios e as condições para terceirização de atividades, sobre a definição de conta transacional, sobre a oferta de Pix Cobrança, sobre a API Pix, sobre o Diretório de Identificadores de Contas Transacionais (DICT), sobre a devolução de transações, sobre a resolução de disputas, sobre a verificação de aderência da atuação dos participantes ao regulamento e as penalidades aplicadas e sobre aspectos relacionados ao Open Finance."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=269"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 269
 

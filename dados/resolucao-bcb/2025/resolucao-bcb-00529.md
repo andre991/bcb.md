@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-529"
+id: "bcb:resolucao-bcb:529"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "529"
 titulo: "Resolução BCB N° 529"
-data_publicacao: "2025-12-03"
+data: "2025-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os critérios de avaliação e os procedimentos para autorização de uso da marca institucional do Banco Central do Brasil por terceiros na realização de campanhas, divulgações, eventos ou outras ações externas de comunicação."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=529"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-03"
 ementa: "Dispõe sobre os critérios de avaliação e os procedimentos para autorização de uso da marca institucional do Banco Central do Brasil por terceiros na realização de campanhas, divulgações, eventos ou outras ações externas de comunicação."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=529"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 529
 

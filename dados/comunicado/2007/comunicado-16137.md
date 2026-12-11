@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16137"
+id: "bcb:comunicado:16137"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16137"
 titulo: "COMUNICADO N. 016137"
-data_publicacao: "2007-09-27"
+data: "2007-09-27"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica os procedimentos para a implementação da nova estrutura de capital - Basiléia II."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16137"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-09-27"
 ementa: "Comunica os procedimentos para a implementação da nova estrutura de capital - Basiléia II."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16137"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016137
 

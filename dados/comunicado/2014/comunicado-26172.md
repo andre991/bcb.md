@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26172"
+id: "bcb:comunicado:26172"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26172"
 titulo: "Comunicado Nº 26.172"
-data_publicacao: "2014-07-22"
+data: "2014-07-22"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica errata na versão 4.03 do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26172"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-07-22"
 ementa: "Comunica errata na versão 4.03 do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26172"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.172
 

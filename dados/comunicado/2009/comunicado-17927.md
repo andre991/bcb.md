@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17927"
+id: "bcb:comunicado:17927"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17927"
 titulo: "COMUNICADO N. 017927"
-data_publicacao: "2009-01-15"
+data: "2009-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituições financeiras e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17927"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-01-15"
 ementa: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituições financeiras e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17927"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017927
 

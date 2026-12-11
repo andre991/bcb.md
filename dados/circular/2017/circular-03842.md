@@ -1,15 +1,20 @@
 ---
-id: "circular-3842"
+id: "bcb:circular:3842"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3842"
 titulo: "Circular N° 3.842"
-data_publicacao: "2017-07-27"
+data: "2017-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento anexo à Circular nº 3.682, de 4 de novembro de 2013, para segregar a implantação da liquidação centralizada e excluir a liberação de crédito relacionada a fluxo financeiro futuro da mencionada liquidação centralizada."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3842"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-07-27"
 ementa: "Altera o Regulamento anexo à Circular nº 3.682, de 4 de novembro de 2013, para segregar a implantação da liquidação centralizada e excluir a liberação de crédito relacionada a fluxo financeiro futuro da mencionada liquidação centralizada."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3842"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.842
 

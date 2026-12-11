@@ -1,15 +1,20 @@
 ---
-id: "circular-828"
+id: "bcb:circular:828"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "828"
 titulo: "Circular Nº 828"
-data_publicacao: "1983-12-06"
+data: "1983-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "ARRECADACAO DO FGTS - ALTERACAO DA SISTEMATICA DE TRANSFERENCIA AO BANCO DO BRASIL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=828"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-12-06"
 ementa: "ARRECADACAO DO FGTS - ALTERACAO DA SISTEMATICA DE TRANSFERENCIA AO BANCO DO BRASIL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=828"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 828
 

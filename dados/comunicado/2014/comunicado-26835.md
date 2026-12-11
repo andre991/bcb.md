@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26835"
+id: "bcb:comunicado:26835"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26835"
 titulo: "Comunicado Nº 26.835"
-data_publicacao: "2014-11-28"
+data: "2014-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga comunicado do Grupo de Ação Financeira contra a Lavagem de Dinheiro e o Financiamento do Terrorismo (GAFI/FATF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26835"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-11-28"
 ementa: "Divulga comunicado do Grupo de Ação Financeira contra a Lavagem de Dinheiro e o Financiamento do Terrorismo (GAFI/FATF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26835"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.835
 

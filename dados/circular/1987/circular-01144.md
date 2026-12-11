@@ -1,15 +1,20 @@
 ---
-id: "circular-1144"
+id: "bcb:circular:1144"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1144"
 titulo: "Circular Nº 1.144"
-data_publicacao: "1987-03-19"
+data: "1987-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "LETRAS DO BANCO CENTRAL - EQUIPARACAO AOS TITULOS PUBLICOS FEDERAIS PARA EFEITO DE VERIFICACAO DO DIRECIONAMENTO COMPULSORIO DAS APLICACOES DAS SOCIEDADES SEGURADORAS E ENTIDADES DE PREVIDENCIA PRIVADA - REVOGACAO DA ALINEA \"A\" DA CIRCULAR 1046, DE 09/07/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1144"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-19"
 ementa: "LETRAS DO BANCO CENTRAL - EQUIPARACAO AOS TITULOS PUBLICOS FEDERAIS PARA EFEITO DE VERIFICACAO DO DIRECIONAMENTO COMPULSORIO DAS APLICACOES DAS SOCIEDADES SEGURADORAS E ENTIDADES DE PREVIDENCIA PRIVADA - REVOGACAO DA ALINEA \"A\" DA CIRCULAR 1046, DE 09/07/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1144"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.144
 

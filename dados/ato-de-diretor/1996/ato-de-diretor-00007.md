@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-7"
+id: "bcb:ato-de-diretor:7"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "7"
 titulo: "ATO-DE-DIRETOR N. 000007"
-data_publicacao: "1996-09-18"
+data: "1996-09-18"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. JOAO ALVES SOARES da funcao de Presidente da Comissao nomeada para proceder a INQUERITO nas empresas BANCO BANORTE S.A. (CGC n. 10.781.532/0001-67), BANORTE PATRIMONIAL S.A. (CGC n. 10.397.495/0001-98), BANORTE LEASING - AR- RENDAMENTO MERCANTIL S.A. (CGC n. 34.260.158/0001-12), todas sob re- gime de intervencao, e ADVANCE - VIGILANCIA E TRANSPORTE DE VALORES S.A. (CGC n. 11.564.523/0001-87);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=7"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-09-18"
 ementa: "I - dispensar o Sr. JOAO ALVES SOARES da funcao de Presidente da Comissao nomeada para proceder a INQUERITO nas empresas BANCO BANORTE S.A. (CGC n. 10.781.532/0001-67), BANORTE PATRIMONIAL S.A. (CGC n. 10.397.495/0001-98), BANORTE LEASING - AR- RENDAMENTO MERCANTIL S.A. (CGC n. 34.260.158/0001-12), todas sob re- gime de intervencao, e ADVANCE - VIGILANCIA E TRANSPORTE DE VALORES S.A. (CGC n. 11.564.523/0001-87);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=7"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000007
 

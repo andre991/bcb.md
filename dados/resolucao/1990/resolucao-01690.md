@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1690"
+id: "bcb:resolucao:1690"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1690"
 titulo: "Resolução Nº 1.690"
-data_publicacao: "1990-03-18"
+data: "1990-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "PERMITE A CONTRATAÇÃO DE OPERAÇÕES DE CÂMBIO A TAXAS LIVREMENTE PACTUADAS, MODIFICA LIMITES DE POSIÇÃO DE CÂMBIO E A FORMA DE RELACIONAMENTO ENTRE AS INSTITUIÇÕES AUTORIZADAS E O BANCO CENTRAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1690"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-18"
 ementa: "PERMITE A CONTRATAÇÃO DE OPERAÇÕES DE CÂMBIO A TAXAS LIVREMENTE PACTUADAS, MODIFICA LIMITES DE POSIÇÃO DE CÂMBIO E A FORMA DE RELACIONAMENTO ENTRE AS INSTITUIÇÕES AUTORIZADAS E O BANCO CENTRAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1690"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.690
 

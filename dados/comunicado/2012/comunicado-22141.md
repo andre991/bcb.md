@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22141"
+id: "bcb:comunicado:22141"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22141"
 titulo: "Comunicado Nº 22.141"
-data_publicacao: "2012-03-20"
+data: "2012-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 17, 18 e 19 de março de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22141"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-20"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 17, 18 e 19 de março de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22141"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.141
 

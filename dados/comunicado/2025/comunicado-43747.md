@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43747"
+id: "bcb:comunicado:43747"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43747"
 titulo: "Comunicado N° 43.747"
-data_publicacao: "2025-08-26"
+data: "2025-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Instituição de Pagamento, conforme consta do pedido de autorização para funcionamento de 2 de maio de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43747"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-08-26"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Instituição de Pagamento, conforme consta do pedido de autorização para funcionamento de 2 de maio de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43747"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.747
 

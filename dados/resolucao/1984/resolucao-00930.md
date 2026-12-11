@@ -1,15 +1,20 @@
 ---
-id: "resolucao-930"
+id: "bcb:resolucao:930"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "930"
 titulo: "Resolução Nº 930"
-data_publicacao: "1984-07-27"
+data: "1984-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - IOF - REDUCAO A ZERO DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE FEIJAO CORES E FEIJAO PRETO - PRORROGACAO DO PRAZO DE INTERNACAO PARA 31/12/84."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=930"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-07-27"
 ementa: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - IOF - REDUCAO A ZERO DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE FEIJAO CORES E FEIJAO PRETO - PRORROGACAO DO PRAZO DE INTERNACAO PARA 31/12/84."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=930"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 930
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9787"
+id: "bcb:comunicado:9787"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9787"
 titulo: "COMUNICADO N. 009787"
-data_publicacao: "2002-07-23"
+data: "2002-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9787"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-23"
 ementa: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9787"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009787
 

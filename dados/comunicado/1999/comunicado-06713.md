@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6713"
+id: "bcb:comunicado:6713"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6713"
 titulo: "COMUNICADO N. 006713"
-data_publicacao: "1999-04-23"
+data: "1999-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 21 e 22 de abril de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6713"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-04-23"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 21 e 22 de abril de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6713"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006713
 

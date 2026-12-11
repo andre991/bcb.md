@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27270"
+id: "bcb:comunicado:27270"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27270"
 titulo: "Comunicado Nº 27.270"
-data_publicacao: "2015-02-19"
+data: "2015-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de instituições financeiras, administradoras de consórcio e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27270"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-02-19"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de instituições financeiras, administradoras de consórcio e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27270"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.270
 

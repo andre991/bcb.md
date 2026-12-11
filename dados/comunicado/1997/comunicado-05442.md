@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5442"
+id: "bcb:comunicado:5442"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5442"
 titulo: "COMUNICADO N. 005442"
-data_publicacao: "1997-01-07"
+data: "1997-01-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 04, 05 e 06 de ja- neiro de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5442"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-07"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 04, 05 e 06 de ja- neiro de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5442"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005442
 

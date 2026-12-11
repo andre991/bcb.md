@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4094"
+id: "bcb:resolucao:4094"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4094"
 titulo: "Resolução Nº 4.094"
-data_publicacao: "2012-06-28"
+data: "2012-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Define a Taxa de Juros de Longo Prazo (TJLP) para o terceiro trimestre de 2012."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4094"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-28"
 ementa: "Define a Taxa de Juros de Longo Prazo (TJLP) para o terceiro trimestre de 2012."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4094"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.094
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31267"
+id: "bcb:comunicado:31267"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31267"
 titulo: "Comunicado N° 31.267"
-data_publicacao: "2017-10-05"
+data: "2017-10-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Santander Brasil Asset Management Distribuidora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31267"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-10-05"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Santander Brasil Asset Management Distribuidora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31267"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.267
 

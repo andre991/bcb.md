@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1101"
+id: "bcb:resolucao:1101"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1101"
 titulo: "Resolução Nº 1.101"
-data_publicacao: "1986-02-28"
+data: "1986-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "REFORMA ECONOMICA - PROGRAMA ECONOMICO ANTIINFLACIONARIO. PLANO CRUZADO. MEDIDAS COMPLEMENTARES. EDICAO DE NORMATIVOS, VISANDO O DISCIPLINAMENTO DO MERCADO FINANCEIRO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1101"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-02-28"
 ementa: "REFORMA ECONOMICA - PROGRAMA ECONOMICO ANTIINFLACIONARIO. PLANO CRUZADO. MEDIDAS COMPLEMENTARES. EDICAO DE NORMATIVOS, VISANDO O DISCIPLINAMENTO DO MERCADO FINANCEIRO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1101"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.101
 

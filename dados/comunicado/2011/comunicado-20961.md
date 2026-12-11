@@ -1,14 +1,18 @@
 ---
-id: "comunicado-20961"
+id: "bcb:comunicado:20961"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20961"
 titulo: "COMUNICADO N. 020961"
-data_publicacao: "2011-04-28"
+data: "2011-04-28"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20961"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-28"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20961"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020961
 

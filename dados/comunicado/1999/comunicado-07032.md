@@ -1,14 +1,18 @@
 ---
-id: "comunicado-7032"
+id: "bcb:comunicado:7032"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7032"
 titulo: "COMUNICADO N. 007032"
-data_publicacao: "1999-11-03"
+data: "1999-11-03"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7032"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-03"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7032"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007032
 

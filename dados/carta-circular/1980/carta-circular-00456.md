@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-456"
+id: "bcb:carta-circular:456"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "456"
 titulo: "Carta Circular Nº 456"
-data_publicacao: "1980-06-25"
+data: "1980-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA A INSTITUICAO DO NOVO MAPA-PADRAO DO COBAN, TENDO EM VISTA A NECESSIDADE DE INTRODUZIR APERFEICOAMENTOS NOS METODOS DE ELABORACAO, CONSOLIDACAO E REMESSA DAS INFORMACOES RELATIVAS AO SISTEMA \"ESTATISTICA BANCARIA MENSAL\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=456"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-06-25"
 ementa: "COMUNICA A INSTITUICAO DO NOVO MAPA-PADRAO DO COBAN, TENDO EM VISTA A NECESSIDADE DE INTRODUZIR APERFEICOAMENTOS NOS METODOS DE ELABORACAO, CONSOLIDACAO E REMESSA DAS INFORMACOES RELATIVAS AO SISTEMA \"ESTATISTICA BANCARIA MENSAL\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=456"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 456
 

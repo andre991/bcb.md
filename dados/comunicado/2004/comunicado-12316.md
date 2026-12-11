@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12316"
+id: "bcb:comunicado:12316"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12316"
 titulo: "COMUNICADO N. 012316"
-data_publicacao: "2004-07-07"
+data: "2004-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a configuração das áreas de jurisdição do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12316"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-07-07"
 ementa: "Comunica a configuração das áreas de jurisdição do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12316"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012316
 

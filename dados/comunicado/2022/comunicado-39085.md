@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39085"
+id: "bcb:comunicado:39085"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39085"
 titulo: "Comunicado N° 39.085"
-data_publicacao: "2022-08-31"
+data: "2022-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) Cooperativa De Crédito, Poupança e Investimento Parque Das Araucárias - Sicredi Parque Das Araucárias PR/SC/SP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39085"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-08-31"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) Cooperativa De Crédito, Poupança e Investimento Parque Das Araucárias - Sicredi Parque Das Araucárias PR/SC/SP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39085"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.085
 

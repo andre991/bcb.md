@@ -1,15 +1,20 @@
 ---
-id: "resolucao-562"
+id: "bcb:resolucao:562"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "562"
 titulo: "Resolução Nº 562"
-data_publicacao: "1979-08-30"
+data: "1979-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES DE COLETA, INTERMEDIACAO E APLICACAO DE RECURSOS FINANCEIROS PROPRIOS OU DE TERCEIROS PRATICADOS POR INSTITUICOES FINANCEIRAS - APLICACAO DE NORMAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=562"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-08-30"
 ementa: "OPERACOES DE COLETA, INTERMEDIACAO E APLICACAO DE RECURSOS FINANCEIROS PROPRIOS OU DE TERCEIROS PRATICADOS POR INSTITUICOES FINANCEIRAS - APLICACAO DE NORMAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=562"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 562
 

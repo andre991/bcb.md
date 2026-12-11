@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1131"
+id: "bcb:resolucao:1131"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1131"
 titulo: "Resolução Nº 1.131"
-data_publicacao: "1986-05-15"
+data: "1986-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - OPERACOES DE CREDITO - FIXACAO DE ENCARGOS DO CREDITO RURAL E OUTRAS DISPOSICOES RELATIVAS A TAXA DE JUROS, CUSTEIO, PRAZOS E LIMITES DE FINANCIAMENTOS - REVOGACAO DA RESOLUCAO 1080, DE 22/01/86 E ALTERACAO DA RESOLUCAO 1109, DE 06/03/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1131"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-05-15"
 ementa: "CREDITO RURAL - OPERACOES DE CREDITO - FIXACAO DE ENCARGOS DO CREDITO RURAL E OUTRAS DISPOSICOES RELATIVAS A TAXA DE JUROS, CUSTEIO, PRAZOS E LIMITES DE FINANCIAMENTOS - REVOGACAO DA RESOLUCAO 1080, DE 22/01/86 E ALTERACAO DA RESOLUCAO 1109, DE 06/03/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1131"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.131
 

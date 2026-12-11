@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-594"
+id: "bcb:resolucao-bcb:594"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "594"
 titulo: "Resolução BCB N° 594"
-data_publicacao: "2026-09-30"
+data: "2026-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Quadro I – Atos públicos de liberação com nível de risco III, constante do anexo à Resolução BCB nº 317, de 27 de abril de 2023, que fixa prazos máximos para a decisão administrativa dos pedidos de atos públicos de liberação da atividade econômica requeridos ao Banco Central do Brasil, e os Anexos I e II à Resolução BCB nº 108, de 24 de junho de 2021, que dispõe sobre as regras e os procedimentos a serem observados para o controle e para a contagem de prazos máximos de decisão administrativa dos pedidos de atos públicos de liberação de atividade econômica requeridos ao Banco Central do Brasil, sobre os prazos específicos para as diferentes fases dos processos administrativos de liberação da atividade econômica e sobre os prazos máximos para decisão administrativa de pedidos formulados por instituições regidas pela Lei nº 4.595, de 31 de dezembro de 1964, e pela Lei Complementar nº 130, de 17 de abril de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=594"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-09-30"
 ementa: "Altera o Quadro I – Atos públicos de liberação com nível de risco III, constante do anexo à Resolução BCB nº 317, de 27 de abril de 2023, que fixa prazos máximos para a decisão administrativa dos pedidos de atos públicos de liberação da atividade econômica requeridos ao Banco Central do Brasil, e os Anexos I e II à Resolução BCB nº 108, de 24 de junho de 2021, que dispõe sobre as regras e os procedimentos a serem observados para o controle e para a contagem de prazos máximos de decisão administrativa dos pedidos de atos públicos de liberação de atividade econômica requeridos ao Banco Central do Brasil, sobre os prazos específicos para as diferentes fases dos processos administrativos de liberação da atividade econômica e sobre os prazos máximos para decisão administrativa de pedidos formulados por instituições regidas pela Lei nº 4.595, de 31 de dezembro de 1964, e pela Lei Complementar nº 130, de 17 de abril de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=594"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 594
 

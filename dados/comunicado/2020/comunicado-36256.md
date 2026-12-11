@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36256"
+id: "bcb:comunicado:36256"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36256"
 titulo: "Comunicado N° 36.256"
-data_publicacao: "2020-10-08"
+data: "2020-10-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 7 de outubro de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36256"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-08"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 7 de outubro de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36256"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.256
 

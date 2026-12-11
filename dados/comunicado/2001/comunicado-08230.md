@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8230"
+id: "bcb:comunicado:8230"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8230"
 titulo: "COMUNICADO N. 008230"
-data_publicacao: "2001-02-23"
+data: "2001-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargos de direcao no Banco Bandeirantes S.A. e Banco Bandeirantes de Investimentos S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8230"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-02-23"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargos de direcao no Banco Bandeirantes S.A. e Banco Bandeirantes de Investimentos S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8230"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008230
 

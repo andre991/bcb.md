@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13864"
+id: "bcb:comunicado:13864"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13864"
 titulo: "COMUNICADO N. 013864"
-data_publicacao: "2005-11-16"
+data: "2005-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente ao cargo de direção na Boa Viagem Sociedade Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13864"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-11-16"
 ementa: "Divulga Declaração de Propósito de pretendente ao cargo de direção na Boa Viagem Sociedade Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13864"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013864
 

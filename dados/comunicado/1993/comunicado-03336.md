@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3336"
+id: "bcb:comunicado:3336"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3336"
 titulo: "COMUNICADO N. 003336"
-data_publicacao: "1993-05-26"
+data: "1993-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RE- LATIVAS AOS DIAS 22, 23 E 24 DE MAIO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3336"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-05-26"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RE- LATIVAS AOS DIAS 22, 23 E 24 DE MAIO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3336"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003336
 

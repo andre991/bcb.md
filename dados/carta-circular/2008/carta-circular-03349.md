@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3349"
+id: "bcb:carta-circular:3349"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3349"
 titulo: "Carta Circular Nº 3.349"
-data_publicacao: "2008-10-31"
+data: "2008-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca das disposições das Resoluções nºs 3.516 e 3.518 e da Circular nº 3.371, todas de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3349"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-10-31"
 ementa: "Esclarece acerca das disposições das Resoluções nºs 3.516 e 3.518 e da Circular nº 3.371, todas de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3349"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.349
 

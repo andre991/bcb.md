@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18972"
+id: "bcb:comunicado:18972"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18972"
 titulo: "COMUNICADO N. 018972"
-data_publicacao: "2009-10-09"
+data: "2009-10-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Calendário das Reuniões Ordinárias do Comitê de Política Monetária (Copom) para o ano de 2010."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18972"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-10-09"
 ementa: "Divulga o Calendário das Reuniões Ordinárias do Comitê de Política Monetária (Copom) para o ano de 2010."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18972"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018972
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1079"
+id: "bcb:resolucao:1079"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1079"
 titulo: "Resolução Nº 1.079"
-data_publicacao: "1986-01-21"
+data: "1986-01-21"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - REDUCAO, PARA SEIS MESES, DO PRAZO DE FINANCIAMENTO PARA VEICULOS NOVOS E USADOS, EXCETO NAS AQUISICOES DE MAQUINAS E EQUIPAMENTOS, ONIBUS, CAMINHOES, TRATORES, AVIOES E BARCOS DE PESCA, PARA AS QUAIS FORAM MANTIDOS OS PRAZOS DE TRINTA E SEIS MESES PARA BENS NOVOS, E DE 24 MESES PARA BENS USADOS - ALTERACAO DA RESOLUCAO 1055, DE 30/10/85."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1079"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-01-21"
 ementa: "SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - REDUCAO, PARA SEIS MESES, DO PRAZO DE FINANCIAMENTO PARA VEICULOS NOVOS E USADOS, EXCETO NAS AQUISICOES DE MAQUINAS E EQUIPAMENTOS, ONIBUS, CAMINHOES, TRATORES, AVIOES E BARCOS DE PESCA, PARA AS QUAIS FORAM MANTIDOS OS PRAZOS DE TRINTA E SEIS MESES PARA BENS NOVOS, E DE 24 MESES PARA BENS USADOS - ALTERACAO DA RESOLUCAO 1055, DE 30/10/85."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1079"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.079
 

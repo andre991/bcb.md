@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3597"
+id: "bcb:carta-circular:3597"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3597"
 titulo: "Carta Circular Nº 3.597"
-data_publicacao: "2013-05-17"
+data: "2013-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o parágrafo único do art. 4º da Carta Circular nº 3.540, de 23 de fevereiro de 2012, que trata dos procedimentos a serem observados na remessa de informações ao Sistema de Informações de Créditos (SCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3597"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-17"
 ementa: "Altera o parágrafo único do art. 4º da Carta Circular nº 3.540, de 23 de fevereiro de 2012, que trata dos procedimentos a serem observados na remessa de informações ao Sistema de Informações de Créditos (SCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3597"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.597
 

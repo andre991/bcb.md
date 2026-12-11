@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3484"
+id: "bcb:comunicado:3484"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3484"
 titulo: "COMUNICADO N. 003484"
-data_publicacao: "1993-08-31"
+data: "1993-08-31"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3484"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-08-31"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3484"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003484
 

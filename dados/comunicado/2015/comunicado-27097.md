@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27097"
+id: "bcb:comunicado:27097"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27097"
 titulo: "Comunicado Nº 27.097"
-data_publicacao: "2015-01-15"
+data: "2015-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco de Desenvolvimento de Minas Gerais S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27097"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-01-15"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco de Desenvolvimento de Minas Gerais S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27097"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.097
 

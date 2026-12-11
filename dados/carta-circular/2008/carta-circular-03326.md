@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3326"
+id: "bcb:carta-circular:3326"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3326"
 titulo: "Carta Circular Nº 3.326"
-data_publicacao: "2008-07-03"
+data: "2008-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para a remessa das informações relativas aos controles de risco de liquidez de que trata a Circular nº 3.393, de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3326"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-03"
 ementa: "Divulga procedimentos para a remessa das informações relativas aos controles de risco de liquidez de que trata a Circular nº 3.393, de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3326"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.326
 

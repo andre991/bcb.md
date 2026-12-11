@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4826"
+id: "bcb:resolucao:4826"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4826"
 titulo: "Resolução N° 4.826"
-data_publicacao: "2020-06-18"
+data: "2020-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Define procedimentos a serem observados para operações realizadas pelas instituições financeiras ao amparo dos §§ 1º, 2º e 3º do art. 65 da Lei Complementar nº 101, de 4 de maio de 2000, e do art. 4º da Lei Complementar nº 173, de 27 de maio de 2020."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4826"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-18"
 ementa: "Define procedimentos a serem observados para operações realizadas pelas instituições financeiras ao amparo dos §§ 1º, 2º e 3º do art. 65 da Lei Complementar nº 101, de 4 de maio de 2000, e do art. 4º da Lei Complementar nº 173, de 27 de maio de 2020."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4826"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.826
 

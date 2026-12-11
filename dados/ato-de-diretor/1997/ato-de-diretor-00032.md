@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-32"
+id: "bcb:ato-de-diretor:32"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "32"
 titulo: "ATO-DE-DIRETOR N. 000032"
-data_publicacao: "1997-04-01"
+data: "1997-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. ABDON RODRIGUES DE AN- DRADE da Comissao nomeada para proceder a INQUERITO nas empresas BAN- CO DO PROGRESSO S.A. (CGC n. 22.531.842/0001-02) e LEASING PROGRESSO S.A. - ARRENDAMENTO MERCANTIL (CGC n. 42.507.152/0001-25), ambas em liquidacao extrajudicial, com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=32"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-04-01"
 ementa: "I - dispensar o Sr. ABDON RODRIGUES DE AN- DRADE da Comissao nomeada para proceder a INQUERITO nas empresas BAN- CO DO PROGRESSO S.A. (CGC n. 22.531.842/0001-02) e LEASING PROGRESSO S.A. - ARRENDAMENTO MERCANTIL (CGC n. 42.507.152/0001-25), ambas em liquidacao extrajudicial, com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=32"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000032
 

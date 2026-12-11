@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-93"
+id: "bcb:ato-do-presidente:93"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "93"
 titulo: "ATO-PRESI N. 000093"
-data_publicacao: "1994-09-28"
+data: "1994-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "dispensar o Sr. RUI FERREIRA DA COSTA das funcoes de liquidante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=93"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-28"
 ementa: "dispensar o Sr. RUI FERREIRA DA COSTA das funcoes de liquidante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=93"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000093
 

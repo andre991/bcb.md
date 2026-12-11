@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7531"
+id: "bcb:comunicado:7531"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7531"
 titulo: "COMUNICADO N. 007531"
-data_publicacao: "2000-05-15"
+data: "2000-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na PSA Finance Arrendamento Mercantil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7531"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-05-15"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na PSA Finance Arrendamento Mercantil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7531"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007531
 

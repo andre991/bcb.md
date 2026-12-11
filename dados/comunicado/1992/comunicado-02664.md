@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2664"
+id: "bcb:comunicado:2664"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2664"
 titulo: "COMUNICADO N. 002664"
-data_publicacao: "1992-01-06"
+data: "1992-01-06"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O IMPEDIMENTO PARA A PRATICA DE OPERACOES DE CREDITO RURAL E AGROIN- DUSTRIAL, NA FORMA DO MCR 1-6-6-A E MCA 1-4-10-A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2664"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-06"
 ementa: "COMUNICA O IMPEDIMENTO PARA A PRATICA DE OPERACOES DE CREDITO RURAL E AGROIN- DUSTRIAL, NA FORMA DO MCR 1-6-6-A E MCA 1-4-10-A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2664"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002664
 

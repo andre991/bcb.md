@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4327"
+id: "bcb:resolucao:4327"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4327"
 titulo: "Resolução Nº 4.327"
-data_publicacao: "2014-04-25"
+data: "2014-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as diretrizes que devem ser observadas no estabelecimento e na implementação da Política de Responsabilidade Socioambiental pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4327"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-25"
 ementa: "Dispõe sobre as diretrizes que devem ser observadas no estabelecimento e na implementação da Política de Responsabilidade Socioambiental pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4327"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.327
 

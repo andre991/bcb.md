@@ -1,15 +1,20 @@
 ---
-id: "circular-2664"
+id: "bcb:circular:2664"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2664"
 titulo: "Circular Nº 2.664"
-data_publicacao: "1996-02-14"
+data: "1996-02-14"
 orgao: "Banco Central do Brasil"
+resumo: "Mercado de Câmbio de Taxas Flutuantes Atualização nº 40."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2664"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-14"
 ementa: "Mercado de Câmbio de Taxas Flutuantes Atualização nº 40."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2664"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.664
 

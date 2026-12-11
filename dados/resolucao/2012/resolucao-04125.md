@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4125"
+id: "bcb:resolucao:4125"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4125"
 titulo: "Resolução Nº 4.125"
-data_publicacao: "2012-08-23"
+data: "2012-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera disposições do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) de que trata o Manual de Crédito Rural (MCR 10) para aplicação a partir da Safra 2012/2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4125"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-23"
 ementa: "Altera disposições do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) de que trata o Manual de Crédito Rural (MCR 10) para aplicação a partir da Safra 2012/2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4125"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.125
 

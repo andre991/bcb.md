@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9966"
+id: "bcb:comunicado:9966"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9966"
 titulo: "COMUNICADO N. 009966"
-data_publicacao: "2002-08-27"
+data: "2002-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Agência de Fomento do Estado de Roraima S.A.-AFERR"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9966"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-27"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Agência de Fomento do Estado de Roraima S.A.-AFERR"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9966"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009966
 

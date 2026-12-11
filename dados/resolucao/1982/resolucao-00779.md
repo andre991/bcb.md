@@ -1,15 +1,20 @@
 ---
-id: "resolucao-779"
+id: "bcb:resolucao:779"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "779"
 titulo: "Resolução Nº 779"
-data_publicacao: "1982-12-16"
+data: "1982-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS COMERCIAIS - MANUTENCAO DO CONTROLE QUANTITATIVO DO CREDITO PARA 1983. FIXACAO DOS LIMITES DE EXPANSAO PARA O PRIMEIRO TRIMESTRE DE 1982, INCIDENTES SOBRE OS VALORES MAXIMOS DE OPERACOES DE CREDITO PERMITIDOS EM 1982, NA VIGENCIA DA RESOLUCAO 718, DE 22/12/81, PARA OS BANCOS NAO AUTORIZADOS A OPERAR EM CAMBIO E BANCOS AUTORIZADOS A OPERAR EM CAMBIO (PEQUENOS E MEDIOS)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=779"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-12-16"
 ementa: "BANCOS COMERCIAIS - MANUTENCAO DO CONTROLE QUANTITATIVO DO CREDITO PARA 1983. FIXACAO DOS LIMITES DE EXPANSAO PARA O PRIMEIRO TRIMESTRE DE 1982, INCIDENTES SOBRE OS VALORES MAXIMOS DE OPERACOES DE CREDITO PERMITIDOS EM 1982, NA VIGENCIA DA RESOLUCAO 718, DE 22/12/81, PARA OS BANCOS NAO AUTORIZADOS A OPERAR EM CAMBIO E BANCOS AUTORIZADOS A OPERAR EM CAMBIO (PEQUENOS E MEDIOS)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=779"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 779
 

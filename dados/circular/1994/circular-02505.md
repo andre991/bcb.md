@@ -1,15 +1,20 @@
 ---
-id: "circular-2505"
+id: "bcb:circular:2505"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2505"
 titulo: "Circular Nº 2.505"
-data_publicacao: "1994-11-03"
+data: "1994-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prorrogação do prazo estabelecido para renegociação das dívidas objeto da Resolução nº 2.080, de 22.06.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2505"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-03"
 ementa: "Dispõe sobre prorrogação do prazo estabelecido para renegociação das dívidas objeto da Resolução nº 2.080, de 22.06.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2505"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.505
 

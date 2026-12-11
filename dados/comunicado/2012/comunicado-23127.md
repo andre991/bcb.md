@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23127"
+id: "bcb:comunicado:23127"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23127"
 titulo: "Comunicado Nº 23.127"
-data_publicacao: "2012-11-14"
+data: "2012-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 13 de novembro de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23127"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-11-14"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 13 de novembro de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23127"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.127
 

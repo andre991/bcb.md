@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3803"
+id: "bcb:carta-circular:3803"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3803"
 titulo: "Carta Circular N° 3.803"
-data_publicacao: "2017-01-27"
+data: "2017-01-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga esclarecimentos acerca da Circular nº 3.823, de 24 de janeiro de 2017."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3803"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-01-27"
 ementa: "Divulga esclarecimentos acerca da Circular nº 3.823, de 24 de janeiro de 2017."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3803"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.803
 

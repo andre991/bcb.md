@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3465"
+id: "bcb:carta-circular:3465"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3465"
 titulo: "Carta Circular Nº 3.465"
-data_publicacao: "2010-08-13"
+data: "2010-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece os requisitos para prestação de serviços de tecnologia da informação no âmbito do Sistema de Pagamentos Brasileiro - SPB."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3465"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-13"
 ementa: "Esclarece os requisitos para prestação de serviços de tecnologia da informação no âmbito do Sistema de Pagamentos Brasileiro - SPB."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3465"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.465
 

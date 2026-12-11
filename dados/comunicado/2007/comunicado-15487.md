@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15487"
+id: "bcb:comunicado:15487"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15487"
 titulo: "COMUNICADO N. 015487"
-data_publicacao: "2007-03-26"
+data: "2007-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito dos Pequenos Empresários, Microempresários e Microempreenderores da Região Metropolitana de Florianópolis - Sicredi Metropolitana SC"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15487"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-03-26"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito dos Pequenos Empresários, Microempresários e Microempreenderores da Região Metropolitana de Florianópolis - Sicredi Metropolitana SC"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15487"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015487
 

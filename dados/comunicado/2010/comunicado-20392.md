@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20392"
+id: "bcb:comunicado:20392"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20392"
 titulo: "COMUNICADO N. 020392"
-data_publicacao: "2010-12-10"
+data: "2010-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o lançamento das cédulas de 50 e 100 reais da Segunda Família de Cédulas do Real, de circulação comum."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20392"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-10"
 ementa: "Divulga o lançamento das cédulas de 50 e 100 reais da Segunda Família de Cédulas do Real, de circulação comum."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20392"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020392
 

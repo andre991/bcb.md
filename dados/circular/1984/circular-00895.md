@@ -1,15 +1,20 @@
 ---
-id: "circular-895"
+id: "bcb:circular:895"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "895"
 titulo: "Circular Nº 895"
-data_publicacao: "1984-10-10"
+data: "1984-10-10"
 orgao: "Banco Central do Brasil"
+resumo: "WARRANTAGEM DE ACUCAR E ALCOOL - REGULAMENTACAO PARA A SAFRA DE 1984 E 1985."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=895"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-10-10"
 ementa: "WARRANTAGEM DE ACUCAR E ALCOOL - REGULAMENTACAO PARA A SAFRA DE 1984 E 1985."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=895"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 895
 

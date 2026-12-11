@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-89"
+id: "bcb:ato-de-diretor:89"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "89"
 titulo: "ATO-DE-DIRETOR N. 000089"
-data_publicacao: "1998-03-31"
+data: "1998-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido na COOPERATIVA DE CREDITO RURAL DE ARACAJU LTDA. (CGC n. 00.377.854/0001-91) em liquidacao extrajudicial, com sede em Aracaju (SE)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=89"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-03-31"
 ementa: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido na COOPERATIVA DE CREDITO RURAL DE ARACAJU LTDA. (CGC n. 00.377.854/0001-91) em liquidacao extrajudicial, com sede em Aracaju (SE)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=89"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000089
 

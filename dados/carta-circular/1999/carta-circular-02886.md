@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2886"
+id: "bcb:carta-circular:2886"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2886"
 titulo: "Carta Circular Nº 2.886"
-data_publicacao: "1999-12-16"
+data: "1999-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza regulamento da compensacao Eletronica de documentos no Servico de Compensacao de Cheques e Outros Papeis (SCCOP)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2886"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-16"
 ementa: "Atualiza regulamento da compensacao Eletronica de documentos no Servico de Compensacao de Cheques e Outros Papeis (SCCOP)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2886"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.886
 

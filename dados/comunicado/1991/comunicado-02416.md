@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2416"
+id: "bcb:comunicado:2416"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2416"
 titulo: "COMUNICADO N. 002416"
-data_publicacao: "1991-06-10"
+data: "1991-06-10"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TR PARA O MES DE JUNHO DE 1991 E A TRD PARA OS DIAS 11, 12, 13, 14, 17, 18, 19, 20, 21, 24, 25, 26, 27 E 28 DE JUNHO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2416"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-10"
 ementa: "FIXA A TR PARA O MES DE JUNHO DE 1991 E A TRD PARA OS DIAS 11, 12, 13, 14, 17, 18, 19, 20, 21, 24, 25, 26, 27 E 28 DE JUNHO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2416"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002416
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-512"
+id: "bcb:instrucao-normativa-bcb:512"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "512"
 titulo: "Instrução Normativa BCB N° 512"
-data_publicacao: "2024-08-30"
+data: "2024-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os limites de valor para as transações no âmbito do Pix"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=512"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-08-30"
 ementa: "Dispõe sobre os limites de valor para as transações no âmbito do Pix"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=512"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 512
 

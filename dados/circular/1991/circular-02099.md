@@ -1,15 +1,20 @@
 ---
-id: "circular-2099"
+id: "bcb:circular:2099"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2099"
 titulo: "Circular Nº 2.099"
-data_publicacao: "1991-12-11"
+data: "1991-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE A UTILIZAÇÃO DE ÍNDICE ALTERNATIVO QUANDO A DIVULGAÇÃO DO INPC NÃO OCORRER ATÉ O DIA 15 DO MÊS SUBSEQÜENTE, PARA EFEITO DA CORREÇÃO MONETÁRIA PATRIMONIAL DE QUE TRATA O ART. 1º DA LEI Nº 8.200, DE 28.06.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2099"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-11"
 ementa: "ESTABELECE A UTILIZAÇÃO DE ÍNDICE ALTERNATIVO QUANDO A DIVULGAÇÃO DO INPC NÃO OCORRER ATÉ O DIA 15 DO MÊS SUBSEQÜENTE, PARA EFEITO DA CORREÇÃO MONETÁRIA PATRIMONIAL DE QUE TRATA O ART. 1º DA LEI Nº 8.200, DE 28.06.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2099"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.099
 

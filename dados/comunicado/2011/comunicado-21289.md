@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21289"
+id: "bcb:comunicado:21289"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21289"
 titulo: "COMUNICADO N. 021289"
-data_publicacao: "2011-07-21"
+data: "2011-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão de Unaí e Noroeste de Minas Ltda. - SICOOB NOROESTE DE MINAS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21289"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-07-21"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão de Unaí e Noroeste de Minas Ltda. - SICOOB NOROESTE DE MINAS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21289"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021289
 

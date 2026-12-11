@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25696"
+id: "bcb:comunicado:25696"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25696"
 titulo: "Comunicado Nº 25.696"
-data_publicacao: "2014-04-23"
+data: "2014-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 18, 19, 20, 21 e 22 de abril de 2014"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25696"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-23"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 18, 19, 20, 21 e 22 de abril de 2014"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25696"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.696
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18488"
+id: "bcb:comunicado:18488"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18488"
 titulo: "COMUNICADO N. 018488"
-data_publicacao: "2009-05-21"
+data: "2009-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito da Mata Mineira Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18488"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-05-21"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito da Mata Mineira Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18488"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018488
 

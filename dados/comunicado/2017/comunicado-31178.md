@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31178"
+id: "bcb:comunicado:31178"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31178"
 titulo: "Comunicado N° 31.178"
-data_publicacao: "2017-09-12"
+data: "2017-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 9, 10 e 11 de setembro de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31178"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-09-12"
 ementa: "Divulga as Taxas Básicas Financeiras, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 9, 10 e 11 de setembro de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31178"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.178
 

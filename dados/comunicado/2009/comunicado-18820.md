@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18820"
+id: "bcb:comunicado:18820"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18820"
 titulo: "COMUNICADO N. 018820"
-data_publicacao: "2009-08-18"
+data: "2009-08-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Socinal S.A. - Crédito Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18820"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-08-18"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Socinal S.A. - Crédito Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18820"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018820
 

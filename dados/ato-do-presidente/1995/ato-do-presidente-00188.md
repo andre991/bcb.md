@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-188"
+id: "bcb:ato-do-presidente:188"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "188"
 titulo: "ATO-PRESI N. 000188"
-data_publicacao: "1995-01-23"
+data: "1995-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da OPEN S.A. CORRETORA DE CAMBIO E VALORES MOBILIARIOS (CGC n. 35.902.295/0001-76), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=188"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-23"
 ementa: "I - decretar a liquidacao extrajudicial da OPEN S.A. CORRETORA DE CAMBIO E VALORES MOBILIARIOS (CGC n. 35.902.295/0001-76), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=188"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000188
 

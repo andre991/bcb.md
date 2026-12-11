@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21048"
+id: "bcb:comunicado:21048"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21048"
 titulo: "COMUNICADO N. 021048"
-data_publicacao: "2011-05-13"
+data: "2011-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Agência de Fomento do Estado do Rio Grande do Norte S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21048"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-05-13"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Agência de Fomento do Estado do Rio Grande do Norte S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21048"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021048
 

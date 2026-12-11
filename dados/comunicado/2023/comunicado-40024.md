@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40024"
+id: "bcb:comunicado:40024"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40024"
 titulo: "Comunicado N° 40.024"
-data_publicacao: "2023-04-10"
+data: "2023-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) Unimarca Administradora de Consórcio Nacional Ltda - Em constituição."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40024"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-04-10"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) Unimarca Administradora de Consórcio Nacional Ltda - Em constituição."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40024"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.024
 

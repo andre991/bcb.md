@@ -1,15 +1,20 @@
 ---
-id: "circular-3528"
+id: "bcb:circular:3528"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3528"
 titulo: "Circular Nº 3.528"
-data_publicacao: "2011-03-23"
+data: "2011-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.091, de 1º de março de 2002, e a Circular nº 3.144, de 14 de agosto de 2002, que tratam do recolhimento compulsório e do encaixe obrigatório sobre recursos a prazo e da exigibilidade adicional sobre depósitos, e a Circular nº 3.520, de 6 de janeiro de 2011, que trata do recolhimento compulsório e do encaixe obrigatório sobre posição vendida de câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3528"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-23"
 ementa: "Altera a Circular nº 3.091, de 1º de março de 2002, e a Circular nº 3.144, de 14 de agosto de 2002, que tratam do recolhimento compulsório e do encaixe obrigatório sobre recursos a prazo e da exigibilidade adicional sobre depósitos, e a Circular nº 3.520, de 6 de janeiro de 2011, que trata do recolhimento compulsório e do encaixe obrigatório sobre posição vendida de câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3528"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.528
 

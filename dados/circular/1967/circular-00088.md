@@ -1,15 +1,20 @@
 ---
-id: "circular-88"
+id: "bcb:circular:88"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "88"
 titulo: "Circular Nº 88"
-data_publicacao: "1967-04-24"
+data: "1967-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "LIBERACAO DE DEPOSITOS COMPULSORIOS - RESOLUCAO 05, DE 26/08/65 - INCLUSAO DA NOTA PROMISSORIA RURAL REPRESENTATIVA DE VENDAS A PRAZO DE PRODUTOS AGRICOLAS, EXTRATIVOS VEGETAL OU PASTORIS, EFETUADAS DIRETAMENTE PELO PRODUTOR RURAL - CONDICOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=88"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-04-24"
 ementa: "LIBERACAO DE DEPOSITOS COMPULSORIOS - RESOLUCAO 05, DE 26/08/65 - INCLUSAO DA NOTA PROMISSORIA RURAL REPRESENTATIVA DE VENDAS A PRAZO DE PRODUTOS AGRICOLAS, EXTRATIVOS VEGETAL OU PASTORIS, EFETUADAS DIRETAMENTE PELO PRODUTOR RURAL - CONDICOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=88"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 88
 

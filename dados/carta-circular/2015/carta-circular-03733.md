@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3733"
+id: "bcb:carta-circular:3733"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3733"
 titulo: "Carta Circular N° 3.733"
-data_publicacao: "2015-10-28"
+data: "2015-10-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Cartas Circulares ns. 3.628, de 27 de dezembro de 2013, e 3.687, de 26 de dezembro de 2014, e as Instruções de Preenchimento dos documentos de códigos 2040 e 2060 - Demonstrativo de Risco de Mercado (DRM)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3733"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-28"
 ementa: "Altera as Cartas Circulares ns. 3.628, de 27 de dezembro de 2013, e 3.687, de 26 de dezembro de 2014, e as Instruções de Preenchimento dos documentos de códigos 2040 e 2060 - Demonstrativo de Risco de Mercado (DRM)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3733"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.733
 

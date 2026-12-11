@@ -1,15 +1,20 @@
 ---
-id: "circular-2027"
+id: "bcb:circular:2027"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2027"
 titulo: "Circular Nº 2.027"
-data_publicacao: "1991-08-28"
+data: "1991-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "FIXACAO DE LIMITES MINIMOS DE CAPITAL REALIZADO E PATRIMONIO LIQUIDO PARA ADMINISTRADORAS DE CONSORCIO, REGULAMENTACAO DE SUA ATUALIZACAO E ALTERACAO DAS DISPOSICOES RELATIVAS A OPERACOES DE CONSORCIO - REVOGACAO DOS ITENS 2 E 63 E DO SUBITEM 3.2 DA PORTARIA 190, DE 27/10/89, DO ITEM 2 DA PORTARIA 028, DE 05/03/90, DO ITEM 1 DA PORTARIA 281, DE 26/04/91 E DA CIRCULAR 1983, DE 04/07/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2027"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-28"
 ementa: "FIXACAO DE LIMITES MINIMOS DE CAPITAL REALIZADO E PATRIMONIO LIQUIDO PARA ADMINISTRADORAS DE CONSORCIO, REGULAMENTACAO DE SUA ATUALIZACAO E ALTERACAO DAS DISPOSICOES RELATIVAS A OPERACOES DE CONSORCIO - REVOGACAO DOS ITENS 2 E 63 E DO SUBITEM 3.2 DA PORTARIA 190, DE 27/10/89, DO ITEM 2 DA PORTARIA 028, DE 05/03/90, DO ITEM 1 DA PORTARIA 281, DE 26/04/91 E DA CIRCULAR 1983, DE 04/07/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2027"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.027
 

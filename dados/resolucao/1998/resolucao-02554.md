@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2554"
+id: "bcb:resolucao:2554"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2554"
 titulo: "Resolução Nº 2.554"
-data_publicacao: "1998-09-24"
+data: "1998-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a implantação e implementação de sistema de controles internos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2554"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-09-24"
 ementa: "Dispõe sobre a implantação e implementação de sistema de controles internos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2554"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.554
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3740"
+id: "bcb:comunicado:3740"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3740"
 titulo: "COMUNICADO N. 003740"
-data_publicacao: "1994-02-25"
+data: "1994-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 23 DE FEVEREIRO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3740"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-02-25"
 ementa: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 23 DE FEVEREIRO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3740"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003740
 

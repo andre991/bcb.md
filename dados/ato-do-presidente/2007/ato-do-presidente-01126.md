@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1126"
+id: "bcb:ato-do-presidente:1126"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1126"
 titulo: "ATO-PRESI N. 001126"
-data_publicacao: "2007-02-08"
+data: "2007-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da Caravello S.A. - Distribuidora de Títulos e Valores Mobiliários (CNPJ 33.767.039/0001- 98), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1126"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-02-08"
 ementa: "I - decretar a liquidação extrajudicial da Caravello S.A. - Distribuidora de Títulos e Valores Mobiliários (CNPJ 33.767.039/0001- 98), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1126"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001126
 

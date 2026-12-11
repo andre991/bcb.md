@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21440"
+id: "bcb:comunicado:21440"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21440"
 titulo: "COMUNICADO N. 021440"
-data_publicacao: "2011-09-01"
+data: "2011-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de agência de turismo cuja autorização para operar no mercado de câmbio expirará em 30 de setembro de 2011."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21440"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-01"
 ementa: "Divulga nome de agência de turismo cuja autorização para operar no mercado de câmbio expirará em 30 de setembro de 2011."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21440"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021440
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-634"
+id: "bcb:ato-do-presidente:634"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "634"
 titulo: "ATO-PRESI N. 000634"
-data_publicacao: "1997-02-21"
+data: "1997-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da MERCADO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 43.836.170/0001-13), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=634"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-21"
 ementa: "I - decretar a liquidacao extrajudicial da MERCADO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 43.836.170/0001-13), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=634"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000634
 

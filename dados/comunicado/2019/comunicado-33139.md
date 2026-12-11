@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33139"
+id: "bcb:comunicado:33139"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33139"
 titulo: "Comunicado N° 33.139"
-data_publicacao: "2019-02-11"
+data: "2019-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento do Estado de São Paulo S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33139"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-02-11"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento do Estado de São Paulo S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33139"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.139
 

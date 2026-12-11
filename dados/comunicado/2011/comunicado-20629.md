@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20629"
+id: "bcb:comunicado:20629"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20629"
 titulo: "COMUNICADO N. 020629"
-data_publicacao: "2011-02-21"
+data: "2011-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição do Banco BR Partners de Investimentos S.A. e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20629"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-21"
 ementa: "Divulga Declaração de Propósito de constituição do Banco BR Partners de Investimentos S.A. e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20629"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020629
 

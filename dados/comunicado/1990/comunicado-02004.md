@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2004"
+id: "bcb:comunicado:2004"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2004"
 titulo: "COMUNICADO N. 002004"
-data_publicacao: "1990-01-19"
+data: "1990-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O TEOR DO OFICIO N. 01/019/90, DE 09/01/90, DA SUPERINTENDENCIA REGIO- NAL DA RECEITA FEDERAL NA 10. REGIAO FISCAL, PORTO ALEGRE (RS)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2004"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-01-19"
 ementa: "COMUNICA O TEOR DO OFICIO N. 01/019/90, DE 09/01/90, DA SUPERINTENDENCIA REGIO- NAL DA RECEITA FEDERAL NA 10. REGIAO FISCAL, PORTO ALEGRE (RS)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2004"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002004
 

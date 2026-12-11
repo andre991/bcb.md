@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27879"
+id: "bcb:comunicado:27879"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27879"
 titulo: "Comunicado Nº 27.879"
-data_publicacao: "2015-05-18"
+data: "2015-05-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 15 de maio de 2015."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27879"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-18"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 15 de maio de 2015."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27879"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.879
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23719"
+id: "bcb:comunicado:23719"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23719"
 titulo: "Comunicado Nº 23.719"
-data_publicacao: "2013-04-05"
+data: "2013-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados Centro Norte do Mato Grosso - Sicredi Centro Norte MT."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23719"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-05"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados Centro Norte do Mato Grosso - Sicredi Centro Norte MT."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23719"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.719
 

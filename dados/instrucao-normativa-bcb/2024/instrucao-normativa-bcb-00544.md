@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-544"
+id: "bcb:instrucao-normativa-bcb:544"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "544"
 titulo: "Instrução Normativa BCB N° 544"
-data_publicacao: "2024-11-06"
+data: "2024-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Instruções de Preenchimento do documento de código 2300 - Captações de Recursos no Exterior, de que trata a Instrução Normativa BCB nº 264, de 31 de março de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=544"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-11-06"
 ementa: "Altera as Instruções de Preenchimento do documento de código 2300 - Captações de Recursos no Exterior, de que trata a Instrução Normativa BCB nº 264, de 31 de março de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=544"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 544
 

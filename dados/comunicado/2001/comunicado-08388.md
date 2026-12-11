@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8388"
+id: "bcb:comunicado:8388"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8388"
 titulo: "COMUNICADO N. 008388"
-data_publicacao: "2001-04-25"
+data: "2001-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as instituicoes financeiras e bolsas de valores solicitacao da Agencia Nacional de Saude Suplementar, referente a indisponibilidade de bens de adminis- tradores da UNIMED DE SAO PAULO COOPERA- TIVA DE TRABALHO MEDICO - Sob Regime de Direcao Fiscal."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8388"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-04-25"
 ementa: "Transmite as instituicoes financeiras e bolsas de valores solicitacao da Agencia Nacional de Saude Suplementar, referente a indisponibilidade de bens de adminis- tradores da UNIMED DE SAO PAULO COOPERA- TIVA DE TRABALHO MEDICO - Sob Regime de Direcao Fiscal."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8388"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008388
 

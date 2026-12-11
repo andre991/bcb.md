@@ -1,15 +1,20 @@
 ---
-id: "circular-1054"
+id: "bcb:circular:1054"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1054"
 titulo: "Circular Nº 1.054"
-data_publicacao: "1986-08-07"
+data: "1986-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - MCR 18 - ESTADO DO MATO GROSSO E MUNICIPIOS DE GOIAS AREA DA SUDAM E MINAS GERAIS - O ITEM 4 DA RESOLUCAO 1130, DE 15/06/86, ESTABELECE A DISTRIBUICAO - I REGIAO NORTE NORDESTE, ESPIRITO SANTO, MATO GROSSO, VALE DO JEQUITINHONHA E OS MUNICIPIOS DE GOIAS E DE MINAS GERAIS - II REGIAO CENTRO-SUL- APROVA MEDIDAS PARA FINS DA EXIGIBILIDADE DOS RECURSOS OBRIGATORIOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1054"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-08-07"
 ementa: "CREDITO RURAL - MCR 18 - ESTADO DO MATO GROSSO E MUNICIPIOS DE GOIAS AREA DA SUDAM E MINAS GERAIS - O ITEM 4 DA RESOLUCAO 1130, DE 15/06/86, ESTABELECE A DISTRIBUICAO - I REGIAO NORTE NORDESTE, ESPIRITO SANTO, MATO GROSSO, VALE DO JEQUITINHONHA E OS MUNICIPIOS DE GOIAS E DE MINAS GERAIS - II REGIAO CENTRO-SUL- APROVA MEDIDAS PARA FINS DA EXIGIBILIDADE DOS RECURSOS OBRIGATORIOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1054"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.054
 

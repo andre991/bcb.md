@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2111"
+id: "bcb:resolucao:2111"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2111"
 titulo: "Resolução Nº 2.111"
-data_publicacao: "1994-09-22"
+data: "1994-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a constituição e o funcionamento de Fundos de Investimento no Exterior."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2111"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-22"
 ementa: "Autoriza a constituição e o funcionamento de Fundos de Investimento no Exterior."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2111"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.111
 

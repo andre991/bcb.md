@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6668"
+id: "bcb:comunicado:6668"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6668"
 titulo: "COMUNICADO N. 006668"
-data_publicacao: "1999-03-25"
+data: "1999-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 24 de marco de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6668"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-25"
 ementa: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 24 de marco de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6668"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006668
 

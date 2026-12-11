@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22188"
+id: "bcb:comunicado:22188"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22188"
 titulo: "Comunicado Nº 22.188"
-data_publicacao: "2012-03-27"
+data: "2012-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 24, 25 e 26 de março de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22188"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-27"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 24, 25 e 26 de março de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22188"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.188
 

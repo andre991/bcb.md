@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-382"
+id: "bcb:carta-circular:382"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "382"
 titulo: "Carta Circular Nº 382"
-data_publicacao: "1979-12-27"
+data: "1979-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "PUBLICA RECOMENDACOES AS INSTITUICOES FINANCEIRAS COM VISTAS A EVITAR OS PROBLEMAS DECORRENTES DE LIBERACOES DE PARCELAS DE CREDITO DESTINADAS A AQUISICAO DE FERTILIZANTES INORGANICOS NAS CONDICOES QUE MENCIONA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=382"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-12-27"
 ementa: "PUBLICA RECOMENDACOES AS INSTITUICOES FINANCEIRAS COM VISTAS A EVITAR OS PROBLEMAS DECORRENTES DE LIBERACOES DE PARCELAS DE CREDITO DESTINADAS A AQUISICAO DE FERTILIZANTES INORGANICOS NAS CONDICOES QUE MENCIONA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=382"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 382
 

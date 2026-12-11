@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3719"
+id: "bcb:comunicado:3719"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3719"
 titulo: "COMUNICADO N. 003719"
-data_publicacao: "1994-02-07"
+data: "1994-02-07"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa o valor da Unidade Padrao de Fi- nanciamento (UPF) para o mes de marco de 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3719"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-02-07"
 ementa: "Fixa o valor da Unidade Padrao de Fi- nanciamento (UPF) para o mes de marco de 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3719"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003719
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2072"
+id: "bcb:comunicado:2072"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2072"
 titulo: "COMUNICADO N. 002072"
-data_publicacao: "1990-04-04"
+data: "1990-04-04"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2072"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-04"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2072"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002072
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2322"
+id: "bcb:carta-circular:2322"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2322"
 titulo: "Carta Circular Nº 2.322"
-data_publicacao: "1992-10-01"
+data: "1992-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA PROCEDIMENTOS COM RELACAO A RECIBOS INTERBANCARIOS E DOCUMENTO DE ACERTO DE DIFERENCA (DAD) TRANSITADOS NO SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2322"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-10-01"
 ementa: "DIVULGA PROCEDIMENTOS COM RELACAO A RECIBOS INTERBANCARIOS E DOCUMENTO DE ACERTO DE DIFERENCA (DAD) TRANSITADOS NO SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2322"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.322
 

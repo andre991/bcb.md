@@ -1,15 +1,20 @@
 ---
-id: "circular-3273"
+id: "bcb:circular:3273"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3273"
 titulo: "Circular Nº 3.273"
-data_publicacao: "2005-01-13"
+data: "2005-01-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alterações no Regulamento sobre Contrato de Câmbio e Classificação de Operações do Mercado de Câmbio de Taxas Livres e o Regulamento do Mercado de Câmbio de Taxas Flutuantes Criação de código de grupo devolução de valores."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3273"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-01-13"
 ementa: "Divulga alterações no Regulamento sobre Contrato de Câmbio e Classificação de Operações do Mercado de Câmbio de Taxas Livres e o Regulamento do Mercado de Câmbio de Taxas Flutuantes Criação de código de grupo devolução de valores."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3273"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.273
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-388"
+id: "bcb:circular:388"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "388"
 titulo: "Circular Nº 388"
-data_publicacao: "1978-07-28"
+data: "1978-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA OS CUSTOS DAS OPERACOES DE ASSISTENCIA FINANCEIRA DE EMERGENCIA E A TAXA DA PENA PECUNIARIA REFERENTE AOS RECOLHIMENTOS REFERENTE AOS RECOLHIMENTOS COMPULSORIOS DOS BANCOS COMERCIAIS, E OS CUSTOS DAS OPERACOES DE ASSISTENCIA FINANCEIRA DOS BANCOS DE INVESTIMENTO E DAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=388"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-07-28"
 ementa: "ALTERA OS CUSTOS DAS OPERACOES DE ASSISTENCIA FINANCEIRA DE EMERGENCIA E A TAXA DA PENA PECUNIARIA REFERENTE AOS RECOLHIMENTOS REFERENTE AOS RECOLHIMENTOS COMPULSORIOS DOS BANCOS COMERCIAIS, E OS CUSTOS DAS OPERACOES DE ASSISTENCIA FINANCEIRA DOS BANCOS DE INVESTIMENTO E DAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=388"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 388
 

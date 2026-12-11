@@ -1,15 +1,20 @@
 ---
-id: "resolucao-905"
+id: "bcb:resolucao:905"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "905"
 titulo: "Resolução Nº 905"
-data_publicacao: "1984-04-05"
+data: "1984-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUICOES FINANCEIRAS OFICIAIS ESTADUAIS (PROREF) - PROGRAMA DE RECUPERACAO ECONOMICO-FINANCEIRA (PROREF) - LIMITACAO DOS EMPRESTIMOS E ADIANTAMENTOS, EXCETO REPASSES, AO RESPECTIVO ESTADO E SUAS ENTIDADES DA ADMINISTRACAO DIRETA E INDIRETA. VER VOTO BCB 598/83. VER VOTO CMN 482/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=905"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-04-05"
 ementa: "INSTITUICOES FINANCEIRAS OFICIAIS ESTADUAIS (PROREF) - PROGRAMA DE RECUPERACAO ECONOMICO-FINANCEIRA (PROREF) - LIMITACAO DOS EMPRESTIMOS E ADIANTAMENTOS, EXCETO REPASSES, AO RESPECTIVO ESTADO E SUAS ENTIDADES DA ADMINISTRACAO DIRETA E INDIRETA. VER VOTO BCB 598/83. VER VOTO CMN 482/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=905"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 905
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1436"
+id: "bcb:resolucao:1436"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1436"
 titulo: "Resolução Nº 1.436"
-data_publicacao: "1987-12-28"
+data: "1987-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "ATUALIZACAO DOS PARAMETROS DE APURACAO DO VALOR GLOBAL DA PRODUCAO AGROPECUARIA ANUAL (RENDA BRUTA), PARA FINS DE CLASSIFICACAO DOS- BENEFICIARIOS DO CREDITO RURAL, MANTIDOS OS DEMAIS CRITERIOS ESTABELECIDOS NO MCR 2-1 E ENTRARAO EM VIGOR EM 01/01/87 - REVOGACAO DA RESOLUCAO 1354, DE 02/07/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1436"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-12-28"
 ementa: "ATUALIZACAO DOS PARAMETROS DE APURACAO DO VALOR GLOBAL DA PRODUCAO AGROPECUARIA ANUAL (RENDA BRUTA), PARA FINS DE CLASSIFICACAO DOS- BENEFICIARIOS DO CREDITO RURAL, MANTIDOS OS DEMAIS CRITERIOS ESTABELECIDOS NO MCR 2-1 E ENTRARAO EM VIGOR EM 01/01/87 - REVOGACAO DA RESOLUCAO 1354, DE 02/07/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1436"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.436
 

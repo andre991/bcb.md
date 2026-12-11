@@ -1,15 +1,20 @@
 ---
-id: "circular-2943"
+id: "bcb:circular:2943"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2943"
 titulo: "Circular Nº 2.943"
-data_publicacao: "1999-10-20"
+data: "1999-10-20"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a concessão de autorização para a representação, no País, de instituições financeiras ou assemelhadas sediadas no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2943"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-20"
 ementa: "Estabelece procedimentos para a concessão de autorização para a representação, no País, de instituições financeiras ou assemelhadas sediadas no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2943"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.943
 

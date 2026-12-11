@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42983"
+id: "bcb:comunicado:42983"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42983"
 titulo: "Comunicado N° 42.983"
-data_publicacao: "2025-03-21"
+data: "2025-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 20 de março de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42983"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-03-21"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 20 de março de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42983"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.983
 

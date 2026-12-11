@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20405"
+id: "bcb:comunicado:20405"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20405"
 titulo: "COMUNICADO N. 020405"
-data_publicacao: "2010-12-15"
+data: "2010-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de agência de turismo cuja autorização para operar no mercado de câmbio expirará em 12 de janeiro de 2011."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20405"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-15"
 ementa: "Divulga nome de agência de turismo cuja autorização para operar no mercado de câmbio expirará em 12 de janeiro de 2011."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20405"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020405
 

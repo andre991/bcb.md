@@ -1,15 +1,20 @@
 ---
-id: "circular-2243"
+id: "bcb:circular:2243"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2243"
 titulo: "Circular Nº 2.243"
-data_publicacao: "1992-10-14"
+data: "1992-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO. MERCADO DE CÂMBIO DE TAXAS FLUTUANTES - ATUALIZAÇÃO Nº 22."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2243"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-10-14"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO. MERCADO DE CÂMBIO DE TAXAS FLUTUANTES - ATUALIZAÇÃO Nº 22."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2243"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.243
 

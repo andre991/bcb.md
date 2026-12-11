@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30333"
+id: "bcb:comunicado:30333"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30333"
 titulo: "Comunicado N° 30.333"
-data_publicacao: "2017-01-18"
+data: "2017-01-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/02/2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30333"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-01-18"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/02/2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30333"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.333
 

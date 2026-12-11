@@ -1,15 +1,20 @@
 ---
-id: "circular-3616"
+id: "bcb:circular:3616"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3616"
 titulo: "Circular Nº 3.616"
-data_publicacao: "2012-11-30"
+data: "2012-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as condições de registro, em sistema de registro e de liquidação financeira de ativos, das informações a respeito das garantias constituídas sobre veículos automotores em operações de crédito, bem como das informações sobre a propriedade de veículos automotores objeto de operações de arrendamento mercantil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3616"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-11-30"
 ementa: "Dispõe sobre as condições de registro, em sistema de registro e de liquidação financeira de ativos, das informações a respeito das garantias constituídas sobre veículos automotores em operações de crédito, bem como das informações sobre a propriedade de veículos automotores objeto de operações de arrendamento mercantil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3616"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.616
 

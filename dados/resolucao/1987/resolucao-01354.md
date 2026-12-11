@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1354"
+id: "bcb:resolucao:1354"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1354"
 titulo: "Resolução Nº 1.354"
-data_publicacao: "1987-07-02"
+data: "1987-07-02"
 orgao: "Banco Central do Brasil"
+resumo: "CLASSIFICACAO DOS PRODUTORES RURAIS - ALTERACAO DO SISTEMA PARA ATENDER A OLERICULTURA, SUINOCULTURA E AVICULTURA - ANEXA PARAMETROS DE RENDA BRUTA (VALOR GLOBAL DA PRODUCAO AGROPECUARIA ANUAL)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1354"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-07-02"
 ementa: "CLASSIFICACAO DOS PRODUTORES RURAIS - ALTERACAO DO SISTEMA PARA ATENDER A OLERICULTURA, SUINOCULTURA E AVICULTURA - ANEXA PARAMETROS DE RENDA BRUTA (VALOR GLOBAL DA PRODUCAO AGROPECUARIA ANUAL)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1354"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.354
 

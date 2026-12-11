@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4344"
+id: "bcb:resolucao:4344"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4344"
 titulo: "Resolução Nº 4.344"
-data_publicacao: "2014-06-25"
+data: "2014-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as normas do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), de que trata o Capítulo 10 do Manual de Crédito Rural (MCR), para aplicação a partir da Safra 2014/2015."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4344"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-06-25"
 ementa: "Dispõe sobre as normas do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), de que trata o Capítulo 10 do Manual de Crédito Rural (MCR), para aplicação a partir da Safra 2014/2015."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4344"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.344
 

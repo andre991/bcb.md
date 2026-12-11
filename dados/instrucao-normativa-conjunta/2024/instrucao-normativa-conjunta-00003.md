@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-conjunta-3"
+id: "bcb:instrucao-normativa-conjunta:3"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa Conjunta"
 numero: "3"
 titulo: "Instrução Normativa Conjunta N° 3"
-data_publicacao: "2024-03-25"
+data: "2024-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 296, de 22 de agosto de 2022, que consolida as instruções para registro de operações no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20Conjunta&numero=3"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-03-25"
 ementa: "Altera a Instrução Normativa BCB nº 296, de 22 de agosto de 2022, que consolida as instruções para registro de operações no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20Conjunta&numero=3"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa Conjunta N° 3
 

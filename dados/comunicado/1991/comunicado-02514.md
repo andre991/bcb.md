@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2514"
+id: "bcb:comunicado:2514"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2514"
 titulo: "COMUNICADO N. 002514"
-data_publicacao: "1991-08-29"
+data: "1991-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE ACERCA DO DISPOSTO NA CIRCULAR N. 2.016, DE 15.08.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2514"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-29"
 ementa: "ESCLARECE ACERCA DO DISPOSTO NA CIRCULAR N. 2.016, DE 15.08.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2514"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002514
 

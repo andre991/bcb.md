@@ -1,15 +1,20 @@
 ---
-id: "circular-1672"
+id: "bcb:circular:1672"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1672"
 titulo: "Circular Nº 1.672"
-data_publicacao: "1990-04-18"
+data: "1990-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "AUTORIZA A REALIZAÇÃO DE DEPÓSITOS INTERFINANCEIROS EM CRUZADOS NOVOS ENTRE INSTITUIÇÕES DO MESMO CONGLOMERADO FINANCEIRO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1672"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-18"
 ementa: "AUTORIZA A REALIZAÇÃO DE DEPÓSITOS INTERFINANCEIROS EM CRUZADOS NOVOS ENTRE INSTITUIÇÕES DO MESMO CONGLOMERADO FINANCEIRO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1672"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.672
 

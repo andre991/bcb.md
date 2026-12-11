@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1739"
+id: "bcb:resolucao:1739"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1739"
 titulo: "Resolução Nº 1.739"
-data_publicacao: "1990-08-21"
+data: "1990-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS VALORES BÁSICOS DE CUSTEIO (VBC) PARA FINANCIAMENTO DE LAVOURAS DA SAFRA DAS ÁGUAS 1990/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1739"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-21"
 ementa: "DIVULGA OS VALORES BÁSICOS DE CUSTEIO (VBC) PARA FINANCIAMENTO DE LAVOURAS DA SAFRA DAS ÁGUAS 1990/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1739"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.739
 

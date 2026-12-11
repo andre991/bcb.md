@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4530"
+id: "bcb:resolucao:4530"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4530"
 titulo: "Resolução N° 4.530"
-data_publicacao: "2016-10-27"
+data: "2016-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece as condições para o refinanciamento de parcelas de operações de que trata o art. 1º-A da Lei nº 12.096, de 24 de novembro de 2009, destinadas à aquisição e arrendamento mercantil de caminhões, chassis, caminhões-tratores, carretas, cavalos-mecânicos, reboques, semirreboques, incluídos os tipo \"dolly\", tanques e afins, carrocerias para caminhões novos e usados, sistemas de rastreamento novos, seguro do bem e seguro prestamista, firmadas até 31 de dezembro de 2015."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4530"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-10-27"
 ementa: "Estabelece as condições para o refinanciamento de parcelas de operações de que trata o art. 1º-A da Lei nº 12.096, de 24 de novembro de 2009, destinadas à aquisição e arrendamento mercantil de caminhões, chassis, caminhões-tratores, carretas, cavalos-mecânicos, reboques, semirreboques, incluídos os tipo \"dolly\", tanques e afins, carrocerias para caminhões novos e usados, sistemas de rastreamento novos, seguro do bem e seguro prestamista, firmadas até 31 de dezembro de 2015."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4530"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.530
 

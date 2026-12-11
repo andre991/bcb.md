@@ -1,15 +1,20 @@
 ---
-id: "circular-1917"
+id: "bcb:circular:1917"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1917"
 titulo: "Circular Nº 1.917"
-data_publicacao: "1991-03-21"
+data: "1991-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE CRITÉRIOS PARA A CORREÇÃO DOS SALDOS DAS OPERAÇÕES DE CRÉDITO CONTINGENCIADAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1917"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-03-21"
 ementa: "ESTABELECE CRITÉRIOS PARA A CORREÇÃO DOS SALDOS DAS OPERAÇÕES DE CRÉDITO CONTINGENCIADAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1917"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.917
 

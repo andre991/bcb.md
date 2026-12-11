@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-640"
+id: "bcb:instrucao-normativa-bcb:640"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "640"
 titulo: "Instrução Normativa BCB N° 640"
-data_publicacao: "2025-06-23"
+data: "2025-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 619, de 9 de maio de 2025, que altera rubricas contábeis do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=640"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-23"
 ementa: "Altera a Instrução Normativa BCB nº 619, de 9 de maio de 2025, que altera rubricas contábeis do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=640"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 640
 

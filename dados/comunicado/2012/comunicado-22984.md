@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22984"
+id: "bcb:comunicado:22984"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22984"
 titulo: "Comunicado Nº 22.984"
-data_publicacao: "2012-09-27"
+data: "2012-09-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Administradora de Consórcio Tenda Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22984"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-09-27"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Administradora de Consórcio Tenda Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22984"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.984
 

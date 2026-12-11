@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3685"
+id: "bcb:comunicado:3685"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3685"
 titulo: "COMUNICADO N. 003685"
-data_publicacao: "1994-01-14"
+data: "1994-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas de instituicoes financeiras para compra de Notas do Banco Central do Brasil - Serie Especial - NBCE."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3685"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-01-14"
 ementa: "Divulga condicoes para acolhimento de propostas de instituicoes financeiras para compra de Notas do Banco Central do Brasil - Serie Especial - NBCE."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3685"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003685
 

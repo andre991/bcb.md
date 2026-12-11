@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3254"
+id: "bcb:carta-circular:3254"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3254"
 titulo: "Carta Circular Nº 3.254"
-data_publicacao: "2006-12-08"
+data: "2006-12-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga leiaute das informações de que trata a Circular 3.290, de 2005."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3254"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-12-08"
 ementa: "Divulga leiaute das informações de que trata a Circular 3.290, de 2005."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3254"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.254
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9312"
+id: "bcb:comunicado:9312"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9312"
 titulo: "COMUNICADO N. 009312"
-data_publicacao: "2002-03-11"
+data: "2002-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargos de direcao no Banco Credit Suisse First Boston S.A., Banco de Investimentos Credit Suisse First Boston S.A., Credit Suisse First Boston S.A. Corretora de Titulos e Valores Mobiliarios e Credit Suisse First Boston Distribuidora de Titulos e Valores Mobiliarios S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9312"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-11"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargos de direcao no Banco Credit Suisse First Boston S.A., Banco de Investimentos Credit Suisse First Boston S.A., Credit Suisse First Boston S.A. Corretora de Titulos e Valores Mobiliarios e Credit Suisse First Boston Distribuidora de Titulos e Valores Mobiliarios S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9312"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009312
 

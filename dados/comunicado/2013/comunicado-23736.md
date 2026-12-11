@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23736"
+id: "bcb:comunicado:23736"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23736"
 titulo: "Comunicado Nº 23.736"
-data_publicacao: "2013-04-09"
+data: "2013-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados Sorriso - Sicredi Celeiro do MT."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23736"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-09"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados Sorriso - Sicredi Celeiro do MT."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23736"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.736
 

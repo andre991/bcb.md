@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2935"
+id: "bcb:resolucao:2935"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2935"
 titulo: "Resolução Nº 2.935"
-data_publicacao: "2002-02-28"
+data: "2002-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre alterações nas condições aplicáveis aos financiamentos ao amparo de recursos do Fundo de Terras e da Reforma Agrária - Banco da Terra, de que tratam a Lei Complementar 93, de 1998, e o Decreto 3.475, de 2000."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2935"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-02-28"
 ementa: "Dispõe sobre alterações nas condições aplicáveis aos financiamentos ao amparo de recursos do Fundo de Terras e da Reforma Agrária - Banco da Terra, de que tratam a Lei Complementar 93, de 1998, e o Decreto 3.475, de 2000."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2935"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.935
 

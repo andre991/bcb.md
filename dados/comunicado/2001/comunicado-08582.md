@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8582"
+id: "bcb:comunicado:8582"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8582"
 titulo: "COMUNICADO N. 008582"
-data_publicacao: "2001-06-27"
+data: "2001-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica mensagens para teste no Sistema de Pagamentos Brasileiro no período de 02 a 06.07.2001"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8582"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-27"
 ementa: "Comunica mensagens para teste no Sistema de Pagamentos Brasileiro no período de 02 a 06.07.2001"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8582"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008582
 

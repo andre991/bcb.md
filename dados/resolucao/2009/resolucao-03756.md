@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3756"
+id: "bcb:resolucao:3756"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3756"
 titulo: "Resolução Nº 3.756"
-data_publicacao: "2009-07-01"
+data: "2009-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Resoluções ns. 394, de 3 de novembro de 1976, que disciplina as atividades dos bancos de desenvolvimento, e 2.515, de 29 de junho de 1998, que, entre outras disposições, trata da captação de recursos externos por bancos estaduais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3756"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-01"
 ementa: "Altera as Resoluções ns. 394, de 3 de novembro de 1976, que disciplina as atividades dos bancos de desenvolvimento, e 2.515, de 29 de junho de 1998, que, entre outras disposições, trata da captação de recursos externos por bancos estaduais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3756"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.756
 

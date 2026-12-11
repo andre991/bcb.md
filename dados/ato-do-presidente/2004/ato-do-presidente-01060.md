@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1060"
+id: "bcb:ato-do-presidente:1060"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1060"
 titulo: "ATO-PRESI N. 001060"
-data_publicacao: "2004-04-01"
+data: "2004-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 957, de 21.02.2002, publicado no Diário Oficial da União de 22.02.2002, a UNIAUTO ADMINISTRADORA DE CONSÓRCIOS LTDA (CNPJ 21.334.974/0001-81), com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1060"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-04-01"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 957, de 21.02.2002, publicado no Diário Oficial da União de 22.02.2002, a UNIAUTO ADMINISTRADORA DE CONSÓRCIOS LTDA (CNPJ 21.334.974/0001-81), com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1060"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001060
 

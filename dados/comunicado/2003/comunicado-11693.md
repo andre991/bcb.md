@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11693"
+id: "bcb:comunicado:11693"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11693"
 titulo: "COMUNICADO N. 011693"
-data_publicacao: "2003-12-17"
+data: "2003-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o lancamento de moedas de prata em comemoracao ao centenario de nascimento de Candido Portinari."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11693"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-12-17"
 ementa: "Divulga o lancamento de moedas de prata em comemoracao ao centenario de nascimento de Candido Portinari."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11693"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011693
 

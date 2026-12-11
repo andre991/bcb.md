@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22134"
+id: "bcb:comunicado:22134"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22134"
 titulo: "Comunicado Nº 22.134"
-data_publicacao: "2012-03-15"
+data: "2012-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à transferência de controle societário e de pretendente a cargo de administração na Coluna S/A Distribuidora de Títulos e Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22134"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-15"
 ementa: "Divulga Declaração de Propósito relativa à transferência de controle societário e de pretendente a cargo de administração na Coluna S/A Distribuidora de Títulos e Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22134"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.134
 

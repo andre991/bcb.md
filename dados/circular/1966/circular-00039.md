@@ -1,15 +1,20 @@
 ---
-id: "circular-39"
+id: "bcb:circular:39"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "39"
 titulo: "Circular Nº 39"
-data_publicacao: "1966-05-19"
+data: "1966-05-19"
 orgao: "Banco Central do Brasil"
+resumo: "Suspende a execução da Circular nº 38/1966, até que a diretoria do Banco Central e o CMN possam reexaminar o assunto ali tratado."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=39"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-05-19"
 ementa: "Suspende a execução da Circular nº 38/1966, até que a diretoria do Banco Central e o CMN possam reexaminar o assunto ali tratado."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=39"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 39
 

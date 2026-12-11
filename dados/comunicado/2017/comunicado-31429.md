@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31429"
+id: "bcb:comunicado:31429"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31429"
 titulo: "Comunicado N° 31.429"
-data_publicacao: "2017-12-05"
+data: "2017-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o valor da Unidade Padrão de Capital - UPC."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31429"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-05"
 ementa: "Divulga o valor da Unidade Padrão de Capital - UPC."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31429"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.429
 

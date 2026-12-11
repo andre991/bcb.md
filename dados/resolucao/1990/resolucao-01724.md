@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1724"
+id: "bcb:resolucao:1724"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1724"
 titulo: "Resolução Nº 1.724"
-data_publicacao: "1990-06-27"
+data: "1990-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a redação do art. 16 do Regulamento anexo à Resolução nº 1.655/1989."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1724"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-06-27"
 ementa: "Altera a redação do art. 16 do Regulamento anexo à Resolução nº 1.655/1989."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1724"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.724
 

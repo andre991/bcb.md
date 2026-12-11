@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16801"
+id: "bcb:comunicado:16801"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16801"
 titulo: "COMUNICADO N. 016801"
-data_publicacao: "2008-04-16"
+data: "2008-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 17 de abril de 2008."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16801"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-04-16"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 17 de abril de 2008."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16801"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016801
 

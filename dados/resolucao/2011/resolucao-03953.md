@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3953"
+id: "bcb:resolucao:3953"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3953"
 titulo: "Resolução Nº 3.953"
-data_publicacao: "2011-02-24"
+data: "2011-02-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera condições do Programa de Intervenções Viárias (Provias) para aqueles municípios que declararam estado de calamidade pública de acordo com os Decretos Estaduais do Rio de Janeiro nº 42.796, nº 42.797, nº 42.801, nº 42.802, nº 42.803, nº 42.804 e nº 42.805, todos de 14 de janeiro de 2011, e suas alterações, e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3953"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-24"
 ementa: "Altera condições do Programa de Intervenções Viárias (Provias) para aqueles municípios que declararam estado de calamidade pública de acordo com os Decretos Estaduais do Rio de Janeiro nº 42.796, nº 42.797, nº 42.801, nº 42.802, nº 42.803, nº 42.804 e nº 42.805, todos de 14 de janeiro de 2011, e suas alterações, e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3953"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.953
 

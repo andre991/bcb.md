@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19434"
+id: "bcb:comunicado:19434"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19434"
 titulo: "COMUNICADO N. 019434"
-data_publicacao: "2010-03-10"
+data: "2010-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Rural, de Pequenos Empresários, Microempresários e Microempreendedores de Esmeraldas Ltda. - Sicoob Crediesmeraldas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19434"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-10"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Rural, de Pequenos Empresários, Microempresários e Microempreendedores de Esmeraldas Ltda. - Sicoob Crediesmeraldas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19434"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019434
 

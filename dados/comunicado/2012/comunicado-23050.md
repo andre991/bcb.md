@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23050"
+id: "bcb:comunicado:23050"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23050"
 titulo: "Comunicado Nº 23.050"
-data_publicacao: "2012-10-19"
+data: "2012-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação de intervenção do Banco BVA S.A., a nomeação do respectivo interventor e a incidência de indisponibilidade sobre os bens dos controladores e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23050"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-10-19"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação de intervenção do Banco BVA S.A., a nomeação do respectivo interventor e a incidência de indisponibilidade sobre os bens dos controladores e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23050"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.050
 

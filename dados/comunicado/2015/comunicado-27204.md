@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27204"
+id: "bcb:comunicado:27204"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27204"
 titulo: "Comunicado Nº 27.204"
-data_publicacao: "2015-02-04"
+data: "2015-02-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargos de administração no Banco Cacique S.A e no Banco Pecunia S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27204"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-02-04"
 ementa: "Divulga Declaração de Propósito de pretendente a cargos de administração no Banco Cacique S.A e no Banco Pecunia S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27204"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.204
 

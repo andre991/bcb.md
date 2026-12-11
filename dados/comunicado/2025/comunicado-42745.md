@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42745"
+id: "bcb:comunicado:42745"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42745"
 titulo: "Comunicado N° 42.745"
-data_publicacao: "2025-01-24"
+data: "2025-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumirem a condição de controladores de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 10 de junho de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42745"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-01-24"
 ementa: "Divulga nome de pessoas com interesse em assumirem a condição de controladores de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 10 de junho de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42745"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.745
 

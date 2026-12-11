@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3119"
+id: "bcb:comunicado:3119"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3119"
 titulo: "COMUNICADO N. 003119"
-data_publicacao: "1992-12-10"
+data: "1992-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA O VALOR DA UNIDADE DE REFERENCIA RURAL E AGROINDUSTRIAL (UREF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3119"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-12-10"
 ementa: "FIXA O VALOR DA UNIDADE DE REFERENCIA RURAL E AGROINDUSTRIAL (UREF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3119"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003119
 

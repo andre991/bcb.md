@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5149"
+id: "bcb:resolucao-cmn:5149"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5149"
 titulo: "Resolução CMN N° 5.149"
-data_publicacao: "2024-07-03"
+data: "2024-07-03"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre ajustes nas normas gerais do crédito rural e do Programa Nacional de Apoio ao Médio Produtor Rural – Pronamp."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5149"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-07-03"
 ementa: "Dispõe sobre ajustes nas normas gerais do crédito rural e do Programa Nacional de Apoio ao Médio Produtor Rural – Pronamp."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5149"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.149
 

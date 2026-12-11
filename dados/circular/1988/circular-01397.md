@@ -1,15 +1,20 @@
 ---
-id: "circular-1397"
+id: "bcb:circular:1397"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1397"
 titulo: "Circular Nº 1.397"
-data_publicacao: "1988-12-22"
+data: "1988-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA FINANCEIRO DA HABITACAO - HABITACAO - APROPRIACAO \"PRO RATA\" DAS ATUALIZACOES MONETARIAS DOS SALDOS DOS FINANCIAMENTOS IMOBILIARIOS CELEBRADOS COM BASE NA UPC - AJUSTAMENTO CONTABIL FACE AO NOVO CRITERIO DE RESSARCIMENTO PELO FCVS - FUNDO DE COMPENSACAO DE VARIACOES SALARIAIS, DOS RESIDUOS DE FINANCIAMENTOS IMOBILIARIOS - REVOGACAO DA CIRCULAR 1287, DE 29/01/88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1397"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-12-22"
 ementa: "SISTEMA FINANCEIRO DA HABITACAO - HABITACAO - APROPRIACAO \"PRO RATA\" DAS ATUALIZACOES MONETARIAS DOS SALDOS DOS FINANCIAMENTOS IMOBILIARIOS CELEBRADOS COM BASE NA UPC - AJUSTAMENTO CONTABIL FACE AO NOVO CRITERIO DE RESSARCIMENTO PELO FCVS - FUNDO DE COMPENSACAO DE VARIACOES SALARIAIS, DOS RESIDUOS DE FINANCIAMENTOS IMOBILIARIOS - REVOGACAO DA CIRCULAR 1287, DE 29/01/88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1397"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.397
 

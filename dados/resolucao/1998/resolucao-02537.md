@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2537"
+id: "bcb:resolucao:2537"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2537"
 titulo: "Resolução Nº 2.537"
-data_publicacao: "1998-08-26"
+data: "1998-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre procedimentos relativos ao cheque."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2537"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-26"
 ementa: "Dispõe sobre procedimentos relativos ao cheque."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2537"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.537
 

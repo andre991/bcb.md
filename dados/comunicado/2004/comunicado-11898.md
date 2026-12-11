@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11898"
+id: "bcb:comunicado:11898"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11898"
 titulo: "COMUNICADO N. 011898"
-data_publicacao: "2004-02-17"
+data: "2004-02-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Promega S.A. Corretora de Valores"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11898"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-02-17"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Promega S.A. Corretora de Valores"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11898"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011898
 

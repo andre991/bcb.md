@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2245"
+id: "bcb:comunicado:2245"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2245"
 titulo: "COMUNICADO N. 002245"
-data_publicacao: "1990-12-05"
+data: "1990-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O EXTRAVIO DE CERTIFICADOS"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2245"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-05"
 ementa: "COMUNICA O EXTRAVIO DE CERTIFICADOS"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2245"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002245
 

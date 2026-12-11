@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2303"
+id: "bcb:resolucao:2303"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2303"
 titulo: "Resolução Nº 2.303"
-data_publicacao: "1996-07-25"
+data: "1996-07-25"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina a cobrança de tarifas pela prestação de serviços por parte das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2303"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-07-25"
 ementa: "Disciplina a cobrança de tarifas pela prestação de serviços por parte das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2303"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.303
 

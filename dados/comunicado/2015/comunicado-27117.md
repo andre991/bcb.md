@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27117"
+id: "bcb:comunicado:27117"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27117"
 titulo: "Comunicado Nº 27.117"
-data_publicacao: "2015-01-20"
+data: "2015-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargos de administração no Banco Fator S.A. e na Fator S.A. Corretora de Valores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27117"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-01-20"
 ementa: "Divulga Declaração de Propósito de pretendente a cargos de administração no Banco Fator S.A. e na Fator S.A. Corretora de Valores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27117"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.117
 

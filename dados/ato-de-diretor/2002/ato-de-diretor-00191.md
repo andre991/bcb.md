@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-191"
+id: "bcb:ato-de-diretor:191"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "191"
 titulo: "ATO-DE-DIRETOR N. 000191"
-data_publicacao: "2002-03-07"
+data: "2002-03-07"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUÉRITO na empresa EMPRESA BRASILEIRA DE CONSÓRCIOS S/C LTDA. - Em liquidação extrajudicial - (CNPJ 55.212.443/0001-38), com sede em São Paulo (SP), COMISSÃO composta por ROBERTO FLÁVIO ALVES CORDEIRO (matrícula 8.651.728-7), na função de Presidente, VANDERLEI ZANGROSSI (matrícula 9.456.316-0), na função de Relator, e MARIA APARECIDA PEREIRA (matrícula 6.828.824-7), como Secretária, todos funcionários do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=191"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-07"
 ementa: "nomear, para proceder a INQUÉRITO na empresa EMPRESA BRASILEIRA DE CONSÓRCIOS S/C LTDA. - Em liquidação extrajudicial - (CNPJ 55.212.443/0001-38), com sede em São Paulo (SP), COMISSÃO composta por ROBERTO FLÁVIO ALVES CORDEIRO (matrícula 8.651.728-7), na função de Presidente, VANDERLEI ZANGROSSI (matrícula 9.456.316-0), na função de Relator, e MARIA APARECIDA PEREIRA (matrícula 6.828.824-7), como Secretária, todos funcionários do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=191"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000191
 

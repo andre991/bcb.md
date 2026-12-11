@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15009"
+id: "bcb:comunicado:15009"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15009"
 titulo: "COMUNICADO N. 015009"
-data_publicacao: "2006-10-31"
+data: "2006-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o percentual e o limite máximo de taxa de juros para utilização em contratos de financiamento prefixados celebrados no âmbito do Sistema Financeiro da Habitação (SFH), de que trata a Resolução 3.409, de 2006, ambos relativos ao mês de novembro de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15009"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-10-31"
 ementa: "Divulga o percentual e o limite máximo de taxa de juros para utilização em contratos de financiamento prefixados celebrados no âmbito do Sistema Financeiro da Habitação (SFH), de que trata a Resolução 3.409, de 2006, ambos relativos ao mês de novembro de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15009"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015009
 

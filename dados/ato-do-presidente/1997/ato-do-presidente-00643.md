@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-643"
+id: "bcb:ato-do-presidente:643"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "643"
 titulo: "ATO-PRESI N. 000643"
-data_publicacao: "1997-03-11"
+data: "1997-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. FERNANDO CAMARA FERREIRA das funcoes de liquidante do BANCO DE DESENVOLVIMENTO DO RIO GRANDE DO NORTE S.A. (CGC n. 08.328.247/0001-43), em liquidacao extrajudi- cial, com sede em Natal (RN);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=643"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-03-11"
 ementa: "I - dispensar o Sr. FERNANDO CAMARA FERREIRA das funcoes de liquidante do BANCO DE DESENVOLVIMENTO DO RIO GRANDE DO NORTE S.A. (CGC n. 08.328.247/0001-43), em liquidacao extrajudi- cial, com sede em Natal (RN);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=643"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000643
 

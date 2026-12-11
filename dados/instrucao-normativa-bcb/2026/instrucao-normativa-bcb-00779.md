@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-779"
+id: "bcb:instrucao-normativa-bcb:779"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "779"
 titulo: "Instrução Normativa BCB N° 779"
-data_publicacao: "2026-10-01"
+data: "2026-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa nº 330, de 24 de novembro de 2022, que consolida os procedimentos para o registro de informações cadastrais no Sistema de Informações sobre Entidades de Interesse do Banco Central – Unicad, de que trata a Resolução BCB nº 209, de 22 de março de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=779"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-10-01"
 ementa: "Altera a Instrução Normativa nº 330, de 24 de novembro de 2022, que consolida os procedimentos para o registro de informações cadastrais no Sistema de Informações sobre Entidades de Interesse do Banco Central – Unicad, de que trata a Resolução BCB nº 209, de 22 de março de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=779"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 779
 

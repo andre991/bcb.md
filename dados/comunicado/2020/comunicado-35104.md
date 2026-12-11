@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35104"
+id: "bcb:comunicado:35104"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35104"
 titulo: "Comunicado N° 35.104"
-data_publicacao: "2020-01-31"
+data: "2020-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o percentual e o limite máximo de taxa de juros para os contratos firmados a taxas prefixadas no âmbito do Sistema Financeiro da Habitação (SFH) com vigência em fevereiro de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35104"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-01-31"
 ementa: "Divulga o percentual e o limite máximo de taxa de juros para os contratos firmados a taxas prefixadas no âmbito do Sistema Financeiro da Habitação (SFH) com vigência em fevereiro de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35104"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.104
 

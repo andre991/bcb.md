@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2747"
+id: "bcb:comunicado:2747"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2747"
 titulo: "COMUNICADO N. 002747"
-data_publicacao: "1992-03-12"
+data: "1992-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTACAO - COMUNICA O PRAZO MEDIO DE AMORTIZACAO DAS OPERACOES DE CREDITOS EXTERNOS ME- DIANTE LANCAMENTOS DE TITULOS NO MERCA- DO INTERNACIONAL, REGULAMENTADAS PELA CIRCULAR N. 2134, PARA FINS DE REDUCAO DO IMPOSTO DE RENDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2747"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-03-12"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTACAO - COMUNICA O PRAZO MEDIO DE AMORTIZACAO DAS OPERACOES DE CREDITOS EXTERNOS ME- DIANTE LANCAMENTOS DE TITULOS NO MERCA- DO INTERNACIONAL, REGULAMENTADAS PELA CIRCULAR N. 2134, PARA FINS DE REDUCAO DO IMPOSTO DE RENDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2747"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002747
 

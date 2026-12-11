@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10532"
+id: "bcb:comunicado:10532"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10532"
 titulo: "COMUNICADO N. 010532"
-data_publicacao: "2002-12-17"
+data: "2002-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda conjugado com leilão de compra de moeda estrangeira no mercado interbancário de câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10532"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-17"
 ementa: "Divulga a realização de leilão de venda conjugado com leilão de compra de moeda estrangeira no mercado interbancário de câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10532"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010532
 

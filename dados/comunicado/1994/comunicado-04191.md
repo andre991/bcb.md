@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4191"
+id: "bcb:comunicado:4191"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4191"
 titulo: "COMUNICADO N. 004191"
-data_publicacao: "1994-09-23"
+data: "1994-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica prazo para encaminhamento das informacoes de que trata a Circular n. 2.466, de 18.08.94."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4191"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-23"
 ementa: "Comunica prazo para encaminhamento das informacoes de que trata a Circular n. 2.466, de 18.08.94."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4191"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004191
 

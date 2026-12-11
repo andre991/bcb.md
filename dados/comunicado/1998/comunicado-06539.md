@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6539"
+id: "bcb:comunicado:6539"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6539"
 titulo: "COMUNICADO N. 006539"
-data_publicacao: "1998-12-23"
+data: "1998-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao da SUPERINTENDENCIA DE SEGUROS PRIVADOS - SUSEP referente a ex-administrador da NOVA YORK CIA. DE SEGUROS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6539"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-12-23"
 ementa: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao da SUPERINTENDENCIA DE SEGUROS PRIVADOS - SUSEP referente a ex-administrador da NOVA YORK CIA. DE SEGUROS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6539"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006539
 

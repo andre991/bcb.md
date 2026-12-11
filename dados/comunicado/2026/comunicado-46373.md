@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46373"
+id: "bcb:comunicado:46373"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46373"
 titulo: "Comunicado N° 46.373"
-data_publicacao: "2026-11-26"
+data: "2026-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga pedido de cancelamento da autorização para funcionamento da Deboni Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46373"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-11-26"
 ementa: "Divulga pedido de cancelamento da autorização para funcionamento da Deboni Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46373"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.373
 

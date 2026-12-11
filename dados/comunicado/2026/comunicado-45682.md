@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45682"
+id: "bcb:comunicado:45682"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45682"
 titulo: "Comunicado N° 45.682"
-data_publicacao: "2026-08-04"
+data: "2026-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga pedido de cancelamento da autorização para funcionamento da Claro Pay S.A. - Instituição de Pagamento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45682"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-08-04"
 ementa: "Divulga pedido de cancelamento da autorização para funcionamento da Claro Pay S.A. - Instituição de Pagamento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45682"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.682
 

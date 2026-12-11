@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3475"
+id: "bcb:resolucao:3475"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3475"
 titulo: "Resolução Nº 3.475"
-data_publicacao: "2007-07-04"
+data: "2007-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre redução de encargos financeiros aplicáveis aos financiamentos com recursos controlados do crédito rural e às operações do Programa de Geração de Emprego e Renda Rural (Proger Rural), bem como sobre ajustes das normas da exigibilidade de aplicação em crédito rural ao amparo dos recursos obrigatórios (MCR 6-2), a partir da safra 2007/2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3475"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-07-04"
 ementa: "Dispõe sobre redução de encargos financeiros aplicáveis aos financiamentos com recursos controlados do crédito rural e às operações do Programa de Geração de Emprego e Renda Rural (Proger Rural), bem como sobre ajustes das normas da exigibilidade de aplicação em crédito rural ao amparo dos recursos obrigatórios (MCR 6-2), a partir da safra 2007/2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3475"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.475
 

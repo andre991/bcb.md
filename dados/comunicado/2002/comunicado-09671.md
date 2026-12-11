@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9671"
+id: "bcb:comunicado:9671"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9671"
 titulo: "COMUNICADO N. 009671"
-data_publicacao: "2002-06-27"
+data: "2002-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Informa acerca de arquivo com as regras de consistência sintática dos documentos a serem enviados para o sistema Central de Risco de Crédito"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9671"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-27"
 ementa: "Informa acerca de arquivo com as regras de consistência sintática dos documentos a serem enviados para o sistema Central de Risco de Crédito"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9671"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009671
 

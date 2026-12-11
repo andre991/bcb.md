@@ -1,15 +1,20 @@
 ---
-id: "circular-1245"
+id: "bcb:circular:1245"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1245"
 titulo: "Circular Nº 1.245"
-data_publicacao: "1987-10-29"
+data: "1987-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - DEPOSITOS DE ACIONISTAS. REGULAMENTACAO. AUTORIZACAO PARA RECEBER DE ACIONISTAS, TITULARES DE ACOES NOMINATIVAS, DEPOSITOS A PRAZO NAO MOVIMENTAVEIS POR CHEQUES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1245"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-10-29"
 ementa: "SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - DEPOSITOS DE ACIONISTAS. REGULAMENTACAO. AUTORIZACAO PARA RECEBER DE ACIONISTAS, TITULARES DE ACOES NOMINATIVAS, DEPOSITOS A PRAZO NAO MOVIMENTAVEIS POR CHEQUES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1245"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.245
 

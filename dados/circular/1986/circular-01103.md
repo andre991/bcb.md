@@ -1,15 +1,20 @@
 ---
-id: "circular-1103"
+id: "bcb:circular:1103"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1103"
 titulo: "Circular Nº 1.103"
-data_publicacao: "1986-12-30"
+data: "1986-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO CONTABIL DAS SOCIEDADES DE ARRENDAMENTO MERCANTIL (CODAM) - REEDICAO, DELEGACAO DE COMPETENCIA AO DEPARTAMENTO DE NORMAS DO MERCADO DE CAPITAIS (DENOC) PARA PROCEDER A ALTERACAO. REVOGA AS RESOLUCOES 351, 17/11/75, 662, DE 17/12/80, 678, DE 22/01/81, 908, DE 20/12/83 E DA OUTRAS PROVIDENICAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1103"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-12-30"
 ementa: "PLANO CONTABIL DAS SOCIEDADES DE ARRENDAMENTO MERCANTIL (CODAM) - REEDICAO, DELEGACAO DE COMPETENCIA AO DEPARTAMENTO DE NORMAS DO MERCADO DE CAPITAIS (DENOC) PARA PROCEDER A ALTERACAO. REVOGA AS RESOLUCOES 351, 17/11/75, 662, DE 17/12/80, 678, DE 22/01/81, 908, DE 20/12/83 E DA OUTRAS PROVIDENICAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1103"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.103
 

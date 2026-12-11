@@ -1,15 +1,20 @@
 ---
-id: "circular-2748"
+id: "bcb:circular:2748"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2748"
 titulo: "Circular Nº 2.748"
-data_publicacao: "1997-03-26"
+data: "1997-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta Linha Especial de Assistência Financeira do Programa de Estímulo à Reestruturação e ao Fortalecimento do Sistema Financeiro Nacional (PROER), de que trata a Resolução nº 2.208, de 03.11.95."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2748"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-03-26"
 ementa: "Regulamenta Linha Especial de Assistência Financeira do Programa de Estímulo à Reestruturação e ao Fortalecimento do Sistema Financeiro Nacional (PROER), de que trata a Resolução nº 2.208, de 03.11.95."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2748"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.748
 

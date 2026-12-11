@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-468"
+id: "bcb:ato-de-diretor:468"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "468"
 titulo: "Ato de Diretor Nº 468"
-data_publicacao: "2012-12-05"
+data: "2012-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para conclusão de inquérito e altera o quadro de integrantes da Comissão de Inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=468"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-05"
 ementa: "Prorroga o prazo para conclusão de inquérito e altera o quadro de integrantes da Comissão de Inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=468"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor Nº 468
 

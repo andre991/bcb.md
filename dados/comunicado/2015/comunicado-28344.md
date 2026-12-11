@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28344"
+id: "bcb:comunicado:28344"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28344"
 titulo: "Comunicado Nº 28.344"
-data_publicacao: "2015-08-24"
+data: "2015-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da GBM Brasil Distribuidora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28344"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-08-24"
 ementa: "Divulga Declaração de Propósito de responsabilidade da GBM Brasil Distribuidora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28344"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.344
 

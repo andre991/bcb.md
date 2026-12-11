@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19574"
+id: "bcb:comunicado:19574"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19574"
 titulo: "COMUNICADO N. 019574"
-data_publicacao: "2010-04-12"
+data: "2010-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Ca- tálogo de Mensagens e de Arquivos da RSFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19574"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-12"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Ca- tálogo de Mensagens e de Arquivos da RSFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19574"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019574
 

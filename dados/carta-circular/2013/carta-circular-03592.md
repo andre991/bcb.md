@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3592"
+id: "bcb:carta-circular:3592"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3592"
 titulo: "Carta Circular Nº 3.592"
-data_publicacao: "2013-04-16"
+data: "2013-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Cria títulos contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) para registro de ajustes de avaliação patrimonial."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3592"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-16"
 ementa: "Cria títulos contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) para registro de ajustes de avaliação patrimonial."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3592"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.592
 

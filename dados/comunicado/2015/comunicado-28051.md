@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28051"
+id: "bcb:comunicado:28051"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28051"
 titulo: "Comunicado Nº 28.051"
-data_publicacao: "2015-06-22"
+data: "2015-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 19 de junho de 2015"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28051"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-06-22"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 19 de junho de 2015"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28051"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.051
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1358"
+id: "bcb:circular:1358"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1358"
 titulo: "Circular Nº 1.358"
-data_publicacao: "1988-09-29"
+data: "1988-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "OTN - DIVULGACAO DO VALOR NOMINAL MENSAL - OUTUBRO DE 1988 - ITEM V DA RESOLUCAO 1338, DE 15/06/87 - CR$2.966,39."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1358"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-09-29"
 ementa: "OTN - DIVULGACAO DO VALOR NOMINAL MENSAL - OUTUBRO DE 1988 - ITEM V DA RESOLUCAO 1338, DE 15/06/87 - CR$2.966,39."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1358"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.358
 

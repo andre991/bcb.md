@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16414"
+id: "bcb:comunicado:16414"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16414"
 titulo: "COMUNICADO N. 016414"
-data_publicacao: "2008-01-08"
+data: "2008-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as datas da realização de testes integrados, entre as instituições e o Banco Central do Brasil, do projeto Bacen Jud 2.0 - Sistema de Atendimento ao Poder Judiciário."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16414"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-01-08"
 ementa: "Comunica as datas da realização de testes integrados, entre as instituições e o Banco Central do Brasil, do projeto Bacen Jud 2.0 - Sistema de Atendimento ao Poder Judiciário."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16414"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016414
 

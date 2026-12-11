@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42072"
+id: "bcb:comunicado:42072"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42072"
 titulo: "Comunicado N° 42.072"
-data_publicacao: "2024-09-02"
+data: "2024-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga pedido de cancelamento da autorização para funcionamento da Itaú Distribuidora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42072"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-02"
 ementa: "Divulga pedido de cancelamento da autorização para funcionamento da Itaú Distribuidora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42072"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.072
 

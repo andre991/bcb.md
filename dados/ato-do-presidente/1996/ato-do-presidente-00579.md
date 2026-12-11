@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-579"
+id: "bcb:ato-do-presidente:579"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "579"
 titulo: "ATO-PRESI N. 000579"
-data_publicacao: "1996-10-01"
+data: "1996-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudicial a que foi submetida, por Ato de 02.12.94, publicado no Diario Oficial da Uniao de 05.12.94, a CONMOVEL - CONSORCIO NACIONAL DE MOTO VEICULOS E ELETRODOMESTICOS S/C LTDA. (CGC n. 61.400.461/0001-46), com sede em Goiania (GO);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=579"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-10-01"
 ementa: "I - declarar cessada a liquidacao extrajudicial a que foi submetida, por Ato de 02.12.94, publicado no Diario Oficial da Uniao de 05.12.94, a CONMOVEL - CONSORCIO NACIONAL DE MOTO VEICULOS E ELETRODOMESTICOS S/C LTDA. (CGC n. 61.400.461/0001-46), com sede em Goiania (GO);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=579"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000579
 

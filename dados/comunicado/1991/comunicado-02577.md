@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2577"
+id: "bcb:comunicado:2577"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2577"
 titulo: "COMUNICADO N. 002577"
-data_publicacao: "1991-11-04"
+data: "1991-11-04"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2577"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-04"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2577"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002577
 

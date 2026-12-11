@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30478"
+id: "bcb:comunicado:30478"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30478"
 titulo: "Comunicado N° 30.478"
-data_publicacao: "2017-03-02"
+data: "2017-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito, Poupança e Investimento da Região dos Vales - Sicredi Região dos Vales RS"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30478"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-03-02"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito, Poupança e Investimento da Região dos Vales - Sicredi Região dos Vales RS"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30478"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.478
 

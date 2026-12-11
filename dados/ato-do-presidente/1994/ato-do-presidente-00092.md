@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-92"
+id: "bcb:ato-do-presidente:92"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "92"
 titulo: "ATO-PRESI N. 000092"
-data_publicacao: "1994-09-26"
+data: "1994-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da TECHCON CONSORCIO NACIONAL LTDA. (CGC n. 25.461.393/0001-61), com sede em Be- lo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=92"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-26"
 ementa: "I - decretar a liquidacao extrajudicial da TECHCON CONSORCIO NACIONAL LTDA. (CGC n. 25.461.393/0001-61), com sede em Be- lo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=92"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000092
 

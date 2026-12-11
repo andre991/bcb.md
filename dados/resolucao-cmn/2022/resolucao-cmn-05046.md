@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5046"
+id: "bcb:resolucao-cmn:5046"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5046"
 titulo: "Resolução CMN N° 5.046"
-data_publicacao: "2022-11-25"
+data: "2022-11-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a organização e o funcionamento de bancos de investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5046"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-25"
 ementa: "Dispõe sobre a organização e o funcionamento de bancos de investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5046"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.046
 

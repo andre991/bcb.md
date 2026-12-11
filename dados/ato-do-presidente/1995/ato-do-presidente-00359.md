@@ -1,14 +1,18 @@
 ---
-id: "ato-do-presidente-359"
+id: "bcb:ato-do-presidente:359"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "359"
 titulo: "ATO-PRESI N. 000359"
-data_publicacao: "1995-08-18"
+data: "1995-08-18"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=359"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-18"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=359"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000359
 

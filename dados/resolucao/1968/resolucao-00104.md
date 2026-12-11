@@ -1,15 +1,20 @@
 ---
-id: "resolucao-104"
+id: "bcb:resolucao:104"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "104"
 titulo: "Resolução Nº 104"
-data_publicacao: "1968-12-10"
+data: "1968-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS DE INVESTIMENTO - LIMITES OPERACIONAIS PARA CAPTACAO DE RECURSOS - NOVAS CONDICOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=104"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1968-12-10"
 ementa: "BANCOS DE INVESTIMENTO - LIMITES OPERACIONAIS PARA CAPTACAO DE RECURSOS - NOVAS CONDICOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=104"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 104
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23408"
+id: "bcb:comunicado:23408"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23408"
 titulo: "Comunicado Nº 23.408"
-data_publicacao: "2013-01-25"
+data: "2013-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 24 de janeiro de 2013."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23408"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-25"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 24 de janeiro de 2013."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23408"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.408
 

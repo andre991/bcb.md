@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2883"
+id: "bcb:carta-circular:2883"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2883"
 titulo: "Carta Circular Nº 2.883"
-data_publicacao: "1999-12-01"
+data: "1999-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as faixas constantes da transação PESP550 do Sistema de Informações Banco Central (SISBACEN)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2883"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-01"
 ementa: "Altera as faixas constantes da transação PESP550 do Sistema de Informações Banco Central (SISBACEN)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2883"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.883
 

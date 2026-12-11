@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35806"
+id: "bcb:comunicado:35806"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35806"
 titulo: "Comunicado N° 35.806"
-data_publicacao: "2020-06-15"
+data: "2020-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 11 e 12 de junho de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35806"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-15"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 11 e 12 de junho de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35806"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.806
 

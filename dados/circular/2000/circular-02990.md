@@ -1,15 +1,20 @@
 ---
-id: "circular-2990"
+id: "bcb:circular:2990"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2990"
 titulo: "Circular Nº 2.990"
-data_publicacao: "2000-06-29"
+data: "2000-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece a obrigatoriedade de elaboração e remessa de informações financeiras trimestrais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2990"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-29"
 ementa: "Estabelece a obrigatoriedade de elaboração e remessa de informações financeiras trimestrais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2990"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.990
 

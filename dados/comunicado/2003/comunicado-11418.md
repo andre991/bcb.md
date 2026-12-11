@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11418"
+id: "bcb:comunicado:11418"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11418"
 titulo: "COMUNICADO N. 011418"
-data_publicacao: "2003-09-12"
+data: "2003-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa a reorganização societária, com mudança do objeto social para sociedade de crédito, financiamento e investimento, da Múltipla Corretora de Câmbio, Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11418"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-09-12"
 ementa: "Divulga Declaração de Propósito relativa a reorganização societária, com mudança do objeto social para sociedade de crédito, financiamento e investimento, da Múltipla Corretora de Câmbio, Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11418"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011418
 

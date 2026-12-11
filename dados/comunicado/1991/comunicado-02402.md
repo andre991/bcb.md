@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2402"
+id: "bcb:comunicado:2402"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2402"
 titulo: "COMUNICADO N. 002402"
-data_publicacao: "1991-05-31"
+data: "1991-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA TAXAS DE CAMBIO PARA FINS DE DEMONSTRACOES FINANCEIRAS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2402"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-31"
 ementa: "DIVULGA TAXAS DE CAMBIO PARA FINS DE DEMONSTRACOES FINANCEIRAS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2402"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002402
 

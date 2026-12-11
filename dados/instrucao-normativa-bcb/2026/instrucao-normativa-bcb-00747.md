@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-747"
+id: "bcb:instrucao-normativa-bcb:747"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "747"
 titulo: "Instrução Normativa BCB N° 747"
-data_publicacao: "2026-06-17"
+data: "2026-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos para a prestação de informações ao Banco Central do Brasil relativas ao serviço de pagamento ou transferência internacional – eFX, de que trata o Título V da Resolução BCB nº 277, de 31 de dezembro de 2022, e relativas às operações de câmbio conduzidas por meio de agências de turismo, de que trata o art. 83 da Resolução BCB nº 277, de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=747"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-17"
 ementa: "Estabelece os procedimentos para a prestação de informações ao Banco Central do Brasil relativas ao serviço de pagamento ou transferência internacional – eFX, de que trata o Título V da Resolução BCB nº 277, de 31 de dezembro de 2022, e relativas às operações de câmbio conduzidas por meio de agências de turismo, de que trata o art. 83 da Resolução BCB nº 277, de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=747"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 747
 

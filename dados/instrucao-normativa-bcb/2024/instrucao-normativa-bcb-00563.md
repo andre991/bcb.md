@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-563"
+id: "bcb:instrucao-normativa-bcb:563"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "563"
 titulo: "Instrução Normativa BCB N° 563"
-data_publicacao: "2024-12-12"
+data: "2024-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a data-limite para a remessa das datas-bases de janeiro e fevereiro de 2025 dos documentos de código 2060 - Demonstrativo de Risco de Mercado (DRM), 2061 - Demonstrativo de Limites Operacionais (DLO), 2062 - Demonstrativo de Limites Operacionais Individuais (DLI), 2160 - Demonstrativo de Risco de Liquidez (DRL), 2170 - Demonstrativo do Indicador de Liquidez de Longo Prazo (DLP), 3040 - Dados de Risco de Crédito e 3050 – Dados de Estatísticas de Crédito e Arrendamento Mercantil, de que tratam, respectivamente, as Instruções Normativas BCB ns. 101, de 26 de abril de 2021, 81, de 23 de fevereiro de 2021, 85, de 10 de março de 2021, 399, de 29 de junho de 2023, 107, de 17 de maio de 2021, e a Carta Circular nº 3.869, de 19 de março de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=563"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-12"
 ementa: "Dispõe sobre a data-limite para a remessa das datas-bases de janeiro e fevereiro de 2025 dos documentos de código 2060 - Demonstrativo de Risco de Mercado (DRM), 2061 - Demonstrativo de Limites Operacionais (DLO), 2062 - Demonstrativo de Limites Operacionais Individuais (DLI), 2160 - Demonstrativo de Risco de Liquidez (DRL), 2170 - Demonstrativo do Indicador de Liquidez de Longo Prazo (DLP), 3040 - Dados de Risco de Crédito e 3050 – Dados de Estatísticas de Crédito e Arrendamento Mercantil, de que tratam, respectivamente, as Instruções Normativas BCB ns. 101, de 26 de abril de 2021, 81, de 23 de fevereiro de 2021, 85, de 10 de março de 2021, 399, de 29 de junho de 2023, 107, de 17 de maio de 2021, e a Carta Circular nº 3.869, de 19 de março de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=563"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 563
 

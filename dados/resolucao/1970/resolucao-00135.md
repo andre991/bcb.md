@@ -1,15 +1,20 @@
 ---
-id: "resolucao-135"
+id: "bcb:resolucao:135"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "135"
 titulo: "Resolução Nº 135"
-data_publicacao: "1970-02-18"
+data: "1970-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "INCENTIVO A VENDA DE PRODUTOS MANUFATURADOS NOS MERCADOS EXTERNOS - ESTIMULO AO DESENVOLVIMENTO - REFINANCIAMENTO DOS CONTRATOS VINCULADOS A FABRICACAO DE PRODUTOS MANUFATURADOS EXPORTAVEIS - AMPLIACAO DA FAIXA DE REDESCONTO DA RESOLUCAO 71, DE 01/11/67, PARA 40%."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=135"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-02-18"
 ementa: "INCENTIVO A VENDA DE PRODUTOS MANUFATURADOS NOS MERCADOS EXTERNOS - ESTIMULO AO DESENVOLVIMENTO - REFINANCIAMENTO DOS CONTRATOS VINCULADOS A FABRICACAO DE PRODUTOS MANUFATURADOS EXPORTAVEIS - AMPLIACAO DA FAIXA DE REDESCONTO DA RESOLUCAO 71, DE 01/11/67, PARA 40%."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=135"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 135
 

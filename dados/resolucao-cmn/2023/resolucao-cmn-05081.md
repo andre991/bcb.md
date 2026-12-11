@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5081"
+id: "bcb:resolucao-cmn:5081"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5081"
 titulo: "Resolução CMN N° 5.081"
-data_publicacao: "2023-06-29"
+data: "2023-06-29"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta normas referentes a impedimentos sociais, ambientais e climáticos para concessão de crédito rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5081"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-06-29"
 ementa: "Ajusta normas referentes a impedimentos sociais, ambientais e climáticos para concessão de crédito rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5081"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.081
 

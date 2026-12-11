@@ -1,15 +1,20 @@
 ---
-id: "circular-2336"
+id: "bcb:circular:2336"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2336"
 titulo: "Circular Nº 2.336"
-data_publicacao: "1993-07-14"
+data: "1993-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90. DISPENSA A EMISSÃO DE CERTIFICADO NAS AUTORIZAÇÕES PARA OPERAR NO SISTEMA DE CONSÓRCIO E ADOTA OUTRAS PROVIDÊNCIAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2336"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-14"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90. DISPENSA A EMISSÃO DE CERTIFICADO NAS AUTORIZAÇÕES PARA OPERAR NO SISTEMA DE CONSÓRCIO E ADOTA OUTRAS PROVIDÊNCIAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2336"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.336
 

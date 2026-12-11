@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44469"
+id: "bcb:comunicado:44469"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44469"
 titulo: "Comunicado N° 44.469"
-data_publicacao: "2026-01-02"
+data: "2026-01-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Legal (TLm), o Fator Selicm e o Fator IPCAm referentes a janeiro de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44469"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-01-02"
 ementa: "Divulga a Taxa Legal (TLm), o Fator Selicm e o Fator IPCAm referentes a janeiro de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44469"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.469
 

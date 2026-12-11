@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28223"
+id: "bcb:comunicado:28223"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28223"
 titulo: "Comunicado Nº 28.223"
-data_publicacao: "2015-07-29"
+data: "2015-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade doa BANESTES Distribuidora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28223"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-07-29"
 ementa: "Divulga Declaração de Propósito de responsabilidade doa BANESTES Distribuidora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28223"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.223
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22204"
+id: "bcb:comunicado:22204"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22204"
 titulo: "Comunicado Nº 22.204"
-data_publicacao: "2012-03-28"
+data: "2012-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na TOV Corretora de Câmbio, Títulos e Valores Mobiliários Ltda"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22204"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-28"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na TOV Corretora de Câmbio, Títulos e Valores Mobiliários Ltda"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22204"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.204
 

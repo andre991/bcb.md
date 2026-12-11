@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23863"
+id: "bcb:comunicado:23863"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23863"
 titulo: "Comunicado Nº 23.863"
-data_publicacao: "2013-05-03"
+data: "2013-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão do Vale do Paranapanema - Sicoob Credivale"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23863"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-03"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão do Vale do Paranapanema - Sicoob Credivale"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23863"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.863
 

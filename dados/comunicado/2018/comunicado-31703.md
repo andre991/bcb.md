@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31703"
+id: "bcb:comunicado:31703"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31703"
 titulo: "Comunicado N° 31.703"
-data_publicacao: "2018-02-27"
+data: "2018-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito Coocrelivre - Sicoob Coocrelivre."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31703"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-02-27"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito Coocrelivre - Sicoob Coocrelivre."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31703"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.703
 

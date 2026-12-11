@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20778"
+id: "bcb:comunicado:20778"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20778"
 titulo: "COMUNICADO N. 020778"
-data_publicacao: "2011-03-24"
+data: "2011-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Mútuo dos Profissionais da Área da Saúde e dos Empresários do Setor Industrial Associados ao SINBI da Alta Noroeste de São Paulo - Sicredi Alta Noroeste SP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20778"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-24"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Mútuo dos Profissionais da Área da Saúde e dos Empresários do Setor Industrial Associados ao SINBI da Alta Noroeste de São Paulo - Sicredi Alta Noroeste SP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20778"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020778
 

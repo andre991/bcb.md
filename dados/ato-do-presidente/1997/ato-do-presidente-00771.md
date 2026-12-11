@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-771"
+id: "bcb:ato-do-presidente:771"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "771"
 titulo: "ATO-PRESI N. 000771"
-data_publicacao: "1997-12-10"
+data: "1997-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida pelo Ato PRESI N. 629, de 21.02.97, publica- do no Diario Oficial da Uniao de 24.02.97, a ATIVACAO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 96.172.069/0001-71), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=771"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-10"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida pelo Ato PRESI N. 629, de 21.02.97, publica- do no Diario Oficial da Uniao de 24.02.97, a ATIVACAO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 96.172.069/0001-71), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=771"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000771
 

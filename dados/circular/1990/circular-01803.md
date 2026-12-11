@@ -1,15 +1,20 @@
 ---
-id: "circular-1803"
+id: "bcb:circular:1803"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1803"
 titulo: "Circular Nº 1.803"
-data_publicacao: "1990-08-16"
+data: "1990-08-16"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE A CONCESSÃO DE ADIANTAMENTOS, POR INSTITUIÇÕES DO EXTERIOR, PARA O FINANCIAMENTO À PRÉ-EXPORTAÇÃO BRASILEIRA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1803"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-16"
 ementa: "DISPÕE SOBRE A CONCESSÃO DE ADIANTAMENTOS, POR INSTITUIÇÕES DO EXTERIOR, PARA O FINANCIAMENTO À PRÉ-EXPORTAÇÃO BRASILEIRA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1803"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.803
 

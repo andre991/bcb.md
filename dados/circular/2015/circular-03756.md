@@ -1,15 +1,20 @@
 ---
-id: "circular-3756"
+id: "bcb:circular:3756"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3756"
 titulo: "Circular Nº 3.756"
-data_publicacao: "2015-05-28"
+data: "2015-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.569, de 22 de dezembro de 2011, que define as regras do recolhimento compulsório sobre recursos a prazo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3756"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-28"
 ementa: "Altera a Circular nº 3.569, de 22 de dezembro de 2011, que define as regras do recolhimento compulsório sobre recursos a prazo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3756"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.756
 

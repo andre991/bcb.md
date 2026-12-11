@@ -1,14 +1,18 @@
 ---
-id: "comunicado-21573"
+id: "bcb:comunicado:21573"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21573"
 titulo: "COMUNICADO N. 021573"
-data_publicacao: "2011-10-13"
+data: "2011-10-13"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21573"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-10-13"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21573"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021573
 

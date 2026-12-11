@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33453"
+id: "bcb:comunicado:33453"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33453"
 titulo: "Comunicado N° 33.453"
-data_publicacao: "2019-04-24"
+data: "2019-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento e Desenvolvimento do Estado do Piauí S.A. PIAUÍ FOMENTO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33453"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-24"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento e Desenvolvimento do Estado do Piauí S.A. PIAUÍ FOMENTO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33453"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.453
 

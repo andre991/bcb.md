@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-281"
+id: "bcb:instrucao-normativa-bcb:281"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "281"
 titulo: "Instrução Normativa BCB N° 281"
-data_publicacao: "2022-04-18"
+data: "2022-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o início de vigência de dispositivos previstos nas Instruções Normativas BCB ns. 240, de 11 de março de 2022, 241 e 242, ambas de 14 de março de 2022, que tratam do recolhimento compulsório sobre recursos de depósitos de poupança, do recolhimento compulsório sobre recursos à vista e da revogação de normativos do recolhimento compulsório."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=281"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-04-18"
 ementa: "Altera o início de vigência de dispositivos previstos nas Instruções Normativas BCB ns. 240, de 11 de março de 2022, 241 e 242, ambas de 14 de março de 2022, que tratam do recolhimento compulsório sobre recursos de depósitos de poupança, do recolhimento compulsório sobre recursos à vista e da revogação de normativos do recolhimento compulsório."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=281"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 281
 

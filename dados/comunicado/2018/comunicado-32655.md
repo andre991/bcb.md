@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32655"
+id: "bcb:comunicado:32655"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32655"
 titulo: "Comunicado N° 32.655"
-data_publicacao: "2018-10-09"
+data: "2018-10-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Elite Corretora de Câmbio e Valores Mobiliários Ltda."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32655"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-10-09"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Elite Corretora de Câmbio e Valores Mobiliários Ltda."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32655"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.655
 

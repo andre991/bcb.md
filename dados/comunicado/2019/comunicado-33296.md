@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33296"
+id: "bcb:comunicado:33296"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33296"
 titulo: "Comunicado N° 33.296"
-data_publicacao: "2019-03-21"
+data: "2019-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco de Desenvolvimento de Minas Gerais S.A. BDMG."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33296"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-03-21"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco de Desenvolvimento de Minas Gerais S.A. BDMG."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33296"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.296
 

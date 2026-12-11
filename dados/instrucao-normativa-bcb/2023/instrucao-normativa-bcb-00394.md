@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-394"
+id: "bcb:instrucao-normativa-bcb:394"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "394"
 titulo: "Instrução Normativa BCB N° 394"
-data_publicacao: "2023-06-23"
+data: "2023-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa nº 101, de 26 de abril de 2021, que dispõe sobre os procedimentos para a remessa das informações relativas às exposições ao risco de mercado, ao risco de variação das taxas de juros em instrumentos classificados na carteira bancária (IRRBB) e às exposições referentes à apuração dos Ativos Ponderados pelo Risco (RWA) para risco de mercado, utilizados para fins de cálculo dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I, de Capital Principal e do Adicional de Capital Principal, de que trata a Resolução BCB nº 84, de 31 de março 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=394"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-06-23"
 ementa: "Altera a Instrução Normativa nº 101, de 26 de abril de 2021, que dispõe sobre os procedimentos para a remessa das informações relativas às exposições ao risco de mercado, ao risco de variação das taxas de juros em instrumentos classificados na carteira bancária (IRRBB) e às exposições referentes à apuração dos Ativos Ponderados pelo Risco (RWA) para risco de mercado, utilizados para fins de cálculo dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I, de Capital Principal e do Adicional de Capital Principal, de que trata a Resolução BCB nº 84, de 31 de março 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=394"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 394
 

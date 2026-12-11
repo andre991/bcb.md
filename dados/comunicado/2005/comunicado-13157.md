@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13157"
+id: "bcb:comunicado:13157"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13157"
 titulo: "COMUNICADO N. 013157"
-data_publicacao: "2005-03-23"
+data: "2005-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga informações sobre o projeto Cadastro de Clientes do Sistema Financeiro Nacional - CCS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13157"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-23"
 ementa: "Divulga informações sobre o projeto Cadastro de Clientes do Sistema Financeiro Nacional - CCS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13157"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013157
 

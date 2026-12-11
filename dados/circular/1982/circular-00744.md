@@ -1,15 +1,20 @@
 ---
-id: "circular-744"
+id: "bcb:circular:744"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "744"
 titulo: "Circular Nº 744"
-data_publicacao: "1982-11-10"
+data: "1982-11-10"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica que foram consolidadas no capítulo 31 do MCR as normas aplicáveis à linha de crédito rural do Programa Nacional do Calcário Agrícola (PROCAL)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=744"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-11-10"
 ementa: "Comunica que foram consolidadas no capítulo 31 do MCR as normas aplicáveis à linha de crédito rural do Programa Nacional do Calcário Agrícola (PROCAL)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=744"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 744
 

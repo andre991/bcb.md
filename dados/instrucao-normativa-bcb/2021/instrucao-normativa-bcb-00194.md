@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-194"
+id: "bcb:instrucao-normativa-bcb:194"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "194"
 titulo: "Instrução Normativa BCB N° 194"
-data_publicacao: "2021-12-03"
+data: "2021-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos de remessa da Estatística Bancária Mensal e da Estatística Bancária Global pelos bancos comerciais, bancos múltiplos com carteira comercial e pela Caixa Econômica Federal."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=194"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-03"
 ementa: "Estabelece procedimentos de remessa da Estatística Bancária Mensal e da Estatística Bancária Global pelos bancos comerciais, bancos múltiplos com carteira comercial e pela Caixa Econômica Federal."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=194"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 194
 

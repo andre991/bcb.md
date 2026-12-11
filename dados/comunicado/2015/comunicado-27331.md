@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27331"
+id: "bcb:comunicado:27331"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27331"
 titulo: "Comunicado Nº 27.331"
-data_publicacao: "2015-02-27"
+data: "2015-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de assunção de controle Societário Consorcio Nacional Proeste Divelpa Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27331"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-02-27"
 ementa: "Divulga Declaração de Propósito de assunção de controle Societário Consorcio Nacional Proeste Divelpa Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27331"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.331
 

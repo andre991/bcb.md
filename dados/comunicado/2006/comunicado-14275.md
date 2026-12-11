@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14275"
+id: "bcb:comunicado:14275"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14275"
 titulo: "COMUNICADO N. 014275"
-data_publicacao: "2006-03-15"
+data: "2006-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 14 de março de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14275"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-15"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 14 de março de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14275"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014275
 

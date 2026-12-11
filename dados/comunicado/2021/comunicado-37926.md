@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37926"
+id: "bcb:comunicado:37926"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37926"
 titulo: "Comunicado N° 37.926"
-data_publicacao: "2021-11-16"
+data: "2021-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições de pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37926"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-11-16"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições de pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37926"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.926
 

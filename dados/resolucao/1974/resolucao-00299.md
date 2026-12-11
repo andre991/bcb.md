@@ -1,15 +1,20 @@
 ---
-id: "resolucao-299"
+id: "bcb:resolucao:299"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "299"
 titulo: "Resolução Nº 299"
-data_publicacao: "1974-08-29"
+data: "1974-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "AUTORIZA O LEVANTAMENTO TEMPORARIO DA PROIBICAO DE QUE TRATA O DECRETO-LEI 1290, DE 03/12/73, EXCLUSIVAMENTE PARA A APLICACAO DE DISPONIBILIDADES FINANCEIRAS EM DEPOSITOS A PRAZO FIXO, COM OU SEM EMISSAO DE CERTIFICADO, EM INSTITUICOES FINANCEIRAS AUTORIZADAS. APLICACOES SOMENTE PODERAO SER RESGATADAS NOS SEUS RESPECTIVOS VENCIMENTOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=299"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-08-29"
 ementa: "AUTORIZA O LEVANTAMENTO TEMPORARIO DA PROIBICAO DE QUE TRATA O DECRETO-LEI 1290, DE 03/12/73, EXCLUSIVAMENTE PARA A APLICACAO DE DISPONIBILIDADES FINANCEIRAS EM DEPOSITOS A PRAZO FIXO, COM OU SEM EMISSAO DE CERTIFICADO, EM INSTITUICOES FINANCEIRAS AUTORIZADAS. APLICACOES SOMENTE PODERAO SER RESGATADAS NOS SEUS RESPECTIVOS VENCIMENTOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=299"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 299
 

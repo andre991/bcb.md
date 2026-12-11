@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4444"
+id: "bcb:comunicado:4444"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4444"
 titulo: "COMUNICADO N. 004444"
-data_publicacao: "1995-02-10"
+data: "1995-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas de instituicoes financeiras para compra de Bonus do Banco Central do Brasil (BBC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4444"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-02-10"
 ementa: "Divulga condicoes para acolhimento de propostas de instituicoes financeiras para compra de Bonus do Banco Central do Brasil (BBC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4444"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004444
 

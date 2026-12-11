@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19259"
+id: "bcb:comunicado:19259"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19259"
 titulo: "COMUNICADO N. 019259"
-data_publicacao: "2010-01-12"
+data: "2010-01-12"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Mensagens e de Ar- quivos da RSFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19259"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-01-12"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Mensagens e de Ar- quivos da RSFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19259"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019259
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2064"
+id: "bcb:carta-circular:2064"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2064"
 titulo: "Carta Circular Nº 2.064"
-data_publicacao: "1990-04-11"
+data: "1990-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece taxa de câmbio para conversão, em investimento, de empréstimos ou financiamentos externos e de rendimentos e créditos remissíveis."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2064"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-11"
 ementa: "Estabelece taxa de câmbio para conversão, em investimento, de empréstimos ou financiamentos externos e de rendimentos e créditos remissíveis."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2064"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.064
 

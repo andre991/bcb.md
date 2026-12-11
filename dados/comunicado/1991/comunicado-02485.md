@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2485"
+id: "bcb:comunicado:2485"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2485"
 titulo: "COMUNICADO N. 002485"
-data_publicacao: "1991-08-01"
+data: "1991-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "PRESTA ESCLARECIMENTO A RESPEITO DO CA- PITULO 6 DO MANUAL DE CREDITO AGROIN- DUSTRIAL (MCA)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2485"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-01"
 ementa: "PRESTA ESCLARECIMENTO A RESPEITO DO CA- PITULO 6 DO MANUAL DE CREDITO AGROIN- DUSTRIAL (MCA)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2485"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002485
 

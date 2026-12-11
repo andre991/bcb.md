@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3170"
+id: "bcb:resolucao:3170"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3170"
 titulo: "Resolução Nº 3.170"
-data_publicacao: "2004-01-30"
+data: "2004-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução 3.081, de 2003, que disciplina a prestação de serviços de auditoria independente para as instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e para as câmaras e prestadores de serviços de compensação e de liquidação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3170"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-01-30"
 ementa: "Altera a Resolução 3.081, de 2003, que disciplina a prestação de serviços de auditoria independente para as instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e para as câmaras e prestadores de serviços de compensação e de liquidação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3170"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.170
 

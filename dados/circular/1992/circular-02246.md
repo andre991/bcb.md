@@ -1,15 +1,20 @@
 ---
-id: "circular-2246"
+id: "bcb:circular:2246"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2246"
 titulo: "Circular Nº 2.246"
-data_publicacao: "1992-11-05"
+data: "1992-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece a obrigatoriedade da elaboração e remessa de demonstrações financeiras e fixa critérios de avaliação e apropriação contábeis para empresas em liquidação extrajudicial."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2246"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-11-05"
 ementa: "Estabelece a obrigatoriedade da elaboração e remessa de demonstrações financeiras e fixa critérios de avaliação e apropriação contábeis para empresas em liquidação extrajudicial."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2246"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.246
 

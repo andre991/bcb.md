@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-395"
+id: "bcb:resolucao-bcb:395"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "395"
 titulo: "Resolução BCB N° 395"
-data_publicacao: "2024-06-26"
+data: "2024-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Resoluções BCB ns. 319, de 18 de maio de 2023, 313, de 26 de abril de 2023, e 229, de 12 de maio de 2022, para manter a harmonia com a apuração da parcela dos ativos ponderados pelo risco - RWA relativa às exposições ao risco de crédito dos instrumentos financeiros classificados na carteira de negociação - RWADRC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=395"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-06-26"
 ementa: "Altera as Resoluções BCB ns. 319, de 18 de maio de 2023, 313, de 26 de abril de 2023, e 229, de 12 de maio de 2022, para manter a harmonia com a apuração da parcela dos ativos ponderados pelo risco - RWA relativa às exposições ao risco de crédito dos instrumentos financeiros classificados na carteira de negociação - RWADRC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=395"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 395
 

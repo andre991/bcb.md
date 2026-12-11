@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-446"
+id: "bcb:instrucao-normativa-bcb:446"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "446"
 titulo: "Instrução Normativa BCB N° 446"
-data_publicacao: "2023-12-22"
+data: "2023-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a redação da Carta Circular n. 3.850, de 19 de dezembro de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=446"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-12-22"
 ementa: "Altera a redação da Carta Circular n. 3.850, de 19 de dezembro de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=446"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 446
 

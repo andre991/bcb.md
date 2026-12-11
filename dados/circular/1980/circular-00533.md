@@ -1,15 +1,20 @@
 ---
-id: "circular-533"
+id: "bcb:circular:533"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "533"
 titulo: "Circular Nº 533"
-data_publicacao: "1980-05-15"
+data: "1980-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - FINANCIAMENTOS DE CUSTEIO DASAFRA DE TRIGO DE 1980 - COBERTURA PELO PROAGRO - ALTERA A CIRCULAR512, DE 14/03/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=533"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-05-15"
 ementa: "CREDITO RURAL - FINANCIAMENTOS DE CUSTEIO DASAFRA DE TRIGO DE 1980 - COBERTURA PELO PROAGRO - ALTERA A CIRCULAR512, DE 14/03/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=533"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 533
 

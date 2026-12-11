@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17184"
+id: "bcb:comunicado:17184"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17184"
 titulo: "COMUNICADO N. 017184"
-data_publicacao: "2008-07-30"
+data: "2008-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de assunção de controle societário e de pretendentes a cargos na administração da 3 Pirâmides Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17184"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-30"
 ementa: "Divulga Declaração de Propósito de assunção de controle societário e de pretendentes a cargos na administração da 3 Pirâmides Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17184"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017184
 

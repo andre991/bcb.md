@@ -1,14 +1,18 @@
 ---
-id: "comunicado-20115"
+id: "bcb:comunicado:20115"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20115"
 titulo: "COMUNICADO N. 020115"
-data_publicacao: "2010-09-08"
+data: "2010-09-08"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20115"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-09-08"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20115"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020115
 

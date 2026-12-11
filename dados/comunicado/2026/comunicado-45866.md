@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45866"
+id: "bcb:comunicado:45866"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45866"
 titulo: "Comunicado N° 45.866"
-data_publicacao: "2026-09-03"
+data: "2026-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a decretação da liquidação extrajudicial da Trustee Distribuidora de Títulos e Valores Mobiliários Ltda., a nomeação da liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores da instituição."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45866"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-09-03"
 ementa: "Comunica a decretação da liquidação extrajudicial da Trustee Distribuidora de Títulos e Valores Mobiliários Ltda., a nomeação da liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores da instituição."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45866"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.866
 

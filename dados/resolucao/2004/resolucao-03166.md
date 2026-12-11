@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3166"
+id: "bcb:resolucao:3166"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3166"
 titulo: "Resolução Nº 3.166"
-data_publicacao: "2004-01-29"
+data: "2004-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a comprovação da origem de recursos destinados à subscrição de aumento de capital em espécie das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3166"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-01-29"
 ementa: "Dispõe sobre a comprovação da origem de recursos destinados à subscrição de aumento de capital em espécie das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3166"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.166
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19573"
+id: "bcb:comunicado:19573"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19573"
 titulo: "COMUNICADO N. 019573"
-data_publicacao: "2010-04-12"
+data: "2010-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Zico Corretora de Câmbio Ltda. e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19573"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-12"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Zico Corretora de Câmbio Ltda. e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19573"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019573
 

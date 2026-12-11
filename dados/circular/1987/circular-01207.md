@@ -1,15 +1,20 @@
 ---
-id: "circular-1207"
+id: "bcb:circular:1207"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1207"
 titulo: "Circular Nº 1.207"
-data_publicacao: "1987-07-17"
+data: "1987-07-17"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - PROPOE A REVOGACAO DA OBRIGATORIEDADE DE RETENCAO DE VALORES NAO APLICADOS PELAS INSTITUICOES FINANCEIRAS NO SANEAMENTO DE COOPERATIVAS DE PRODUTORES RURAIS, CONFORME ESTABELECE O MCR 18-4-9, COM A CONSEQUENTE DEVOLUCAO DESSES VALORES, POR NAO TEREM SIDO APRESENTADAS NOVAS PROPOSTAS DE SANEAMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1207"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-07-17"
 ementa: "CREDITO RURAL - PROPOE A REVOGACAO DA OBRIGATORIEDADE DE RETENCAO DE VALORES NAO APLICADOS PELAS INSTITUICOES FINANCEIRAS NO SANEAMENTO DE COOPERATIVAS DE PRODUTORES RURAIS, CONFORME ESTABELECE O MCR 18-4-9, COM A CONSEQUENTE DEVOLUCAO DESSES VALORES, POR NAO TEREM SIDO APRESENTADAS NOVAS PROPOSTAS DE SANEAMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1207"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.207
 

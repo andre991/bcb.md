@@ -1,15 +1,20 @@
 ---
-id: "circular-2535"
+id: "bcb:circular:2535"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2535"
 titulo: "Circular Nº 2.535"
-data_publicacao: "1995-01-19"
+data: "1995-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para o registro contábil de recebimentos e pagamentos por conta de terceiros."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2535"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-19"
 ementa: "Estabelece procedimentos para o registro contábil de recebimentos e pagamentos por conta de terceiros."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2535"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.535
 

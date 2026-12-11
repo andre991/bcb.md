@@ -1,15 +1,20 @@
 ---
-id: "circular-793"
+id: "bcb:circular:793"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "793"
 titulo: "Circular Nº 793"
-data_publicacao: "1983-07-06"
+data: "1983-07-06"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUICOES FINANCEIRAS E SOCIEDADES DE ARRENDAMENTO MERCANTIL - EXPANSAO DO LIMITE DE OPERACOES CONCEDIDAS AO SETOR PUBLICO - FIXACAO DE TETO - COMPLEMENTACAO DA RESOLUCAO 831, DE 19/06/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=793"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-07-06"
 ementa: "INSTITUICOES FINANCEIRAS E SOCIEDADES DE ARRENDAMENTO MERCANTIL - EXPANSAO DO LIMITE DE OPERACOES CONCEDIDAS AO SETOR PUBLICO - FIXACAO DE TETO - COMPLEMENTACAO DA RESOLUCAO 831, DE 19/06/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=793"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 793
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1095"
+id: "bcb:circular:1095"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1095"
 titulo: "Circular Nº 1.095"
-data_publicacao: "1986-12-10"
+data: "1986-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "ACOMPANHAMENTO E AVALIACAO DO DESEMPENHO DAS INSTITUICOES DOS MERCADOS FINANCEIROS E DE CAPITAIS - RACIONALIZACAO DOS METODOS E PROCEDIMENTOS DE TRABALHO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1095"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-12-10"
 ementa: "ACOMPANHAMENTO E AVALIACAO DO DESEMPENHO DAS INSTITUICOES DOS MERCADOS FINANCEIROS E DE CAPITAIS - RACIONALIZACAO DOS METODOS E PROCEDIMENTOS DE TRABALHO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1095"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.095
 

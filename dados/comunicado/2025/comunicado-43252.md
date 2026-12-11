@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43252"
+id: "bcb:comunicado:43252"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43252"
 titulo: "Comunicado N° 43.252"
-data_publicacao: "2025-06-02"
+data: "2025-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em integrar o grupo de controle de administradora de consórcio, conforme consta do pedido de autorização para alteração de controle de 23 de dezembro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43252"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-02"
 ementa: "Divulga nome de pessoa com interesse em integrar o grupo de controle de administradora de consórcio, conforme consta do pedido de autorização para alteração de controle de 23 de dezembro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43252"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.252
 

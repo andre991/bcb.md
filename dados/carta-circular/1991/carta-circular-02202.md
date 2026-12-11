@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2202"
+id: "bcb:carta-circular:2202"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2202"
 titulo: "Carta Circular Nº 2.202"
-data_publicacao: "1991-08-22"
+data: "1991-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE A RESPEITO DO CONTIDO NA CIRCULAR 2018, DE 15/08/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2202"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-22"
 ementa: "ESCLARECE A RESPEITO DO CONTIDO NA CIRCULAR 2018, DE 15/08/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2202"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.202
 

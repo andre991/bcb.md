@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3813"
+id: "bcb:carta-circular:3813"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3813"
 titulo: "Carta Circular N° 3.813"
-data_publicacao: "2017-04-07"
+data: "2017-04-07"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a identificação de depositante para fins de abertura de contas de depósitos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3813"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-04-07"
 ementa: "Esclarece sobre a identificação de depositante para fins de abertura de contas de depósitos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3813"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.813
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3767"
+id: "bcb:resolucao:3767"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3767"
 titulo: "Resolução Nº 3.767"
-data_publicacao: "2009-07-29"
+data: "2009-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera normas do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3767"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-29"
 ementa: "Altera normas do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3767"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.767
 

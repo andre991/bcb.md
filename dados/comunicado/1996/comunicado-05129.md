@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5129"
+id: "bcb:comunicado:5129"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5129"
 titulo: "COMUNICADO N. 005129"
-data_publicacao: "1996-05-17"
+data: "1996-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Informa atualizacao de manual."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5129"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-05-17"
 ementa: "Informa atualizacao de manual."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5129"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005129
 

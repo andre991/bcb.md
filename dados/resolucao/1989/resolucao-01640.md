@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1640"
+id: "bcb:resolucao:1640"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1640"
 titulo: "Resolução Nº 1.640"
-data_publicacao: "1989-09-13"
+data: "1989-09-13"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL E AGROINDUSTRIAL - ATUALIZACAO MONETARIA DOS DESEMBOLSOS EM FINANCIAMENTOS DE CREDITO RURAL E AGROINDUSTRIAL. VER VOTO BCB 700/89."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1640"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-09-13"
 ementa: "CREDITO RURAL E AGROINDUSTRIAL - ATUALIZACAO MONETARIA DOS DESEMBOLSOS EM FINANCIAMENTOS DE CREDITO RURAL E AGROINDUSTRIAL. VER VOTO BCB 700/89."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1640"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.640
 

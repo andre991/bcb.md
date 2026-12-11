@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40631"
+id: "bcb:comunicado:40631"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40631"
 titulo: "Comunicado N° 40.631"
-data_publicacao: "2023-09-05"
+data: "2023-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para conclusão de inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40631"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-09-05"
 ementa: "Prorroga o prazo para conclusão de inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40631"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.631
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-222"
+id: "bcb:resolucao-bcb:222"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "222"
 titulo: "Resolução BCB N° 222"
-data_publicacao: "2022-03-30"
+data: "2022-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o tratamento de registro de reclamações no âmbito do Sistema de Registro de Demandas do Cidadão (RDR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=222"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-30"
 ementa: "Dispõe sobre o tratamento de registro de reclamações no âmbito do Sistema de Registro de Demandas do Cidadão (RDR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=222"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 222
 

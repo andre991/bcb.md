@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40874"
+id: "bcb:comunicado:40874"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40874"
 titulo: "Comunicado N° 40.874"
-data_publicacao: "2023-11-06"
+data: "2023-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica acerca das condições e prazos estabelecidos no art. 9º da Lei nº 14.478, de 21 de dezembro de 2022, para adequação das prestadoras de serviços de ativos virtuais que estiverem em atividade, relativamente ao atendimento das disposições dessa Lei e das normas estabelecidas pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40874"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-11-06"
 ementa: "Comunica acerca das condições e prazos estabelecidos no art. 9º da Lei nº 14.478, de 21 de dezembro de 2022, para adequação das prestadoras de serviços de ativos virtuais que estiverem em atividade, relativamente ao atendimento das disposições dessa Lei e das normas estabelecidas pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40874"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.874
 

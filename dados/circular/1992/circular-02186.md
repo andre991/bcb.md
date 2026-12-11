@@ -1,15 +1,20 @@
 ---
-id: "circular-2186"
+id: "bcb:circular:2186"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2186"
 titulo: "Circular Nº 2.186"
-data_publicacao: "1992-06-11"
+data: "1992-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre aplicação de recursos dos depósitos especiais remunerados."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2186"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-06-11"
 ementa: "Dispõe sobre aplicação de recursos dos depósitos especiais remunerados."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2186"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.186
 

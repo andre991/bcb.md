@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8937"
+id: "bcb:comunicado:8937"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8937"
 titulo: "COMUNICADO N. 008937"
-data_publicacao: "2001-10-11"
+data: "2001-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Turfa Distribuidora de Titulos e Valores Mobiliarios S.A. _ em constituicao"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8937"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-10-11"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Turfa Distribuidora de Titulos e Valores Mobiliarios S.A. _ em constituicao"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8937"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008937
 

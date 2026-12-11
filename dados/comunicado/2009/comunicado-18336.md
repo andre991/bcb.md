@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18336"
+id: "bcb:comunicado:18336"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18336"
 titulo: "COMUNICADO N. 018336"
-data_publicacao: "2009-04-15"
+data: "2009-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos para a remessa de informações em meio eletrônico, solicitadas pela CPI-ONGs, em meio eletrônico."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18336"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-15"
 ementa: "Divulga os procedimentos para a remessa de informações em meio eletrônico, solicitadas pela CPI-ONGs, em meio eletrônico."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18336"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018336
 

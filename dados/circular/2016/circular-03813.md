@@ -1,15 +1,20 @@
 ---
-id: "circular-3813"
+id: "bcb:circular:3813"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3813"
 titulo: "Circular N° 3.813"
-data_publicacao: "2016-11-23"
+data: "2016-11-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Circulares ns. 3.690 e 3.691, ambas de 16 de dezembro de 2013, quanto à conversão em reais dos gastos realizados em moeda estrangeira por meio de cartões de crédito de uso internacional e à forma de pagamento de operações com o exterior."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3813"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-11-23"
 ementa: "Altera as Circulares ns. 3.690 e 3.691, ambas de 16 de dezembro de 2013, quanto à conversão em reais dos gastos realizados em moeda estrangeira por meio de cartões de crédito de uso internacional e à forma de pagamento de operações com o exterior."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3813"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.813
 

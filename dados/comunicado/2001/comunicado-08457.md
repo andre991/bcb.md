@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8457"
+id: "bcb:comunicado:8457"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8457"
 titulo: "COMUNICADO N. 008457"
-data_publicacao: "2001-05-21"
+data: "2001-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Sudameris Corretora de Cambio e Valores Mobiliarios S/A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8457"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-05-21"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Sudameris Corretora de Cambio e Valores Mobiliarios S/A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8457"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008457
 

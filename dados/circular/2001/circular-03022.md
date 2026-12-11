@@ -1,15 +1,20 @@
 ---
-id: "circular-3022"
+id: "bcb:circular:3022"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3022"
 titulo: "Circular Nº 3.022"
-data_publicacao: "2001-01-11"
+data: "2001-01-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relação das instituições financeiras integrantes da amostra constituída para fins de cálculo da Taxa Referencial - TR e da Taxa Básica Financeira - TBF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3022"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-01-11"
 ementa: "Divulga relação das instituições financeiras integrantes da amostra constituída para fins de cálculo da Taxa Referencial - TR e da Taxa Básica Financeira - TBF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3022"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.022
 

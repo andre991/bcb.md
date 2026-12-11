@@ -1,15 +1,20 @@
 ---
-id: "circular-1899"
+id: "bcb:circular:1899"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1899"
 titulo: "Circular Nº 1.899"
-data_publicacao: "1991-02-19"
+data: "1991-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "DIVIDA MOBILIARIA DOS ESTADOS - AUTORIZACAO PARA O BANCO CENTRAL EMITIR LETRAS DO BANCO CENTRAL (LBC) E VENDER A TERMO A INSTITUICOES FINANCEIRAS ESTADUAIS PELO PRAZO MAXIMO DE 60 DIAS - REVOGACAO DA RESOLUCAO 1788, DE 18/02/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1899"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-19"
 ementa: "DIVIDA MOBILIARIA DOS ESTADOS - AUTORIZACAO PARA O BANCO CENTRAL EMITIR LETRAS DO BANCO CENTRAL (LBC) E VENDER A TERMO A INSTITUICOES FINANCEIRAS ESTADUAIS PELO PRAZO MAXIMO DE 60 DIAS - REVOGACAO DA RESOLUCAO 1788, DE 18/02/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1899"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.899
 

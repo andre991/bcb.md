@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39727"
+id: "bcb:comunicado:39727"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39727"
 titulo: "Comunicado N° 39.727"
-data_publicacao: "2023-01-25"
+data: "2023-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/03/2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39727"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-01-25"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/03/2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39727"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.727
 

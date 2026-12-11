@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-814"
+id: "bcb:ato-do-presidente:814"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "814"
 titulo: "ATO-PRESI N. 000814"
-data_publicacao: "1998-06-03"
+data: "1998-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetido, pelo Ato PRESI N. 496, de 21.03.96, publi- cado no Diario Oficial da Uniao de 22.03.96, o BANCO DRACMA S.A. (CGC n. 17.348.152/0001-82), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=814"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-06-03"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetido, pelo Ato PRESI N. 496, de 21.03.96, publi- cado no Diario Oficial da Uniao de 22.03.96, o BANCO DRACMA S.A. (CGC n. 17.348.152/0001-82), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=814"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000814
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3312"
+id: "bcb:circular:3312"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3312"
 titulo: "Circular Nº 3.312"
-data_publicacao: "2006-02-02"
+data: "2006-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "Faculta a realização de operações compromissadas tendo por objeto obrigações emitidas pela IFC International Finance Corporation e revoga a Circular 3.265, de 2004."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3312"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-02-02"
 ementa: "Faculta a realização de operações compromissadas tendo por objeto obrigações emitidas pela IFC International Finance Corporation e revoga a Circular 3.265, de 2004."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3312"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.312
 

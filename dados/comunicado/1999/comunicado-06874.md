@@ -1,14 +1,18 @@
 ---
-id: "comunicado-6874"
+id: "bcb:comunicado:6874"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6874"
 titulo: "COMUNICADO N. 006874"
-data_publicacao: "1999-07-28"
+data: "1999-07-28"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6874"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-07-28"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6874"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006874
 

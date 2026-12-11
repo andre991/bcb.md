@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16881"
+id: "bcb:comunicado:16881"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16881"
 titulo: "COMUNICADO N. 016881"
-data_publicacao: "2008-05-12"
+data: "2008-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Bradesco BBI S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16881"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-12"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Bradesco BBI S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16881"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016881
 

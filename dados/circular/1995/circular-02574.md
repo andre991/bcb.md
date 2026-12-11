@@ -1,15 +1,20 @@
 ---
-id: "circular-2574"
+id: "bcb:circular:2574"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2574"
 titulo: "Circular Nº 2.574"
-data_publicacao: "1995-05-24"
+data: "1995-05-24"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa novo prazo para formalização das renegociações de dívidas de mutuários do PRODECER, nos termos estabelecidos na Resolução nº 2.017, de 23.09.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2574"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-24"
 ementa: "Fixa novo prazo para formalização das renegociações de dívidas de mutuários do PRODECER, nos termos estabelecidos na Resolução nº 2.017, de 23.09.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2574"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.574
 

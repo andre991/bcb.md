@@ -1,15 +1,20 @@
 ---
-id: "circular-1234"
+id: "bcb:circular:1234"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1234"
 titulo: "Circular Nº 1.234"
-data_publicacao: "1987-09-22"
+data: "1987-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Define critério para direcionamento das aplicações dos Fundos de Aplicações de Curto Prazo e a manutenção dos títulos privados em carteira até a data de seu vencimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1234"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-09-22"
 ementa: "Define critério para direcionamento das aplicações dos Fundos de Aplicações de Curto Prazo e a manutenção dos títulos privados em carteira até a data de seu vencimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1234"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.234
 

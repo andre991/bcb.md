@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-167"
+id: "bcb:instrucao-normativa-bcb:167"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "167"
 titulo: "Instrução Normativa BCB N° 167"
-data_publicacao: "2021-10-08"
+data: "2021-10-08"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 123, de 2021, para estabelecer novos prazos para remessa dos documentos 9800 e 9805 e possibilitar o envio de documentos sem valores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=167"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-08"
 ementa: "Altera a Instrução Normativa BCB nº 123, de 2021, para estabelecer novos prazos para remessa dos documentos 9800 e 9805 e possibilitar o envio de documentos sem valores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=167"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 167
 

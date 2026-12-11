@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4567"
+id: "bcb:resolucao:4567"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4567"
 titulo: "Resolução N° 4.567"
-data_publicacao: "2017-04-27"
+data: "2017-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a remessa de informações relativas aos integrantes do grupo de controle e aos administradores das instituições financeiras e das demais instituições autorizadas a funcionar pelo Banco Central do Brasil e sobre a disponibilização de canal para comunicação de indícios de ilicitude relacionados às atividades da instituição."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4567"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-04-27"
 ementa: "Dispõe sobre a remessa de informações relativas aos integrantes do grupo de controle e aos administradores das instituições financeiras e das demais instituições autorizadas a funcionar pelo Banco Central do Brasil e sobre a disponibilização de canal para comunicação de indícios de ilicitude relacionados às atividades da instituição."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4567"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.567
 

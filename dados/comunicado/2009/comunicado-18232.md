@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18232"
+id: "bcb:comunicado:18232"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18232"
 titulo: "COMUNICADO N. 018232"
-data_publicacao: "2009-03-26"
+data: "2009-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores alteração de en- dereço da Cooperativa de Economia e Crédito Mútuo dos Comerciários de Iguatama Ltda. - Em Liquidação Extra- judicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18232"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-26"
 ementa: "Comunica às instituições financeiras e bolsas de valores alteração de en- dereço da Cooperativa de Economia e Crédito Mútuo dos Comerciários de Iguatama Ltda. - Em Liquidação Extra- judicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18232"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018232
 

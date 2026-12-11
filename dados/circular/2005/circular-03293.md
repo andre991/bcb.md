@@ -1,15 +1,20 @@
 ---
-id: "circular-3293"
+id: "bcb:circular:3293"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3293"
 titulo: "Circular Nº 3.293"
-data_publicacao: "2005-09-21"
+data: "2005-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o valor da tarifa \"ad valorem\" a que faz jus instituição custodiante de numerário quando do atendimento à rede bancária."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3293"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-21"
 ementa: "Altera o valor da tarifa \"ad valorem\" a que faz jus instituição custodiante de numerário quando do atendimento à rede bancária."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3293"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.293
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24183"
+id: "bcb:comunicado:24183"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24183"
 titulo: "Comunicado Nº 24.183"
-data_publicacao: "2013-07-11"
+data: "2013-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 10 de julho de 2013."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24183"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-07-11"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 10 de julho de 2013."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24183"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.183
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2331"
+id: "bcb:comunicado:2331"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2331"
 titulo: "COMUNICADO N. 002331"
-data_publicacao: "1991-03-04"
+data: "1991-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE ACERCA DO DISPOSTO NO ART. 48 DO REGULAMENTO ANEXO A CIRCULAR N. 1.903, DE 26.02.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2331"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-03-04"
 ementa: "ESCLARECE ACERCA DO DISPOSTO NO ART. 48 DO REGULAMENTO ANEXO A CIRCULAR N. 1.903, DE 26.02.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2331"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002331
 

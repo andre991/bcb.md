@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32203"
+id: "bcb:comunicado:32203"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32203"
 titulo: "Comunicado N° 32.203"
-data_publicacao: "2018-06-19"
+data: "2018-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da CNF - Administradora de Consórcios Nacional Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32203"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-06-19"
 ementa: "Divulga Declaração de Propósito de responsabilidade da CNF - Administradora de Consórcios Nacional Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32203"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.203
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42961"
+id: "bcb:comunicado:42961"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42961"
 titulo: "Comunicado N° 42.961"
-data_publicacao: "2025-03-19"
+data: "2025-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 18 de março de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42961"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-03-19"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 18 de março de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42961"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.961
 

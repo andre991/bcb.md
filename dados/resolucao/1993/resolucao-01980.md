@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1980"
+id: "bcb:resolucao:1980"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1980"
 titulo: "Resolução Nº 1.980"
-data_publicacao: "1993-04-30"
+data: "1993-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova regulamento que disciplina o direcionamento dos recursos captados pelas entidades integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE) e as operações de financiamento efetuadas no âmbito do Sistema Financeiro da Habitação (SFH)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1980"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-04-30"
 ementa: "Aprova regulamento que disciplina o direcionamento dos recursos captados pelas entidades integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE) e as operações de financiamento efetuadas no âmbito do Sistema Financeiro da Habitação (SFH)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1980"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.980
 

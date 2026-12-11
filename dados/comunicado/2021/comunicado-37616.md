@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37616"
+id: "bcb:comunicado:37616"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37616"
 titulo: "Comunicado N° 37.616"
-data_publicacao: "2021-09-01"
+data: "2021-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade WNT Holding Financeira Ltda. e WNT Fundo de Investimento em Participações Multiestratégia."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37616"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-01"
 ementa: "Divulga Declaração de Propósito de responsabilidade WNT Holding Financeira Ltda. e WNT Fundo de Investimento em Participações Multiestratégia."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37616"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.616
 

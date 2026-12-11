@@ -1,15 +1,20 @@
 ---
-id: "circular-1659"
+id: "bcb:circular:1659"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1659"
 titulo: "Circular Nº 1.659"
-data_publicacao: "1990-04-09"
+data: "1990-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZAÇÃO ECONÔMICA ESCLARECE SOBRE TRANSFERÊNCIA DE TITULARIDADE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1659"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-09"
 ementa: "PLANO DE ESTABILIZAÇÃO ECONÔMICA ESCLARECE SOBRE TRANSFERÊNCIA DE TITULARIDADE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1659"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.659
 

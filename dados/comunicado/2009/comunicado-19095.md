@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19095"
+id: "bcb:comunicado:19095"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19095"
 titulo: "COMUNICADO N. 019095"
-data_publicacao: "2009-11-25"
+data: "2009-11-25"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19095"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-11-25"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19095"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019095
 

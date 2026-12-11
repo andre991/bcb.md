@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1295"
+id: "bcb:resolucao:1295"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1295"
 titulo: "Resolução Nº 1.295"
-data_publicacao: "1987-03-24"
+data: "1987-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE FEMEAS BOVINAS DAS RACAS HOLANDESA, JERSEY, PARDO SUICO E GUERNSEY, (NBM 01-02-01-01 E 01-02-01-02), CUJO DESEMBARACO ADUANEIRO SE EFETUE ATE 31/10/88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1295"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-24"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE FEMEAS BOVINAS DAS RACAS HOLANDESA, JERSEY, PARDO SUICO E GUERNSEY, (NBM 01-02-01-01 E 01-02-01-02), CUJO DESEMBARACO ADUANEIRO SE EFETUE ATE 31/10/88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1295"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.295
 

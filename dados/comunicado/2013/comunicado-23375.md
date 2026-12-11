@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23375"
+id: "bcb:comunicado:23375"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23375"
 titulo: "Comunicado Nº 23.375"
-data_publicacao: "2013-01-16"
+data: "2013-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco de Desenvolvimento do Espírito Santo S.A. - BANDES."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23375"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-16"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco de Desenvolvimento do Espírito Santo S.A. - BANDES."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23375"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.375
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-644"
+id: "bcb:ato-de-diretor:644"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "644"
 titulo: "Ato de Diretor N° 644"
-data_publicacao: "2018-10-17"
+data: "2018-10-17"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa e nomeia liquidante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=644"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-10-17"
 ementa: "Dispensa e nomeia liquidante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=644"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 644
 

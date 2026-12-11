@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4640"
+id: "bcb:comunicado:4640"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4640"
 titulo: "COMUNICADO N. 004640"
-data_publicacao: "1995-06-21"
+data: "1995-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o valor da Unidade Padrao de Capital (UPC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4640"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-21"
 ementa: "Divulga o valor da Unidade Padrao de Capital (UPC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4640"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004640
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22877"
+id: "bcb:comunicado:22877"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22877"
 titulo: "Comunicado Nº 22.877"
-data_publicacao: "2012-08-24"
+data: "2012-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às instituições financeiras e às bolsas de valores o inteiro teor de ofício expedido por autori-dade judicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22877"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-24"
 ementa: "Transmite às instituições financeiras e às bolsas de valores o inteiro teor de ofício expedido por autori-dade judicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22877"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.877
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10462"
+id: "bcb:comunicado:10462"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10462"
 titulo: "COMUNICADO N. 010462"
-data_publicacao: "2002-11-28"
+data: "2002-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos complementares para o credenciamento junto ao Sisbacen das cooperativas de crédito, adminis- tradoras de consórcios e sociedades de crédito ao microempreendedor."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10462"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-11-28"
 ementa: "Estabelece procedimentos complementares para o credenciamento junto ao Sisbacen das cooperativas de crédito, adminis- tradoras de consórcios e sociedades de crédito ao microempreendedor."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10462"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010462
 

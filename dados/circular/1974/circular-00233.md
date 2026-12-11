@@ -1,15 +1,20 @@
 ---
-id: "circular-233"
+id: "bcb:circular:233"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "233"
 titulo: "Circular Nº 233"
-data_publicacao: "1974-10-24"
+data: "1974-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta a Resolução CMN nº 304/1974, que trata da correção monetária em operações de crédito a consumidor com prazo superior a vinte e quatro meses."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=233"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-10-24"
 ementa: "Regulamenta a Resolução CMN nº 304/1974, que trata da correção monetária em operações de crédito a consumidor com prazo superior a vinte e quatro meses."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=233"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 233
 

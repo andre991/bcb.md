@@ -1,15 +1,20 @@
 ---
-id: "portaria-conjunta-15"
+id: "bcb:portaria-conjunta:15"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Portaria Conjunta"
 numero: "15"
 titulo: "Portaria Conjunta N° 15"
-data_publicacao: "2024-09-17"
+data: "2024-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos a serem observados na organização do processo de Prestação de Contas do Banco Central do Brasil referente ao exercício de 2024, para julgamento pelo Tribunal de Contas da União, incluindo a elaboração do Relatório Integrado do Banco Central e do Annual Report referentes ao exercício de 2024 e a atualização do Portal de Transparência e Prestação de Contas do Banco Central."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Portaria%20Conjunta&numero=15"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-17"
 ementa: "Estabelece procedimentos a serem observados na organização do processo de Prestação de Contas do Banco Central do Brasil referente ao exercício de 2024, para julgamento pelo Tribunal de Contas da União, incluindo a elaboração do Relatório Integrado do Banco Central e do Annual Report referentes ao exercício de 2024 e a atualização do Portal de Transparência e Prestação de Contas do Banco Central."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Portaria%20Conjunta&numero=15"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Portaria Conjunta N° 15
 

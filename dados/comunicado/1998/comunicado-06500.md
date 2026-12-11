@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6500"
+id: "bcb:comunicado:6500"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6500"
 titulo: "COMUNICADO N. 006500"
-data_publicacao: "1998-12-07"
+data: "1998-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento dos inqueritos procedidos nas empresas BBC LEASING _ ARRENDAMENTO MERCANTIL S.A. e BBC DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA., ambas em liquidacao extrajudicial, e o levantamento de indisponibilidade de bens de ex- administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6500"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-12-07"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento dos inqueritos procedidos nas empresas BBC LEASING _ ARRENDAMENTO MERCANTIL S.A. e BBC DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA., ambas em liquidacao extrajudicial, e o levantamento de indisponibilidade de bens de ex- administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6500"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006500
 

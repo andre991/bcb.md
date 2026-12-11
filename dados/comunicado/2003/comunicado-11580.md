@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11580"
+id: "bcb:comunicado:11580"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11580"
 titulo: "COMUNICADO N. 011580"
-data_publicacao: "2003-11-07"
+data: "2003-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 06 de novembro de 2003."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11580"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-11-07"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 06 de novembro de 2003."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11580"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011580
 

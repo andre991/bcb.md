@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1017"
+id: "bcb:ato-do-presidente:1017"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1017"
 titulo: "ATO-PRESI N. 001017"
-data_publicacao: "2003-03-05"
+data: "2003-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 854, de 10.05.99, publicado no Diário Oficial da União de 11.05.99, a GIROBANK S.A. CRÉDITO, FINANCIAMENTO E INVESTIMENTO (CNPJ 61.002.259/0001-66), com sede em São Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1017"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-03-05"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 854, de 10.05.99, publicado no Diário Oficial da União de 11.05.99, a GIROBANK S.A. CRÉDITO, FINANCIAMENTO E INVESTIMENTO (CNPJ 61.002.259/0001-66), com sede em São Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1017"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001017
 

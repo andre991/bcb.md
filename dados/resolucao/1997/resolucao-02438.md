@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2438"
+id: "bcb:resolucao:2438"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2438"
 titulo: "Resolução Nº 2.438"
-data_publicacao: "1997-10-30"
+data: "1997-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prazo para contratação de financiamento de despesas de custeio de lavouras cafeeiras no período agrícola 1997/98."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2438"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-10-30"
 ementa: "Dispõe sobre prazo para contratação de financiamento de despesas de custeio de lavouras cafeeiras no período agrícola 1997/98."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2438"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.438
 

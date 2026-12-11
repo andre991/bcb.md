@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22982"
+id: "bcb:comunicado:22982"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22982"
 titulo: "Comunicado Nº 22.982"
-data_publicacao: "2012-09-27"
+data: "2012-09-27"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Cooperativa de Economia e Crédito Mútuo dos Trabalhadores Metro-Ferroviários e Aeroviários de Porto Alegre e Região, a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22982"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-09-27"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Cooperativa de Economia e Crédito Mútuo dos Trabalhadores Metro-Ferroviários e Aeroviários de Porto Alegre e Região, a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22982"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.982
 

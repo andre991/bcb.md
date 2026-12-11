@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10763"
+id: "bcb:comunicado:10763"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10763"
 titulo: "COMUNICADO N. 010763"
-data_publicacao: "2003-02-25"
+data: "2003-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas elei- tas para cargos de orgaos estatutarios de instituicoes financeiras e demais so- ciedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10763"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-02-25"
 ementa: "Divulga nomes aprovados de pessoas elei- tas para cargos de orgaos estatutarios de instituicoes financeiras e demais so- ciedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10763"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010763
 

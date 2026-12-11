@@ -1,15 +1,20 @@
 ---
-id: "circular-3777"
+id: "bcb:circular:3777"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3777"
 titulo: "Circular N° 3.777"
-data_publicacao: "2015-12-30"
+data: "2015-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.501, de 16 de julho de 2010, que dispõe sobre o funcionamento de componente organizacional de ouvidoria das administradoras de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3777"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-30"
 ementa: "Altera a Circular nº 3.501, de 16 de julho de 2010, que dispõe sobre o funcionamento de componente organizacional de ouvidoria das administradoras de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3777"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.777
 

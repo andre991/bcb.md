@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36652"
+id: "bcb:comunicado:36652"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36652"
 titulo: "Comunicado N° 36.652"
-data_publicacao: "2021-01-19"
+data: "2021-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 16, 17 e 18 de janeiro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36652"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-01-19"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 16, 17 e 18 de janeiro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36652"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.652
 

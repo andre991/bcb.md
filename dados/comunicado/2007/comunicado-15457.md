@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15457"
+id: "bcb:comunicado:15457"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15457"
 titulo: "COMUNICADO N. 015457"
-data_publicacao: "2007-03-20"
+data: "2007-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 17, 18 e 19 de março de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15457"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-03-20"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 17, 18 e 19 de março de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15457"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015457
 

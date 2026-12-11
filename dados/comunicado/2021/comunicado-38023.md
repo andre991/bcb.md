@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38023"
+id: "bcb:comunicado:38023"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38023"
 titulo: "Comunicado N° 38.023"
-data_publicacao: "2021-12-08"
+data: "2021-12-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 9 de dezembro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38023"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-08"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 9 de dezembro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38023"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.023
 

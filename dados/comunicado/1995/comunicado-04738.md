@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4738"
+id: "bcb:comunicado:4738"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4738"
 titulo: "COMUNICADO N. 004738"
-data_publicacao: "1995-08-23"
+data: "1995-08-23"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4738"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-23"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4738"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004738
 

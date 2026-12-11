@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3336"
+id: "bcb:resolucao:3336"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3336"
 titulo: "Resolução Nº 3.336"
-data_publicacao: "2005-12-23"
+data: "2005-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de prazo para pagamento das dívidas de operações contratadas ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) e sobre ajustes na Linha de Crédito Pronaf Cotas Partes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3336"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-12-23"
 ementa: "Dispõe sobre concessão de prazo para pagamento das dívidas de operações contratadas ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) e sobre ajustes na Linha de Crédito Pronaf Cotas Partes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3336"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.336
 

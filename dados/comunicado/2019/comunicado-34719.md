@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34719"
+id: "bcb:comunicado:34719"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34719"
 titulo: "Comunicado N° 34.719"
-data_publicacao: "2019-11-21"
+data: "2019-11-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 20 de novembro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34719"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-21"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 20 de novembro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34719"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.719
 

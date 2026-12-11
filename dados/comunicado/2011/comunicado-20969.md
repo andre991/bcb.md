@@ -1,14 +1,18 @@
 ---
-id: "comunicado-20969"
+id: "bcb:comunicado:20969"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20969"
 titulo: "COMUNICADO N. 020969"
-data_publicacao: "2011-04-29"
+data: "2011-04-29"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20969"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-29"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20969"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020969
 

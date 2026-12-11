@@ -1,15 +1,20 @@
 ---
-id: "resolucao-995"
+id: "bcb:resolucao:995"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "995"
 titulo: "Resolução Nº 995"
-data_publicacao: "1985-01-08"
+data: "1985-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - IMPORTACAO DE CARNE BOVINA. ATRASO NA ENTREGA DE CARNE PROVENIENTE DO URUGUAI. PRORROGACAO DO PRAZO DE INTERNACAO. ALTERACAO DA RESOLUCAO 933, DE 01/08/84."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=995"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-01-08"
 ementa: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - IMPORTACAO DE CARNE BOVINA. ATRASO NA ENTREGA DE CARNE PROVENIENTE DO URUGUAI. PRORROGACAO DO PRAZO DE INTERNACAO. ALTERACAO DA RESOLUCAO 933, DE 01/08/84."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=995"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 995
 

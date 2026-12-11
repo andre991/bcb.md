@@ -1,15 +1,20 @@
 ---
-id: "resolucao-967"
+id: "bcb:resolucao:967"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "967"
 titulo: "Resolução Nº 967"
-data_publicacao: "1984-09-17"
+data: "1984-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - REDUCAO A ZERO DO IOF INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE SUCATA DE FERRO E OUTROS MINERAIS, PARA COMPLEMENTACAO DA DEMANDA INTERNA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=967"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-09-17"
 ementa: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - REDUCAO A ZERO DO IOF INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE SUCATA DE FERRO E OUTROS MINERAIS, PARA COMPLEMENTACAO DA DEMANDA INTERNA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=967"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 967
 

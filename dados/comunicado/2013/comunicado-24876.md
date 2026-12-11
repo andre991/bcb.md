@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24876"
+id: "bcb:comunicado:24876"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24876"
 titulo: "Comunicado Nº 24.876"
-data_publicacao: "2013-11-26"
+data: "2013-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Petra S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24876"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-11-26"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Petra S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24876"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.876
 

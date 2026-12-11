@@ -1,15 +1,20 @@
 ---
-id: "resolucao-836"
+id: "bcb:resolucao:836"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "836"
 titulo: "Resolução Nº 836"
-data_publicacao: "1983-06-09"
+data: "1983-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES DE LIQUIDEZ PARA BANCOS DE INVESTIMENTOS E SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTOS - ALTERACAO DE CRITERIO NA FIXACAO DE ENCARGOS - REVOGACAO DA RESOLUCAO 774, DE 16/12/82."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=836"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-06-09"
 ementa: "OPERACOES DE LIQUIDEZ PARA BANCOS DE INVESTIMENTOS E SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTOS - ALTERACAO DE CRITERIO NA FIXACAO DE ENCARGOS - REVOGACAO DA RESOLUCAO 774, DE 16/12/82."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=836"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 836
 

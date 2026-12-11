@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34717"
+id: "bcb:comunicado:34717"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34717"
 titulo: "Comunicado N° 34.717"
-data_publicacao: "2019-11-20"
+data: "2019-11-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Solução Administradora de Consórcio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34717"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-20"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Solução Administradora de Consórcio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34717"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.717
 

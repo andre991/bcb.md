@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43723"
+id: "bcb:comunicado:43723"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43723"
 titulo: "Comunicado N° 43.723"
-data_publicacao: "2025-08-21"
+data: "2025-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa(s) com interesse em assumir a condição de controlador(es) de sociedade de crédito direto, conforme consta do pedido de autorização para funcionamento de 7 de novembro de 2024"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43723"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-08-21"
 ementa: "Divulga nome de pessoa(s) com interesse em assumir a condição de controlador(es) de sociedade de crédito direto, conforme consta do pedido de autorização para funcionamento de 7 de novembro de 2024"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43723"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.723
 

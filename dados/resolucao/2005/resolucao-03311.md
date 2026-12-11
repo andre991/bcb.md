@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3311"
+id: "bcb:resolucao:3311"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3311"
 titulo: "Resolução Nº 3.311"
-data_publicacao: "2005-08-31"
+data: "2005-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Resoluções 3.265 e 3.266, ambas de 4 de março de 2005."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3311"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-08-31"
 ementa: "Altera as Resoluções 3.265 e 3.266, ambas de 4 de março de 2005."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3311"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.311
 

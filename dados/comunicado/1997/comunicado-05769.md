@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5769"
+id: "bcb:comunicado:5769"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5769"
 titulo: "COMUNICADO N. 005769"
-data_publicacao: "1997-08-25"
+data: "1997-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas para compra de Notas do Banco Central do Brasil - Serie Especial - NBCE."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5769"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-08-25"
 ementa: "Divulga condicoes para acolhimento de propostas para compra de Notas do Banco Central do Brasil - Serie Especial - NBCE."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5769"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005769
 

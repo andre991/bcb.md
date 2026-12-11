@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5091"
+id: "bcb:comunicado:5091"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5091"
 titulo: "COMUNICADO N. 005091"
-data_publicacao: "1996-04-19"
+data: "1996-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento dos Inqueritos das empresas ECONOMI- CO S.A. ARRENDAMENTO MERCANTIL - ECONLEASING, ECONOMICO S.A. CCVM e ECONOMICO S.A. DTVM., e o levanta- mento do gravame de indisponibilida- de de bens de ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5091"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-04-19"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento dos Inqueritos das empresas ECONOMI- CO S.A. ARRENDAMENTO MERCANTIL - ECONLEASING, ECONOMICO S.A. CCVM e ECONOMICO S.A. DTVM., e o levanta- mento do gravame de indisponibilida- de de bens de ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5091"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005091
 

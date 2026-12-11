@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3420"
+id: "bcb:carta-circular:3420"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3420"
 titulo: "Carta Circular Nº 3.420"
-data_publicacao: "2009-12-15"
+data: "2009-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos e horários a serem observados, em dias especiais, no âmbito do Sistema de Transferência de Reservas - STR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3420"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-15"
 ementa: "Divulga procedimentos e horários a serem observados, em dias especiais, no âmbito do Sistema de Transferência de Reservas - STR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3420"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.420
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2175"
+id: "bcb:resolucao:2175"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2175"
 titulo: "Resolução Nº 2.175"
-data_publicacao: "1995-07-19"
+data: "1995-07-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera condições para financiamento do Programa de Recuperação da Lavoura Cacaueira Baiana."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2175"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-07-19"
 ementa: "Altera condições para financiamento do Programa de Recuperação da Lavoura Cacaueira Baiana."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2175"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.175
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9252"
+id: "bcb:comunicado:9252"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9252"
 titulo: "COMUNICADO N. 009252"
-data_publicacao: "2002-02-08"
+data: "2002-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as instituicoes financeiras e bolsas de valores a decretacao da liquida- cao extrajudicial da Administradora Trilho Otero Ltda., a nomeacao do respectivo li- quidante e a incidencia de indisponibili- dade sobre os bens dos controladores e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9252"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-02-08"
 ementa: "Comunica as instituicoes financeiras e bolsas de valores a decretacao da liquida- cao extrajudicial da Administradora Trilho Otero Ltda., a nomeacao do respectivo li- quidante e a incidencia de indisponibili- dade sobre os bens dos controladores e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9252"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009252
 

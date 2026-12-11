@@ -1,15 +1,20 @@
 ---
-id: "circular-3577"
+id: "bcb:circular:3577"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3577"
 titulo: "Circular Nº 3.577"
-data_publicacao: "2012-02-16"
+data: "2012-02-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.570, de 23 de dezembro de 2011."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3577"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-16"
 ementa: "Altera a Circular nº 3.570, de 23 de dezembro de 2011."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3577"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.577
 

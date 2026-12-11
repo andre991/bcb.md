@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-507"
+id: "bcb:ato-de-diretor:507"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "507"
 titulo: "Ato de Diretor Nº 507"
-data_publicacao: "2013-09-02"
+data: "2013-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Nomeia Comissão de Inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=507"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-09-02"
 ementa: "Nomeia Comissão de Inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=507"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor Nº 507
 

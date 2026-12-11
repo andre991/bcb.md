@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1880"
+id: "bcb:resolucao:1880"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1880"
 titulo: "Resolução Nº 1.880"
-data_publicacao: "1991-10-30"
+data: "1991-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE O PROGRAMA NACIONAL DE DESENVOLVIMENTO RURAL (PNDR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1880"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-30"
 ementa: "DISPÕE SOBRE O PROGRAMA NACIONAL DE DESENVOLVIMENTO RURAL (PNDR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1880"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.880
 

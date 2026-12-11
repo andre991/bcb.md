@@ -1,15 +1,20 @@
 ---
-id: "circular-1506"
+id: "bcb:circular:1506"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1506"
 titulo: "Circular Nº 1.506"
-data_publicacao: "1989-07-07"
+data: "1989-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "Permite a aquisição de letras hipotecárias entre instituições financeiras no âmbito do SFH, alternativamente ao direcionamento de aplicações de que trata o item II da Resolução nº 1.446/1988, a partir da posição correspondente a 30/6/89."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1506"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-07-07"
 ementa: "Permite a aquisição de letras hipotecárias entre instituições financeiras no âmbito do SFH, alternativamente ao direcionamento de aplicações de que trata o item II da Resolução nº 1.446/1988, a partir da posição correspondente a 30/6/89."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1506"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.506
 

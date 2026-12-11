@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8172"
+id: "bcb:comunicado:8172"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8172"
 titulo: "COMUNICADO N. 008172"
-data_publicacao: "2001-01-26"
+data: "2001-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Lastro RDV Distribuidora de Titulos e Valores Mobiliarios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8172"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-01-26"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Lastro RDV Distribuidora de Titulos e Valores Mobiliarios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8172"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008172
 

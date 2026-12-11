@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19458"
+id: "bcb:comunicado:19458"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19458"
 titulo: "COMUNICADO N. 019458"
-data_publicacao: "2010-03-18"
+data: "2010-03-18"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19458"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-18"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19458"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019458
 

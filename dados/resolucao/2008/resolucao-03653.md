@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3653"
+id: "bcb:resolucao:3653"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3653"
 titulo: "Resolução Nº 3.653"
-data_publicacao: "2008-12-17"
+data: "2008-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Inclui o art. 9º-M à Resolução nº 2.827, de 30 de março de 2001, estabelecendo linha de financiamento do Banco Nacional de Desenvolvimento Econômico e Social (BNDES) para a modernização da Administração Geral e Patrimonial dos Estados e do Distrito Federal."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3653"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-17"
 ementa: "Inclui o art. 9º-M à Resolução nº 2.827, de 30 de março de 2001, estabelecendo linha de financiamento do Banco Nacional de Desenvolvimento Econômico e Social (BNDES) para a modernização da Administração Geral e Patrimonial dos Estados e do Distrito Federal."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3653"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.653
 

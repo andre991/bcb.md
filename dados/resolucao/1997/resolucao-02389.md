@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2389"
+id: "bcb:resolucao:2389"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2389"
 titulo: "Resolução Nº 2.389"
-data_publicacao: "1997-05-22"
+data: "1997-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o financiamento de usuários de cartões de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2389"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-22"
 ementa: "Dispõe sobre o financiamento de usuários de cartões de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2389"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.389
 

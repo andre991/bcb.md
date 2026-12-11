@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40841"
+id: "bcb:comunicado:40841"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40841"
 titulo: "Comunicado N° 40.841"
-data_publicacao: "2023-10-27"
+data: "2023-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em assumir a condição de controlador de administradora de consórcio, conforme consta do pedido de alteração de controle societário de 3 de outubro de 2023 (PE 256548)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40841"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-10-27"
 ementa: "Divulga nome de pessoa com interesse em assumir a condição de controlador de administradora de consórcio, conforme consta do pedido de alteração de controle societário de 3 de outubro de 2023 (PE 256548)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40841"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.841
 

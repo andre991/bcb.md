@@ -1,15 +1,20 @@
 ---
-id: "resolucao-445"
+id: "bcb:resolucao:445"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "445"
 titulo: "Resolução Nº 445"
-data_publicacao: "1977-09-20"
+data: "1977-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS DE INVESTIMENTO - EMPRESTIMOS OU FINANCIAMENTOS A EMPRESAS OU ENTIDADES CONTROLADAS PELA UNIAO, PELOS ESTADOS E MUNICIPIOS - OS BANCOS DE INVESTIMENTOS NAO PODERAO DESTINAR MAIS DE 8% DO TOTAL DE APLICACOES DA ESPECIE PARA ATENDIMENTO DE EMPRESAS OU ENTIDADES CONTROLADAS, DIRETA OU INDIRETAMENTE, PELA UNIAO, PELOS ESTADOS E MUNICIPIOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=445"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-09-20"
 ementa: "BANCOS DE INVESTIMENTO - EMPRESTIMOS OU FINANCIAMENTOS A EMPRESAS OU ENTIDADES CONTROLADAS PELA UNIAO, PELOS ESTADOS E MUNICIPIOS - OS BANCOS DE INVESTIMENTOS NAO PODERAO DESTINAR MAIS DE 8% DO TOTAL DE APLICACOES DA ESPECIE PARA ATENDIMENTO DE EMPRESAS OU ENTIDADES CONTROLADAS, DIRETA OU INDIRETAMENTE, PELA UNIAO, PELOS ESTADOS E MUNICIPIOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=445"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 445
 

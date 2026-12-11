@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2595"
+id: "bcb:carta-circular:2595"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2595"
 titulo: "Carta Circular Nº 2.595"
-data_publicacao: "1995-11-23"
+data: "1995-11-23"
 orgao: "Banco Central do Brasil"
+resumo: "Retifica a data estabelecida para aplicacao da Taxa de Juros de Longo Prazo (TJLP) em financiamentos de credito agroindustrial contratados com recursos das Operacoes Oficiais de Credito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2595"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-11-23"
 ementa: "Retifica a data estabelecida para aplicacao da Taxa de Juros de Longo Prazo (TJLP) em financiamentos de credito agroindustrial contratados com recursos das Operacoes Oficiais de Credito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2595"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.595
 

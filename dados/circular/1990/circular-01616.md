@@ -1,15 +1,20 @@
 ---
-id: "circular-1616"
+id: "bcb:circular:1616"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1616"
 titulo: "Circular Nº 1.616"
-data_publicacao: "1990-03-22"
+data: "1990-03-22"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTO COMPULSORIO E ENCAIXE OBRIGATORIO SOBRE DEPOSITOS A VISTA E SOB AVISO - DEMONSTRATIVOS PARA FINS DE APURACAO DE EXIGIBILIDADES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1616"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-22"
 ementa: "RECOLHIMENTO COMPULSORIO E ENCAIXE OBRIGATORIO SOBRE DEPOSITOS A VISTA E SOB AVISO - DEMONSTRATIVOS PARA FINS DE APURACAO DE EXIGIBILIDADES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1616"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.616
 

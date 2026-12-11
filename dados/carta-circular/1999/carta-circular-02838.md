@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2838"
+id: "bcb:carta-circular:2838"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2838"
 titulo: "Carta Circular Nº 2.838"
-data_publicacao: "1999-02-26"
+data: "1999-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteracoes no Regulamento sobre Contrato de Cambio e Classificacao de Operacoes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2838"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-02-26"
 ementa: "Divulga alteracoes no Regulamento sobre Contrato de Cambio e Classificacao de Operacoes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2838"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.838
 

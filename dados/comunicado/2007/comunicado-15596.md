@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15596"
+id: "bcb:comunicado:15596"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15596"
 titulo: "COMUNICADO N. 015596"
-data_publicacao: "2007-04-17"
+data: "2007-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 14, 15 e 16 de abril de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15596"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-04-17"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 14, 15 e 16 de abril de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15596"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015596
 

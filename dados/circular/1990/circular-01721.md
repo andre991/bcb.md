@@ -1,15 +1,20 @@
 ---
-id: "circular-1721"
+id: "bcb:circular:1721"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1721"
 titulo: "Circular Nº 1.721"
-data_publicacao: "1990-05-09"
+data: "1990-05-09"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE CRITÉRIOS PARA AQUISIÇÃO, PELO BANCO CENTRAL DO BRASIL, DE LETRAS FINANCEIRAS DO TESOURO PERTENCENTES A FUNDOS MÚTUOS DE RENDA FIXA E DE APLICAÇÕES DE CURTO PRAZO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1721"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-09"
 ementa: "ESTABELECE CRITÉRIOS PARA AQUISIÇÃO, PELO BANCO CENTRAL DO BRASIL, DE LETRAS FINANCEIRAS DO TESOURO PERTENCENTES A FUNDOS MÚTUOS DE RENDA FIXA E DE APLICAÇÕES DE CURTO PRAZO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1721"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.721
 

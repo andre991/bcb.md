@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2150"
+id: "bcb:carta-circular:2150"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2150"
 titulo: "Carta Circular Nº 2.150"
-data_publicacao: "1991-02-28"
+data: "1991-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Enumera e cria títulos e subtítulos no Cosif a serem utilizados pelos fundos de investimento de que se trata."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2150"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-28"
 ementa: "Enumera e cria títulos e subtítulos no Cosif a serem utilizados pelos fundos de investimento de que se trata."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2150"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.150
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3125"
+id: "bcb:circular:3125"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3125"
 titulo: "Circular Nº 3.125"
-data_publicacao: "2002-06-12"
+data: "2002-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o atendimento ao público nas dependências de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3125"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-12"
 ementa: "Dispõe sobre o atendimento ao público nas dependências de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3125"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.125
 

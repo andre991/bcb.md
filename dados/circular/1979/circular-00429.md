@@ -1,15 +1,20 @@
 ---
-id: "circular-429"
+id: "bcb:circular:429"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "429"
 titulo: "Circular Nº 429"
-data_publicacao: "1979-04-18"
+data: "1979-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS COMPULSORIOS DOS BANCOS COMERCIAIS - MODIFICACAO DAS SISTEMATICAS DE CALCULO E AJUSTAMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=429"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-04-18"
 ementa: "DEPOSITOS COMPULSORIOS DOS BANCOS COMERCIAIS - MODIFICACAO DAS SISTEMATICAS DE CALCULO E AJUSTAMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=429"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 429
 

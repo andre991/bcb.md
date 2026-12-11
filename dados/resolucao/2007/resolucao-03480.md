@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3480"
+id: "bcb:resolucao:3480"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3480"
 titulo: "Resolução Nº 3.480"
-data_publicacao: "2007-07-31"
+data: "2007-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a concessão de financiamentos de investimento no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), com recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES) programados no Plano Safra 2007/2008, a agricultores familiares do Grupo \"D\", cujos contratos não puderam ser efetivados antes de 30 de junho de 2007."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3480"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-07-31"
 ementa: "Autoriza a concessão de financiamentos de investimento no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), com recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES) programados no Plano Safra 2007/2008, a agricultores familiares do Grupo \"D\", cujos contratos não puderam ser efetivados antes de 30 de junho de 2007."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3480"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.480
 

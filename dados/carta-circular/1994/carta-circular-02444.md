@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2444"
+id: "bcb:carta-circular:2444"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2444"
 titulo: "Carta Circular Nº 2.444"
-data_publicacao: "1994-03-14"
+data: "1994-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece prazos minimos para as renovacoes ou prorrogacoes de operacoes de creditos externos mediante lancamento de titulos no exterior e para efeito de reducao do imposto de renda sobre as remessas de juros, comissoes e despesas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2444"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-14"
 ementa: "Estabelece prazos minimos para as renovacoes ou prorrogacoes de operacoes de creditos externos mediante lancamento de titulos no exterior e para efeito de reducao do imposto de renda sobre as remessas de juros, comissoes e despesas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2444"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.444
 

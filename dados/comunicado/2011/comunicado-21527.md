@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21527"
+id: "bcb:comunicado:21527"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21527"
 titulo: "COMUNICADO N. 021527"
-data_publicacao: "2011-09-26"
+data: "2011-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a remessa dos documentos de códigos 3020, 3030 e 3040, do Sistema de Informações de Créditos (SCR), prevista na Carta Circular nº 3.517, de 27 de julho de 2011."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21527"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-26"
 ementa: "Esclarece sobre a remessa dos documentos de códigos 3020, 3030 e 3040, do Sistema de Informações de Créditos (SCR), prevista na Carta Circular nº 3.517, de 27 de julho de 2011."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21527"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021527
 

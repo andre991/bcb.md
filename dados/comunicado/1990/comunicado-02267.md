@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2267"
+id: "bcb:comunicado:2267"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2267"
 titulo: "COMUNICADO N. 002267"
-data_publicacao: "1990-12-27"
+data: "1990-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "PRESTA ESCLARECIMENTOS SOBRE A REMESSA DE DOCUMENTOS AO BANCO CENTRAL RELATI- VAMENTE AS CONVERSOES DE CRUZADOS NO- VOS PARA CRUZEIROS POR DETERMINACAO JUDICIAL, DE QUE TRATA A CIRCULAR N. 1.868, DE 19.12.90."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2267"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-27"
 ementa: "PRESTA ESCLARECIMENTOS SOBRE A REMESSA DE DOCUMENTOS AO BANCO CENTRAL RELATI- VAMENTE AS CONVERSOES DE CRUZADOS NO- VOS PARA CRUZEIROS POR DETERMINACAO JUDICIAL, DE QUE TRATA A CIRCULAR N. 1.868, DE 19.12.90."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2267"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002267
 

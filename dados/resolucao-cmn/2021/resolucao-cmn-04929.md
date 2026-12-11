@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4929"
+id: "bcb:resolucao-cmn:4929"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4929"
 titulo: "Resolução CMN N° 4.929"
-data_publicacao: "2021-07-29"
+data: "2021-07-29"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta normas da Seção 2 (Beneficiários) do Capítulo 1 (Disposições Preliminares) e da Seção 1 (Disposições Gerais) do Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura Familiar - Pronaf) do Manual de Crédito Rural (MCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4929"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-07-29"
 ementa: "Ajusta normas da Seção 2 (Beneficiários) do Capítulo 1 (Disposições Preliminares) e da Seção 1 (Disposições Gerais) do Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura Familiar - Pronaf) do Manual de Crédito Rural (MCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4929"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.929
 

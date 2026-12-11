@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1099"
+id: "bcb:resolucao:1099"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1099"
 titulo: "Resolução Nº 1.099"
-data_publicacao: "1986-02-28"
+data: "1986-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "MERCADO DE CAPITAIS - OPERACOES DE CREDITO. SISTEMATICA DE GARANTIA DESTINADA A COBRIR OBRIGACOES CONTRAIDAS PELAS INSTITUICOES FINANCEIRAS E SOCIEDADES DE ARRENDAMENTO MERCANTIL CRIACAO DO SEGURO CONTRA O RISCO DE INTERVENCAO, LIQUIDACAO EXTRAJUDICIAL OU FALENCIA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1099"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-02-28"
 ementa: "MERCADO DE CAPITAIS - OPERACOES DE CREDITO. SISTEMATICA DE GARANTIA DESTINADA A COBRIR OBRIGACOES CONTRAIDAS PELAS INSTITUICOES FINANCEIRAS E SOCIEDADES DE ARRENDAMENTO MERCANTIL CRIACAO DO SEGURO CONTRA O RISCO DE INTERVENCAO, LIQUIDACAO EXTRAJUDICIAL OU FALENCIA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1099"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.099
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-921"
+id: "bcb:resolucao:921"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "921"
 titulo: "Resolução Nº 921"
-data_publicacao: "1984-05-14"
+data: "1984-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDOS MUTUOS DE INVESTIMENTO - ALTERACOES NA SISTEMATICA OPERACIONAL. FIXACAO DE REQUISITOS DE COMPOSICAO DAS CARTEIRAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=921"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-05-14"
 ementa: "FUNDOS MUTUOS DE INVESTIMENTO - ALTERACOES NA SISTEMATICA OPERACIONAL. FIXACAO DE REQUISITOS DE COMPOSICAO DAS CARTEIRAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=921"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 921
 

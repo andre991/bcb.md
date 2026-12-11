@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14789"
+id: "bcb:comunicado:14789"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14789"
 titulo: "COMUNICADO N. 014789"
-data_publicacao: "2006-08-17"
+data: "2006-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na BMW Leasing do Brasil S.A. - Arrendamento Mercantil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14789"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-08-17"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na BMW Leasing do Brasil S.A. - Arrendamento Mercantil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14789"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014789
 

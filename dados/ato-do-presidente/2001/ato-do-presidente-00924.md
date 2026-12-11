@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-924"
+id: "bcb:ato-do-presidente:924"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "924"
 titulo: "ATO-PRESI N. 000924"
-data_publicacao: "2001-04-02"
+data: "2001-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar JOSE RUBENS DE OLIVEIRA das funcoes de liquidante das empresas PERFIL CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS LTDA. (CNPJ 24.543.688/0001-14), com sede em Recife (PE), NEGOCIAL S.A. DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS (CNPJ 62.269.352/0001-02) e CAPITANEA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CNPJ 62.063.813/0001-88), com sede em Sao Paulo (SP), todas em liquidacao extrajudicial;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=924"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-04-02"
 ementa: "I - dispensar JOSE RUBENS DE OLIVEIRA das funcoes de liquidante das empresas PERFIL CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS LTDA. (CNPJ 24.543.688/0001-14), com sede em Recife (PE), NEGOCIAL S.A. DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS (CNPJ 62.269.352/0001-02) e CAPITANEA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CNPJ 62.063.813/0001-88), com sede em Sao Paulo (SP), todas em liquidacao extrajudicial;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=924"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000924
 

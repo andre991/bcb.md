@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1237"
+id: "bcb:ato-do-presidente:1237"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1237"
 titulo: "Ato-Presi Nº 1.237"
-data_publicacao: "2012-10-03"
+data: "2012-10-03"
 orgao: "Banco Central do Brasil"
+resumo: "Declara cessada a liquidação extrajudicial da Bancom Sociedade Corretora de Câmbio S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1237"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-10-03"
 ementa: "Declara cessada a liquidação extrajudicial da Bancom Sociedade Corretora de Câmbio S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1237"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato-Presi Nº 1.237
 

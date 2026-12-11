@@ -1,15 +1,20 @@
 ---
-id: "resolucao-690"
+id: "bcb:resolucao:690"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "690"
 titulo: "Resolução Nº 690"
-data_publicacao: "1981-04-29"
+data: "1981-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "RETIRADA DO IMPOSTO DE EXPORTACAO DOS COUROS DE OUTROS BOVINOS, MOLHADOS, CURTIDOS AO CROMO \"WET BLUE\" - REVOGACAO DA RESOLUCAO 685, DE 18/03/81."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=690"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-04-29"
 ementa: "RETIRADA DO IMPOSTO DE EXPORTACAO DOS COUROS DE OUTROS BOVINOS, MOLHADOS, CURTIDOS AO CROMO \"WET BLUE\" - REVOGACAO DA RESOLUCAO 685, DE 18/03/81."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=690"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 690
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3797"
+id: "bcb:carta-circular:3797"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3797"
 titulo: "Carta Circular N° 3.797"
-data_publicacao: "2016-12-21"
+data: "2016-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Carta Circular nº 3.767, de 23 de maio de 2016, que cria, exclui e altera rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) para registro de operações de crédito rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3797"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-12-21"
 ementa: "Altera a Carta Circular nº 3.767, de 23 de maio de 2016, que cria, exclui e altera rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) para registro de operações de crédito rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3797"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.797
 

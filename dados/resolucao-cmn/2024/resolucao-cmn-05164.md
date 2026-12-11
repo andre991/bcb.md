@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5164"
+id: "bcb:resolucao-cmn:5164"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5164"
 titulo: "Resolução CMN N° 5.164"
-data_publicacao: "2024-08-22"
+data: "2024-08-22"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Seção 7 (Normas Transitórias) do Capítulo 3 (Operações) do Manual de Crédito Rural – MCR para autorizar a renegociação de operações de crédito rural em municípios do estado do Rio Grande do Sul atingidos por enchentes, alagamentos, chuvas intensas, enxurradas, vendaval, deslizamentos ou inundações."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5164"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-08-22"
 ementa: "Altera a Seção 7 (Normas Transitórias) do Capítulo 3 (Operações) do Manual de Crédito Rural – MCR para autorizar a renegociação de operações de crédito rural em municípios do estado do Rio Grande do Sul atingidos por enchentes, alagamentos, chuvas intensas, enxurradas, vendaval, deslizamentos ou inundações."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5164"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.164
 

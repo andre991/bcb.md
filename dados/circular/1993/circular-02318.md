@@ -1,15 +1,20 @@
 ---
-id: "circular-2318"
+id: "bcb:circular:2318"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2318"
 titulo: "Circular Nº 2.318"
-data_publicacao: "1993-05-31"
+data: "1993-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA A CIRCULAR Nº 2.292, DE 24.03.93, E ADMITE A UTILIZAÇÃO TEMPORÁRIA DE PROCESSO ESTATÍSTICO DE ESTIMAÇÃO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2318"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-05-31"
 ementa: "ALTERA A CIRCULAR Nº 2.292, DE 24.03.93, E ADMITE A UTILIZAÇÃO TEMPORÁRIA DE PROCESSO ESTATÍSTICO DE ESTIMAÇÃO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2318"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.318
 

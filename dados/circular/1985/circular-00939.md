@@ -1,15 +1,20 @@
 ---
-id: "circular-939"
+id: "bcb:circular:939"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "939"
 titulo: "Circular Nº 939"
-data_publicacao: "1985-06-28"
+data: "1985-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica que os créditos para manutenção de miniprodutores e pequenos produtores podem ter prazo superior a um ano desde que o vencimento não ultrapasse 31/12/1986."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=939"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-06-28"
 ementa: "Comunica que os créditos para manutenção de miniprodutores e pequenos produtores podem ter prazo superior a um ano desde que o vencimento não ultrapasse 31/12/1986."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=939"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 939
 

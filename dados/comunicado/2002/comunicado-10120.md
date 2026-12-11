@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10120"
+id: "bcb:comunicado:10120"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10120"
 titulo: "COMUNICADO N. 010120"
-data_publicacao: "2002-09-20"
+data: "2002-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a atuacao do Banco Central do Brasil no Mercado de Cambio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10120"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-20"
 ementa: "Divulga a atuacao do Banco Central do Brasil no Mercado de Cambio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10120"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010120
 

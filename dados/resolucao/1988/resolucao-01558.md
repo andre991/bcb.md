@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1558"
+id: "bcb:resolucao:1558"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1558"
 titulo: "Resolução Nº 1.558"
-data_publicacao: "1988-12-22"
+data: "1988-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE QUE O TOTAL DOS RECURSOS APLICADOS NO ATIVO PERMANENTE (COSIF) NAO DEVE ULTRAPASSAR OS PERCENTUAIS DO PATRIMONIO LIQUIDO, ORA INDICADOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1558"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-12-22"
 ementa: "DISPOE QUE O TOTAL DOS RECURSOS APLICADOS NO ATIVO PERMANENTE (COSIF) NAO DEVE ULTRAPASSAR OS PERCENTUAIS DO PATRIMONIO LIQUIDO, ORA INDICADOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1558"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.558
 

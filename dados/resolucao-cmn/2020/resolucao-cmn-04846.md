@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4846"
+id: "bcb:resolucao-cmn:4846"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4846"
 titulo: "Resolução CMN N° 4.846"
-data_publicacao: "2020-08-24"
+data: "2020-08-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre as operações de crédito para financiamento da folha salarial ou do pagamento de verbas trabalhistas no âmbito do Programa Emergencial de Suporte a Empregos (Pese), instituído pela Lei nº 14.043, de 19 de agosto de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4846"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-24"
 ementa: "Dispõe sobre as operações de crédito para financiamento da folha salarial ou do pagamento de verbas trabalhistas no âmbito do Programa Emergencial de Suporte a Empregos (Pese), instituído pela Lei nº 14.043, de 19 de agosto de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4846"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.846
 

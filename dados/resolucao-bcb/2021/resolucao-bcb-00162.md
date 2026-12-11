@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-162"
+id: "bcb:resolucao-bcb:162"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "162"
 titulo: "Resolução BCB N° 162"
-data_publicacao: "2021-11-10"
+data: "2021-11-10"
 orgao: "Banco Central do Brasil"
+resumo: "Constitui a Comissão Interna de Conservação de Energia (Cice) do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=162"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-11-10"
 ementa: "Constitui a Comissão Interna de Conservação de Energia (Cice) do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=162"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 162
 

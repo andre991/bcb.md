@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3245"
+id: "bcb:carta-circular:3245"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3245"
 titulo: "Carta Circular Nº 3.245"
-data_publicacao: "2006-10-13"
+data: "2006-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Manual do Declarante do Censo 2006 de Capitais Estrangeiros no País"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3245"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-10-13"
 ementa: "Divulga o Manual do Declarante do Censo 2006 de Capitais Estrangeiros no País"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3245"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.245
 

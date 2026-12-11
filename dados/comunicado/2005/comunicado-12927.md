@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12927"
+id: "bcb:comunicado:12927"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12927"
 titulo: "COMUNICADO N. 012927"
-data_publicacao: "2005-01-28"
+data: "2005-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de alteração de controle societário do Fluxo Corretora de Câmbio S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12927"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-01-28"
 ementa: "Divulga Declaração de Propósito de alteração de controle societário do Fluxo Corretora de Câmbio S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12927"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012927
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40474"
+id: "bcb:comunicado:40474"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40474"
 titulo: "Comunicado N° 40.474"
-data_publicacao: "2023-07-31"
+data: "2023-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40474"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-07-31"
 ementa: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40474"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.474
 

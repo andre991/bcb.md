@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39641"
+id: "bcb:comunicado:39641"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39641"
 titulo: "Comunicado N° 39.641"
-data_publicacao: "2023-01-05"
+data: "2023-01-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39641"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-01-05"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39641"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.641
 

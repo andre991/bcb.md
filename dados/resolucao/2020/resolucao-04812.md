@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4812"
+id: "bcb:resolucao:4812"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4812"
 titulo: "Resolução N° 4.812"
-data_publicacao: "2020-04-30"
+data: "2020-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os instrumentos de captação das sociedades de crédito, financiamento e investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4812"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-30"
 ementa: "Dispõe sobre os instrumentos de captação das sociedades de crédito, financiamento e investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4812"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.812
 

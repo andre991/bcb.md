@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-553"
+id: "bcb:ato-do-presidente:553"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "553"
 titulo: "ATO-PRESI N. 000553"
-data_publicacao: "1996-07-15"
+data: "1996-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. JOSE AUGUSTO MONTEIRO NETO das funcoes de liquidante da REDE COMERCIO E PARTICIPACOES LTDA. (CGC n. 2 5 . 4 97.793/0001-27), TECHCON CONSORCIO NACIONAL LTDA.(CGC n. 25.461.393/0001-61), TECHCON EMPREENDIMENTOS LTDA. (CGC n. 66.424.763/0001-78), SRR EMPREENDIMENTOS LTDA. (CGC n. 25.701.426/0001-01), todas em liquidacao extrajudicial, com sede em Belo Horizonte (MG), e SF CONSULTORIA E EMPREENDIMENTOS LTDA. (CGC n. 20.436.713/0001-00), em liquidacao extrajudicial, com sede em Juiz de Fora (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=553"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-07-15"
 ementa: "I - dispensar o Sr. JOSE AUGUSTO MONTEIRO NETO das funcoes de liquidante da REDE COMERCIO E PARTICIPACOES LTDA. (CGC n. 2 5 . 4 97.793/0001-27), TECHCON CONSORCIO NACIONAL LTDA.(CGC n. 25.461.393/0001-61), TECHCON EMPREENDIMENTOS LTDA. (CGC n. 66.424.763/0001-78), SRR EMPREENDIMENTOS LTDA. (CGC n. 25.701.426/0001-01), todas em liquidacao extrajudicial, com sede em Belo Horizonte (MG), e SF CONSULTORIA E EMPREENDIMENTOS LTDA. (CGC n. 20.436.713/0001-00), em liquidacao extrajudicial, com sede em Juiz de Fora (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=553"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000553
 

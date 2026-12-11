@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37986"
+id: "bcb:comunicado:37986"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37986"
 titulo: "Comunicado N° 37.986"
-data_publicacao: "2021-11-30"
+data: "2021-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda conjugado com leilão de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37986"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-11-30"
 ementa: "Divulga a realização de leilão de venda conjugado com leilão de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37986"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.986
 

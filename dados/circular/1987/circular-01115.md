@@ -1,15 +1,20 @@
 ---
-id: "circular-1115"
+id: "bcb:circular:1115"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1115"
 titulo: "Circular Nº 1.115"
-data_publicacao: "1987-01-27"
+data: "1987-01-27"
 orgao: "Banco Central do Brasil"
+resumo: "PROINE - OPERACOES COM RECURSOS DO BANCO INTERNACIONAL PARA RECONSTRUCAO E DESENVOLVIMENTO (BIRD) - COMUNICA A INSTITUICAO DE LINHA ESPECIAL DE CREDITO DECORRENTE DE ACORDO DE EMPRESTIMO 2719-BR, CELEBRADO ENTRE A REPUBLICA FEDERATIVA DO BRASIL E O BIRD, CUJAS NORMAS PASSAM A CONSTITUIR A SECAO 4 DO CAPITULO 27 DO MANUAL DE CREDITO RURAL (MCR) - ANEXA ATUALIZACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1115"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-01-27"
 ementa: "PROINE - OPERACOES COM RECURSOS DO BANCO INTERNACIONAL PARA RECONSTRUCAO E DESENVOLVIMENTO (BIRD) - COMUNICA A INSTITUICAO DE LINHA ESPECIAL DE CREDITO DECORRENTE DE ACORDO DE EMPRESTIMO 2719-BR, CELEBRADO ENTRE A REPUBLICA FEDERATIVA DO BRASIL E O BIRD, CUJAS NORMAS PASSAM A CONSTITUIR A SECAO 4 DO CAPITULO 27 DO MANUAL DE CREDITO RURAL (MCR) - ANEXA ATUALIZACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1115"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.115
 

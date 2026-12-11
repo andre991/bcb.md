@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2343"
+id: "bcb:carta-circular:2343"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2343"
 titulo: "Carta Circular Nº 2.343"
-data_publicacao: "1993-01-04"
+data: "1993-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTACAO SISCOMEX. ESTABELECE CRITERIOS PARA TRANSFERENCIA AO EXTERIOR DAS RECEITAS AUFERIDAS NO PAIS, COM O TRANSPORTE INTERNACIONAL DE CARGA, RELATIVO A EXPORTACOES BRASILEIRAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2343"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-01-04"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTACAO SISCOMEX. ESTABELECE CRITERIOS PARA TRANSFERENCIA AO EXTERIOR DAS RECEITAS AUFERIDAS NO PAIS, COM O TRANSPORTE INTERNACIONAL DE CARGA, RELATIVO A EXPORTACOES BRASILEIRAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2343"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.343
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-143"
+id: "bcb:resolucao:143"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "143"
 titulo: "Resolução Nº 143"
-data_publicacao: "1970-03-23"
+data: "1970-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTO DO FUNDAG - FUNDO ESPECIAL DE DESENVOLVIMENTO AGRICOLA - ELABORADO PELO GRUPO DE TRABALHO CONSTITUIDO PELO CMN EM SESSAO DE 16/12/69."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=143"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-03-23"
 ementa: "REGULAMENTO DO FUNDAG - FUNDO ESPECIAL DE DESENVOLVIMENTO AGRICOLA - ELABORADO PELO GRUPO DE TRABALHO CONSTITUIDO PELO CMN EM SESSAO DE 16/12/69."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=143"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 143
 

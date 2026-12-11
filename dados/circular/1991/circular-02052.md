@@ -1,15 +1,20 @@
 ---
-id: "circular-2052"
+id: "bcb:circular:2052"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2052"
 titulo: "Circular Nº 2.052"
-data_publicacao: "1991-10-03"
+data: "1991-10-03"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE CONDIÇÕES PARA REGISTRO DE CAPITAIS ESTRANGEIROS APLICADOS EM CARTEIRA DE VALORES MOBILIÁRIOS MANTIDA NO PAÍS POR INVESTIDORES INSTITUCIONAIS REGULAMENTO ANEXO IV À RESOLUÇÃO Nº 1.289/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2052"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-03"
 ementa: "ESTABELECE CONDIÇÕES PARA REGISTRO DE CAPITAIS ESTRANGEIROS APLICADOS EM CARTEIRA DE VALORES MOBILIÁRIOS MANTIDA NO PAÍS POR INVESTIDORES INSTITUCIONAIS REGULAMENTO ANEXO IV À RESOLUÇÃO Nº 1.289/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2052"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.052
 

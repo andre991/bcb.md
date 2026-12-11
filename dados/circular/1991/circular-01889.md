@@ -1,15 +1,20 @@
 ---
-id: "circular-1889"
+id: "bcb:circular:1889"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1889"
 titulo: "Circular Nº 1.889"
-data_publicacao: "1991-02-02"
+data: "1991-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTA A CONSTITUIÇÃO E O FUNCIONAMENTO DE FUNDOS DE APLICAÇÃO FINANCEIRA DE QUE TRATA A RESOLUÇÃO Nº1.787, DE 01.02.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1889"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-02"
 ementa: "REGULAMENTA A CONSTITUIÇÃO E O FUNCIONAMENTO DE FUNDOS DE APLICAÇÃO FINANCEIRA DE QUE TRATA A RESOLUÇÃO Nº1.787, DE 01.02.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1889"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.889
 

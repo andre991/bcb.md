@@ -1,15 +1,20 @@
 ---
-id: "circular-422"
+id: "bcb:circular:422"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "422"
 titulo: "Circular Nº 422"
-data_publicacao: "1979-03-06"
+data: "1979-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas sobre circulação de moedas (lançamento de novas moedas e recolhimento de moedas antigas)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=422"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-03-06"
 ementa: "Baixa normas sobre circulação de moedas (lançamento de novas moedas e recolhimento de moedas antigas)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=422"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 422
 

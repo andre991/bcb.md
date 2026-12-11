@@ -1,15 +1,20 @@
 ---
-id: "circular-638"
+id: "bcb:circular:638"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "638"
 titulo: "Circular Nº 638"
-data_publicacao: "1981-06-05"
+data: "1981-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - REALIZACAO DE OPERACOES ATIVAS A PRAZOS INFERIORES A 6 (SEIS) MESES - ESCLARECE QUE O PRAZO MINIMO DE SEIS MESES NAO SE APLICA AS SOCIEDADES DE CREDITO FINANCIAMENTO E INVESTIMENTO DESDE QUE SE DESTINEM A FINANCIAMENTOS AO CONSUMIDOR OU USUARIO FINAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=638"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-06-05"
 ementa: "SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - REALIZACAO DE OPERACOES ATIVAS A PRAZOS INFERIORES A 6 (SEIS) MESES - ESCLARECE QUE O PRAZO MINIMO DE SEIS MESES NAO SE APLICA AS SOCIEDADES DE CREDITO FINANCIAMENTO E INVESTIMENTO DESDE QUE SE DESTINEM A FINANCIAMENTOS AO CONSUMIDOR OU USUARIO FINAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=638"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 638
 

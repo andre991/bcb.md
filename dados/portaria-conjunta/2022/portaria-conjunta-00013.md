@@ -1,15 +1,20 @@
 ---
-id: "portaria-conjunta-13"
+id: "bcb:portaria-conjunta:13"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Portaria Conjunta"
 numero: "13"
 titulo: "Portaria Conjunta N° 13"
-data_publicacao: "2022-12-20"
+data: "2022-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Portaria Conjunta PGFN/BCB nº 11, de 26 de outubro de 2021, que dispõe sobre a transferência da gestão do Cadastro Informativo de Créditos não Quitados do Setor Público Federal (Cadin) do Banco Central do Brasil para a Procuradoria-Geral da Fazenda Nacional, nos termos do art. 3º da Lei nº 10.522, de 19 de julho de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Portaria%20Conjunta&numero=13"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-12-20"
 ementa: "Altera a Portaria Conjunta PGFN/BCB nº 11, de 26 de outubro de 2021, que dispõe sobre a transferência da gestão do Cadastro Informativo de Créditos não Quitados do Setor Público Federal (Cadin) do Banco Central do Brasil para a Procuradoria-Geral da Fazenda Nacional, nos termos do art. 3º da Lei nº 10.522, de 19 de julho de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Portaria%20Conjunta&numero=13"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Portaria Conjunta N° 13
 

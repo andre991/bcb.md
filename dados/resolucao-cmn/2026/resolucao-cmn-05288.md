@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5288"
+id: "bcb:resolucao-cmn:5288"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5288"
 titulo: "Resolução CMN N° 5.288"
-data_publicacao: "2026-03-26"
+data: "2026-03-26"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta normas do Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf e do Programa de Financiamento a Sistemas de Produção Agropecuária Sustentáveis – RenovAgro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5288"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-26"
 ementa: "Ajusta normas do Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf e do Programa de Financiamento a Sistemas de Produção Agropecuária Sustentáveis – RenovAgro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5288"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.288
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22170"
+id: "bcb:comunicado:22170"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22170"
 titulo: "Comunicado Nº 22.170"
-data_publicacao: "2012-03-23"
+data: "2012-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Safra Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22170"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-23"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Safra Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22170"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.170
 

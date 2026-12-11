@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3506"
+id: "bcb:carta-circular:3506"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3506"
 titulo: "Carta Circular Nº 3.506"
-data_publicacao: "2011-05-11"
+data: "2011-05-11"
 orgao: "Banco Central do Brasil"
+resumo: "Exclui subtítulo contábil criado para controle dos valores da provisão adicional para operações de crédito, arrendamento mercantil e outras operações com características de concessão de crédito no Cosif."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3506"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-05-11"
 ementa: "Exclui subtítulo contábil criado para controle dos valores da provisão adicional para operações de crédito, arrendamento mercantil e outras operações com características de concessão de crédito no Cosif."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3506"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.506
 

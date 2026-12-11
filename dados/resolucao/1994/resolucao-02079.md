@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2079"
+id: "bcb:resolucao:2079"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2079"
 titulo: "Resolução Nº 2.079"
-data_publicacao: "1994-06-15"
+data: "1994-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivos dos Regulamentos Anexos I, II, III e IV à Resolução nº 1.289, de 20.03.87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2079"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-15"
 ementa: "Altera dispositivos dos Regulamentos Anexos I, II, III e IV à Resolução nº 1.289, de 20.03.87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2079"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.079
 

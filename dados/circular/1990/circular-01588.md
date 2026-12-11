@@ -1,15 +1,20 @@
 ---
-id: "circular-1588"
+id: "bcb:circular:1588"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1588"
 titulo: "Circular Nº 1.588"
-data_publicacao: "1990-03-02"
+data: "1990-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA DECISÃO DA DIRETORIA, RELACIONADA COM DEPÓSITOS REGISTRADOS EM MOEDAS ESTRANGEIRAS - RESOLUÇÃO Nº 432, DE 23.06.77."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1588"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-02"
 ementa: "DIVULGA DECISÃO DA DIRETORIA, RELACIONADA COM DEPÓSITOS REGISTRADOS EM MOEDAS ESTRANGEIRAS - RESOLUÇÃO Nº 432, DE 23.06.77."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1588"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.588
 

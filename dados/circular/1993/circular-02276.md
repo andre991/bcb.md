@@ -1,15 +1,20 @@
 ---
-id: "circular-2276"
+id: "bcb:circular:2276"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2276"
 titulo: "Circular Nº 2.276"
-data_publicacao: "1993-02-11"
+data: "1993-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO. MERCADO DE CÂMBIO DE TAXAS FLUTUANTES - ATUALIZAÇÃO Nº 25."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2276"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-02-11"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO. MERCADO DE CÂMBIO DE TAXAS FLUTUANTES - ATUALIZAÇÃO Nº 25."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2276"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.276
 

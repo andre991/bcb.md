@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12043"
+id: "bcb:comunicado:12043"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12043"
 titulo: "COMUNICADO N. 012043"
-data_publicacao: "2004-04-14"
+data: "2004-04-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito Rural de Ajuricaba - Sicredi Ajuricaba"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12043"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-04-14"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito Rural de Ajuricaba - Sicredi Ajuricaba"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12043"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012043
 

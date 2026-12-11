@@ -1,15 +1,20 @@
 ---
-id: "circular-586"
+id: "bcb:circular:586"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "586"
 titulo: "Circular Nº 586"
-data_publicacao: "1980-12-09"
+data: "1980-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "Introduz alterações no MCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=586"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-12-09"
 ementa: "Introduz alterações no MCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=586"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 586
 

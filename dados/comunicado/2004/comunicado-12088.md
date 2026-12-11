@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12088"
+id: "bcb:comunicado:12088"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12088"
 titulo: "COMUNICADO N. 012088"
-data_publicacao: "2004-04-27"
+data: "2004-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 24, 25 e 26 de abril de 2004."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12088"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-04-27"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 24, 25 e 26 de abril de 2004."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12088"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012088
 

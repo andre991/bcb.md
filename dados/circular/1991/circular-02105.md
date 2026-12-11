@@ -1,15 +1,20 @@
 ---
-id: "circular-2105"
+id: "bcb:circular:2105"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2105"
 titulo: "Circular Nº 2.105"
-data_publicacao: "1991-12-19"
+data: "1991-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "CANCELA AS QUOTAS NAO SUBSCRITAS RELATIVAS A AUTOMOVEIS, CAMIONETAS E UTILITARIOS, DE QUE TRATA O PARAGRAFO PRIMEIRO DO ARTIGO 1 DA RESOLUCAO 1778, DE 19/12/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2105"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-19"
 ementa: "CANCELA AS QUOTAS NAO SUBSCRITAS RELATIVAS A AUTOMOVEIS, CAMIONETAS E UTILITARIOS, DE QUE TRATA O PARAGRAFO PRIMEIRO DO ARTIGO 1 DA RESOLUCAO 1778, DE 19/12/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2105"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.105
 

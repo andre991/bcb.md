@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15968"
+id: "bcb:comunicado:15968"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15968"
 titulo: "COMUNICADO N. 015968"
-data_publicacao: "2007-08-06"
+data: "2007-08-06"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica orientações sobre a prestação de informação de que trata a Circular 3.351, de 2007, relativa ao acompanhamento e ao controle da exposição em ouro, em moedas estrangeiras e em ativos e passivos sujeitos à variação cambial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15968"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-08-06"
 ementa: "Comunica orientações sobre a prestação de informação de que trata a Circular 3.351, de 2007, relativa ao acompanhamento e ao controle da exposição em ouro, em moedas estrangeiras e em ativos e passivos sujeitos à variação cambial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15968"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015968
 

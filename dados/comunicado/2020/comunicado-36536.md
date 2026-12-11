@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36536"
+id: "bcb:comunicado:36536"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36536"
 titulo: "Comunicado N° 36.536"
-data_publicacao: "2020-12-17"
+data: "2020-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a)ELITE CORRETORA DE CÂMBIO E VALORES MOBILIÁRIOS LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36536"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-17"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a)ELITE CORRETORA DE CÂMBIO E VALORES MOBILIÁRIOS LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36536"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.536
 

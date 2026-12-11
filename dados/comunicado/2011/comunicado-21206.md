@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21206"
+id: "bcb:comunicado:21206"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21206"
 titulo: "COMUNICADO N. 021206"
-data_publicacao: "2011-06-27"
+data: "2011-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Informa procedimento para as instituições financeiras participantes do STR na RSFN se habilitarem a receber as mensagens relativas à nova PTAX."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21206"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-27"
 ementa: "Informa procedimento para as instituições financeiras participantes do STR na RSFN se habilitarem a receber as mensagens relativas à nova PTAX."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21206"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021206
 

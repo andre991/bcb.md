@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23152"
+id: "bcb:comunicado:23152"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23152"
 titulo: "Comunicado Nº 23.152"
-data_publicacao: "2012-11-22"
+data: "2012-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "Define os procedimentos a serem observados nos dias 24 e 31 de dezembro de 2012 relativamente às operações de câmbio e respectivos registros e apuração da taxa de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23152"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-11-22"
 ementa: "Define os procedimentos a serem observados nos dias 24 e 31 de dezembro de 2012 relativamente às operações de câmbio e respectivos registros e apuração da taxa de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23152"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.152
 

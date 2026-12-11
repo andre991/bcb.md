@@ -1,15 +1,20 @@
 ---
-id: "resolucao-654"
+id: "bcb:resolucao:654"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "654"
 titulo: "Resolução Nº 654"
-data_publicacao: "1980-12-17"
+data: "1980-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS COMERCIAIS - PROGRAMA ESPECIAL PARA CONCESSAO DE CARTAS-PATENTES DE AGENCIAS. INSTALACAO DE AGENCIAS DOS BANCOS ESTADUAIS. SUSPENSAO, ATE 31/12/82, DA FACULDADE CONCEDIDA AO BANCO CENTRAL PARA AUTORIZAR, EM CARATER EXCEPCIONAL, OS BANCOS PUBLICOS ESTADUAIS A INSTALAREM AGENCIAS EM MUNICIPIOS INSUFICIENTEMENTE ASSISTIDOS (AGENCIAS NAO PIONEIRAS)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=654"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-12-17"
 ementa: "BANCOS COMERCIAIS - PROGRAMA ESPECIAL PARA CONCESSAO DE CARTAS-PATENTES DE AGENCIAS. INSTALACAO DE AGENCIAS DOS BANCOS ESTADUAIS. SUSPENSAO, ATE 31/12/82, DA FACULDADE CONCEDIDA AO BANCO CENTRAL PARA AUTORIZAR, EM CARATER EXCEPCIONAL, OS BANCOS PUBLICOS ESTADUAIS A INSTALAREM AGENCIAS EM MUNICIPIOS INSUFICIENTEMENTE ASSISTIDOS (AGENCIAS NAO PIONEIRAS)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=654"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 654
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30731"
+id: "bcb:comunicado:30731"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30731"
 titulo: "Comunicado N° 30.731"
-data_publicacao: "2017-05-12"
+data: "2017-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do BADESUL Desenvolvimento S.A. Agência de Fomento/RS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30731"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-05-12"
 ementa: "Divulga Declaração de Propósito de responsabilidade do BADESUL Desenvolvimento S.A. Agência de Fomento/RS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30731"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.731
 

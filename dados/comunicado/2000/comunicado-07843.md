@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7843"
+id: "bcb:comunicado:7843"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7843"
 titulo: "COMUNICADO N. 007843"
-data_publicacao: "2000-09-12"
+data: "2000-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas para compra de Notas do Ban- co Central do Brasil - Serie Especial (NBCE)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7843"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-09-12"
 ementa: "Divulga condicoes para acolhimento de propostas para compra de Notas do Ban- co Central do Brasil - Serie Especial (NBCE)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7843"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007843
 

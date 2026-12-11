@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23696"
+id: "bcb:comunicado:23696"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23696"
 titulo: "Comunicado Nº 23.696"
-data_publicacao: "2013-04-03"
+data: "2013-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 25 de abril de 2013, a autorização para operar no mercado de câmbio detida pela Centaurus Turismo e Câmbio Ltda. perderá a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23696"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-03"
 ementa: "Divulga que, em 25 de abril de 2013, a autorização para operar no mercado de câmbio detida pela Centaurus Turismo e Câmbio Ltda. perderá a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23696"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.696
 

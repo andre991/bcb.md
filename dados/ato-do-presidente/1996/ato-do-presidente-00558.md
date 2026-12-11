@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-558"
+id: "bcb:ato-do-presidente:558"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "558"
 titulo: "ATO-PRESI N. 000558"
-data_publicacao: "1996-08-06"
+data: "1996-08-06"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o INQUERITO a que procedeu na INVESTCORP DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 73.731.598/0001-62), com sede no Rio de Janeiro (RJ), submetida ao regime de liquidacao extra- judicial pelo ATO PRESI N. 424, de 05.12.95 (D.O.U. de 06.12.95)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=558"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-08-06"
 ementa: "arquivar o INQUERITO a que procedeu na INVESTCORP DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 73.731.598/0001-62), com sede no Rio de Janeiro (RJ), submetida ao regime de liquidacao extra- judicial pelo ATO PRESI N. 424, de 05.12.95 (D.O.U. de 06.12.95)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=558"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000558
 

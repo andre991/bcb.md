@@ -1,15 +1,20 @@
 ---
-id: "circular-2025"
+id: "bcb:circular:2025"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2025"
 titulo: "Circular Nº 2.025"
-data_publicacao: "1991-08-27"
+data: "1991-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O VALOR ACIMA DO QUAL O EXCEDENTE DA POSIÇÃO DE CÂMBIO COMPRADA DEVE SER OBJETO DE DEPÓSITO EM MOEDA ESTRANGEIRA NO BANCO CENTRAL DO BRASIL E ESTABELECE NOVOS LIMITES PARA A POSIÇÃO DE CÂMBIO VENDIDA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2025"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-27"
 ementa: "ALTERA O VALOR ACIMA DO QUAL O EXCEDENTE DA POSIÇÃO DE CÂMBIO COMPRADA DEVE SER OBJETO DE DEPÓSITO EM MOEDA ESTRANGEIRA NO BANCO CENTRAL DO BRASIL E ESTABELECE NOVOS LIMITES PARA A POSIÇÃO DE CÂMBIO VENDIDA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2025"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.025
 

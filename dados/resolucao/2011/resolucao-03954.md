@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3954"
+id: "bcb:resolucao:3954"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3954"
 titulo: "Resolução Nº 3.954"
-data_publicacao: "2011-02-24"
+data: "2011-02-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida as normas que dispõem sobre a contratação de correspondentes no País."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3954"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-24"
 ementa: "Altera e consolida as normas que dispõem sobre a contratação de correspondentes no País."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3954"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.954
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-183"
+id: "bcb:resolucao-bcb:183"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "183"
 titulo: "Resolução BCB N° 183"
-data_publicacao: "2022-02-09"
+data: "2022-02-09"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.691, de 16 de dezembro de 2013, para dispor sobre a abertura e a movimentação de contas em moeda estrangeira no País para depósitos de fundos de provisionamento em garantia a despesas com o descomissionamento de instalações de produção em campos de petróleo e gás natural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=183"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-02-09"
 ementa: "Altera a Circular nº 3.691, de 16 de dezembro de 2013, para dispor sobre a abertura e a movimentação de contas em moeda estrangeira no País para depósitos de fundos de provisionamento em garantia a despesas com o descomissionamento de instalações de produção em campos de petróleo e gás natural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=183"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 183
 

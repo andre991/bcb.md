@@ -1,15 +1,20 @@
 ---
-id: "circular-1030"
+id: "bcb:circular:1030"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1030"
 titulo: "Circular Nº 1.030"
-data_publicacao: "1986-05-16"
+data: "1986-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - OPERACOES DE CREDITO. FIXACAO DOS NOVOS PERCENTUAIS DE EXIGIBILIDADE DO CREDITO RURAL E OUTRAS DISPOSICOES CORRELATAS, EM FUNCAO DO ADVENTO DO DECRETO-LEI 2284, DE 10/03/86, E SEUS REFLEXOS NA ECONOMIA. ALTERACAO DO MANUAL DE CREDITO RURAL. NEXA VOTO BCB 173/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1030"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-05-16"
 ementa: "CREDITO RURAL - OPERACOES DE CREDITO. FIXACAO DOS NOVOS PERCENTUAIS DE EXIGIBILIDADE DO CREDITO RURAL E OUTRAS DISPOSICOES CORRELATAS, EM FUNCAO DO ADVENTO DO DECRETO-LEI 2284, DE 10/03/86, E SEUS REFLEXOS NA ECONOMIA. ALTERACAO DO MANUAL DE CREDITO RURAL. NEXA VOTO BCB 173/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1030"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.030
 

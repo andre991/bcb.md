@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4306"
+id: "bcb:comunicado:4306"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4306"
 titulo: "COMUNICADO N. 004306"
-data_publicacao: "1994-11-25"
+data: "1994-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas de instituicoes financeiras para compra de Bonus do Banco Central do Brasil (BBC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4306"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-25"
 ementa: "Divulga condicoes para acolhimento de propostas de instituicoes financeiras para compra de Bonus do Banco Central do Brasil (BBC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4306"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004306
 

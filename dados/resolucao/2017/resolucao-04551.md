@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4551"
+id: "bcb:resolucao:4551"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4551"
 titulo: "Resolução N° 4.551"
-data_publicacao: "2017-01-26"
+data: "2017-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga a Circular nº 37, de 3 de maio de 1966, que dispõe sobre as condições para manutenção, em instituições financeiras privadas, de contas de depósito de titularidade de entidades e repartições públicas federais e de sociedades de economia mista não bancárias de controle da União."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4551"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-01-26"
 ementa: "Revoga a Circular nº 37, de 3 de maio de 1966, que dispõe sobre as condições para manutenção, em instituições financeiras privadas, de contas de depósito de titularidade de entidades e repartições públicas federais e de sociedades de economia mista não bancárias de controle da União."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4551"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.551
 

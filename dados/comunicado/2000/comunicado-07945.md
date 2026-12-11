@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7945"
+id: "bcb:comunicado:7945"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7945"
 titulo: "COMUNICADO N. 007945"
-data_publicacao: "2000-10-24"
+data: "2000-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas para compra de Notas do Ban- co Central do Brasil - Serie Especial (NBCE)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7945"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-10-24"
 ementa: "Divulga condicoes para acolhimento de propostas para compra de Notas do Ban- co Central do Brasil - Serie Especial (NBCE)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7945"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007945
 

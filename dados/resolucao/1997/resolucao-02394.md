@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2394"
+id: "bcb:resolucao:2394"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2394"
 titulo: "Resolução Nº 2.394"
-data_publicacao: "1997-06-25"
+data: "1997-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera condições para venda a termo de Letras do Banco Central do Brasil, de que trata a Resolução nº 2.081, de 24.06.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2394"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-25"
 ementa: "Altera condições para venda a termo de Letras do Banco Central do Brasil, de que trata a Resolução nº 2.081, de 24.06.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2394"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.394
 

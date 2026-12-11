@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1239"
+id: "bcb:ato-do-presidente:1239"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1239"
 titulo: "Ato-Presi Nº 1.239"
-data_publicacao: "2012-10-31"
+data: "2012-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Declara cessada a liquidação extrajudicial da Regata Administradora de Consórcios S/C Ltda. (CNPJ nº 81.161.531/0001-68)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1239"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-10-31"
 ementa: "Declara cessada a liquidação extrajudicial da Regata Administradora de Consórcios S/C Ltda. (CNPJ nº 81.161.531/0001-68)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1239"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato-Presi Nº 1.239
 

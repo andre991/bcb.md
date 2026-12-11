@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4221"
+id: "bcb:resolucao:4221"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4221"
 titulo: "Resolução Nº 4.221"
-data_publicacao: "2013-05-23"
+data: "2013-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os Anexos I e II da Resolução nº 3.308, de 31 de agosto de 2005, que disciplina a aplicação dos recursos das reservas, das provisões e dos fundos das sociedades seguradoras, das sociedades de capitalização e das entidades abertas de previdência complementar, bem como a aceitação dos ativos correspondentes como garantidores dos respectivos recursos, na forma da legislação e da regulamentação em vigor."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4221"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-23"
 ementa: "Altera os Anexos I e II da Resolução nº 3.308, de 31 de agosto de 2005, que disciplina a aplicação dos recursos das reservas, das provisões e dos fundos das sociedades seguradoras, das sociedades de capitalização e das entidades abertas de previdência complementar, bem como a aceitação dos ativos correspondentes como garantidores dos respectivos recursos, na forma da legislação e da regulamentação em vigor."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4221"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.221
 

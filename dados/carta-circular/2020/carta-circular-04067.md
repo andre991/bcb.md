@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4067"
+id: "bcb:carta-circular:4067"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4067"
 titulo: "Carta Circular N° 4.067"
-data_publicacao: "2020-07-02"
+data: "2020-07-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Carta Circular nº 4.060, de 23 de junho de 2020."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4067"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-07-02"
 ementa: "Altera a Carta Circular nº 4.060, de 23 de junho de 2020."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4067"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.067
 

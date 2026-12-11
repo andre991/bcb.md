@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6002"
+id: "bcb:comunicado:6002"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6002"
 titulo: "COMUNICADO N. 006002"
-data_publicacao: "1998-01-20"
+data: "1998-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA NOVOS LIMITES DENTRO DA SISTEMATICA DE \"FAIXAS DE FLUTUA- CAO\"(BANDAS)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6002"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-01-20"
 ementa: "DIVULGA NOVOS LIMITES DENTRO DA SISTEMATICA DE \"FAIXAS DE FLUTUA- CAO\"(BANDAS)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6002"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006002
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-613"
+id: "bcb:circular:613"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "613"
 titulo: "Circular Nº 613"
-data_publicacao: "1981-03-06"
+data: "1981-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO CAMBIO E SEGURO SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF), NO QUE DIZ RESPEITO AS OPERACOES DE CAMBIO REFERENTES AO PAGAMENTO DE IMPORTACOES DE MERCADORIAS SOB A EGIDE DA ALALC ALADI - REDUCAO DE ALIQUOTA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=613"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-03-06"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO CAMBIO E SEGURO SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF), NO QUE DIZ RESPEITO AS OPERACOES DE CAMBIO REFERENTES AO PAGAMENTO DE IMPORTACOES DE MERCADORIAS SOB A EGIDE DA ALALC ALADI - REDUCAO DE ALIQUOTA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=613"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 613
 

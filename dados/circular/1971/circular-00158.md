@@ -1,15 +1,20 @@
 ---
-id: "circular-158"
+id: "bcb:circular:158"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "158"
 titulo: "Circular Nº 158"
-data_publicacao: "1971-03-31"
+data: "1971-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas contábeis para os bancos e sociedades que indica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=158"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-03-31"
 ementa: "Baixa normas contábeis para os bancos e sociedades que indica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=158"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 158
 

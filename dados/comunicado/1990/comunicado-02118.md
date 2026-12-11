@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2118"
+id: "bcb:comunicado:2118"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2118"
 titulo: "COMUNICADO N. 002118"
-data_publicacao: "1990-06-12"
+data: "1990-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "PRESTA ESCLARECIMENTOS SOBRE A OPERACIO- NALIZACAO DA CIRCULAR NR 1.755, DE 07. 06.90."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2118"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-06-12"
 ementa: "PRESTA ESCLARECIMENTOS SOBRE A OPERACIO- NALIZACAO DA CIRCULAR NR 1.755, DE 07. 06.90."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2118"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002118
 

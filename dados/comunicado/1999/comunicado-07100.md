@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7100"
+id: "bcb:comunicado:7100"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7100"
 titulo: "COMUNICADO N. 007100"
-data_publicacao: "1999-11-30"
+data: "1999-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 27, 28 e 29 de novembro de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7100"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-30"
 ementa: "Divulga as Taxas Basicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 27, 28 e 29 de novembro de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7100"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007100
 

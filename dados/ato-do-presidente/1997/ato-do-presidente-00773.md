@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-773"
+id: "bcb:ato-do-presidente:773"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "773"
 titulo: "ATO-PRESI N. 000773"
-data_publicacao: "1997-12-23"
+data: "1997-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da COOPERATIVA DE CREDITO RURAL DE ARACAJU LTDA. (CGC n. 00.377.854/0001-91), com sede em Aracaju (SE);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=773"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-23"
 ementa: "I - decretar a liquidacao extrajudicial da COOPERATIVA DE CREDITO RURAL DE ARACAJU LTDA. (CGC n. 00.377.854/0001-91), com sede em Aracaju (SE);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=773"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000773
 

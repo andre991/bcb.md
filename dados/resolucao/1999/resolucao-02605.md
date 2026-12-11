@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2605"
+id: "bcb:resolucao:2605"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2605"
 titulo: "Resolução Nº 2.605"
-data_publicacao: "1999-04-23"
+data: "1999-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Inclui ordenhadeiras mecânicas e tanques de resfriamento e homogeneização de leite entre os itens financiáveis ao amparo de recursos administrados pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES), de que trata a Resolução nº 2.528, de 30 de julho de 1998."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2605"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-04-23"
 ementa: "Inclui ordenhadeiras mecânicas e tanques de resfriamento e homogeneização de leite entre os itens financiáveis ao amparo de recursos administrados pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES), de que trata a Resolução nº 2.528, de 30 de julho de 1998."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2605"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.605
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32934"
+id: "bcb:comunicado:32934"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32934"
 titulo: "Comunicado N° 32.934"
-data_publicacao: "2018-12-21"
+data: "2018-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da AGÊNCIA DE FOMENTO DO ESTADO DO TOCANTINS S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32934"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-12-21"
 ementa: "Divulga Declaração de Propósito de responsabilidade da AGÊNCIA DE FOMENTO DO ESTADO DO TOCANTINS S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32934"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.934
 

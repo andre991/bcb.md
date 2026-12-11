@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26764"
+id: "bcb:comunicado:26764"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26764"
 titulo: "Comunicado Nº 26.764"
-data_publicacao: "2014-11-14"
+data: "2014-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco da China Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26764"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-11-14"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco da China Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26764"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.764
 

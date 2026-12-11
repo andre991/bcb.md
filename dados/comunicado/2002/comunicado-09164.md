@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9164"
+id: "bcb:comunicado:9164"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9164"
 titulo: "COMUNICADO N. 009164"
-data_publicacao: "2002-01-10"
+data: "2002-01-10"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alteracao de horario de dis- ponibilidade da transacao PSTN200 do Sistema de Informacoes Banco Central (Sisbacen)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9164"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-10"
 ementa: "Comunica alteracao de horario de dis- ponibilidade da transacao PSTN200 do Sistema de Informacoes Banco Central (Sisbacen)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9164"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009164
 

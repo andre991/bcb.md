@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1854"
+id: "bcb:resolucao:1854"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1854"
 titulo: "Resolução Nº 1.854"
-data_publicacao: "1991-07-31"
+data: "1991-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "CONDICIONA A CONCESSÃO DE VANTAGENS NA CAPTAÇÃO DE RECURSOS JUNTO AO PÚBLICO À IMEDIATA COMUNICAÇÃO AO BANCO CENTRAL DO BRASIL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1854"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-31"
 ementa: "CONDICIONA A CONCESSÃO DE VANTAGENS NA CAPTAÇÃO DE RECURSOS JUNTO AO PÚBLICO À IMEDIATA COMUNICAÇÃO AO BANCO CENTRAL DO BRASIL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1854"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.854
 

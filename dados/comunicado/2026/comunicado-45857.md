@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45857"
+id: "bcb:comunicado:45857"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45857"
 titulo: "Comunicado N° 45.857"
-data_publicacao: "2026-09-02"
+data: "2026-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga pedido de cancelamento da autorização para funcionamento da Financred Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45857"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-09-02"
 ementa: "Divulga pedido de cancelamento da autorização para funcionamento da Financred Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45857"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.857
 

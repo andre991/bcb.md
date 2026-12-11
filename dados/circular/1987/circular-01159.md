@@ -1,15 +1,20 @@
 ---
-id: "circular-1159"
+id: "bcb:circular:1159"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1159"
 titulo: "Circular Nº 1.159"
-data_publicacao: "1987-04-22"
+data: "1987-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES COMPROMISSADAS - RESOLUCAO 1088, DE 30/01/86 - TITULOS PRIVADOS - ALTERACAO DOS LIMITES - PROPOSTA - PROPOE REDUCAO DO LIMITE DE 3 PARA 2 VEZES A BASE DE CALCULO NA REALIZACAO DE OPERACOES COMPROMISSADAS LASTREADAS POR TITULOS PRIVADOS E A RETIRADA DO IMPOSTO DE RENDA DE CURTO PRAZO INCIDENTE SOBRE ESSAS OPERACOES - REVOGACAO DA CIRCULAR 1106, DE 14/01/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1159"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-04-22"
 ementa: "OPERACOES COMPROMISSADAS - RESOLUCAO 1088, DE 30/01/86 - TITULOS PRIVADOS - ALTERACAO DOS LIMITES - PROPOSTA - PROPOE REDUCAO DO LIMITE DE 3 PARA 2 VEZES A BASE DE CALCULO NA REALIZACAO DE OPERACOES COMPROMISSADAS LASTREADAS POR TITULOS PRIVADOS E A RETIRADA DO IMPOSTO DE RENDA DE CURTO PRAZO INCIDENTE SOBRE ESSAS OPERACOES - REVOGACAO DA CIRCULAR 1106, DE 14/01/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1159"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.159
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-276"
+id: "bcb:circular:276"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "276"
 titulo: "Circular Nº 276"
-data_publicacao: "1975-11-13"
+data: "1975-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "APRESENTA MINUTAS DE CIRCULAR E DE COMUNICADOS GECAM, RELACIONADAS COM A MODIFICACAO DOS ITENS V E VI DA CIRCULAR 230, DE 29/08/74, QUE TRATA SOBRE EMPRESTIMOS EXTERNOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=276"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-11-13"
 ementa: "APRESENTA MINUTAS DE CIRCULAR E DE COMUNICADOS GECAM, RELACIONADAS COM A MODIFICACAO DOS ITENS V E VI DA CIRCULAR 230, DE 29/08/74, QUE TRATA SOBRE EMPRESTIMOS EXTERNOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=276"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 276
 

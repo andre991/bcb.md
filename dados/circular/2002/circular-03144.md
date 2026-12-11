@@ -1,15 +1,20 @@
 ---
-id: "circular-3144"
+id: "bcb:circular:3144"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3144"
 titulo: "Circular Nº 3.144"
-data_publicacao: "2002-08-14"
+data: "2002-08-14"
 orgao: "Banco Central do Brasil"
+resumo: "Institui exigibilidade adicional sobre depósitos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3144"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-14"
 ementa: "Institui exigibilidade adicional sobre depósitos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3144"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.144
 

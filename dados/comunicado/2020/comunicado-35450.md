@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35450"
+id: "bcb:comunicado:35450"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35450"
 titulo: "Comunicado N° 35.450"
-data_publicacao: "2020-04-01"
+data: "2020-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35450"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-01"
 ementa: "Divulga o resultado de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35450"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.450
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3030"
+id: "bcb:resolucao:3030"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3030"
 titulo: "Resolução Nº 3.030"
-data_publicacao: "2002-10-29"
+data: "2002-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre alterações nas condições aplicáveis às operações renegociadas ao amparo das Resoluções 2.471, de 1998, 2.666, de 1999, e 2.963, de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3030"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-29"
 ementa: "Dispõe sobre alterações nas condições aplicáveis às operações renegociadas ao amparo das Resoluções 2.471, de 1998, 2.666, de 1999, e 2.963, de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3030"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.030
 

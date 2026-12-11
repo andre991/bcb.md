@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11249"
+id: "bcb:comunicado:11249"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11249"
 titulo: "COMUNICADO N. 011249"
-data_publicacao: "2003-07-23"
+data: "2003-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa SELIC, a partir de 24 de julho de 2003."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11249"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-07-23"
 ementa: "Divulga a meta para a Taxa SELIC, a partir de 24 de julho de 2003."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11249"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011249
 

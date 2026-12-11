@@ -1,15 +1,20 @@
 ---
-id: "circular-2844"
+id: "bcb:circular:2844"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2844"
 titulo: "Circular Nº 2.844"
-data_publicacao: "1998-10-07"
+data: "1998-10-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga instruções para a realização de leilões de taxa de juros de operações de crédito por antecipação de receita orçamentária (ARO)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2844"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-10-07"
 ementa: "Divulga instruções para a realização de leilões de taxa de juros de operações de crédito por antecipação de receita orçamentária (ARO)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2844"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.844
 

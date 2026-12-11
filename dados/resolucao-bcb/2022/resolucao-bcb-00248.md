@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-248"
+id: "bcb:resolucao-bcb:248"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "248"
 titulo: "Resolução BCB N° 248"
-data_publicacao: "2022-10-05"
+data: "2022-10-05"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as despesas a serem executadas com a concessão de diárias e passagens e com a realização de eventos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=248"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-10-05"
 ementa: "Dispõe sobre as despesas a serem executadas com a concessão de diárias e passagens e com a realização de eventos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=248"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 248
 

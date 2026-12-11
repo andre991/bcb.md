@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29648"
+id: "bcb:comunicado:29648"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29648"
 titulo: "Comunicado N° 29.648"
-data_publicacao: "2016-06-29"
+data: "2016-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga esclarecimentos a respeito das alterações promovidas pela Resolução nº 4.497, de 31 de maio de 2016, no direcionamento dos recursos captados por meio da emissão de Letra de Crédito do Agronegócio (LCA)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29648"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-06-29"
 ementa: "Divulga esclarecimentos a respeito das alterações promovidas pela Resolução nº 4.497, de 31 de maio de 2016, no direcionamento dos recursos captados por meio da emissão de Letra de Crédito do Agronegócio (LCA)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29648"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.648
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42320"
+id: "bcb:comunicado:42320"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42320"
 titulo: "Comunicado N° 42.320"
-data_publicacao: "2024-10-24"
+data: "2024-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga pedido de cancelamento da autorização para funcionamento da Western Asset Management Company Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42320"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-10-24"
 ementa: "Divulga pedido de cancelamento da autorização para funcionamento da Western Asset Management Company Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42320"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.320
 

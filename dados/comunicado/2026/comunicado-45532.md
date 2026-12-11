@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45532"
+id: "bcb:comunicado:45532"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45532"
 titulo: "Comunicado N° 45.532"
-data_publicacao: "2026-07-09"
+data: "2026-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilões de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45532"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-09"
 ementa: "Divulga o resultado de leilões de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45532"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.532
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3654"
+id: "bcb:resolucao:3654"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3654"
 titulo: "Resolução Nº 3.654"
-data_publicacao: "2008-12-17"
+data: "2008-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 1º da Resolução nº 3.110, de 2003."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3654"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-17"
 ementa: "Altera o art. 1º da Resolução nº 3.110, de 2003."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3654"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.654
 

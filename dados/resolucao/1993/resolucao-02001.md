@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2001"
+id: "bcb:resolucao:2001"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2001"
 titulo: "Resolução Nº 2.001"
-data_publicacao: "1993-07-01"
+data: "1993-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE ENCARGOS FINANCEIROS APLICÁVEIS AOS FINANCIAMENTOS AGROINDUSTRIAIS COM RECURSOS DAS OPERAÇÕES OFICIAIS DE CRÉDITO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2001"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-01"
 ementa: "DISPÕE SOBRE ENCARGOS FINANCEIROS APLICÁVEIS AOS FINANCIAMENTOS AGROINDUSTRIAIS COM RECURSOS DAS OPERAÇÕES OFICIAIS DE CRÉDITO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2001"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.001
 

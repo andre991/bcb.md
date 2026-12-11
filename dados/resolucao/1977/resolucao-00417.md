@@ -1,15 +1,20 @@
 ---
-id: "resolucao-417"
+id: "bcb:resolucao:417"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "417"
 titulo: "Resolução Nº 417"
-data_publicacao: "1977-01-26"
+data: "1977-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA ESPECIAL DE APOIO AO DESENVOLVIMENTO DA REGIAO SEMI-ARIDA DO NORDESTE (PROJETO SERTANEJO) - REGULAMENTO. OBJETIVO: TORNAR A ECONOMIA DA ZONA SEMI-ARIDA DO NORDESTE MAIS RESISTENTE AOS EFEITOS DA ESTIAGEM. BENEFICIO A 12 NUCLEOS PRIORITARIOS PARA PRESTACAO DE SERVICOS NOS MUNICIPIOS DE CAICO (RN), CUSTODIA (PE), GUANAMBI (BA), ICO (CE), IRECE (BA), MOSSORO (RN), PIRIPIRI (PI), SALGUEIRO (PE), SIMPLICIO MENDES (PI), SOUZA (PB), SUME (PB), E; TAUA (CE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=417"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-01-26"
 ementa: "PROGRAMA ESPECIAL DE APOIO AO DESENVOLVIMENTO DA REGIAO SEMI-ARIDA DO NORDESTE (PROJETO SERTANEJO) - REGULAMENTO. OBJETIVO: TORNAR A ECONOMIA DA ZONA SEMI-ARIDA DO NORDESTE MAIS RESISTENTE AOS EFEITOS DA ESTIAGEM. BENEFICIO A 12 NUCLEOS PRIORITARIOS PARA PRESTACAO DE SERVICOS NOS MUNICIPIOS DE CAICO (RN), CUSTODIA (PE), GUANAMBI (BA), ICO (CE), IRECE (BA), MOSSORO (RN), PIRIPIRI (PI), SALGUEIRO (PE), SIMPLICIO MENDES (PI), SOUZA (PB), SUME (PB), E; TAUA (CE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=417"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 417
 

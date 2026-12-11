@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44954"
+id: "bcb:comunicado:44954"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44954"
 titulo: "Comunicado N° 44.954"
-data_publicacao: "2026-03-23"
+data: "2026-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em assumir a condição de controlador de Instituição de Pagamento, conforme consta do pedido de autorização para funcionamento de 30 de junho de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44954"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-23"
 ementa: "Divulga nome de pessoa com interesse em assumir a condição de controlador de Instituição de Pagamento, conforme consta do pedido de autorização para funcionamento de 30 de junho de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44954"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.954
 

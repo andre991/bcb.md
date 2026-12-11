@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-83"
+id: "bcb:instrucao-normativa-bcb:83"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "83"
 titulo: "Instrução Normativa BCB N° 83"
-data_publicacao: "2021-03-03"
+data: "2021-03-03"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre o cálculo do Custo Efetivo Total (CET) de que trata a Resolução CMN nº 4.881, de 23 de dezembro de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=83"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-03-03"
 ementa: "Esclarece sobre o cálculo do Custo Efetivo Total (CET) de que trata a Resolução CMN nº 4.881, de 23 de dezembro de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=83"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 83
 

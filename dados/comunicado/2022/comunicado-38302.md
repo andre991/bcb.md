@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38302"
+id: "bcb:comunicado:38302"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38302"
 titulo: "Comunicado N° 38.302"
-data_publicacao: "2022-02-07"
+data: "2022-02-07"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica atualização no arquivo Definições detalhadas das mensagens do Catálogo de Mensagens do SPI, na versão 5.03 do Catálogo de Serviços do SFN, e os procedimentos para a implantação nos ambientes de homologação e de produção do Sistema de Pagamentos Instantâneos (SPI)."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38302"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-02-07"
 ementa: "Comunica atualização no arquivo Definições detalhadas das mensagens do Catálogo de Mensagens do SPI, na versão 5.03 do Catálogo de Serviços do SFN, e os procedimentos para a implantação nos ambientes de homologação e de produção do Sistema de Pagamentos Instantâneos (SPI)."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38302"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.302
 

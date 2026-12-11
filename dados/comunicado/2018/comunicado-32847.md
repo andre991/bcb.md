@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32847"
+id: "bcb:comunicado:32847"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32847"
 titulo: "Comunicado N° 32.847"
-data_publicacao: "2018-12-04"
+data: "2018-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 1, 2 e 3 de dezembro de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32847"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-12-04"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 1, 2 e 3 de dezembro de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32847"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.847
 

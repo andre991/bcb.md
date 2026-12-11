@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12100"
+id: "bcb:comunicado:12100"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12100"
 titulo: "COMUNICADO N. 012100"
-data_publicacao: "2004-05-04"
+data: "2004-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às instituições financeiras e bolsas de valores, determinação de autoridade judiciária referente ao levantamento da indisponibilidade dos bens, objeto dos Comunicados 9.847, de 01.08.2002 e 10.853, de 20.03.2003, relativos à Sharp Administração de Consórcios S/C Ltda. - Em liquidação extrajudicial- (CNPJ 44.388.429/0001-73)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12100"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-05-04"
 ementa: "Transmite às instituições financeiras e bolsas de valores, determinação de autoridade judiciária referente ao levantamento da indisponibilidade dos bens, objeto dos Comunicados 9.847, de 01.08.2002 e 10.853, de 20.03.2003, relativos à Sharp Administração de Consórcios S/C Ltda. - Em liquidação extrajudicial- (CNPJ 44.388.429/0001-73)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12100"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012100
 

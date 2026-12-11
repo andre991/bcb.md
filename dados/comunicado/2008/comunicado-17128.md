@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17128"
+id: "bcb:comunicado:17128"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17128"
 titulo: "COMUNICADO N. 017128"
-data_publicacao: "2008-07-17"
+data: "2008-07-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas para cargo de administração de Administradora de Consórcio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17128"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-17"
 ementa: "Divulga nomes aprovados de pessoas eleitas para cargo de administração de Administradora de Consórcio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17128"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017128
 

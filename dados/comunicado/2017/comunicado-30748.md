@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30748"
+id: "bcb:comunicado:30748"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30748"
 titulo: "Comunicado N° 30.748"
-data_publicacao: "2017-05-17"
+data: "2017-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Pernambucanas Financiadora S.A. Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30748"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-05-17"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Pernambucanas Financiadora S.A. Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30748"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.748
 

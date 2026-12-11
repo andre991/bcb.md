@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-580"
+id: "bcb:resolucao-bcb:580"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "580"
 titulo: "Resolução BCB N° 580"
-data_publicacao: "2026-07-01"
+data: "2026-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Resoluções BCB ns. 436, de 28 de novembro de 2024, e 201, de 11 de março de 2022, com vistas a classificar, como Tipo 3, as sociedades prestadoras de serviços de ativos virtuais e os conglomerados prudenciais liderados por essas sociedades e a vedar a prestação de serviços de ativos virtuais para fins da opção pelo enquadramento no Segmento 5 – S5, e estabelece data para aplicação de regramento prudencial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=580"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-01"
 ementa: "Altera as Resoluções BCB ns. 436, de 28 de novembro de 2024, e 201, de 11 de março de 2022, com vistas a classificar, como Tipo 3, as sociedades prestadoras de serviços de ativos virtuais e os conglomerados prudenciais liderados por essas sociedades e a vedar a prestação de serviços de ativos virtuais para fins da opção pelo enquadramento no Segmento 5 – S5, e estabelece data para aplicação de regramento prudencial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=580"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 580
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6527"
+id: "bcb:comunicado:6527"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6527"
 titulo: "COMUNICADO N. 006527"
-data_publicacao: "1998-12-18"
+data: "1998-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA EDITAL DE VENDA COM LIQUI- DACAO EM DATA FUTURA DE NOTAS DO BANCO CENTRAL DO BRASIL - SERIE ES- PECIAL (NBCE) DA CARTEIRA DESTA AU- TARQUIA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6527"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-12-18"
 ementa: "DIVULGA EDITAL DE VENDA COM LIQUI- DACAO EM DATA FUTURA DE NOTAS DO BANCO CENTRAL DO BRASIL - SERIE ES- PECIAL (NBCE) DA CARTEIRA DESTA AU- TARQUIA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6527"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006527
 

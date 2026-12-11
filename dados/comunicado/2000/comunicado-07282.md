@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7282"
+id: "bcb:comunicado:7282"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7282"
 titulo: "COMUNICADO N. 007282"
-data_publicacao: "2000-02-11"
+data: "2000-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "Define procedimentos para registro das operacoes a termo no Sistema Especial de Liquidacao e de Custodia - SELIC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7282"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-02-11"
 ementa: "Define procedimentos para registro das operacoes a termo no Sistema Especial de Liquidacao e de Custodia - SELIC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7282"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007282
 

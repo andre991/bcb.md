@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19549"
+id: "bcb:comunicado:19549"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19549"
 titulo: "COMUNICADO N. 019549"
-data_publicacao: "2010-04-07"
+data: "2010-04-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Bram - Bradesco Asset Management S.A. Distribuidora de Títulos e Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19549"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-07"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Bram - Bradesco Asset Management S.A. Distribuidora de Títulos e Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19549"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019549
 

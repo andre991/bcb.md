@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3807"
+id: "bcb:resolucao:3807"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3807"
 titulo: "Resolução Nº 3.807"
-data_publicacao: "2009-10-28"
+data: "2009-10-28"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza o financiamento de investimento na cultura do dendê ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3807"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-10-28"
 ementa: "Autoriza o financiamento de investimento na cultura do dendê ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3807"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.807
 

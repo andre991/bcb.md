@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18152"
+id: "bcb:comunicado:18152"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18152"
 titulo: "COMUNICADO N. 018152"
-data_publicacao: "2009-03-09"
+data: "2009-03-09"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18152"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-09"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18152"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018152
 

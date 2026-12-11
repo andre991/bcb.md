@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2608"
+id: "bcb:comunicado:2608"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2608"
 titulo: "COMUNICADO N. 002608"
-data_publicacao: "1991-11-29"
+data: "1991-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA TAXAS DE CAMBIO PARA FINS DE DEMONSTRACOES FINANCEIRAS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2608"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-29"
 ementa: "DIVULGA TAXAS DE CAMBIO PARA FINS DE DEMONSTRACOES FINANCEIRAS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2608"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002608
 

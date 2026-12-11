@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39240"
+id: "bcb:comunicado:39240"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39240"
 titulo: "Comunicado N° 39.240"
-data_publicacao: "2022-10-06"
+data: "2022-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em participar do controle societário de Sociedade de Crédito Direto"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39240"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-10-06"
 ementa: "Divulga nome de pessoas com interesse em participar do controle societário de Sociedade de Crédito Direto"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39240"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.240
 

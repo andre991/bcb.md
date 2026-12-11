@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28694"
+id: "bcb:comunicado:28694"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28694"
 titulo: "Comunicado N° 28.694"
-data_publicacao: "2015-11-05"
+data: "2015-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Realize Crédito, Financiamento e Investimento S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28694"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-11-05"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Realize Crédito, Financiamento e Investimento S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28694"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.694
 

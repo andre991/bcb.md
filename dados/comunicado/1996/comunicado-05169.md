@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5169"
+id: "bcb:comunicado:5169"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5169"
 titulo: "COMUNICADO N. 005169"
-data_publicacao: "1996-06-12"
+data: "1996-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financei- ras e Bolsas de Valores comunicacao de autoridade judiciaria."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5169"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-12"
 ementa: "Transmite as Instituicoes Financei- ras e Bolsas de Valores comunicacao de autoridade judiciaria."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5169"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005169
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42444"
+id: "bcb:comunicado:42444"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42444"
 titulo: "Comunicado N° 42.444"
-data_publicacao: "2024-11-25"
+data: "2024-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 22 de novembro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42444"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-11-25"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 22 de novembro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42444"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.444
 

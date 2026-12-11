@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18153"
+id: "bcb:comunicado:18153"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18153"
 titulo: "COMUNICADO N. 018153"
-data_publicacao: "2009-03-10"
+data: "2009-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituições financeiras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18153"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-10"
 ementa: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituições financeiras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18153"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018153
 

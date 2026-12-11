@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-470"
+id: "bcb:instrucao-normativa-bcb:470"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "470"
 titulo: "Instrução Normativa BCB N° 470"
-data_publicacao: "2024-05-15"
+data: "2024-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos a respeito da Resolução BCB nº 188, de 23 de fevereiro de 2022, que define e consolida as regras do recolhimento compulsório sobre recursos de depósitos de poupança."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=470"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-05-15"
 ementa: "Divulga procedimentos a respeito da Resolução BCB nº 188, de 23 de fevereiro de 2022, que define e consolida as regras do recolhimento compulsório sobre recursos de depósitos de poupança."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=470"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 470
 

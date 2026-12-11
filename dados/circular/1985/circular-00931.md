@@ -1,15 +1,20 @@
 ---
-id: "circular-931"
+id: "bcb:circular:931"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "931"
 titulo: "Circular Nº 931"
-data_publicacao: "1985-05-14"
+data: "1985-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUICOES FINANCEIRAS - RECOLHIMENTO COMPULSORIO SOBRE DEPOSITOS A PRAZO. INSTITUICAO DE TITULOS PUBLICOS FEDERAIS (LTN). (ORTN). CIRCULAR 911, DE 17/01/85."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=931"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-05-14"
 ementa: "INSTITUICOES FINANCEIRAS - RECOLHIMENTO COMPULSORIO SOBRE DEPOSITOS A PRAZO. INSTITUICAO DE TITULOS PUBLICOS FEDERAIS (LTN). (ORTN). CIRCULAR 911, DE 17/01/85."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=931"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 931
 

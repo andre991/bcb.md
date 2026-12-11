@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21785"
+id: "bcb:comunicado:21785"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21785"
 titulo: "COMUNICADO N. 021785"
-data_publicacao: "2011-12-14"
+data: "2011-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga comunicado do Grupo de Ação Financeira contra a Lavagem de Dinheiro e o Financiamento do Terrorismo (GAFI/FATF) e presta esclarecimentos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21785"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-14"
 ementa: "Divulga comunicado do Grupo de Ação Financeira contra a Lavagem de Dinheiro e o Financiamento do Terrorismo (GAFI/FATF) e presta esclarecimentos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21785"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021785
 

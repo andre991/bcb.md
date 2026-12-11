@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1204"
+id: "bcb:ato-do-presidente:1204"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1204"
 titulo: "ATO-PRESI N. 001204"
-data_publicacao: "2011-09-15"
+data: "2011-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "Art. 1º Fica decretada, por extensão, a intervenção na Cia. Investimento Oboé, CNPJ 09.135.516/0001-18, com sede na cidade de Fortaleza (CE)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1204"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-15"
 ementa: "Art. 1º Fica decretada, por extensão, a intervenção na Cia. Investimento Oboé, CNPJ 09.135.516/0001-18, com sede na cidade de Fortaleza (CE)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1204"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001204
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31536"
+id: "bcb:comunicado:31536"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31536"
 titulo: "Comunicado N° 31.536"
-data_publicacao: "2017-12-29"
+data: "2017-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa de juros Jm vigente em janeiro de 2018, o fator de ajuste a0 vigente em 2018 e os fatores de ajuste a1, a2, a3, a4 e a5, vigentes a partir de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31536"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-29"
 ementa: "Divulga a taxa de juros Jm vigente em janeiro de 2018, o fator de ajuste a0 vigente em 2018 e os fatores de ajuste a1, a2, a3, a4 e a5, vigentes a partir de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31536"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.536
 

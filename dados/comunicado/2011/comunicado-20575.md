@@ -1,14 +1,18 @@
 ---
-id: "comunicado-20575"
+id: "bcb:comunicado:20575"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20575"
 titulo: "COMUNICADO N. 020575"
-data_publicacao: "2011-02-08"
+data: "2011-02-08"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20575"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-08"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20575"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020575
 

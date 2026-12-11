@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26672"
+id: "bcb:comunicado:26672"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26672"
 titulo: "Comunicado Nº 26.672"
-data_publicacao: "2014-10-29"
+data: "2014-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Votorantim S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26672"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-10-29"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Votorantim S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26672"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.672
 

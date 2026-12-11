@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2100"
+id: "bcb:comunicado:2100"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2100"
 titulo: "COMUNICADO N. 002100"
-data_publicacao: "1990-05-14"
+data: "1990-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "REVOGA NORMATIVOS EM FACE DO DISPOSTO NA CIRCULAR N. 02 - SG/PR, DE 09.05.90, DA SECRETARIA-GERAL DA PRESIDENCIA DA REPUBLICA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2100"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-14"
 ementa: "REVOGA NORMATIVOS EM FACE DO DISPOSTO NA CIRCULAR N. 02 - SG/PR, DE 09.05.90, DA SECRETARIA-GERAL DA PRESIDENCIA DA REPUBLICA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2100"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002100
 

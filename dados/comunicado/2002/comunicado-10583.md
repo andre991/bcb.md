@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10583"
+id: "bcb:comunicado:10583"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10583"
 titulo: "COMUNICADO N. 010583"
-data_publicacao: "2002-12-27"
+data: "2002-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Omni S.A. Credito Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10583"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-27"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Omni S.A. Credito Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10583"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010583
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12995"
+id: "bcb:comunicado:12995"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12995"
 titulo: "COMUNICADO N. 012995"
-data_publicacao: "2005-02-16"
+data: "2005-02-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa SELIC, a partir de 17 de fevereiro de 2005."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12995"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-02-16"
 ementa: "Divulga a meta para a Taxa SELIC, a partir de 17 de fevereiro de 2005."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12995"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012995
 

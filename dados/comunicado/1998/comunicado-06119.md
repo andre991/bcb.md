@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6119"
+id: "bcb:comunicado:6119"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6119"
 titulo: "COMUNICADO N. 006119"
-data_publicacao: "1998-04-14"
+data: "1998-04-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais - TR e as Taxas Basicas Financeiras - TBF referentes aos dias 09, 10, 11, 12 e 13 de abril de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6119"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-04-14"
 ementa: "Divulga as Taxas Referenciais - TR e as Taxas Basicas Financeiras - TBF referentes aos dias 09, 10, 11, 12 e 13 de abril de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6119"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006119
 

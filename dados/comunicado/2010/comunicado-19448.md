@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19448"
+id: "bcb:comunicado:19448"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19448"
 titulo: "COMUNICADO N. 019448"
-data_publicacao: "2010-03-16"
+data: "2010-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Cacique S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19448"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-16"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Cacique S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19448"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019448
 

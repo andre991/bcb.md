@@ -1,15 +1,20 @@
 ---
-id: "resolucao-807"
+id: "bcb:resolucao:807"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "807"
 titulo: "Resolução Nº 807"
-data_publicacao: "1983-03-10"
+data: "1983-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "CAMBIO MANUAL - VENDA DE CAMBIO PARA ATENDER A GASTOS PESSOAIS DE VIAJANTES AO EXTERIOR - LIMITES E REQUISITOS - ALTERACAO DA RESOLUCAO 84, DE 03/01/68 - REVOGACAO DAS RESOLUCOES 734, DE 28/04/82, 760, DE 14/09/82, E 764, DE 22/09/82."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=807"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-03-10"
 ementa: "CAMBIO MANUAL - VENDA DE CAMBIO PARA ATENDER A GASTOS PESSOAIS DE VIAJANTES AO EXTERIOR - LIMITES E REQUISITOS - ALTERACAO DA RESOLUCAO 84, DE 03/01/68 - REVOGACAO DAS RESOLUCOES 734, DE 28/04/82, 760, DE 14/09/82, E 764, DE 22/09/82."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=807"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 807
 

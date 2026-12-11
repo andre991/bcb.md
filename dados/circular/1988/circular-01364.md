@@ -1,15 +1,20 @@
 ---
-id: "circular-1364"
+id: "bcb:circular:1364"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1364"
 titulo: "Circular Nº 1.364"
-data_publicacao: "1988-10-04"
+data: "1988-10-04"
 orgao: "Banco Central do Brasil"
+resumo: "PROCESSOS DE FUSAO, CISAO, INCORPORACAO E TRANSFORMACAO DE INSTITUICOES FINANCEIRAS - NORMAS COMPLEMENTARES A RESOLUCAO 1524, DE 21/09/1988. ."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1364"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-10-04"
 ementa: "PROCESSOS DE FUSAO, CISAO, INCORPORACAO E TRANSFORMACAO DE INSTITUICOES FINANCEIRAS - NORMAS COMPLEMENTARES A RESOLUCAO 1524, DE 21/09/1988. ."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1364"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.364
 

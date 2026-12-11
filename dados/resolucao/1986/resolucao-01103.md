@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1103"
+id: "bcb:resolucao:1103"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1103"
 titulo: "Resolução Nº 1.103"
-data_publicacao: "1986-02-28"
+data: "1986-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "REFORMA ECONOMICA - PROGRAMA ECONOMICO ANTIINFLACIONARIO. PLANO CRUZADO. MEDIDAS COMPLEMENTARES. EDICAO DE NORMATIVOS, VISANDO O DISCIPLINAMENTO DO MERCADO FINANCEIRO. FIXACAO DE REMUNERCAO TRIMESTRAL PARA OS DEPOSITOS DE POUPANCA. DECRETO-LEI 2283, DE 28/02/86. ALTERACAO DAS RESOLUCOES 1077, DE 26/12/85, 503, 20/12/78 E REVOGACAO DA RESOLUCAO 1032, DE 28/06/85."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1103"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-02-28"
 ementa: "REFORMA ECONOMICA - PROGRAMA ECONOMICO ANTIINFLACIONARIO. PLANO CRUZADO. MEDIDAS COMPLEMENTARES. EDICAO DE NORMATIVOS, VISANDO O DISCIPLINAMENTO DO MERCADO FINANCEIRO. FIXACAO DE REMUNERCAO TRIMESTRAL PARA OS DEPOSITOS DE POUPANCA. DECRETO-LEI 2283, DE 28/02/86. ALTERACAO DAS RESOLUCOES 1077, DE 26/12/85, 503, 20/12/78 E REVOGACAO DA RESOLUCAO 1032, DE 28/06/85."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1103"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.103
 

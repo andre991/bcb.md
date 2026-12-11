@@ -1,15 +1,20 @@
 ---
-id: "circular-1577"
+id: "bcb:circular:1577"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1577"
 titulo: "Circular Nº 1.577"
-data_publicacao: "1990-02-09"
+data: "1990-02-09"
 orgao: "Banco Central do Brasil"
+resumo: "MECANISMO ESPECIAL PARA PAGAMENTO DE DÍVIDA EXTERNA COM DEPÓSITOS VINCULADOS AO PLANO BRASILEIRO DE FINANCIAMENTO"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1577"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-02-09"
 ementa: "MECANISMO ESPECIAL PARA PAGAMENTO DE DÍVIDA EXTERNA COM DEPÓSITOS VINCULADOS AO PLANO BRASILEIRO DE FINANCIAMENTO"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1577"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.577
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2152"
+id: "bcb:circular:2152"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2152"
 titulo: "Circular Nº 2.152"
-data_publicacao: "1992-04-06"
+data: "1992-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE ACERCA DA INCIDÊNCIA DE IOF NAS OPERAÇÕES DE CESSÃO DE DÍVIDAS, QUE CONFIGUREM APLICAÇÕES FINANCEIRAS DE RENDA FIXA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2152"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-04-06"
 ementa: "ESCLARECE ACERCA DA INCIDÊNCIA DE IOF NAS OPERAÇÕES DE CESSÃO DE DÍVIDAS, QUE CONFIGUREM APLICAÇÕES FINANCEIRAS DE RENDA FIXA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2152"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.152
 

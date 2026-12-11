@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19956"
+id: "bcb:comunicado:19956"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19956"
 titulo: "COMUNICADO N. 019956"
-data_publicacao: "2010-07-26"
+data: "2010-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relação das agências de turismo cujas autorizações para operar no mercado de câmbio expirarão em 21 de agosto de 2010."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19956"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-26"
 ementa: "Divulga relação das agências de turismo cujas autorizações para operar no mercado de câmbio expirarão em 21 de agosto de 2010."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19956"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019956
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1778"
+id: "bcb:circular:1778"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1778"
 titulo: "Circular Nº 1.778"
-data_publicacao: "1990-07-18"
+data: "1990-07-18"
 orgao: "Banco Central do Brasil"
+resumo: "PROPOE SEJA ADOTADA A VARIACAO DA TAXA DE REMUNERACAO DAS LETRAS FINANCEIRAS DO TESOURO (LFT) COMO NOVO INDICE DE AUTUALIZACAO PARA AS OPERACOES DE CREDITO CONTRATADAS AO AMPARO DA RESOLUCAO 1335, DE 10/06/87. ."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1778"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-18"
 ementa: "PROPOE SEJA ADOTADA A VARIACAO DA TAXA DE REMUNERACAO DAS LETRAS FINANCEIRAS DO TESOURO (LFT) COMO NOVO INDICE DE AUTUALIZACAO PARA AS OPERACOES DE CREDITO CONTRATADAS AO AMPARO DA RESOLUCAO 1335, DE 10/06/87. ."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1778"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.778
 

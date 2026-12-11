@@ -1,15 +1,20 @@
 ---
-id: "resolucao-235"
+id: "bcb:resolucao:235"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "235"
 titulo: "Resolução Nº 235"
-data_publicacao: "1972-09-14"
+data: "1972-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "EMPRESTIMOS E CAPTACAO DE RECURSOS SUJEITOS A CORRECAO MONETARIA POR INSTITUICOES FINANCEIRAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=235"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-09-14"
 ementa: "EMPRESTIMOS E CAPTACAO DE RECURSOS SUJEITOS A CORRECAO MONETARIA POR INSTITUICOES FINANCEIRAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=235"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 235
 

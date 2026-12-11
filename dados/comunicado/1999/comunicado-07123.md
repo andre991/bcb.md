@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7123"
+id: "bcb:comunicado:7123"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7123"
 titulo: "COMUNICADO N. 007123"
-data_publicacao: "1999-12-07"
+data: "1999-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 04, 05 e 06 de dezembro de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7123"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-07"
 ementa: "Divulga as Taxas Basicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 04, 05 e 06 de dezembro de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7123"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007123
 

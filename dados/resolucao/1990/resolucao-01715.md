@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1715"
+id: "bcb:resolucao:1715"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1715"
 titulo: "Resolução Nº 1.715"
-data_publicacao: "1990-05-25"
+data: "1990-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "LIMITA AS OPERAÇÕES DE CRÉDITO AO CONSUMIDOR AOS SALDOS EXISTENTES EM 15.05.90, E DÁ OUTRAS PROVIDÊNCIAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1715"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-25"
 ementa: "LIMITA AS OPERAÇÕES DE CRÉDITO AO CONSUMIDOR AOS SALDOS EXISTENTES EM 15.05.90, E DÁ OUTRAS PROVIDÊNCIAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1715"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.715
 

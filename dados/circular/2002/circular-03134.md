@@ -1,15 +1,20 @@
 ---
-id: "circular-3134"
+id: "bcb:circular:3134"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3134"
 titulo: "Circular Nº 3.134"
-data_publicacao: "2002-07-10"
+data: "2002-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine as regras do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3134"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-10"
 ementa: "Redefine as regras do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3134"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.134
 

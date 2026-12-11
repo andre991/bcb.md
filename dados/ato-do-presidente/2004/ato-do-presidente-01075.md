@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1075"
+id: "bcb:ato-do-presidente:1075"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1075"
 titulo: "ATO-PRESI N. 001075"
-data_publicacao: "2004-08-18"
+data: "2004-08-18"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida pelo Ato PRESI de 12.08.83, publicado no Diário Oficial da União de 16.08.83, a COROA ADMINISTRAÇÃO E PARTICIPAÇÕES LTDA (CNPJ 30.262.042/0001-61), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1075"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-08-18"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida pelo Ato PRESI de 12.08.83, publicado no Diário Oficial da União de 16.08.83, a COROA ADMINISTRAÇÃO E PARTICIPAÇÕES LTDA (CNPJ 30.262.042/0001-61), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1075"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001075
 

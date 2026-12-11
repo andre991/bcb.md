@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3288"
+id: "bcb:carta-circular:3288"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3288"
 titulo: "Carta Circular Nº 3.288"
-data_publicacao: "2007-12-14"
+data: "2007-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "Define títulos e subtítulos contábeis no Cosif para registro de tarifas bancárias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3288"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-12-14"
 ementa: "Define títulos e subtítulos contábeis no Cosif para registro de tarifas bancárias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3288"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.288
 

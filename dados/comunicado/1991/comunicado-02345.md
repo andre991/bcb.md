@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2345"
+id: "bcb:comunicado:2345"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2345"
 titulo: "COMUNICADO N. 002345"
-data_publicacao: "1991-03-27"
+data: "1991-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA A SE- REM APLICADOS NO PERIODO DE 1. A 03.04.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2345"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-03-27"
 ementa: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA A SE- REM APLICADOS NO PERIODO DE 1. A 03.04.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2345"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002345
 

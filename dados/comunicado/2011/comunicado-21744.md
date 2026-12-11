@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21744"
+id: "bcb:comunicado:21744"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21744"
 titulo: "COMUNICADO N. 021744"
-data_publicacao: "2011-11-30"
+data: "2011-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 1º de dezembro de 2011."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21744"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-11-30"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 1º de dezembro de 2011."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21744"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021744
 

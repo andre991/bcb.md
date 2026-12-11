@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2274"
+id: "bcb:carta-circular:2274"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2274"
 titulo: "Carta Circular Nº 2.274"
-data_publicacao: "1992-05-15"
+data: "1992-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA REFERENCIAL MAXIMA PARA EFEITO DE EQUALIZACAO DE TAXAS DE JUROS NOS FINANCIAMENTOS A EXPORTACAO, OBJETO DA RESOLUCAO N. 1.845, DE 31.07.91, MODIFICADA PELA RESOLUCAO N. 1.905, DE 18.02.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2274"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-05-15"
 ementa: "DIVULGA A TAXA REFERENCIAL MAXIMA PARA EFEITO DE EQUALIZACAO DE TAXAS DE JUROS NOS FINANCIAMENTOS A EXPORTACAO, OBJETO DA RESOLUCAO N. 1.845, DE 31.07.91, MODIFICADA PELA RESOLUCAO N. 1.905, DE 18.02.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2274"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.274
 

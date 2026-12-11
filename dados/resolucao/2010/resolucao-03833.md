@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3833"
+id: "bcb:resolucao:3833"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3833"
 titulo: "Resolução Nº 3.833"
-data_publicacao: "2010-01-28"
+data: "2010-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.312, de 31 de agosto de 2005, com vista a instituir a obrigatoriedade de registro das operações de proteção (hedge) realizadas com instituições financeiras do exterior ou em bolsas estrangeiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3833"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-01-28"
 ementa: "Altera a Resolução nº 3.312, de 31 de agosto de 2005, com vista a instituir a obrigatoriedade de registro das operações de proteção (hedge) realizadas com instituições financeiras do exterior ou em bolsas estrangeiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3833"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.833
 

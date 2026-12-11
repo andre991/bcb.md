@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-33"
+id: "bcb:ato-do-presidente:33"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "33"
 titulo: "ATO-PRESI N. 000033"
-data_publicacao: "1994-06-21"
+data: "1994-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da MULTICON ADMINISTRADORA DE CONSORCIOS S/C LTDA., CGC n. 55.648.893/0001-78, com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=33"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-21"
 ementa: "I - decretar a liquidacao extrajudicial da MULTICON ADMINISTRADORA DE CONSORCIOS S/C LTDA., CGC n. 55.648.893/0001-78, com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=33"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000033
 

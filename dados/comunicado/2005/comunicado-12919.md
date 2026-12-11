@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12919"
+id: "bcb:comunicado:12919"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12919"
 titulo: "COMUNICADO N. 012919"
-data_publicacao: "2005-01-26"
+data: "2005-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a atuação do Banco Central do Brasil no Mercado de Câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12919"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-01-26"
 ementa: "Divulga a atuação do Banco Central do Brasil no Mercado de Câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12919"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012919
 

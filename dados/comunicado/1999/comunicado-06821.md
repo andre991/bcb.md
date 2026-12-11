@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6821"
+id: "bcb:comunicado:6821"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6821"
 titulo: "COMUNICADO N. 006821"
-data_publicacao: "1999-07-01"
+data: "1999-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteracao na relacao de agencias de turismo e meios de hospedagem de turismo credenciados a operar no Mercado de Cambio de Taxas Flutuantes."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6821"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-07-01"
 ementa: "Divulga alteracao na relacao de agencias de turismo e meios de hospedagem de turismo credenciados a operar no Mercado de Cambio de Taxas Flutuantes."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6821"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006821
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6413"
+id: "bcb:comunicado:6413"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6413"
 titulo: "COMUNICADO N. 006413"
-data_publicacao: "1998-10-08"
+data: "1998-10-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas para compra de Notas do Banco Central do Brasil - Serie Flutuante (NBCF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6413"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-10-08"
 ementa: "Divulga condicoes para acolhimento de propostas para compra de Notas do Banco Central do Brasil - Serie Flutuante (NBCF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6413"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006413
 

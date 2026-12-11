@@ -1,15 +1,20 @@
 ---
-id: "circular-452"
+id: "bcb:circular:452"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "452"
 titulo: "Circular Nº 452"
-data_publicacao: "1979-09-04"
+data: "1979-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - FIXACAO DE PRECOS MINIMOS PARA PRODUTOS E - REGIOES DIVERSAS - SAFRA 1979/1980."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=452"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-09-04"
 ementa: "CREDITO RURAL - FIXACAO DE PRECOS MINIMOS PARA PRODUTOS E - REGIOES DIVERSAS - SAFRA 1979/1980."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=452"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 452
 

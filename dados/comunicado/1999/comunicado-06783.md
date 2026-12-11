@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6783"
+id: "bcb:comunicado:6783"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6783"
 titulo: "COMUNICADO N. 006783"
-data_publicacao: "1999-06-11"
+data: "1999-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 10 de junho de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6783"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-11"
 ementa: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 10 de junho de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6783"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006783
 

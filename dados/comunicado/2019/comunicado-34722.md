@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34722"
+id: "bcb:comunicado:34722"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34722"
 titulo: "Comunicado N° 34.722"
-data_publicacao: "2019-11-21"
+data: "2019-11-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga horários a serem observados, em 24 de dezembro, se dia útil para fins de operações realizadas no mercado financeiro, e no último dia útil do ano, no âmbito da liquidação financeira da Centralizadora da Compensação de Cheques (Compe)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34722"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-21"
 ementa: "Divulga horários a serem observados, em 24 de dezembro, se dia útil para fins de operações realizadas no mercado financeiro, e no último dia útil do ano, no âmbito da liquidação financeira da Centralizadora da Compensação de Cheques (Compe)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34722"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.722
 

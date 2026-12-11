@@ -1,15 +1,20 @@
 ---
-id: "circular-3299"
+id: "bcb:circular:3299"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3299"
 titulo: "Circular Nº 3.299"
-data_publicacao: "2005-11-18"
+data: "2005-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Inclui no título 3 do Regulamento do Mercado de Câmbio e Capitais Internacionais capítulo sobre garantias prestadas por organismos internacionais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3299"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-11-18"
 ementa: "Inclui no título 3 do Regulamento do Mercado de Câmbio e Capitais Internacionais capítulo sobre garantias prestadas por organismos internacionais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3299"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.299
 

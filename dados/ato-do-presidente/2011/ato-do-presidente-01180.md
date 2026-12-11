@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1180"
+id: "bcb:ato-do-presidente:1180"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1180"
 titulo: "ATO-PRESI N. 001180"
-data_publicacao: "2011-02-17"
+data: "2011-02-17"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da CONFIANÇA ADMINISTRADORA DE CONSÓRCIO LTDA., CNPJ 37.622.206/0001-63, com sede em Anápolis (GO);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1180"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-17"
 ementa: "I - decretar a liquidação extrajudicial da CONFIANÇA ADMINISTRADORA DE CONSÓRCIO LTDA., CNPJ 37.622.206/0001-63, com sede em Anápolis (GO);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1180"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001180
 

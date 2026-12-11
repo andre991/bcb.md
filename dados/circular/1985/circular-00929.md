@@ -1,15 +1,20 @@
 ---
-id: "circular-929"
+id: "bcb:circular:929"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "929"
 titulo: "Circular Nº 929"
-data_publicacao: "1985-05-07"
+data: "1985-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "CESSAO DE CREDITO ENTRE BANCOS COMERCIAIS E DE INVESTIMENTO - RESOLUCAO 1004, DE 02/05/85 - ESCLARECIMENTOS ADICIONAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=929"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-05-07"
 ementa: "CESSAO DE CREDITO ENTRE BANCOS COMERCIAIS E DE INVESTIMENTO - RESOLUCAO 1004, DE 02/05/85 - ESCLARECIMENTOS ADICIONAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=929"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 929
 

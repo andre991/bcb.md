@@ -1,15 +1,20 @@
 ---
-id: "resolucao-468"
+id: "bcb:resolucao:468"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "468"
 titulo: "Resolução Nº 468"
-data_publicacao: "1978-03-16"
+data: "1978-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "RESOLUCAO 443, DE 14/09/77 - RECOLHIMENTO RESTITUIVEL SOBRE IMPORTACOES - ISENCAO PARA MILHO CLASSIFICADO NA POSICAO 10.05.00.00 DA NBM."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=468"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-03-16"
 ementa: "RESOLUCAO 443, DE 14/09/77 - RECOLHIMENTO RESTITUIVEL SOBRE IMPORTACOES - ISENCAO PARA MILHO CLASSIFICADO NA POSICAO 10.05.00.00 DA NBM."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=468"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 468
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4485"
+id: "bcb:resolucao:4485"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4485"
 titulo: "Resolução N° 4.485"
-data_publicacao: "2016-05-06"
+data: "2016-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera normas para contratação de operações de crédito rural a partir de 1º de julho de 2016."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4485"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-05-06"
 ementa: "Altera normas para contratação de operações de crédito rural a partir de 1º de julho de 2016."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4485"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.485
 

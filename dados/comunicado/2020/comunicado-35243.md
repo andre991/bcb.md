@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35243"
+id: "bcb:comunicado:35243"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35243"
 titulo: "Comunicado N° 35.243"
-data_publicacao: "2020-02-28"
+data: "2020-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os componentes prefixados da Taxa de Juros dos Fundos Constitucionais (TFC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35243"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-02-28"
 ementa: "Divulga os componentes prefixados da Taxa de Juros dos Fundos Constitucionais (TFC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35243"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.243
 

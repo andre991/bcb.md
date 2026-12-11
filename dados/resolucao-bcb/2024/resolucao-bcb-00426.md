@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-426"
+id: "bcb:resolucao-bcb:426"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "426"
 titulo: "Resolução BCB N° 426"
-data_publicacao: "2024-10-16"
+data: "2024-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Resoluções BCB ns. 145, de 24 de setembro de 2021, 188 e 189, de 23 de fevereiro de 2022, que dispõem sobre regras dos recolhimentos compulsórios, e revoga a Circular nº 3.380, de 20 de março de 2008, que dispõe sobre a aplicação de prerrogativas e obrigações aos bancos de câmbio, de investimento e múltiplos sem carteira comercial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=426"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-10-16"
 ementa: "Altera as Resoluções BCB ns. 145, de 24 de setembro de 2021, 188 e 189, de 23 de fevereiro de 2022, que dispõem sobre regras dos recolhimentos compulsórios, e revoga a Circular nº 3.380, de 20 de março de 2008, que dispõe sobre a aplicação de prerrogativas e obrigações aos bancos de câmbio, de investimento e múltiplos sem carteira comercial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=426"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 426
 

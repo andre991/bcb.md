@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-678"
+id: "bcb:instrucao-normativa-bcb:678"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "678"
 titulo: "Instrução Normativa BCB N° 678"
-data_publicacao: "2025-10-30"
+data: "2025-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 508, de 30 de agosto de 2024, que estabelece os procedimentos necessários para os testes formais de homologação no Pix, para inserir dispositivos relacionados a testes relativos ao Mecanismo Especial de Devolução."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=678"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-30"
 ementa: "Altera a Instrução Normativa BCB nº 508, de 30 de agosto de 2024, que estabelece os procedimentos necessários para os testes formais de homologação no Pix, para inserir dispositivos relacionados a testes relativos ao Mecanismo Especial de Devolução."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=678"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 678
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-109"
+id: "bcb:resolucao:109"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "109"
 titulo: "Resolução Nº 109"
-data_publicacao: "1969-02-04"
+data: "1969-02-04"
 orgao: "Banco Central do Brasil"
+resumo: "NORMAS REGULAMENTARES SOBRE EMISSAO E COLOCACAO NO MERCADO DE CAPITAIS E DE DEBENTURES CONVERSIVEIS EM ACOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=109"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1969-02-04"
 ementa: "NORMAS REGULAMENTARES SOBRE EMISSAO E COLOCACAO NO MERCADO DE CAPITAIS E DE DEBENTURES CONVERSIVEIS EM ACOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=109"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 109
 

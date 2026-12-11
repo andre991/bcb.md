@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25589"
+id: "bcb:comunicado:25589"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25589"
 titulo: "Comunicado Nº 25.589"
-data_publicacao: "2014-04-07"
+data: "2014-04-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão do Médio Leste de Mato Grosso - Sicoob Primavera."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25589"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-07"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão do Médio Leste de Mato Grosso - Sicoob Primavera."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25589"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.589
 

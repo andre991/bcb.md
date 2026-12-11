@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4985"
+id: "bcb:resolucao-cmn:4985"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4985"
 titulo: "Resolução CMN N° 4.985"
-data_publicacao: "2022-02-17"
+data: "2022-02-17"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a constituição e o funcionamento das companhias hipotecárias."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4985"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-02-17"
 ementa: "Dispõe sobre a constituição e o funcionamento das companhias hipotecárias."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4985"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.985
 

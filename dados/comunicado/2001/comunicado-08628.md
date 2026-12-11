@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8628"
+id: "bcb:comunicado:8628"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8628"
 titulo: "COMUNICADO N. 008628"
-data_publicacao: "2001-07-11"
+data: "2001-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca de formalizacao de consultas sobre interpretacao de normas e de pedidos relaciona- dos a procedimentos previstos em normativos editados pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8628"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-11"
 ementa: "Esclarece acerca de formalizacao de consultas sobre interpretacao de normas e de pedidos relaciona- dos a procedimentos previstos em normativos editados pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8628"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008628
 

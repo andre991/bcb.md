@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4752"
+id: "bcb:resolucao:4752"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4752"
 titulo: "Resolução N° 4.752"
-data_publicacao: "2019-09-26"
+data: "2019-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.658, de 26 de abril de 2018, que dispõe sobre a política de segurança cibernética e sobre os requisitos para a contratação de serviços de processamento e armazenamento de dados e de computação em nuvem a serem observados pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4752"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-09-26"
 ementa: "Altera a Resolução nº 4.658, de 26 de abril de 2018, que dispõe sobre a política de segurança cibernética e sobre os requisitos para a contratação de serviços de processamento e armazenamento de dados e de computação em nuvem a serem observados pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4752"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.752
 

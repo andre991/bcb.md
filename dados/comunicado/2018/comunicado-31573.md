@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31573"
+id: "bcb:comunicado:31573"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31573"
 titulo: "Comunicado N° 31.573"
-data_publicacao: "2018-01-17"
+data: "2018-01-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Bradesco Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31573"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-01-17"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Bradesco Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31573"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.573
 

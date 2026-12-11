@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19280"
+id: "bcb:comunicado:19280"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19280"
 titulo: "COMUNICADO N. 019280"
-data_publicacao: "2010-01-19"
+data: "2010-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Advanced Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19280"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-01-19"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Advanced Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19280"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019280
 

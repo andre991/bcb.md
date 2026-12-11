@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1349"
+id: "bcb:resolucao:1349"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1349"
 titulo: "Resolução Nº 1.349"
-data_publicacao: "1987-07-01"
+data: "1987-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa percentuais, para efeito da exigibilidade de aplicação obrigatória de recursos no crédito rural, calculados sobre os depósitos à vista de instituições financeiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1349"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-07-01"
 ementa: "Fixa percentuais, para efeito da exigibilidade de aplicação obrigatória de recursos no crédito rural, calculados sobre os depósitos à vista de instituições financeiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1349"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.349
 

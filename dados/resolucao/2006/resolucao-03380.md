@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3380"
+id: "bcb:resolucao:3380"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3380"
 titulo: "Resolução Nº 3.380"
-data_publicacao: "2006-06-29"
+data: "2006-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a implementação de estrutura de gerenciamento do risco operacional."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3380"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-06-29"
 ementa: "Dispõe sobre a implementação de estrutura de gerenciamento do risco operacional."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3380"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.380
 

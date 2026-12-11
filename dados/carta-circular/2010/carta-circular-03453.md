@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3453"
+id: "bcb:carta-circular:3453"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3453"
 titulo: "Carta Circular Nº 3.453"
-data_publicacao: "2010-06-11"
+data: "2010-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "Institui os Documentos 27 e 28 do Manual de Crédito Rural - Programa de Garantia da Atividade Agropecuária da Agricultura Familiar (Proagro Mais)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3453"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-11"
 ementa: "Institui os Documentos 27 e 28 do Manual de Crédito Rural - Programa de Garantia da Atividade Agropecuária da Agricultura Familiar (Proagro Mais)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3453"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.453
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13483"
+id: "bcb:comunicado:13483"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13483"
 titulo: "COMUNICADO N. 013483"
-data_publicacao: "2005-06-29"
+data: "2005-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Designa substituto de interventor/liqui- dante, por motivo de afastamento tempo- rário do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13483"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-06-29"
 ementa: "Designa substituto de interventor/liqui- dante, por motivo de afastamento tempo- rário do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13483"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013483
 

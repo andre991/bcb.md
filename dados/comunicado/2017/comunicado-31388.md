@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31388"
+id: "bcb:comunicado:31388"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31388"
 titulo: "Comunicado N° 31.388"
-data_publicacao: "2017-11-20"
+data: "2017-11-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Sicoob Cocred Cooperativa de Crédito - Sicoob Cocred."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31388"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-11-20"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Sicoob Cocred Cooperativa de Crédito - Sicoob Cocred."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31388"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.388
 

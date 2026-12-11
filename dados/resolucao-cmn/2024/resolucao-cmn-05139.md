@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5139"
+id: "bcb:resolucao-cmn:5139"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5139"
 titulo: "Resolução CMN N° 5.139"
-data_publicacao: "2024-05-23"
+data: "2024-05-23"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 5.061, de 16 de fevereiro de 2023, que dispõe sobre a organização e o funcionamento de confederações de serviço."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5139"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-05-23"
 ementa: "Altera a Resolução CMN nº 5.061, de 16 de fevereiro de 2023, que dispõe sobre a organização e o funcionamento de confederações de serviço."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5139"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.139
 

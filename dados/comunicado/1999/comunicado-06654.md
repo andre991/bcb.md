@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6654"
+id: "bcb:comunicado:6654"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6654"
 titulo: "COMUNICADO N. 006654"
-data_publicacao: "1999-03-18"
+data: "1999-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 17 de marco de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6654"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-18"
 ementa: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 17 de marco de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6654"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006654
 

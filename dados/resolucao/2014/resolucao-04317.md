@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4317"
+id: "bcb:resolucao:4317"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4317"
 titulo: "Resolução Nº 4.317"
-data_publicacao: "2014-03-27"
+data: "2014-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "Institui, no âmbito do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), o Programa de Apoio à Renovação e Implantação de Novos Canaviais (ProRenova-Rural) destinado aos produtores rurais de cana-de-açúcar."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4317"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-03-27"
 ementa: "Institui, no âmbito do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), o Programa de Apoio à Renovação e Implantação de Novos Canaviais (ProRenova-Rural) destinado aos produtores rurais de cana-de-açúcar."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4317"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.317
 

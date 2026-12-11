@@ -1,15 +1,20 @@
 ---
-id: "circular-34"
+id: "bcb:circular:34"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "34"
 titulo: "Circular Nº 34"
-data_publicacao: "1966-04-20"
+data: "1966-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "BAIXA CONDICOES PARA ADMISSAO DE NOTAS PROMISSORIAS RURAIS PARA EFEITO DE LIBERACAO DE PARCELAS DO RECOLHIMENTO COMPULSORIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=34"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-04-20"
 ementa: "BAIXA CONDICOES PARA ADMISSAO DE NOTAS PROMISSORIAS RURAIS PARA EFEITO DE LIBERACAO DE PARCELAS DO RECOLHIMENTO COMPULSORIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=34"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 34
 

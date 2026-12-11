@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4525"
+id: "bcb:resolucao:4525"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4525"
 titulo: "Resolução N° 4.525"
-data_publicacao: "2016-09-29"
+data: "2016-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.172, de 20 de dezembro de 2012, que dispõe sobre o fornecimento, pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, das informações de adimplemento de pessoas naturais e de pessoas jurídicas aos bancos de dados de que trata a Lei nº 12.414, de 9 de junho de 2011, para formação de histórico de crédito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4525"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-09-29"
 ementa: "Altera a Resolução nº 4.172, de 20 de dezembro de 2012, que dispõe sobre o fornecimento, pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, das informações de adimplemento de pessoas naturais e de pessoas jurídicas aos bancos de dados de que trata a Lei nº 12.414, de 9 de junho de 2011, para formação de histórico de crédito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4525"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.525
 

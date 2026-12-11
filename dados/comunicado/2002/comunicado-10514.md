@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10514"
+id: "bcb:comunicado:10514"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10514"
 titulo: "COMUNICADO N. 010514"
-data_publicacao: "2002-12-12"
+data: "2002-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a estrutura administrativa do Departamento de Gestao de Informacoes do Sistema Financeiro - DEFIN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10514"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-12"
 ementa: "Comunica a estrutura administrativa do Departamento de Gestao de Informacoes do Sistema Financeiro - DEFIN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10514"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010514
 

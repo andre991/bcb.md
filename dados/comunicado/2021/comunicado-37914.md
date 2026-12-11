@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37914"
+id: "bcb:comunicado:37914"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37914"
 titulo: "Comunicado N° 37.914"
-data_publicacao: "2021-11-10"
+data: "2021-11-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a substituição de certificado digital wildcard dos sistemas disponíveis na Internet."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37914"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-11-10"
 ementa: "Divulga a substituição de certificado digital wildcard dos sistemas disponíveis na Internet."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37914"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.914
 

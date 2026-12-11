@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4052"
+id: "bcb:carta-circular:4052"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4052"
 titulo: "Carta Circular N° 4.052"
-data_publicacao: "2020-05-20"
+data: "2020-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o departamento competente para recepcionar a documentação e analisar os atos de concentração de que trata a Circular nº 3.590, de 26 de abril de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4052"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-20"
 ementa: "Dispõe sobre o departamento competente para recepcionar a documentação e analisar os atos de concentração de que trata a Circular nº 3.590, de 26 de abril de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4052"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.052
 

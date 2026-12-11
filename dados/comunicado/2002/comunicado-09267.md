@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9267"
+id: "bcb:comunicado:9267"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9267"
 titulo: "COMUNICADO N. 009267"
-data_publicacao: "2002-02-19"
+data: "2002-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na BNL Distribuidora de Titulos e Valores Mobiliarios S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9267"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-02-19"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na BNL Distribuidora de Titulos e Valores Mobiliarios S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9267"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009267
 

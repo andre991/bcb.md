@@ -1,15 +1,20 @@
 ---
-id: "circular-293"
+id: "bcb:circular:293"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "293"
 titulo: "Circular Nº 293"
-data_publicacao: "1976-02-26"
+data: "1976-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova medidas de assistência financeira aos canavicultores, tendo em vista fatores climáticos adversos ocorridos durante o ano de 1975."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=293"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-02-26"
 ementa: "Aprova medidas de assistência financeira aos canavicultores, tendo em vista fatores climáticos adversos ocorridos durante o ano de 1975."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=293"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 293
 

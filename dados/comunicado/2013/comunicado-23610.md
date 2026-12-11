@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23610"
+id: "bcb:comunicado:23610"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23610"
 titulo: "Comunicado Nº 23.610"
-data_publicacao: "2013-03-15"
+data: "2013-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 14 de março de 2013."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23610"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-15"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 14 de março de 2013."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23610"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.610
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17454"
+id: "bcb:comunicado:17454"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17454"
 titulo: "COMUNICADO N. 017454"
-data_publicacao: "2008-09-30"
+data: "2008-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de alteração de controle societário da ABN AMRO (Securities) Brasil Corretora de Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17454"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-09-30"
 ementa: "Divulga Declaração de Propósito de alteração de controle societário da ABN AMRO (Securities) Brasil Corretora de Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17454"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017454
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-538"
+id: "bcb:ato-do-presidente:538"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "538"
 titulo: "ATO-PRESI N. 000538"
-data_publicacao: "1996-06-05"
+data: "1996-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o INQUERITO a que procedeu no BRASBANCO S.A. BANCO COMERCIAL (CGC n. 62.111.745/0001-85), com sede em Sao Paulo, submetido a li- quidacao extrajudicial no periodo de 16.09.94 a 23.01.96."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=538"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-05"
 ementa: "arquivar o INQUERITO a que procedeu no BRASBANCO S.A. BANCO COMERCIAL (CGC n. 62.111.745/0001-85), com sede em Sao Paulo, submetido a li- quidacao extrajudicial no periodo de 16.09.94 a 23.01.96."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=538"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000538
 

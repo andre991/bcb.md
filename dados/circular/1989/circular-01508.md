@@ -1,15 +1,20 @@
 ---
-id: "circular-1508"
+id: "bcb:circular:1508"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1508"
 titulo: "Circular Nº 1.508"
-data_publicacao: "1989-07-10"
+data: "1989-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe que os Bônus do Tesouro Nacional (BTN), de que trata a Portaria MF nº 147/89, não serão objeto das operações compromissadas envolvendo títulos de renda fixa."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1508"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-07-10"
 ementa: "Dispõe que os Bônus do Tesouro Nacional (BTN), de que trata a Portaria MF nº 147/89, não serão objeto das operações compromissadas envolvendo títulos de renda fixa."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1508"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.508
 

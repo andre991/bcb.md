@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3207"
+id: "bcb:resolucao:3207"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3207"
 titulo: "Resolução Nº 3.207"
-data_publicacao: "2004-06-24"
+data: "2004-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre alterações em programas de investimento, amparados em recursos equalizados pelo Tesouro Nacional junto ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES), sobre prorrogação do vencimento de parcelas de financiamentos dos referidos programas e sobre ajustes nas condições dos financiamentos ao amparo do Programa de Geração de Emprego e Renda Rural (Proger Rural)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3207"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-06-24"
 ementa: "Dispõe sobre alterações em programas de investimento, amparados em recursos equalizados pelo Tesouro Nacional junto ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES), sobre prorrogação do vencimento de parcelas de financiamentos dos referidos programas e sobre ajustes nas condições dos financiamentos ao amparo do Programa de Geração de Emprego e Renda Rural (Proger Rural)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3207"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.207
 

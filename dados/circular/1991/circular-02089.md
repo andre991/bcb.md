@@ -1,15 +1,20 @@
 ---
-id: "circular-2089"
+id: "bcb:circular:2089"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2089"
 titulo: "Circular Nº 2.089"
-data_publicacao: "1991-11-28"
+data: "1991-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe acerca dos depósitos efetuados junto ao banco central por insuficiência na aplicação de recursos dos depósitos especiais remunerados em operações de crédito rural e altera disposições da Circular nº 2.003, de 06.08.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2089"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-28"
 ementa: "Dispõe acerca dos depósitos efetuados junto ao banco central por insuficiência na aplicação de recursos dos depósitos especiais remunerados em operações de crédito rural e altera disposições da Circular nº 2.003, de 06.08.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2089"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.089
 

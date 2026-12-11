@@ -1,15 +1,20 @@
 ---
-id: "circular-1345"
+id: "bcb:circular:1345"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1345"
 titulo: "Circular Nº 1.345"
-data_publicacao: "1988-08-03"
+data: "1988-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "PRONAGRI - PROGRAMA NACIONAL DE ASSISTENCIA A AGROINDUSTRIA - FIXACAO DOS ENCARGOS FINANCEIROS A VIGORAR NO PERIODO DE 01/07/88 A 31/12/88, PARA OS FINANCIAMENTOS REALIZADOS A PARTIR DE 01/09/87, COM A REPACTUACAO SEMESTRALMENTE, EM CONFORMIDADE COM A NOVA SISTEMATICA INTRODUZIDA NO PARAGRAFO 7 DO ACORDO DE PROJETO, NOS TERMOS DO AMENDMENT DE 28/09/87, ENTENDIMENTO COMO O BANCO MUNDIAL (BIRD)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1345"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-08-03"
 ementa: "PRONAGRI - PROGRAMA NACIONAL DE ASSISTENCIA A AGROINDUSTRIA - FIXACAO DOS ENCARGOS FINANCEIROS A VIGORAR NO PERIODO DE 01/07/88 A 31/12/88, PARA OS FINANCIAMENTOS REALIZADOS A PARTIR DE 01/09/87, COM A REPACTUACAO SEMESTRALMENTE, EM CONFORMIDADE COM A NOVA SISTEMATICA INTRODUZIDA NO PARAGRAFO 7 DO ACORDO DE PROJETO, NOS TERMOS DO AMENDMENT DE 28/09/87, ENTENDIMENTO COMO O BANCO MUNDIAL (BIRD)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1345"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.345
 

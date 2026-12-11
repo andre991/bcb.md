@@ -1,15 +1,20 @@
 ---
-id: "circular-561"
+id: "bcb:circular:561"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "561"
 titulo: "Circular Nº 561"
-data_publicacao: "1980-08-06"
+data: "1980-08-06"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ACRESCIMO NO CUSTO DAS PARCELAS DE REFINANCIAMENTOS IMPUGNADAS POR IRREGULARIDADES OPERACIONAIS E OBJETO DE DEVOLUCAO: MAIS JUROS DE 6% AO ANO E CORRECAO MONETARIA PLENA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=561"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-08-06"
 ementa: "CREDITO RURAL - ACRESCIMO NO CUSTO DAS PARCELAS DE REFINANCIAMENTOS IMPUGNADAS POR IRREGULARIDADES OPERACIONAIS E OBJETO DE DEVOLUCAO: MAIS JUROS DE 6% AO ANO E CORRECAO MONETARIA PLENA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=561"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 561
 

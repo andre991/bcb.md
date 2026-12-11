@@ -1,15 +1,20 @@
 ---
-id: "resolucao-323"
+id: "bcb:resolucao:323"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "323"
 titulo: "Resolução Nº 323"
-data_publicacao: "1975-05-08"
+data: "1975-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa regulamento para as sociedades de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=323"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-05-08"
 ementa: "Baixa regulamento para as sociedades de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=323"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 323
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3227"
+id: "bcb:carta-circular:3227"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3227"
 titulo: "Carta Circular Nº 3.227"
-data_publicacao: "2006-02-13"
+data: "2006-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a forma de apuração dos valores relativos ao cumprimento da exigibilidade de aplicação dos recursos captados em depósitos de poupança."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3227"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-02-13"
 ementa: "Esclarece sobre a forma de apuração dos valores relativos ao cumprimento da exigibilidade de aplicação dos recursos captados em depósitos de poupança."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3227"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.227
 

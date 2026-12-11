@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3529"
+id: "bcb:resolucao:3529"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3529"
 titulo: "Resolução Nº 3.529"
-data_publicacao: "2008-01-23"
+data: "2008-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "CONTINGENCIAMENTO DE CRÉDITO AO SETOR PÚBLICO - Altera o art. 9º-I da Resolução nº 2.827, de 30 de março de 2001 - Amplia limite para a contratação de operações de crédito no âmbito do Programa de Atendimento Habitacional (PróMoradia) e da Linha de Financiamento do Banco Nacional de Desenvolvimento Econômico e Social aos Projetos Multissetoriais Integrados (PMI)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3529"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-01-23"
 ementa: "CONTINGENCIAMENTO DE CRÉDITO AO SETOR PÚBLICO - Altera o art. 9º-I da Resolução nº 2.827, de 30 de março de 2001 - Amplia limite para a contratação de operações de crédito no âmbito do Programa de Atendimento Habitacional (PróMoradia) e da Linha de Financiamento do Banco Nacional de Desenvolvimento Econômico e Social aos Projetos Multissetoriais Integrados (PMI)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3529"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.529
 

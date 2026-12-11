@@ -1,15 +1,20 @@
 ---
-id: "circular-1181"
+id: "bcb:circular:1181"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1181"
 titulo: "Circular Nº 1.181"
-data_publicacao: "1987-06-10"
+data: "1987-06-10"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO CONTABIL DOS BANCOS COMERCIAIS (COBAN) - REVISAO E ATUALIZACAO PRORROGACAO PARA 01/07/87 DO PRAZO DE ENTRADA EM VIGOR DAS ALTERACOES PROCESSADAS NO PLANO CONTABIL DOS BANCOS COMERCIAIS, NA FORMA DA CIRCULAR 1171, DE 14/05/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1181"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-06-10"
 ementa: "PLANO CONTABIL DOS BANCOS COMERCIAIS (COBAN) - REVISAO E ATUALIZACAO PRORROGACAO PARA 01/07/87 DO PRAZO DE ENTRADA EM VIGOR DAS ALTERACOES PROCESSADAS NO PLANO CONTABIL DOS BANCOS COMERCIAIS, NA FORMA DA CIRCULAR 1171, DE 14/05/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1181"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.181
 

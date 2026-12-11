@@ -1,15 +1,20 @@
 ---
-id: "resolucao-376"
+id: "bcb:resolucao:376"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "376"
 titulo: "Resolução Nº 376"
-data_publicacao: "1976-04-20"
+data: "1976-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "VENDAS DE CAMBIO A VIAJANTES - ALTERACAO DO ITEM III DA RESOLUCAO 62, DE 17/08/67, MODIFICADA PELO ITEM V DA RESOLUCAO 84, DE 03/01/68. PROPOE QUE, DORAVANTE, OS ESTABELECIMENTOS AUTORIZADOS A OPERAR EM CAMBIO FIQUEM OBRIGADOS A EXIGIR DOS CLIENTES, ALEM DA APRESENTACAO DO PASSAPORTE PARA FINS DE ANOTACAO DA VENDA DE CAMBIO, A EXIBICAO DE SEU BILHETE DEPASSAGEM, ONDE SERAO ANOTADOS O VALOR E A DATA DA OPERACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=376"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-04-20"
 ementa: "VENDAS DE CAMBIO A VIAJANTES - ALTERACAO DO ITEM III DA RESOLUCAO 62, DE 17/08/67, MODIFICADA PELO ITEM V DA RESOLUCAO 84, DE 03/01/68. PROPOE QUE, DORAVANTE, OS ESTABELECIMENTOS AUTORIZADOS A OPERAR EM CAMBIO FIQUEM OBRIGADOS A EXIGIR DOS CLIENTES, ALEM DA APRESENTACAO DO PASSAPORTE PARA FINS DE ANOTACAO DA VENDA DE CAMBIO, A EXIBICAO DE SEU BILHETE DEPASSAGEM, ONDE SERAO ANOTADOS O VALOR E A DATA DA OPERACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=376"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 376
 

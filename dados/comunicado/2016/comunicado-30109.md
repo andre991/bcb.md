@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30109"
+id: "bcb:comunicado:30109"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30109"
 titulo: "Comunicado N° 30.109"
-data_publicacao: "2016-11-04"
+data: "2016-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Cetelem S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30109"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-11-04"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Cetelem S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30109"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.109
 

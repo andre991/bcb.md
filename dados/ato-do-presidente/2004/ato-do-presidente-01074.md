@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1074"
+id: "bcb:ato-do-presidente:1074"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1074"
 titulo: "ATO-PRESI N. 001074"
-data_publicacao: "2004-08-09"
+data: "2004-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar JOSÉ MANOEL DE ARAÚJO FILHO das funções de liquidante da empresa BANCO SANTOS NEVES S.A. - Em liquidação extrajudicial - (CNPJ 28.157.204/0001-50), com sede em Vitória (ES);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1074"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-08-09"
 ementa: "I - dispensar JOSÉ MANOEL DE ARAÚJO FILHO das funções de liquidante da empresa BANCO SANTOS NEVES S.A. - Em liquidação extrajudicial - (CNPJ 28.157.204/0001-50), com sede em Vitória (ES);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1074"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001074
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1526"
+id: "bcb:circular:1526"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1526"
 titulo: "Circular Nº 1.526"
-data_publicacao: "1989-08-14"
+data: "1989-08-14"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos aplicáveis aos depósitos em moeda estrangeira no Banco Central do Brasil, constituídos nos termos dos normativos que ora relaciona."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1526"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-08-14"
 ementa: "Dispõe sobre os procedimentos aplicáveis aos depósitos em moeda estrangeira no Banco Central do Brasil, constituídos nos termos dos normativos que ora relaciona."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1526"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.526
 

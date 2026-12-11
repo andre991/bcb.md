@@ -1,15 +1,20 @@
 ---
-id: "circular-2646"
+id: "bcb:circular:2646"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2646"
 titulo: "Circular Nº 2.646"
-data_publicacao: "1995-12-04"
+data: "1995-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Faculta a concessão de financiamentos aos usuários de cartões de crédito sob a forma de crédito rotativo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2646"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-12-04"
 ementa: "Faculta a concessão de financiamentos aos usuários de cartões de crédito sob a forma de crédito rotativo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2646"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.646
 

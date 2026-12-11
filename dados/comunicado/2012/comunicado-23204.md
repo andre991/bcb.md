@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23204"
+id: "bcb:comunicado:23204"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23204"
 titulo: "Comunicado Nº 23.204"
-data_publicacao: "2012-12-05"
+data: "2012-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados União Mato Grosso do Sul - Sicredi União MS"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23204"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-05"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados União Mato Grosso do Sul - Sicredi União MS"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23204"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.204
 

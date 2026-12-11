@@ -1,15 +1,20 @@
 ---
-id: "circular-2793"
+id: "bcb:circular:2793"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2793"
 titulo: "Circular Nº 2.793"
-data_publicacao: "1997-12-17"
+data: "1997-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a classificação de risco de aplicações nos títulos mencionados."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2793"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-17"
 ementa: "Altera a classificação de risco de aplicações nos títulos mencionados."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2793"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.793
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12346"
+id: "bcb:comunicado:12346"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12346"
 titulo: "COMUNICADO N. 012346"
-data_publicacao: "2004-07-14"
+data: "2004-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alteração da data de entrada em vigor da versão 1.06 do Catálogo de Mensagens do Sistema de Pagamentos Brasileiro e publi- cação de nova versão do Dicionário de Domínios."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12346"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-07-14"
 ementa: "Comunica alteração da data de entrada em vigor da versão 1.06 do Catálogo de Mensagens do Sistema de Pagamentos Brasileiro e publi- cação de nova versão do Dicionário de Domínios."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12346"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012346
 

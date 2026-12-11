@@ -1,15 +1,20 @@
 ---
-id: "circular-3920"
+id: "bcb:circular:3920"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3920"
 titulo: "Circular N° 3.920"
-data_publicacao: "2018-12-05"
+data: "2018-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.809, de 25 de agosto de 2016, que trata dos instrumentos mitigadores da parcela dos ativos ponderados pelo risco (RWA) referentes às exposições ao risco de crédito sujeitas ao cálculo do requerimento de capital mediante abordagem padronizada (RWAcpad)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3920"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-12-05"
 ementa: "Altera a Circular nº 3.809, de 25 de agosto de 2016, que trata dos instrumentos mitigadores da parcela dos ativos ponderados pelo risco (RWA) referentes às exposições ao risco de crédito sujeitas ao cálculo do requerimento de capital mediante abordagem padronizada (RWAcpad)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3920"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.920
 

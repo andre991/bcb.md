@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-818"
+id: "bcb:ato-do-presidente:818"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "818"
 titulo: "ATO-PRESI N. 000818"
-data_publicacao: "1998-07-15"
+data: "1998-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudicial a que foram submetidas pelos Atos PRESI N.s 626 e 627, de 21.02.97, publicados no Diario Oficial da Uniao de 24.02.97, as empresas BANCO VETOR S.A. (CGC n. 33.880.220/0001-06) e VETOR CORRETORA DE VALORES E CAMBIO S.A. (CGC n. 36.159.085/0001-00), ambas com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=818"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-07-15"
 ementa: "I - declarar cessada a liquidacao extrajudicial a que foram submetidas pelos Atos PRESI N.s 626 e 627, de 21.02.97, publicados no Diario Oficial da Uniao de 24.02.97, as empresas BANCO VETOR S.A. (CGC n. 33.880.220/0001-06) e VETOR CORRETORA DE VALORES E CAMBIO S.A. (CGC n. 36.159.085/0001-00), ambas com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=818"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000818
 

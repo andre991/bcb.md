@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2263"
+id: "bcb:resolucao:2263"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2263"
 titulo: "Resolução Nº 2.263"
-data_publicacao: "1996-03-28"
+data: "1996-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre crédito rural ao amparo de recursos controlados, destinado ao financiamento de despesas de custeio de lavoura irrigada."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2263"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-03-28"
 ementa: "Dispõe sobre crédito rural ao amparo de recursos controlados, destinado ao financiamento de despesas de custeio de lavoura irrigada."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2263"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.263
 

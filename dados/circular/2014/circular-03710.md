@@ -1,15 +1,20 @@
 ---
-id: "circular-3710"
+id: "bcb:circular:3710"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3710"
 titulo: "Circular Nº 3.710"
-data_publicacao: "2014-07-21"
+data: "2014-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os arts. 3º e 4º da Circular nº 3.115, de 18 de abril de 2002, que tratam da Transferência Eletrônica Disponível (TED)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3710"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-07-21"
 ementa: "Altera os arts. 3º e 4º da Circular nº 3.115, de 18 de abril de 2002, que tratam da Transferência Eletrônica Disponível (TED)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3710"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.710
 

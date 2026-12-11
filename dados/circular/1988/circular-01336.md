@@ -1,15 +1,20 @@
 ---
-id: "circular-1336"
+id: "bcb:circular:1336"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1336"
 titulo: "Circular Nº 1.336"
-data_publicacao: "1988-07-28"
+data: "1988-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o mercado de aceites bancários e o programa de liquidez de aceites bancários (Plaban)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1336"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-07-28"
 ementa: "Institui o mercado de aceites bancários e o programa de liquidez de aceites bancários (Plaban)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1336"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.336
 

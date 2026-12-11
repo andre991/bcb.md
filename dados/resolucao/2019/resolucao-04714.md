@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4714"
+id: "bcb:resolucao:4714"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4714"
 titulo: "Resolução N° 4.714"
-data_publicacao: "2019-03-29"
+data: "2019-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a exigência de inscrição no Cadastro Ambiental Rural (CAR) na concessão de financiamentos rurais a empreendimentos de beneficiários do Programa Nacional de Reforma Agrária (PNRA) enquadrados nos Grupos \"A\" e \"A/C\" do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4714"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-03-29"
 ementa: "Dispõe sobre a exigência de inscrição no Cadastro Ambiental Rural (CAR) na concessão de financiamentos rurais a empreendimentos de beneficiários do Programa Nacional de Reforma Agrária (PNRA) enquadrados nos Grupos \"A\" e \"A/C\" do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4714"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.714
 

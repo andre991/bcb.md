@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3528"
+id: "bcb:carta-circular:3528"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3528"
 titulo: "Carta Circular Nº 3.528"
-data_publicacao: "2011-12-23"
+data: "2011-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Cria, mantém e exclui rubricas contábeis no Cosif e altera função de título para registro dos valores relativos à exigibilidade de aplicação em operações de microcrédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3528"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-23"
 ementa: "Cria, mantém e exclui rubricas contábeis no Cosif e altera função de título para registro dos valores relativos à exigibilidade de aplicação em operações de microcrédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3528"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.528
 

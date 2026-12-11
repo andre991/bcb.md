@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34324"
+id: "bcb:comunicado:34324"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34324"
 titulo: "Comunicado N° 34.324"
-data_publicacao: "2019-09-27"
+data: "2019-09-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/12/2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34324"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-09-27"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/12/2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34324"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.324
 

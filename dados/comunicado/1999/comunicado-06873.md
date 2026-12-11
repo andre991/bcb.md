@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6873"
+id: "bcb:comunicado:6873"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6873"
 titulo: "COMUNICADO N. 006873"
-data_publicacao: "1999-07-27"
+data: "1999-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispoe sobre a atuacao do Banco Central do Brasil no mercado de cambio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6873"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-07-27"
 ementa: "Dispoe sobre a atuacao do Banco Central do Brasil no mercado de cambio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6873"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006873
 

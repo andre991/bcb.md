@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2822"
+id: "bcb:carta-circular:2822"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2822"
 titulo: "Carta Circular Nº 2.822"
-data_publicacao: "1998-11-06"
+data: "1998-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos a serem observados, no Serviço de Compensação de Cheques e Outros Papéis (SCCOP), com relação aos dias 24 e 31 de dezembro e à Quarta-Feira de Cinzas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2822"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-11-06"
 ementa: "Estabelece procedimentos a serem observados, no Serviço de Compensação de Cheques e Outros Papéis (SCCOP), com relação aos dias 24 e 31 de dezembro e à Quarta-Feira de Cinzas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2822"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.822
 

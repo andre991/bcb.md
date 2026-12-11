@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33219"
+id: "bcb:comunicado:33219"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33219"
 titulo: "Comunicado N° 33.219"
-data_publicacao: "2019-02-28"
+data: "2019-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da JSL Arrendamento Mercantil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33219"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-02-28"
 ementa: "Divulga Declaração de Propósito de responsabilidade da JSL Arrendamento Mercantil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33219"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.219
 

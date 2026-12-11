@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27632"
+id: "bcb:comunicado:27632"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27632"
 titulo: "Comunicado Nº 27.632"
-data_publicacao: "2015-04-10"
+data: "2015-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão Sul-Serrana do Espírito Santo - Sicoob Sul-Serrano."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27632"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-10"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão Sul-Serrana do Espírito Santo - Sicoob Sul-Serrano."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27632"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.632
 

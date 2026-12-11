@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39405"
+id: "bcb:comunicado:39405"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39405"
 titulo: "Comunicado N° 39.405"
-data_publicacao: "2022-11-10"
+data: "2022-11-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a substituição de certificado digital wildcard dos sistemas disponíveis na Internet."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39405"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-10"
 ementa: "Divulga a substituição de certificado digital wildcard dos sistemas disponíveis na Internet."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39405"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.405
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9572"
+id: "bcb:comunicado:9572"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9572"
 titulo: "COMUNICADO N. 009572"
-data_publicacao: "2002-06-03"
+data: "2002-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as instituicoes financeiras e bolsas de valores solicitacao da Agencia Nacional de Saude Suplementar, referente a indisponibilidade de bens de administrado- res da AMEP Assistencia Medica Planejada Ltda. - Em liquidacao extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9572"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-03"
 ementa: "Transmite as instituicoes financeiras e bolsas de valores solicitacao da Agencia Nacional de Saude Suplementar, referente a indisponibilidade de bens de administrado- res da AMEP Assistencia Medica Planejada Ltda. - Em liquidacao extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9572"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009572
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6419"
+id: "bcb:comunicado:6419"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6419"
 titulo: "COMUNICADO N. 006419"
-data_publicacao: "1998-10-15"
+data: "1998-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Finan- ceiras e Bolsas de Valores comuni- cacao de autoridade judiciaria referente a empresa Bocaina Desenvolvimento e Participacoes Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6419"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-10-15"
 ementa: "Transmite as Instituicoes Finan- ceiras e Bolsas de Valores comuni- cacao de autoridade judiciaria referente a empresa Bocaina Desenvolvimento e Participacoes Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6419"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006419
 

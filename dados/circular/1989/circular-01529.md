@@ -1,15 +1,20 @@
 ---
-id: "circular-1529"
+id: "bcb:circular:1529"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1529"
 titulo: "Circular Nº 1.529"
-data_publicacao: "1989-08-25"
+data: "1989-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe que os Bônus do Tesouro Nacional (BTN), de que trata o art. 5º § 3º da Lei nº 7.777/1989, não serão objeto das operações compromissadas envolvendo títulos de renda fixa."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1529"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-08-25"
 ementa: "Dispõe que os Bônus do Tesouro Nacional (BTN), de que trata o art. 5º § 3º da Lei nº 7.777/1989, não serão objeto das operações compromissadas envolvendo títulos de renda fixa."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1529"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.529
 

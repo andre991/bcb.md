@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14281"
+id: "bcb:comunicado:14281"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14281"
 titulo: "COMUNICADO N. 014281"
-data_publicacao: "2006-03-15"
+data: "2006-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente ao cargo de direção na Cooperativa de Crédito do Lago Três Marias Ltda. - Sicoob Credinova"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14281"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-15"
 ementa: "Divulga Declaração de Propósito de pretendente ao cargo de direção na Cooperativa de Crédito do Lago Três Marias Ltda. - Sicoob Credinova"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14281"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014281
 

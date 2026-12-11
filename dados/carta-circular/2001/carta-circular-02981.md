@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2981"
+id: "bcb:carta-circular:2981"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2981"
 titulo: "Carta Circular Nº 2.981"
-data_publicacao: "2001-09-26"
+data: "2001-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga esclarecimento quanto à aptidão para realizar, em ambiente de produção, as atividades testadas e divulga modelo da declaração de aptidão, conforme artigos 3º e 5º, respectivamente, da Circular 3060, de 20 de setembro de 2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2981"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-09-26"
 ementa: "Divulga esclarecimento quanto à aptidão para realizar, em ambiente de produção, as atividades testadas e divulga modelo da declaração de aptidão, conforme artigos 3º e 5º, respectivamente, da Circular 3060, de 20 de setembro de 2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2981"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.981
 

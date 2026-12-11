@@ -1,15 +1,20 @@
 ---
-id: "circular-2624"
+id: "bcb:circular:2624"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2624"
 titulo: "Circular Nº 2.624"
-data_publicacao: "1995-09-29"
+data: "1995-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a aplicação de recursos de fundos de investimento financeiro em ações e em quotas de fundos de investimento nas modalidades regulamentadas pela Comissão de Valores Mobiliários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2624"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-29"
 ementa: "Dispõe sobre a aplicação de recursos de fundos de investimento financeiro em ações e em quotas de fundos de investimento nas modalidades regulamentadas pela Comissão de Valores Mobiliários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2624"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.624
 

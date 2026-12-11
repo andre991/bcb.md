@@ -1,15 +1,20 @@
 ---
-id: "resolucao-529"
+id: "bcb:resolucao:529"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "529"
 titulo: "Resolução Nº 529"
-data_publicacao: "1979-04-18"
+data: "1979-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "ISENCAO DO RECOLHIMENTO RESTITUIVEL PARA IMPORTACAO DE COUROS BOVINOS - ACRESCENTAR SUBITEM AO ITEM IV DA RESOLUCAO 443, DE 14/09/77, SOBRE A EXPORTACAO DE PELES E COUROS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=529"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-04-18"
 ementa: "ISENCAO DO RECOLHIMENTO RESTITUIVEL PARA IMPORTACAO DE COUROS BOVINOS - ACRESCENTAR SUBITEM AO ITEM IV DA RESOLUCAO 443, DE 14/09/77, SOBRE A EXPORTACAO DE PELES E COUROS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=529"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 529
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-708"
+id: "bcb:circular:708"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "708"
 titulo: "Circular Nº 708"
-data_publicacao: "1982-06-24"
+data: "1982-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Admite a efetivação e recebimento de repasses interbancários de recursos tomados no exterior, nas condições que indica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=708"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-06-24"
 ementa: "Admite a efetivação e recebimento de repasses interbancários de recursos tomados no exterior, nas condições que indica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=708"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 708
 

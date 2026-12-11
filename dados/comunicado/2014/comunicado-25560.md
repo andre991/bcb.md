@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25560"
+id: "bcb:comunicado:25560"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25560"
 titulo: "Comunicado Nº 25.560"
-data_publicacao: "2014-04-02"
+data: "2014-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25560"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-02"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25560"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.560
 

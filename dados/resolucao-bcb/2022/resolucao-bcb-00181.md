@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-181"
+id: "bcb:resolucao-bcb:181"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "181"
 titulo: "Resolução BCB N° 181"
-data_publicacao: "2022-01-25"
+data: "2022-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento anexo à Resolução BCB nº 1, de 12 de agosto de 2020, que disciplina o funcionamento do arranjo de pagamentos Pix, para ajustar dispositivos sobre referências à norma relativa a arranjos de pagamento, sobre o agendamento de Pix e sobre a rejeição de transações."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=181"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-01-25"
 ementa: "Altera o Regulamento anexo à Resolução BCB nº 1, de 12 de agosto de 2020, que disciplina o funcionamento do arranjo de pagamentos Pix, para ajustar dispositivos sobre referências à norma relativa a arranjos de pagamento, sobre o agendamento de Pix e sobre a rejeição de transações."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=181"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 181
 

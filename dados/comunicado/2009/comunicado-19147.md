@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19147"
+id: "bcb:comunicado:19147"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19147"
 titulo: "COMUNICADO N. 019147"
-data_publicacao: "2009-12-07"
+data: "2009-12-07"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19147"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-07"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19147"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019147
 

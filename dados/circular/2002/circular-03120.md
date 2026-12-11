@@ -1,15 +1,20 @@
 ---
-id: "circular-3120"
+id: "bcb:circular:3120"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3120"
 titulo: "Circular Nº 3.120"
-data_publicacao: "2002-04-19"
+data: "2002-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Define acréscimo à Taxa Selic para as operações de Redesconto do Banco Central."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3120"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-19"
 ementa: "Define acréscimo à Taxa Selic para as operações de Redesconto do Banco Central."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3120"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.120
 

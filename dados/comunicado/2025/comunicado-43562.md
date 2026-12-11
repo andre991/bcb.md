@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43562"
+id: "bcb:comunicado:43562"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43562"
 titulo: "Comunicado N° 43.562"
-data_publicacao: "2025-07-25"
+data: "2025-07-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43562"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-25"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43562"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.562
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3871"
+id: "bcb:resolucao:3871"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3871"
 titulo: "Resolução Nº 3.871"
-data_publicacao: "2010-06-22"
+data: "2010-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "Inclui o art. 9º-T à Resolução nº 2.827, de 30 de março de 2001, autorizando operação de crédito no âmbito do Pró-Transporte."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3871"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-22"
 ementa: "Inclui o art. 9º-T à Resolução nº 2.827, de 30 de março de 2001, autorizando operação de crédito no âmbito do Pró-Transporte."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3871"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.871
 

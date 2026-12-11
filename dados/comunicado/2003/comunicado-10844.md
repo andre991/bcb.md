@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10844"
+id: "bcb:comunicado:10844"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10844"
 titulo: "COMUNICADO N. 010844"
-data_publicacao: "2003-03-19"
+data: "2003-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece, em complementação ao Comunicado 5.796, de 1997, sobre os procedimentos a serem observados na formalização de pleitos de participação estrangeira no capital das instituições integrantes do Sistema Financeiro Nacional."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10844"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-03-19"
 ementa: "Esclarece, em complementação ao Comunicado 5.796, de 1997, sobre os procedimentos a serem observados na formalização de pleitos de participação estrangeira no capital das instituições integrantes do Sistema Financeiro Nacional."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10844"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010844
 

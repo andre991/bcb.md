@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2138"
+id: "bcb:carta-circular:2138"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2138"
 titulo: "Carta Circular Nº 2.138"
-data_publicacao: "1991-01-11"
+data: "1991-01-11"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece parâmetros para o redimensionamento da Câmara de Compensação de São Paulo (SP)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2138"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-01-11"
 ementa: "Estabelece parâmetros para o redimensionamento da Câmara de Compensação de São Paulo (SP)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2138"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.138
 

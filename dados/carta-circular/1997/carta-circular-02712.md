@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2712"
+id: "bcb:carta-circular:2712"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2712"
 titulo: "Carta Circular Nº 2.712"
-data_publicacao: "1997-01-07"
+data: "1997-01-07"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza as tabelas Moeda/Pais e Pais/Moeda do Regulamento do Contrato de Cambio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2712"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-07"
 ementa: "Atualiza as tabelas Moeda/Pais e Pais/Moeda do Regulamento do Contrato de Cambio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2712"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.712
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-721"
+id: "bcb:resolucao:721"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "721"
 titulo: "Resolução Nº 721"
-data_publicacao: "1981-12-22"
+data: "1981-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA A RES CMN 698, QUE BAIXA NORMAS SOBRE CREDITO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=721"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-12-22"
 ementa: "ALTERA A RES CMN 698, QUE BAIXA NORMAS SOBRE CREDITO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=721"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 721
 

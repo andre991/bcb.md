@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8629"
+id: "bcb:comunicado:8629"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8629"
 titulo: "COMUNICADO N. 008629"
-data_publicacao: "2001-07-11"
+data: "2001-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pre- tendente a cargo de direcao no Banco BCN S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8629"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-11"
 ementa: "Divulga Declaracao de Proposito de pre- tendente a cargo de direcao no Banco BCN S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8629"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008629
 

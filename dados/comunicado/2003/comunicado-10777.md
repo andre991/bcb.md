@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10777"
+id: "bcb:comunicado:10777"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10777"
 titulo: "COMUNICADO N. 010777"
-data_publicacao: "2003-02-27"
+data: "2003-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Administradora de Consórcio Eldorado Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e do ex-administrador."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10777"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-02-27"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Administradora de Consórcio Eldorado Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e do ex-administrador."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10777"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010777
 

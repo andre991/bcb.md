@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28303"
+id: "bcb:comunicado:28303"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28303"
 titulo: "Comunicado Nº 28.303"
-data_publicacao: "2015-08-14"
+data: "2015-08-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 13 de agosto de 2015."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28303"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-08-14"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 13 de agosto de 2015."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28303"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.303
 

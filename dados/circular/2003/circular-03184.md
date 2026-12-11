@@ -1,15 +1,20 @@
 ---
-id: "circular-3184"
+id: "bcb:circular:3184"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3184"
 titulo: "Circular Nº 3.184"
-data_publicacao: "2003-03-27"
+data: "2003-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios para a substituição periódica do auditor independente nas administradoras de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3184"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-03-27"
 ementa: "Estabelece critérios para a substituição periódica do auditor independente nas administradoras de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3184"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.184
 

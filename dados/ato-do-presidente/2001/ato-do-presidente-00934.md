@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-934"
+id: "bcb:ato-do-presidente:934"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "934"
 titulo: "ATO-PRESI N. 000934"
-data_publicacao: "2001-08-02"
+data: "2001-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "I _ decretar a liquidacao extrajudicial da UNIAO EMPREENDIMENTOS E ADMINISTRACAO S/C LTDA. (CNPJ 57.557.233/0001-07), com sede em Santo Andre (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=934"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-02"
 ementa: "I _ decretar a liquidacao extrajudicial da UNIAO EMPREENDIMENTOS E ADMINISTRACAO S/C LTDA. (CNPJ 57.557.233/0001-07), com sede em Santo Andre (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=934"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000934
 

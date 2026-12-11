@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1065"
+id: "bcb:resolucao:1065"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1065"
 titulo: "Resolução Nº 1.065"
-data_publicacao: "1985-12-05"
+data: "1985-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa o regulamento de aplicações de penalidades às instituições financeiras, seus administradores, membros de conselhos consultivos, fiscais e semelhantes, gerentes e outras pessoas que infrinjam as disposições das Leis ns. 4.595/1964, 4.728/1965 e 4.829/1965."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1065"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-12-05"
 ementa: "Baixa o regulamento de aplicações de penalidades às instituições financeiras, seus administradores, membros de conselhos consultivos, fiscais e semelhantes, gerentes e outras pessoas que infrinjam as disposições das Leis ns. 4.595/1964, 4.728/1965 e 4.829/1965."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1065"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.065
 

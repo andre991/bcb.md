@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-84"
+id: "bcb:instrucao-normativa-bcb:84"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "84"
 titulo: "Instrução Normativa BCB N° 84"
-data_publicacao: "2021-03-03"
+data: "2021-03-03"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Carta Circular nº 4.007, de 21 de fevereiro de 2020, que altera e consolida as instruções para registro de operações de crédito contratadas ao amparo da Resolução CMN nº 4.589, de 29 de junho de 2017, no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=84"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-03-03"
 ementa: "Altera a Carta Circular nº 4.007, de 21 de fevereiro de 2020, que altera e consolida as instruções para registro de operações de crédito contratadas ao amparo da Resolução CMN nº 4.589, de 29 de junho de 2017, no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=84"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 84
 

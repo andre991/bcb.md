@@ -1,15 +1,20 @@
 ---
-id: "circular-446"
+id: "bcb:circular:446"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "446"
 titulo: "Circular Nº 446"
-data_publicacao: "1979-07-26"
+data: "1979-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "DECRETO-LEI 1688, DE 26/07/79 - CONCESSAO DE BENEFICIOS PECUNIARIOS AOS TOMADORES DE FINANCIAMENTOS E EMPRESTIMOS EXTERNOS SOBRE JUROS, COMISSOES, DESPESAS E DESCONTOS, REMETIDOS, CREDITADOS, PAGOS OU ENTREGUES A RESIDENTES OU DOMICILIADOS NO EXTERIOR. ALTERACAO DOS ITENS IV E V DA CIRCULAR 266, DE 06/08/75, EM DECORRENCIA DA RESOLUCAO 559, DE 26/07/79, BAIXADA EM FACE DA EMISSAO DO DECRETO-LEI 1688, 27/07/79 DESTA DATA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=446"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-07-26"
 ementa: "DECRETO-LEI 1688, DE 26/07/79 - CONCESSAO DE BENEFICIOS PECUNIARIOS AOS TOMADORES DE FINANCIAMENTOS E EMPRESTIMOS EXTERNOS SOBRE JUROS, COMISSOES, DESPESAS E DESCONTOS, REMETIDOS, CREDITADOS, PAGOS OU ENTREGUES A RESIDENTES OU DOMICILIADOS NO EXTERIOR. ALTERACAO DOS ITENS IV E V DA CIRCULAR 266, DE 06/08/75, EM DECORRENCIA DA RESOLUCAO 559, DE 26/07/79, BAIXADA EM FACE DA EMISSAO DO DECRETO-LEI 1688, 27/07/79 DESTA DATA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=446"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 446
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-432"
+id: "bcb:circular:432"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "432"
 titulo: "Circular Nº 432"
-data_publicacao: "1979-05-21"
+data: "1979-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDOS FISCAIS DE INVESTIMENTO - ATUALIZACAO DOS INTERVALOS DE PATRIMONIO LIQUIDO PARA APLICACAO DA TAXA DE ADMINISTRACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=432"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-05-21"
 ementa: "FUNDOS FISCAIS DE INVESTIMENTO - ATUALIZACAO DOS INTERVALOS DE PATRIMONIO LIQUIDO PARA APLICACAO DA TAXA DE ADMINISTRACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=432"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 432
 

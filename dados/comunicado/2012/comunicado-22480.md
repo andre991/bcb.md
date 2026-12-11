@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22480"
+id: "bcb:comunicado:22480"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22480"
 titulo: "Comunicado Nº 22.480"
-data_publicacao: "2012-05-15"
+data: "2012-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Empresários da Indústria e do Comércio de Bens e Serviços da Região Metropolitana, Zona da Mata e Agreste do Estado de Pernambuco Ltda. - Unicred Empresarial"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22480"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-15"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Empresários da Indústria e do Comércio de Bens e Serviços da Região Metropolitana, Zona da Mata e Agreste do Estado de Pernambuco Ltda. - Unicred Empresarial"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22480"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.480
 

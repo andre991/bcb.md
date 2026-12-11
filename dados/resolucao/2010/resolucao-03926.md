@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3926"
+id: "bcb:resolucao:3926"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3926"
 titulo: "Resolução Nº 3.926"
-data_publicacao: "2010-11-25"
+data: "2010-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre ajustes nas condições básicas do Crédito Rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3926"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-25"
 ementa: "Dispõe sobre ajustes nas condições básicas do Crédito Rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3926"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.926
 

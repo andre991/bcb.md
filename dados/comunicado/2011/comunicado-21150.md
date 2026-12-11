@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21150"
+id: "bcb:comunicado:21150"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21150"
 titulo: "COMUNICADO N. 021150"
-data_publicacao: "2011-06-07"
+data: "2011-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a inclusão de pasta temporária no Manual de Crédito Rural (MCR) com normas vigentes a partir de 1º de julho de 2011 - Resoluções nºs 3.977,3.978 e 3.979, de 2011."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21150"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-07"
 ementa: "Comunica a inclusão de pasta temporária no Manual de Crédito Rural (MCR) com normas vigentes a partir de 1º de julho de 2011 - Resoluções nºs 3.977,3.978 e 3.979, de 2011."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21150"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021150
 

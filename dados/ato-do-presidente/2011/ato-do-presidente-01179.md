@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1179"
+id: "bcb:ato-do-presidente:1179"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1179"
 titulo: "ATO-PRESI N. 001179"
-data_publicacao: "2011-02-17"
+data: "2011-02-17"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da BANCOM SOCIEDADE CORRETORA DE CÂMBIO S.A., CNPJ 67.212.035/0001-65, com sede em São Bernardo do Campo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1179"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-17"
 ementa: "I - decretar a liquidação extrajudicial da BANCOM SOCIEDADE CORRETORA DE CÂMBIO S.A., CNPJ 67.212.035/0001-65, com sede em São Bernardo do Campo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1179"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001179
 

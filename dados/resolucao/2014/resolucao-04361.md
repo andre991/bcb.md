@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4361"
+id: "bcb:resolucao:4361"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4361"
 titulo: "Resolução Nº 4.361"
-data_publicacao: "2014-08-28"
+data: "2014-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Resoluções ns. 4.211 e 4.212, ambas de 18 de abril de 2013, que autorizam a renegociação das parcelas com vencimento em 2012, 2013 e 2014, de operações de crédito rural de custeio e investimento contratadas por agricultores familiares e produtores rurais que tiveram prejuízos em decorrência da estiagem na área de atuação da Superintendência do Desenvolvimento do Nordeste (Sudene)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4361"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-08-28"
 ementa: "Altera as Resoluções ns. 4.211 e 4.212, ambas de 18 de abril de 2013, que autorizam a renegociação das parcelas com vencimento em 2012, 2013 e 2014, de operações de crédito rural de custeio e investimento contratadas por agricultores familiares e produtores rurais que tiveram prejuízos em decorrência da estiagem na área de atuação da Superintendência do Desenvolvimento do Nordeste (Sudene)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4361"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.361
 

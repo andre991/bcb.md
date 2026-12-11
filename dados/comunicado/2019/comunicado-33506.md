@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33506"
+id: "bcb:comunicado:33506"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33506"
 titulo: "Comunicado N° 33.506"
-data_publicacao: "2019-05-03"
+data: "2019-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco de Desenvolvimento de Minas Gerais S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33506"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-05-03"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco de Desenvolvimento de Minas Gerais S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33506"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.506
 

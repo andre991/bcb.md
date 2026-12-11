@@ -1,15 +1,20 @@
 ---
-id: "circular-1745"
+id: "bcb:circular:1745"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1745"
 titulo: "Circular Nº 1.745"
-data_publicacao: "1990-05-31"
+data: "1990-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "DISPENSA O PAGAMENTO DO CUSTO SOBRE A DEFICIÊNCIA DIÁRIA EXCEDENTE A 50% DA EXIGIBILIDADE DO CRÉDITO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1745"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-31"
 ementa: "DISPENSA O PAGAMENTO DO CUSTO SOBRE A DEFICIÊNCIA DIÁRIA EXCEDENTE A 50% DA EXIGIBILIDADE DO CRÉDITO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1745"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.745
 

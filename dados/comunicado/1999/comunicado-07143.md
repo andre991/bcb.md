@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7143"
+id: "bcb:comunicado:7143"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7143"
 titulo: "COMUNICADO N. 007143"
-data_publicacao: "1999-12-15"
+data: "1999-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga denominacoes referentes as unidades/setores dos componentes descentralizados das areas de Orga- nizacao do Sistema Financeiro e de Cadastro a serem observadas na transmissao de mensagens com utili- zacao da transacao PMSG750."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7143"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-15"
 ementa: "Divulga denominacoes referentes as unidades/setores dos componentes descentralizados das areas de Orga- nizacao do Sistema Financeiro e de Cadastro a serem observadas na transmissao de mensagens com utili- zacao da transacao PMSG750."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7143"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007143
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2726"
+id: "bcb:carta-circular:2726"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2726"
 titulo: "Carta Circular Nº 2.726"
-data_publicacao: "1997-03-21"
+data: "1997-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critério de cálculo dos índices e percentuais de remuneração dos depósitos de poupança."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2726"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-03-21"
 ementa: "Estabelece critério de cálculo dos índices e percentuais de remuneração dos depósitos de poupança."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2726"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.726
 

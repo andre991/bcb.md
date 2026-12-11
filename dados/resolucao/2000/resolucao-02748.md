@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2748"
+id: "bcb:resolucao:2748"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2748"
 titulo: "Resolução Nº 2.748"
-data_publicacao: "2000-06-29"
+data: "2000-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o Programa de Incentivo à Mecanização, ao Resfriamento e ao Transporte Granelizado da Produção de Leite (PROLEITE), instituído pela Resolução nº 2.618, de 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2748"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-29"
 ementa: "Dispõe sobre o Programa de Incentivo à Mecanização, ao Resfriamento e ao Transporte Granelizado da Produção de Leite (PROLEITE), instituído pela Resolução nº 2.618, de 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2748"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.748
 

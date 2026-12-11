@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31519"
+id: "bcb:comunicado:31519"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31519"
 titulo: "Comunicado N° 31.519"
-data_publicacao: "2017-12-26"
+data: "2017-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira, o Redutor-R e a Taxa Referencial-TR relativos ao dia 22 de dezembro de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31519"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-26"
 ementa: "Divulga a Taxa Básica Financeira, o Redutor-R e a Taxa Referencial-TR relativos ao dia 22 de dezembro de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31519"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.519
 

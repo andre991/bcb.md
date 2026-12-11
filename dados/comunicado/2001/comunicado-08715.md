@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8715"
+id: "bcb:comunicado:8715"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8715"
 titulo: "COMUNICADO N. 008715"
-data_publicacao: "2001-08-03"
+data: "2001-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A ATUACAO DO BANCO CENTRAL DO BRASIL NO MERCADO DE CAMBIO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8715"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-03"
 ementa: "DIVULGA A ATUACAO DO BANCO CENTRAL DO BRASIL NO MERCADO DE CAMBIO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8715"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008715
 

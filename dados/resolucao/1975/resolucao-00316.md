@@ -1,15 +1,20 @@
 ---
-id: "resolucao-316"
+id: "bcb:resolucao:316"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "316"
 titulo: "Resolução Nº 316"
-data_publicacao: "1975-01-09"
+data: "1975-01-09"
 orgao: "Banco Central do Brasil"
+resumo: "Reduz a cota de contribuição incidente sobre os preços FOB de exportação de cacau."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=316"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-01-09"
 ementa: "Reduz a cota de contribuição incidente sobre os preços FOB de exportação de cacau."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=316"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 316
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39169"
+id: "bcb:comunicado:39169"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39169"
 titulo: "Comunicado N° 39.169"
-data_publicacao: "2022-09-21"
+data: "2022-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 20 de setembro de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39169"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-09-21"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 20 de setembro de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39169"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.169
 

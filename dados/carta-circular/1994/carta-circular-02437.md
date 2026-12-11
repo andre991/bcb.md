@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2437"
+id: "bcb:carta-circular:2437"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2437"
 titulo: "Carta Circular Nº 2.437"
-data_publicacao: "1994-02-10"
+data: "1994-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "Cria e elimina titulos e subtitulos no COSIF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2437"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-02-10"
 ementa: "Cria e elimina titulos e subtitulos no COSIF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2437"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.437
 

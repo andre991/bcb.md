@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2155"
+id: "bcb:carta-circular:2155"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2155"
 titulo: "Carta Circular Nº 2.155"
-data_publicacao: "1991-03-12"
+data: "1991-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "Altera titulo contábil do Cosif em função do disposto na Resolução n. 1.801, de 28.02.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2155"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-03-12"
 ementa: "Altera titulo contábil do Cosif em função do disposto na Resolução n. 1.801, de 28.02.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2155"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.155
 

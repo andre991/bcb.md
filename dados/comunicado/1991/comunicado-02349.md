@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2349"
+id: "bcb:comunicado:2349"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2349"
 titulo: "COMUNICADO N. 002349"
-data_publicacao: "1991-04-02"
+data: "1991-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE A INCIDENCIA DO IOF NAS OPERACOES DE CESSAO DE CREDITOS DE EX- PORTACAO (\"EXPORT NOTES\")."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2349"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-02"
 ementa: "ESCLARECE SOBRE A INCIDENCIA DO IOF NAS OPERACOES DE CESSAO DE CREDITOS DE EX- PORTACAO (\"EXPORT NOTES\")."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2349"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002349
 

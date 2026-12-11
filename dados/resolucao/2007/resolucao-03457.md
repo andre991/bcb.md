@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3457"
+id: "bcb:resolucao:3457"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3457"
 titulo: "Resolução Nº 3.457"
-data_publicacao: "2007-06-01"
+data: "2007-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "Institui, ao amparo dos recursos obrigatórios (MCR 6-2) e da poupança rural (MCR 6-4), a linha de crédito especial denominada Financiamento de Recebíveis do Agronegócio (FRA), destinada a financiar a liquidação de dívidas de produtores rurais ou de suas cooperativas com fornecedores de insumos agropecuários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3457"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-06-01"
 ementa: "Institui, ao amparo dos recursos obrigatórios (MCR 6-2) e da poupança rural (MCR 6-4), a linha de crédito especial denominada Financiamento de Recebíveis do Agronegócio (FRA), destinada a financiar a liquidação de dívidas de produtores rurais ou de suas cooperativas com fornecedores de insumos agropecuários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3457"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.457
 

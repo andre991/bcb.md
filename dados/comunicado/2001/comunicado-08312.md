@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8312"
+id: "bcb:comunicado:8312"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8312"
 titulo: "COMUNICADO N. 008312"
-data_publicacao: "2001-03-28"
+data: "2001-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as instituicoes financeiras e bolsas de valores a decretacao da liqui- dacao extrajudicial da empresa Mappin Administradora de Consorcio S/C Ltda., a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens do controlador e do ex- administrador."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8312"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-28"
 ementa: "Comunica as instituicoes financeiras e bolsas de valores a decretacao da liqui- dacao extrajudicial da empresa Mappin Administradora de Consorcio S/C Ltda., a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens do controlador e do ex- administrador."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8312"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008312
 

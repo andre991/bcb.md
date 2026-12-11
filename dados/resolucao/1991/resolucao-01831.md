@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1831"
+id: "bcb:resolucao:1831"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1831"
 titulo: "Resolução Nº 1.831"
-data_publicacao: "1991-05-28"
+data: "1991-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "FACULTA A EXTRAPOLAÇÃO DOS LIMITES DE IMOBILIZAÇÕES E DE APLICAÇÃO DE RECURSOS EM CARTEIRA PRÓPRIA DE VALORES MOBILIÁRIOS EM DECORRÊNCIA DE PARTICIPAÇÕES ACIONARIAS NO PND."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1831"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-28"
 ementa: "FACULTA A EXTRAPOLAÇÃO DOS LIMITES DE IMOBILIZAÇÕES E DE APLICAÇÃO DE RECURSOS EM CARTEIRA PRÓPRIA DE VALORES MOBILIÁRIOS EM DECORRÊNCIA DE PARTICIPAÇÕES ACIONARIAS NO PND."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1831"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.831
 

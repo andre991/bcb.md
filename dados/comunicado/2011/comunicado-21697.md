@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21697"
+id: "bcb:comunicado:21697"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21697"
 titulo: "COMUNICADO N. 021697"
-data_publicacao: "2011-11-17"
+data: "2011-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas nomeadas para cargos de administração em administradora de consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21697"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-11-17"
 ementa: "Divulga nomes aprovados de pessoas nomeadas para cargos de administração em administradora de consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21697"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021697
 

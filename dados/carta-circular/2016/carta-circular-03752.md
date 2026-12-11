@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3752"
+id: "bcb:carta-circular:3752"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3752"
 titulo: "Carta Circular N° 3.752"
-data_publicacao: "2016-02-05"
+data: "2016-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para a remessa de informações para avaliação da importância sistêmica global (IAISG), de que trata a Circular nº 3.751, de 19 de março de 2015."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3752"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-02-05"
 ementa: "Divulga procedimentos para a remessa de informações para avaliação da importância sistêmica global (IAISG), de que trata a Circular nº 3.751, de 19 de março de 2015."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3752"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.752
 

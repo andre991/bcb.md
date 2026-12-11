@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3497"
+id: "bcb:resolucao:3497"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3497"
 titulo: "Resolução Nº 3.497"
-data_publicacao: "2007-08-30"
+data: "2007-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de rebate de que trata o Decreto nº 6.200, de 2007, e sobre permissão para prorrogação parcial de parcelas de financiamento ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3497"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-08-30"
 ementa: "Dispõe sobre concessão de rebate de que trata o Decreto nº 6.200, de 2007, e sobre permissão para prorrogação parcial de parcelas de financiamento ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3497"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.497
 

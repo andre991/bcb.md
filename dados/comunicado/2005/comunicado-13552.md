@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13552"
+id: "bcb:comunicado:13552"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13552"
 titulo: "COMUNICADO N. 013552"
-data_publicacao: "2005-07-22"
+data: "2005-07-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga informações sobre o Cadastro de Clientes do Sistema Financeiro Nacional - CCS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13552"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-07-22"
 ementa: "Divulga informações sobre o Cadastro de Clientes do Sistema Financeiro Nacional - CCS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13552"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013552
 

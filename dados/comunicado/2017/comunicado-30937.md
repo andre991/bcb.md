@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30937"
+id: "bcb:comunicado:30937"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30937"
 titulo: "Comunicado N° 30.937"
-data_publicacao: "2017-07-05"
+data: "2017-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica procedimentos e prazos para a versão 4.10, ordinária, do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30937"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-07-05"
 ementa: "Comunica procedimentos e prazos para a versão 4.10, ordinária, do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30937"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.937
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22553"
+id: "bcb:comunicado:22553"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22553"
 titulo: "Comunicado Nº 22.553"
-data_publicacao: "2012-05-29"
+data: "2012-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Médicos e Demais Profissionais da Saúde de Joaçaba"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22553"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-29"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Médicos e Demais Profissionais da Saúde de Joaçaba"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22553"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.553
 

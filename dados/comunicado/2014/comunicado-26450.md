@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26450"
+id: "bcb:comunicado:26450"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26450"
 titulo: "Comunicado Nº 26.450"
-data_publicacao: "2014-09-16"
+data: "2014-09-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 13, 14 e 15 de setembro de 2014"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26450"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-09-16"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 13, 14 e 15 de setembro de 2014"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26450"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.450
 

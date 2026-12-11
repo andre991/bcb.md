@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4012"
+id: "bcb:carta-circular:4012"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4012"
 titulo: "Carta Circular N° 4.012"
-data_publicacao: "2020-03-10"
+data: "2020-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as novas versões das Instruções de Preenchimento - Brasil e das Instruções de Preenchimento - Anexo 2 do documento de código 2160 - Demonstrativo de Risco de Liquidez (DRL), de que trata a Carta Circular nº 3.775, de 14 de julho de 2016, para as instituições que se enquadram no disposto no art. 3º da Resolução nº 4.401, de 27 de fevereiro de 2015."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4012"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-10"
 ementa: "Divulga as novas versões das Instruções de Preenchimento - Brasil e das Instruções de Preenchimento - Anexo 2 do documento de código 2160 - Demonstrativo de Risco de Liquidez (DRL), de que trata a Carta Circular nº 3.775, de 14 de julho de 2016, para as instituições que se enquadram no disposto no art. 3º da Resolução nº 4.401, de 27 de fevereiro de 2015."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4012"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.012
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-20034"
+id: "bcb:comunicado:20034"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20034"
 titulo: "COMUNICADO N. 020034"
-data_publicacao: "2010-08-17"
+data: "2010-08-17"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20034"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-17"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20034"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020034
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32355"
+id: "bcb:comunicado:32355"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32355"
 titulo: "Comunicado N° 32.355"
-data_publicacao: "2018-07-25"
+data: "2018-07-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Intrader Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32355"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-07-25"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Intrader Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32355"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.355
 

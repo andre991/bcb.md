@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-379"
+id: "bcb:resolucao-bcb:379"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "379"
 titulo: "Resolução BCB N° 379"
-data_publicacao: "2024-05-13"
+data: "2024-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 188, de 23 de fevereiro de 2022, que institui o recolhimento compulsório sobre recursos de depósitos de poupança, para estabelecer deduções da exigibilidade em função do estado de calamidade pública de que trata o Decreto Legislativo nº 36, de 7 de maio de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=379"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-05-13"
 ementa: "Altera a Resolução BCB nº 188, de 23 de fevereiro de 2022, que institui o recolhimento compulsório sobre recursos de depósitos de poupança, para estabelecer deduções da exigibilidade em função do estado de calamidade pública de que trata o Decreto Legislativo nº 36, de 7 de maio de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=379"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 379
 

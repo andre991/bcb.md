@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5353"
+id: "bcb:resolucao-cmn:5353"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5353"
 titulo: "Resolução CMN N° 5.353"
-data_publicacao: "2026-11-26"
+data: "2026-11-26"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 5.095, de 24 de agosto de 2023, que dispõe sobre os financiamentos ao amparo de recursos do Fundo Nacional sobre Mudança do Clima – FNMC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5353"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-11-26"
 ementa: "Altera a Resolução CMN nº 5.095, de 24 de agosto de 2023, que dispõe sobre os financiamentos ao amparo de recursos do Fundo Nacional sobre Mudança do Clima – FNMC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5353"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.353
 

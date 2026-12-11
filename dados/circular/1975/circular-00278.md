@@ -1,15 +1,20 @@
 ---
-id: "circular-278"
+id: "bcb:circular:278"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "278"
 titulo: "Circular Nº 278"
-data_publicacao: "1975-11-13"
+data: "1975-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES FINANCEIRAS (IOF) - APRESENTA MINUTA DE CIRCULAR QUE ESCLARECE QUE ALIQUOTA FIXADA NA ALINEA E DO ITEM II DA RESOLUCAO 40/66, COM A REDACAO QUE LHE FOI DADA PELA RESOLUCAO 347/75, NO CASO DE REPASSE DE RECURSOS OBTIDOS EM MOEDA ESTRANGEIRA, NO EXTERIOR, SE APLICA, EXCLUSIVAMENTE, AS OPERACOES REALIZADAS NA FORMA DAS RESOLUCOES 63/67 E 64/67."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=278"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-11-13"
 ementa: "IMPOSTO SOBRE OPERACOES FINANCEIRAS (IOF) - APRESENTA MINUTA DE CIRCULAR QUE ESCLARECE QUE ALIQUOTA FIXADA NA ALINEA E DO ITEM II DA RESOLUCAO 40/66, COM A REDACAO QUE LHE FOI DADA PELA RESOLUCAO 347/75, NO CASO DE REPASSE DE RECURSOS OBTIDOS EM MOEDA ESTRANGEIRA, NO EXTERIOR, SE APLICA, EXCLUSIVAMENTE, AS OPERACOES REALIZADAS NA FORMA DAS RESOLUCOES 63/67 E 64/67."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=278"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 278
 

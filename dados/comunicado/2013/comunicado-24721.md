@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24721"
+id: "bcb:comunicado:24721"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24721"
 titulo: "Comunicado Nº 24.721"
-data_publicacao: "2013-10-24"
+data: "2013-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24721"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-10-24"
 ementa: "Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24721"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.721
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-484"
+id: "bcb:resolucao-bcb:484"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "484"
 titulo: "Resolução BCB N° 484"
-data_publicacao: "2025-06-26"
+data: "2025-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 265, de 25 de novembro de 2022, que dispõe sobre a estrutura de gerenciamento de riscos, a estrutura de gerenciamento de capital e a política de divulgação de informações de instituição classificada como Tipo 3 enquadrada no Segmento 2 – S2, Segmento 3 – S3 ou Segmento 4 – S4."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=484"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-26"
 ementa: "Altera a Resolução BCB nº 265, de 25 de novembro de 2022, que dispõe sobre a estrutura de gerenciamento de riscos, a estrutura de gerenciamento de capital e a política de divulgação de informações de instituição classificada como Tipo 3 enquadrada no Segmento 2 – S2, Segmento 3 – S3 ou Segmento 4 – S4."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=484"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 484
 

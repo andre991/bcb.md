@@ -1,15 +1,20 @@
 ---
-id: "resolucao-51"
+id: "bcb:resolucao:51"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "51"
 titulo: "Resolução Nº 51"
-data_publicacao: "1967-05-04"
+data: "1967-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "AUTORIZACAO AOS BANCOS COMERCIAIS PARA REALIZAR OPERACOES DE FINANCIAMENTO HABITACIONAL, COMO AGENTES DO BANCO NACIONAL DA HABITACAO. APRESENTA MINUTA DE RESOLUCAO ELABORADA PELO BANCO CENTRAL E PELO BANCO NACIONAL DA HABITACAO, EM QUE SAO ESTABELECIDAS AS CONDICOES BASICAS PARA O FINANCIAMENTO, PELA REDE BANCARIA, DE PROJETOS HABITACIONAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=51"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-05-04"
 ementa: "AUTORIZACAO AOS BANCOS COMERCIAIS PARA REALIZAR OPERACOES DE FINANCIAMENTO HABITACIONAL, COMO AGENTES DO BANCO NACIONAL DA HABITACAO. APRESENTA MINUTA DE RESOLUCAO ELABORADA PELO BANCO CENTRAL E PELO BANCO NACIONAL DA HABITACAO, EM QUE SAO ESTABELECIDAS AS CONDICOES BASICAS PARA O FINANCIAMENTO, PELA REDE BANCARIA, DE PROJETOS HABITACIONAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=51"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 51
 

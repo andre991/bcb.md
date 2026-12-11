@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4704"
+id: "bcb:resolucao:4704"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4704"
 titulo: "Resolução N° 4.704"
-data_publicacao: "2018-12-19"
+data: "2018-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.193, de 1º de março de 2013, que dispõe sobre apuração dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I e de Capital Principal, e a Resolução nº 4.502, de 30 de junho de 2016, que estabelece requisitos mínimos a serem observados na elaboração e na execução de planos de recuperação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4704"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-12-19"
 ementa: "Altera a Resolução nº 4.193, de 1º de março de 2013, que dispõe sobre apuração dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I e de Capital Principal, e a Resolução nº 4.502, de 30 de junho de 2016, que estabelece requisitos mínimos a serem observados na elaboração e na execução de planos de recuperação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4704"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.704
 

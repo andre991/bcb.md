@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23845"
+id: "bcb:comunicado:23845"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23845"
 titulo: "Comunicado Nº 23.845"
-data_publicacao: "2013-04-30"
+data: "2013-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito dos Médicos e Demais Profissionais da Saúde, Pequenos Empresários, Microempresários e Microempreendedores das Microrregiões de Americana, Piracicaba e Botucatu - Unicred Bandeirante"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23845"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-30"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito dos Médicos e Demais Profissionais da Saúde, Pequenos Empresários, Microempresários e Microempreendedores das Microrregiões de Americana, Piracicaba e Botucatu - Unicred Bandeirante"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23845"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.845
 

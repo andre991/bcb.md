@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3669"
+id: "bcb:resolucao:3669"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3669"
 titulo: "Resolução Nº 3.669"
-data_publicacao: "2008-12-17"
+data: "2008-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Altera condições do Programa de Intervenções Viárias (Provias) para aqueles municípios que declararam estado de calamidade pública ou situação de emergência de acordo com os Decretos Estaduais de Santa Catarina nº 1.897, de 22 de novembro de 2008, nº 1.910, de 26 de novembro de 2008, e suas alterações posteriores."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3669"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-17"
 ementa: "Altera condições do Programa de Intervenções Viárias (Provias) para aqueles municípios que declararam estado de calamidade pública ou situação de emergência de acordo com os Decretos Estaduais de Santa Catarina nº 1.897, de 22 de novembro de 2008, nº 1.910, de 26 de novembro de 2008, e suas alterações posteriores."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3669"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.669
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3258"
+id: "bcb:comunicado:3258"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3258"
 titulo: "COMUNICADO N. 003258"
-data_publicacao: "1993-04-01"
+data: "1993-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "SERVICO DE COMPENSACAO DE CHEQUES E OU- TROS PAPEIS - ALTERA VALORES DE TAXA DE SERVICO E DE MULTA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3258"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-04-01"
 ementa: "SERVICO DE COMPENSACAO DE CHEQUES E OU- TROS PAPEIS - ALTERA VALORES DE TAXA DE SERVICO E DE MULTA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3258"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003258
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43426"
+id: "bcb:comunicado:43426"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43426"
 titulo: "Comunicado N° 43.426"
-data_publicacao: "2025-07-02"
+data: "2025-07-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43426"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-02"
 ementa: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43426"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.426
 

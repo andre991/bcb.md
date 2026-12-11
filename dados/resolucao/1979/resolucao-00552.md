@@ -1,15 +1,20 @@
 ---
-id: "resolucao-552"
+id: "bcb:resolucao:552"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "552"
 titulo: "Resolução Nº 552"
-data_publicacao: "1979-06-21"
+data: "1979-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "CONTRATOS DE CAMBIO DE EXPORTACAO - ALTERACOES NO PROCESSO OPERACIONAL E NO CONTROLE CAMBIAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=552"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-06-21"
 ementa: "CONTRATOS DE CAMBIO DE EXPORTACAO - ALTERACOES NO PROCESSO OPERACIONAL E NO CONTROLE CAMBIAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=552"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 552
 

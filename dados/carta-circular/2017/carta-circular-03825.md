@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3825"
+id: "bcb:carta-circular:3825"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3825"
 titulo: "Carta Circular N° 3.825"
-data_publicacao: "2017-06-13"
+data: "2017-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos atinentes ao monitoramento do Sistema de Transferência de Reservas (STR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3825"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-06-13"
 ementa: "Divulga procedimentos atinentes ao monitoramento do Sistema de Transferência de Reservas (STR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3825"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.825
 

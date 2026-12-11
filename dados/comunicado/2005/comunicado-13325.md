@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13325"
+id: "bcb:comunicado:13325"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13325"
 titulo: "COMUNICADO N. 013325"
-data_publicacao: "2005-05-11"
+data: "2005-05-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 10 de maio de 2005."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13325"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-05-11"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 10 de maio de 2005."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13325"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013325
 

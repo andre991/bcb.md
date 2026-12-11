@@ -1,15 +1,20 @@
 ---
-id: "circular-3544"
+id: "bcb:circular:3544"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3544"
 titulo: "Circular Nº 3.544"
-data_publicacao: "2011-06-28"
+data: "2011-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento anexo à Circular nº 3.406, de 26 de setembro de 2008, que dispõe sobre o Sistema de Pagamentos em Moeda Local entre o Banco Central do Brasil e o Banco Central da República Argentina."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3544"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-28"
 ementa: "Altera o Regulamento anexo à Circular nº 3.406, de 26 de setembro de 2008, que dispõe sobre o Sistema de Pagamentos em Moeda Local entre o Banco Central do Brasil e o Banco Central da República Argentina."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3544"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.544
 

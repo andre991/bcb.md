@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15810"
+id: "bcb:comunicado:15810"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15810"
 titulo: "COMUNICADO N. 015810"
-data_publicacao: "2007-06-21"
+data: "2007-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de diretor no Banco CNH Capital S/A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15810"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-06-21"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de diretor no Banco CNH Capital S/A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15810"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015810
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2427"
+id: "bcb:comunicado:2427"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2427"
 titulo: "COMUNICADO N. 002427"
-data_publicacao: "1991-06-21"
+data: "1991-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE ASPECTOS RELATIVOS A CONSULTA A DEMONSTRACOES FINANCEIRAS ATRAVES DA TRANSACAO PCOS210 DO SISBACEN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2427"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-21"
 ementa: "ESCLARECE ASPECTOS RELATIVOS A CONSULTA A DEMONSTRACOES FINANCEIRAS ATRAVES DA TRANSACAO PCOS210 DO SISBACEN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2427"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002427
 

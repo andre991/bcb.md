@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39597"
+id: "bcb:comunicado:39597"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39597"
 titulo: "Comunicado N° 39.597"
-data_publicacao: "2022-12-27"
+data: "2022-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 24, 25 e 26 de dezembro de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39597"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-12-27"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 24, 25 e 26 de dezembro de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39597"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.597
 

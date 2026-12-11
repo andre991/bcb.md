@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16012"
+id: "bcb:comunicado:16012"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16012"
 titulo: "COMUNICADO N. 016012"
-data_publicacao: "2007-08-21"
+data: "2007-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 18, 19 e 20 de agosto de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16012"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-08-21"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 18, 19 e 20 de agosto de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16012"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016012
 

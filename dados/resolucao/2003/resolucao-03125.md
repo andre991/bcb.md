@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3125"
+id: "bcb:resolucao:3125"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3125"
 titulo: "Resolução Nº 3.125"
-data_publicacao: "2003-09-25"
+data: "2003-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prorrogação de prazo para pagamento das dívidas vencidas e vincendas de financiamentos formalizados ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) com risco da União."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3125"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-09-25"
 ementa: "Dispõe sobre prorrogação de prazo para pagamento das dívidas vencidas e vincendas de financiamentos formalizados ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) com risco da União."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3125"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.125
 

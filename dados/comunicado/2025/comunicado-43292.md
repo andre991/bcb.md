@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43292"
+id: "bcb:comunicado:43292"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43292"
 titulo: "Comunicado N° 43.292"
-data_publicacao: "2025-06-09"
+data: "2025-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a liberação, em ambiente de homologação, da remessa do Documento 3060 – Juros acumulados no cartão de crédito, de que trata a Instrução Normativa nº 621, de 13 de maio de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43292"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-09"
 ementa: "Comunica a liberação, em ambiente de homologação, da remessa do Documento 3060 – Juros acumulados no cartão de crédito, de que trata a Instrução Normativa nº 621, de 13 de maio de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43292"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.292
 

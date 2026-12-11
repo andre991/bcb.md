@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16820"
+id: "bcb:comunicado:16820"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16820"
 titulo: "COMUNICADO N. 016820"
-data_publicacao: "2008-04-24"
+data: "2008-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no do Banco Rural S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16820"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-04-24"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no do Banco Rural S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16820"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016820
 

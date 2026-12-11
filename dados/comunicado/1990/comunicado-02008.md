@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2008"
+id: "bcb:comunicado:2008"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2008"
 titulo: "COMUNICADO N. 002008"
-data_publicacao: "1990-01-26"
+data: "1990-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O BLOQUEIO DAS CONTAS CORREN- TES, DO DESCONTO DE TITULOS CONSTITUTI- VOS DE DIVIDAS ATIVAS E DOS INVESTIMEN- TOS MOBILIARIOS, PELA FALENCIA DA FIRMA CONTEC CONSTRUCOES TECNICAS LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2008"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-01-26"
 ementa: "COMUNICA O BLOQUEIO DAS CONTAS CORREN- TES, DO DESCONTO DE TITULOS CONSTITUTI- VOS DE DIVIDAS ATIVAS E DOS INVESTIMEN- TOS MOBILIARIOS, PELA FALENCIA DA FIRMA CONTEC CONSTRUCOES TECNICAS LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2008"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002008
 

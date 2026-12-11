@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2753"
+id: "bcb:carta-circular:2753"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2753"
 titulo: "Carta Circular Nº 2.753"
-data_publicacao: "1997-07-22"
+data: "1997-07-22"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre registro no sistema RECOR de operações de crédito rural alongadas ou renegociadas ao amparo da Lei nº 9.138, de 29.11.95, e da Resolução nº 2.238, de 31.01.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2753"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-07-22"
 ementa: "Dispõe sobre registro no sistema RECOR de operações de crédito rural alongadas ou renegociadas ao amparo da Lei nº 9.138, de 29.11.95, e da Resolução nº 2.238, de 31.01.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2753"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.753
 

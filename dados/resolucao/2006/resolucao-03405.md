@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3405"
+id: "bcb:resolucao:3405"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3405"
 titulo: "Resolução Nº 3.405"
-data_publicacao: "2006-09-22"
+data: "2006-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre individualização, repactuação, assunção e prorrogação de prazos para a formalização de renegociação de dívidas de operações de crédito rural amparadas no Programa Especial de Crédito para a Reforma Agrária (Procera) e do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), inclusive aquelas realizadas com recursos do Fundo de Amparo ao Trabalhador (FAT) ou dos Fundos Constitucionais de Financiamento do Norte, Nordeste e Centro-Oeste, conforme disposto no art. 10 da Lei 11.322, de 2006."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3405"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-09-22"
 ementa: "Dispõe sobre individualização, repactuação, assunção e prorrogação de prazos para a formalização de renegociação de dívidas de operações de crédito rural amparadas no Programa Especial de Crédito para a Reforma Agrária (Procera) e do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), inclusive aquelas realizadas com recursos do Fundo de Amparo ao Trabalhador (FAT) ou dos Fundos Constitucionais de Financiamento do Norte, Nordeste e Centro-Oeste, conforme disposto no art. 10 da Lei 11.322, de 2006."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3405"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.405
 

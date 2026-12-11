@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3216"
+id: "bcb:carta-circular:3216"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3216"
 titulo: "Carta Circular Nº 3.216"
-data_publicacao: "2005-12-09"
+data: "2005-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições necessárias à elaboração de laudo grupal de vistoria prévia para fins de enquadramento no \"Proagro Mais\", na safra 2005/2006 (MCR 16-2-6-b-)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3216"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-12-09"
 ementa: "Divulga as condições necessárias à elaboração de laudo grupal de vistoria prévia para fins de enquadramento no \"Proagro Mais\", na safra 2005/2006 (MCR 16-2-6-b-)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3216"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.216
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8064"
+id: "bcb:comunicado:8064"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8064"
 titulo: "COMUNICADO N. 008064"
-data_publicacao: "2000-12-11"
+data: "2000-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financeiras e Bolsas de Valores solicitacao de autoridade judiciaria referente a ex-administradores da Cooperativa de Credito Rural de Nova Friburgo Ltda. - NOVACREDI - em falencia."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8064"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-11"
 ementa: "Transmite as Instituicoes Financeiras e Bolsas de Valores solicitacao de autoridade judiciaria referente a ex-administradores da Cooperativa de Credito Rural de Nova Friburgo Ltda. - NOVACREDI - em falencia."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8064"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008064
 

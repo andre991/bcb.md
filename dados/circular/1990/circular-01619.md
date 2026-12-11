@@ -1,15 +1,20 @@
 ---
-id: "circular-1619"
+id: "bcb:circular:1619"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1619"
 titulo: "Circular Nº 1.619"
-data_publicacao: "1990-03-23"
+data: "1990-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - FUNDOS MUTUOS DE RENDA FIXA E FUNDOS DE APLICACOES DE CURTO PRAZO - RESGATE DE QUOTAS EM CRUZADOS NOVOS - MEDIDAS COMPLEMENTARES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1619"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-23"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - FUNDOS MUTUOS DE RENDA FIXA E FUNDOS DE APLICACOES DE CURTO PRAZO - RESGATE DE QUOTAS EM CRUZADOS NOVOS - MEDIDAS COMPLEMENTARES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1619"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.619
 

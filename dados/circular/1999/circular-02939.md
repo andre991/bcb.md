@@ -1,15 +1,20 @@
 ---
-id: "circular-2939"
+id: "bcb:circular:2939"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2939"
 titulo: "Circular Nº 2.939"
-data_publicacao: "1999-10-14"
+data: "1999-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "Reduz a alíquota do recolhimento compulsório/encaixe obrigatório sobre depósitos a prazo, recursos de aceites cambiais, cédulas de debêntures, títulos de emissão própria e contratos de assunção de obrigações vinculados a operações realizadas com o exterior de que trata a Circular nº 2.759, de 4 de junho de 1997."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2939"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-14"
 ementa: "Reduz a alíquota do recolhimento compulsório/encaixe obrigatório sobre depósitos a prazo, recursos de aceites cambiais, cédulas de debêntures, títulos de emissão própria e contratos de assunção de obrigações vinculados a operações realizadas com o exterior de que trata a Circular nº 2.759, de 4 de junho de 1997."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2939"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.939
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5038"
+id: "bcb:resolucao-cmn:5038"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5038"
 titulo: "Resolução CMN N° 5.038"
-data_publicacao: "2022-09-29"
+data: "2022-09-29"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 4.958, de 21 de outubro de 2021, que dispõe sobre os requerimentos mínimos de Patrimônio de Referência (PR), de Nível I e de Capital Principal e sobre o Adicional de Capital Principal (ACP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5038"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-09-29"
 ementa: "Altera a Resolução CMN nº 4.958, de 21 de outubro de 2021, que dispõe sobre os requerimentos mínimos de Patrimônio de Referência (PR), de Nível I e de Capital Principal e sobre o Adicional de Capital Principal (ACP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5038"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.038
 

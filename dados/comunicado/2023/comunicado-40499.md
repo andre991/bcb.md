@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40499"
+id: "bcb:comunicado:40499"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40499"
 titulo: "Comunicado N° 40.499"
-data_publicacao: "2023-08-07"
+data: "2023-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40499"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-08-07"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40499"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.499
 

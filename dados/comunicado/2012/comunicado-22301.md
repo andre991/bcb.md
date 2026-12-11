@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22301"
+id: "bcb:comunicado:22301"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22301"
 titulo: "Comunicado Nº 22.301"
-data_publicacao: "2012-04-13"
+data: "2012-04-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e de Crédito Mútuo dos Empresários de Itapetininga - Sicoob Cred - Aci"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22301"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-13"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e de Crédito Mútuo dos Empresários de Itapetininga - Sicoob Cred - Aci"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22301"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.301
 

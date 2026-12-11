@@ -1,15 +1,20 @@
 ---
-id: "circular-2581"
+id: "bcb:circular:2581"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2581"
 titulo: "Circular Nº 2.581"
-data_publicacao: "1995-06-21"
+data: "1995-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre renegociação de operações de crédito vencidas até 31.05.95."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2581"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-21"
 ementa: "Dispõe sobre renegociação de operações de crédito vencidas até 31.05.95."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2581"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.581
 

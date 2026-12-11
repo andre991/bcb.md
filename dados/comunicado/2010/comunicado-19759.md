@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19759"
+id: "bcb:comunicado:19759"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19759"
 titulo: "COMUNICADO N. 019759"
-data_publicacao: "2010-05-27"
+data: "2010-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Haas Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19759"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-27"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Haas Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19759"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019759
 

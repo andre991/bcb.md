@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3307"
+id: "bcb:carta-circular:3307"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3307"
 titulo: "Carta Circular Nº 3.307"
-data_publicacao: "2008-04-07"
+data: "2008-04-07"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os prazos para comprovação de perdas em empreendimentos amparados pelo Proagro no Estado do Rio Grande do Sul - Safra 2007/2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3307"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-04-07"
 ementa: "Altera os prazos para comprovação de perdas em empreendimentos amparados pelo Proagro no Estado do Rio Grande do Sul - Safra 2007/2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3307"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.307
 

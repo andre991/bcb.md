@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40266"
+id: "bcb:comunicado:40266"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40266"
 titulo: "Comunicado N° 40.266"
-data_publicacao: "2023-06-12"
+data: "2023-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 8 e 9 de junho de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40266"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-06-12"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 8 e 9 de junho de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40266"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.266
 

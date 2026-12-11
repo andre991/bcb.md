@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-390"
+id: "bcb:instrucao-normativa-bcb:390"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "390"
 titulo: "Instrução Normativa BCB N° 390"
-data_publicacao: "2023-06-06"
+data: "2023-06-06"
 orgao: "Banco Central do Brasil"
+resumo: "Detalha a composição do Indicador de Exposição ao Risco Operacional (IE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=390"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-06-06"
 ementa: "Detalha a composição do Indicador de Exposição ao Risco Operacional (IE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=390"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 390
 

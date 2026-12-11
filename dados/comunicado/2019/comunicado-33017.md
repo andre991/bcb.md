@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33017"
+id: "bcb:comunicado:33017"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33017"
 titulo: "Comunicado N° 33.017"
-data_publicacao: "2019-01-15"
+data: "2019-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da AGÊNCIA DE FOMENTO DO ESTADO DO AMAZONAS S.A. - AFEAM."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33017"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-01-15"
 ementa: "Divulga Declaração de Propósito de responsabilidade da AGÊNCIA DE FOMENTO DO ESTADO DO AMAZONAS S.A. - AFEAM."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33017"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.017
 

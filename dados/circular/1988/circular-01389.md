@@ -1,15 +1,20 @@
 ---
-id: "circular-1389"
+id: "bcb:circular:1389"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1389"
 titulo: "Circular Nº 1.389"
-data_publicacao: "1988-11-30"
+data: "1988-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "REDEFINE AS CONDICOES PARA CONCESSAO DE LINHAS DE CREDITO AOS BANCOS DE INVESTIMENTO, DE QUE TRATA A RES CMN 1247/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1389"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-11-30"
 ementa: "REDEFINE AS CONDICOES PARA CONCESSAO DE LINHAS DE CREDITO AOS BANCOS DE INVESTIMENTO, DE QUE TRATA A RES CMN 1247/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1389"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.389
 

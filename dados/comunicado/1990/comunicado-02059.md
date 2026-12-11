@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2059"
+id: "bcb:comunicado:2059"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2059"
 titulo: "COMUNICADO N. 002059"
-data_publicacao: "1990-03-21"
+data: "1990-03-21"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2059"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-21"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2059"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002059
 

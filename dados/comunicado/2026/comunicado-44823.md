@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44823"
+id: "bcb:comunicado:44823"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44823"
 titulo: "Comunicado N° 44.823"
-data_publicacao: "2026-03-05"
+data: "2026-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários a incidência da indisponibilidade sobre os bens de controlador do Banco Master Múltiplo S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44823"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-05"
 ementa: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários a incidência da indisponibilidade sobre os bens de controlador do Banco Master Múltiplo S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44823"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.823
 

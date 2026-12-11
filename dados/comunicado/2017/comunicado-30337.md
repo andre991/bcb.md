@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30337"
+id: "bcb:comunicado:30337"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30337"
 titulo: "Comunicado N° 30.337"
-data_publicacao: "2017-01-19"
+data: "2017-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Credit Suisse Hedging Griffo Corretora de Valores S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30337"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-01-19"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Credit Suisse Hedging Griffo Corretora de Valores S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30337"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.337
 

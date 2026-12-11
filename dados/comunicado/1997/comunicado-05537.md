@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5537"
+id: "bcb:comunicado:5537"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5537"
 titulo: "COMUNICADO N. 005537"
-data_publicacao: "1997-02-28"
+data: "1997-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa de Juros de Longo Prazo - TJLP a vigorar no periodo de 01.03.97 a 31.05.97, inclusive."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5537"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-28"
 ementa: "Divulga a Taxa de Juros de Longo Prazo - TJLP a vigorar no periodo de 01.03.97 a 31.05.97, inclusive."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5537"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005537
 

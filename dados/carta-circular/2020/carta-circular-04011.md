@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4011"
+id: "bcb:carta-circular:4011"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4011"
 titulo: "Carta Circular N° 4.011"
-data_publicacao: "2020-03-10"
+data: "2020-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos a serem observados para a abertura de conta Reservas Bancárias e de Conta de Liquidação, de que trata a Circular nº 3.438, de 2 de março de 2009, ou alteração de forma de acesso principal ao Sistema de Transferência de Reservas (STR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4011"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-10"
 ementa: "Divulga procedimentos a serem observados para a abertura de conta Reservas Bancárias e de Conta de Liquidação, de que trata a Circular nº 3.438, de 2 de março de 2009, ou alteração de forma de acesso principal ao Sistema de Transferência de Reservas (STR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4011"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.011
 

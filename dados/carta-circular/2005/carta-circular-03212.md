@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3212"
+id: "bcb:carta-circular:3212"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3212"
 titulo: "Carta Circular Nº 3.212"
-data_publicacao: "2005-09-30"
+data: "2005-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga modelos de declarações para subscrição por beneficiários do Programa de Garantia da Atividade Agropecuária (Proagro), conforme previsto na Resolução 3.317, de 2005, e presta esclarecimentos acerca de sua utilização por parte dos agentes do programa."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3212"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-30"
 ementa: "Divulga modelos de declarações para subscrição por beneficiários do Programa de Garantia da Atividade Agropecuária (Proagro), conforme previsto na Resolução 3.317, de 2005, e presta esclarecimentos acerca de sua utilização por parte dos agentes do programa."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3212"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.212
 

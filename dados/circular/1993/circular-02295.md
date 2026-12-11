@@ -1,15 +1,20 @@
 ---
-id: "circular-2295"
+id: "bcb:circular:2295"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2295"
 titulo: "Circular Nº 2.295"
-data_publicacao: "1993-03-29"
+data: "1993-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA A TAXA FIXADA NO ITEM III DO ART. 3º DA RESOLUÇÃO Nº 1.805, DE 27.03.91, QUE ESTABELECEU A METODOLOGIA DE APURAÇÃO DA TAXA REFERENCIAL (TR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2295"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-03-29"
 ementa: "ALTERA A TAXA FIXADA NO ITEM III DO ART. 3º DA RESOLUÇÃO Nº 1.805, DE 27.03.91, QUE ESTABELECEU A METODOLOGIA DE APURAÇÃO DA TAXA REFERENCIAL (TR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2295"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.295
 

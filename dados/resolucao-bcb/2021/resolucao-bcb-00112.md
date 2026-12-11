@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-112"
+id: "bcb:resolucao-bcb:112"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "112"
 titulo: "Resolução BCB N° 112"
-data_publicacao: "2021-07-06"
+data: "2021-07-06"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o novo Regulamento do Comitê de Governança, Riscos e Controles (GRC), e revoga o Regulamento anexo à Portaria nº 93.608, de 29 de maio de 2017."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=112"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-07-06"
 ementa: "Institui o novo Regulamento do Comitê de Governança, Riscos e Controles (GRC), e revoga o Regulamento anexo à Portaria nº 93.608, de 29 de maio de 2017."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=112"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 112
 

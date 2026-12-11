@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4303"
+id: "bcb:resolucao:4303"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4303"
 titulo: "Resolução Nº 4.303"
-data_publicacao: "2014-01-20"
+data: "2014-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.171, de 20 de dezembro de 2012, que estabelece as condições para a concessão de financiamentos no âmbito do Fundo de Desenvolvimento da Amazônia (FDA), do Fundo de Desenvolvimento do Nordeste (FDNE) e do Fundo de Desenvolvimento do Centro Oeste (FDCO)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4303"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-01-20"
 ementa: "Altera a Resolução nº 4.171, de 20 de dezembro de 2012, que estabelece as condições para a concessão de financiamentos no âmbito do Fundo de Desenvolvimento da Amazônia (FDA), do Fundo de Desenvolvimento do Nordeste (FDNE) e do Fundo de Desenvolvimento do Centro Oeste (FDCO)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4303"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.303
 

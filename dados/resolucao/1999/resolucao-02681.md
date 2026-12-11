@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2681"
+id: "bcb:resolucao:2681"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2681"
 titulo: "Resolução Nº 2.681"
-data_publicacao: "1999-12-21"
+data: "1999-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida as disposições do Programa de Revitalização de Cooperativas de Produção Agropecuária - RECOOP, de que tratam a Medida Provisória nº 1.961-17, de 1999, e o Decreto nº 2.936, de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2681"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-21"
 ementa: "Altera e consolida as disposições do Programa de Revitalização de Cooperativas de Produção Agropecuária - RECOOP, de que tratam a Medida Provisória nº 1.961-17, de 1999, e o Decreto nº 2.936, de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2681"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.681
 

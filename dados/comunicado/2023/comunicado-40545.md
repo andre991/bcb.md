@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40545"
+id: "bcb:comunicado:40545"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40545"
 titulo: "Comunicado N° 40.545"
-data_publicacao: "2023-08-17"
+data: "2023-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 16 de agosto de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40545"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-08-17"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 16 de agosto de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40545"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.545
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15115"
+id: "bcb:comunicado:15115"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15115"
 titulo: "COMUNICADO N. 015115"
-data_publicacao: "2006-12-01"
+data: "2006-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "Define procedimentos a serem observados no dia 29 de dezembro de 2006, relativamente as operações de câmbio e respectivos registros no SISBACEN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15115"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-12-01"
 ementa: "Define procedimentos a serem observados no dia 29 de dezembro de 2006, relativamente as operações de câmbio e respectivos registros no SISBACEN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15115"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015115
 

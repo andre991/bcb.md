@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23598"
+id: "bcb:comunicado:23598"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23598"
 titulo: "Comunicado Nº 23.598"
-data_publicacao: "2013-03-13"
+data: "2013-03-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Mútuo dos Profissionais da Área da Saúde e dos Empresários da Alta Noroeste de São Paulo - Sicredi Alta Noroeste SP, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23598"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-13"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Mútuo dos Profissionais da Área da Saúde e dos Empresários da Alta Noroeste de São Paulo - Sicredi Alta Noroeste SP, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23598"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.598
 

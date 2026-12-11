@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13221"
+id: "bcb:comunicado:13221"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13221"
 titulo: "COMUNICADO N. 013221"
-data_publicacao: "2005-04-12"
+data: "2005-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção e de participação do controle na Finabank Corretora de Câmbio, Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13221"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-04-12"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção e de participação do controle na Finabank Corretora de Câmbio, Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13221"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013221
 

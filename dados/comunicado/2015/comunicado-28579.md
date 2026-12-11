@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28579"
+id: "bcb:comunicado:28579"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28579"
 titulo: "Comunicado N° 28.579"
-data_publicacao: "2015-10-06"
+data: "2015-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Sorocred - Crédito, Financiamento e Investimento S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28579"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-06"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Sorocred - Crédito, Financiamento e Investimento S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28579"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.579
 

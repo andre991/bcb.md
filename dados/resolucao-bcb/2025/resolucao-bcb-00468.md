@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-468"
+id: "bcb:resolucao-bcb:468"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "468"
 titulo: "Resolução BCB N° 468"
-data_publicacao: "2025-04-30"
+data: "2025-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a apuração e a remessa das informações de juros e encargos acumulados nas operações de cartão de crédito rotativo e de parcelamento de fatura referentes a cartões de crédito e a demais instrumentos de pagamento pós-pagos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=468"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-04-30"
 ementa: "Dispõe sobre a apuração e a remessa das informações de juros e encargos acumulados nas operações de cartão de crédito rotativo e de parcelamento de fatura referentes a cartões de crédito e a demais instrumentos de pagamento pós-pagos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=468"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 468
 

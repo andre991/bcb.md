@@ -1,15 +1,20 @@
 ---
-id: "resolucao-554"
+id: "bcb:resolucao:554"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "554"
 titulo: "Resolução Nº 554"
-data_publicacao: "1979-06-27"
+data: "1979-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - REDUCAO DA ALIQUOTA INCIDENTE SOBRE MATERIAS TEXTEIS E SUAS OBRAS, OBRAS DE COURO, BORRACHA, PLASTICOS E OUTRAS, EXPORTADAS PARA OS ESTADOS UNIDOS DA AMERICA. ALTERACAO DA RESOLUCAO 496, DE 06/11/78 E REVOGACAO DA RESOLUCAO 528, DE 29/03/79."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=554"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-06-27"
 ementa: "IMPOSTO DE EXPORTACAO - REDUCAO DA ALIQUOTA INCIDENTE SOBRE MATERIAS TEXTEIS E SUAS OBRAS, OBRAS DE COURO, BORRACHA, PLASTICOS E OUTRAS, EXPORTADAS PARA OS ESTADOS UNIDOS DA AMERICA. ALTERACAO DA RESOLUCAO 496, DE 06/11/78 E REVOGACAO DA RESOLUCAO 528, DE 29/03/79."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=554"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 554
 

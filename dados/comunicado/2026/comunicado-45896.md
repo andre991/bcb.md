@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45896"
+id: "bcb:comunicado:45896"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45896"
 titulo: "Comunicado N° 45.896"
-data_publicacao: "2026-09-09"
+data: "2026-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 5, 6, 7 e 8 de setembro de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45896"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-09-09"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 5, 6, 7 e 8 de setembro de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45896"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.896
 

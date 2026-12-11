@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24085"
+id: "bcb:comunicado:24085"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24085"
 titulo: "Comunicado Nº 24.085"
-data_publicacao: "2013-06-18"
+data: "2013-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão da Região de Guaranésia Ltda. - SICOOB RURALCREDI"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24085"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-18"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão da Região de Guaranésia Ltda. - SICOOB RURALCREDI"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24085"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.085
 

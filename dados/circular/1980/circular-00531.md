@@ -1,15 +1,20 @@
 ---
-id: "circular-531"
+id: "bcb:circular:531"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "531"
 titulo: "Circular Nº 531"
-data_publicacao: "1980-05-13"
+data: "1980-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova o financiamento dos encargos devidos durante o período de carência, relativos às operações industriais do Proálcool, exclusivamente para os projetos de implantação de destilarias autônomas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=531"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-05-13"
 ementa: "Aprova o financiamento dos encargos devidos durante o período de carência, relativos às operações industriais do Proálcool, exclusivamente para os projetos de implantação de destilarias autônomas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=531"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 531
 

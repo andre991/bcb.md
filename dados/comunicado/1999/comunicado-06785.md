@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6785"
+id: "bcb:comunicado:6785"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6785"
 titulo: "COMUNICADO N. 006785"
-data_publicacao: "1999-06-14"
+data: "1999-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga prorrogacao de prazo para entrada em vigor de Comunicado do Banco Central da Republica Argentina tratando sobre alteracoes no Convenio de Pagamentos e Creditos Reciprocos - CCR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6785"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-14"
 ementa: "Divulga prorrogacao de prazo para entrada em vigor de Comunicado do Banco Central da Republica Argentina tratando sobre alteracoes no Convenio de Pagamentos e Creditos Reciprocos - CCR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6785"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006785
 

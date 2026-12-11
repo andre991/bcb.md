@@ -1,15 +1,20 @@
 ---
-id: "resolucao-500"
+id: "bcb:resolucao:500"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "500"
 titulo: "Resolução Nº 500"
-data_publicacao: "1978-11-22"
+data: "1978-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA NACIONAL DO ALCOOL (PROALCOOL) - ESTENDE AOS EMPREENDIMENTOS LOCALIZADOS NA AREA MINEIRA DO POLIGONO DAS SECAS, PARA AS OPERACOES INDUSTRIAIS AO AMPARO DO (PROALCOOL), AS CONDICOES DE FINANCIAMENTO DE QUE TRATAM AS NORMAS ESTABELECIDAS PELA RESOLUCAO 481, DE 20/06/78, EM 4-25-2-17, 4-25-2-22 E 4-25-2-32 DO MANUAL DE NORMAS E INSTRUCOES (MNI), DO BANCO CENTRAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=500"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-11-22"
 ementa: "PROGRAMA NACIONAL DO ALCOOL (PROALCOOL) - ESTENDE AOS EMPREENDIMENTOS LOCALIZADOS NA AREA MINEIRA DO POLIGONO DAS SECAS, PARA AS OPERACOES INDUSTRIAIS AO AMPARO DO (PROALCOOL), AS CONDICOES DE FINANCIAMENTO DE QUE TRATAM AS NORMAS ESTABELECIDAS PELA RESOLUCAO 481, DE 20/06/78, EM 4-25-2-17, 4-25-2-22 E 4-25-2-32 DO MANUAL DE NORMAS E INSTRUCOES (MNI), DO BANCO CENTRAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=500"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 500
 

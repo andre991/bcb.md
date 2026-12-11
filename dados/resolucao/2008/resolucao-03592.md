@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3592"
+id: "bcb:resolucao:3592"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3592"
 titulo: "Resolução Nº 3.592"
-data_publicacao: "2008-07-03"
+data: "2008-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "Institui, no âmbito do Pronaf, Linha Especial de Crédito de Investimento para Produção de Alimentos (Pronaf Mais Alimentos)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3592"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-03"
 ementa: "Institui, no âmbito do Pronaf, Linha Especial de Crédito de Investimento para Produção de Alimentos (Pronaf Mais Alimentos)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3592"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.592
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31401"
+id: "bcb:comunicado:31401"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31401"
 titulo: "Comunicado N° 31.401"
-data_publicacao: "2017-11-27"
+data: "2017-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do ING Bank N.V. e da ING Corretora de Câmbio e Títulos S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31401"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-11-27"
 ementa: "Divulga Declaração de Propósito de responsabilidade do ING Bank N.V. e da ING Corretora de Câmbio e Títulos S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31401"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.401
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35219"
+id: "bcb:comunicado:35219"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35219"
 titulo: "Comunicado N° 35.219"
-data_publicacao: "2020-02-21"
+data: "2020-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Rio Bravo Investimentos Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35219"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-02-21"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Rio Bravo Investimentos Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35219"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.219
 

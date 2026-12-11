@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2276"
+id: "bcb:resolucao:2276"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2276"
 titulo: "Resolução Nº 2.276"
-data_publicacao: "1996-04-30"
+data: "1996-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre operações de adiantamento, empréstimo e financiamento e de arrendamento mercantil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2276"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-04-30"
 ementa: "Dispõe sobre operações de adiantamento, empréstimo e financiamento e de arrendamento mercantil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2276"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.276
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2388"
+id: "bcb:carta-circular:2388"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2388"
 titulo: "Carta Circular Nº 2.388"
-data_publicacao: "1993-07-30"
+data: "1993-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA ALTERACOES DE CODIGOS NO REGULAMENTO SOBRE CONTRATOS DE CAMBIO E CLASSIFICACAO DE OPERACOES, INSTITUIDO PELA CIRCULAR N. 2.231, DE 25.09.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2388"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-30"
 ementa: "DIVULGA ALTERACOES DE CODIGOS NO REGULAMENTO SOBRE CONTRATOS DE CAMBIO E CLASSIFICACAO DE OPERACOES, INSTITUIDO PELA CIRCULAR N. 2.231, DE 25.09.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2388"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.388
 

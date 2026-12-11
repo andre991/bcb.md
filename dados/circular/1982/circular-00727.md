@@ -1,15 +1,20 @@
 ---
-id: "circular-727"
+id: "bcb:circular:727"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "727"
 titulo: "Circular Nº 727"
-data_publicacao: "1982-08-31"
+data: "1982-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica que as aplicações compulsórias previstas na Resolução nº 754/1982 devem observar as normas do capítulo 37 do Manual do Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=727"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-08-31"
 ementa: "Comunica que as aplicações compulsórias previstas na Resolução nº 754/1982 devem observar as normas do capítulo 37 do Manual do Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=727"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 727
 

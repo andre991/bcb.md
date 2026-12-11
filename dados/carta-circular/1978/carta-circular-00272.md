@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-272"
+id: "bcb:carta-circular:272"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "272"
 titulo: "Carta Circular Nº 272"
-data_publicacao: "1978-06-20"
+data: "1978-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "ENCAMINHA COPIA DA RESOLUCAO CIP 22-A/1978 DO CONSELHO INTERMINISTERIAL DE PRECOS, QUE ALTEROU OS PRECOS MAXIMOS ADMISSIVEIS NAS VENDAS DE FERTILIZANTES QUIMICOS OU MINERAIS REALIZADOS EM TODO TERRITORIO NACIONAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=272"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-06-20"
 ementa: "ENCAMINHA COPIA DA RESOLUCAO CIP 22-A/1978 DO CONSELHO INTERMINISTERIAL DE PRECOS, QUE ALTEROU OS PRECOS MAXIMOS ADMISSIVEIS NAS VENDAS DE FERTILIZANTES QUIMICOS OU MINERAIS REALIZADOS EM TODO TERRITORIO NACIONAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=272"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 272
 

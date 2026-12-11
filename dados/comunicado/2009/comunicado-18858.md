@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18858"
+id: "bcb:comunicado:18858"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18858"
 titulo: "COMUNICADO N. 018858"
-data_publicacao: "2009-09-02"
+data: "2009-09-02"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18858"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-09-02"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18858"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018858
 

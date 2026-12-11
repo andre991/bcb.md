@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3562"
+id: "bcb:resolucao:3562"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3562"
 titulo: "Resolução Nº 3.562"
-data_publicacao: "2008-04-24"
+data: "2008-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o fator de ponderação incidente sobre o saldo das operações de crédito para custeio agropecuário com recursos captados por meio de depósitos de poupança rural, de que trata a Seção 6-4 do Manual de Crédito Rural (MCR 6-4), para efeito de cumprimento da exigibilidade."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3562"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-04-24"
 ementa: "Dispõe sobre o fator de ponderação incidente sobre o saldo das operações de crédito para custeio agropecuário com recursos captados por meio de depósitos de poupança rural, de que trata a Seção 6-4 do Manual de Crédito Rural (MCR 6-4), para efeito de cumprimento da exigibilidade."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3562"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.562
 

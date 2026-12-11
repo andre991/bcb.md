@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9253"
+id: "bcb:comunicado:9253"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9253"
 titulo: "COMUNICADO N. 009253"
-data_publicacao: "2002-02-08"
+data: "2002-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da realização de operações de swap, a termo e com opções no mercado de balcão referenciados em títulos públicos federais."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9253"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-02-08"
 ementa: "Esclarece acerca da realização de operações de swap, a termo e com opções no mercado de balcão referenciados em títulos públicos federais."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9253"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009253
 

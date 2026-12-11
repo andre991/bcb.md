@@ -1,15 +1,20 @@
 ---
-id: "circular-1595"
+id: "bcb:circular:1595"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1595"
 titulo: "Circular Nº 1.595"
-data_publicacao: "1990-03-13"
+data: "1990-03-13"
 orgao: "Banco Central do Brasil"
+resumo: "DETERMINA FERIADO BANCARIO EM TODO TERRITORIO NACIONAL - SOLICITACAO DA EQUIPE ECONOMICA DO NOVO GOVERNO, TENDO EM VISTA AS MEDIDAS ECONOMICAS A SEREM ADOTADAS - DIAS 14, 15 E 16/03/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1595"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-13"
 ementa: "DETERMINA FERIADO BANCARIO EM TODO TERRITORIO NACIONAL - SOLICITACAO DA EQUIPE ECONOMICA DO NOVO GOVERNO, TENDO EM VISTA AS MEDIDAS ECONOMICAS A SEREM ADOTADAS - DIAS 14, 15 E 16/03/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1595"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.595
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3993"
+id: "bcb:resolucao:3993"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3993"
 titulo: "Resolução Nº 3.993"
-data_publicacao: "2011-07-14"
+data: "2011-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a renegociação das operações de investimento rural, com vencimento em 2011, contratadas por orizicultores e suinocultores ao amparo de recursos administrados pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES), no âmbito do Programa de Sustentação do Investimento (PSI)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3993"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-07-14"
 ementa: "Autoriza a renegociação das operações de investimento rural, com vencimento em 2011, contratadas por orizicultores e suinocultores ao amparo de recursos administrados pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES), no âmbito do Programa de Sustentação do Investimento (PSI)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3993"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.993
 

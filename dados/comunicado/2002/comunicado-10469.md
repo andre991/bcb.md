@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10469"
+id: "bcb:comunicado:10469"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10469"
 titulo: "COMUNICADO N. 010469"
-data_publicacao: "2002-12-02"
+data: "2002-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Unibanco _ Uniao de Bancos Brasileiros S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10469"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-02"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Unibanco _ Uniao de Bancos Brasileiros S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10469"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010469
 

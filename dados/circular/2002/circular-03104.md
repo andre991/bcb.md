@@ -1,15 +1,20 @@
 ---
-id: "circular-3104"
+id: "bcb:circular:3104"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3104"
 titulo: "Circular Nº 3.104"
-data_publicacao: "2002-03-28"
+data: "2002-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta a troca eletrônica de mensagens e institucionaliza grupos técnicos no âmbito do Sistema de Pagamentos Brasileiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3104"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-28"
 ementa: "Regulamenta a troca eletrônica de mensagens e institucionaliza grupos técnicos no âmbito do Sistema de Pagamentos Brasileiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3104"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.104
 

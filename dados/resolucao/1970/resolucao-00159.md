@@ -1,15 +1,20 @@
 ---
-id: "resolucao-159"
+id: "bcb:resolucao:159"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "159"
 titulo: "Resolução Nº 159"
-data_publicacao: "1970-09-10"
+data: "1970-09-10"
 orgao: "Banco Central do Brasil"
+resumo: "EXPORTACAO E DERIVADOS DE CACAU - ISENCAO DO PAGAMENTO DA QUOTA DE CONTRIBUICAO DE 5% PARA O CEPLAC, INCIDENTE SOBRE AS EXPORTACOES DE DERIVADOS DE CACAU. OFICIO CACEX/DIREX 70/404, DE 04/09/70."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=159"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-09-10"
 ementa: "EXPORTACAO E DERIVADOS DE CACAU - ISENCAO DO PAGAMENTO DA QUOTA DE CONTRIBUICAO DE 5% PARA O CEPLAC, INCIDENTE SOBRE AS EXPORTACOES DE DERIVADOS DE CACAU. OFICIO CACEX/DIREX 70/404, DE 04/09/70."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=159"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 159
 

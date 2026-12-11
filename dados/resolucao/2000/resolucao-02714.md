@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2714"
+id: "bcb:resolucao:2714"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2714"
 titulo: "Resolução Nº 2.714"
-data_publicacao: "2000-04-07"
+data: "2000-04-07"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prorrogação de prazos de operações enquadradas no Programa de Revitalização de Cooperativas de Produção Agropecuária RECOOP, de que tratam a Medida Provisória nº 1.961-21, de 2000, o Decreto nº 2.936, de 1999, e o Decreto nº 3.399, de 2000."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2714"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-04-07"
 ementa: "Dispõe sobre prorrogação de prazos de operações enquadradas no Programa de Revitalização de Cooperativas de Produção Agropecuária RECOOP, de que tratam a Medida Provisória nº 1.961-21, de 2000, o Decreto nº 2.936, de 1999, e o Decreto nº 3.399, de 2000."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2714"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.714
 

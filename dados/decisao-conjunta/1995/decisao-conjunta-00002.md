@@ -1,14 +1,18 @@
 ---
-id: "decisao-conjunta-2"
+id: "bcb:decisao-conjunta:2"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Decisão Conjunta"
 numero: "2"
 titulo: "DECISAO-CONJUNTA N. 000002"
-data_publicacao: "1995-09-28"
+data: "1995-09-28"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Decis%C3%A3o%20Conjunta&numero=2"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-28"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Decis%C3%A3o%20Conjunta&numero=2"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # DECISAO-CONJUNTA N. 000002
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8169"
+id: "bcb:comunicado:8169"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8169"
 titulo: "COMUNICADO N. 008169"
-data_publicacao: "2001-01-26"
+data: "2001-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 25 de janeiro de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8169"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-01-26"
 ementa: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 25 de janeiro de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8169"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008169
 

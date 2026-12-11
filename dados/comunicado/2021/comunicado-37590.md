@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37590"
+id: "bcb:comunicado:37590"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37590"
 titulo: "Comunicado N° 37.590"
-data_publicacao: "2021-08-30"
+data: "2021-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições de pagamento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37590"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-08-30"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições de pagamento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37590"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.590
 

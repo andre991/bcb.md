@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22658"
+id: "bcb:comunicado:22658"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22658"
 titulo: "Comunicado Nº 22.658"
-data_publicacao: "2012-06-26"
+data: "2012-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Empregados das Empresas do Grupo Zema Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22658"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-26"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Empregados das Empresas do Grupo Zema Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22658"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.658
 

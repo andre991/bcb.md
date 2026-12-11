@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34958"
+id: "bcb:comunicado:34958"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34958"
 titulo: "Comunicado N° 34.958"
-data_publicacao: "2019-12-23"
+data: "2019-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) Cooperativa de Crédito, Poupança e Investimento do Norte e Nordeste de Santa Catarina - Sicredi Norte SC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34958"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-23"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) Cooperativa de Crédito, Poupança e Investimento do Norte e Nordeste de Santa Catarina - Sicredi Norte SC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34958"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.958
 

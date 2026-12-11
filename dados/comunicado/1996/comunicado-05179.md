@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5179"
+id: "bcb:comunicado:5179"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5179"
 titulo: "COMUNICADO N. 005179"
-data_publicacao: "1996-06-21"
+data: "1996-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial do BANCO UNIVERSAL S.A. e da TAS - DTVM LTDA., a nomeacao do respectivo li- quidante e a incidencia de indispo- nibilidade sobre os bens dos contro- ladores e ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5179"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-21"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial do BANCO UNIVERSAL S.A. e da TAS - DTVM LTDA., a nomeacao do respectivo li- quidante e a incidencia de indispo- nibilidade sobre os bens dos contro- ladores e ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5179"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005179
 

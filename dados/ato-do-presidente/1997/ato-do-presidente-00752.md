@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-752"
+id: "bcb:ato-do-presidente:752"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "752"
 titulo: "ATO-PRESI N. 000752"
-data_publicacao: "1997-10-21"
+data: "1997-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada, a partir desta data, a liquidacao extrajudicial a que foi submetida, por Ato de 20.09.90, publicado no Diario Oficial da Uniao de 24.09.90, a CAIXA ECONOMICA DO ESTADO DE GOIAS (C.G.C nc 01.600.204/0001-26), com sede em Goiania (GO); II - dispensar o Sr. EDUARDO MARTINHO das fun- coes de liquidante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=752"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-10-21"
 ementa: "I - declarar cessada, a partir desta data, a liquidacao extrajudicial a que foi submetida, por Ato de 20.09.90, publicado no Diario Oficial da Uniao de 24.09.90, a CAIXA ECONOMICA DO ESTADO DE GOIAS (C.G.C nc 01.600.204/0001-26), com sede em Goiania (GO); II - dispensar o Sr. EDUARDO MARTINHO das fun- coes de liquidante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=752"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000752
 

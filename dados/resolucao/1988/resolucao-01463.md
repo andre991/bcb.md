@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1463"
+id: "bcb:resolucao:1463"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1463"
 titulo: "Resolução Nº 1.463"
-data_publicacao: "1988-02-11"
+data: "1988-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - ELIMINACAO DE ALIQUOTAS DO IMPOSTO DE EXPORTACAO INCIDENTE SOBRE ACOS ESPECIAIS (INOX E ACOS LIGAS), A SEREM EXPORTADOS PARA OS ESTADOS UNIDOS DA AMERICA - ALTERACAO DO ANEXO A RESOLUCAO 1011, DE 06/05/85."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1463"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-02-11"
 ementa: "IMPOSTO DE EXPORTACAO - ELIMINACAO DE ALIQUOTAS DO IMPOSTO DE EXPORTACAO INCIDENTE SOBRE ACOS ESPECIAIS (INOX E ACOS LIGAS), A SEREM EXPORTADOS PARA OS ESTADOS UNIDOS DA AMERICA - ALTERACAO DO ANEXO A RESOLUCAO 1011, DE 06/05/85."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1463"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.463
 

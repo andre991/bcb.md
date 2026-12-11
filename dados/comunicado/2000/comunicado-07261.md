@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7261"
+id: "bcb:comunicado:7261"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7261"
 titulo: "COMUNICADO N. 007261"
-data_publicacao: "2000-02-02"
+data: "2000-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "Informa que a partir de 01.02.2000 nao mais sera divulgada a taxa que menciona."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7261"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-02-02"
 ementa: "Informa que a partir de 01.02.2000 nao mais sera divulgada a taxa que menciona."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7261"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007261
 

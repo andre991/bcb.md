@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-101"
+id: "bcb:ato-de-diretor:101"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "101"
 titulo: "ATO-DE-DIRETOR N. 000101"
-data_publicacao: "1998-06-30"
+data: "1998-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar CARLOS AUGUSTO DOS SANTOS FAIAS das funcoes de Presidente da Comissao nomeada para proceder a INQUERITO nas empresas BANCO BMD S.A. (CGC n. 60.892.304/0001-32), BMD S.A. CORRETORA DE CAMBIO E VALORES MOBILIARIOS (CGC n. 61.829.644/0001-81), BMD S.A. CREDITO, FINANCIAMENTO E INVESTIMENTOS (CGC n. 60.863.230/0001-06), BMD S.A. DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS (CGC n. 62.225.826/0001-06), com sede em Sao Paulo (SP), e BMD LEASING S.A. ARRENDAMENTO MERCANTIL (CGC n. 46.521.357/0001-16) e BMD S.A. SERVICOS TECNICOS E ADMINISTRATIVOS (CGC n. 48.251.722), com sede em Sao Caetano do Sul (SP), todas em liquidacao extrajudicial;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=101"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-06-30"
 ementa: "I - dispensar CARLOS AUGUSTO DOS SANTOS FAIAS das funcoes de Presidente da Comissao nomeada para proceder a INQUERITO nas empresas BANCO BMD S.A. (CGC n. 60.892.304/0001-32), BMD S.A. CORRETORA DE CAMBIO E VALORES MOBILIARIOS (CGC n. 61.829.644/0001-81), BMD S.A. CREDITO, FINANCIAMENTO E INVESTIMENTOS (CGC n. 60.863.230/0001-06), BMD S.A. DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS (CGC n. 62.225.826/0001-06), com sede em Sao Paulo (SP), e BMD LEASING S.A. ARRENDAMENTO MERCANTIL (CGC n. 46.521.357/0001-16) e BMD S.A. SERVICOS TECNICOS E ADMINISTRATIVOS (CGC n. 48.251.722), com sede em Sao Caetano do Sul (SP), todas em liquidacao extrajudicial;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=101"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000101
 

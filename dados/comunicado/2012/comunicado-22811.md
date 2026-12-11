@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22811"
+id: "bcb:comunicado:22811"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22811"
 titulo: "Comunicado Nº 22.811"
-data_publicacao: "2012-08-08"
+data: "2012-08-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para administrar grupos de consórcios da CARBURGO ADMINISTRADORA DE CONSÓRCIOS LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22811"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-08"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para administrar grupos de consórcios da CARBURGO ADMINISTRADORA DE CONSÓRCIOS LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22811"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.811
 

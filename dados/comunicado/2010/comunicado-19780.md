@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19780"
+id: "bcb:comunicado:19780"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19780"
 titulo: "COMUNICADO N. 019780"
-data_publicacao: "2010-06-02"
+data: "2010-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Agência de Fomento do Estado de Santa Catarina S.A. - BADESC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19780"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-02"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Agência de Fomento do Estado de Santa Catarina S.A. - BADESC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19780"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019780
 

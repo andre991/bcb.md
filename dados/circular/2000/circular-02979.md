@@ -1,15 +1,20 @@
 ---
-id: "circular-2979"
+id: "bcb:circular:2979"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2979"
 titulo: "Circular Nº 2.979"
-data_publicacao: "2000-04-26"
+data: "2000-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 2.965, de 8 de fevereiro de 2000, que trata do Redesconto do Banco Central."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2979"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-04-26"
 ementa: "Altera a Circular nº 2.965, de 8 de fevereiro de 2000, que trata do Redesconto do Banco Central."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2979"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.979
 

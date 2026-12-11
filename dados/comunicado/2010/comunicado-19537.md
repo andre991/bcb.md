@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19537"
+id: "bcb:comunicado:19537"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19537"
 titulo: "COMUNICADO N. 019537"
-data_publicacao: "2010-04-06"
+data: "2010-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa Crédito de Livre Admissão de Associados do Noroeste de Mato Grosso - SICREDI NOROESTE MT."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19537"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-06"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa Crédito de Livre Admissão de Associados do Noroeste de Mato Grosso - SICREDI NOROESTE MT."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19537"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019537
 

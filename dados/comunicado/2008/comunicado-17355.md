@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17355"
+id: "bcb:comunicado:17355"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17355"
 titulo: "COMUNICADO N. 017355"
-data_publicacao: "2008-09-04"
+data: "2008-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no UNIBANCO - Banco de Investimentos do Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17355"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-09-04"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no UNIBANCO - Banco de Investimentos do Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17355"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017355
 

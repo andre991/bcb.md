@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2613"
+id: "bcb:carta-circular:2613"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2613"
 titulo: "Carta Circular Nº 2.613"
-data_publicacao: "1996-02-09"
+data: "1996-02-09"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para remessa ou atualizacao de informacoes cadastrais relativas a membros de orgaos estatutarios de instituicoes autorizadas a funcionar pelo Banco Central do Brasil e de empresas administradoras de consorcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2613"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-09"
 ementa: "Estabelece procedimentos para remessa ou atualizacao de informacoes cadastrais relativas a membros de orgaos estatutarios de instituicoes autorizadas a funcionar pelo Banco Central do Brasil e de empresas administradoras de consorcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2613"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.613
 

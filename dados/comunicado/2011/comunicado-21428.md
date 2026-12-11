@@ -1,14 +1,18 @@
 ---
-id: "comunicado-21428"
+id: "bcb:comunicado:21428"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21428"
 titulo: "COMUNICADO N. 021428"
-data_publicacao: "2011-08-31"
+data: "2011-08-31"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21428"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-31"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21428"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021428
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-822"
+id: "bcb:circular:822"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "822"
 titulo: "Circular Nº 822"
-data_publicacao: "1983-10-13"
+data: "1983-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "LIMITACAO DAS TAXAS DE JUROS PARA OS BANCOS COMERCIAIS, BANCOS DE INVESTIMENTO E BANCOS DE DESENVOLVIMENTO - RESOLUCA 844, DE 13/07/83 - MANUTENCAO DAS NORMAS COMPLEMENTARES. COMPLEMENTARES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=822"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-10-13"
 ementa: "LIMITACAO DAS TAXAS DE JUROS PARA OS BANCOS COMERCIAIS, BANCOS DE INVESTIMENTO E BANCOS DE DESENVOLVIMENTO - RESOLUCA 844, DE 13/07/83 - MANUTENCAO DAS NORMAS COMPLEMENTARES. COMPLEMENTARES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=822"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 822
 

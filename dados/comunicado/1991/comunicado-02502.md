@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2502"
+id: "bcb:comunicado:2502"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2502"
 titulo: "COMUNICADO N. 002502"
-data_publicacao: "1991-08-09"
+data: "1991-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA A SE- REM APLICADOS NO PERIODO DE 13 A 28 DE AGOSTO DE 1991 E NOS DIAS 01 E 02 DE SETEMBRO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2502"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-09"
 ementa: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA A SE- REM APLICADOS NO PERIODO DE 13 A 28 DE AGOSTO DE 1991 E NOS DIAS 01 E 02 DE SETEMBRO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2502"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002502
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11052"
+id: "bcb:comunicado:11052"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11052"
 titulo: "COMUNICADO N. 011052"
-data_publicacao: "2003-05-21"
+data: "2003-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco BBM S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11052"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-05-21"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco BBM S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11052"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011052
 

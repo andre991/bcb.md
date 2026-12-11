@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34612"
+id: "bcb:comunicado:34612"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34612"
 titulo: "Comunicado N° 34.612"
-data_publicacao: "2019-11-06"
+data: "2019-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) Cooperativa de Crédito, Poupança e Investimento de Lajeado - Sicredi Integração RS/MG."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34612"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-06"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) Cooperativa de Crédito, Poupança e Investimento de Lajeado - Sicredi Integração RS/MG."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34612"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.612
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13886"
+id: "bcb:comunicado:13886"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13886"
 titulo: "COMUNICADO N. 013886"
-data_publicacao: "2005-11-22"
+data: "2005-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga oferta de venda, conjugada a compra, de Letras do Tesouro Nacio- nal (LTN)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13886"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-11-22"
 ementa: "Divulga oferta de venda, conjugada a compra, de Letras do Tesouro Nacio- nal (LTN)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13886"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013886
 

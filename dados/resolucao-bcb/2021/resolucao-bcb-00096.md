@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-96"
+id: "bcb:resolucao-bcb:96"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "96"
 titulo: "Resolução BCB N° 96"
-data_publicacao: "2021-05-19"
+data: "2021-05-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a abertura, a manutenção e o encerramento de contas de pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=96"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-05-19"
 ementa: "Dispõe sobre a abertura, a manutenção e o encerramento de contas de pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=96"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 96
 

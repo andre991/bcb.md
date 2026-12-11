@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30132"
+id: "bcb:comunicado:30132"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30132"
 titulo: "Comunicado N° 30.132"
-data_publicacao: "2016-11-11"
+data: "2016-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários o arquivamento do inquérito e o levantamento da indisponibilidade dos bens dos controladores e de ex-administradores da Moeda Sociedade Corretora de Câmbio Ltda. - Em liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30132"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-11-11"
 ementa: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários o arquivamento do inquérito e o levantamento da indisponibilidade dos bens dos controladores e de ex-administradores da Moeda Sociedade Corretora de Câmbio Ltda. - Em liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30132"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.132
 

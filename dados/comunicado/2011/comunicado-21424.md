@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21424"
+id: "bcb:comunicado:21424"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21424"
 titulo: "COMUNICADO N. 021424"
-data_publicacao: "2011-08-30"
+data: "2011-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica o processo de cadastramento das decisões judiciais e dos vícios de contratos no Sistema de Informações de Crédito (SCR), a ser observado para os documentos de códigos 3020 e 3040, de que trata a Carta Circular nº 3.517, de 27 de julho de 2011."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21424"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-30"
 ementa: "Comunica o processo de cadastramento das decisões judiciais e dos vícios de contratos no Sistema de Informações de Crédito (SCR), a ser observado para os documentos de códigos 3020 e 3040, de que trata a Carta Circular nº 3.517, de 27 de julho de 2011."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21424"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021424
 

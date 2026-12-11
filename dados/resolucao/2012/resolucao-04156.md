@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4156"
+id: "bcb:resolucao:4156"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4156"
 titulo: "Resolução Nº 4.156"
-data_publicacao: "2012-11-07"
+data: "2012-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o § 3º do art. 9º-N da Resolução nº 2.827, de 30 de março de 2001, que autoriza o repasse de recursos pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES) aos bancos públicos federais para empréstimos destinados a financiar despesas de capital dos Estados e do Distrito Federal."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4156"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-11-07"
 ementa: "Altera o § 3º do art. 9º-N da Resolução nº 2.827, de 30 de março de 2001, que autoriza o repasse de recursos pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES) aos bancos públicos federais para empréstimos destinados a financiar despesas de capital dos Estados e do Distrito Federal."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4156"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.156
 

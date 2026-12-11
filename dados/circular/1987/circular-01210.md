@@ -1,15 +1,20 @@
 ---
-id: "circular-1210"
+id: "bcb:circular:1210"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1210"
 titulo: "Circular Nº 1.210"
-data_publicacao: "1987-07-29"
+data: "1987-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "MEDIDAS ESPECIAIS DE APOIO AOS PRODUTORES RURAIS PREJUDICADOS PELA ESTIAGEM QUE ESTA OCORRENDO NO NORDESTE, NORTE DE MINAS GERAIS E VALE DO JEQUITINHONHA (MG) - PRORROGACAO DOS SALDOS DEVEDORES DE CREDITOS RURAIS DE CUSTEIO AGRICOLA - SAFRA 1986 1987 - ANEXA RELACAO DE MUNICIPIOS DECRETADOS EM ESTADO DE EMERGENCIA EM DECORRENCIA DA SECA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1210"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-07-29"
 ementa: "MEDIDAS ESPECIAIS DE APOIO AOS PRODUTORES RURAIS PREJUDICADOS PELA ESTIAGEM QUE ESTA OCORRENDO NO NORDESTE, NORTE DE MINAS GERAIS E VALE DO JEQUITINHONHA (MG) - PRORROGACAO DOS SALDOS DEVEDORES DE CREDITOS RURAIS DE CUSTEIO AGRICOLA - SAFRA 1986 1987 - ANEXA RELACAO DE MUNICIPIOS DECRETADOS EM ESTADO DE EMERGENCIA EM DECORRENCIA DA SECA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1210"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.210
 

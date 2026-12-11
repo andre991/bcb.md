@@ -1,15 +1,20 @@
 ---
-id: "circular-3267"
+id: "bcb:circular:3267"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3267"
 titulo: "Circular Nº 3.267"
-data_publicacao: "2004-12-15"
+data: "2004-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o prazo para o cadastramento de operações no Recor e para o recolhimento do adicional do Proagro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3267"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-15"
 ementa: "Altera o prazo para o cadastramento de operações no Recor e para o recolhimento do adicional do Proagro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3267"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.267
 

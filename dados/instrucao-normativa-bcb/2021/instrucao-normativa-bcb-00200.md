@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-200"
+id: "bcb:instrucao-normativa-bcb:200"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "200"
 titulo: "Instrução Normativa BCB N° 200"
-data_publicacao: "2021-12-09"
+data: "2021-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos operacionais para a cobrança e para a efetuação do ressarcimento de custos operacionais referente a cada Pix com finalidade de saque ou de troco liquidado fora do Sistema de Pagamentos Instantâneos (SPI) e estabelece o formato, a periodicidade e as informações a serem prestadas pelos participantes do Pix sobre essas transações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=200"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-09"
 ementa: "Estabelece os procedimentos operacionais para a cobrança e para a efetuação do ressarcimento de custos operacionais referente a cada Pix com finalidade de saque ou de troco liquidado fora do Sistema de Pagamentos Instantâneos (SPI) e estabelece o formato, a periodicidade e as informações a serem prestadas pelos participantes do Pix sobre essas transações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=200"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 200
 

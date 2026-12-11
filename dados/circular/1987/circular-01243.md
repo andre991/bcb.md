@@ -1,15 +1,20 @@
 ---
-id: "circular-1243"
+id: "bcb:circular:1243"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1243"
 titulo: "Circular Nº 1.243"
-data_publicacao: "1987-10-29"
+data: "1987-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "LINHA ESPECIAL DE REFINANCIAMENTO - SANEAMENTO DE DIVIDAS DE EMPRESAS DO SETOR SUCRO ALCOOLEIRO JUNTO A REDE BANCARIA - VOTO CMN 427/87 - RESOLUCAO 1403, DE 02/10/87 - NORMAS COMPLEMENTARES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1243"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-10-29"
 ementa: "LINHA ESPECIAL DE REFINANCIAMENTO - SANEAMENTO DE DIVIDAS DE EMPRESAS DO SETOR SUCRO ALCOOLEIRO JUNTO A REDE BANCARIA - VOTO CMN 427/87 - RESOLUCAO 1403, DE 02/10/87 - NORMAS COMPLEMENTARES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1243"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.243
 

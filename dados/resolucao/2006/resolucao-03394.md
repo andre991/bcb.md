@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3394"
+id: "bcb:resolucao:3394"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3394"
 titulo: "Resolução Nº 3.394"
-data_publicacao: "2006-08-18"
+data: "2006-08-18"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a formalização das operações de crédito de que trata o art. 15 da Lei 11.322, de 2006, referentes às operações contratadas ao amparo das Resoluções 2.238, de 1996, 2.471, de 1998, e 2.681, de 1999, e alterações posteriores."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3394"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-08-18"
 ementa: "Dispõe sobre a formalização das operações de crédito de que trata o art. 15 da Lei 11.322, de 2006, referentes às operações contratadas ao amparo das Resoluções 2.238, de 1996, 2.471, de 1998, e 2.681, de 1999, e alterações posteriores."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3394"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.394
 

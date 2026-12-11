@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-402"
+id: "bcb:instrucao-normativa-bcb:402"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "402"
 titulo: "Instrução Normativa BCB N° 402"
-data_publicacao: "2023-07-07"
+data: "2023-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Instruções Normativas BCB ns. 81, de 23 de fevereiro de 2021, e 396, de 23 de junho de 2023, tendo em vista as alterações promovidas pela Resolução BCB nº 330, de 27 de junho de 2023, na Circular nº 3.748, de 27 de fevereiro de 2015, que dispõe sobre a metodologia para apuração da Razão de Alavancagem (RA), remessa ao Banco Central do Brasil e divulgação das respectivas informações."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=402"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-07-07"
 ementa: "Altera as Instruções Normativas BCB ns. 81, de 23 de fevereiro de 2021, e 396, de 23 de junho de 2023, tendo em vista as alterações promovidas pela Resolução BCB nº 330, de 27 de junho de 2023, na Circular nº 3.748, de 27 de fevereiro de 2015, que dispõe sobre a metodologia para apuração da Razão de Alavancagem (RA), remessa ao Banco Central do Brasil e divulgação das respectivas informações."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=402"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 402
 

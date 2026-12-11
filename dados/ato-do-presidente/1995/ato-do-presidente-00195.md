@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-195"
+id: "bcb:ato-do-presidente:195"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "195"
 titulo: "ATO-PRESI N. 000195"
-data_publicacao: "1995-01-26"
+data: "1995-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. ANTONIO ROBERTO NOBREGA TELLES DE MENEZES das funcoes de liquidante da DEALER DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIO S.A. - Em Liquidacao Extrajudicial, com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=195"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-26"
 ementa: "I - dispensar o Sr. ANTONIO ROBERTO NOBREGA TELLES DE MENEZES das funcoes de liquidante da DEALER DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIO S.A. - Em Liquidacao Extrajudicial, com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=195"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000195
 

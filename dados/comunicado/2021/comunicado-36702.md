@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36702"
+id: "bcb:comunicado:36702"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36702"
 titulo: "Comunicado N° 36.702"
-data_publicacao: "2021-01-29"
+data: "2021-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36702"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-01-29"
 ementa: "Divulga o resultado de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36702"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.702
 

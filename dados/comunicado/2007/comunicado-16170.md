@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16170"
+id: "bcb:comunicado:16170"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16170"
 titulo: "COMUNICADO N. 016170"
-data_publicacao: "2007-10-09"
+data: "2007-10-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 06, 07 e 08 de outubro de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16170"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-10-09"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 06, 07 e 08 de outubro de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16170"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016170
 

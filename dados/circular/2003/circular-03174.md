@@ -1,15 +1,20 @@
 ---
-id: "circular-3174"
+id: "bcb:circular:3174"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3174"
 titulo: "Circular Nº 3.174"
-data_publicacao: "2003-01-15"
+data: "2003-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para reconhecimento, registro contábil e avaliação de créditos tributários e obrigações fiscais diferidas para as administradoras de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3174"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-01-15"
 ementa: "Estabelece procedimentos para reconhecimento, registro contábil e avaliação de créditos tributários e obrigações fiscais diferidas para as administradoras de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3174"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.174
 

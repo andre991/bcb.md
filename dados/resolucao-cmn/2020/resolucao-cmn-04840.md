@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4840"
+id: "bcb:resolucao-cmn:4840"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4840"
 titulo: "Resolução CMN N° 4.840"
-data_publicacao: "2020-07-30"
+data: "2020-07-30"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera o prazo de vencimento das parcelas de operações de crédito rural de mutuários cujas atividades foram prejudicadas pelas medidas de distanciamento social ligadas à pandemia de Covid-19, de que trata a Seção 22 (Operações de custeio e investimento prejudicadas em decorrência das medidas de distanciamento social adotadas para mitigar os impactos da pandemia provocada pelo Covid-19 - Resolução nº 4.801/2020) do Capítulo 18 (Renegociação de Dívidas Originárias de Operações de Crédito Rural) do Manual de Crédito Rural (MCR); e altera o prazo relativo à decretação de situação de emergência ou estado de calamidade pública em municípios afetados por seca ou estiagem para fins da renegociação de operações de crédito rural de que trata a Seção 23 (Operações que tiveram prejuízos em decorrência de seca ou estiagem em municípios com decretação de situação de emergência ou estado de calamidade pública - Resolução nº 4.802/2020) do Capítulo 18 (Renegociação de Dívidas Originárias de Operações de Crédito Rural) do MCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4840"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-07-30"
 ementa: "Altera o prazo de vencimento das parcelas de operações de crédito rural de mutuários cujas atividades foram prejudicadas pelas medidas de distanciamento social ligadas à pandemia de Covid-19, de que trata a Seção 22 (Operações de custeio e investimento prejudicadas em decorrência das medidas de distanciamento social adotadas para mitigar os impactos da pandemia provocada pelo Covid-19 - Resolução nº 4.801/2020) do Capítulo 18 (Renegociação de Dívidas Originárias de Operações de Crédito Rural) do Manual de Crédito Rural (MCR); e altera o prazo relativo à decretação de situação de emergência ou estado de calamidade pública em municípios afetados por seca ou estiagem para fins da renegociação de operações de crédito rural de que trata a Seção 23 (Operações que tiveram prejuízos em decorrência de seca ou estiagem em municípios com decretação de situação de emergência ou estado de calamidade pública - Resolução nº 4.802/2020) do Capítulo 18 (Renegociação de Dívidas Originárias de Operações de Crédito Rural) do MCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4840"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.840
 

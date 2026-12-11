@@ -1,15 +1,20 @@
 ---
-id: "circular-1349"
+id: "bcb:circular:1349"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1349"
 titulo: "Circular Nº 1.349"
-data_publicacao: "1988-08-18"
+data: "1988-08-18"
 orgao: "Banco Central do Brasil"
+resumo: "TAXA DE APLICACAO E CAPTACAO - ACOMPANHAMENTO - INSTITUI O DEMONSTRATIVO CADOC 3515- ANEXA MODELO DE REMESSA OBRIGATORIA A SER ENCAMINHADA AOS BANCOS COMERCIAIS, BANCOS DE INVESTIMENTO E SOCIEDADES DE CREDITO FINANCIAMENTO E INVESTIMENTO, QUE DEVERA SER PREENCHIDO E ENCAMINHADO AO BANCO CENTRAL ATE O DIA 10 DO MÊS SEGUINTE AO DA POSICAO CONSIDERADA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1349"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-08-18"
 ementa: "TAXA DE APLICACAO E CAPTACAO - ACOMPANHAMENTO - INSTITUI O DEMONSTRATIVO CADOC 3515- ANEXA MODELO DE REMESSA OBRIGATORIA A SER ENCAMINHADA AOS BANCOS COMERCIAIS, BANCOS DE INVESTIMENTO E SOCIEDADES DE CREDITO FINANCIAMENTO E INVESTIMENTO, QUE DEVERA SER PREENCHIDO E ENCAMINHADO AO BANCO CENTRAL ATE O DIA 10 DO MÊS SEGUINTE AO DA POSICAO CONSIDERADA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1349"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.349
 

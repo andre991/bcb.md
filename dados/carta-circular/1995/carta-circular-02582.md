@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2582"
+id: "bcb:carta-circular:2582"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2582"
 titulo: "Carta Circular Nº 2.582"
-data_publicacao: "1995-09-19"
+data: "1995-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os anexos I e III da Circular n. 2.466, de 18.08.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2582"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-19"
 ementa: "Altera os anexos I e III da Circular n. 2.466, de 18.08.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2582"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.582
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2568"
+id: "bcb:carta-circular:2568"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2568"
 titulo: "Carta Circular Nº 2.568"
-data_publicacao: "1995-08-18"
+data: "1995-08-18"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca do alcance das dis posicoes da Resolucao n. 2.188, de 10.08.95."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2568"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-18"
 ementa: "Esclarece acerca do alcance das dis posicoes da Resolucao n. 2.188, de 10.08.95."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2568"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.568
 

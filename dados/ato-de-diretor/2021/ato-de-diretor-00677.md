@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-677"
+id: "bcb:ato-de-diretor:677"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "677"
 titulo: "Ato de Diretor N° 677"
-data_publicacao: "2021-09-23"
+data: "2021-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa e nomeia liquidante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=677"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-23"
 ementa: "Dispensa e nomeia liquidante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=677"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 677
 

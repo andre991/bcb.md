@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8295"
+id: "bcb:comunicado:8295"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8295"
 titulo: "COMUNICADO N. 008295"
-data_publicacao: "2001-03-23"
+data: "2001-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Itau S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8295"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-23"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Itau S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8295"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008295
 

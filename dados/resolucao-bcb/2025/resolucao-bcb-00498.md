@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-498"
+id: "bcb:resolucao-bcb:498"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "498"
 titulo: "Resolução BCB N° 498"
-data_publicacao: "2025-09-05"
+data: "2025-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina, no âmbito do Sistema Financeiro Nacional e do Sistema de Pagamentos Brasileiro, os requisitos, os procedimentos e as condições para o credenciamento de Provedor de Serviços de Tecnologia da Informação – PSTI e dá outras providências."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=498"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-09-05"
 ementa: "Disciplina, no âmbito do Sistema Financeiro Nacional e do Sistema de Pagamentos Brasileiro, os requisitos, os procedimentos e as condições para o credenciamento de Provedor de Serviços de Tecnologia da Informação – PSTI e dá outras providências."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=498"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 498
 

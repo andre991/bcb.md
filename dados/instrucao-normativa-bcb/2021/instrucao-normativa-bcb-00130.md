@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-130"
+id: "bcb:instrucao-normativa-bcb:130"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "130"
 titulo: "Instrução Normativa BCB N° 130"
-data_publicacao: "2021-07-22"
+data: "2021-07-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 3.0 do Manual de APIs do Open Banking."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=130"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-07-22"
 ementa: "Divulga a versão 3.0 do Manual de APIs do Open Banking."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=130"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 130
 

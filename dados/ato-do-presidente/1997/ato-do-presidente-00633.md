@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-633"
+id: "bcb:ato-do-presidente:633"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "633"
 titulo: "ATO-PRESI N. 000633"
-data_publicacao: "1997-02-21"
+data: "1997-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do BANCO MAXI-DIVISA S.A. (CGC n. 62.158.126/0001-46), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=633"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-21"
 ementa: "I - decretar a liquidacao extrajudicial do BANCO MAXI-DIVISA S.A. (CGC n. 62.158.126/0001-46), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=633"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000633
 

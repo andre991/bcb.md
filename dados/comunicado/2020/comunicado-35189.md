@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35189"
+id: "bcb:comunicado:35189"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35189"
 titulo: "Comunicado N° 35.189"
-data_publicacao: "2020-02-14"
+data: "2020-02-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga prorrogação no cronograma para homologação e início da utilização dos eventos CCS0011 e CCS0012, alterando o cronograma divulgado no Comunicado 34.459, de 17 de outubro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35189"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-02-14"
 ementa: "Divulga prorrogação no cronograma para homologação e início da utilização dos eventos CCS0011 e CCS0012, alterando o cronograma divulgado no Comunicado 34.459, de 17 de outubro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35189"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.189
 

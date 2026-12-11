@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29671"
+id: "bcb:comunicado:29671"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29671"
 titulo: "Comunicado N° 29.671"
-data_publicacao: "2016-07-05"
+data: "2016-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 2, 3 e 4 de julho de 2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29671"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-07-05"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 2, 3 e 4 de julho de 2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29671"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.671
 

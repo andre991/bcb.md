@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1220"
+id: "bcb:ato-do-presidente:1220"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1220"
 titulo: "Ato-Presi Nº 1.220"
-data_publicacao: "2012-06-04"
+data: "2012-06-04"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta, por extensão, Regime de Administração Especial Temporária, pelo prazo de 180 (cento e oitenta) dias, na Cruzeiro do Sul S.A. DTVM (CNPJ nº 62.382.908/0001-64), com sede no Rio de Janeiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1220"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-04"
 ementa: "Decreta, por extensão, Regime de Administração Especial Temporária, pelo prazo de 180 (cento e oitenta) dias, na Cruzeiro do Sul S.A. DTVM (CNPJ nº 62.382.908/0001-64), com sede no Rio de Janeiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1220"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato-Presi Nº 1.220
 

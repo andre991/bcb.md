@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1095"
+id: "bcb:ato-do-presidente:1095"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1095"
 titulo: "ATO-PRESI N. 001095"
-data_publicacao: "2005-05-04"
+data: "2005-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial do BANCO SANTOS S.A. (CNPJ 58.257.619/0001-66), com sede em São Paulo (SP), ora sob regime de intervenção determinado pelo Ato PRESI nº 1.082, de 12.11.2004, publicado no D.O.U. de 17.11.2004;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1095"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-05-04"
 ementa: "I - decretar a liquidação extrajudicial do BANCO SANTOS S.A. (CNPJ 58.257.619/0001-66), com sede em São Paulo (SP), ora sob regime de intervenção determinado pelo Ato PRESI nº 1.082, de 12.11.2004, publicado no D.O.U. de 17.11.2004;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1095"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001095
 

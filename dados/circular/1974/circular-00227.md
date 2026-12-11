@@ -1,15 +1,20 @@
 ---
-id: "circular-227"
+id: "bcb:circular:227"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "227"
 titulo: "Circular Nº 227"
-data_publicacao: "1974-06-21"
+data: "1974-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga a Circular BCB nº 201/1973, mantendo em vigor, por consequência, a Circular BCB nº 83/1967."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=227"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-06-21"
 ementa: "Revoga a Circular BCB nº 201/1973, mantendo em vigor, por consequência, a Circular BCB nº 83/1967."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=227"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 227
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-447"
+id: "bcb:circular:447"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "447"
 titulo: "Circular Nº 447"
-data_publicacao: "1979-07-27"
+data: "1979-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE EMERGENCIA PARA AS AREAS AFETADAS PELA SECA NOS ESTADOS DO RIO GRANDE DO SUL, PARANA, SANTA CATARINA E SUDESTE DE SAO PAULO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=447"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-07-27"
 ementa: "PROGRAMA DE EMERGENCIA PARA AS AREAS AFETADAS PELA SECA NOS ESTADOS DO RIO GRANDE DO SUL, PARANA, SANTA CATARINA E SUDESTE DE SAO PAULO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=447"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 447
 

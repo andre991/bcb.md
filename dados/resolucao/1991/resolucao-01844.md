@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1844"
+id: "bcb:resolucao:1844"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1844"
 titulo: "Resolução Nº 1.844"
-data_publicacao: "1991-07-31"
+data: "1991-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE AS NORMAS BÁSICAS RELATIVAS AOS FINANCIAMENTOS DAS EXPORTAÇÕES BRASILEIRAS AO AMPARO DO PROGRAMA DE FINANCIAMENTO ÀS EXPORTAÇÕES (PROEX)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1844"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-31"
 ementa: "ESTABELECE AS NORMAS BÁSICAS RELATIVAS AOS FINANCIAMENTOS DAS EXPORTAÇÕES BRASILEIRAS AO AMPARO DO PROGRAMA DE FINANCIAMENTO ÀS EXPORTAÇÕES (PROEX)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1844"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.844
 

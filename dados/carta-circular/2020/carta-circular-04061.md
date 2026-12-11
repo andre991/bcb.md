@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4061"
+id: "bcb:carta-circular:4061"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4061"
 titulo: "Carta Circular N° 4.061"
-data_publicacao: "2020-06-26"
+data: "2020-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o percentual máximo da remuneração da Instituição Custodiante."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4061"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-26"
 ementa: "Altera o percentual máximo da remuneração da Instituição Custodiante."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4061"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.061
 

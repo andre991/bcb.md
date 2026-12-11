@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3496"
+id: "bcb:resolucao:3496"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3496"
 titulo: "Resolução Nº 3.496"
-data_publicacao: "2007-08-30"
+data: "2007-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de rebate e sobre prorrogação das parcelas de investimento com vencimento em 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3496"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-08-30"
 ementa: "Dispõe sobre concessão de rebate e sobre prorrogação das parcelas de investimento com vencimento em 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3496"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.496
 

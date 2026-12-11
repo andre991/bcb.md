@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-174"
+id: "bcb:ato-de-diretor:174"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "174"
 titulo: "ATO-DE-DIRETOR N. 000174"
-data_publicacao: "2001-08-28"
+data: "2001-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO na empresa UNIAO EMPREENDIMENTOS E ADMINISTRACAO S/C LTDA. - Em liquidacao extrajudicial - (CNPJ 57.557.233/0001-07), com sede em Santo Andre (SP), COMISSAO composta por ROBERTO FLAVIO ALVES CORDEIRO (matricula 8.651.728-7), na funcao de Presidente, VANDERLEI ZANGROSSI (matricula 9.456.316-0), na funcao de Relator e MARIA APARECIDA PEREIRA (matricula 6.828.824-7), como Secretaria, todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=174"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-28"
 ementa: "nomear, para proceder a INQUERITO na empresa UNIAO EMPREENDIMENTOS E ADMINISTRACAO S/C LTDA. - Em liquidacao extrajudicial - (CNPJ 57.557.233/0001-07), com sede em Santo Andre (SP), COMISSAO composta por ROBERTO FLAVIO ALVES CORDEIRO (matricula 8.651.728-7), na funcao de Presidente, VANDERLEI ZANGROSSI (matricula 9.456.316-0), na funcao de Relator e MARIA APARECIDA PEREIRA (matricula 6.828.824-7), como Secretaria, todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=174"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000174
 

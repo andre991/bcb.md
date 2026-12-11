@@ -1,15 +1,20 @@
 ---
-id: "circular-3892"
+id: "bcb:circular:3892"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3892"
 titulo: "Circular N° 3.892"
-data_publicacao: "2018-04-26"
+data: "2018-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.512, de 25 de novembro de 2010."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3892"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-04-26"
 ementa: "Altera a Circular nº 3.512, de 25 de novembro de 2010."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3892"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.892
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28573"
+id: "bcb:comunicado:28573"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28573"
 titulo: "Comunicado N° 28.573"
-data_publicacao: "2015-10-05"
+data: "2015-10-05"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as alterações e as publicações do Dicionário de Domínios e da Relação de Códigos de Erros associados ao Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28573"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-05"
 ementa: "Comunica as alterações e as publicações do Dicionário de Domínios e da Relação de Códigos de Erros associados ao Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28573"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.573
 

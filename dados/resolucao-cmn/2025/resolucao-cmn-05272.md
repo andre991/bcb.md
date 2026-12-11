@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5272"
+id: "bcb:resolucao-cmn:5272"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5272"
 titulo: "Resolução CMN N° 5.272"
-data_publicacao: "2025-12-18"
+data: "2025-12-18"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre as aplicações dos recursos dos regimes próprios de previdência social – RPPSs."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5272"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-18"
 ementa: "Dispõe sobre as aplicações dos recursos dos regimes próprios de previdência social – RPPSs."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5272"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.272
 

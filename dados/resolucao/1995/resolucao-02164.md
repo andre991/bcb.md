@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2164"
+id: "bcb:resolucao:2164"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2164"
 titulo: "Resolução Nº 2.164"
-data_publicacao: "1995-06-19"
+data: "1995-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre encargos financeiros e renegociação de dívidas no crédito rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2164"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-19"
 ementa: "Dispõe sobre encargos financeiros e renegociação de dívidas no crédito rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2164"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.164
 

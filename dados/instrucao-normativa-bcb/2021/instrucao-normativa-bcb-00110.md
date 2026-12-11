@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-110"
+id: "bcb:instrucao-normativa-bcb:110"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "110"
 titulo: "Instrução Normativa BCB N° 110"
-data_publicacao: "2021-05-28"
+data: "2021-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 49, que estabelece os procedimentos necessários para a adesão ao Pix."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=110"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-05-28"
 ementa: "Altera a Instrução Normativa BCB nº 49, que estabelece os procedimentos necessários para a adesão ao Pix."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=110"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 110
 

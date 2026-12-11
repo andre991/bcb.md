@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8186"
+id: "bcb:comunicado:8186"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8186"
 titulo: "COMUNICADO N. 008186"
-data_publicacao: "2001-02-01"
+data: "2001-02-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa eleita para cargo de orgao estatutario de instituicao financeira."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8186"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-02-01"
 ementa: "Divulga nome aprovado de pessoa eleita para cargo de orgao estatutario de instituicao financeira."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8186"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008186
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26397"
+id: "bcb:comunicado:26397"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26397"
 titulo: "Comunicado Nº 26.397"
-data_publicacao: "2014-09-03"
+data: "2014-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 4 de setembro de 2014."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26397"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-09-03"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 4 de setembro de 2014."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26397"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.397
 

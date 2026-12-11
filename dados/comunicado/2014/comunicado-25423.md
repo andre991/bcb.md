@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25423"
+id: "bcb:comunicado:25423"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25423"
 titulo: "Comunicado Nº 25.423"
-data_publicacao: "2014-03-13"
+data: "2014-03-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 12 de março de 2014"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25423"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-03-13"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 12 de março de 2014"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25423"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.423
 

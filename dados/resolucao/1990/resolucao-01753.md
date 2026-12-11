@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1753"
+id: "bcb:resolucao:1753"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1753"
 titulo: "Resolução Nº 1.753"
-data_publicacao: "1990-09-24"
+data: "1990-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA A BASE DE CÁLCULO DA EXIGIBILIDADE DE APLICAÇÕES EM CRÉDITO RURAL E RESTRINGE A CONCESSÃO DE CRÉDITOS DE COMERCIALIZAÇÃO E DE INVESTIMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1753"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-24"
 ementa: "ALTERA A BASE DE CÁLCULO DA EXIGIBILIDADE DE APLICAÇÕES EM CRÉDITO RURAL E RESTRINGE A CONCESSÃO DE CRÉDITOS DE COMERCIALIZAÇÃO E DE INVESTIMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1753"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.753
 

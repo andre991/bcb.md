@@ -1,15 +1,20 @@
 ---
-id: "circular-3426"
+id: "bcb:circular:3426"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3426"
 titulo: "Circular Nº 3.426"
-data_publicacao: "2008-12-19"
+data: "2008-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o cumprimento da exigibilidade adicional sobre depósitos de que trata a Circular nº 3.144, de 14 de agosto de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3426"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-19"
 ementa: "Dispõe sobre o cumprimento da exigibilidade adicional sobre depósitos de que trata a Circular nº 3.144, de 14 de agosto de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3426"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.426
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-332"
+id: "bcb:instrucao-normativa-bcb:332"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "332"
 titulo: "Instrução Normativa BCB N° 332"
-data_publicacao: "2022-12-01"
+data: "2022-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta disposição do MCR - Documento 1 do Manual de Crédito Rural (MCR) para estabelecer período em que o Sistema de Operações do Crédito Rural e do Proagro (Sicor) não receberá registros de informações relativas ao Programa de Garantia da Atividade Agropecuária."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=332"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-12-01"
 ementa: "Ajusta disposição do MCR - Documento 1 do Manual de Crédito Rural (MCR) para estabelecer período em que o Sistema de Operações do Crédito Rural e do Proagro (Sicor) não receberá registros de informações relativas ao Programa de Garantia da Atividade Agropecuária."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=332"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 332
 

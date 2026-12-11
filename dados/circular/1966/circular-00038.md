@@ -1,15 +1,20 @@
 ---
-id: "circular-38"
+id: "bcb:circular:38"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "38"
 titulo: "Circular Nº 38"
-data_publicacao: "1966-05-03"
+data: "1966-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES DE CREDITO E FINANCIAMENTO - CASOS ESPECIAIS DO ARTIGO 19 DA LEI 4595, DE 31/12/64 - DISPENSA DE DEPOSITOS VOLUNTARIOS AOS RECURSOS TRANSITORIAMENTE EM PODER DE ESTABELECIMENTOS BANCARIOS, PROVENIENTES OU RESULTANTES DA COBRANCA DE TITULOS PARA ESSE FIM ENDOSSADOS POR SOCIEDADES DE CREDITO E FINANCIAMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=38"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-05-03"
 ementa: "SOCIEDADES DE CREDITO E FINANCIAMENTO - CASOS ESPECIAIS DO ARTIGO 19 DA LEI 4595, DE 31/12/64 - DISPENSA DE DEPOSITOS VOLUNTARIOS AOS RECURSOS TRANSITORIAMENTE EM PODER DE ESTABELECIMENTOS BANCARIOS, PROVENIENTES OU RESULTANTES DA COBRANCA DE TITULOS PARA ESSE FIM ENDOSSADOS POR SOCIEDADES DE CREDITO E FINANCIAMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=38"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 38
 

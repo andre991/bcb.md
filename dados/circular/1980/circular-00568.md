@@ -1,15 +1,20 @@
 ---
-id: "circular-568"
+id: "bcb:circular:568"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "568"
 titulo: "Circular Nº 568"
-data_publicacao: "1980-09-05"
+data: "1980-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "FINANCIAMENTO A EXPORTACAO COM RECURSOS EXTERNOS - INSTITUICAO DE MECANISMO COMPLEMENTAR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=568"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-09-05"
 ementa: "FINANCIAMENTO A EXPORTACAO COM RECURSOS EXTERNOS - INSTITUICAO DE MECANISMO COMPLEMENTAR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=568"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 568
 

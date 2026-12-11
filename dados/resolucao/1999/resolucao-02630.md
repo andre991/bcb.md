@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2630"
+id: "bcb:resolucao:2630"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2630"
 titulo: "Resolução Nº 2.630"
-data_publicacao: "1999-08-12"
+data: "1999-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a aplicação de recursos do Fundo de Participação PIS-PASEP."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2630"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-08-12"
 ementa: "Dispõe sobre a aplicação de recursos do Fundo de Participação PIS-PASEP."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2630"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.630
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1001"
+id: "bcb:resolucao:1001"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1001"
 titulo: "Resolução Nº 1.001"
-data_publicacao: "1985-03-21"
+data: "1985-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERACAO DOS CRITERIOS DE CALCULO DAS CORRECOES MONETARIA E CAMBIAL - FORMULA PARA CALCULO DO VALOR NOMINAL REAJUSTADO DAS OBRIGACOES REAJUSTAVEIS DO TESOURO NACIONAL. REVOGACAO DA RESOLUCAO 841, DE 28/06/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1001"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-03-21"
 ementa: "ALTERACAO DOS CRITERIOS DE CALCULO DAS CORRECOES MONETARIA E CAMBIAL - FORMULA PARA CALCULO DO VALOR NOMINAL REAJUSTADO DAS OBRIGACOES REAJUSTAVEIS DO TESOURO NACIONAL. REVOGACAO DA RESOLUCAO 841, DE 28/06/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1001"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.001
 

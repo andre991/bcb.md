@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36868"
+id: "bcb:comunicado:36868"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36868"
 titulo: "Comunicado N° 36.868"
-data_publicacao: "2021-03-11"
+data: "2021-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a decretação da liquidação extrajudicial da CHB - COMPANHIA HIPOTECÁRIA BRASILEIRA, a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores da instituição."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36868"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-03-11"
 ementa: "Comunica a decretação da liquidação extrajudicial da CHB - COMPANHIA HIPOTECÁRIA BRASILEIRA, a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores da instituição."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36868"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.868
 

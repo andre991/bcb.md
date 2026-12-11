@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1039"
+id: "bcb:resolucao:1039"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1039"
 titulo: "Resolução Nº 1.039"
-data_publicacao: "1985-08-15"
+data: "1985-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - PROPOSTA DE MODIFICACAO DO REGULAMENTO DO IMPOSTO, EM FACE DA APROVACAO DO MANUAL DE ESTATISTICA NACIONAL DE OPERACOES DE CAMBIO (ENOC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1039"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-08-15"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - PROPOSTA DE MODIFICACAO DO REGULAMENTO DO IMPOSTO, EM FACE DA APROVACAO DO MANUAL DE ESTATISTICA NACIONAL DE OPERACOES DE CAMBIO (ENOC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1039"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.039
 

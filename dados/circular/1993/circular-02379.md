@@ -1,15 +1,20 @@
 ---
-id: "circular-2379"
+id: "bcb:circular:2379"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2379"
 titulo: "Circular Nº 2.379"
-data_publicacao: "1993-11-11"
+data: "1993-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos relativamente ao cumprimento da exigibilidade adicional de recursos de que trata a Resolução nº 1.981, de 30.04.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2379"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-11-11"
 ementa: "Estabelece procedimentos relativamente ao cumprimento da exigibilidade adicional de recursos de que trata a Resolução nº 1.981, de 30.04.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2379"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.379
 

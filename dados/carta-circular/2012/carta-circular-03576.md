@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3576"
+id: "bcb:carta-circular:3576"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3576"
 titulo: "Carta Circular Nº 3.576"
-data_publicacao: "2012-12-13"
+data: "2012-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga esclarecimentos a respeito do disposto no art. 11, § 1º, inciso I, alínea e, da Circular nº 3.569, de 22 de dezembro de 2011."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3576"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-13"
 ementa: "Divulga esclarecimentos a respeito do disposto no art. 11, § 1º, inciso I, alínea e, da Circular nº 3.569, de 22 de dezembro de 2011."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3576"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.576
 

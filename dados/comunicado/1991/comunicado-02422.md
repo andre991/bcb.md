@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2422"
+id: "bcb:comunicado:2422"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2422"
 titulo: "COMUNICADO N. 002422"
-data_publicacao: "1991-06-19"
+data: "1991-06-19"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2422"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-19"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2422"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002422
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12722"
+id: "bcb:comunicado:12722"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12722"
 titulo: "COMUNICADO N. 012722"
-data_publicacao: "2004-12-02"
+data: "2004-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 01 de dezembro de 2004."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12722"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-02"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 01 de dezembro de 2004."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12722"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012722
 

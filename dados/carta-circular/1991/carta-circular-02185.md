@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2185"
+id: "bcb:carta-circular:2185"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2185"
 titulo: "Carta Circular Nº 2.185"
-data_publicacao: "1991-07-15"
+data: "1991-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE CRITERIOS APLICAVEIS AS OPERACOES DE CAPTACAO DE RECURSOS EXTERNOS COM ESTABELECIMENTO DE VINCULO A EXPORTACOES - RESOLUCAO N. 1.834, DE 26.06.91, E CIRCULAR N. 1.979, DE 27.06.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2185"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-15"
 ementa: "ESTABELECE CRITERIOS APLICAVEIS AS OPERACOES DE CAPTACAO DE RECURSOS EXTERNOS COM ESTABELECIMENTO DE VINCULO A EXPORTACOES - RESOLUCAO N. 1.834, DE 26.06.91, E CIRCULAR N. 1.979, DE 27.06.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2185"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.185
 

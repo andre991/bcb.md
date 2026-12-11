@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19019"
+id: "bcb:comunicado:19019"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19019"
 titulo: "COMUNICADO N. 019019"
-data_publicacao: "2009-10-28"
+data: "2009-10-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Brascan S.A. Corretora de Títulos e Valores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19019"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-10-28"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Brascan S.A. Corretora de Títulos e Valores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19019"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019019
 

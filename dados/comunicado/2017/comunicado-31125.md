@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31125"
+id: "bcb:comunicado:31125"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31125"
 titulo: "Comunicado N° 31.125"
-data_publicacao: "2017-08-23"
+data: "2017-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Investcred Unibanco S.A., da Financeira Itaú CBD S.A. Crédito, Financiamento e Investimento e da Luizacred S.A. Sociedade de Crédito, Financimento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31125"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-08-23"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Investcred Unibanco S.A., da Financeira Itaú CBD S.A. Crédito, Financiamento e Investimento e da Luizacred S.A. Sociedade de Crédito, Financimento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31125"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.125
 

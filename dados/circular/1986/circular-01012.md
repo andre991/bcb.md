@@ -1,15 +1,20 @@
 ---
-id: "circular-1012"
+id: "bcb:circular:1012"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1012"
 titulo: "Circular Nº 1.012"
-data_publicacao: "1986-03-24"
+data: "1986-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "FINANCIAMENTO DE VEICULOS PARA MOTORISTAS PROFISSIONAIS (TAXISTA) - CONVENIO COM OS SINDICATOS DE MOTORISTAS PROFISSIONAIS AUTONOMOS - ATENDIMENTO DAS INSCRICOES EFETUADAS ATE 21/02/86 - MOTORISTA DE TAXI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1012"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-03-24"
 ementa: "FINANCIAMENTO DE VEICULOS PARA MOTORISTAS PROFISSIONAIS (TAXISTA) - CONVENIO COM OS SINDICATOS DE MOTORISTAS PROFISSIONAIS AUTONOMOS - ATENDIMENTO DAS INSCRICOES EFETUADAS ATE 21/02/86 - MOTORISTA DE TAXI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1012"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.012
 

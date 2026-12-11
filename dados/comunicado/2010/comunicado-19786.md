@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19786"
+id: "bcb:comunicado:19786"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19786"
 titulo: "COMUNICADO N. 019786"
-data_publicacao: "2010-06-04"
+data: "2010-06-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Lastro RDV Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19786"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-04"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Lastro RDV Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19786"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019786
 

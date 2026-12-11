@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1190"
+id: "bcb:resolucao:1190"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1190"
 titulo: "Resolução Nº 1.190"
-data_publicacao: "1986-09-17"
+data: "1986-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "Dá competência ao BCB e a CVM para aprovar, fiscalizar, regulamentar e suspender operações nas bolsas de mercadorias ou de futuros."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1190"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-09-17"
 ementa: "Dá competência ao BCB e a CVM para aprovar, fiscalizar, regulamentar e suspender operações nas bolsas de mercadorias ou de futuros."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1190"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.190
 

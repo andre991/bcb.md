@@ -1,15 +1,20 @@
 ---
-id: "circular-1211"
+id: "bcb:circular:1211"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1211"
 titulo: "Circular Nº 1.211"
-data_publicacao: "1987-07-31"
+data: "1987-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "CAIXAS ECONOMICAS - SOCIEDADES DE CREDITO IMOBILIARIO E ASSOCIACAO DE POUPANCA E EMPRESTIMO. PROPOE NORMATIVO CONTEMPLANDO OS ITENS JULGADOS MAIS RELEVANTES PARA O DESENVOLVIMENTO DAS FUNCOES ATRIBUIDAS AO BANCO CENTRAL DO BRASIL, COM RELACAO, INCLUSIVE, AO ACOMPANHAMENTO DAS OPERACOES PASSIVAS DAS INSTITUICOES INTEGRANTES DO SISTEMA BRASILEIRO DE POUPANCA E EMPRESTIMO (SBPE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1211"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-07-31"
 ementa: "CAIXAS ECONOMICAS - SOCIEDADES DE CREDITO IMOBILIARIO E ASSOCIACAO DE POUPANCA E EMPRESTIMO. PROPOE NORMATIVO CONTEMPLANDO OS ITENS JULGADOS MAIS RELEVANTES PARA O DESENVOLVIMENTO DAS FUNCOES ATRIBUIDAS AO BANCO CENTRAL DO BRASIL, COM RELACAO, INCLUSIVE, AO ACOMPANHAMENTO DAS OPERACOES PASSIVAS DAS INSTITUICOES INTEGRANTES DO SISTEMA BRASILEIRO DE POUPANCA E EMPRESTIMO (SBPE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1211"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.211
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3999"
+id: "bcb:circular:3999"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3999"
 titulo: "Circular N° 3.999"
-data_publicacao: "2020-04-09"
+data: "2020-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Altera, em função dos impactos da Covid-19 na economia, as datas-limites para divulgação de demonstrações financeiras e remessa de documentos contábeis ao Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3999"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-09"
 ementa: "Altera, em função dos impactos da Covid-19 na economia, as datas-limites para divulgação de demonstrações financeiras e remessa de documentos contábeis ao Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3999"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.999
 

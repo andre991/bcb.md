@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4052"
+id: "bcb:comunicado:4052"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4052"
 titulo: "COMUNICADO N. 004052"
-data_publicacao: "1994-07-20"
+data: "1994-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica prazo adicional para substitui- cao de dados relativos ao recolhimento compulsorio sobre recursos a vista."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4052"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-20"
 ementa: "Comunica prazo adicional para substitui- cao de dados relativos ao recolhimento compulsorio sobre recursos a vista."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4052"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004052
 

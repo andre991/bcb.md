@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41929"
+id: "bcb:comunicado:41929"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41929"
 titulo: "Comunicado N° 41.929"
-data_publicacao: "2024-07-31"
+data: "2024-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 1º de agosto de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41929"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-07-31"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 1º de agosto de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41929"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.929
 

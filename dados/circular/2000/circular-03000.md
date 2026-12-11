@@ -1,15 +1,20 @@
 ---
-id: "circular-3000"
+id: "bcb:circular:3000"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3000"
 titulo: "Circular Nº 3.000"
-data_publicacao: "2000-08-24"
+data: "2000-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os arts. 10 e 11 da Circular nº 2.981, de 2000, que dispõem sobre a prestação de informações relativas às participações societárias detidas pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3000"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-08-24"
 ementa: "Altera os arts. 10 e 11 da Circular nº 2.981, de 2000, que dispõem sobre a prestação de informações relativas às participações societárias detidas pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3000"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.000
 

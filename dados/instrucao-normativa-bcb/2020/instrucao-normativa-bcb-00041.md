@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-41"
+id: "bcb:instrucao-normativa-bcb:41"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "41"
 titulo: "Instrução Normativa BCB N° 41"
-data_publicacao: "2020-11-05"
+data: "2020-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece cronograma de testes homologatórios de integração que deve ser observado pelas instituições financeiras, instituições credenciadoras e subcredenciadoras e entidades registradoras para a realização das operações e atividades de que tratam a Resolução nº 4.734 e a Circular nº 3.952, ambas de 27 de junho de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=41"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-05"
 ementa: "Estabelece cronograma de testes homologatórios de integração que deve ser observado pelas instituições financeiras, instituições credenciadoras e subcredenciadoras e entidades registradoras para a realização das operações e atividades de que tratam a Resolução nº 4.734 e a Circular nº 3.952, ambas de 27 de junho de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=41"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 41
 

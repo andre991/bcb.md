@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23329"
+id: "bcb:comunicado:23329"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23329"
 titulo: "Comunicado Nº 23.329"
-data_publicacao: "2013-01-02"
+data: "2013-01-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco J. Safra S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23329"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-02"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco J. Safra S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23329"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.329
 

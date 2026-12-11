@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5261"
+id: "bcb:resolucao-cmn:5261"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5261"
 titulo: "Resolução CMN N° 5.261"
-data_publicacao: "2025-11-03"
+data: "2025-11-03"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 4.753, de 26 de setembro de 2019, que dispõe sobre a abertura, a manutenção e o encerramento de conta de depósitos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5261"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-11-03"
 ementa: "Altera a Resolução nº 4.753, de 26 de setembro de 2019, que dispõe sobre a abertura, a manutenção e o encerramento de conta de depósitos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5261"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.261
 

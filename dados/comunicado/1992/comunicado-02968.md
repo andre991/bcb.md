@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2968"
+id: "bcb:comunicado:2968"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2968"
 titulo: "COMUNICADO N. 002968"
-data_publicacao: "1992-08-11"
+data: "1992-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE ACERCA DA APLICACAO DE RECUR- SOS DAS ENTIDADES FECHADAS E ABERTAS DE PREVIDENCIA PRIVADA, SOCIEDADES SEGURA- DORAS E SOCIEDADES DE CAPITALIZACAO EM QUOTAS DE FUNDOS DE INVESTIMENTO EM \"COMMODITIES\"."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2968"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-08-11"
 ementa: "ESCLARECE ACERCA DA APLICACAO DE RECUR- SOS DAS ENTIDADES FECHADAS E ABERTAS DE PREVIDENCIA PRIVADA, SOCIEDADES SEGURA- DORAS E SOCIEDADES DE CAPITALIZACAO EM QUOTAS DE FUNDOS DE INVESTIMENTO EM \"COMMODITIES\"."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2968"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002968
 

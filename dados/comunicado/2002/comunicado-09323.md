@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9323"
+id: "bcb:comunicado:9323"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9323"
 titulo: "COMUNICADO N. 009323"
-data_publicacao: "2002-03-15"
+data: "2002-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 14 de marco de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9323"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-15"
 ementa: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 14 de marco de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9323"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009323
 

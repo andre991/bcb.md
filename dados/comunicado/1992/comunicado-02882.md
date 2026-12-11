@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2882"
+id: "bcb:comunicado:2882"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2882"
 titulo: "COMUNICADO N. 002882"
-data_publicacao: "1992-06-11"
+data: "1992-06-11"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2882"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-06-11"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2882"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002882
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36088"
+id: "bcb:comunicado:36088"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36088"
 titulo: "Comunicado N° 36.088"
-data_publicacao: "2020-08-25"
+data: "2020-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Capital S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36088"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-25"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Capital S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36088"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.088
 

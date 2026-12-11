@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44136"
+id: "bcb:comunicado:44136"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44136"
 titulo: "Comunicado N° 44.136"
-data_publicacao: "2025-11-03"
+data: "2025-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Legal (TLm), o Fator Selicm e o Fator IPCAm referentes a novembro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44136"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-11-03"
 ementa: "Divulga a Taxa Legal (TLm), o Fator Selicm e o Fator IPCAm referentes a novembro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44136"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.136
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22042"
+id: "bcb:comunicado:22042"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22042"
 titulo: "Comunicado Nº 22.042"
-data_publicacao: "2012-02-23"
+data: "2012-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural Campos das Vertentes Ltda. - SICOOB Credivertentes, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22042"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-23"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural Campos das Vertentes Ltda. - SICOOB Credivertentes, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22042"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.042
 

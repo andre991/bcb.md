@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13313"
+id: "bcb:comunicado:13313"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13313"
 titulo: "COMUNICADO N. 013313"
-data_publicacao: "2005-05-06"
+data: "2005-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa Regional de Credito Rural de São Sebastião do Paraíso Ltda. - Credipar, em transformação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13313"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-05-06"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa Regional de Credito Rural de São Sebastião do Paraíso Ltda. - Credipar, em transformação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13313"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013313
 

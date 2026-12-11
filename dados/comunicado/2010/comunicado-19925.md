@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19925"
+id: "bcb:comunicado:19925"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19925"
 titulo: "COMUNICADO N. 019925"
-data_publicacao: "2010-07-15"
+data: "2010-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Anápolis Ltda., em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19925"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-15"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Anápolis Ltda., em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19925"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019925
 

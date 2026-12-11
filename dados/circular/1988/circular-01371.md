@@ -1,15 +1,20 @@
 ---
-id: "circular-1371"
+id: "bcb:circular:1371"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1371"
 titulo: "Circular Nº 1.371"
-data_publicacao: "1988-10-26"
+data: "1988-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL E AGROINDUSTRIAL - IMPEDIMENTO - ALTERACAO DE DISPOSITIVOS RELACIONADOS COM A REMESSA DE PROCESSO DE APURACAO DE IRREGULARIDADE AO BANCO CENTRAL (MCR 1-7-2-D E MCA 1-4-6-C) PELAS INSTITUICOES FINANCEIRAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1371"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-10-26"
 ementa: "CREDITO RURAL E AGROINDUSTRIAL - IMPEDIMENTO - ALTERACAO DE DISPOSITIVOS RELACIONADOS COM A REMESSA DE PROCESSO DE APURACAO DE IRREGULARIDADE AO BANCO CENTRAL (MCR 1-7-2-D E MCA 1-4-6-C) PELAS INSTITUICOES FINANCEIRAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1371"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.371
 

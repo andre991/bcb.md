@@ -1,15 +1,20 @@
 ---
-id: "resolucao-85"
+id: "bcb:resolucao:85"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "85"
 titulo: "Resolução Nº 85"
-data_publicacao: "1968-01-04"
+data: "1968-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADE DE CREDITO, FINANCIAMENTO E INVESTIMENTO - TAXAS OPERACIONAIS E DE CAPTACAO DE RECURSOS - NORMAS DISCIPLINADORAS DA CONCORRENCIA ENTRE ESSAS INSTITUICOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=85"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1968-01-04"
 ementa: "SOCIEDADE DE CREDITO, FINANCIAMENTO E INVESTIMENTO - TAXAS OPERACIONAIS E DE CAPTACAO DE RECURSOS - NORMAS DISCIPLINADORAS DA CONCORRENCIA ENTRE ESSAS INSTITUICOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=85"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 85
 

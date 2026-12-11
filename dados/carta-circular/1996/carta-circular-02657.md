@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2657"
+id: "bcb:carta-circular:2657"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2657"
 titulo: "Carta Circular Nº 2.657"
-data_publicacao: "1996-06-18"
+data: "1996-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a realizacao de operacoes de \"swap\" nos mercados de balcao e de bolsa."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2657"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-18"
 ementa: "Esclarece sobre a realizacao de operacoes de \"swap\" nos mercados de balcao e de bolsa."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2657"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.657
 

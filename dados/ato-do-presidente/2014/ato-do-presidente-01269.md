@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1269"
+id: "bcb:ato-do-presidente:1269"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1269"
 titulo: "Ato do Presidente Nº 1.269"
-data_publicacao: "2014-03-05"
+data: "2014-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "Declara cessada a liquidação extrajudicial da Motomax Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1269"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-03-05"
 ementa: "Declara cessada a liquidação extrajudicial da Motomax Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1269"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente Nº 1.269
 

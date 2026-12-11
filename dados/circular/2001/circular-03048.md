@@ -1,15 +1,20 @@
 ---
-id: "circular-3048"
+id: "bcb:circular:3048"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3048"
 titulo: "Circular Nº 3.048"
-data_publicacao: "2001-07-16"
+data: "2001-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o restabelecimento do atendimento ao público nas dependências de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil instaladas no Estado da Bahia."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3048"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-16"
 ementa: "Dispõe sobre o restabelecimento do atendimento ao público nas dependências de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil instaladas no Estado da Bahia."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3048"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.048
 

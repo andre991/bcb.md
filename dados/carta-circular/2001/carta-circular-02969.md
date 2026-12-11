@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2969"
+id: "bcb:carta-circular:2969"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2969"
 titulo: "Carta Circular Nº 2.969"
-data_publicacao: "2001-08-09"
+data: "2001-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre os procedimentos adotados na avaliação das instituições credenciadas a operar com o Departamento de Operações do Mercado Aberto (Demab)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2969"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-09"
 ementa: "Esclarece sobre os procedimentos adotados na avaliação das instituições credenciadas a operar com o Departamento de Operações do Mercado Aberto (Demab)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2969"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.969
 

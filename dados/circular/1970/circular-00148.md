@@ -1,15 +1,20 @@
 ---
-id: "circular-148"
+id: "bcb:circular:148"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "148"
 titulo: "Circular Nº 148"
-data_publicacao: "1970-11-24"
+data: "1970-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "UTILIZACAO PELAS SOCIEDADES DE CREDITO FINANCIAMENTO E INVESTIMENTOS, E DO TIPO MISTO EM SUA ESCRITURACAO, DO LIVRO BALANCETES DIARIOS E BALANCOS - EM SUBSTITUICAO AO LIVRO \"DIARIO\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=148"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-11-24"
 ementa: "UTILIZACAO PELAS SOCIEDADES DE CREDITO FINANCIAMENTO E INVESTIMENTOS, E DO TIPO MISTO EM SUA ESCRITURACAO, DO LIVRO BALANCETES DIARIOS E BALANCOS - EM SUBSTITUICAO AO LIVRO \"DIARIO\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=148"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 148
 

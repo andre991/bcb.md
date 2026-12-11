@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27446"
+id: "bcb:comunicado:27446"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27446"
 titulo: "Comunicado Nº 27.446"
-data_publicacao: "2015-03-16"
+data: "2015-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27446"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-16"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27446"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.446
 

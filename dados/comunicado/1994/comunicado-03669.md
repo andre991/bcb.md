@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3669"
+id: "bcb:comunicado:3669"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3669"
 titulo: "COMUNICADO N. 003669"
-data_publicacao: "1994-01-05"
+data: "1994-01-05"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 31 DE DEZEMBRO DE 1993 E 1., 2 E 3 DE JANEIRO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3669"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-01-05"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 31 DE DEZEMBRO DE 1993 E 1., 2 E 3 DE JANEIRO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3669"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003669
 

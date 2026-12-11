@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14016"
+id: "bcb:comunicado:14016"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14016"
 titulo: "COMUNICADO N. 014016"
-data_publicacao: "2005-12-28"
+data: "2005-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Consavel Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14016"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-12-28"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Consavel Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14016"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014016
 

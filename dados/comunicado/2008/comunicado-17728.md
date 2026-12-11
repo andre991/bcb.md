@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17728"
+id: "bcb:comunicado:17728"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17728"
 titulo: "COMUNICADO N. 017728"
-data_publicacao: "2008-11-25"
+data: "2008-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17728"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-11-25"
 ementa: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17728"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017728
 

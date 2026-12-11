@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13008"
+id: "bcb:comunicado:13008"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13008"
 titulo: "COMUNICADO N. 013008"
-data_publicacao: "2005-02-21"
+data: "2005-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Pactual Asset Management S.A. Distribuidora de Títulos e Valores Mobiliários"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13008"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-02-21"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Pactual Asset Management S.A. Distribuidora de Títulos e Valores Mobiliários"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13008"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013008
 

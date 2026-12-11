@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2268"
+id: "bcb:comunicado:2268"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2268"
 titulo: "COMUNICADO N. 002268"
-data_publicacao: "1990-12-28"
+data: "1990-12-28"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2268"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-28"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2268"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002268
 

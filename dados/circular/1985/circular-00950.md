@@ -1,15 +1,20 @@
 ---
-id: "circular-950"
+id: "bcb:circular:950"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "950"
 titulo: "Circular Nº 950"
-data_publicacao: "1985-07-25"
+data: "1985-07-25"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES DE ARRENDAMENTO MERCANTIL - AJUSTES NO CALCULO DO PATRIMONIO LIQUIDO PARA EFEITO DA APURACAO DOS LIMITES DE ENDIVIDAMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=950"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-07-25"
 ementa: "SOCIEDADES DE ARRENDAMENTO MERCANTIL - AJUSTES NO CALCULO DO PATRIMONIO LIQUIDO PARA EFEITO DA APURACAO DOS LIMITES DE ENDIVIDAMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=950"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 950
 

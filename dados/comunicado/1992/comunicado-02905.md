@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2905"
+id: "bcb:comunicado:2905"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2905"
 titulo: "COMUNICADO N. 002905"
-data_publicacao: "1992-07-02"
+data: "1992-07-02"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2905"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-07-02"
 ementa: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2905"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002905
 

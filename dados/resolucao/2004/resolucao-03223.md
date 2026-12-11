@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3223"
+id: "bcb:resolucao:3223"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3223"
 titulo: "Resolução Nº 3.223"
-data_publicacao: "2004-07-29"
+data: "2004-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre alterações no Regulamento do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3223"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-07-29"
 ementa: "Dispõe sobre alterações no Regulamento do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3223"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.223
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-180"
+id: "bcb:resolucao:180"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "180"
 titulo: "Resolução Nº 180"
-data_publicacao: "1971-03-29"
+data: "1971-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES SEGURADORAS - RESERVAS TECNICAS - CONDICOES PARA APLICACOES NO PERIODO ENTRE ABRIL DE 1971 E MARCO DE 1972."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=180"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-03-29"
 ementa: "SOCIEDADES SEGURADORAS - RESERVAS TECNICAS - CONDICOES PARA APLICACOES NO PERIODO ENTRE ABRIL DE 1971 E MARCO DE 1972."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=180"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 180
 

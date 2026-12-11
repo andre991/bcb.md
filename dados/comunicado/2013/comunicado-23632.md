@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23632"
+id: "bcb:comunicado:23632"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23632"
 titulo: "Comunicado Nº 23.632"
-data_publicacao: "2013-03-21"
+data: "2013-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da aplicação do disposto na Carta Circular nº 3.551, de 15 de maio de 2012, às eleições suplementares."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23632"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-21"
 ementa: "Esclarece acerca da aplicação do disposto na Carta Circular nº 3.551, de 15 de maio de 2012, às eleições suplementares."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23632"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.632
 

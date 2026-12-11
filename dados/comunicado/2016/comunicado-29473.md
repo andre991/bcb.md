@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29473"
+id: "bcb:comunicado:29473"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29473"
 titulo: "Comunicado N° 29.473"
-data_publicacao: "2016-05-10"
+data: "2016-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 07, 08 e 09 de maio de 2016"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29473"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-05-10"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 07, 08 e 09 de maio de 2016"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29473"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.473
 

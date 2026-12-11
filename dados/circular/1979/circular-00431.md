@@ -1,15 +1,20 @@
 ---
-id: "circular-431"
+id: "bcb:circular:431"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "431"
 titulo: "Circular Nº 431"
-data_publicacao: "1979-05-16"
+data: "1979-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES COM TITULOS DE RENDA FIXA PRATICADAS PELAS INSTITUICOES HABILITADAS NA FORMA DOS ARTIGOS SETIMO E OITAVO DA RESOLUCAO 366, DE 09/04/76 - CANCELAMENTO DA CIRCULAR 405, DE 23/11/78, QUE TRATA DE NORMAS E PROCEDIMENTOS DE CONTROLE INTERNO APLICAVEIS AS OPERACOES COM TITULOS DE RENDA FIXA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=431"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-05-16"
 ementa: "OPERACOES COM TITULOS DE RENDA FIXA PRATICADAS PELAS INSTITUICOES HABILITADAS NA FORMA DOS ARTIGOS SETIMO E OITAVO DA RESOLUCAO 366, DE 09/04/76 - CANCELAMENTO DA CIRCULAR 405, DE 23/11/78, QUE TRATA DE NORMAS E PROCEDIMENTOS DE CONTROLE INTERNO APLICAVEIS AS OPERACOES COM TITULOS DE RENDA FIXA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=431"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 431
 

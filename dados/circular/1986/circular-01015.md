@@ -1,15 +1,20 @@
 ---
-id: "circular-1015"
+id: "bcb:circular:1015"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1015"
 titulo: "Circular Nº 1.015"
-data_publicacao: "1986-03-25"
+data: "1986-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "EMPRESTIMO DE LIQUIDEZ A SOCIEDADE DE CREDITO IMOBILIARIO (SCI), ASSOCIACOES DE POUPANCA E EMPRESTIMO (APE) E CAIXAS ECONOMICAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1015"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-03-25"
 ementa: "EMPRESTIMO DE LIQUIDEZ A SOCIEDADE DE CREDITO IMOBILIARIO (SCI), ASSOCIACOES DE POUPANCA E EMPRESTIMO (APE) E CAIXAS ECONOMICAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1015"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.015
 

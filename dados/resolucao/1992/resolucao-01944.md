@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1944"
+id: "bcb:resolucao:1944"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1944"
 titulo: "Resolução Nº 1.944"
-data_publicacao: "1992-07-29"
+data: "1992-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTA A UTILIZAÇÃO DE RECURSOS ORÇAMENTÁRIOS DAS OPERAÇÕES OFICIAIS DE CRÉDITO, DESTINADOS AO FINANCIAMENTO DA FORMAÇÃO DE ESTOQUES DE PRODUTOS AGROPECUÁRIOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1944"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-07-29"
 ementa: "REGULAMENTA A UTILIZAÇÃO DE RECURSOS ORÇAMENTÁRIOS DAS OPERAÇÕES OFICIAIS DE CRÉDITO, DESTINADOS AO FINANCIAMENTO DA FORMAÇÃO DE ESTOQUES DE PRODUTOS AGROPECUÁRIOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1944"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.944
 

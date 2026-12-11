@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1997"
+id: "bcb:resolucao:1997"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1997"
 titulo: "Resolução Nº 1.997"
-data_publicacao: "1993-06-30"
+data: "1993-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "REDEFINE REGRAS PARA O CONTINGENCIAMENTO DE CRÉDITO AO SETOR PÚBLICO E AUTORIZA A CRIAÇÃO DE SISTEMA DE REGISTRO DE OPERAÇÕES COM O SETOR PÚBLICO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1997"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-06-30"
 ementa: "REDEFINE REGRAS PARA O CONTINGENCIAMENTO DE CRÉDITO AO SETOR PÚBLICO E AUTORIZA A CRIAÇÃO DE SISTEMA DE REGISTRO DE OPERAÇÕES COM O SETOR PÚBLICO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1997"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.997
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30154"
+id: "bcb:comunicado:30154"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30154"
 titulo: "Comunicado N° 30.154"
-data_publicacao: "2016-11-18"
+data: "2016-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Fidis S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30154"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-11-18"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Fidis S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30154"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.154
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26789"
+id: "bcb:comunicado:26789"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26789"
 titulo: "Comunicado Nº 26.789"
-data_publicacao: "2014-11-21"
+data: "2014-11-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da RBC Brasil Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26789"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-11-21"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da RBC Brasil Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26789"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.789
 

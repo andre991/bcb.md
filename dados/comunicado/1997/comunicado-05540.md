@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5540"
+id: "bcb:comunicado:5540"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5540"
 titulo: "COMUNICADO N. 005540"
-data_publicacao: "1997-03-04"
+data: "1997-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica prorrogacao do horario limite para constituicao do deposito volunta- rio com recursos dos Fundos de Inves- timento Financeiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5540"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-03-04"
 ementa: "Comunica prorrogacao do horario limite para constituicao do deposito volunta- rio com recursos dos Fundos de Inves- timento Financeiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5540"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005540
 

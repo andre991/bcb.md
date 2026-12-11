@@ -1,15 +1,20 @@
 ---
-id: "resolucao-646"
+id: "bcb:resolucao:646"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "646"
 titulo: "Resolução Nº 646"
-data_publicacao: "1980-10-22"
+data: "1980-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE SOBRE AS OPERACOES DE CAMBIO FECHADAS PARA PAGAMENTO DE IMPORTACAO DE MATERIAIS NECESSARIOS A IMPRESSAO DE LIVROS, JORNAIS E PERIODICOS, QUANDO PARA USO PROPRIO DO IMPORTADOR - REVOGACAO DA RESOLUCAO 626, DE 25/06/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=646"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-10-22"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE SOBRE AS OPERACOES DE CAMBIO FECHADAS PARA PAGAMENTO DE IMPORTACAO DE MATERIAIS NECESSARIOS A IMPRESSAO DE LIVROS, JORNAIS E PERIODICOS, QUANDO PARA USO PROPRIO DO IMPORTADOR - REVOGACAO DA RESOLUCAO 626, DE 25/06/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=646"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 646
 

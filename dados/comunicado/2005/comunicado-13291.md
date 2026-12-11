@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13291"
+id: "bcb:comunicado:13291"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13291"
 titulo: "COMUNICADO N. 013291"
-data_publicacao: "2005-05-02"
+data: "2005-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Alfa Corretora de Câmbio e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13291"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-05-02"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Alfa Corretora de Câmbio e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13291"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013291
 

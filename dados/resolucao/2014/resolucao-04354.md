@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4354"
+id: "bcb:resolucao:4354"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4354"
 titulo: "Resolução Nº 4.354"
-data_publicacao: "2014-07-31"
+data: "2014-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.299, de 30 de dezembro de 2013, que autoriza a concessão de rebate para liquidação das operações de crédito rural contratadas ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) e do Programa de Geração de Emprego e Renda Rural Familiar (Proger Rural Familiar)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4354"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-07-31"
 ementa: "Altera a Resolução nº 4.299, de 30 de dezembro de 2013, que autoriza a concessão de rebate para liquidação das operações de crédito rural contratadas ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) e do Programa de Geração de Emprego e Renda Rural Familiar (Proger Rural Familiar)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4354"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.354
 

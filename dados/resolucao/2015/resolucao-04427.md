@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4427"
+id: "bcb:resolucao:4427"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4427"
 titulo: "Resolução Nº 4.427"
-data_publicacao: "2015-06-25"
+data: "2015-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a utilização do sensoriamento remoto para fins de fiscalização de operações de crédito rural e determina o registro das coordenadas geodésicas do empreendimento financiado por operações de crédito rural no Sistema de Operações do Crédito Rural e do Proagro (Sicor)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4427"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-06-25"
 ementa: "Autoriza a utilização do sensoriamento remoto para fins de fiscalização de operações de crédito rural e determina o registro das coordenadas geodésicas do empreendimento financiado por operações de crédito rural no Sistema de Operações do Crédito Rural e do Proagro (Sicor)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4427"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.427
 

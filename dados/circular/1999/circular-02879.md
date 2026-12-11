@@ -1,15 +1,20 @@
 ---
-id: "circular-2879"
+id: "bcb:circular:2879"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2879"
 titulo: "Circular Nº 2.879"
-data_publicacao: "1999-03-31"
+data: "1999-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a forma de cumprimento do recolhimento compulsório de que trata a Circular nº 2.760, de 11 de junho de 1997."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2879"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-31"
 ementa: "Altera a forma de cumprimento do recolhimento compulsório de que trata a Circular nº 2.760, de 11 de junho de 1997."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2879"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.879
 

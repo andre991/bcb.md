@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12441"
+id: "bcb:comunicado:12441"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12441"
 titulo: "COMUNICADO N. 012441"
-data_publicacao: "2004-08-18"
+data: "2004-08-18"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica suspensão da entrada em vigor da versão 1.06 do Catálogo de Mensagens do Sistema de Paga- mentos Brasileiro em ambiente de homologação."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12441"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-08-18"
 ementa: "Comunica suspensão da entrada em vigor da versão 1.06 do Catálogo de Mensagens do Sistema de Paga- mentos Brasileiro em ambiente de homologação."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12441"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012441
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-616"
+id: "bcb:instrucao-normativa-bcb:616"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "616"
 titulo: "Instrução Normativa BCB N° 616"
-data_publicacao: "2025-05-06"
+data: "2025-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece as orientações e as condições para a realização de testes em produção pelas instituições participantes relativos ao Pix Automático no Open Finance."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=616"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-05-06"
 ementa: "Estabelece as orientações e as condições para a realização de testes em produção pelas instituições participantes relativos ao Pix Automático no Open Finance."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=616"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 616
 

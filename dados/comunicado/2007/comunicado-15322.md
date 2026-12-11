@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15322"
+id: "bcb:comunicado:15322"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15322"
 titulo: "COMUNICADO N. 015322"
-data_publicacao: "2007-02-08"
+data: "2007-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Economia e Crédito Mútuo dos Empresários de Lençóis Paulista - Sicoob Cred-Acilpa"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15322"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-02-08"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Economia e Crédito Mútuo dos Empresários de Lençóis Paulista - Sicoob Cred-Acilpa"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15322"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015322
 

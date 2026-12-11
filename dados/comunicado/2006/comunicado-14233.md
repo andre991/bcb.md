@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14233"
+id: "bcb:comunicado:14233"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14233"
 titulo: "COMUNICADO N. 014233"
-data_publicacao: "2006-03-02"
+data: "2006-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14233"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-02"
 ementa: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14233"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014233
 

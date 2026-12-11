@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1560"
+id: "bcb:resolucao:1560"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1560"
 titulo: "Resolução Nº 1.560"
-data_publicacao: "1988-12-23"
+data: "1988-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES VEDADAS - PREVISTAS NO ITEM QUARTO, ALINEA \"A\" DA CIRCULAR 30, DE 28/03/66. EXCLUSAO DA VEDACAO DA SUBSCRICAO DE DEBENTURES COM BASE NA RESOLUCAO 1455, DE 27/01/88. TAIS VEDACOES NAO ALCANCAM AS OPERACOES ENVOLVENDO INSTITUICOES FINANCEIRAS E NAO FINANCEIRAS CONTROLADAS POR UMA MESMA HOLDING, MAS SEM VINCULO SOCIETARIO ACIONARIO DIRETO ENTRE SI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1560"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-12-23"
 ementa: "OPERACOES VEDADAS - PREVISTAS NO ITEM QUARTO, ALINEA \"A\" DA CIRCULAR 30, DE 28/03/66. EXCLUSAO DA VEDACAO DA SUBSCRICAO DE DEBENTURES COM BASE NA RESOLUCAO 1455, DE 27/01/88. TAIS VEDACOES NAO ALCANCAM AS OPERACOES ENVOLVENDO INSTITUICOES FINANCEIRAS E NAO FINANCEIRAS CONTROLADAS POR UMA MESMA HOLDING, MAS SEM VINCULO SOCIETARIO ACIONARIO DIRETO ENTRE SI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1560"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.560
 

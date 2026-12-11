@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3991"
+id: "bcb:carta-circular:3991"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3991"
 titulo: "Carta Circular N° 3.991"
-data_publicacao: "2019-12-11"
+data: "2019-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Carta Circular nº 3.379, de 16 de fevereiro de 2009, que estabelece modelos de documentos necessários à instrução, pelas administradoras de consórcio, de processos relativos aos assuntos disciplinados pela Circular nº 3.433, de 3 de fevereiro de 2009, e a Carta Circular nº 3.598, de 23 de maio de 2013, que divulga modelos de documentos necessários à instrução de processos de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, exceto administradoras de consórcio, cooperativas de crédito, sociedades de crédito ao microempreendedor e à empresa de pequeno porte, nos termos da Circular nº 3.649, de 11 de março de 2013, e revoga dispositivos regulamentares que tratam da remessa do Mapa de Composição de Capital (MCC) de forma diversa da estabelecida pela Circular nº 3.941, de 23 de abril de 2019."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3991"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-11"
 ementa: "Altera a Carta Circular nº 3.379, de 16 de fevereiro de 2009, que estabelece modelos de documentos necessários à instrução, pelas administradoras de consórcio, de processos relativos aos assuntos disciplinados pela Circular nº 3.433, de 3 de fevereiro de 2009, e a Carta Circular nº 3.598, de 23 de maio de 2013, que divulga modelos de documentos necessários à instrução de processos de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, exceto administradoras de consórcio, cooperativas de crédito, sociedades de crédito ao microempreendedor e à empresa de pequeno porte, nos termos da Circular nº 3.649, de 11 de março de 2013, e revoga dispositivos regulamentares que tratam da remessa do Mapa de Composição de Capital (MCC) de forma diversa da estabelecida pela Circular nº 3.941, de 23 de abril de 2019."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3991"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.991
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3632"
+id: "bcb:comunicado:3632"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3632"
 titulo: "COMUNICADO N. 003632"
-data_publicacao: "1993-12-13"
+data: "1993-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece a respeito da remessa ao Ban- co Central das informacoes relativas a aplicacao dos recursos de caderneta de poupanca em financiamentos habitacio- nais, nos termos das disposicoes da Re- solucao n. 1.981, de 30.04.93."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3632"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-13"
 ementa: "Esclarece a respeito da remessa ao Ban- co Central das informacoes relativas a aplicacao dos recursos de caderneta de poupanca em financiamentos habitacio- nais, nos termos das disposicoes da Re- solucao n. 1.981, de 30.04.93."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3632"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003632
 

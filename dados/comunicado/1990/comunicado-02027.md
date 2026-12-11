@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2027"
+id: "bcb:comunicado:2027"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2027"
 titulo: "COMUNICADO N. 002027"
-data_publicacao: "1990-02-15"
+data: "1990-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O BLOQUEIO DAS CONTAS CORREN- TES, DO DESCONTO DE TITULOS CONSTITUTI- VOS DE DIVIDAS ATIVAS E DOS INVESTIMEN- TOS MOBILIARIOS, PELA FALENCIA DA FIRMA CRUZEIRO DO SUL TERRAPLENAGEM E CONST. LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2027"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-02-15"
 ementa: "COMUNICA O BLOQUEIO DAS CONTAS CORREN- TES, DO DESCONTO DE TITULOS CONSTITUTI- VOS DE DIVIDAS ATIVAS E DOS INVESTIMEN- TOS MOBILIARIOS, PELA FALENCIA DA FIRMA CRUZEIRO DO SUL TERRAPLENAGEM E CONST. LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2027"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002027
 

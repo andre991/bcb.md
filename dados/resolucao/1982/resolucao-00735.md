@@ -1,15 +1,20 @@
 ---
-id: "resolucao-735"
+id: "bcb:resolucao:735"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "735"
 titulo: "Resolução Nº 735"
-data_publicacao: "1982-04-28"
+data: "1982-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "RESERVAS TECNICAS DAS ENTIDADES FECHADAS DEPREVIDENCIA PRIVADA - DILACAO DO PRAZO DE ADAPTACAO AOS NOVOS PERCENTUAIS DE APLICACAO MINIMA EM TITULOS PUBLICOS DE QUE TRATAA RESOLUCAO 729, DE 24/03/82."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=735"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-04-28"
 ementa: "RESERVAS TECNICAS DAS ENTIDADES FECHADAS DEPREVIDENCIA PRIVADA - DILACAO DO PRAZO DE ADAPTACAO AOS NOVOS PERCENTUAIS DE APLICACAO MINIMA EM TITULOS PUBLICOS DE QUE TRATAA RESOLUCAO 729, DE 24/03/82."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=735"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 735
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1687"
+id: "bcb:circular:1687"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1687"
 titulo: "Circular Nº 1.687"
-data_publicacao: "1990-04-26"
+data: "1990-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - INSTITUI DEMONSTRATIVO PARA A APURACAO DO LIMITE DE DEFICIENCIA EM CRUZADOS NOVOS E ESCLARECE PROCEDIMENTOS A SEREM OBSERVADOS QUANTO AO DISPOSTO NA CIRCULAR 1663 DE 11/04/90 (EQUIVALENCIA DIARIA ENTRE OS SALDOS DAS CONTAS 6110.01.10-6 E 4.9.7.99.00-4) - COBRANCA, PELO BANCO CENTRAL, DOS CUSTOS FINANCEIROS SOBRE AS DEFICIENCIAS ATE O LIMITE MAXIMO DAS DEFICIENCIAS ADMITIDAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1687"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-26"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - INSTITUI DEMONSTRATIVO PARA A APURACAO DO LIMITE DE DEFICIENCIA EM CRUZADOS NOVOS E ESCLARECE PROCEDIMENTOS A SEREM OBSERVADOS QUANTO AO DISPOSTO NA CIRCULAR 1663 DE 11/04/90 (EQUIVALENCIA DIARIA ENTRE OS SALDOS DAS CONTAS 6110.01.10-6 E 4.9.7.99.00-4) - COBRANCA, PELO BANCO CENTRAL, DOS CUSTOS FINANCEIROS SOBRE AS DEFICIENCIAS ATE O LIMITE MAXIMO DAS DEFICIENCIAS ADMITIDAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1687"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.687
 

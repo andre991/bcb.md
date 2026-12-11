@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35241"
+id: "bcb:comunicado:35241"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35241"
 titulo: "Comunicado N° 35.241"
-data_publicacao: "2020-02-28"
+data: "2020-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35241"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-02-28"
 ementa: "Divulga o resultado de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35241"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.241
 

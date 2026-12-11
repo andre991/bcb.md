@@ -1,15 +1,20 @@
 ---
-id: "circular-2963"
+id: "bcb:circular:2963"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2963"
 titulo: "Circular Nº 2.963"
-data_publicacao: "2000-01-26"
+data: "2000-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições para o registro declaratório eletrônico e para as aplicações de investidor não residente previstas na Resolução nº 2.689, de 26 de janeiro de 2000."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2963"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-01-26"
 ementa: "Estabelece condições para o registro declaratório eletrônico e para as aplicações de investidor não residente previstas na Resolução nº 2.689, de 26 de janeiro de 2000."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2963"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.963
 

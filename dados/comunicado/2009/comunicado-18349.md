@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18349"
+id: "bcb:comunicado:18349"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18349"
 titulo: "COMUNICADO N. 018349"
-data_publicacao: "2009-04-16"
+data: "2009-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Brux S.A. Corretora de Câmbio e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18349"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-16"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Brux S.A. Corretora de Câmbio e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18349"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018349
 

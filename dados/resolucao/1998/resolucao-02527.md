@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2527"
+id: "bcb:resolucao:2527"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2527"
 titulo: "Resolução Nº 2.527"
-data_publicacao: "1998-07-30"
+data: "1998-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de Empréstimo do Governo Federal (EGF) para produtos regionais e sementes, safra 1998/99."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2527"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-07-30"
 ementa: "Dispõe sobre concessão de Empréstimo do Governo Federal (EGF) para produtos regionais e sementes, safra 1998/99."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2527"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.527
 

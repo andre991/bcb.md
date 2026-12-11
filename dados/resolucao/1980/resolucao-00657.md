@@ -1,15 +1,20 @@
 ---
-id: "resolucao-657"
+id: "bcb:resolucao:657"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "657"
 titulo: "Resolução Nº 657"
-data_publicacao: "1980-12-17"
+data: "1980-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "FINANCIAMENTO DE CAPITAL DE GIRO AS PEQUENAS E MEDIAS EMPRESAS INDUSTRIAIS, COMERCIAIS E DE PRESTACAO DE SERVICOS - REGIONALIZACAO, DIFERENCIACAO DOS PERCENTUAIS MINIMOS POR PORTE DE BANCOS E CRIACAO DE SUBFAIXA ESPECIFICA PARA AS MICROEMPRESAS - ALTERACAO RESOLUCAO 388, DE 15/09/76 - REVOGACAO DA RESOLUCAO 621, DE DE 11/06/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=657"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-12-17"
 ementa: "FINANCIAMENTO DE CAPITAL DE GIRO AS PEQUENAS E MEDIAS EMPRESAS INDUSTRIAIS, COMERCIAIS E DE PRESTACAO DE SERVICOS - REGIONALIZACAO, DIFERENCIACAO DOS PERCENTUAIS MINIMOS POR PORTE DE BANCOS E CRIACAO DE SUBFAIXA ESPECIFICA PARA AS MICROEMPRESAS - ALTERACAO RESOLUCAO 388, DE 15/09/76 - REVOGACAO DA RESOLUCAO 621, DE DE 11/06/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=657"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 657
 

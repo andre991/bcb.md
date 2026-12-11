@@ -1,15 +1,20 @@
 ---
-id: "circular-1306"
+id: "bcb:circular:1306"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1306"
 titulo: "Circular Nº 1.306"
-data_publicacao: "1988-03-29"
+data: "1988-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "OBRIGACAO DO TESOURO NACIONAL (OTN) - DIVULGACAO DO VALOR MENSAL CONFORME ESTABELECIDO PELA RESOLUCAO 1338, DE 15/06/87, PARA O MES DE ABRIL DE 1988, E DE 1,16009909 - ANEXA TABELA COM OS VALORES DAS OBRIGACOES EMITIDAS ATE 28/02/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1306"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-03-29"
 ementa: "OBRIGACAO DO TESOURO NACIONAL (OTN) - DIVULGACAO DO VALOR MENSAL CONFORME ESTABELECIDO PELA RESOLUCAO 1338, DE 15/06/87, PARA O MES DE ABRIL DE 1988, E DE 1,16009909 - ANEXA TABELA COM OS VALORES DAS OBRIGACOES EMITIDAS ATE 28/02/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1306"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.306
 

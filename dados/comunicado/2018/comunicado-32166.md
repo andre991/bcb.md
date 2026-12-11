@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32166"
+id: "bcb:comunicado:32166"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32166"
 titulo: "Comunicado N° 32.166"
-data_publicacao: "2018-06-13"
+data: "2018-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32166"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-06-13"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32166"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.166
 

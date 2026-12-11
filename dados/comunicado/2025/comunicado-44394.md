@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44394"
+id: "bcb:comunicado:44394"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44394"
 titulo: "Comunicado N° 44.394"
-data_publicacao: "2025-12-16"
+data: "2025-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilões de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44394"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-16"
 ementa: "Divulga o resultado de leilões de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44394"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.394
 

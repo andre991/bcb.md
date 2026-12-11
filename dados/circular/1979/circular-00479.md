@@ -1,15 +1,20 @@
 ---
-id: "circular-479"
+id: "bcb:circular:479"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "479"
 titulo: "Circular Nº 479"
-data_publicacao: "1979-12-07"
+data: "1979-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "FINANCIAMENTOS E EMPRESTIMOS EXTERNOS - REDUCAO DO IMPOSTO DE RENDA DEVIDO SOBRE A REMESSA DE ENCARGOS FINANCEIROS. ALTERACAO DA RESOLUCAO 559, DE 26/07/79 E DA RESOLUCAO 335, DE 05/08/75."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=479"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-12-07"
 ementa: "FINANCIAMENTOS E EMPRESTIMOS EXTERNOS - REDUCAO DO IMPOSTO DE RENDA DEVIDO SOBRE A REMESSA DE ENCARGOS FINANCEIROS. ALTERACAO DA RESOLUCAO 559, DE 26/07/79 E DA RESOLUCAO 335, DE 05/08/75."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=479"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 479
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43285"
+id: "bcb:comunicado:43285"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43285"
 titulo: "Comunicado N° 43.285"
-data_publicacao: "2025-06-06"
+data: "2025-06-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43285"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-06"
 ementa: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43285"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.285
 

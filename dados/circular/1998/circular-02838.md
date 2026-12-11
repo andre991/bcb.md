@@ -1,15 +1,20 @@
 ---
-id: "circular-2838"
+id: "bcb:circular:2838"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2838"
 titulo: "Circular Nº 2.838"
-data_publicacao: "1998-09-16"
+data: "1998-09-16"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine custos financeiros por deficiências nos recolhimentos compulsórios/encaixes obrigatórios e na conta Reservas Bancárias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2838"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-09-16"
 ementa: "Redefine custos financeiros por deficiências nos recolhimentos compulsórios/encaixes obrigatórios e na conta Reservas Bancárias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2838"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.838
 

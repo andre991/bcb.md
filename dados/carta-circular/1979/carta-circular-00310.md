@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-310"
+id: "bcb:carta-circular:310"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "310"
 titulo: "Carta Circular Nº 310"
-data_publicacao: "1979-03-06"
+data: "1979-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE SOBRE ALTERACAO DO PRAZO MINIMO PARA RECEBIMENTO DE DEPOSITOS A PRAZO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=310"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-03-06"
 ementa: "DISPOE SOBRE ALTERACAO DO PRAZO MINIMO PARA RECEBIMENTO DE DEPOSITOS A PRAZO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=310"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 310
 

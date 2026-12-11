@@ -1,15 +1,20 @@
 ---
-id: "circular-2227"
+id: "bcb:circular:2227"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2227"
 titulo: "Circular Nº 2.227"
-data_publicacao: "1992-09-09"
+data: "1992-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "FACULTA A APLICAÇÃO DE RECURSOS CAPTADOS AO AMPARO DA RESOLUÇÃO Nº 63/67, NÃO REPASSADOS, NAS MODALIDADES QUE ESPECIFICA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2227"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-09"
 ementa: "FACULTA A APLICAÇÃO DE RECURSOS CAPTADOS AO AMPARO DA RESOLUÇÃO Nº 63/67, NÃO REPASSADOS, NAS MODALIDADES QUE ESPECIFICA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2227"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.227
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16325"
+id: "bcb:comunicado:16325"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16325"
 titulo: "COMUNICADO N. 016325"
-data_publicacao: "2007-12-04"
+data: "2007-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco de Desenvolvimento de Minas Gerais S.A. - BDMG"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16325"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-12-04"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco de Desenvolvimento de Minas Gerais S.A. - BDMG"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16325"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016325
 

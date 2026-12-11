@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2300"
+id: "bcb:carta-circular:2300"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2300"
 titulo: "Carta Circular Nº 2.300"
-data_publicacao: "1992-07-23"
+data: "1992-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS VALORES BASICOS DE CUSTEIO (VBC) PARA A LAVOURA DE CACAU, SAFRA 92 (2. SEMESTRE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2300"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-07-23"
 ementa: "DIVULGA OS VALORES BASICOS DE CUSTEIO (VBC) PARA A LAVOURA DE CACAU, SAFRA 92 (2. SEMESTRE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2300"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.300
 

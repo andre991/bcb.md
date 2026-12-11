@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22817"
+id: "bcb:comunicado:22817"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22817"
 titulo: "Comunicado Nº 22.817"
-data_publicacao: "2012-08-09"
+data: "2012-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Quantia Distribuidora de Títulos e Valores Mobiliários Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22817"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-09"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Quantia Distribuidora de Títulos e Valores Mobiliários Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22817"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.817
 

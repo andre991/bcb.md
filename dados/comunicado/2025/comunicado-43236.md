@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43236"
+id: "bcb:comunicado:43236"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43236"
 titulo: "Comunicado N° 43.236"
-data_publicacao: "2025-05-30"
+data: "2025-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a5\" vigentes em junho de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43236"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-05-30"
 ementa: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a5\" vigentes em junho de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43236"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.236
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25503"
+id: "bcb:comunicado:25503"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25503"
 titulo: "Comunicado Nº 25.503"
-data_publicacao: "2014-03-25"
+data: "2014-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga critérios para comercialização de moedas comemorativas no País."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25503"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-03-25"
 ementa: "Divulga critérios para comercialização de moedas comemorativas no País."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25503"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.503
 

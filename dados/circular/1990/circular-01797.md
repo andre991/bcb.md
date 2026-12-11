@@ -1,15 +1,20 @@
 ---
-id: "circular-1797"
+id: "bcb:circular:1797"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1797"
 titulo: "Circular Nº 1.797"
-data_publicacao: "1990-08-15"
+data: "1990-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA DECISÃO DA DIRETORIA, RELACIONADA COM A REVALIDAÇÃO DE CERTIFICADOS DE CRÉDITOS EXTERNOS COMPENSAÇÃO CAMBIAL COM VENDA DE OURO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1797"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-15"
 ementa: "DIVULGA DECISÃO DA DIRETORIA, RELACIONADA COM A REVALIDAÇÃO DE CERTIFICADOS DE CRÉDITOS EXTERNOS COMPENSAÇÃO CAMBIAL COM VENDA DE OURO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1797"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.797
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3924"
+id: "bcb:resolucao:3924"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3924"
 titulo: "Resolução Nº 3.924"
-data_publicacao: "2010-11-25"
+data: "2010-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Institui Linha de Crédito Emergencial para agricultores familiares com empreendimentos afetados por seca nos municípios da região do semiárido dos estados do Nordeste e de Minas Gerais."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3924"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-25"
 ementa: "Institui Linha de Crédito Emergencial para agricultores familiares com empreendimentos afetados por seca nos municípios da região do semiárido dos estados do Nordeste e de Minas Gerais."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3924"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.924
 

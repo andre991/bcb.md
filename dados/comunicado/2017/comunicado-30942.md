@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30942"
+id: "bcb:comunicado:30942"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30942"
 titulo: "Comunicado N° 30.942"
-data_publicacao: "2017-07-05"
+data: "2017-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco J.P. Morgan S.A. e J.P. Morgan Corretora de Câmbio e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30942"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-07-05"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco J.P. Morgan S.A. e J.P. Morgan Corretora de Câmbio e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30942"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.942
 

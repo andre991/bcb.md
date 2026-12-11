@@ -1,15 +1,20 @@
 ---
-id: "resolucao-864"
+id: "bcb:resolucao:864"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "864"
 titulo: "Resolução Nº 864"
-data_publicacao: "1983-11-16"
+data: "1983-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS COMERCIAIS - SUBSTITUICAO, POR OCASIAO DE SEUSVENCIMENTOS, DAS ORTN'S SUBSCRITAS AO AMPARO DA RESOLUCAO 706, DE 27/10/81, POR OUTRAS DE PRAZO DE 2 ANOS E JUROS DE 6% AA, QUE SERAO EMITIDAS EM CARATER EXCEPCIONAL, PARA RESGATE EM QUATRO PARCELAS SEMESTRAIS - REGOVACAO DAS RESOLUCOES 390, DE 15/09/76, 446, DE 19/10/77, 471, DE 25/04/78, 573, DE 24/10/79 E 706, DE 27/10/81."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=864"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-11-16"
 ementa: "BANCOS COMERCIAIS - SUBSTITUICAO, POR OCASIAO DE SEUSVENCIMENTOS, DAS ORTN'S SUBSCRITAS AO AMPARO DA RESOLUCAO 706, DE 27/10/81, POR OUTRAS DE PRAZO DE 2 ANOS E JUROS DE 6% AA, QUE SERAO EMITIDAS EM CARATER EXCEPCIONAL, PARA RESGATE EM QUATRO PARCELAS SEMESTRAIS - REGOVACAO DAS RESOLUCOES 390, DE 15/09/76, 446, DE 19/10/77, 471, DE 25/04/78, 573, DE 24/10/79 E 706, DE 27/10/81."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=864"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 864
 

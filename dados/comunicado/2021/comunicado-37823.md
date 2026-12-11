@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37823"
+id: "bcb:comunicado:37823"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37823"
 titulo: "Comunicado N° 37.823"
-data_publicacao: "2021-10-19"
+data: "2021-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilão de venda à vista de moeda estrangeira pela Ptax no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37823"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-19"
 ementa: "Divulga o resultado de leilão de venda à vista de moeda estrangeira pela Ptax no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37823"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.823
 

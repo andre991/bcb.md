@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3794"
+id: "bcb:resolucao:3794"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3794"
 titulo: "Resolução Nº 3.794"
-data_publicacao: "2009-10-07"
+data: "2009-10-07"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 9º-N da Resolução nº 2.827, de 30 de março de 2001, estabelece novas condições para concessão de empréstimos em moeda pelos Estados e Distrito Federal por instituições financeiras federais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3794"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-10-07"
 ementa: "Altera o art. 9º-N da Resolução nº 2.827, de 30 de março de 2001, estabelece novas condições para concessão de empréstimos em moeda pelos Estados e Distrito Federal por instituições financeiras federais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3794"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.794
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1699"
+id: "bcb:circular:1699"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1699"
 titulo: "Circular Nº 1.699"
-data_publicacao: "1990-04-27"
+data: "1990-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - CONDICOES PARA REGISTRO DAS CONVERSOES EM CRUZADOS NOVOS PARA CRUZEIROS DE PRODUTORES DE LEITE PREVISTOS NA PORTARIA MEFP 176, DE 11/04/90 E CIRCULAR 1670, DE 17/04/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1699"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-27"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - CONDICOES PARA REGISTRO DAS CONVERSOES EM CRUZADOS NOVOS PARA CRUZEIROS DE PRODUTORES DE LEITE PREVISTOS NA PORTARIA MEFP 176, DE 11/04/90 E CIRCULAR 1670, DE 17/04/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1699"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.699
 

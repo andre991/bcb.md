@@ -1,15 +1,20 @@
 ---
-id: "circular-2302"
+id: "bcb:circular:2302"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2302"
 titulo: "Circular Nº 2.302"
-data_publicacao: "1993-05-05"
+data: "1993-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "REVÊ CRITÉRIOS PARA O RECOLHIMENTO COMPULSÓRIO/ENCAIXE OBRIGATÓRIO SOBRE GARANTIA POR FIANÇA BANCÁRIA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2302"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-05-05"
 ementa: "REVÊ CRITÉRIOS PARA O RECOLHIMENTO COMPULSÓRIO/ENCAIXE OBRIGATÓRIO SOBRE GARANTIA POR FIANÇA BANCÁRIA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2302"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.302
 

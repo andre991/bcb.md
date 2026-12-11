@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-149"
+id: "bcb:ato-do-presidente:149"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "149"
 titulo: "ATO-PRESI N. 000149"
-data_publicacao: "1994-12-02"
+data: "1994-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da CONMOVEL - CONSORCIO NACIONAL DE MOTO VEICULOS E ELETRODOMESTICOS S/C LTDA. (CGC 61.400.461/0001-46), com sede em Goiania (GO);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=149"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-02"
 ementa: "I - decretar a liquidacao extrajudicial da CONMOVEL - CONSORCIO NACIONAL DE MOTO VEICULOS E ELETRODOMESTICOS S/C LTDA. (CGC 61.400.461/0001-46), com sede em Goiania (GO);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=149"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000149
 

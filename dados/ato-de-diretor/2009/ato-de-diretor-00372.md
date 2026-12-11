@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-372"
+id: "bcb:ato-de-diretor:372"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "372"
 titulo: "ATO-DE-DIRETOR N. 000372"
-data_publicacao: "2009-03-18"
+data: "2009-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar Moises Boutros Khouri, carteira de identidade 01.722.638-2 - IFP/RJ e CPF 030.424.727-87, das funções de liquidante da empresa CARAVELLO S.A. - DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS, Em liquidação extrajudicial, (CNPJ 33.767.039/0001-98), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=372"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-18"
 ementa: "I - dispensar Moises Boutros Khouri, carteira de identidade 01.722.638-2 - IFP/RJ e CPF 030.424.727-87, das funções de liquidante da empresa CARAVELLO S.A. - DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS, Em liquidação extrajudicial, (CNPJ 33.767.039/0001-98), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=372"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000372
 

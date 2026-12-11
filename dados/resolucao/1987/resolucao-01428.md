@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1428"
+id: "bcb:resolucao:1428"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1428"
 titulo: "Resolução Nº 1.428"
-data_publicacao: "1987-12-15"
+data: "1987-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza os bancos comerciais, de investimento e as sociedades corretoras de títulos e valores mobiliários a praticar operações de compra e venda no mercado físico de ouro, por conta própria ou de terceiros."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1428"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-12-15"
 ementa: "Autoriza os bancos comerciais, de investimento e as sociedades corretoras de títulos e valores mobiliários a praticar operações de compra e venda no mercado físico de ouro, por conta própria ou de terceiros."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1428"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.428
 

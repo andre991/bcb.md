@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3539"
+id: "bcb:resolucao:3539"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3539"
 titulo: "Resolução Nº 3.539"
-data_publicacao: "2008-02-28"
+data: "2008-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine regras sobre o empréstimo de valores mobiliários por câmaras e prestadores de serviços de compensação e de liquidação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3539"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-02-28"
 ementa: "Redefine regras sobre o empréstimo de valores mobiliários por câmaras e prestadores de serviços de compensação e de liquidação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3539"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.539
 

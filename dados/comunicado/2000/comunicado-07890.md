@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7890"
+id: "bcb:comunicado:7890"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7890"
 titulo: "COMUNICADO N. 007890"
-data_publicacao: "2000-10-02"
+data: "2000-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco General Motors S.A. e na GM Leasing S.A. - Arrendamento Mercantil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7890"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-10-02"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco General Motors S.A. e na GM Leasing S.A. - Arrendamento Mercantil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7890"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007890
 

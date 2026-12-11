@@ -1,15 +1,20 @@
 ---
-id: "circular-2768"
+id: "bcb:circular:2768"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2768"
 titulo: "Circular Nº 2.768"
-data_publicacao: "1997-07-16"
+data: "1997-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a remessa mensal de informações relativas a clientes, com vistas à implementação do sistema Central de Risco de Crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2768"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-07-16"
 ementa: "Estabelece procedimentos para a remessa mensal de informações relativas a clientes, com vistas à implementação do sistema Central de Risco de Crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2768"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.768
 

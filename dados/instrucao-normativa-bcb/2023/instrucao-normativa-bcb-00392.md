@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-392"
+id: "bcb:instrucao-normativa-bcb:392"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "392"
 titulo: "Instrução Normativa BCB N° 392"
-data_publicacao: "2023-06-13"
+data: "2023-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o calendário para os pontos de controle do processo de disponibilização de notificação da API Webhook do Open Finance pelas detentoras de conta Divulga o calendário para os pontos de controle do processo de disponibilização de notificação da API Webhook do Open Finance pelas detentoras de conta"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=392"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-06-13"
 ementa: "Divulga o calendário para os pontos de controle do processo de disponibilização de notificação da API Webhook do Open Finance pelas detentoras de conta Divulga o calendário para os pontos de controle do processo de disponibilização de notificação da API Webhook do Open Finance pelas detentoras de conta"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=392"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 392
 

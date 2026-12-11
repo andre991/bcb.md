@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-189"
+id: "bcb:ato-do-presidente:189"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "189"
 titulo: "ATO-PRESI N. 000189"
-data_publicacao: "1995-01-25"
+data: "1995-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "nomear para compor a Comissao de Inquerito no BANCO DO ESTADO DE SAO PAULO S.A., com sede em Sao Paulo (SP), ora sob regime de administracao especial temporaria, os Srs. PAULO ROBERTO BUCHAIM (matricula n. 8.174.706-3) e PAULO ROBERTO SIGNORETTE DA SILVA (matricula n. 8.177.024-3), ambos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=189"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-25"
 ementa: "nomear para compor a Comissao de Inquerito no BANCO DO ESTADO DE SAO PAULO S.A., com sede em Sao Paulo (SP), ora sob regime de administracao especial temporaria, os Srs. PAULO ROBERTO BUCHAIM (matricula n. 8.174.706-3) e PAULO ROBERTO SIGNORETTE DA SILVA (matricula n. 8.177.024-3), ambos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=189"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000189
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31156"
+id: "bcb:comunicado:31156"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31156"
 titulo: "Comunicado N° 31.156"
-data_publicacao: "2017-09-05"
+data: "2017-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o canal a ser utilizado para remessa de informações que possam afetar a reputação das pessoas especificadas nos incisos I e II do art. 1º da Resolução nº 4.567, de 27.4.2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31156"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-09-05"
 ementa: "Divulga o canal a ser utilizado para remessa de informações que possam afetar a reputação das pessoas especificadas nos incisos I e II do art. 1º da Resolução nº 4.567, de 27.4.2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31156"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.156
 

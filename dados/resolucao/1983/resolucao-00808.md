@@ -1,15 +1,20 @@
 ---
-id: "resolucao-808"
+id: "bcb:resolucao:808"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "808"
 titulo: "Resolução Nº 808"
-data_publicacao: "1983-03-10"
+data: "1983-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "IOF - IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE HULHA EM BRUTO, A GRANEL OU MOINHA DE CARBONATO NEUTRO DE SODIO - REDUCAO PARA 12% E 15% DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO DE DIVERSOS OUTROS PRODUTOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=808"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-03-10"
 ementa: "IOF - IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE HULHA EM BRUTO, A GRANEL OU MOINHA DE CARBONATO NEUTRO DE SODIO - REDUCAO PARA 12% E 15% DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO DE DIVERSOS OUTROS PRODUTOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=808"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 808
 

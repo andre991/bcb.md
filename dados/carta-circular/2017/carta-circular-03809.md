@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3809"
+id: "bcb:carta-circular:3809"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3809"
 titulo: "Carta Circular N° 3.809"
-data_publicacao: "2017-03-10"
+data: "2017-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera função de título contábil no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif), relativo a registro de depósitos para liquidação de ajustes e de posições em sistemas de compensação e de liquidação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3809"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-03-10"
 ementa: "Altera função de título contábil no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif), relativo a registro de depósitos para liquidação de ajustes e de posições em sistemas de compensação e de liquidação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3809"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.809
 

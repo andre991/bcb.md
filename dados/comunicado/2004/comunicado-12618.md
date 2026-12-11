@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12618"
+id: "bcb:comunicado:12618"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12618"
 titulo: "COMUNICADO N. 012618"
-data_publicacao: "2004-10-26"
+data: "2004-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção da Microinvest S.A. Sociedade de Crédito a Microempreendedor"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12618"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-10-26"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção da Microinvest S.A. Sociedade de Crédito a Microempreendedor"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12618"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012618
 

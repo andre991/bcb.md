@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5702"
+id: "bcb:comunicado:5702"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5702"
 titulo: "COMUNICADO N. 005702"
-data_publicacao: "1997-07-08"
+data: "1997-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 05, 06 e 07 de ju- lho de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5702"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-07-08"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 05, 06 e 07 de ju- lho de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5702"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005702
 

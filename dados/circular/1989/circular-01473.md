@@ -1,15 +1,20 @@
 ---
-id: "circular-1473"
+id: "bcb:circular:1473"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1473"
 titulo: "Circular Nº 1.473"
-data_publicacao: "1989-04-14"
+data: "1989-04-14"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe que as operações de EGF de algodão, milho e soja podem ser formalizadas ao amparo dos recursos obrigatórios."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1473"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-04-14"
 ementa: "Dispõe que as operações de EGF de algodão, milho e soja podem ser formalizadas ao amparo dos recursos obrigatórios."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1473"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.473
 

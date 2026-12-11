@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44482"
+id: "bcb:comunicado:44482"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44482"
 titulo: "Comunicado N° 44.482"
-data_publicacao: "2026-01-06"
+data: "2026-01-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 3, 4 e 5 de janeiro de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44482"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-01-06"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 3, 4 e 5 de janeiro de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44482"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.482
 

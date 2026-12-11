@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14735"
+id: "bcb:comunicado:14735"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14735"
 titulo: "COMUNICADO N. 014735"
-data_publicacao: "2006-08-02"
+data: "2006-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 01 de agosto de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14735"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-08-02"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 01 de agosto de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14735"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014735
 

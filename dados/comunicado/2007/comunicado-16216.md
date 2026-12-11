@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16216"
+id: "bcb:comunicado:16216"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16216"
 titulo: "COMUNICADO N. 016216"
-data_publicacao: "2007-10-25"
+data: "2007-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16216"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-10-25"
 ementa: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16216"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016216
 

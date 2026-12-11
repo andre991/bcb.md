@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-135"
+id: "bcb:instrucao-normativa-bcb:135"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "135"
 titulo: "Instrução Normativa BCB N° 135"
-data_publicacao: "2021-07-26"
+data: "2021-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Leiaute e as Instruções de Preenchimento do documento 3040 - Dados de Risco de Crédito, do Sistema de Informações de Créditos (SCR), de que tratam a Circular nº 3.870, de 19 de dezembro de 2017, e a Carta Circular nº 3.869, de 19 de março de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=135"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-07-26"
 ementa: "Altera o Leiaute e as Instruções de Preenchimento do documento 3040 - Dados de Risco de Crédito, do Sistema de Informações de Créditos (SCR), de que tratam a Circular nº 3.870, de 19 de dezembro de 2017, e a Carta Circular nº 3.869, de 19 de março de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=135"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 135
 

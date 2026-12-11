@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1366"
+id: "bcb:ato-do-presidente:1366"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1366"
 titulo: "Ato do Presidente N° 1.366"
-data_publicacao: "2024-08-14"
+data: "2024-08-14"
 orgao: "Banco Central do Brasil"
+resumo: "Encerra a liquidação extrajudicial do Banco Nacional S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1366"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-08-14"
 ementa: "Encerra a liquidação extrajudicial do Banco Nacional S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1366"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.366
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-164"
+id: "bcb:resolucao:164"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "164"
 titulo: "Resolução Nº 164"
-data_publicacao: "1970-11-24"
+data: "1970-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDOS DE INVESTIMENTOS - PERMISSAO PARA APLICACAO EM LETRAS DE CAMBIO DE ACEITE DE INSTITUICOES FINANCEIRAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=164"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-11-24"
 ementa: "FUNDOS DE INVESTIMENTOS - PERMISSAO PARA APLICACAO EM LETRAS DE CAMBIO DE ACEITE DE INSTITUICOES FINANCEIRAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=164"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 164
 

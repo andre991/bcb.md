@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7920"
+id: "bcb:comunicado:7920"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7920"
 titulo: "COMUNICADO N. 007920"
-data_publicacao: "2000-10-17"
+data: "2000-10-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Credit Lyonnais Financeira S.A. - Credito, Financiamento e Investimento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7920"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-10-17"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Credit Lyonnais Financeira S.A. - Credito, Financiamento e Investimento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7920"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007920
 

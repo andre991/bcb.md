@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15648"
+id: "bcb:comunicado:15648"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15648"
 titulo: "COMUNICADO N. 015648"
-data_publicacao: "2007-05-02"
+data: "2007-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica instruções às instituições financeiras para o recebimento de multas e de outros valores devidos ao Banco Central do Brasil por pes- soas físicas e jurídicas não deten- toras de conta Reservas Bancárias."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15648"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-05-02"
 ementa: "Comunica instruções às instituições financeiras para o recebimento de multas e de outros valores devidos ao Banco Central do Brasil por pes- soas físicas e jurídicas não deten- toras de conta Reservas Bancárias."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15648"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015648
 

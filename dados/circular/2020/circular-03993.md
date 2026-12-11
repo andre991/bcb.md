@@ -1,15 +1,20 @@
 ---
-id: "circular-3993"
+id: "bcb:circular:3993"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3993"
 titulo: "Circular N° 3.993"
-data_publicacao: "2020-03-23"
+data: "2020-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.916, de 22 de novembro de 2018, que define as regras do recolhimento compulsório sobre recursos a prazo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3993"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-23"
 ementa: "Altera a Circular nº 3.916, de 22 de novembro de 2018, que define as regras do recolhimento compulsório sobre recursos a prazo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3993"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.993
 

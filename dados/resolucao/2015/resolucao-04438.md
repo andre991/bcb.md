@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4438"
+id: "bcb:resolucao:4438"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4438"
 titulo: "Resolução N° 4.438"
-data_publicacao: "2015-09-24"
+data: "2015-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento anexo à Resolução nº 2.424, de 1º de outubro de 1997, que disciplina a constituição e o funcionamento de Fundos de Aposentadoria Programada Individual (FAPI) e dispõe sobre a instituição de Planos de Incentivo à Aposentadoria Programada Individual."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4438"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-09-24"
 ementa: "Altera o Regulamento anexo à Resolução nº 2.424, de 1º de outubro de 1997, que disciplina a constituição e o funcionamento de Fundos de Aposentadoria Programada Individual (FAPI) e dispõe sobre a instituição de Planos de Incentivo à Aposentadoria Programada Individual."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4438"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.438
 

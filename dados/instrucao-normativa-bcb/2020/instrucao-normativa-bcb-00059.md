@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-59"
+id: "bcb:instrucao-normativa-bcb:59"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "59"
 titulo: "Instrução Normativa BCB N° 59"
-data_publicacao: "2020-12-16"
+data: "2020-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para aferição do cumprimento da exigibilidade de aplicação de depósitos à vista, captados pelas instituições financeiras, em operações de microcrédito produtivo orientado, e estabelece procedimentos para a remessa de informações relativas às mencionadas operações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=59"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-16"
 ementa: "Divulga procedimentos para aferição do cumprimento da exigibilidade de aplicação de depósitos à vista, captados pelas instituições financeiras, em operações de microcrédito produtivo orientado, e estabelece procedimentos para a remessa de informações relativas às mencionadas operações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=59"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 59
 

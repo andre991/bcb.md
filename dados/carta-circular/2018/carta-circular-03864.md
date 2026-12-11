@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3864"
+id: "bcb:carta-circular:3864"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3864"
 titulo: "Carta Circular N° 3.864"
-data_publicacao: "2018-01-31"
+data: "2018-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a redação da Carta Circular nº 3.848, de 15 de dezembro de 2017, que divulga instruções para o registro de operações de crédito contratadas ao amparo do art. 5º, § 1º e do art. 5º, § 2º, inciso II, da Resolução nº 4.589, de 29 de junho de 2017, no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3864"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-01-31"
 ementa: "Altera a redação da Carta Circular nº 3.848, de 15 de dezembro de 2017, que divulga instruções para o registro de operações de crédito contratadas ao amparo do art. 5º, § 1º e do art. 5º, § 2º, inciso II, da Resolução nº 4.589, de 29 de junho de 2017, no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3864"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.864
 

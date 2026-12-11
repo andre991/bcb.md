@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9442"
+id: "bcb:comunicado:9442"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9442"
 titulo: "COMUNICADO N. 009442"
-data_publicacao: "2002-04-25"
+data: "2002-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Santos S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9442"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-25"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Santos S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9442"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009442
 

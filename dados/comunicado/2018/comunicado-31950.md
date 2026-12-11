@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31950"
+id: "bcb:comunicado:31950"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31950"
 titulo: "Comunicado N° 31.950"
-data_publicacao: "2018-04-30"
+data: "2018-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os componentes prefixados da Taxa de Juros dos Fundos Constitucionais (TFC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31950"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-04-30"
 ementa: "Divulga os componentes prefixados da Taxa de Juros dos Fundos Constitucionais (TFC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31950"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.950
 

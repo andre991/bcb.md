@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4003"
+id: "bcb:carta-circular:4003"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4003"
 titulo: "Carta Circular N° 4.003"
-data_publicacao: "2020-02-04"
+data: "2020-02-04"
 orgao: "Banco Central do Brasil"
+resumo: "Cria, altera e exclui rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional para registro dos depósitos de poupança."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4003"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-02-04"
 ementa: "Cria, altera e exclui rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional para registro dos depósitos de poupança."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4003"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.003
 

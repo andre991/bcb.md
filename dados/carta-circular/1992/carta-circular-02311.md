@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2311"
+id: "bcb:carta-circular:2311"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2311"
 titulo: "Carta Circular Nº 2.311"
-data_publicacao: "1992-09-01"
+data: "1992-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE ACERCA DA FORMA DE ATUALIZACAO DOS LIMITES MINIMOS DE CAPITAL REALIZADO E PATRIMONIO LIQUIDO, ESTABELECIDA PELO ART. 1. DA RESOLUCAO N. 1.933, DE 30.06.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2311"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-01"
 ementa: "ESCLARECE ACERCA DA FORMA DE ATUALIZACAO DOS LIMITES MINIMOS DE CAPITAL REALIZADO E PATRIMONIO LIQUIDO, ESTABELECIDA PELO ART. 1. DA RESOLUCAO N. 1.933, DE 30.06.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2311"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.311
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22951"
+id: "bcb:comunicado:22951"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22951"
 titulo: "Comunicado Nº 22.951"
-data_publicacao: "2012-09-17"
+data: "2012-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Morgan Stanley Corretora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22951"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-09-17"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Morgan Stanley Corretora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22951"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.951
 

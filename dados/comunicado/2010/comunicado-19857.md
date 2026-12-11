@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19857"
+id: "bcb:comunicado:19857"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19857"
 titulo: "COMUNICADO N. 019857"
-data_publicacao: "2010-06-24"
+data: "2010-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica publicação de nova versão do Catálogo de Mensagens e de Arquivos da RSFN e do Dicionário de Domínios."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19857"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-24"
 ementa: "Comunica publicação de nova versão do Catálogo de Mensagens e de Arquivos da RSFN e do Dicionário de Domínios."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19857"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019857
 

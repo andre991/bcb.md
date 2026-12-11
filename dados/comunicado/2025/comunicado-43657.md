@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43657"
+id: "bcb:comunicado:43657"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43657"
 titulo: "Comunicado N° 43.657"
-data_publicacao: "2025-08-12"
+data: "2025-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a cessação da liquidação extrajudicial da Disbrave Administradora de Consórcios Ltda. - Em liquidação extrajudicial e a dispensa do liquidante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43657"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-08-12"
 ementa: "Comunica a cessação da liquidação extrajudicial da Disbrave Administradora de Consórcios Ltda. - Em liquidação extrajudicial e a dispensa do liquidante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43657"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.657
 

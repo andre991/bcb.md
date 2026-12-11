@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18304"
+id: "bcb:comunicado:18304"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18304"
 titulo: "COMUNICADO N. 018304"
-data_publicacao: "2009-04-07"
+data: "2009-04-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes na participação do controle societário da Servopa Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18304"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-07"
 ementa: "Divulga Declaração de Propósito de pretendentes na participação do controle societário da Servopa Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18304"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018304
 

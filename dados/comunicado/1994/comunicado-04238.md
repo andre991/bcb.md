@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4238"
+id: "bcb:comunicado:4238"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4238"
 titulo: "COMUNICADO N. 004238"
-data_publicacao: "1994-10-20"
+data: "1994-10-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga credenciamento de empresa de transporte aereo internacional nos ter- mos do Comunicado DECAM n. 1.025, de 10.07.87."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4238"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-20"
 ementa: "Divulga credenciamento de empresa de transporte aereo internacional nos ter- mos do Comunicado DECAM n. 1.025, de 10.07.87."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4238"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004238
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-432"
+id: "bcb:resolucao:432"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "432"
 titulo: "Resolução Nº 432"
-data_publicacao: "1977-06-23"
+data: "1977-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "EMPRESTIMOS EXTERNOS - DEPOSITOS EM MOEDA ESTRANGEIRA JUNTO A BANCOS AUTORIZADOS A OPERAR EM CAMBIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=432"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-06-23"
 ementa: "EMPRESTIMOS EXTERNOS - DEPOSITOS EM MOEDA ESTRANGEIRA JUNTO A BANCOS AUTORIZADOS A OPERAR EM CAMBIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=432"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 432
 

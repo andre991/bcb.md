@@ -1,15 +1,20 @@
 ---
-id: "circular-3655"
+id: "bcb:circular:3655"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3655"
 titulo: "Circular Nº 3.655"
-data_publicacao: "2013-03-27"
+data: "2013-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "Define e consolida as regras da exigibilidade adicional sobre depósitos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3655"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-27"
 ementa: "Define e consolida as regras da exigibilidade adicional sobre depósitos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3655"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.655
 

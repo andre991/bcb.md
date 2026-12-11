@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3206"
+id: "bcb:resolucao:3206"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3206"
 titulo: "Resolução Nº 3.206"
-data_publicacao: "2004-06-24"
+data: "2004-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre alterações no Regulamento do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3206"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-06-24"
 ementa: "Dispõe sobre alterações no Regulamento do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3206"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.206
 

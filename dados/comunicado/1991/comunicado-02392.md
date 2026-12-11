@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2392"
+id: "bcb:comunicado:2392"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2392"
 titulo: "COMUNICADO N. 002392"
-data_publicacao: "1991-05-09"
+data: "1991-05-09"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O CANCELAMENTO DE CERTIFICADO DE REGISTRO"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2392"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-09"
 ementa: "COMUNICA O CANCELAMENTO DE CERTIFICADO DE REGISTRO"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2392"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002392
 

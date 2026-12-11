@@ -1,15 +1,20 @@
 ---
-id: "circular-1141"
+id: "bcb:circular:1141"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1141"
 titulo: "Circular Nº 1.141"
-data_publicacao: "1987-03-13"
+data: "1987-03-13"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - FUNDO DE DESENVOLVIMENTO RURAL (FDR) - CREDITO RURAL - ENCARGOS FINANCEIROS APLICAVEIS AOS FINANCIAMENTOS RURAIS, PREVISTOS NA RESOLUCAO 1266, DE 27/02/87 - ESCLARECIMENTOS COMPLEMENTARES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1141"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-13"
 ementa: "CREDITO RURAL - FUNDO DE DESENVOLVIMENTO RURAL (FDR) - CREDITO RURAL - ENCARGOS FINANCEIROS APLICAVEIS AOS FINANCIAMENTOS RURAIS, PREVISTOS NA RESOLUCAO 1266, DE 27/02/87 - ESCLARECIMENTOS COMPLEMENTARES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1141"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.141
 

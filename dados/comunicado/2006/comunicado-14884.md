@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14884"
+id: "bcb:comunicado:14884"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14884"
 titulo: "COMUNICADO N. 014884"
-data_publicacao: "2006-09-19"
+data: "2006-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 16, 17 e 18 de setembro de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14884"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-09-19"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 16, 17 e 18 de setembro de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14884"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014884
 

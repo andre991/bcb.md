@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3011"
+id: "bcb:carta-circular:3011"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3011"
 titulo: "Carta Circular Nº 3.011"
-data_publicacao: "2002-04-19"
+data: "2002-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre o acesso ao Sistema Especial de Liquidação e de Custódia (Selic) por outras redes que não a Rede do Sistema Financeiro Nacional (RSFN)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3011"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-19"
 ementa: "Esclarece sobre o acesso ao Sistema Especial de Liquidação e de Custódia (Selic) por outras redes que não a Rede do Sistema Financeiro Nacional (RSFN)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3011"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.011
 

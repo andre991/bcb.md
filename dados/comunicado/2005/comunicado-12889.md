@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12889"
+id: "bcb:comunicado:12889"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12889"
 titulo: "COMUNICADO N. 012889"
-data_publicacao: "2005-01-18"
+data: "2005-01-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar autorização de funcionamento de cooperativa de crédito, em consonância com o disposto no § 2º do artigo 26 do Regulamento Anexo à Resolução 3.106, de 25 de junho de 2003."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12889"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-01-18"
 ementa: "Divulga intenção de cancelar autorização de funcionamento de cooperativa de crédito, em consonância com o disposto no § 2º do artigo 26 do Regulamento Anexo à Resolução 3.106, de 25 de junho de 2003."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12889"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012889
 

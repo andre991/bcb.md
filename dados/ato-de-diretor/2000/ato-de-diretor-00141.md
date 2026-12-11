@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-141"
+id: "bcb:ato-de-diretor:141"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "141"
 titulo: "ATO-DE-DIRETOR N. 000141"
-data_publicacao: "2000-02-08"
+data: "2000-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO na empresa CONSORCIO NACIONAL APIS S/C LTDA. - Em Liquidacao Extrajudicial (CNPJ n. 49.134.018/0001-75), com sede em Londrina (PR), COMISSAO composta por NADJA LIMA MENEZES (matricula n. 7.306.719-9), na funcao de Presidente, ELVIRA MARIANE SCHULZ (matricula n. 2.876.922-8) e TYRSO MEIRELES NETO (matricula n. 9.377.629-2), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=141"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-02-08"
 ementa: "nomear, para proceder a INQUERITO na empresa CONSORCIO NACIONAL APIS S/C LTDA. - Em Liquidacao Extrajudicial (CNPJ n. 49.134.018/0001-75), com sede em Londrina (PR), COMISSAO composta por NADJA LIMA MENEZES (matricula n. 7.306.719-9), na funcao de Presidente, ELVIRA MARIANE SCHULZ (matricula n. 2.876.922-8) e TYRSO MEIRELES NETO (matricula n. 9.377.629-2), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=141"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000141
 

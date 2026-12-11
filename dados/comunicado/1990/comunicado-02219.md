@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2219"
+id: "bcb:comunicado:2219"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2219"
 titulo: "COMUNICADO N. 002219"
-data_publicacao: "1990-11-01"
+data: "1990-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA ESCLARECIMENTO QUANTO A REMUNE- RACAO DE CONSULTAS ATRAVES DE TERMINAIS ELETRONICOS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2219"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-01"
 ementa: "DIVULGA ESCLARECIMENTO QUANTO A REMUNE- RACAO DE CONSULTAS ATRAVES DE TERMINAIS ELETRONICOS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2219"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002219
 

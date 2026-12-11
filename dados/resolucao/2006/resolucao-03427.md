@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3427"
+id: "bcb:resolucao:3427"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3427"
 titulo: "Resolução Nº 3.427"
-data_publicacao: "2006-12-21"
+data: "2006-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece, como política a ser observada no mercado de valores mobiliários, e como orientação geral das atividades finalísticas da CVM, a adoção de um modelo de regulação e supervisão baseado em risco, com a implantação de um Sistema de Supervisão Baseada em Risco do mercado de valores mobiliários - SBR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3427"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-12-21"
 ementa: "Estabelece, como política a ser observada no mercado de valores mobiliários, e como orientação geral das atividades finalísticas da CVM, a adoção de um modelo de regulação e supervisão baseado em risco, com a implantação de um Sistema de Supervisão Baseada em Risco do mercado de valores mobiliários - SBR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3427"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.427
 

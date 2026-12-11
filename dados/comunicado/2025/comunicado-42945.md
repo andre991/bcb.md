@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42945"
+id: "bcb:comunicado:42945"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42945"
 titulo: "Comunicado N° 42.945"
-data_publicacao: "2025-03-14"
+data: "2025-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42945"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-03-14"
 ementa: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42945"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.945
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44560"
+id: "bcb:comunicado:44560"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44560"
 titulo: "Comunicado N° 44.560"
-data_publicacao: "2026-01-19"
+data: "2026-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44560"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-01-19"
 ementa: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44560"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.560
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43971"
+id: "bcb:comunicado:43971"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43971"
 titulo: "Comunicado N° 43.971"
-data_publicacao: "2025-10-06"
+data: "2025-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 3 de outubro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43971"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-06"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 3 de outubro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43971"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.971
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1857"
+id: "bcb:resolucao:1857"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1857"
 titulo: "Resolução Nº 1.857"
-data_publicacao: "1991-08-15"
+data: "1991-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza o Banco Central do Brasil a instituir e regulamentar encaixe obrigatório sobre recursos captados por caixas econômicas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1857"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-15"
 ementa: "Autoriza o Banco Central do Brasil a instituir e regulamentar encaixe obrigatório sobre recursos captados por caixas econômicas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1857"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.857
 

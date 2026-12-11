@@ -1,15 +1,20 @@
 ---
-id: "circular-2845"
+id: "bcb:circular:2845"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2845"
 titulo: "Circular Nº 2.845"
-data_publicacao: "1998-10-21"
+data: "1998-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o regulamento que rege o pagamento das importações brasileiras a prazo de até 360 dias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2845"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-10-21"
 ementa: "Altera o regulamento que rege o pagamento das importações brasileiras a prazo de até 360 dias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2845"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.845
 

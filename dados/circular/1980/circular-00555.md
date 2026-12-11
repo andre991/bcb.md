@@ -1,15 +1,20 @@
 ---
-id: "circular-555"
+id: "bcb:circular:555"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "555"
 titulo: "Circular Nº 555"
-data_publicacao: "1980-07-18"
+data: "1980-07-18"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA - PROAGRO - DISPENSA DA OBRIGATORIEDADE DE ADESAO SOB CONDICAO DE O MUTUARIO COMPROVAR EXISTENCIA DE SEGURO RURAL OBRIGATORIO OU FACULTATIVO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=555"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-07-18"
 ementa: "PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA - PROAGRO - DISPENSA DA OBRIGATORIEDADE DE ADESAO SOB CONDICAO DE O MUTUARIO COMPROVAR EXISTENCIA DE SEGURO RURAL OBRIGATORIO OU FACULTATIVO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=555"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 555
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-117"
+id: "bcb:instrucao-normativa-bcb:117"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "117"
 titulo: "Instrução Normativa BCB N° 117"
-data_publicacao: "2021-06-23"
+data: "2021-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 33, de 29 de outubro de 2020, que estabelece os procedimentos para a remessa do Documento 5050 (DRO - Demonstrativo de Risco Operacional)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=117"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-23"
 ementa: "Altera a Instrução Normativa BCB nº 33, de 29 de outubro de 2020, que estabelece os procedimentos para a remessa do Documento 5050 (DRO - Demonstrativo de Risco Operacional)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=117"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 117
 

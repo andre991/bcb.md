@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3648"
+id: "bcb:carta-circular:3648"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3648"
 titulo: "Carta Circular Nº 3.648"
-data_publicacao: "2014-03-28"
+data: "2014-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para o registro de dispensa de remessa do documento de código 4150 – Estatística Econômico-Financeira (EstFin) e de seu cancelamento, pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3648"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-03-28"
 ementa: "Divulga procedimentos para o registro de dispensa de remessa do documento de código 4150 – Estatística Econômico-Financeira (EstFin) e de seu cancelamento, pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3648"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.648
 

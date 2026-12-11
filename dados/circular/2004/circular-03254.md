@@ -1,15 +1,20 @@
 ---
-id: "circular-3254"
+id: "bcb:circular:3254"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3254"
 titulo: "Circular Nº 3.254"
-data_publicacao: "2004-08-31"
+data: "2004-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para liquidação interbancária de cheques de valor igual ou superior ao VLB-Cheque, define esse valor, fixa o prazo máximo de bloqueio do depósito desses cheques e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3254"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-08-31"
 ementa: "Estabelece procedimentos para liquidação interbancária de cheques de valor igual ou superior ao VLB-Cheque, define esse valor, fixa o prazo máximo de bloqueio do depósito desses cheques e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3254"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.254
 

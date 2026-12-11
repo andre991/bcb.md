@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16032"
+id: "bcb:comunicado:16032"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16032"
 titulo: "COMUNICADO N. 016032"
-data_publicacao: "2007-08-24"
+data: "2007-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Investnorte Corretora de Valores Mobiliários e Câmbio Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e/ou ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16032"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-08-24"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Investnorte Corretora de Valores Mobiliários e Câmbio Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e/ou ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16032"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016032
 

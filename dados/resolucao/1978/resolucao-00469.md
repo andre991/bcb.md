@@ -1,15 +1,20 @@
 ---
-id: "resolucao-469"
+id: "bcb:resolucao:469"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "469"
 titulo: "Resolução Nº 469"
-data_publicacao: "1978-04-07"
+data: "1978-04-07"
 orgao: "Banco Central do Brasil"
+resumo: "BANCO CENTRAL DO BRASIL - SERVICOS DE ADMINISTRACAO. CONSOLIDACAO, CODIFICACAO E PADRONIZACAO DE NORMAS. INSTITUCIONALIZACAO DO MNI. MANUAL DE NORMAS E INSTRUCOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=469"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-04-07"
 ementa: "BANCO CENTRAL DO BRASIL - SERVICOS DE ADMINISTRACAO. CONSOLIDACAO, CODIFICACAO E PADRONIZACAO DE NORMAS. INSTITUCIONALIZACAO DO MNI. MANUAL DE NORMAS E INSTRUCOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=469"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 469
 

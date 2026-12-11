@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22421"
+id: "bcb:comunicado:22421"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22421"
 titulo: "Comunicado Nº 22.421"
-data_publicacao: "2012-05-07"
+data: "2012-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores, em aditamento ao Comunicado 020694, de 4.3.2011, a incidência da indisponibilidade sobre os bens de administradores da Atrium Participações, Consultoria e Administração Ltda. - Em liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22421"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-07"
 ementa: "Comunica às instituições financeiras e bolsas de valores, em aditamento ao Comunicado 020694, de 4.3.2011, a incidência da indisponibilidade sobre os bens de administradores da Atrium Participações, Consultoria e Administração Ltda. - Em liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22421"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.421
 

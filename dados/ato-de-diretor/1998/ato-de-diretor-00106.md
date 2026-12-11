@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-106"
+id: "bcb:ato-de-diretor:106"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "106"
 titulo: "ATO-DE-DIRETOR N. 000106"
-data_publicacao: "1998-10-13"
+data: "1998-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o INQUERITO a que procedeu na empresa MILBANCO LEASING S.A. ARRENDAMENTO MERCANTIL (CGC N. 25.707.993/0001-67), em liquidacao extrajudicial, com sede em Belo Horizonte (MG)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=106"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-10-13"
 ementa: "arquivar o INQUERITO a que procedeu na empresa MILBANCO LEASING S.A. ARRENDAMENTO MERCANTIL (CGC N. 25.707.993/0001-67), em liquidacao extrajudicial, com sede em Belo Horizonte (MG)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=106"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000106
 

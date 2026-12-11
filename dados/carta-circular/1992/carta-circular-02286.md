@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2286"
+id: "bcb:carta-circular:2286"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2286"
 titulo: "Carta Circular Nº 2.286"
-data_publicacao: "1992-06-16"
+data: "1992-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "CRIA CODIGOS DESTINADOS A CLASSIFICACAO DE OPERACOES DE CAMBIO RELATIVAS A EXPORTACOES FINANCIADAS, PARA FINS DA ESTATISTICA NACIONAL DAS OPERACOES DE CAMBIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2286"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-06-16"
 ementa: "CRIA CODIGOS DESTINADOS A CLASSIFICACAO DE OPERACOES DE CAMBIO RELATIVAS A EXPORTACOES FINANCIADAS, PARA FINS DA ESTATISTICA NACIONAL DAS OPERACOES DE CAMBIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2286"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.286
 

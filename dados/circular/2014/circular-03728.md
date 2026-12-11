@@ -1,15 +1,20 @@
 ---
-id: "circular-3728"
+id: "bcb:circular:3728"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3728"
 titulo: "Circular Nº 3.728"
-data_publicacao: "2014-11-17"
+data: "2014-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o Extrato do Registro de Informações no Banco Central do Brasil (Sistema Registrato)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3728"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-11-17"
 ementa: "Institui o Extrato do Registro de Informações no Banco Central do Brasil (Sistema Registrato)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3728"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.728
 

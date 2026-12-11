@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5156"
+id: "bcb:comunicado:5156"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5156"
 titulo: "COMUNICADO N. 005156"
-data_publicacao: "1996-06-07"
+data: "1996-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Finan- ceiras e Bolsas de Valores o ar- q u ivamento dos Inqueritos da BRASBANCO DTVM LTDA. e do BRAS- BANCO S.A. BANCO COMERCAL, e le- vantamento do gravame de indispo- nibilidade de bens de ex-adminis- tradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5156"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-07"
 ementa: "Comunica as Instituicoes Finan- ceiras e Bolsas de Valores o ar- q u ivamento dos Inqueritos da BRASBANCO DTVM LTDA. e do BRAS- BANCO S.A. BANCO COMERCAL, e le- vantamento do gravame de indispo- nibilidade de bens de ex-adminis- tradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5156"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005156
 

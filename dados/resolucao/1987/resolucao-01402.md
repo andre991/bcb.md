@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1402"
+id: "bcb:resolucao:1402"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1402"
 titulo: "Resolução Nº 1.402"
-data_publicacao: "1987-09-30"
+data: "1987-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "EXIGIBILIDADE DE APLICACAO NO CREDITO RURAL - PROPOE A PRORROGACAO DO PRAZO PARA O AJUSTE DAS POSICOES DO MANUAL DO CREDITO RURAL (MCR) 18, RELATIVAS AO MES DE AGOSTO DE 1987, PARA 30/11/87, COINCIDENTEMENTE COM O DAS POSICOES DE SETEMBRO/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1402"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-09-30"
 ementa: "EXIGIBILIDADE DE APLICACAO NO CREDITO RURAL - PROPOE A PRORROGACAO DO PRAZO PARA O AJUSTE DAS POSICOES DO MANUAL DO CREDITO RURAL (MCR) 18, RELATIVAS AO MES DE AGOSTO DE 1987, PARA 30/11/87, COINCIDENTEMENTE COM O DAS POSICOES DE SETEMBRO/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1402"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.402
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2380"
+id: "bcb:circular:2380"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2380"
 titulo: "Circular Nº 2.380"
-data_publicacao: "1993-11-18"
+data: "1993-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina o art. 2º do Regulamento anexo à Resolução nº 1.914, de 11.03.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2380"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-11-18"
 ementa: "Disciplina o art. 2º do Regulamento anexo à Resolução nº 1.914, de 11.03.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2380"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.380
 

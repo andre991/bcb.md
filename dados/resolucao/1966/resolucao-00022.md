@@ -1,15 +1,20 @@
 ---
-id: "resolucao-22"
+id: "bcb:resolucao:22"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "22"
 titulo: "Resolução Nº 22"
-data_publicacao: "1966-04-04"
+data: "1966-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "FIXACAO DA TAXA DE FISCALIZACAO PARA OS ESTABELECIMENTOS BANCARIOS E SOCIEDADES DE CREDITO FINANCIAMENTO E INVESTIMENTOS PARA AS COOPERATIVAS DE CREDITO E AS QUE MANTEM SECAO DE CREDITO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=22"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-04-04"
 ementa: "FIXACAO DA TAXA DE FISCALIZACAO PARA OS ESTABELECIMENTOS BANCARIOS E SOCIEDADES DE CREDITO FINANCIAMENTO E INVESTIMENTOS PARA AS COOPERATIVAS DE CREDITO E AS QUE MANTEM SECAO DE CREDITO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=22"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 22
 

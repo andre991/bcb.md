@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16884"
+id: "bcb:comunicado:16884"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16884"
 titulo: "COMUNICADO N. 016884"
-data_publicacao: "2008-05-12"
+data: "2008-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito Mútuo dos Empresários do Município de Guarulhos e Região - Sicredi Empresários de Guarulhos SP"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16884"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-12"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito Mútuo dos Empresários do Município de Guarulhos e Região - Sicredi Empresários de Guarulhos SP"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16884"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016884
 

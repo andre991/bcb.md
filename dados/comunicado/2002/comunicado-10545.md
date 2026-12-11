@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10545"
+id: "bcb:comunicado:10545"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10545"
 titulo: "COMUNICADO N. 010545"
-data_publicacao: "2002-12-18"
+data: "2002-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda conjugado com leilão de compra de moeda estrangeira no mercado interbancário de câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10545"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-18"
 ementa: "Divulga a realização de leilão de venda conjugado com leilão de compra de moeda estrangeira no mercado interbancário de câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10545"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010545
 

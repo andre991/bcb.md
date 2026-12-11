@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14169"
+id: "bcb:comunicado:14169"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14169"
 titulo: "COMUNICADO N. 014169"
-data_publicacao: "2006-02-10"
+data: "2006-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a publicação de nova versão do Dicionário de Domínios e a alteração da relação de mensagens associadas às grades de horários do Sistema de Pagamentos Brasileiro - SPB."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14169"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-02-10"
 ementa: "Comunica a publicação de nova versão do Dicionário de Domínios e a alteração da relação de mensagens associadas às grades de horários do Sistema de Pagamentos Brasileiro - SPB."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14169"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014169
 

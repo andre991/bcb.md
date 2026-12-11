@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1799"
+id: "bcb:resolucao:1799"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1799"
 titulo: "Resolução Nº 1.799"
-data_publicacao: "1991-02-27"
+data: "1991-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE ENCARGOS FINANCEIROS PARA OPERAÇÕES DE CRÉDITO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1799"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-27"
 ementa: "ESTABELECE ENCARGOS FINANCEIROS PARA OPERAÇÕES DE CRÉDITO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1799"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.799
 

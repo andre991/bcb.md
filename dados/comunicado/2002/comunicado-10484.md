@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10484"
+id: "bcb:comunicado:10484"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10484"
 titulo: "COMUNICADO N. 010484"
-data_publicacao: "2002-12-05"
+data: "2002-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargos de direção no Banco Toyota do Brasil S.A e Toyota Leasing do Brasil S.A. Arrendamento Mercantil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10484"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-05"
 ementa: "Divulga Declaração de Propósito de pretendente a cargos de direção no Banco Toyota do Brasil S.A e Toyota Leasing do Brasil S.A. Arrendamento Mercantil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10484"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010484
 

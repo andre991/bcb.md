@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-554"
+id: "bcb:resolucao-bcb:554"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "554"
 titulo: "Resolução BCB N° 554"
-data_publicacao: "2026-03-24"
+data: "2026-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o regulamento anexo à Resolução BCB nº 195, de 3 de março de 2022, que regulamenta o funcionamento do Sistema de Pagamentos Instantâneos – SPI e da Conta Pagamentos Instantâneos – Conta PI no Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=554"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-24"
 ementa: "Altera o regulamento anexo à Resolução BCB nº 195, de 3 de março de 2022, que regulamenta o funcionamento do Sistema de Pagamentos Instantâneos – SPI e da Conta Pagamentos Instantâneos – Conta PI no Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=554"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 554
 

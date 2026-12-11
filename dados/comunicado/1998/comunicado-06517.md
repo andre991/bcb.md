@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6517"
+id: "bcb:comunicado:6517"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6517"
 titulo: "COMUNICADO N. 006517"
-data_publicacao: "1998-12-16"
+data: "1998-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Define os procedimentos a serem observados nos dias 24 e 31 de dezembro de 1998, rela- tivamente as operacoes de cambio e respec- tivos registros no SISBACEN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6517"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-12-16"
 ementa: "Define os procedimentos a serem observados nos dias 24 e 31 de dezembro de 1998, rela- tivamente as operacoes de cambio e respec- tivos registros no SISBACEN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6517"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006517
 

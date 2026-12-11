@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4053"
+id: "bcb:carta-circular:4053"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4053"
 titulo: "Carta Circular N° 4.053"
-data_publicacao: "2020-05-22"
+data: "2020-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Anexo II à Carta Circular nº 3.611, de 2 de setembro de 2013, que divulga os títulos e subtítulos do Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif), utilizados como base de cálculo das contribuições ordinárias e especiais das instituições associadas ao Fundo Garantidor de Crédito (FGC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4053"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-22"
 ementa: "Altera o Anexo II à Carta Circular nº 3.611, de 2 de setembro de 2013, que divulga os títulos e subtítulos do Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif), utilizados como base de cálculo das contribuições ordinárias e especiais das instituições associadas ao Fundo Garantidor de Crédito (FGC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4053"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.053
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2557"
+id: "bcb:circular:2557"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2557"
 titulo: "Circular Nº 2.557"
-data_publicacao: "1995-04-20"
+data: "1995-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 2º da Circular nº 1.584, de 22.02.90 - Motivo de devolução nº 61."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2557"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-04-20"
 ementa: "Altera o art. 2º da Circular nº 1.584, de 22.02.90 - Motivo de devolução nº 61."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2557"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.557
 

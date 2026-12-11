@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20785"
+id: "bcb:comunicado:20785"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20785"
 titulo: "COMUNICADO N. 020785"
-data_publicacao: "2011-03-24"
+data: "2011-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de agência de turismo cuja autorização para operar no mercado de câmbio expirará em 25 de abril de 2011."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20785"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-24"
 ementa: "Divulga nome de agência de turismo cuja autorização para operar no mercado de câmbio expirará em 25 de abril de 2011."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20785"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020785
 

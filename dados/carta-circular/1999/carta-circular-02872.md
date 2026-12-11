@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2872"
+id: "bcb:carta-circular:2872"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2872"
 titulo: "Carta Circular Nº 2.872"
-data_publicacao: "1999-09-29"
+data: "1999-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca do atendimento dos limites minimos de capital realizado e patrimonio liquido das instituicoes financeiras e demais instituicoes autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2872"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-09-29"
 ementa: "Esclarece acerca do atendimento dos limites minimos de capital realizado e patrimonio liquido das instituicoes financeiras e demais instituicoes autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2872"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.872
 

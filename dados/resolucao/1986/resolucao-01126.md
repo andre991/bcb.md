@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1126"
+id: "bcb:resolucao:1126"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1126"
 titulo: "Resolução Nº 1.126"
-data_publicacao: "1986-05-15"
+data: "1986-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES RELATIVAS A UMA QUOTA DE DUZENTAS TONELADAS DE FIO DE NAILON 66 SINGELO, NAO TEXTURIZADO, CODIGO TAB 51-01-16-01, 51-01-1-11 E NALADI - VALIDADE DESTA RESOLUCAO: DE 24/04/86 ATE 23/07/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1126"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-05-15"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES RELATIVAS A UMA QUOTA DE DUZENTAS TONELADAS DE FIO DE NAILON 66 SINGELO, NAO TEXTURIZADO, CODIGO TAB 51-01-16-01, 51-01-1-11 E NALADI - VALIDADE DESTA RESOLUCAO: DE 24/04/86 ATE 23/07/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1126"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.126
 

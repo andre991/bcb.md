@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10257"
+id: "bcb:comunicado:10257"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10257"
 titulo: "COMUNICADO N. 010257"
-data_publicacao: "2002-10-14"
+data: "2002-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a atuacao do Banco Central do Brasil no Mercado de Cambio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10257"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-14"
 ementa: "Divulga a atuacao do Banco Central do Brasil no Mercado de Cambio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10257"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010257
 

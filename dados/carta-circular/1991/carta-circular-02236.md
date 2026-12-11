@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2236"
+id: "bcb:carta-circular:2236"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2236"
 titulo: "Carta Circular Nº 2.236"
-data_publicacao: "1991-12-04"
+data: "1991-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Exclui títulos e subtítulos do COSIF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2236"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-04"
 ementa: "Exclui títulos e subtítulos do COSIF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2236"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.236
 

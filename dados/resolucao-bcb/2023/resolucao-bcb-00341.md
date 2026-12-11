@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-341"
+id: "bcb:resolucao-bcb:341"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "341"
 titulo: "Resolução BCB N° 341"
-data_publicacao: "2023-09-21"
+data: "2023-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Quadro I – Atos públicos de liberação com nível de risco III, constante do Anexo à Resolução BCB nº 317, de 27 de abril de 2023, que fixa prazos máximos para a decisão administrativa dos pedidos de atos públicos de liberação da atividade econômica requeridos ao Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=341"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-09-21"
 ementa: "Altera o Quadro I – Atos públicos de liberação com nível de risco III, constante do Anexo à Resolução BCB nº 317, de 27 de abril de 2023, que fixa prazos máximos para a decisão administrativa dos pedidos de atos públicos de liberação da atividade econômica requeridos ao Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=341"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 341
 

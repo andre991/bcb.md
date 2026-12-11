@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1081"
+id: "bcb:resolucao:1081"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1081"
 titulo: "Resolução Nº 1.081"
-data_publicacao: "1986-01-30"
+data: "1986-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "ENDIVIDAMENTO PUBLICO - PROPOSTA DE ALTERACAO DA RESOLUCAO 1010, DE 02/05/85 - PROPOE QUE SEJA AUTORIZADA A RENOVACAO DO PRINCIPAL DE DEBITOS DO SETOR PUBLICO JUNTO AS INSTITUICOES FINANCEIRAS, COM VENCIMENTOS FIXADOS A PARTIR DO CORRENTE EXERCICIO, NAS MESMAS CONDICOES QUE VIGORARAM PARA O ANO DE 1985 - REVOGACAO DA RESOLUCAO 1012, DE 14/05/85."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1081"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-01-30"
 ementa: "ENDIVIDAMENTO PUBLICO - PROPOSTA DE ALTERACAO DA RESOLUCAO 1010, DE 02/05/85 - PROPOE QUE SEJA AUTORIZADA A RENOVACAO DO PRINCIPAL DE DEBITOS DO SETOR PUBLICO JUNTO AS INSTITUICOES FINANCEIRAS, COM VENCIMENTOS FIXADOS A PARTIR DO CORRENTE EXERCICIO, NAS MESMAS CONDICOES QUE VIGORARAM PARA O ANO DE 1985 - REVOGACAO DA RESOLUCAO 1012, DE 14/05/85."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1081"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.081
 

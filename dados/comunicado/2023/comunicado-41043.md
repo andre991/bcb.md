@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41043"
+id: "bcb:comunicado:41043"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41043"
 titulo: "Comunicado N° 41.043"
-data_publicacao: "2023-12-19"
+data: "2023-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 16, 17 e 18 de dezembro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41043"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-12-19"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 16, 17 e 18 de dezembro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41043"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.043
 

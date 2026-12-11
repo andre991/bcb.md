@@ -1,15 +1,20 @@
 ---
-id: "circular-2831"
+id: "bcb:circular:2831"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2831"
 titulo: "Circular Nº 2.831"
-data_publicacao: "1998-08-13"
+data: "1998-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a restituição de recursos recolhidos ao Tesouro Nacional, correspondentes a contas de depósitos não recadastradas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2831"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-13"
 ementa: "Divulga condições para a restituição de recursos recolhidos ao Tesouro Nacional, correspondentes a contas de depósitos não recadastradas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2831"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.831
 

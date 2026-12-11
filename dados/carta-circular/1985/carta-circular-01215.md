@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1215"
+id: "bcb:carta-circular:1215"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1215"
 titulo: "Carta Circular Nº 1.215"
-data_publicacao: "1985-05-22"
+data: "1985-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "RELACIONA PESSOAS FISICAS E JURIDICAS IMPEDIDAS DE PARTICIPAR DE OPERACOES DE CREDITO DE QUALQUER MODALIDADE, COMO TOMADORAS OU INTERVENIENTES, NA FORMA DO MCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1215"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-05-22"
 ementa: "RELACIONA PESSOAS FISICAS E JURIDICAS IMPEDIDAS DE PARTICIPAR DE OPERACOES DE CREDITO DE QUALQUER MODALIDADE, COMO TOMADORAS OU INTERVENIENTES, NA FORMA DO MCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1215"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.215
 

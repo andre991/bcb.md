@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11910"
+id: "bcb:comunicado:11910"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11910"
 titulo: "COMUNICADO N. 011910"
-data_publicacao: "2004-02-18"
+data: "2004-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cifra S.A. Crédito, Financiamento e Investimento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11910"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-02-18"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cifra S.A. Crédito, Financiamento e Investimento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11910"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011910
 

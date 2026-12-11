@@ -1,15 +1,20 @@
 ---
-id: "circular-1167"
+id: "bcb:circular:1167"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1167"
 titulo: "Circular Nº 1.167"
-data_publicacao: "1987-05-07"
+data: "1987-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDO NACIONAL DE DESENVOLVIMENTO (FND) - REVISAO DO CRITERIO DE REMUNERACAO DE SUAS APLICACOES FINANCEIRAS. SOLICITA QUE SUAS APLICACOES SEJAM REMUNERADAS COM RENTABILIDADE IDENTICA A DAS LETRAS DO BANCO CENTRAL (LBC), ACRESCIDA DE JUROS DE 6% AO ANO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1167"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-05-07"
 ementa: "FUNDO NACIONAL DE DESENVOLVIMENTO (FND) - REVISAO DO CRITERIO DE REMUNERACAO DE SUAS APLICACOES FINANCEIRAS. SOLICITA QUE SUAS APLICACOES SEJAM REMUNERADAS COM RENTABILIDADE IDENTICA A DAS LETRAS DO BANCO CENTRAL (LBC), ACRESCIDA DE JUROS DE 6% AO ANO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1167"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.167
 

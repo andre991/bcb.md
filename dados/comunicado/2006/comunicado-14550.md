@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14550"
+id: "bcb:comunicado:14550"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14550"
 titulo: "COMUNICADO N. 014550"
-data_publicacao: "2006-05-30"
+data: "2006-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Rio Bananal - Sicoob Rio Bananal, em transformação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14550"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-05-30"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Rio Bananal - Sicoob Rio Bananal, em transformação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14550"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014550
 

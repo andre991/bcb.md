@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1771"
+id: "bcb:resolucao:1771"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1771"
 titulo: "Resolução Nº 1.771"
-data_publicacao: "1990-11-28"
+data: "1990-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "INCLUI AS LETRAS DO BANCO CENTRAL (LBC) NO LIMITE DAS OPERAÇÕES DA LINHA ESPECIAL DE LIQUIDEZ INSTITUÍDA PELA RESOLUÇÃO Nº 1.717, DE 29.05.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1771"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-28"
 ementa: "INCLUI AS LETRAS DO BANCO CENTRAL (LBC) NO LIMITE DAS OPERAÇÕES DA LINHA ESPECIAL DE LIQUIDEZ INSTITUÍDA PELA RESOLUÇÃO Nº 1.717, DE 29.05.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1771"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.771
 

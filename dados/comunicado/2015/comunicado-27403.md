@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27403"
+id: "bcb:comunicado:27403"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27403"
 titulo: "Comunicado Nº 27.403"
-data_publicacao: "2015-03-10"
+data: "2015-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados da Fronteira Sul RS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27403"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-10"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados da Fronteira Sul RS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27403"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.403
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2992"
+id: "bcb:carta-circular:2992"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2992"
 titulo: "Carta Circular Nº 2.992"
-data_publicacao: "2002-01-04"
+data: "2002-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga esclarecimento quanto a aptidao para realizar, em ambiente de producao, as atividades testadas e divulga modelo da declaracao de aptidao, conforme artigos 3. e 5., respectivamente, da Circular 3.060, de 2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2992"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-04"
 ementa: "Divulga esclarecimento quanto a aptidao para realizar, em ambiente de producao, as atividades testadas e divulga modelo da declaracao de aptidao, conforme artigos 3. e 5., respectivamente, da Circular 3.060, de 2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2992"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.992
 

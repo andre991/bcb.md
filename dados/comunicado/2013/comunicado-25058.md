@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25058"
+id: "bcb:comunicado:25058"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25058"
 titulo: "Comunicado Nº 25.058"
-data_publicacao: "2013-12-31"
+data: "2013-12-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o percentual e o limite máximo de taxa de juros para utilização em contratos de financiamento prefixados celebrados no âmbito do Sistema Financeiro da Habitação (SFH), de que trata a Resolução 3.409, de 2006, ambos relativos ao mês de janeiro de 2014"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25058"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-31"
 ementa: "Divulga o percentual e o limite máximo de taxa de juros para utilização em contratos de financiamento prefixados celebrados no âmbito do Sistema Financeiro da Habitação (SFH), de que trata a Resolução 3.409, de 2006, ambos relativos ao mês de janeiro de 2014"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25058"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.058
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2267"
+id: "bcb:resolucao:2267"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2267"
 titulo: "Resolução Nº 2.267"
-data_publicacao: "1996-03-29"
+data: "1996-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a auditoria independente nas instituições financeiras, demais entidades autorizadas a funcionar pelo Banco Central do Brasil, fundos de investimento constituídos nas modalidades regulamentadas pelo referido Órgão e administradoras de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2267"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-03-29"
 ementa: "Dispõe sobre a auditoria independente nas instituições financeiras, demais entidades autorizadas a funcionar pelo Banco Central do Brasil, fundos de investimento constituídos nas modalidades regulamentadas pelo referido Órgão e administradoras de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2267"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.267
 

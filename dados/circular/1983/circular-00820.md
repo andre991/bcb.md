@@ -1,15 +1,20 @@
 ---
-id: "circular-820"
+id: "bcb:circular:820"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "820"
 titulo: "Circular Nº 820"
-data_publicacao: "1983-10-11"
+data: "1983-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMAS AGROINDUSTRIAIS - PRORROGACAO DE PRINCIPAL E ENCARGOS FINANCEIROS DOS MUTUARIOS PREJUDICADOS PELA ESTIAGEM."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=820"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-10-11"
 ementa: "PROGRAMAS AGROINDUSTRIAIS - PRORROGACAO DE PRINCIPAL E ENCARGOS FINANCEIROS DOS MUTUARIOS PREJUDICADOS PELA ESTIAGEM."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=820"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 820
 

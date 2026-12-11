@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27587"
+id: "bcb:comunicado:27587"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27587"
 titulo: "Comunicado Nº 27.587"
-data_publicacao: "2015-04-02"
+data: "2015-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão da Região de Iturama Ltda., Sicoob Credirama."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27587"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-02"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão da Região de Iturama Ltda., Sicoob Credirama."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27587"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.587
 

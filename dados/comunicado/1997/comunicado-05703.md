@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5703"
+id: "bcb:comunicado:5703"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5703"
 titulo: "COMUNICADO N. 005703"
-data_publicacao: "1997-07-08"
+data: "1997-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Finan- ceiras e Bolsas de Valores soli- citacao de autoridade judiciaria."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5703"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-07-08"
 ementa: "Transmite as Instituicoes Finan- ceiras e Bolsas de Valores soli- citacao de autoridade judiciaria."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5703"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005703
 

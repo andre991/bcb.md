@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5907"
+id: "bcb:comunicado:5907"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5907"
 titulo: "COMUNICADO N. 005907"
-data_publicacao: "1997-11-14"
+data: "1997-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteracoes na relacao de agencias de turismo e meios de hospedagem de turismo cre- denciados a operar no Mercado de Cambio de Taxas Flutuantes."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5907"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-14"
 ementa: "Divulga alteracoes na relacao de agencias de turismo e meios de hospedagem de turismo cre- denciados a operar no Mercado de Cambio de Taxas Flutuantes."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5907"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005907
 

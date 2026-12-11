@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2432"
+id: "bcb:carta-circular:2432"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2432"
 titulo: "Carta Circular Nº 2.432"
-data_publicacao: "1994-01-03"
+data: "1994-01-03"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as instrucoes relativas ao fornecimento de informacoes ao sistema Registro Comum de Operacoes Rurais (RECOR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2432"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-01-03"
 ementa: "Altera as instrucoes relativas ao fornecimento de informacoes ao sistema Registro Comum de Operacoes Rurais (RECOR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2432"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.432
 

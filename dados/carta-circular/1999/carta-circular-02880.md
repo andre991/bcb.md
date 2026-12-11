@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2880"
+id: "bcb:carta-circular:2880"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2880"
 titulo: "Carta Circular Nº 2.880"
-data_publicacao: "1999-11-18"
+data: "1999-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre condicoes a serem observadas na formalizacao de operacoes ao amparo do Programa de Incentivo a Mecanizacao, ao Resfriamento e ao Transporte Granelizado da Producao de Leite (PROLEITE), de que trata a Resolucao n. 2.618, de 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2880"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-18"
 ementa: "Esclarece sobre condicoes a serem observadas na formalizacao de operacoes ao amparo do Programa de Incentivo a Mecanizacao, ao Resfriamento e ao Transporte Granelizado da Producao de Leite (PROLEITE), de que trata a Resolucao n. 2.618, de 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2880"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.880
 

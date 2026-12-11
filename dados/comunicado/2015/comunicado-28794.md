@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28794"
+id: "bcb:comunicado:28794"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28794"
 titulo: "Comunicado N° 28.794"
-data_publicacao: "2015-11-27"
+data: "2015-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Alfa S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28794"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-11-27"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Alfa S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28794"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.794
 

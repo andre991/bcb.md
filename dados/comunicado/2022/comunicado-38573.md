@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38573"
+id: "bcb:comunicado:38573"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38573"
 titulo: "Comunicado N° 38.573"
-data_publicacao: "2022-04-26"
+data: "2022-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38573"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-04-26"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38573"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.573
 

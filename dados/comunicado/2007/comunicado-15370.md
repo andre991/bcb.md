@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15370"
+id: "bcb:comunicado:15370"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15370"
 titulo: "COMUNICADO N. 015370"
-data_publicacao: "2007-02-23"
+data: "2007-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Santander Brasil S.A. Corretora de Títulos e Valores Mobiliários"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15370"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-02-23"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Santander Brasil S.A. Corretora de Títulos e Valores Mobiliários"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15370"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015370
 

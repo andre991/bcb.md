@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2781"
+id: "bcb:comunicado:2781"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2781"
 titulo: "COMUNICADO N. 002781"
-data_publicacao: "1992-04-01"
+data: "1992-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "PRESTA ESCLARECIMENTOS SOBRE A MOVIMEN- TACAO DE CONTA CORRENTE DE DEPOSITOS DE NAO-RESIDENTES NO PAIS, DE QUE TRATA A CARTA-CIRCULAR N. 5, DE 27.02.69."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2781"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-04-01"
 ementa: "PRESTA ESCLARECIMENTOS SOBRE A MOVIMEN- TACAO DE CONTA CORRENTE DE DEPOSITOS DE NAO-RESIDENTES NO PAIS, DE QUE TRATA A CARTA-CIRCULAR N. 5, DE 27.02.69."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2781"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002781
 

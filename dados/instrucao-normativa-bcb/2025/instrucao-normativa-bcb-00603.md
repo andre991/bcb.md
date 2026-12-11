@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-603"
+id: "bcb:instrucao-normativa-bcb:603"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "603"
 titulo: "Instrução Normativa BCB N° 603"
-data_publicacao: "2025-03-28"
+data: "2025-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece a forma de correção do saldo diário das operações de crédito rural que possuem componente de taxa de juros pós-fixado disposto na Seção 3 (Despesas), do Capítulo 2 (Condições Básicas), do Manual de Crédito Rural (MCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=603"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-03-28"
 ementa: "Estabelece a forma de correção do saldo diário das operações de crédito rural que possuem componente de taxa de juros pós-fixado disposto na Seção 3 (Despesas), do Capítulo 2 (Condições Básicas), do Manual de Crédito Rural (MCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=603"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 603
 

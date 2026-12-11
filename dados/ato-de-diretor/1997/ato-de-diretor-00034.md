@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-34"
+id: "bcb:ato-de-diretor:34"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "34"
 titulo: "ATO-DE-DIRETOR N. 000034"
-data_publicacao: "1997-04-17"
+data: "1997-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO na empresa SPLIT CORRETORA DE MER- CADORIAS LTDA. (CGC n. 67.483.727/0001-48), com sede em Sao Paulo (SP), COMISSAO composta pelo Sr. PAULO GARCIA DE ANDRADE (matricula n. 8.107.180-9), na funcao de Presidente, e pelos Srs. RAIMUNDO AU- GUSTO COSTA FILHO (matricula n. 8.473.428-0) e MARCIA DE ANDRADE COR- REA DO CARMO (matricula n. 6.771.925-2), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=34"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-04-17"
 ementa: "nomear, para proceder a INQUERITO na empresa SPLIT CORRETORA DE MER- CADORIAS LTDA. (CGC n. 67.483.727/0001-48), com sede em Sao Paulo (SP), COMISSAO composta pelo Sr. PAULO GARCIA DE ANDRADE (matricula n. 8.107.180-9), na funcao de Presidente, e pelos Srs. RAIMUNDO AU- GUSTO COSTA FILHO (matricula n. 8.473.428-0) e MARCIA DE ANDRADE COR- REA DO CARMO (matricula n. 6.771.925-2), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=34"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000034
 

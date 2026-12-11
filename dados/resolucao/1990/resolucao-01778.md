@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1778"
+id: "bcb:resolucao:1778"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1778"
 titulo: "Resolução Nº 1.778"
-data_publicacao: "1990-12-19"
+data: "1990-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Veda a concessão de autorização para operar com consórcio de automóveis, camionetas e utilitários, a constituição de novos grupos e a venda de cotas novas e vagas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1778"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-19"
 ementa: "Veda a concessão de autorização para operar com consórcio de automóveis, camionetas e utilitários, a constituição de novos grupos e a venda de cotas novas e vagas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1778"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.778
 

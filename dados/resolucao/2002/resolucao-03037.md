@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3037"
+id: "bcb:resolucao:3037"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3037"
 titulo: "Resolução Nº 3.037"
-data_publicacao: "2002-10-30"
+data: "2002-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga e altera dispositivos do MCR que consideram como falta grave, de forma genérica e automática, o descumprimento de determinações nele referidas e dispõe sobre o exame, caso a caso, pelo Banco Central do Brasil, da gravidade de infrações cometidas pelas instituições financeiras e demais instituições por ele autorizadas a funcionar."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3037"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-30"
 ementa: "Revoga e altera dispositivos do MCR que consideram como falta grave, de forma genérica e automática, o descumprimento de determinações nele referidas e dispõe sobre o exame, caso a caso, pelo Banco Central do Brasil, da gravidade de infrações cometidas pelas instituições financeiras e demais instituições por ele autorizadas a funcionar."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3037"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.037
 

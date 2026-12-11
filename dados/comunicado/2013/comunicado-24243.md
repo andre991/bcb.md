@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24243"
+id: "bcb:comunicado:24243"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24243"
 titulo: "Comunicado Nº 24.243"
-data_publicacao: "2013-07-25"
+data: "2013-07-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 21 de agosto de 2013, a autorização para operar no mercado de câmbio detida pela Travel Turismo e Câmbio Ltda. -EPP perderá a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24243"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-07-25"
 ementa: "Divulga que, em 21 de agosto de 2013, a autorização para operar no mercado de câmbio detida pela Travel Turismo e Câmbio Ltda. -EPP perderá a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24243"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.243
 

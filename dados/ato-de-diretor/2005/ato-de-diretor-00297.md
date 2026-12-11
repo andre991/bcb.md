@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-297"
+id: "bcb:ato-de-diretor:297"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "297"
 titulo: "ATO-DE-DIRETOR N. 000297"
-data_publicacao: "2005-05-12"
+data: "2005-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "I - designar, para proceder a INQUÉRITO na ADMINISTRADORA DE CONSÓRCIOS CURITIBA S/C LTDA., em liquidação extrajudicial (CNPJ 68.707.173/0001-88), situada em Curitiba (PR), COMISSÃO composta por Raimundo Nonato Almeida Filho (matrícula 8.393.928-8), na função de Presidente, Ronaldo Sérgio Gonçalves (matrícula 8.770.092-1), na função de Relator e Tyrso Meireles Neto (matrícula 9.377.629-2), como Secretário, todos servidores do Banco Central do Brasil;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=297"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-05-12"
 ementa: "I - designar, para proceder a INQUÉRITO na ADMINISTRADORA DE CONSÓRCIOS CURITIBA S/C LTDA., em liquidação extrajudicial (CNPJ 68.707.173/0001-88), situada em Curitiba (PR), COMISSÃO composta por Raimundo Nonato Almeida Filho (matrícula 8.393.928-8), na função de Presidente, Ronaldo Sérgio Gonçalves (matrícula 8.770.092-1), na função de Relator e Tyrso Meireles Neto (matrícula 9.377.629-2), como Secretário, todos servidores do Banco Central do Brasil;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=297"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000297
 

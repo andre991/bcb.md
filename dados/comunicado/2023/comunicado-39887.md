@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39887"
+id: "bcb:comunicado:39887"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39887"
 titulo: "Comunicado N° 39.887"
-data_publicacao: "2023-03-08"
+data: "2023-03-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de pessoas com interesse em integrar o grupo de controle de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 17 de fevereiro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39887"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-03-08"
 ementa: "Divulga nomes de pessoas com interesse em integrar o grupo de controle de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 17 de fevereiro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39887"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.887
 

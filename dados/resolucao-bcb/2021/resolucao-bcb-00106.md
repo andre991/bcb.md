@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-106"
+id: "bcb:resolucao-bcb:106"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "106"
 titulo: "Resolução BCB N° 106"
-data_publicacao: "2021-06-17"
+data: "2021-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento anexo à Circular nº 3.743, de 8 de janeiro de 2015, para acrescentar determinadas avaliações ao rol de documentos necessários à instrução dos pedidos de autorização."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=106"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-17"
 ementa: "Altera o Regulamento anexo à Circular nº 3.743, de 8 de janeiro de 2015, para acrescentar determinadas avaliações ao rol de documentos necessários à instrução dos pedidos de autorização."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=106"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 106
 

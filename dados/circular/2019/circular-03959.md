@@ -1,15 +1,20 @@
 ---
-id: "circular-3959"
+id: "bcb:circular:3959"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3959"
 titulo: "Circular N° 3.959"
-data_publicacao: "2019-09-04"
+data: "2019-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos para elaboração e divulgação de demonstrações financeiras pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3959"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-09-04"
 ementa: "Dispõe sobre os procedimentos para elaboração e divulgação de demonstrações financeiras pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3959"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.959
 

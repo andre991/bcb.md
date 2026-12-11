@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2674"
+id: "bcb:comunicado:2674"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2674"
 titulo: "COMUNICADO N. 002674"
-data_publicacao: "1992-01-09"
+data: "1992-01-09"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA SUSPENSAO DE IMPEDIMENTO PARA PRATICA DE OPERACOES DE CREDITO RURAL E AGROINDUSTRIAL - DETERMINACAO JUDICIAL."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2674"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-09"
 ementa: "COMUNICA SUSPENSAO DE IMPEDIMENTO PARA PRATICA DE OPERACOES DE CREDITO RURAL E AGROINDUSTRIAL - DETERMINACAO JUDICIAL."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2674"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002674
 

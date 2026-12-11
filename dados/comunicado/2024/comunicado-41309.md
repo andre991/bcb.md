@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41309"
+id: "bcb:comunicado:41309"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41309"
 titulo: "Comunicado N° 41.309"
-data_publicacao: "2024-03-01"
+data: "2024-03-01"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41309"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-03-01"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41309"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.309
 

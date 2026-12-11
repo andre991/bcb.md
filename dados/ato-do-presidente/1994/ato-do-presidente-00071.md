@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-71"
+id: "bcb:ato-do-presidente:71"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "71"
 titulo: "ATO-PRESI N. 000071"
-data_publicacao: "1994-08-02"
+data: "1994-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO na GARAVELO & CIA., com sede em Sao Paulo (SP), ora sob regime de Liquidacao Extrajudicial, a comissao composta pela Sra. ELIANA CONTI DOS SANTOS (matricula n. 8.804.888-1), na funcao de Presidente e pelos Srs. LUIZ CARLOS SALES (matricula n. 6.445.248-4) e JOAO BAPTISTA DE LIMA FERREIRA (matricula n. 4.755.858-X), todos funcionarios do Banco Central do Brasil, lotados na Delegacia Regional em Sao Paulo (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=71"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-02"
 ementa: "nomear, para proceder a INQUERITO na GARAVELO & CIA., com sede em Sao Paulo (SP), ora sob regime de Liquidacao Extrajudicial, a comissao composta pela Sra. ELIANA CONTI DOS SANTOS (matricula n. 8.804.888-1), na funcao de Presidente e pelos Srs. LUIZ CARLOS SALES (matricula n. 6.445.248-4) e JOAO BAPTISTA DE LIMA FERREIRA (matricula n. 4.755.858-X), todos funcionarios do Banco Central do Brasil, lotados na Delegacia Regional em Sao Paulo (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=71"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000071
 

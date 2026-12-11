@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5141"
+id: "bcb:resolucao-cmn:5141"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5141"
 titulo: "Resolução CMN N° 5.141"
-data_publicacao: "2024-06-26"
+data: "2024-06-26"
 orgao: "Conselho Monetário Nacional"
+resumo: "Fixa o índice de preços a ser adotado para fins da nova sistemática de meta para a inflação estabelecida pelo Decreto nº 12.079, de 26 de junho de 2024, bem como a meta para a inflação e seu intervalo de tolerância, aplicáveis a partir de 1º de janeiro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5141"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-06-26"
 ementa: "Fixa o índice de preços a ser adotado para fins da nova sistemática de meta para a inflação estabelecida pelo Decreto nº 12.079, de 26 de junho de 2024, bem como a meta para a inflação e seu intervalo de tolerância, aplicáveis a partir de 1º de janeiro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5141"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.141
 

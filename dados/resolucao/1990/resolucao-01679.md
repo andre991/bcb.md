@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1679"
+id: "bcb:resolucao:1679"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1679"
 titulo: "Resolução Nº 1.679"
-data_publicacao: "1990-01-31"
+data: "1990-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE NORMAS PARA INTERMEDIAÇÃO DAS SOCIEDADES CORRETORAS NAS OPERAÇÕES DE CÂMBIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1679"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-01-31"
 ementa: "ESTABELECE NORMAS PARA INTERMEDIAÇÃO DAS SOCIEDADES CORRETORAS NAS OPERAÇÕES DE CÂMBIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1679"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.679
 

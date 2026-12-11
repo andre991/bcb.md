@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3643"
+id: "bcb:resolucao:3643"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3643"
 titulo: "Resolução Nº 3.643"
-data_publicacao: "2008-11-26"
+data: "2008-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha especial de crédito para o financiamento da aquisição de Cédula de Produto Rural (CPR) com recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3643"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-11-26"
 ementa: "Institui linha especial de crédito para o financiamento da aquisição de Cédula de Produto Rural (CPR) com recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3643"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.643
 

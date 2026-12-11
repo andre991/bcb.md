@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31779"
+id: "bcb:comunicado:31779"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31779"
 titulo: "Comunicado N° 31.779"
-data_publicacao: "2018-03-19"
+data: "2018-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga comunicado do Grupo de Ação Financeira contra a Lavagem de Dinheiro e o Financiamento do Terrorismo (GAFI/FATF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31779"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-19"
 ementa: "Divulga comunicado do Grupo de Ação Financeira contra a Lavagem de Dinheiro e o Financiamento do Terrorismo (GAFI/FATF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31779"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.779
 

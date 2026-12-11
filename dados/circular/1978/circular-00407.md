@@ -1,15 +1,20 @@
 ---
-id: "circular-407"
+id: "bcb:circular:407"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "407"
 titulo: "Circular Nº 407"
-data_publicacao: "1978-11-29"
+data: "1978-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas a serem observadas nas transações relativas à aquisição, pelos bancos comerciais, de créditos oriundos de operações realizadas por bancos de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=407"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-11-29"
 ementa: "Baixa normas a serem observadas nas transações relativas à aquisição, pelos bancos comerciais, de créditos oriundos de operações realizadas por bancos de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=407"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 407
 

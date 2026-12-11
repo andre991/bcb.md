@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14458"
+id: "bcb:comunicado:14458"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14458"
 titulo: "COMUNICADO N. 014458"
-data_publicacao: "2006-05-03"
+data: "2006-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente ao cargo de direção no Hipercard Banco Múltiplo S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14458"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-05-03"
 ementa: "Divulga Declaração de Propósito de pretendente ao cargo de direção no Hipercard Banco Múltiplo S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14458"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014458
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18813"
+id: "bcb:comunicado:18813"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18813"
 titulo: "COMUNICADO N. 018813"
-data_publicacao: "2009-08-17"
+data: "2009-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito dos Médicos e Demais Profissionais da Saúde e de Contabilistas de Lages Ltda. - Unicred Lages, em transformação para cooperativa de crédito de empresários"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18813"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-08-17"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito dos Médicos e Demais Profissionais da Saúde e de Contabilistas de Lages Ltda. - Unicred Lages, em transformação para cooperativa de crédito de empresários"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18813"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018813
 

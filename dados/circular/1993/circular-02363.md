@@ -1,15 +1,20 @@
 ---
-id: "circular-2363"
+id: "bcb:circular:2363"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2363"
 titulo: "Circular Nº 2.363"
-data_publicacao: "1993-09-20"
+data: "1993-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "Suspende os efeitos dos normativos que tratam de IPMF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2363"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-09-20"
 ementa: "Suspende os efeitos dos normativos que tratam de IPMF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2363"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.363
 

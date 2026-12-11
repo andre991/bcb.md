@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37634"
+id: "bcb:comunicado:37634"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37634"
 titulo: "Comunicado N° 37.634"
-data_publicacao: "2021-09-06"
+data: "2021-09-06"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica prazo de implantação em ambiente de produção dos serviços do Catálogo de Serviços do SFN relacionados às Linhas Financeiras de Liquidez (LFL)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37634"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-06"
 ementa: "Comunica prazo de implantação em ambiente de produção dos serviços do Catálogo de Serviços do SFN relacionados às Linhas Financeiras de Liquidez (LFL)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37634"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.634
 

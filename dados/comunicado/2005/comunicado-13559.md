@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13559"
+id: "bcb:comunicado:13559"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13559"
 titulo: "COMUNICADO N. 013559"
-data_publicacao: "2005-07-26"
+data: "2005-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 23, 24 e 25 de julho de 2005."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13559"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-07-26"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 23, 24 e 25 de julho de 2005."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13559"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013559
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39535"
+id: "bcb:comunicado:39535"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39535"
 titulo: "Comunicado N° 39.535"
-data_publicacao: "2022-12-12"
+data: "2022-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39535"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-12-12"
 ementa: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39535"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.535
 

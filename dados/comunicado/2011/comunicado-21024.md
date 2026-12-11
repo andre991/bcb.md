@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21024"
+id: "bcb:comunicado:21024"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21024"
 titulo: "COMUNICADO N. 021024"
-data_publicacao: "2011-05-09"
+data: "2011-05-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Bram - Bradesco Asset Management S.A. Distribuidora de Títulos e Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21024"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-05-09"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Bram - Bradesco Asset Management S.A. Distribuidora de Títulos e Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21024"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021024
 

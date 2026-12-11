@@ -1,15 +1,20 @@
 ---
-id: "resolucao-146"
+id: "bcb:resolucao:146"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "146"
 titulo: "Resolução Nº 146"
-data_publicacao: "1970-05-08"
+data: "1970-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "ELEVACAO DA PROPORCAO DOS RECURSOS ARRECADADOS PARA CONSTITUICAO DOS FUNDOS FISCAIS DE INVESTIMENTO - ALTERACAO DE UM TERCO PARA DOIS TERCOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=146"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-05-08"
 ementa: "ELEVACAO DA PROPORCAO DOS RECURSOS ARRECADADOS PARA CONSTITUICAO DOS FUNDOS FISCAIS DE INVESTIMENTO - ALTERACAO DE UM TERCO PARA DOIS TERCOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=146"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 146
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-17767"
+id: "bcb:comunicado:17767"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17767"
 titulo: "COMUNICADO N. 017767"
-data_publicacao: "2008-12-05"
+data: "2008-12-05"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17767"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-05"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17767"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017767
 

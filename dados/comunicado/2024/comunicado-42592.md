@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42592"
+id: "bcb:comunicado:42592"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42592"
 titulo: "Comunicado N° 42.592"
-data_publicacao: "2024-12-19"
+data: "2024-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42592"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-19"
 ementa: "Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42592"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.592
 

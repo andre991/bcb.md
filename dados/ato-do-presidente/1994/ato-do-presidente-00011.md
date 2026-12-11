@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-11"
+id: "bcb:ato-do-presidente:11"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "11"
 titulo: "ATO-PRESI N. 000011"
-data_publicacao: "1994-03-22"
+data: "1994-03-22"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. MARCOS JOSE TELLES DE MIRANDA das funcoes de liquidante da BARROS E BARROS ADMINISTRADORA DE CONSORCIOS LTDA. - Em Liquidacao Extrajudicial, com sede na cidade do Rio de Ja- neiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=11"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-22"
 ementa: "I - dispensar o Sr. MARCOS JOSE TELLES DE MIRANDA das funcoes de liquidante da BARROS E BARROS ADMINISTRADORA DE CONSORCIOS LTDA. - Em Liquidacao Extrajudicial, com sede na cidade do Rio de Ja- neiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=11"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000011
 

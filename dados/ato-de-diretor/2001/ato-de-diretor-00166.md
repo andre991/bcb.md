@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-166"
+id: "bcb:ato-de-diretor:166"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "166"
 titulo: "ATO-DE-DIRETOR N. 000166"
-data_publicacao: "2001-07-09"
+data: "2001-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido na empresa URUGUAIANA ADMINISTRADORA DE CONSORCIOS LTDA. - Em liquidacao extrajudicial - (CNPJ 90.796.871/0001-56), com sede em Uruguaiana (RS)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=166"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-09"
 ementa: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido na empresa URUGUAIANA ADMINISTRADORA DE CONSORCIOS LTDA. - Em liquidacao extrajudicial - (CNPJ 90.796.871/0001-56), com sede em Uruguaiana (RS)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=166"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000166
 

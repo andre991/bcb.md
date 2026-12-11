@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27763"
+id: "bcb:comunicado:27763"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27763"
 titulo: "Comunicado Nº 27.763"
-data_publicacao: "2015-04-30"
+data: "2015-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Pan S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27763"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-30"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Pan S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27763"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.763
 

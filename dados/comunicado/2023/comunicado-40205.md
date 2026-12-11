@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40205"
+id: "bcb:comunicado:40205"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40205"
 titulo: "Comunicado N° 40.205"
-data_publicacao: "2023-05-24"
+data: "2023-05-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a decisão do valor do Adicional Contracíclico de Capital Principal relativo ao Brasil (ACCPBrasil) e os aspectos nela considerados, conforme Regulamento anexo à Resolução BCB nº 173, de 9 de dezembro de 2021 (\"Regulamento do Comef\")."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40205"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-05-24"
 ementa: "Divulga a decisão do valor do Adicional Contracíclico de Capital Principal relativo ao Brasil (ACCPBrasil) e os aspectos nela considerados, conforme Regulamento anexo à Resolução BCB nº 173, de 9 de dezembro de 2021 (\"Regulamento do Comef\")."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40205"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.205
 

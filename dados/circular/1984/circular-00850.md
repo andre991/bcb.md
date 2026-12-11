@@ -1,15 +1,20 @@
 ---
-id: "circular-850"
+id: "bcb:circular:850"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "850"
 titulo: "Circular Nº 850"
-data_publicacao: "1984-03-14"
+data: "1984-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "REMESSAS FINANCEIRAS PARA O EXTERIOR - SERA TAMBEM OBJETO DE DEPOSITOS NO BANCO CENTRAL O VALOR DE TODAS AS OPERACOES DE CAMBIO QUE SE LIQUIDEM PARA FIM DE PAGAMENTO DE PARCELAS DE DE PRINCIPAL E JUROS RELATIVAS A IMPORTACAO FINANCIADA ACIMA DE 360 DIAS.- REVOGACAO DA RESOLUCAO 851 E DAS CIRCULARES 804, DE 29/07/83, 806, DE 05/08/83, E 816, DE 14/09/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=850"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-03-14"
 ementa: "REMESSAS FINANCEIRAS PARA O EXTERIOR - SERA TAMBEM OBJETO DE DEPOSITOS NO BANCO CENTRAL O VALOR DE TODAS AS OPERACOES DE CAMBIO QUE SE LIQUIDEM PARA FIM DE PAGAMENTO DE PARCELAS DE DE PRINCIPAL E JUROS RELATIVAS A IMPORTACAO FINANCIADA ACIMA DE 360 DIAS.- REVOGACAO DA RESOLUCAO 851 E DAS CIRCULARES 804, DE 29/07/83, 806, DE 05/08/83, E 816, DE 14/09/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=850"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 850
 

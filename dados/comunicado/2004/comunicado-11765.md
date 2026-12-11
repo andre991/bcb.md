@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11765"
+id: "bcb:comunicado:11765"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11765"
 titulo: "COMUNICADO N. 011765"
-data_publicacao: "2004-01-13"
+data: "2004-01-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga resultado de leilão de compra de moeda estrangeira no mercado interbancário de câmbio para liquidação pronta."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11765"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-01-13"
 ementa: "Divulga resultado de leilão de compra de moeda estrangeira no mercado interbancário de câmbio para liquidação pronta."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11765"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011765
 

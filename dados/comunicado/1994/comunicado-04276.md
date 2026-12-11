@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4276"
+id: "bcb:comunicado:4276"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4276"
 titulo: "COMUNICADO N. 004276"
-data_publicacao: "1994-11-10"
+data: "1994-11-10"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4276"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-10"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4276"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004276
 

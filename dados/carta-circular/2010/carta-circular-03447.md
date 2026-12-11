@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3447"
+id: "bcb:carta-circular:3447"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3447"
 titulo: "Carta Circular Nº 3.447"
-data_publicacao: "2010-05-12"
+data: "2010-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da elaboração e divulgação de demonstrações contábeis consolidadas intermediárias, de de acordo com os pronunciamentos emitidos pelo \"International Accounting Standards Board\" (IASB)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3447"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-12"
 ementa: "Esclarece acerca da elaboração e divulgação de demonstrações contábeis consolidadas intermediárias, de de acordo com os pronunciamentos emitidos pelo \"International Accounting Standards Board\" (IASB)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3447"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.447
 

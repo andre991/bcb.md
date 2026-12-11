@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3486"
+id: "bcb:carta-circular:3486"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3486"
 titulo: "Carta Circular Nº 3.486"
-data_publicacao: "2011-02-01"
+data: "2011-02-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera prazos relativos à comunicação de perdas de empreendimentos amparados pelo Proagro no Estado do Rio de Janeiro - Safra 2010/2011."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3486"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-01"
 ementa: "Altera prazos relativos à comunicação de perdas de empreendimentos amparados pelo Proagro no Estado do Rio de Janeiro - Safra 2010/2011."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3486"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.486
 

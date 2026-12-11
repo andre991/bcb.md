@@ -1,15 +1,20 @@
 ---
-id: "circular-873"
+id: "bcb:circular:873"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "873"
 titulo: "Circular Nº 873"
-data_publicacao: "1984-08-09"
+data: "1984-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "CARTEIROES - FRACOES IDEAIS DE TITULOS DE RENDA FIXA - PROIBICAO - PRORROGACAO DO PRAZO PARA ADAPTACAO AS NORMAS FIXADAS PELA CIRCULAR 859, DE 15/05/84."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=873"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-08-09"
 ementa: "CARTEIROES - FRACOES IDEAIS DE TITULOS DE RENDA FIXA - PROIBICAO - PRORROGACAO DO PRAZO PARA ADAPTACAO AS NORMAS FIXADAS PELA CIRCULAR 859, DE 15/05/84."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=873"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 873
 

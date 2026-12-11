@@ -1,15 +1,20 @@
 ---
-id: "circular-1613"
+id: "bcb:circular:1613"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1613"
 titulo: "Circular Nº 1.613"
-data_publicacao: "1990-03-22"
+data: "1990-03-22"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZAÇÃO ECONÔMICA MEDIDA PROVISÓRIA Nº 168, DE 15.03.90 - NORMAS COMPLEMENTARES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1613"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-22"
 ementa: "PLANO DE ESTABILIZAÇÃO ECONÔMICA MEDIDA PROVISÓRIA Nº 168, DE 15.03.90 - NORMAS COMPLEMENTARES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1613"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.613
 

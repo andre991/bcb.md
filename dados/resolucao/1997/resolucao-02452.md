@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2452"
+id: "bcb:resolucao:2452"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2452"
 titulo: "Resolução Nº 2.452"
-data_publicacao: "1997-12-18"
+data: "1997-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Programa de Financiamento às Exportações PROEX BNDES e FINAME Destinação de recursos orçamentários para o pagamento de equalização e estabelecimento de regras especiais para a condução das operações de financiamento às exportações realizadas pelo BNDES e FINAME."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2452"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-18"
 ementa: "Programa de Financiamento às Exportações PROEX BNDES e FINAME Destinação de recursos orçamentários para o pagamento de equalização e estabelecimento de regras especiais para a condução das operações de financiamento às exportações realizadas pelo BNDES e FINAME."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2452"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.452
 

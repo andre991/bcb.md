@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-311"
+id: "bcb:ato-de-diretor:311"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "311"
 titulo: "ATO-DE-DIRETOR N. 000311"
-data_publicacao: "2005-09-05"
+data: "2005-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 20 (vinte) dias, o prazo para conclusão do inquérito procedido na ADMINISTRADORA DE CONSÓRCIOS CURITIBA S/C LTDA.- Em liquidação extrajudicial (CNPJ 68.707.173/0001-88), com sede em Curitiba (PR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=311"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-05"
 ementa: "prorrogar, por 20 (vinte) dias, o prazo para conclusão do inquérito procedido na ADMINISTRADORA DE CONSÓRCIOS CURITIBA S/C LTDA.- Em liquidação extrajudicial (CNPJ 68.707.173/0001-88), com sede em Curitiba (PR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=311"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000311
 

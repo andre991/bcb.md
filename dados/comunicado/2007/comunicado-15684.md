@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15684"
+id: "bcb:comunicado:15684"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15684"
 titulo: "COMUNICADO N. 015684"
-data_publicacao: "2007-05-11"
+data: "2007-05-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção Portopar Distribuidora de Títulos d Valores Mobiliários Ltda. d Portoseg S/A - Crédito, Financiamento e Investimento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15684"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-05-11"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção Portopar Distribuidora de Títulos d Valores Mobiliários Ltda. d Portoseg S/A - Crédito, Financiamento e Investimento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15684"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015684
 

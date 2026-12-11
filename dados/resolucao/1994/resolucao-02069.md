@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2069"
+id: "bcb:resolucao:2069"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2069"
 titulo: "Resolução Nº 2.069"
-data_publicacao: "1994-04-29"
+data: "1994-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a constituição e o funcionamento de Fundos de Renda Fixa - Curto Prazo e de Fundos de Investimento em Quotas de Fundos de Renda Fixa - Curto Prazo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2069"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-04-29"
 ementa: "Autoriza a constituição e o funcionamento de Fundos de Renda Fixa - Curto Prazo e de Fundos de Investimento em Quotas de Fundos de Renda Fixa - Curto Prazo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2069"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.069
 

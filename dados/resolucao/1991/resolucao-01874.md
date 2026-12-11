@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1874"
+id: "bcb:resolucao:1874"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1874"
 titulo: "Resolução Nº 1.874"
-data_publicacao: "1991-09-25"
+data: "1991-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza o Banco Central do Brasil a decidir, em casos excepcionais, acercada aquisição de certificados de privatização por parte das instituições financeiras e demais instituições por ele autorizadas a funcionar."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1874"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-09-25"
 ementa: "Autoriza o Banco Central do Brasil a decidir, em casos excepcionais, acercada aquisição de certificados de privatização por parte das instituições financeiras e demais instituições por ele autorizadas a funcionar."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1874"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.874
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34579"
+id: "bcb:comunicado:34579"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34579"
 titulo: "Comunicado N° 34.579"
-data_publicacao: "2019-11-01"
+data: "2019-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) Banco Regional de Desenvolvimento do Extremo Sul - BRDE."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34579"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-01"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) Banco Regional de Desenvolvimento do Extremo Sul - BRDE."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34579"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.579
 

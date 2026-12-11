@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5986"
+id: "bcb:comunicado:5986"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5986"
 titulo: "COMUNICADO N. 005986"
-data_publicacao: "1998-01-08"
+data: "1998-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da prestacao de infor- macoes relativas ao direcionamento dos recursos captados em depositos de pou- panca."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5986"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-01-08"
 ementa: "Esclarece acerca da prestacao de infor- macoes relativas ao direcionamento dos recursos captados em depositos de pou- panca."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5986"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005986
 

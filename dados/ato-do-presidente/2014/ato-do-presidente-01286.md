@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1286"
+id: "bcb:ato-do-presidente:1286"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1286"
 titulo: "Ato do Presidente Nº 1.286"
-data_publicacao: "2014-12-19"
+data: "2014-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Declara cessada a liquidação extrajudicial da Bamerindus S.A. Participações Empreendimentos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1286"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-19"
 ementa: "Declara cessada a liquidação extrajudicial da Bamerindus S.A. Participações Empreendimentos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1286"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente Nº 1.286
 

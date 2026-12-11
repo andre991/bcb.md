@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1890"
+id: "bcb:resolucao:1890"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1890"
 titulo: "Resolução Nº 1.890"
-data_publicacao: "1992-01-02"
+data: "1992-01-02"
 orgao: "Banco Central do Brasil"
+resumo: "DISPENSA COBRANÇA DE ADICIONAL DO PROAGRO EM COBERTURAS PENDENTES DE PAGAMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1890"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-02"
 ementa: "DISPENSA COBRANÇA DE ADICIONAL DO PROAGRO EM COBERTURAS PENDENTES DE PAGAMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1890"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.890
 

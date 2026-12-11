@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-554"
+id: "bcb:ato-de-diretor:554"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "554"
 titulo: "Ato de Diretor Nº 554"
-data_publicacao: "2015-06-22"
+data: "2015-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "Nomeia membro para comissão de inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=554"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-06-22"
 ementa: "Nomeia membro para comissão de inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=554"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor Nº 554
 

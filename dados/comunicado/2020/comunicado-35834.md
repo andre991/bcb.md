@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35834"
+id: "bcb:comunicado:35834"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35834"
 titulo: "Comunicado N° 35.834"
-data_publicacao: "2020-06-22"
+data: "2020-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Calendário das Reuniões Ordinárias do Comitê de Política Monetária (Copom) para o ano de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35834"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-22"
 ementa: "Divulga o Calendário das Reuniões Ordinárias do Comitê de Política Monetária (Copom) para o ano de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35834"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.834
 

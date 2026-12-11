@@ -1,15 +1,20 @@
 ---
-id: "circular-1272"
+id: "bcb:circular:1272"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1272"
 titulo: "Circular Nº 1.272"
-data_publicacao: "1987-12-29"
+data: "1987-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "DEMONSTRACOES FINANCEIRAS DE 31/12/87 - ORIENTACAO AS INSTITUICOES FINANCEIRAS QUANTO AS DEMONSTRACOES QUE DEVERAO SER ELABORADAS NAQUELA DATA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1272"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-12-29"
 ementa: "DEMONSTRACOES FINANCEIRAS DE 31/12/87 - ORIENTACAO AS INSTITUICOES FINANCEIRAS QUANTO AS DEMONSTRACOES QUE DEVERAO SER ELABORADAS NAQUELA DATA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1272"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.272
 

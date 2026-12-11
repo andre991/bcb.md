@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2041"
+id: "bcb:carta-circular:2041"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2041"
 titulo: "Carta Circular Nº 2.041"
-data_publicacao: "1989-12-15"
+data: "1989-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza a CNC."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2041"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-12-15"
 ementa: "Atualiza a CNC."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2041"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.041
 

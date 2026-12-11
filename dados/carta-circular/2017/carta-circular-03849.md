@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3849"
+id: "bcb:carta-circular:3849"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3849"
 titulo: "Carta Circular N° 3.849"
-data_publicacao: "2017-12-15"
+data: "2017-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga instruções para o registro de operações de crédito contratadas ao amparo do art. 4º da Resolução nº 4.605, de 19 de outubro de 2017, no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3849"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-15"
 ementa: "Divulga instruções para o registro de operações de crédito contratadas ao amparo do art. 4º da Resolução nº 4.605, de 19 de outubro de 2017, no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3849"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.849
 

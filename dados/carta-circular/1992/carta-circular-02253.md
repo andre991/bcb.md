@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2253"
+id: "bcb:carta-circular:2253"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2253"
 titulo: "Carta Circular Nº 2.253"
-data_publicacao: "1992-01-29"
+data: "1992-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE A ATUALIZACAO DAS PRESTACOES DOS FINANCIAMENTOS HABITACIONAIS PARA FINS DE QUITACAO ANTECIPADA NA FORMA DA LEI 8004, DE 14/03/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2253"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-29"
 ementa: "ESCLARECE SOBRE A ATUALIZACAO DAS PRESTACOES DOS FINANCIAMENTOS HABITACIONAIS PARA FINS DE QUITACAO ANTECIPADA NA FORMA DA LEI 8004, DE 14/03/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2253"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.253
 

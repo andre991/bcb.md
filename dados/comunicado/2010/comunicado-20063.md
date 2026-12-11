@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20063"
+id: "bcb:comunicado:20063"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20063"
 titulo: "COMUNICADO N. 020063"
-data_publicacao: "2010-08-24"
+data: "2010-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Investcred Unibanco S.A. e na Financeira Itaú CBD S.A. Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20063"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-24"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Investcred Unibanco S.A. e na Financeira Itaú CBD S.A. Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20063"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020063
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1064"
+id: "bcb:resolucao:1064"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1064"
 titulo: "Resolução Nº 1.064"
-data_publicacao: "1985-12-05"
+data: "1985-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "Ressalvado o disposto no item III (Operações ativas incentivadas), as operações ativas dos bancos comerciais, de investimento e de desenvolvimento serão realizadas a taxas de juros livremente pactuáveis."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1064"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-12-05"
 ementa: "Ressalvado o disposto no item III (Operações ativas incentivadas), as operações ativas dos bancos comerciais, de investimento e de desenvolvimento serão realizadas a taxas de juros livremente pactuáveis."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1064"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.064
 

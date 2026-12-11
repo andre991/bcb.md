@@ -1,15 +1,20 @@
 ---
-id: "circular-2881"
+id: "bcb:circular:2881"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2881"
 titulo: "Circular Nº 2.881"
-data_publicacao: "1999-04-07"
+data: "1999-04-07"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento sobre Contrato de Câmbio e Classificação de Operações e o Regulamento do Mercado de Câmbio de Taxas Flutuantes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2881"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-04-07"
 ementa: "Altera o Regulamento sobre Contrato de Câmbio e Classificação de Operações e o Regulamento do Mercado de Câmbio de Taxas Flutuantes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2881"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.881
 

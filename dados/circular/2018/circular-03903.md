@@ -1,15 +1,20 @@
 ---
-id: "circular-3903"
+id: "bcb:circular:3903"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3903"
 titulo: "Circular N° 3.903"
-data_publicacao: "2018-06-06"
+data: "2018-06-06"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos e regras para escrituração contábil e para elaboração, remessa e divulgação de demonstrações financeiras aplicáveis à sociedade de crédito direto e à sociedade de empréstimo entre pessoas, altera e exclui atributos no elenco de contas do Plano Contábil das Instituições do Sistema Financeiro Nacional e altera o Anexo 1 da Circular nº 3.764, de 26 de agosto de 2015."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3903"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-06-06"
 ementa: "Estabelece procedimentos e regras para escrituração contábil e para elaboração, remessa e divulgação de demonstrações financeiras aplicáveis à sociedade de crédito direto e à sociedade de empréstimo entre pessoas, altera e exclui atributos no elenco de contas do Plano Contábil das Instituições do Sistema Financeiro Nacional e altera o Anexo 1 da Circular nº 3.764, de 26 de agosto de 2015."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3903"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.903
 

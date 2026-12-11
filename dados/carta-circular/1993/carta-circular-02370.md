@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2370"
+id: "bcb:carta-circular:2370"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2370"
 titulo: "Carta Circular Nº 2.370"
-data_publicacao: "1993-06-04"
+data: "1993-06-04"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE ACERCA DE REMESSA DE DEMONSTRACOES CONTABEIS CONSOLIDADAS DE QUE TRATA A RESOLUCAO N. 1.974/92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2370"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-06-04"
 ementa: "ESCLARECE ACERCA DE REMESSA DE DEMONSTRACOES CONTABEIS CONSOLIDADAS DE QUE TRATA A RESOLUCAO N. 1.974/92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2370"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.370
 

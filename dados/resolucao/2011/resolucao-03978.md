@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3978"
+id: "bcb:resolucao:3978"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3978"
 titulo: "Resolução Nº 3.978"
-data_publicacao: "2011-05-31"
+data: "2011-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre ajustes nas normas de financiamento de custeio, de investimento e de comercialização com recursos do crédito rural, a partir da Safra 2011/2012."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3978"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-05-31"
 ementa: "Dispõe sobre ajustes nas normas de financiamento de custeio, de investimento e de comercialização com recursos do crédito rural, a partir da Safra 2011/2012."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3978"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.978
 

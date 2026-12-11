@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4270"
+id: "bcb:resolucao:4270"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4270"
 titulo: "Resolução Nº 4.270"
-data_publicacao: "2013-09-30"
+data: "2013-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a redação dos arts. 9º-B, 9º-S e 9º-W da Resolução nº 2.827, de 30 de março de 2001, com vistas a alterar o limite para contratação de operações de crédito para ações de saneamento, para financiamento de contrapartida de obras e para projetos de pavimentação inseridos no Programa de Aceleração do Crescimento (PAC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4270"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-09-30"
 ementa: "Altera a redação dos arts. 9º-B, 9º-S e 9º-W da Resolução nº 2.827, de 30 de março de 2001, com vistas a alterar o limite para contratação de operações de crédito para ações de saneamento, para financiamento de contrapartida de obras e para projetos de pavimentação inseridos no Programa de Aceleração do Crescimento (PAC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4270"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.270
 

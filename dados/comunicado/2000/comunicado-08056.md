@@ -1,14 +1,18 @@
 ---
-id: "comunicado-8056"
+id: "bcb:comunicado:8056"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8056"
 titulo: "COMUNICADO N. 008056"
-data_publicacao: "2000-12-08"
+data: "2000-12-08"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8056"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-08"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8056"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008056
 

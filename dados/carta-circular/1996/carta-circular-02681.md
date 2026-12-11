@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2681"
+id: "bcb:carta-circular:2681"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2681"
 titulo: "Carta Circular Nº 2.681"
-data_publicacao: "1996-09-12"
+data: "1996-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "Define os procedimentos para a efetivacao das operacoes de captacao de recursos externos para repasse a empresas exportadoras, de que tratam a Resolucao no 2.312 e a Circular no 2.718, ambas de 05.09.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2681"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-09-12"
 ementa: "Define os procedimentos para a efetivacao das operacoes de captacao de recursos externos para repasse a empresas exportadoras, de que tratam a Resolucao no 2.312 e a Circular no 2.718, ambas de 05.09.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2681"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.681
 

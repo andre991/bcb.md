@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3979"
+id: "bcb:carta-circular:3979"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3979"
 titulo: "Carta Circular N° 3.979"
-data_publicacao: "2019-10-22"
+data: "2019-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos e critérios para a divulgação das taxas de conversão de gastos em moeda estrangeira em cartão de uso internacional instituída pela Circular nº 3.691, de 16 de dezembro de 2013, alterada pela Circular nº 3.918, de 28 de novembro de 2018."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3979"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-22"
 ementa: "Divulga procedimentos e critérios para a divulgação das taxas de conversão de gastos em moeda estrangeira em cartão de uso internacional instituída pela Circular nº 3.691, de 16 de dezembro de 2013, alterada pela Circular nº 3.918, de 28 de novembro de 2018."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3979"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.979
 

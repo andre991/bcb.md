@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3639"
+id: "bcb:comunicado:3639"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3639"
 titulo: "COMUNICADO N. 003639"
-data_publicacao: "1993-12-20"
+data: "1993-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 16 DE DEZEMBRO DE 1993"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3639"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-20"
 ementa: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 16 DE DEZEMBRO DE 1993"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3639"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003639
 

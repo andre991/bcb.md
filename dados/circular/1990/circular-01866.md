@@ -1,15 +1,20 @@
 ---
-id: "circular-1866"
+id: "bcb:circular:1866"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1866"
 titulo: "Circular Nº 1.866"
-data_publicacao: "1990-12-14"
+data: "1990-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTACAO DAS DISPOSICOES DA LEI 8004, DE 14/03/90, QUE TRATA DAS TRANSFERENCIAS DE FINANCIAMENTO E QUITACAO DE SALDO DEVEDOR NO AMBITO DO SISTEMA FINANCEIRO DA HABITACAO (SFH), DA LEI 8088, DE 31/10/90, QUE AUTORIZA A UTILIZACAO DE CRUZADOS NOVOS NOS PAGAMENTOS DA ESPECIE, E DA LEI 8100, DE 05/12/90, QUE DISCIPLINA A COBERTURA DO FUNDO DE COMPENSACAO DE VARIACOES SALARIAIS (FCVS)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1866"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-14"
 ementa: "REGULAMENTACAO DAS DISPOSICOES DA LEI 8004, DE 14/03/90, QUE TRATA DAS TRANSFERENCIAS DE FINANCIAMENTO E QUITACAO DE SALDO DEVEDOR NO AMBITO DO SISTEMA FINANCEIRO DA HABITACAO (SFH), DA LEI 8088, DE 31/10/90, QUE AUTORIZA A UTILIZACAO DE CRUZADOS NOVOS NOS PAGAMENTOS DA ESPECIE, E DA LEI 8100, DE 05/12/90, QUE DISCIPLINA A COBERTURA DO FUNDO DE COMPENSACAO DE VARIACOES SALARIAIS (FCVS)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1866"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.866
 

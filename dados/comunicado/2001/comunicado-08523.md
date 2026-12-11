@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8523"
+id: "bcb:comunicado:8523"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8523"
 titulo: "COMUNICADO N. 008523"
-data_publicacao: "2001-06-08"
+data: "2001-06-08"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica mensagens para teste no Sistema de Pagamentos Brasileiro no período de 11 a 15.06.2001"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8523"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-08"
 ementa: "Comunica mensagens para teste no Sistema de Pagamentos Brasileiro no período de 11 a 15.06.2001"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8523"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008523
 

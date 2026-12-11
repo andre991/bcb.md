@@ -1,15 +1,20 @@
 ---
-id: "circular-2101"
+id: "bcb:circular:2101"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2101"
 titulo: "Circular Nº 2.101"
-data_publicacao: "1991-12-12"
+data: "1991-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "DETERMINA QUE A NOVA FORMA DE CÁLCULO DAS OPERAÇÕES CONTINGENCIADAS REALIZADAS SOB A MODALIDADE DE \"CHEQUES ESPECIAIS\" INSTITUÍDA PELA CIRCULAR Nº 2.091, DE 29.11.91, SEJA APLICADA A PARTIR DA POSIÇÃO DO MÊS DE OUTUBRO DE 1991."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2101"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-12"
 ementa: "DETERMINA QUE A NOVA FORMA DE CÁLCULO DAS OPERAÇÕES CONTINGENCIADAS REALIZADAS SOB A MODALIDADE DE \"CHEQUES ESPECIAIS\" INSTITUÍDA PELA CIRCULAR Nº 2.091, DE 29.11.91, SEJA APLICADA A PARTIR DA POSIÇÃO DO MÊS DE OUTUBRO DE 1991."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2101"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.101
 

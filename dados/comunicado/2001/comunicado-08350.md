@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8350"
+id: "bcb:comunicado:8350"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8350"
 titulo: "COMUNICADO N. 008350"
-data_publicacao: "2001-04-10"
+data: "2001-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Volvo (Brasil) S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8350"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-04-10"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Volvo (Brasil) S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8350"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008350
 

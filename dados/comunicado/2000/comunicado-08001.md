@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8001"
+id: "bcb:comunicado:8001"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8001"
 titulo: "COMUNICADO N. 008001"
-data_publicacao: "2000-11-17"
+data: "2000-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Banerj S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8001"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-11-17"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Banerj S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8001"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008001
 

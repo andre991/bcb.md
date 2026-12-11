@@ -1,15 +1,20 @@
 ---
-id: "circular-2570"
+id: "bcb:circular:2570"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2570"
 titulo: "Circular Nº 2.570"
-data_publicacao: "1995-05-10"
+data: "1995-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine e consolida as regras para o recolhimento compulsório/encaixe obrigatório sobre depósitos a prazo, recursos de aceites cambiais e cédulas pignoratícias de debêntures."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2570"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-10"
 ementa: "Redefine e consolida as regras para o recolhimento compulsório/encaixe obrigatório sobre depósitos a prazo, recursos de aceites cambiais e cédulas pignoratícias de debêntures."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2570"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.570
 

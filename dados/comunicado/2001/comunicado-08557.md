@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8557"
+id: "bcb:comunicado:8557"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8557"
 titulo: "COMUNICADO N. 008557"
-data_publicacao: "2001-06-20"
+data: "2001-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas para compra de Notas do Banco Central do Brasil - Serie Especial (NBCE)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8557"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-20"
 ementa: "Divulga condicoes para acolhimento de propostas para compra de Notas do Banco Central do Brasil - Serie Especial (NBCE)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8557"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008557
 

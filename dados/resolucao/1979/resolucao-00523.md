@@ -1,15 +1,20 @@
 ---
-id: "resolucao-523"
+id: "bcb:resolucao:523"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "523"
 titulo: "Resolução Nº 523"
-data_publicacao: "1979-03-14"
+data: "1979-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADE DE CREDITOS, FINANCIAMENTO E INVESTIMENTO - CESSAO DE OPERACOES ATIVAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=523"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-03-14"
 ementa: "SOCIEDADE DE CREDITOS, FINANCIAMENTO E INVESTIMENTO - CESSAO DE OPERACOES ATIVAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=523"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 523
 

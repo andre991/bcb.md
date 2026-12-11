@@ -1,15 +1,20 @@
 ---
-id: "resolucao-205"
+id: "bcb:resolucao:205"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "205"
 titulo: "Resolução Nº 205"
-data_publicacao: "1971-12-20"
+data: "1971-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "CAPITAL MINIMO DOS ESTABELECIMENTOS BANCARIOS COMERCIAIS - CAPTACAO DE DEPOSITOS A VISTA E A PRAZO PELOS BANCOS COMERCIAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=205"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-12-20"
 ementa: "CAPITAL MINIMO DOS ESTABELECIMENTOS BANCARIOS COMERCIAIS - CAPTACAO DE DEPOSITOS A VISTA E A PRAZO PELOS BANCOS COMERCIAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=205"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 205
 

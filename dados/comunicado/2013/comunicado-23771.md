@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23771"
+id: "bcb:comunicado:23771"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23771"
 titulo: "Comunicado Nº 23.771"
-data_publicacao: "2013-04-17"
+data: "2013-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a alteração da estrutura organizacional da Gerência Administrativa em Salvador"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23771"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-17"
 ementa: "Divulga a alteração da estrutura organizacional da Gerência Administrativa em Salvador"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23771"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.771
 

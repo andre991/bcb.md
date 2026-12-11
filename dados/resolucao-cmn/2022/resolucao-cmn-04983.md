@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4983"
+id: "bcb:resolucao-cmn:4983"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4983"
 titulo: "Resolução CMN N° 4.983"
-data_publicacao: "2022-02-17"
+data: "2022-02-17"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 4.753, de 26 de setembro de 2019, que dispõe sobre a abertura, a manutenção e o encerramento de conta de depósitos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4983"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-02-17"
 ementa: "Altera a Resolução nº 4.753, de 26 de setembro de 2019, que dispõe sobre a abertura, a manutenção e o encerramento de conta de depósitos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4983"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.983
 

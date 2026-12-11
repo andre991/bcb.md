@@ -1,14 +1,18 @@
 ---
-id: "carta-circular-2649"
+id: "bcb:carta-circular:2649"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2649"
 titulo: "Carta Circular Nº 2.649"
-data_publicacao: "1996-05-23"
+data: "1996-05-23"
 orgao: "Banco Central do Brasil"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2649"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-05-23"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2649"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.649
 

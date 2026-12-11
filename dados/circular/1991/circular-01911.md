@@ -1,15 +1,20 @@
 ---
-id: "circular-1911"
+id: "bcb:circular:1911"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1911"
 titulo: "Circular Nº 1.911"
-data_publicacao: "1991-03-05"
+data: "1991-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERACAO DA DATA DE INICIO DA CONTAGEM DE UTILIZACOES DE EMPRESTIMO DE LIQUIDEZ E/OU OCORRENCIA DE SALDOS IRREGULARES NA CONTA RESERVAS BANCARIAS PARA EFEITO DE ENQUADRAMENTO NAS SANCOES OU PENALIDADES PREVISTAS NOS PARAGRAFOS DOIS A CINCO DO ARTIGO SETE DA RESOLUCAO 1786, DE 01/02/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1911"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-03-05"
 ementa: "ALTERACAO DA DATA DE INICIO DA CONTAGEM DE UTILIZACOES DE EMPRESTIMO DE LIQUIDEZ E/OU OCORRENCIA DE SALDOS IRREGULARES NA CONTA RESERVAS BANCARIAS PARA EFEITO DE ENQUADRAMENTO NAS SANCOES OU PENALIDADES PREVISTAS NOS PARAGRAFOS DOIS A CINCO DO ARTIGO SETE DA RESOLUCAO 1786, DE 01/02/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1911"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.911
 

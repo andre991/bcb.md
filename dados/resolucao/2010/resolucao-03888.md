@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3888"
+id: "bcb:resolucao:3888"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3888"
 titulo: "Resolução Nº 3.888"
-data_publicacao: "2010-07-29"
+data: "2010-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a inclusão das parcelas das operações de crédito de investimento efetuadas com recursos do FAT/BNDES vencidas no período de 1º de janeiro de 2009 a 1º de março de 2010 entre as passíveis de prorrogação nas condições estabelecidas pela Resolução nº 3.772, de 26 de agosto de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3888"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-29"
 ementa: "Autoriza a inclusão das parcelas das operações de crédito de investimento efetuadas com recursos do FAT/BNDES vencidas no período de 1º de janeiro de 2009 a 1º de março de 2010 entre as passíveis de prorrogação nas condições estabelecidas pela Resolução nº 3.772, de 26 de agosto de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3888"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.888
 

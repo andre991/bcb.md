@@ -1,15 +1,20 @@
 ---
-id: "circular-13"
+id: "bcb:circular:13"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "13"
 titulo: "Circular Nº 13"
-data_publicacao: "1965-09-28"
+data: "1965-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o texto das Circulares ns. 50 e 64 do Ministério da Fazenda."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=13"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1965-09-28"
 ementa: "Divulga o texto das Circulares ns. 50 e 64 do Ministério da Fazenda."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=13"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 13
 

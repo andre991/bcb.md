@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20752"
+id: "bcb:comunicado:20752"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20752"
 titulo: "COMUNICADO N. 020752"
-data_publicacao: "2011-03-18"
+data: "2011-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à aquisição do controle societário do Dresdner Bank Brasil S.A. Banco Múltiplo, pelo The Bank Of Nova Scotia."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20752"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-18"
 ementa: "Divulga Declaração de Propósito relativa à aquisição do controle societário do Dresdner Bank Brasil S.A. Banco Múltiplo, pelo The Bank Of Nova Scotia."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20752"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020752
 

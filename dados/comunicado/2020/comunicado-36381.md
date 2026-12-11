@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36381"
+id: "bcb:comunicado:36381"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36381"
 titulo: "Comunicado N° 36.381"
-data_publicacao: "2020-11-12"
+data: "2020-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a decretação da liquidação extrajudicial da ACERTE ADMINISTRADORA DE CONSÓRCIOS LTDA., a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos controladores e do ex-administrador da instituição."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36381"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-12"
 ementa: "Comunica a decretação da liquidação extrajudicial da ACERTE ADMINISTRADORA DE CONSÓRCIOS LTDA., a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos controladores e do ex-administrador da instituição."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36381"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.381
 

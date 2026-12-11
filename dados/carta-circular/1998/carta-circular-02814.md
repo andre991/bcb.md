@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2814"
+id: "bcb:carta-circular:2814"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2814"
 titulo: "Carta Circular Nº 2.814"
-data_publicacao: "1998-08-28"
+data: "1998-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a retirada de circulacao de cedulas e moedas nacionais identificadas como falsas ou de legitimidade duvidosa."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2814"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-28"
 ementa: "Estabelece procedimentos para a retirada de circulacao de cedulas e moedas nacionais identificadas como falsas ou de legitimidade duvidosa."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2814"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.814
 

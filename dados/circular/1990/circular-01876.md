@@ -1,15 +1,20 @@
 ---
-id: "circular-1876"
+id: "bcb:circular:1876"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1876"
 titulo: "Circular Nº 1.876"
-data_publicacao: "1990-12-27"
+data: "1990-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "FACULTA A APLICAÇÃO DE RECURSOS DOS INVESTIDORES INSTITUCIONAIS E DE RECURSOS CAPTADOS PELOS AGENTES FINANCEIROS DO SFH EM BÔNUS DO BANCO CENTRAL E DISPÕE SOBRE A UTILIZAÇÃO DESSES TÍTULOS NO RECOLHIMENTO DE QUANTIAS RECEBIDAS DOS SUBSCRITORES DE AÇÕES DAS INSTITUIÇÕES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL E NA REALIZAÇÃO DE OPERAÇÕES COMPROMISSADAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1876"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-27"
 ementa: "FACULTA A APLICAÇÃO DE RECURSOS DOS INVESTIDORES INSTITUCIONAIS E DE RECURSOS CAPTADOS PELOS AGENTES FINANCEIROS DO SFH EM BÔNUS DO BANCO CENTRAL E DISPÕE SOBRE A UTILIZAÇÃO DESSES TÍTULOS NO RECOLHIMENTO DE QUANTIAS RECEBIDAS DOS SUBSCRITORES DE AÇÕES DAS INSTITUIÇÕES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL E NA REALIZAÇÃO DE OPERAÇÕES COMPROMISSADAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1876"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.876
 

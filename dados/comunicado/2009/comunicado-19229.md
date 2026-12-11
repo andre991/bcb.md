@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19229"
+id: "bcb:comunicado:19229"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19229"
 titulo: "COMUNICADO N. 019229"
-data_publicacao: "2009-12-30"
+data: "2009-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os novos valores dos parâmetros a serem utilizados pelas instituições financeiras no cálculo das parcelas PJUR[2], PJUR[3], e PJUR[4] do Patrimônio de Referência Exigido (PRE)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19229"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-30"
 ementa: "Divulga os novos valores dos parâmetros a serem utilizados pelas instituições financeiras no cálculo das parcelas PJUR[2], PJUR[3], e PJUR[4] do Patrimônio de Referência Exigido (PRE)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19229"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019229
 

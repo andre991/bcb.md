@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16965"
+id: "bcb:comunicado:16965"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16965"
 titulo: "COMUNICADO N. 016965"
-data_publicacao: "2008-05-30"
+data: "2008-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica publicação de nova versão do Catálogo de Mensagens do Sistema de Pagamentos Brasileiro e do Di- cionário de Domínios."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16965"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-30"
 ementa: "Comunica publicação de nova versão do Catálogo de Mensagens do Sistema de Pagamentos Brasileiro e do Di- cionário de Domínios."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16965"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016965
 

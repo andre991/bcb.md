@@ -1,15 +1,20 @@
 ---
-id: "resolucao-605"
+id: "bcb:resolucao:605"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "605"
 titulo: "Resolução Nº 605"
-data_publicacao: "1980-04-02"
+data: "1980-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS COMERCIAIS, BANCOS DE INVESTIMENTO E SOCIEDADES DE CREDITO FINANCIAMENTO E INVESTIMENTOS - LIMITACAO DO CRESCIMENTO DAS APLICACOES - CONTROLE DAS OPERACOES DE CREDITO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=605"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-04-02"
 ementa: "BANCOS COMERCIAIS, BANCOS DE INVESTIMENTO E SOCIEDADES DE CREDITO FINANCIAMENTO E INVESTIMENTOS - LIMITACAO DO CRESCIMENTO DAS APLICACOES - CONTROLE DAS OPERACOES DE CREDITO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=605"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 605
 

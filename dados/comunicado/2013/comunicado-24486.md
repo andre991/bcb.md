@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24486"
+id: "bcb:comunicado:24486"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24486"
 titulo: "Comunicado Nº 24.486"
-data_publicacao: "2013-09-13"
+data: "2013-09-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar a autorização para funcionamento Diretriz Corretora de Câmbio Ltda., em consonância com o disposto nos incisos I, II, III e IV do artigo 21 do Regulamento Anexo I à Resolução nº 4.122, de 2 de agosto de 2012 e no artigo 21, §1º, inciso I, do referido Regulamento Anexo I."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24486"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-09-13"
 ementa: "Divulga intenção de cancelar a autorização para funcionamento Diretriz Corretora de Câmbio Ltda., em consonância com o disposto nos incisos I, II, III e IV do artigo 21 do Regulamento Anexo I à Resolução nº 4.122, de 2 de agosto de 2012 e no artigo 21, §1º, inciso I, do referido Regulamento Anexo I."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24486"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.486
 

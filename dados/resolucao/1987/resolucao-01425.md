@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1425"
+id: "bcb:resolucao:1425"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1425"
 titulo: "Resolução Nº 1.425"
-data_publicacao: "1987-12-02"
+data: "1987-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITOS EM ATRASO - ALTERACAO DA RESOLUCAO 1423, DE 27/11/87 - AUMENTO DO PRAZO PARA 180 DIAS PARA QUE OS CREDITOS RELATIVOS AS OPERACOES DAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO, PARA FINANCIAMENTO A PESSOAS FISICAS, SEJAM CONSIDERADAS COMO DE LIQUIDACAO DUVIDOSA - ALTERACAO DO ITEM II DA RESOLUCAO 1423, DE 27/11/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1425"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-12-02"
 ementa: "CREDITOS EM ATRASO - ALTERACAO DA RESOLUCAO 1423, DE 27/11/87 - AUMENTO DO PRAZO PARA 180 DIAS PARA QUE OS CREDITOS RELATIVOS AS OPERACOES DAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO, PARA FINANCIAMENTO A PESSOAS FISICAS, SEJAM CONSIDERADAS COMO DE LIQUIDACAO DUVIDOSA - ALTERACAO DO ITEM II DA RESOLUCAO 1423, DE 27/11/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1425"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.425
 

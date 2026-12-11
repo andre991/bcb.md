@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36093"
+id: "bcb:comunicado:36093"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36093"
 titulo: "Comunicado N° 36.093"
-data_publicacao: "2020-08-26"
+data: "2020-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 25 de agosto de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36093"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-26"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 25 de agosto de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36093"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.093
 

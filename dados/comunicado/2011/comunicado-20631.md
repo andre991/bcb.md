@@ -1,14 +1,18 @@
 ---
-id: "comunicado-20631"
+id: "bcb:comunicado:20631"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20631"
 titulo: "COMUNICADO N. 020631"
-data_publicacao: "2011-02-21"
+data: "2011-02-21"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20631"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-21"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20631"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020631
 

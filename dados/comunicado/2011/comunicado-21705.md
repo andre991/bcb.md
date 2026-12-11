@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21705"
+id: "bcb:comunicado:21705"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21705"
 titulo: "COMUNICADO N. 021705"
-data_publicacao: "2011-11-18"
+data: "2011-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica cronograma de migração de dados de clientes e de operações para a nova versão do Sistema de Informações de Créditos (SCR) e de desativação das funcionalidades de envio e substituição de dados, fornecidos por meio dos do- cumentos de códigos 3020 e 3030."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21705"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-11-18"
 ementa: "Comunica cronograma de migração de dados de clientes e de operações para a nova versão do Sistema de Informações de Créditos (SCR) e de desativação das funcionalidades de envio e substituição de dados, fornecidos por meio dos do- cumentos de códigos 3020 e 3030."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21705"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021705
 

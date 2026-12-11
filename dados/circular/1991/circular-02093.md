@@ -1,15 +1,20 @@
 ---
-id: "circular-2093"
+id: "bcb:circular:2093"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2093"
 titulo: "Circular Nº 2.093"
-data_publicacao: "1991-12-05"
+data: "1991-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O LIMITE A SER OBSERVADO PELAS SOCIEDADES CORRETORAS E SOCIEDADES DISTRIBUIDORAS DE TÍTULOS E VALORES MOBILIÁRIOS RELATIVAMENTE AO TOTAL DOS VALORES INSCRITOS NO ATIVO PERMANENTE, BEM ASSIM ESCLARECE SOBRE SUA APLICABILIDADE ÀS SOCIEDADES CORRETORAS DE CÂMBIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2093"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-05"
 ementa: "ALTERA O LIMITE A SER OBSERVADO PELAS SOCIEDADES CORRETORAS E SOCIEDADES DISTRIBUIDORAS DE TÍTULOS E VALORES MOBILIÁRIOS RELATIVAMENTE AO TOTAL DOS VALORES INSCRITOS NO ATIVO PERMANENTE, BEM ASSIM ESCLARECE SOBRE SUA APLICABILIDADE ÀS SOCIEDADES CORRETORAS DE CÂMBIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2093"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.093
 

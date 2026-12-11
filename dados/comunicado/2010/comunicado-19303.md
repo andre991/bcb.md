@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19303"
+id: "bcb:comunicado:19303"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19303"
 titulo: "COMUNICADO N. 019303"
-data_publicacao: "2010-01-27"
+data: "2010-01-27"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19303"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-01-27"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19303"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019303
 

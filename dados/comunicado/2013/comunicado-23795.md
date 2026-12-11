@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23795"
+id: "bcb:comunicado:23795"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23795"
 titulo: "Comunicado Nº 23.795"
-data_publicacao: "2013-04-22"
+data: "2013-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados de Panambi - Sicredi Panambi RS"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23795"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-22"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados de Panambi - Sicredi Panambi RS"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23795"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.795
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1085"
+id: "bcb:resolucao:1085"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1085"
 titulo: "Resolução Nº 1.085"
-data_publicacao: "1986-01-30"
+data: "1986-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITO A PRAZO FIXO E LETRAS DE CAMBIO - PROPOE QUE SEJA FIXADO EM 90 DIAS O PRAZO MINIMO PARA RECEBIMENTO DE DEPOSITOS A PRAZO FIXO PELOS BANCOS COMERCIAIS, DE DESENVOLVIMENTO, DE INVESTIMENTO E BANCO DO BRASIL S/A E PARA ACEITE DE LETRAS DE CAMBIO PELAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO. REVOGACAO DA RESOLUCAO 1019, DE 05/06/85."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1085"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-01-30"
 ementa: "DEPOSITO A PRAZO FIXO E LETRAS DE CAMBIO - PROPOE QUE SEJA FIXADO EM 90 DIAS O PRAZO MINIMO PARA RECEBIMENTO DE DEPOSITOS A PRAZO FIXO PELOS BANCOS COMERCIAIS, DE DESENVOLVIMENTO, DE INVESTIMENTO E BANCO DO BRASIL S/A E PARA ACEITE DE LETRAS DE CAMBIO PELAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO. REVOGACAO DA RESOLUCAO 1019, DE 05/06/85."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1085"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.085
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20699"
+id: "bcb:comunicado:20699"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20699"
 titulo: "COMUNICADO N. 020699"
-data_publicacao: "2011-03-09"
+data: "2011-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco ABC Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20699"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-09"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco ABC Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20699"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020699
 

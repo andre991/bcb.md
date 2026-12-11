@@ -1,15 +1,20 @@
 ---
-id: "resolucao-868"
+id: "bcb:resolucao:868"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "868"
 titulo: "Resolução Nº 868"
-data_publicacao: "1983-12-20"
+data: "1983-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE FINANCIAMENTO A MICRO, PEQUENA E MEDIA EMPRESA EMPRESAS COLIGADAS - REDEFINE RESTRICOES A PARTICIPACAO DO PROGRAMA - ALTERACAO DA RESOLUCAO 695, DE 17/06/81. - DEFINICAO DAS FORMAS DE INTERLIGACOES ENTRE AS EMPRESAS QUE SEJAM CONTROLADAS OU DE CUJO CAPITAL PARTICIPE INSTITUICAO FINANCEIRA E OU EMPRESA DE GRANDE PORTE, A FIM DE SEREM EXCLUIDOS DOS BENEFICIOS DO PROGRAMA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=868"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-12-20"
 ementa: "PROGRAMA DE FINANCIAMENTO A MICRO, PEQUENA E MEDIA EMPRESA EMPRESAS COLIGADAS - REDEFINE RESTRICOES A PARTICIPACAO DO PROGRAMA - ALTERACAO DA RESOLUCAO 695, DE 17/06/81. - DEFINICAO DAS FORMAS DE INTERLIGACOES ENTRE AS EMPRESAS QUE SEJAM CONTROLADAS OU DE CUJO CAPITAL PARTICIPE INSTITUICAO FINANCEIRA E OU EMPRESA DE GRANDE PORTE, A FIM DE SEREM EXCLUIDOS DOS BENEFICIOS DO PROGRAMA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=868"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 868
 

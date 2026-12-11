@@ -1,15 +1,20 @@
 ---
-id: "circular-954"
+id: "bcb:circular:954"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "954"
 titulo: "Circular Nº 954"
-data_publicacao: "1985-08-15"
+data: "1985-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "EXPORTACOES - SANCOES PELO DESCUMPRIMENTO DE NORMAS CAMBIAIS - REMESSA DE DOCUMENTOS AO EXTERIOR - SUSPENSAO OU CANCELAMENTO DO REGISTRO DE EXPORTADOR PELA CACEX EM CASO DE DESCUMPRIMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=954"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-08-15"
 ementa: "EXPORTACOES - SANCOES PELO DESCUMPRIMENTO DE NORMAS CAMBIAIS - REMESSA DE DOCUMENTOS AO EXTERIOR - SUSPENSAO OU CANCELAMENTO DO REGISTRO DE EXPORTADOR PELA CACEX EM CASO DE DESCUMPRIMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=954"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 954
 

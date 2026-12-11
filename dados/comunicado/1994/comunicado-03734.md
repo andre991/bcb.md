@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3734"
+id: "bcb:comunicado:3734"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3734"
 titulo: "COMUNICADO N. 003734"
-data_publicacao: "1994-02-18"
+data: "1994-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 12, 13, 14, 15 E 16 DE FEVEREIRO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3734"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-02-18"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 12, 13, 14, 15 E 16 DE FEVEREIRO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3734"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003734
 

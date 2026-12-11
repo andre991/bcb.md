@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29591"
+id: "bcb:comunicado:29591"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29591"
 titulo: "Comunicado N° 29.591"
-data_publicacao: "2016-06-10"
+data: "2016-06-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do BR Partners Banco de Investimento S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29591"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-06-10"
 ementa: "Divulga Declaração de Propósito de responsabilidade do BR Partners Banco de Investimento S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29591"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.591
 

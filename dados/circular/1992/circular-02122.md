@@ -1,15 +1,20 @@
 ---
-id: "circular-2122"
+id: "bcb:circular:2122"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2122"
 titulo: "Circular Nº 2.122"
-data_publicacao: "1992-01-24"
+data: "1992-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "Permite a opção por recebimento de carta de crédito para os consorciados e grupos referenciados em automóveis, camionetas ou utilitários e estabelece outros procedimentos que deverão ser observados pelas administradoras de consórcio de grupos referenciados nos mencionados bens."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2122"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-24"
 ementa: "Permite a opção por recebimento de carta de crédito para os consorciados e grupos referenciados em automóveis, camionetas ou utilitários e estabelece outros procedimentos que deverão ser observados pelas administradoras de consórcio de grupos referenciados nos mencionados bens."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2122"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.122
 

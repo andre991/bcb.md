@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22813"
+id: "bcb:comunicado:22813"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22813"
 titulo: "Comunicado Nº 22.813"
-data_publicacao: "2012-08-09"
+data: "2012-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a incidência da indisponibilidade sobre os bens de ex-administradores da Marcos Marcelino Administradora de Consórcios S/S Ltda - Em liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22813"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-09"
 ementa: "Comunica às instituições financeiras e bolsas de valores a incidência da indisponibilidade sobre os bens de ex-administradores da Marcos Marcelino Administradora de Consórcios S/S Ltda - Em liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22813"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.813
 

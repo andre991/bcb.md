@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2559"
+id: "bcb:carta-circular:2559"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2559"
 titulo: "Carta Circular Nº 2.559"
-data_publicacao: "1995-07-05"
+data: "1995-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece a respeito de operacoes ativas e passivas no mercado financeiro com remuneracao baseada na Taxa Basica Financeira - TBF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2559"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-07-05"
 ementa: "Esclarece a respeito de operacoes ativas e passivas no mercado financeiro com remuneracao baseada na Taxa Basica Financeira - TBF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2559"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.559
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34817"
+id: "bcb:comunicado:34817"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34817"
 titulo: "Comunicado N° 34.817"
-data_publicacao: "2019-12-05"
+data: "2019-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica atualização na versão 4.14 do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34817"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-05"
 ementa: "Comunica atualização na versão 4.14 do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34817"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.817
 

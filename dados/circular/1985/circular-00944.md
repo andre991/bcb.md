@@ -1,15 +1,20 @@
 ---
-id: "circular-944"
+id: "bcb:circular:944"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "944"
 titulo: "Circular Nº 944"
-data_publicacao: "1985-07-09"
+data: "1985-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas regulamentares sobre o regulamento aprovado pela Resolução CMN nº 394/76"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=944"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-07-09"
 ementa: "Baixa normas regulamentares sobre o regulamento aprovado pela Resolução CMN nº 394/76"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=944"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 944
 

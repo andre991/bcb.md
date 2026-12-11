@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-314"
+id: "bcb:resolucao-bcb:314"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "314"
 titulo: "Resolução BCB N° 314"
-data_publicacao: "2023-04-26"
+data: "2023-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a execução dos serviços de compensação de cheques apresentados à Centralizadora da Compensação de Cheques (Compe) e sobre questões operacionais relacionadas ao cheque."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=314"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-04-26"
 ementa: "Dispõe sobre a execução dos serviços de compensação de cheques apresentados à Centralizadora da Compensação de Cheques (Compe) e sobre questões operacionais relacionadas ao cheque."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=314"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 314
 

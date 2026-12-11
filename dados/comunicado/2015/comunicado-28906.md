@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28906"
+id: "bcb:comunicado:28906"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28906"
 titulo: "Comunicado N° 28.906"
-data_publicacao: "2015-12-18"
+data: "2015-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a decretação da liquidação extrajudicial da MOEDA Sociedade Corretora de Câmbio Ltda., a nomeação do respectivo liquidante e a indisponibilidade de bens dos controladores e ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28906"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-18"
 ementa: "Divulga a decretação da liquidação extrajudicial da MOEDA Sociedade Corretora de Câmbio Ltda., a nomeação do respectivo liquidante e a indisponibilidade de bens dos controladores e ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28906"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.906
 

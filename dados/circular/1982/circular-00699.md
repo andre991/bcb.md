@@ -1,15 +1,20 @@
 ---
-id: "circular-699"
+id: "bcb:circular:699"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "699"
 titulo: "Circular Nº 699"
-data_publicacao: "1982-06-02"
+data: "1982-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras do Sistema Nacional de Crédito Rural a revogação dos normativos que relaciona."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=699"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-06-02"
 ementa: "Comunica às instituições financeiras do Sistema Nacional de Crédito Rural a revogação dos normativos que relaciona."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=699"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 699
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4165"
+id: "bcb:resolucao:4165"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4165"
 titulo: "Resolução Nº 4.165"
-data_publicacao: "2012-12-20"
+data: "2012-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o prazo de contratação das linhas especiais de crédito, com recursos do Fundo Constitucional de Financiamento do Nordeste (FNE), para atender produtores rurais e empreendedores afetados pela seca ou estiagem na área de atuação da Superintendência do Desenvolvimento do Nordeste (Sudene), de que tratam as Resoluções ns. 4.075 e 4.076, de 4 de maio de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4165"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-20"
 ementa: "Altera o prazo de contratação das linhas especiais de crédito, com recursos do Fundo Constitucional de Financiamento do Nordeste (FNE), para atender produtores rurais e empreendedores afetados pela seca ou estiagem na área de atuação da Superintendência do Desenvolvimento do Nordeste (Sudene), de que tratam as Resoluções ns. 4.075 e 4.076, de 4 de maio de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4165"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.165
 

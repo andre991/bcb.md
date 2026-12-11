@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33286"
+id: "bcb:comunicado:33286"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33286"
 titulo: "Comunicado N° 33.286"
-data_publicacao: "2019-03-19"
+data: "2019-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 16, 17 e 18 de março de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33286"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-03-19"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 16, 17 e 18 de março de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33286"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.286
 

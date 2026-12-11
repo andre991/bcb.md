@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-63"
+id: "bcb:ato-do-presidente:63"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "63"
 titulo: "ATO-PRESI N. 000063"
-data_publicacao: "1994-08-02"
+data: "1994-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. RONALDO JOSE DE SOUZA das funcoes de liquidante da COROA ADMINISTRACAO E PARTICIPACOES LTDA. - Em Liquidacao Extrajudicial, com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=63"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-02"
 ementa: "I - dispensar o Sr. RONALDO JOSE DE SOUZA das funcoes de liquidante da COROA ADMINISTRACAO E PARTICIPACOES LTDA. - Em Liquidacao Extrajudicial, com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=63"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000063
 

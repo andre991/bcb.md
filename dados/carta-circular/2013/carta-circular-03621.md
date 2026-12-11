@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3621"
+id: "bcb:carta-circular:3621"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3621"
 titulo: "Carta Circular Nº 3.621"
-data_publicacao: "2013-11-22"
+data: "2013-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos para a remessa do Balancete Combinado do Sistema Cooperativo, previsto na Circular nº 3.669, de 2 de outubro de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3621"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-11-22"
 ementa: "Dispõe sobre os procedimentos para a remessa do Balancete Combinado do Sistema Cooperativo, previsto na Circular nº 3.669, de 2 de outubro de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3621"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.621
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30450"
+id: "bcb:comunicado:30450"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30450"
 titulo: "Comunicado N° 30.450"
-data_publicacao: "2017-02-20"
+data: "2017-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Crédit Agricole Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30450"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-02-20"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Crédit Agricole Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30450"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.450
 

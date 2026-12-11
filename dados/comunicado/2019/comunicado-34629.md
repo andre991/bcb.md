@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34629"
+id: "bcb:comunicado:34629"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34629"
 titulo: "Comunicado N° 34.629"
-data_publicacao: "2019-11-06"
+data: "2019-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) Cooperativa de Crédito, Poupança e Investimento da Fronteira Sul - Sicredi Fronteira Sul - RS"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34629"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-06"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) Cooperativa de Crédito, Poupança e Investimento da Fronteira Sul - Sicredi Fronteira Sul - RS"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34629"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.629
 

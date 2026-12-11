@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10497"
+id: "bcb:comunicado:10497"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10497"
 titulo: "COMUNICADO N. 010497"
-data_publicacao: "2002-12-10"
+data: "2002-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "Define os procedimentos a serem observados nos dias 24 e 31 de dezembro de 2002, relativamente às operações de câmbio e respectivos registros no Sisbacen."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10497"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-10"
 ementa: "Define os procedimentos a serem observados nos dias 24 e 31 de dezembro de 2002, relativamente às operações de câmbio e respectivos registros no Sisbacen."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10497"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010497
 

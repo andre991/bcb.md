@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2563"
+id: "bcb:carta-circular:2563"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2563"
 titulo: "Carta Circular Nº 2.563"
-data_publicacao: "1995-07-27"
+data: "1995-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteracao no Regulamento sobre Contratos de Cambio e Classificacao de Operacoes, instituido pela Circular n. 2.231, de 25.09.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2563"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-07-27"
 ementa: "Divulga alteracao no Regulamento sobre Contratos de Cambio e Classificacao de Operacoes, instituido pela Circular n. 2.231, de 25.09.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2563"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.563
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43699"
+id: "bcb:comunicado:43699"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43699"
 titulo: "Comunicado N° 43.699"
-data_publicacao: "2025-08-19"
+data: "2025-08-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43699"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-08-19"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43699"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.699
 

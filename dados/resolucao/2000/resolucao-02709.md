@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2709"
+id: "bcb:resolucao:2709"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2709"
 titulo: "Resolução Nº 2.709"
-data_publicacao: "2000-03-30"
+data: "2000-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 36 do Regulamento anexo à Resolução nº 2.690, de 2000, que disciplina a constituição, a organização e o funcionamento das bolsas de valores."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2709"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-03-30"
 ementa: "Altera o art. 36 do Regulamento anexo à Resolução nº 2.690, de 2000, que disciplina a constituição, a organização e o funcionamento das bolsas de valores."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2709"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.709
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31194"
+id: "bcb:comunicado:31194"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31194"
 titulo: "Comunicado N° 31.194"
-data_publicacao: "2017-09-15"
+data: "2017-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Mundinvest S.A. Corretora de Câmbio e Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31194"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-09-15"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Mundinvest S.A. Corretora de Câmbio e Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31194"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.194
 

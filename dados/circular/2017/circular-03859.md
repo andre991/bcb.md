@@ -1,15 +1,20 @@
 ---
-id: "circular-3859"
+id: "bcb:circular:3859"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3859"
 titulo: "Circular N° 3.859"
-data_publicacao: "2017-11-27"
+data: "2017-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento Anexo à Circular nº 3.532, de 25 de abril de 2011."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3859"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-11-27"
 ementa: "Altera o Regulamento Anexo à Circular nº 3.532, de 25 de abril de 2011."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3859"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.859
 

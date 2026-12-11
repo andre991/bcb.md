@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-548"
+id: "bcb:resolucao-bcb:548"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "548"
 titulo: "Resolução BCB N° 548"
-data_publicacao: "2026-02-19"
+data: "2026-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Quadro I – Atos públicos de liberação com nível de risco III e o Quadro II – Atos públicos de liberação com níveis de risco I, constantes do anexo à Resolução BCB nº 317, de 27 de abril de 2023, que fixa prazos máximos para a decisão administrativa dos pedidos de atos públicos de liberação da atividade econômica requeridos ao Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=548"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-02-19"
 ementa: "Altera o Quadro I – Atos públicos de liberação com nível de risco III e o Quadro II – Atos públicos de liberação com níveis de risco I, constantes do anexo à Resolução BCB nº 317, de 27 de abril de 2023, que fixa prazos máximos para a decisão administrativa dos pedidos de atos públicos de liberação da atividade econômica requeridos ao Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=548"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 548
 

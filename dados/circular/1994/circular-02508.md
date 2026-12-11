@@ -1,15 +1,20 @@
 ---
-id: "circular-2508"
+id: "bcb:circular:2508"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2508"
 titulo: "Circular Nº 2.508"
-data_publicacao: "1994-11-17"
+data: "1994-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine limite de isenção para a incidência do recolhimento compulsório sobre depósitos a prazo, recursos de aceites cambiais e de cédulas pignoratícias de debêntures de que trata a Circular nº 2.447, de 13.07.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2508"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-17"
 ementa: "Redefine limite de isenção para a incidência do recolhimento compulsório sobre depósitos a prazo, recursos de aceites cambiais e de cédulas pignoratícias de debêntures de que trata a Circular nº 2.447, de 13.07.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2508"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.508
 

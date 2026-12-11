@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4441"
+id: "bcb:resolucao:4441"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4441"
 titulo: "Resolução N° 4.441"
-data_publicacao: "2015-10-29"
+data: "2015-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.059, de 20 de dezembro de 2002, que dispõe sobre o registro contábil de créditos tributários das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4441"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-29"
 ementa: "Altera a Resolução nº 3.059, de 20 de dezembro de 2002, que dispõe sobre o registro contábil de créditos tributários das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4441"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.441
 

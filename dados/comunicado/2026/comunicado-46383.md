@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46383"
+id: "bcb:comunicado:46383"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46383"
 titulo: "Comunicado N° 46.383"
-data_publicacao: "2026-11-27"
+data: "2026-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições para o acolhimento de depósitos voluntários a prazo de instituições financeiras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46383"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-11-27"
 ementa: "Divulga as condições para o acolhimento de depósitos voluntários a prazo de instituições financeiras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46383"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.383
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-7147"
+id: "bcb:comunicado:7147"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7147"
 titulo: "COMUNICADO N. 007147"
-data_publicacao: "1999-12-16"
+data: "1999-12-16"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7147"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-16"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7147"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007147
 

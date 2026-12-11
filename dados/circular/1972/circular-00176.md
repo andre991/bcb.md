@@ -1,15 +1,20 @@
 ---
-id: "circular-176"
+id: "bcb:circular:176"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "176"
 titulo: "Circular Nº 176"
-data_publicacao: "1972-03-27"
+data: "1972-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES DE COMERCIALIZACAO DE GADO PARA ABATE - SUSPENSAO TEMPORARIA DA VIGENCIA ITEM V-1 DA CIRCULAR 155."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=176"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-03-27"
 ementa: "OPERACOES DE COMERCIALIZACAO DE GADO PARA ABATE - SUSPENSAO TEMPORARIA DA VIGENCIA ITEM V-1 DA CIRCULAR 155."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=176"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 176
 

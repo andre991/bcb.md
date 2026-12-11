@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-304"
+id: "bcb:ato-do-presidente:304"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "304"
 titulo: "ATO-PRESI N. 000304"
-data_publicacao: "1995-06-19"
+data: "1995-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "dispensar o Sr. RUI FERREIRA DA COSTA das funcoes de liquidante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=304"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-19"
 ementa: "dispensar o Sr. RUI FERREIRA DA COSTA das funcoes de liquidante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=304"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000304
 

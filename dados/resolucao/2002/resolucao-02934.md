@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2934"
+id: "bcb:resolucao:2934"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2934"
 titulo: "Resolução Nº 2.934"
-data_publicacao: "2002-02-28"
+data: "2002-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre financiamento de custeio de lavouras de girassol, ao amparo de Recursos Obrigatórios (MCR 6-2)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2934"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-02-28"
 ementa: "Dispõe sobre financiamento de custeio de lavouras de girassol, ao amparo de Recursos Obrigatórios (MCR 6-2)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2934"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.934
 

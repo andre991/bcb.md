@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1226"
+id: "bcb:ato-do-presidente:1226"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1226"
 titulo: "Ato-Presi Nº 1.226"
-data_publicacao: "2012-07-26"
+data: "2012-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Declara cessada a liquidação extrajudicial da Iatto Empreendimentos Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1226"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-07-26"
 ementa: "Declara cessada a liquidação extrajudicial da Iatto Empreendimentos Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1226"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato-Presi Nº 1.226
 

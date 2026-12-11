@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5305"
+id: "bcb:comunicado:5305"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5305"
 titulo: "COMUNICADO N. 005305"
-data_publicacao: "1996-09-24"
+data: "1996-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa B±sica do Banco Central (TBC) e a Taxa de Assistencia do Banco Central (TBAN) para o mes de outubro de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5305"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-09-24"
 ementa: "Divulga a Taxa B±sica do Banco Central (TBC) e a Taxa de Assistencia do Banco Central (TBAN) para o mes de outubro de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5305"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005305
 

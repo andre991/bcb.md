@@ -1,15 +1,20 @@
 ---
-id: "circular-288"
+id: "bcb:circular:288"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "288"
 titulo: "Circular Nº 288"
-data_publicacao: "1976-02-17"
+data: "1976-02-17"
 orgao: "Banco Central do Brasil"
+resumo: "BANCO DE INVESTIMENTO - INCLUSAO DOS BANCOS DE INVESTIMENTO NO PROGRAMA ESPECIAL DE ESTIMULO AS EXPORTACOES, INSTITUIDO PELA RESOLUCAO 353, DE 02/12/75. ."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=288"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-02-17"
 ementa: "BANCO DE INVESTIMENTO - INCLUSAO DOS BANCOS DE INVESTIMENTO NO PROGRAMA ESPECIAL DE ESTIMULO AS EXPORTACOES, INSTITUIDO PELA RESOLUCAO 353, DE 02/12/75. ."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=288"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 288
 

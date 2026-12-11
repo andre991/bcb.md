@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10231"
+id: "bcb:comunicado:10231"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10231"
 titulo: "COMUNICADO N. 010231"
-data_publicacao: "2002-10-09"
+data: "2002-10-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no HSBC Bank Brasil S.A. - Banco Múltiplo"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10231"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-09"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no HSBC Bank Brasil S.A. - Banco Múltiplo"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10231"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010231
 

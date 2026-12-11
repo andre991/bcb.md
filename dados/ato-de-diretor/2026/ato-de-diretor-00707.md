@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-707"
+id: "bcb:ato-de-diretor:707"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "707"
 titulo: "Ato de Diretor N° 707"
-data_publicacao: "2026-11-04"
+data: "2026-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "Designa servidores para compor a Comissão que procederá a inquérito nas instituições do conglomerado Simpala."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=707"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-11-04"
 ementa: "Designa servidores para compor a Comissão que procederá a inquérito nas instituições do conglomerado Simpala."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=707"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 707
 

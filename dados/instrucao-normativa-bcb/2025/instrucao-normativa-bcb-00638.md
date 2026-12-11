@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-638"
+id: "bcb:instrucao-normativa-bcb:638"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "638"
 titulo: "Instrução Normativa BCB N° 638"
-data_publicacao: "2025-06-13"
+data: "2025-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 479, de 12 de junho de 2024, que detalha a composição do Indicador de Negócios (BI)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=638"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-13"
 ementa: "Altera a Instrução Normativa BCB nº 479, de 12 de junho de 2024, que detalha a composição do Indicador de Negócios (BI)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=638"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 638
 

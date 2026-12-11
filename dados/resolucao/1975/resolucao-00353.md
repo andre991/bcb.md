@@ -1,15 +1,20 @@
 ---
-id: "resolucao-353"
+id: "bcb:resolucao:353"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "353"
 titulo: "Resolução Nº 353"
-data_publicacao: "1975-12-02"
+data: "1975-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "Institui Programa Especial de Estímulo às Exportações, destinado a suprir capital de giro às empresas produtoras e exportadores que apresentem incremento em suas exportações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=353"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-12-02"
 ementa: "Institui Programa Especial de Estímulo às Exportações, destinado a suprir capital de giro às empresas produtoras e exportadores que apresentem incremento em suas exportações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=353"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 353
 

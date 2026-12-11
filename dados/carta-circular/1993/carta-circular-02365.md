@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2365"
+id: "bcb:carta-circular:2365"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2365"
 titulo: "Carta Circular Nº 2.365"
-data_publicacao: "1993-05-05"
+data: "1993-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE ACERCA DA BASE DE CALCULO DO FUNDO DE ASSISTENCIA TECNICA, EDUCACIONAL E SOCIAL - FATES PARA COOPERATIVAS DE CREDITO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2365"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-05-05"
 ementa: "ESCLARECE ACERCA DA BASE DE CALCULO DO FUNDO DE ASSISTENCIA TECNICA, EDUCACIONAL E SOCIAL - FATES PARA COOPERATIVAS DE CREDITO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2365"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.365
 

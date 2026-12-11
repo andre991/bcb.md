@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3502"
+id: "bcb:resolucao:3502"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3502"
 titulo: "Resolução Nº 3.502"
-data_publicacao: "2007-09-28"
+data: "2007-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre novo cronograma e reprogramação do pagamento das dívidas de financiamentos ao amparo do Programa de Recuperação da Lavoura Cacaueira Baiana."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3502"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-09-28"
 ementa: "Dispõe sobre novo cronograma e reprogramação do pagamento das dívidas de financiamentos ao amparo do Programa de Recuperação da Lavoura Cacaueira Baiana."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3502"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.502
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3962"
+id: "bcb:comunicado:3962"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3962"
 titulo: "COMUNICADO N. 003962"
-data_publicacao: "1994-06-14"
+data: "1994-06-14"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3962"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-14"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3962"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003962
 

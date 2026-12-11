@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5127"
+id: "bcb:resolucao-cmn:5127"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5127"
 titulo: "Resolução CMN N° 5.127"
-data_publicacao: "2024-04-08"
+data: "2024-04-08"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta, no âmbito do Programa de Garantia da Atividade Agropecuária (Proagro), os limites de cobertura aplicáveis a empreendimentos com probabilidade de perdas de rendimento por evento meteorológico adverso igual a 40% (quarenta por cento) e 30% (trinta por cento), conforme recomendações do Zoneamento Agrícola de Risco Climático (Zarc)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5127"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-04-08"
 ementa: "Ajusta, no âmbito do Programa de Garantia da Atividade Agropecuária (Proagro), os limites de cobertura aplicáveis a empreendimentos com probabilidade de perdas de rendimento por evento meteorológico adverso igual a 40% (quarenta por cento) e 30% (trinta por cento), conforme recomendações do Zoneamento Agrícola de Risco Climático (Zarc)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5127"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.127
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5487"
+id: "bcb:comunicado:5487"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5487"
 titulo: "COMUNICADO N. 005487"
-data_publicacao: "1997-02-05"
+data: "1997-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica o desimpedimento para prestar servicos para o Programa de Garantia da Atividade Agropecuaria-PROAGRO, na for- ma do MCR 7-9-13."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5487"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-05"
 ementa: "Comunica o desimpedimento para prestar servicos para o Programa de Garantia da Atividade Agropecuaria-PROAGRO, na for- ma do MCR 7-9-13."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5487"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005487
 

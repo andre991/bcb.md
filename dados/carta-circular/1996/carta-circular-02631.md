@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2631"
+id: "bcb:carta-circular:2631"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2631"
 titulo: "Carta Circular Nº 2.631"
-data_publicacao: "1996-03-06"
+data: "1996-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a data-limite de prestacao das informacoes relativas ao dia 04.03.96, referentes a constituicao, junto ao Banco Central do Brasil, do deposito previsto no inciso IV do art. 1. da Circular n. 2.670 e na Carta-Circular n. 2.630, ambas de 01.03.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2631"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-03-06"
 ementa: "Altera a data-limite de prestacao das informacoes relativas ao dia 04.03.96, referentes a constituicao, junto ao Banco Central do Brasil, do deposito previsto no inciso IV do art. 1. da Circular n. 2.670 e na Carta-Circular n. 2.630, ambas de 01.03.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2631"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.631
 

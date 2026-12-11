@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-425"
+id: "bcb:resolucao-bcb:425"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "425"
 titulo: "Resolução BCB N° 425"
-data_publicacao: "2024-10-16"
+data: "2024-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o regulamento anexo à Resolução BCB nº 1, de 12 de agosto de 2020, que disciplina o funcionamento do arranjo de pagamentos Pix, para ajustar dispositivos relacionados aos processos de adesão, de saída ordenada e de exclusão do arranjo, e adequar, a bem da clareza, a redação de dispositivos relativos ao bloqueio de contas, notificações de infração, rejeição de transação e oferta de Pix Agendado."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=425"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-10-16"
 ementa: "Altera o regulamento anexo à Resolução BCB nº 1, de 12 de agosto de 2020, que disciplina o funcionamento do arranjo de pagamentos Pix, para ajustar dispositivos relacionados aos processos de adesão, de saída ordenada e de exclusão do arranjo, e adequar, a bem da clareza, a redação de dispositivos relativos ao bloqueio de contas, notificações de infração, rejeição de transação e oferta de Pix Agendado."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=425"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 425
 

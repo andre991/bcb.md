@@ -1,15 +1,20 @@
 ---
-id: "circular-3133"
+id: "bcb:circular:3133"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3133"
 titulo: "Circular Nº 3.133"
-data_publicacao: "2002-07-10"
+data: "2002-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a utilização de Transferência Eletrônica Disponível - TED associada à Transferência Eletrônica Agendada - TEA não registrada em Câmara de Pagamentos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3133"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-10"
 ementa: "Dispõe sobre a utilização de Transferência Eletrônica Disponível - TED associada à Transferência Eletrônica Agendada - TEA não registrada em Câmara de Pagamentos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3133"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.133
 

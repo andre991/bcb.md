@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4056"
+id: "bcb:carta-circular:4056"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4056"
 titulo: "Carta Circular N° 4.056"
-data_publicacao: "2020-05-25"
+data: "2020-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos necessários para a adesão ao arranjo de pagamentos instantâneos (PIX), desde o seu lançamento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4056"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-25"
 ementa: "Estabelece os procedimentos necessários para a adesão ao arranjo de pagamentos instantâneos (PIX), desde o seu lançamento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4056"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.056
 

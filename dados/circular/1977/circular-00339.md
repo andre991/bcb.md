@@ -1,15 +1,20 @@
 ---
-id: "circular-339"
+id: "bcb:circular:339"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "339"
 titulo: "Circular Nº 339"
-data_publicacao: "1977-03-09"
+data: "1977-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Suspende, até decisão posterior, a venda ao público dos Certificados de Recolhimento Restituível - CRR, instituídos pela Resolução nº 414/1977."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=339"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-03-09"
 ementa: "Suspende, até decisão posterior, a venda ao público dos Certificados de Recolhimento Restituível - CRR, instituídos pela Resolução nº 414/1977."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=339"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 339
 

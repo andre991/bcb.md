@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-432"
+id: "bcb:resolucao-bcb:432"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "432"
 titulo: "Resolução BCB N° 432"
-data_publicacao: "2024-11-13"
+data: "2024-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a política de remuneração de administradores das sociedades corretoras de títulos e valores mobiliários, das sociedades distribuidoras de títulos e valores mobiliários, das sociedades corretoras de câmbio, das administradoras de consórcio e das instituições de pagamento autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=432"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-11-13"
 ementa: "Dispõe sobre a política de remuneração de administradores das sociedades corretoras de títulos e valores mobiliários, das sociedades distribuidoras de títulos e valores mobiliários, das sociedades corretoras de câmbio, das administradoras de consórcio e das instituições de pagamento autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=432"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 432
 

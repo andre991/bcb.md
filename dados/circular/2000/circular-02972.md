@@ -1,15 +1,20 @@
 ---
-id: "circular-2972"
+id: "bcb:circular:2972"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2972"
 titulo: "Circular Nº 2.972"
-data_publicacao: "2000-03-23"
+data: "2000-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios e condições para a apuração da parcela do Patrimônio Líquido Exigido (PLE) para cobertura do risco decorrente da exposição das operações denominadas em Real e remuneradas com base em taxas prefixadas de juros à variação das taxas praticadas no mercado, de que trata a Resolução nº 2.692, de 2000."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2972"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-03-23"
 ementa: "Estabelece critérios e condições para a apuração da parcela do Patrimônio Líquido Exigido (PLE) para cobertura do risco decorrente da exposição das operações denominadas em Real e remuneradas com base em taxas prefixadas de juros à variação das taxas praticadas no mercado, de que trata a Resolução nº 2.692, de 2000."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2972"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.972
 

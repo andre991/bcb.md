@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3908"
+id: "bcb:resolucao:3908"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3908"
 titulo: "Resolução Nº 3.908"
-data_publicacao: "2010-09-30"
+data: "2010-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a indicação de diretor responsável pelos processos de consulta a informações relativas a posições em instrumentos financeiros derivativos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3908"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-09-30"
 ementa: "Dispõe sobre a indicação de diretor responsável pelos processos de consulta a informações relativas a posições em instrumentos financeiros derivativos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3908"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.908
 

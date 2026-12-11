@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12038"
+id: "bcb:comunicado:12038"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12038"
 titulo: "COMUNICADO N. 012038"
-data_publicacao: "2004-04-13"
+data: "2004-04-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa nomeada para cargo de administração em administradora de consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12038"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-04-13"
 ementa: "Divulga nome aprovado de pessoa nomeada para cargo de administração em administradora de consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12038"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012038
 

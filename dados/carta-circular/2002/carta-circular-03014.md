@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3014"
+id: "bcb:carta-circular:3014"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3014"
 titulo: "Carta Circular Nº 3.014"
-data_publicacao: "2002-04-19"
+data: "2002-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece as informações a serem prestadas pelos participantes do Sistema de Transferência de Reservas - STR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3014"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-19"
 ementa: "Estabelece as informações a serem prestadas pelos participantes do Sistema de Transferência de Reservas - STR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3014"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.014
 

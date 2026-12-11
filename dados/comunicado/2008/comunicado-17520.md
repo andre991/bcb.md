@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17520"
+id: "bcb:comunicado:17520"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17520"
 titulo: "COMUNICADO N. 017520"
-data_publicacao: "2008-10-15"
+data: "2008-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga resultado de leilão de venda conjugado com leilão de compra de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17520"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-10-15"
 ementa: "Divulga resultado de leilão de venda conjugado com leilão de compra de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17520"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017520
 

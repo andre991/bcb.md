@@ -1,15 +1,20 @@
 ---
-id: "circular-3613"
+id: "bcb:circular:3613"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3613"
 titulo: "Circular Nº 3.613"
-data_publicacao: "2012-11-08"
+data: "2012-11-08"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.569, de 22 de dezembro de 2011, que redefine e consolida as regras do recolhimento compulsório sobre recursos a prazo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3613"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-11-08"
 ementa: "Altera a Circular nº 3.569, de 22 de dezembro de 2011, que redefine e consolida as regras do recolhimento compulsório sobre recursos a prazo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3613"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.613
 

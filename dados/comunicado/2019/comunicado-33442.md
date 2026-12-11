@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33442"
+id: "bcb:comunicado:33442"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33442"
 titulo: "Comunicado N° 33.442"
-data_publicacao: "2019-04-23"
+data: "2019-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 19, 20, 21 e 22 de abril de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33442"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-23"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 19, 20, 21 e 22 de abril de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33442"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.442
 

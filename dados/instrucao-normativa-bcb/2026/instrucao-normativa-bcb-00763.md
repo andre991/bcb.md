@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-763"
+id: "bcb:instrucao-normativa-bcb:763"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "763"
 titulo: "Instrução Normativa BCB N° 763"
-data_publicacao: "2026-07-16"
+data: "2026-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 584, de 28 de janeiro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=763"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-16"
 ementa: "Altera a Instrução Normativa BCB nº 584, de 28 de janeiro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=763"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 763
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2125"
+id: "bcb:circular:2125"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2125"
 titulo: "Circular Nº 2.125"
-data_publicacao: "1992-01-24"
+data: "1992-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "Avaliacao de investimentos no exterior - variacao cambial - altera a contabilizacao e a classificacao contabil dos ganhos ou perdas - cosif 1.11.1.2-a e 1.11.1.5 - classificacao contabil como resultado operacional."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2125"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-24"
 ementa: "Avaliacao de investimentos no exterior - variacao cambial - altera a contabilizacao e a classificacao contabil dos ganhos ou perdas - cosif 1.11.1.2-a e 1.11.1.5 - classificacao contabil como resultado operacional."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2125"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.125
 

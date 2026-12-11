@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2789"
+id: "bcb:resolucao:2789"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2789"
 titulo: "Resolução Nº 2.789"
-data_publicacao: "2000-11-30"
+data: "2000-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a realização de operações de Arrendamento Imobiliário Especial com Opção de Compra."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2789"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-11-30"
 ementa: "Dispõe sobre a realização de operações de Arrendamento Imobiliário Especial com Opção de Compra."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2789"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.789
 

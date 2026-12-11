@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2427"
+id: "bcb:carta-circular:2427"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2427"
 titulo: "Carta Circular Nº 2.427"
-data_publicacao: "1993-12-21"
+data: "1993-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "DETERMINA A MANUTENCAO EM ARQUIVO DOS DOSSIES DAS OPERACOES DE CAMBIO DE 1988 E 1989, PELO PRAZO ADICIONAL DE 180 DIAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2427"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-21"
 ementa: "DETERMINA A MANUTENCAO EM ARQUIVO DOS DOSSIES DAS OPERACOES DE CAMBIO DE 1988 E 1989, PELO PRAZO ADICIONAL DE 180 DIAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2427"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.427
 

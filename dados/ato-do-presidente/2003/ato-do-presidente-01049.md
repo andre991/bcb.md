@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1049"
+id: "bcb:ato-do-presidente:1049"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1049"
 titulo: "ATO-PRESI N. 001049"
-data_publicacao: "2003-11-27"
+data: "2003-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da AUTO AMÉRICA ADMINISTRADORA DE CONSÓRCIOS LTDA. (CNPJ 32.087.553/0001-10), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1049"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-11-27"
 ementa: "I - decretar a liquidação extrajudicial da AUTO AMÉRICA ADMINISTRADORA DE CONSÓRCIOS LTDA. (CNPJ 32.087.553/0001-10), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1049"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001049
 

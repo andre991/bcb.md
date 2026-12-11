@@ -1,14 +1,18 @@
 ---
-id: "ato-normativo-conjunto-21"
+id: "bcb:ato-normativo-conjunto:21"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato Normativo Conjunto"
 numero: "21"
 titulo: "ATO NORMATIVO CONJUNTO 000021"
-data_publicacao: "2010-02-12"
+data: "2010-02-12"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20Normativo%20Conjunto&numero=21"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-02-12"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20Normativo%20Conjunto&numero=21"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO NORMATIVO CONJUNTO 000021
 

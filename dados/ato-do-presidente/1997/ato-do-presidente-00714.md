@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-714"
+id: "bcb:ato-do-presidente:714"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "714"
 titulo: "ATO-PRESI N. 000714"
-data_publicacao: "1997-08-11"
+data: "1997-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar, por extensao, a liquidacao ex- trajudicial da DISTRIBUIDORA INTERFINANCE DE TITULOS E VALORES MOBI- LIARIOS LTDA. (CGC n. 00.239.991/0001-60), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=714"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-08-11"
 ementa: "I - decretar, por extensao, a liquidacao ex- trajudicial da DISTRIBUIDORA INTERFINANCE DE TITULOS E VALORES MOBI- LIARIOS LTDA. (CGC n. 00.239.991/0001-60), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=714"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000714
 

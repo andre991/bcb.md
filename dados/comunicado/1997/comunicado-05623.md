@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5623"
+id: "bcb:comunicado:5623"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5623"
 titulo: "COMUNICADO N. 005623"
-data_publicacao: "1997-05-06"
+data: "1997-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 03, 04 e 05 de maio de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5623"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-06"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 03, 04 e 05 de maio de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5623"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005623
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4659"
+id: "bcb:resolucao:4659"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4659"
 titulo: "Resolução N° 4.659"
-data_publicacao: "2018-04-26"
+data: "2018-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os requisitos prudenciais aplicáveis à captação, por cooperativas de crédito, de recursos de Municípios, de seus órgãos ou entidades e das empresas por eles controladas, e sobre o correspondente cálculo da garantia prestada pelos fundos garantidores de que trata o art. 12, inciso IV, da Lei Complementar nº 130, de 17 de abril de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4659"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-04-26"
 ementa: "Dispõe sobre os requisitos prudenciais aplicáveis à captação, por cooperativas de crédito, de recursos de Municípios, de seus órgãos ou entidades e das empresas por eles controladas, e sobre o correspondente cálculo da garantia prestada pelos fundos garantidores de que trata o art. 12, inciso IV, da Lei Complementar nº 130, de 17 de abril de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4659"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.659
 

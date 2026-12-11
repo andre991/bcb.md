@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4235"
+id: "bcb:resolucao:4235"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4235"
 titulo: "Resolução Nº 4.235"
-data_publicacao: "2013-06-18"
+data: "2013-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera condições do Programa de Garantia da Atividade Agropecuária (Proagro), de que trata o Capítulo 16 do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4235"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-18"
 ementa: "Altera condições do Programa de Garantia da Atividade Agropecuária (Proagro), de que trata o Capítulo 16 do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4235"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.235
 

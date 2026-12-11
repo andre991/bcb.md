@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15557"
+id: "bcb:comunicado:15557"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15557"
 titulo: "COMUNICADO N. 015557"
-data_publicacao: "2007-04-09"
+data: "2007-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados Santoaugustense - SICREDI Santo Augusto RS"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15557"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-04-09"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados Santoaugustense - SICREDI Santo Augusto RS"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15557"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015557
 

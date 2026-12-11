@@ -1,15 +1,20 @@
 ---
-id: "circular-624"
+id: "bcb:circular:624"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "624"
 titulo: "Circular Nº 624"
-data_publicacao: "1981-03-31"
+data: "1981-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular BCB 518/80, que estabelece para as instituições autorizadas a funcionar pelo Banco Central, novos mapas de composição de capital e de informações sobre atos de eleição ou nomeação dos administradores e membros de quaisquer órgãos estatutários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=624"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-03-31"
 ementa: "Altera a Circular BCB 518/80, que estabelece para as instituições autorizadas a funcionar pelo Banco Central, novos mapas de composição de capital e de informações sobre atos de eleição ou nomeação dos administradores e membros de quaisquer órgãos estatutários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=624"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 624
 

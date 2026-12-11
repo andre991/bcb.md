@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2637"
+id: "bcb:comunicado:2637"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2637"
 titulo: "COMUNICADO N. 002637"
-data_publicacao: "1991-12-11"
+data: "1991-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA A SE- REM APLICADOS NO PERIODO DE 13 A 28 DE DEZEMBRO DE 1991 E NOS DIAS 01 E 02 DE JANEIRO DE 1992, E O VALOR DA UNIDADE PADRAO DE CAPITAL (UPC) PARA O PERIODO DE JANEIRO A MARCO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2637"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-11"
 ementa: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA A SE- REM APLICADOS NO PERIODO DE 13 A 28 DE DEZEMBRO DE 1991 E NOS DIAS 01 E 02 DE JANEIRO DE 1992, E O VALOR DA UNIDADE PADRAO DE CAPITAL (UPC) PARA O PERIODO DE JANEIRO A MARCO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2637"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002637
 

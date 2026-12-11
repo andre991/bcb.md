@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1894"
+id: "bcb:resolucao:1894"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1894"
 titulo: "Resolução Nº 1.894"
-data_publicacao: "1992-01-09"
+data: "1992-01-09"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA DISPOSIÇÕES DA RESOLUÇÃO Nº 1.810, DE 27.03.91, ESPECIALMENTE NO QUE CONCERNE AOS PRAZOS PARA PERMANÊNCIA DOS RECURSOS NO PAÍS E PARA ALIENAÇÃO DE INVESTIMENTOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1894"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-09"
 ementa: "ALTERA DISPOSIÇÕES DA RESOLUÇÃO Nº 1.810, DE 27.03.91, ESPECIALMENTE NO QUE CONCERNE AOS PRAZOS PARA PERMANÊNCIA DOS RECURSOS NO PAÍS E PARA ALIENAÇÃO DE INVESTIMENTOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1894"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.894
 

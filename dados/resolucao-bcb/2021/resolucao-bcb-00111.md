@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-111"
+id: "bcb:resolucao-bcb:111"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "111"
 titulo: "Resolução BCB N° 111"
-data_publicacao: "2021-07-06"
+data: "2021-07-06"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os critérios para a classificação de instrumentos na carteira de negociação ou na carteira bancária, sobre os requisitos de governança relativos às mesas de operações em que são gerenciados os instrumentos sujeitos ao risco de mercado, sobre as exigências para o reconhecimento de transferências internas de risco na apuração dos requerimentos mínimos de que trata a Resolução nº 4.193, de 1º de março de 2013, e revoga a Circular nº 3.354, de 27 de junho de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=111"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-07-06"
 ementa: "Dispõe sobre os critérios para a classificação de instrumentos na carteira de negociação ou na carteira bancária, sobre os requisitos de governança relativos às mesas de operações em que são gerenciados os instrumentos sujeitos ao risco de mercado, sobre as exigências para o reconhecimento de transferências internas de risco na apuração dos requerimentos mínimos de que trata a Resolução nº 4.193, de 1º de março de 2013, e revoga a Circular nº 3.354, de 27 de junho de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=111"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 111
 

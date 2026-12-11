@@ -1,15 +1,20 @@
 ---
-id: "circular-3571"
+id: "bcb:circular:3571"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3571"
 titulo: "Circular Nº 3.571"
-data_publicacao: "2012-01-19"
+data: "2012-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga normas sobre procedimentos para contabilização de operações de cessão de crédito.."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3571"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-01-19"
 ementa: "Revoga normas sobre procedimentos para contabilização de operações de cessão de crédito.."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3571"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.571
 

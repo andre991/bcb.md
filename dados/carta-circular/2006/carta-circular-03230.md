@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3230"
+id: "bcb:carta-circular:3230"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3230"
 titulo: "Carta Circular Nº 3.230"
-data_publicacao: "2006-03-29"
+data: "2006-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a comercialização de pêssego e de maçã ao amparo da Linha Especial de Crédito (LEC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3230"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-29"
 ementa: "Esclarece sobre a comercialização de pêssego e de maçã ao amparo da Linha Especial de Crédito (LEC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3230"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.230
 

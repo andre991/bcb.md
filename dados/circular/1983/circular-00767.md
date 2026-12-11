@@ -1,15 +1,20 @@
 ---
-id: "circular-767"
+id: "bcb:circular:767"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "767"
 titulo: "Circular Nº 767"
-data_publicacao: "1983-03-17"
+data: "1983-03-17"
 orgao: "Banco Central do Brasil"
+resumo: "REPASSES DE RECURSOS EXTERNOS - DEPOSITOS EM MOEDA ESTRANGEIRA - RESOLUCAO 63, DE 21/08/67 - ALTERACAO NAS CONDICOES DE COBRANCA DE ENCARGOS DE QUE TRATA A CIRCULAR 700."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=767"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-03-17"
 ementa: "REPASSES DE RECURSOS EXTERNOS - DEPOSITOS EM MOEDA ESTRANGEIRA - RESOLUCAO 63, DE 21/08/67 - ALTERACAO NAS CONDICOES DE COBRANCA DE ENCARGOS DE QUE TRATA A CIRCULAR 700."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=767"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 767
 

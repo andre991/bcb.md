@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10399"
+id: "bcb:comunicado:10399"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10399"
 titulo: "COMUNICADO N. 010399"
-data_publicacao: "2002-11-12"
+data: "2002-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 09, 10 e 11 de novembro de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10399"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-11-12"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 09, 10 e 11 de novembro de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10399"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010399
 

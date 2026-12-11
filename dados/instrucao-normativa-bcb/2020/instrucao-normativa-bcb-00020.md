@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-20"
+id: "bcb:instrucao-normativa-bcb:20"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "20"
 titulo: "Instrução Normativa BCB N° 20"
-data_publicacao: "2020-09-25"
+data: "2020-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os limites de valor para as transações no âmbito do Pix."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=20"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-09-25"
 ementa: "Dispõe sobre os limites de valor para as transações no âmbito do Pix."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=20"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 20
 

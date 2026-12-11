@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1368"
+id: "bcb:ato-do-presidente:1368"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1368"
 titulo: "Ato do Presidente N° 1.368"
-data_publicacao: "2024-12-13"
+data: "2024-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta a liquidação extrajudicial da VKN Administradora de Consórcio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1368"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-13"
 ementa: "Decreta a liquidação extrajudicial da VKN Administradora de Consórcio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1368"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.368
 

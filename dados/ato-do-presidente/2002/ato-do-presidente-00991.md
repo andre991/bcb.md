@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-991"
+id: "bcb:ato-do-presidente:991"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "991"
 titulo: "ATO-PRESI N. 000991"
-data_publicacao: "2002-10-24"
+data: "2002-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetido, pelo Ato PRESI 843, de 23.03.1999, publicado no Diário Oficial da União de 24.03.1999, o BANCO CREFISUL S.A. (CNPJ 52.940.350/0001-31), com sede em São Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=991"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-24"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetido, pelo Ato PRESI 843, de 23.03.1999, publicado no Diário Oficial da União de 24.03.1999, o BANCO CREFISUL S.A. (CNPJ 52.940.350/0001-31), com sede em São Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=991"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000991
 

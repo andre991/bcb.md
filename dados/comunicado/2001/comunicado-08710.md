@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8710"
+id: "bcb:comunicado:8710"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8710"
 titulo: "COMUNICADO N. 008710"
-data_publicacao: "2001-08-02"
+data: "2001-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as instituicoes financeiras e bolsas de valores a decretacao da li- quidacao extrajudicial da Marlin S.A. Corretora de Cambio, Titulos e Valores Mobiliarios, a nomeacao do respectivo liquidante e a incidencia de indisponi- bilidade sobre os bens dos controlado- res e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8710"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-02"
 ementa: "Comunica as instituicoes financeiras e bolsas de valores a decretacao da li- quidacao extrajudicial da Marlin S.A. Corretora de Cambio, Titulos e Valores Mobiliarios, a nomeacao do respectivo liquidante e a incidencia de indisponi- bilidade sobre os bens dos controlado- res e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8710"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008710
 

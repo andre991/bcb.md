@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15394"
+id: "bcb:comunicado:15394"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15394"
 titulo: "COMUNICADO N. 015394"
-data_publicacao: "2007-02-28"
+data: "2007-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Rural Corretora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15394"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-02-28"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Rural Corretora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15394"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015394
 

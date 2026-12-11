@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14491"
+id: "bcb:comunicado:14491"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14491"
 titulo: "COMUNICADO N. 014491"
-data_publicacao: "2006-05-12"
+data: "2006-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes aos cargos de direção no Banco Toyota do Brasil S.A. e da Toyota Leasing do Brasil S.A. Arrendamento Mercantil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14491"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-05-12"
 ementa: "Divulga Declaração de Propósito de pretendentes aos cargos de direção no Banco Toyota do Brasil S.A. e da Toyota Leasing do Brasil S.A. Arrendamento Mercantil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14491"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014491
 

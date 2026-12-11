@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37923"
+id: "bcb:comunicado:37923"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37923"
 titulo: "Comunicado N° 37.923"
-data_publicacao: "2021-11-12"
+data: "2021-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica atualização na versão 5.03 do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37923"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-11-12"
 ementa: "Comunica atualização na versão 5.03 do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37923"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.923
 

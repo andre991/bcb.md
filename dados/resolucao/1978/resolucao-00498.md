@@ -1,15 +1,20 @@
 ---
-id: "resolucao-498"
+id: "bcb:resolucao:498"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "498"
 titulo: "Resolução Nº 498"
-data_publicacao: "1978-11-22"
+data: "1978-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "EMPRESTIMOS EXTERNOS - ELEVACAO, DE 5 PARA 8 ANOS, DO PRAZO MINIMO DE CONTRATACAO - ELEVACAO, DE 8 PARA 10 ANOS, O PRAZO MINIMO DE AMORTIZACAO, PARA OBTENCAO DOS BENEFICIOS FISCAIS PREVISTOS NO DECRETO-LEI 1215, DE 04/05/72 - REVOGACAO DAS RESOLUCOES 222, DE 29/05/72, 261, DE 19/07/73 E 300, DE 13/09/74."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=498"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-11-22"
 ementa: "EMPRESTIMOS EXTERNOS - ELEVACAO, DE 5 PARA 8 ANOS, DO PRAZO MINIMO DE CONTRATACAO - ELEVACAO, DE 8 PARA 10 ANOS, O PRAZO MINIMO DE AMORTIZACAO, PARA OBTENCAO DOS BENEFICIOS FISCAIS PREVISTOS NO DECRETO-LEI 1215, DE 04/05/72 - REVOGACAO DAS RESOLUCOES 222, DE 29/05/72, 261, DE 19/07/73 E 300, DE 13/09/74."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=498"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 498
 

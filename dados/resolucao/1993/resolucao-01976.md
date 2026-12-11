@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1976"
+id: "bcb:resolucao:1976"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1976"
 titulo: "Resolução Nº 1.976"
-data_publicacao: "1993-03-09"
+data: "1993-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS VALORES BÁSICOS DE CUSTEIO (VBC) PARA FINANCIAMENTO DE LAVOURAS DA SAFRA DE INVERNO 1993 E DA SAFRA DA SECA 1993."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1976"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-03-09"
 ementa: "DIVULGA OS VALORES BÁSICOS DE CUSTEIO (VBC) PARA FINANCIAMENTO DE LAVOURAS DA SAFRA DE INVERNO 1993 E DA SAFRA DA SECA 1993."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1976"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.976
 

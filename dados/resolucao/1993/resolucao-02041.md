@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2041"
+id: "bcb:resolucao:2041"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2041"
 titulo: "Resolução Nº 2.041"
-data_publicacao: "1993-12-30"
+data: "1993-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa o percentual de incidência e a forma de recolhimento da taxa de fiscalização criada pela Medida Provisória nº 404, de 29.12.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2041"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-30"
 ementa: "Fixa o percentual de incidência e a forma de recolhimento da taxa de fiscalização criada pela Medida Provisória nº 404, de 29.12.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2041"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.041
 

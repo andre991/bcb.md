@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2786"
+id: "bcb:carta-circular:2786"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2786"
 titulo: "Carta Circular Nº 2.786"
-data_publicacao: "1998-02-05"
+data: "1998-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o prazo fixado para registro no sistema RECOR de operacoes de credito rotativo, de que trata a Resolucao n. 2.410, de 31.07.97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2786"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-02-05"
 ementa: "Altera o prazo fixado para registro no sistema RECOR de operacoes de credito rotativo, de que trata a Resolucao n. 2.410, de 31.07.97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2786"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.786
 

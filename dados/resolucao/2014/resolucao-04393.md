@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4393"
+id: "bcb:resolucao:4393"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4393"
 titulo: "Resolução Nº 4.393"
-data_publicacao: "2014-12-19"
+data: "2014-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a cobertura do risco de crédito e dos custos operacionais das operações de financiamento de bens de consumo duráveis destinados às pessoas físicas do Programa Minha Casa, Minha Vida (PMCMV), de que trata a Lei nº 12.868, de 15 de outubro de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4393"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-19"
 ementa: "Dispõe sobre a cobertura do risco de crédito e dos custos operacionais das operações de financiamento de bens de consumo duráveis destinados às pessoas físicas do Programa Minha Casa, Minha Vida (PMCMV), de que trata a Lei nº 12.868, de 15 de outubro de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4393"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.393
 

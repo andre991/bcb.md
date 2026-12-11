@@ -1,15 +1,20 @@
 ---
-id: "circular-2873"
+id: "bcb:circular:2873"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2873"
 titulo: "Circular Nº 2.873"
-data_publicacao: "1999-03-04"
+data: "1999-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Extingue o Depósito Voluntário Remunerado de que trata a Circular nº 2.851, de 02.12.98."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2873"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-04"
 ementa: "Extingue o Depósito Voluntário Remunerado de que trata a Circular nº 2.851, de 02.12.98."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2873"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.873
 

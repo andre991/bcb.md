@@ -1,15 +1,20 @@
 ---
-id: "circular-2333"
+id: "bcb:circular:2333"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2333"
 titulo: "Circular Nº 2.333"
-data_publicacao: "1993-07-08"
+data: "1993-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a avaliação das aplicações temporárias em ouro e dos contratos de mútuo de ouro pelo valor de mercado do metal."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2333"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-08"
 ementa: "Dispõe sobre a avaliação das aplicações temporárias em ouro e dos contratos de mútuo de ouro pelo valor de mercado do metal."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2333"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.333
 

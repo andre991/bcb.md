@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-24"
+id: "bcb:ato-do-presidente:24"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "24"
 titulo: "ATO-PRESI N. 000024"
-data_publicacao: "1994-05-17"
+data: "1994-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "dispensar o Sr. ALGEDAS ANTONIO SINCKEVICIUS das funcoes de liquidante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=24"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-05-17"
 ementa: "dispensar o Sr. ALGEDAS ANTONIO SINCKEVICIUS das funcoes de liquidante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=24"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000024
 

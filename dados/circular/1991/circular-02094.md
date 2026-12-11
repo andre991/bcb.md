@@ -1,15 +1,20 @@
 ---
-id: "circular-2094"
+id: "bcb:circular:2094"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2094"
 titulo: "Circular Nº 2.094"
-data_publicacao: "1991-12-05"
+data: "1991-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "Faculta o uso da expressão \"ao emitente\" no cheque, quando emitente e favorecido são a mesma pessoa - Lei nº 8.021, de 12.04.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2094"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-05"
 ementa: "Faculta o uso da expressão \"ao emitente\" no cheque, quando emitente e favorecido são a mesma pessoa - Lei nº 8.021, de 12.04.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2094"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.094
 

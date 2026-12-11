@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19762"
+id: "bcb:comunicado:19762"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19762"
 titulo: "COMUNICADO N. 019762"
-data_publicacao: "2010-05-31"
+data: "2010-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a implementação de novas críticas \"MI - EM DESACORDO COM A CIRCULAR 3.466/2009\" e \"MH - SALDO DIFERE DA CONTA 3.0.9.84.00-0\"."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19762"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-31"
 ementa: "Comunica a implementação de novas críticas \"MI - EM DESACORDO COM A CIRCULAR 3.466/2009\" e \"MH - SALDO DIFERE DA CONTA 3.0.9.84.00-0\"."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19762"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019762
 

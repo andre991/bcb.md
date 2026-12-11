@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19256"
+id: "bcb:comunicado:19256"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19256"
 titulo: "COMUNICADO N. 019256"
-data_publicacao: "2010-01-11"
+data: "2010-01-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Máxima S.A. Corretora de Títulos e Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19256"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-01-11"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Máxima S.A. Corretora de Títulos e Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19256"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019256
 

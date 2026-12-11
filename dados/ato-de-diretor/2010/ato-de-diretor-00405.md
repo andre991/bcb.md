@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-405"
+id: "bcb:ato-de-diretor:405"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "405"
 titulo: "ATO-DE-DIRETOR N. 000405"
-data_publicacao: "2010-02-18"
+data: "2010-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "I - designar, para proceder a INQUÉRITO na COOPERATIVA DE CRÉDITO RURAL DO VALE DO SUBAÉ LTDA. (CNPJ 04.287.631/0001-94), em liquidação extrajudicial, com sede no município de Feira de Santana (BA), COMISSÃO composta por JOSE ALVES DA ROCHA REIS NETO (Matrícula 5.231.893-1), na função de Presidente, FRANCISCO ROGERIO SILVEIRA (Matrícula 3.488.460-2), na função de Relator, e JOSE CARLOS OLIVEIRA FILHO (Matrícula 5.367.981-4), na função de Secretário, todos servidores do Banco Central do Brasil;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=405"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-02-18"
 ementa: "I - designar, para proceder a INQUÉRITO na COOPERATIVA DE CRÉDITO RURAL DO VALE DO SUBAÉ LTDA. (CNPJ 04.287.631/0001-94), em liquidação extrajudicial, com sede no município de Feira de Santana (BA), COMISSÃO composta por JOSE ALVES DA ROCHA REIS NETO (Matrícula 5.231.893-1), na função de Presidente, FRANCISCO ROGERIO SILVEIRA (Matrícula 3.488.460-2), na função de Relator, e JOSE CARLOS OLIVEIRA FILHO (Matrícula 5.367.981-4), na função de Secretário, todos servidores do Banco Central do Brasil;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=405"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000405
 

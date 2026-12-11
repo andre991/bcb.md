@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-90"
+id: "bcb:ato-do-presidente:90"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "90"
 titulo: "ATO-PRESI N. 000090"
-data_publicacao: "1994-09-21"
+data: "1994-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "nomear liquidante, com amplos poderes de administra- cao, o Sr. WILSON JANUARIO IENO, carteira de identidade RG n. 1.146.809 - SSP/SP e CPF n. 000.887.738-68."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=90"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-21"
 ementa: "nomear liquidante, com amplos poderes de administra- cao, o Sr. WILSON JANUARIO IENO, carteira de identidade RG n. 1.146.809 - SSP/SP e CPF n. 000.887.738-68."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=90"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000090
 

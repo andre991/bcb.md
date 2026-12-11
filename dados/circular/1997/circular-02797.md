@@ -1,15 +1,20 @@
 ---
-id: "circular-2797"
+id: "bcb:circular:2797"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2797"
 titulo: "Circular Nº 2.797"
-data_publicacao: "1997-12-23"
+data: "1997-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a utilização de alienação fiduciária em contratos de consórcio de bens imóveis."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2797"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-23"
 ementa: "Dispõe sobre a utilização de alienação fiduciária em contratos de consórcio de bens imóveis."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2797"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.797
 

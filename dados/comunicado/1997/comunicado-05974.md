@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5974"
+id: "bcb:comunicado:5974"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5974"
 titulo: "COMUNICADO N. 005974"
-data_publicacao: "1997-12-26"
+data: "1997-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas para compra de Bonus do Banco Central do Brasil (BBC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5974"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-26"
 ementa: "Divulga condicoes para acolhimento de propostas para compra de Bonus do Banco Central do Brasil (BBC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5974"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005974
 

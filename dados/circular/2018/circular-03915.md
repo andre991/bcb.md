@@ -1,15 +1,20 @@
 ---
-id: "circular-3915"
+id: "bcb:circular:3915"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3915"
 titulo: "Circular N° 3.915"
-data_publicacao: "2018-10-17"
+data: "2018-10-17"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a elaboração e a remessa de informações relativas aos instrumentos financeiros objeto de garantia ao Fundo Garantidor de Créditos (FGC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3915"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-10-17"
 ementa: "Dispõe sobre a elaboração e a remessa de informações relativas aos instrumentos financeiros objeto de garantia ao Fundo Garantidor de Créditos (FGC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3915"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.915
 

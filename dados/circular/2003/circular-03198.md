@@ -1,15 +1,20 @@
 ---
-id: "circular-3198"
+id: "bcb:circular:3198"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3198"
 titulo: "Circular Nº 3.198"
-data_publicacao: "2003-08-06"
+data: "2003-08-06"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre limites operacionais de operações de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3198"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-08-06"
 ementa: "Dispõe sobre limites operacionais de operações de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3198"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.198
 

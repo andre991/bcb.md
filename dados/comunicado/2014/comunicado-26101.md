@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26101"
+id: "bcb:comunicado:26101"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26101"
 titulo: "Comunicado Nº 26.101"
-data_publicacao: "2014-07-07"
+data: "2014-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na B e T Associados Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26101"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-07-07"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na B e T Associados Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26101"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.101
 

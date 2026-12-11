@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3231"
+id: "bcb:resolucao:3231"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3231"
 titulo: "Resolução Nº 3.231"
-data_publicacao: "2004-08-31"
+data: "2004-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as condições aplicáveis aos financiamentos com recursos do Fundo de Terras e da Reforma Agrária, de que tratam a Lei Complementar 93, de 1998, e o Decreto 4.892, de 2003."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3231"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-08-31"
 ementa: "Altera as condições aplicáveis aos financiamentos com recursos do Fundo de Terras e da Reforma Agrária, de que tratam a Lei Complementar 93, de 1998, e o Decreto 4.892, de 2003."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3231"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.231
 

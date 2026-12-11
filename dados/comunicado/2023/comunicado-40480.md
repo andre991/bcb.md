@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40480"
+id: "bcb:comunicado:40480"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40480"
 titulo: "Comunicado N° 40.480"
-data_publicacao: "2023-08-01"
+data: "2023-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a suspensão da implantação do serviço de SFTP para arquivos que trafegam na Rede do Sistema Financeiro Nacional (RSFN)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40480"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-08-01"
 ementa: "Comunica a suspensão da implantação do serviço de SFTP para arquivos que trafegam na Rede do Sistema Financeiro Nacional (RSFN)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40480"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.480
 

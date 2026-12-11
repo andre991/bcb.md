@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10762"
+id: "bcb:comunicado:10762"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10762"
 titulo: "COMUNICADO N. 010762"
-data_publicacao: "2003-02-25"
+data: "2003-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 22, 23 e 24 de fevereiro de 2003."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10762"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-02-25"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 22, 23 e 24 de fevereiro de 2003."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10762"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010762
 

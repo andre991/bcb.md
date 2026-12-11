@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4256"
+id: "bcb:comunicado:4256"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4256"
 titulo: "COMUNICADO N. 004256"
-data_publicacao: "1994-10-31"
+data: "1994-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial - TR relativa ao dia 28 de outubro de 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4256"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-31"
 ementa: "Divulga a taxa referencial - TR relativa ao dia 28 de outubro de 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4256"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004256
 

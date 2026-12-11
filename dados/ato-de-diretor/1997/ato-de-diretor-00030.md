@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-30"
+id: "bcb:ato-de-diretor:30"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "30"
 titulo: "ATO-DE-DIRETOR N. 000030"
-data_publicacao: "1997-03-14"
+data: "1997-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. ANTONIO CARLOS TEIXEIRA LOPES da funcao de Presidente da Comissao nomeada para proceder a INQUERITO nas empresas ARJEL DISTRIBUIDORA DE TITULOS E VALORES MOBI- LIARIOS LTDA. (CGC n. 55.359.533/0001-56), CONTRATO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 62.276.456/0001-36), MER- CADO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 43.836.170/0001-13) e TIBAGI DISTRIBUIDORA DE TITULOS E VALORES MOBI- LIARIOS LTDA. (CGC n. 33.849.266/0001-62), todas em liquidacao extra- judicial, com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=30"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-03-14"
 ementa: "I - dispensar o Sr. ANTONIO CARLOS TEIXEIRA LOPES da funcao de Presidente da Comissao nomeada para proceder a INQUERITO nas empresas ARJEL DISTRIBUIDORA DE TITULOS E VALORES MOBI- LIARIOS LTDA. (CGC n. 55.359.533/0001-56), CONTRATO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 62.276.456/0001-36), MER- CADO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 43.836.170/0001-13) e TIBAGI DISTRIBUIDORA DE TITULOS E VALORES MOBI- LIARIOS LTDA. (CGC n. 33.849.266/0001-62), todas em liquidacao extra- judicial, com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=30"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000030
 

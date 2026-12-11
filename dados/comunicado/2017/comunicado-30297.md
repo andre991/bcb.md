@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30297"
+id: "bcb:comunicado:30297"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30297"
 titulo: "Comunicado N° 30.297"
-data_publicacao: "2017-01-03"
+data: "2017-01-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 31 de dezembro de 2016, 1 e 2 de janeiro de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30297"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-01-03"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 31 de dezembro de 2016, 1 e 2 de janeiro de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30297"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.297
 

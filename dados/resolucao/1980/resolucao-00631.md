@@ -1,15 +1,20 @@
 ---
-id: "resolucao-631"
+id: "bcb:resolucao:631"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "631"
 titulo: "Resolução Nº 631"
-data_publicacao: "1980-07-23"
+data: "1980-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - REDUCAO DAS ALIQUOTAS DE ALGUNS PRODUTOS DA REGIAO NORDESTE - REVOGACAO DA RESOLUCAO 627, DE 17/07/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=631"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-07-23"
 ementa: "IMPOSTO DE EXPORTACAO - REDUCAO DAS ALIQUOTAS DE ALGUNS PRODUTOS DA REGIAO NORDESTE - REVOGACAO DA RESOLUCAO 627, DE 17/07/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=631"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 631
 

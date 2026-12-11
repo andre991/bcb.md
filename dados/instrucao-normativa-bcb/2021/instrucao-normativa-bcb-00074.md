@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-74"
+id: "bcb:instrucao-normativa-bcb:74"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "74"
 titulo: "Instrução Normativa BCB N° 74"
-data_publicacao: "2021-02-03"
+data: "2021-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o leiaute dos Documentos 1020 (CADIP - Dados de movimento) e 1030 (CADIP - Informações mensais), do Sistema de Registro de Operações de Crédito com o Setor Público (CADIP)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=74"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-02-03"
 ementa: "Altera o leiaute dos Documentos 1020 (CADIP - Dados de movimento) e 1030 (CADIP - Informações mensais), do Sistema de Registro de Operações de Crédito com o Setor Público (CADIP)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=74"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 74
 

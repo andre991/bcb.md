@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-487"
+id: "bcb:carta-circular:487"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "487"
 titulo: "Carta Circular Nº 487"
-data_publicacao: "1980-08-29"
+data: "1980-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA QUE AS MEDIDAS ESPECIAIS DE ASSISTENCIA FINANCEIRA AOS AGROPECUARISTAS, QUE SOFRERAM PREJUIZOS COM A ESTIAGEM, SOMENTE PODERAO SER CONCEDIDAS SE A PROPRIEDADE DISPUSER DE INFRA-ESTRUTURA HIDRAULICA OU SE A SUA IMPLANTACAO ESTIVER SENDO FINANCIADA CONJUNTAMENTE COM OS DEMAIS INVESTIMENTOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=487"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-08-29"
 ementa: "COMUNICA QUE AS MEDIDAS ESPECIAIS DE ASSISTENCIA FINANCEIRA AOS AGROPECUARISTAS, QUE SOFRERAM PREJUIZOS COM A ESTIAGEM, SOMENTE PODERAO SER CONCEDIDAS SE A PROPRIEDADE DISPUSER DE INFRA-ESTRUTURA HIDRAULICA OU SE A SUA IMPLANTACAO ESTIVER SENDO FINANCIADA CONJUNTAMENTE COM OS DEMAIS INVESTIMENTOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=487"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 487
 

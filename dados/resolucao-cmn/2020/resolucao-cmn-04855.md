@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4855"
+id: "bcb:resolucao-cmn:4855"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4855"
 titulo: "Resolução CMN N° 4.855"
-data_publicacao: "2020-09-24"
+data: "2020-09-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre os critérios para a mensuração da provisão para créditos de liquidação duvidosa de operações realizadas no âmbito dos programas instituídos com o propósito de enfrentamento dos efeitos da pandemia da Covid-19 na economia."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4855"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-09-24"
 ementa: "Dispõe sobre os critérios para a mensuração da provisão para créditos de liquidação duvidosa de operações realizadas no âmbito dos programas instituídos com o propósito de enfrentamento dos efeitos da pandemia da Covid-19 na economia."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4855"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.855
 

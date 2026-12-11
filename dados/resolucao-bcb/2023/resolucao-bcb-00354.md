@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-354"
+id: "bcb:resolucao-bcb:354"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "354"
 titulo: "Resolução BCB N° 354"
-data_publicacao: "2023-11-28"
+data: "2023-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 139, de 15 de setembro de 2021, que dispõe sobre a divulgação do Relatório de Riscos e Oportunidades Sociais, Ambientais e Climáticas (Relatório GRSAC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=354"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-11-28"
 ementa: "Altera a Resolução BCB nº 139, de 15 de setembro de 2021, que dispõe sobre a divulgação do Relatório de Riscos e Oportunidades Sociais, Ambientais e Climáticas (Relatório GRSAC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=354"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 354
 

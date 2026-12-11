@@ -1,15 +1,20 @@
 ---
-id: "circular-2600"
+id: "bcb:circular:2600"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2600"
 titulo: "Circular Nº 2.600"
-data_publicacao: "1995-08-03"
+data: "1995-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "Permite a contemplação por lance em grupos de consórcio de bens móveis especificados e de bens imóveis e limita a antecipação de pagamento de prestações por consorciado não contemplado."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2600"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-03"
 ementa: "Permite a contemplação por lance em grupos de consórcio de bens móveis especificados e de bens imóveis e limita a antecipação de pagamento de prestações por consorciado não contemplado."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2600"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.600
 

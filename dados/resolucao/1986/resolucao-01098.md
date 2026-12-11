@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1098"
+id: "bcb:resolucao:1098"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1098"
 titulo: "Resolução Nº 1.098"
-data_publicacao: "1986-02-28"
+data: "1986-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO DOS PRAZOS DE RECOLHIMENTO AO BANCO CENTRAL DO BRASIL - PROPOE A CONCESSAO DO PRAZO DE ATE DEZ DIAS, CONTADOS DA COBRANCA, PARA O REGISTRO CONTABIL DO IMPOSTO - ALTERACAO DA RESOLUCAO 985, DE 13/12/84."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1098"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-02-28"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO DOS PRAZOS DE RECOLHIMENTO AO BANCO CENTRAL DO BRASIL - PROPOE A CONCESSAO DO PRAZO DE ATE DEZ DIAS, CONTADOS DA COBRANCA, PARA O REGISTRO CONTABIL DO IMPOSTO - ALTERACAO DA RESOLUCAO 985, DE 13/12/84."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1098"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.098
 

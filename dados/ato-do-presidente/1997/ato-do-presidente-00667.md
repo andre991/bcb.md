@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-667"
+id: "bcb:ato-do-presidente:667"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "667"
 titulo: "ATO-PRESI N. 000667"
-data_publicacao: "1997-04-25"
+data: "1997-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, pelo Ato PRESI N. 127, de 18.11.94, publi- cado no Diario Oficial da Uniao de 21.11.94, a SELLER DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A. (CGC n. 58.097.452/0001-13), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=667"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-04-25"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, pelo Ato PRESI N. 127, de 18.11.94, publi- cado no Diario Oficial da Uniao de 21.11.94, a SELLER DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A. (CGC n. 58.097.452/0001-13), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=667"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000667
 

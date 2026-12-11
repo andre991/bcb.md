@@ -1,15 +1,20 @@
 ---
-id: "circular-893"
+id: "bcb:circular:893"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "893"
 titulo: "Circular Nº 893"
-data_publicacao: "1984-10-04"
+data: "1984-10-04"
 orgao: "Banco Central do Brasil"
+resumo: "EXTINCAO DOS CENTAVOS - NORMAS COMPLEMENTARES A RESOLUCAO 945, DE 21/08/84 - COMUNICA QUE OS CENTAVOS SERAO DESPREZADOS NA CONTABILIDADE DAS INSTITUICOES FINANCEIRAS E DEMAIS ENTIDADES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL EM 31/12/84 - PROCEDIMENTOS CONTABEIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=893"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-10-04"
 ementa: "EXTINCAO DOS CENTAVOS - NORMAS COMPLEMENTARES A RESOLUCAO 945, DE 21/08/84 - COMUNICA QUE OS CENTAVOS SERAO DESPREZADOS NA CONTABILIDADE DAS INSTITUICOES FINANCEIRAS E DEMAIS ENTIDADES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL EM 31/12/84 - PROCEDIMENTOS CONTABEIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=893"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 893
 

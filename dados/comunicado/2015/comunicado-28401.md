@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28401"
+id: "bcb:comunicado:28401"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28401"
 titulo: "Comunicado N° 28.401"
-data_publicacao: "2015-09-03"
+data: "2015-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/10/2015."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28401"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-09-03"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/10/2015."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28401"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.401
 

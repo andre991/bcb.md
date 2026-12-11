@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3116"
+id: "bcb:comunicado:3116"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3116"
 titulo: "COMUNICADO N. 003116"
-data_publicacao: "1992-12-10"
+data: "1992-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TR PARA O MES DE DEZEMBRO DE 1992 E A TRD PARA OS DIAS 11, 14, 15, 16, 17, 18, 21, 22, 23, 24, 28, 29, 30 E 31 DE DEZEMBRO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3116"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-12-10"
 ementa: "FIXA A TR PARA O MES DE DEZEMBRO DE 1992 E A TRD PARA OS DIAS 11, 14, 15, 16, 17, 18, 21, 22, 23, 24, 28, 29, 30 E 31 DE DEZEMBRO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3116"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003116
 

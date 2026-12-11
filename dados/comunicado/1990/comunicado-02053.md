@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2053"
+id: "bcb:comunicado:2053"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2053"
 titulo: "COMUNICADO N. 002053"
-data_publicacao: "1990-03-08"
+data: "1990-03-08"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICACAO AOS ESTABELECIMENTOS BANCARIOS E CAIXAS ECONOMICAS DA MODALIDADE DE RECE- BIMENTO DAS PRESTACOES A FAVOR DAS ENTIDA- DES DE MEDICINA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2053"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-08"
 ementa: "COMUNICACAO AOS ESTABELECIMENTOS BANCARIOS E CAIXAS ECONOMICAS DA MODALIDADE DE RECE- BIMENTO DAS PRESTACOES A FAVOR DAS ENTIDA- DES DE MEDICINA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2053"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002053
 

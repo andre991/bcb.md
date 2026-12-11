@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21519"
+id: "bcb:comunicado:21519"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21519"
 titulo: "COMUNICADO N. 021519"
-data_publicacao: "2011-09-22"
+data: "2011-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à constituição da OURICAR ADMINISTRADORA DE CONSÓRCIOS LTDA. e de pretendentes a cargo na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21519"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-22"
 ementa: "Divulga Declaração de Propósito relativa à constituição da OURICAR ADMINISTRADORA DE CONSÓRCIOS LTDA. e de pretendentes a cargo na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21519"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021519
 

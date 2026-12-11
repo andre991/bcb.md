@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20376"
+id: "bcb:comunicado:20376"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20376"
 titulo: "COMUNICADO N. 020376"
-data_publicacao: "2010-12-07"
+data: "2010-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na CREDIARE S/A - Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20376"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-07"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na CREDIARE S/A - Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20376"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020376
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-309"
+id: "bcb:ato-do-presidente:309"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "309"
 titulo: "ATO-PRESI N. 000309"
-data_publicacao: "1995-06-26"
+data: "1995-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada, a partir desta data, a liquida- cao extrajudicial a que foi submetida, por Ato de 08.02.85, publicado no Diario Oficial da Uniao de 11.02.85, a SUL BRASILEIRO CREDITO IMO- BILIARIO S.A., com sede em Porto Alegre (RS);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=309"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-26"
 ementa: "I - declarar cessada, a partir desta data, a liquida- cao extrajudicial a que foi submetida, por Ato de 08.02.85, publicado no Diario Oficial da Uniao de 11.02.85, a SUL BRASILEIRO CREDITO IMO- BILIARIO S.A., com sede em Porto Alegre (RS);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=309"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000309
 

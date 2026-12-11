@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1559"
+id: "bcb:resolucao:1559"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1559"
 titulo: "Resolução Nº 1.559"
-data_publicacao: "1988-12-22"
+data: "1988-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa em 30% do respectivo patrimônio líquido, ajustado na forma da regulamentação em vigor, o limite de diversificação de risco por cliente, a ser observado pelas instituições financeiras nas operações ativas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1559"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-12-22"
 ementa: "Fixa em 30% do respectivo patrimônio líquido, ajustado na forma da regulamentação em vigor, o limite de diversificação de risco por cliente, a ser observado pelas instituições financeiras nas operações ativas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1559"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.559
 

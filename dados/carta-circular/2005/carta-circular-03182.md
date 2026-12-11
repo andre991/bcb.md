@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3182"
+id: "bcb:carta-circular:3182"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3182"
 titulo: "Carta Circular Nº 3.182"
-data_publicacao: "2005-04-14"
+data: "2005-04-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos necessários ao registro da indicação de diretor responsável por assuntos relativos ao Sistema de Pagamentos Brasileiro - SPB"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3182"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-04-14"
 ementa: "Divulga procedimentos necessários ao registro da indicação de diretor responsável por assuntos relativos ao Sistema de Pagamentos Brasileiro - SPB"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3182"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.182
 

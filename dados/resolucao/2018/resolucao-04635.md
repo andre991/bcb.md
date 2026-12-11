@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4635"
+id: "bcb:resolucao:4635"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4635"
 titulo: "Resolução N° 4.635"
-data_publicacao: "2018-02-22"
+data: "2018-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga a Resolução nº 2.391, de 22 de maio de 1997, que dispõe sobre a emissão de valores mobiliários representativos de dívida realizada por sociedades controladas direta ou indiretamente por estados, municípios e pelo Distrito Federal."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4635"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-02-22"
 ementa: "Revoga a Resolução nº 2.391, de 22 de maio de 1997, que dispõe sobre a emissão de valores mobiliários representativos de dívida realizada por sociedades controladas direta ou indiretamente por estados, municípios e pelo Distrito Federal."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4635"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.635
 

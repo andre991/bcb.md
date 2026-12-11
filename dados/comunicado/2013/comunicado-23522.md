@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23522"
+id: "bcb:comunicado:23522"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23522"
 titulo: "Comunicado Nº 23.522"
-data_publicacao: "2013-02-25"
+data: "2013-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a extinção do Manual de Normas e Instruções (MNI)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23522"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-02-25"
 ementa: "Comunica a extinção do Manual de Normas e Instruções (MNI)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23522"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.522
 

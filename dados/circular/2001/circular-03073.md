@@ -1,15 +1,20 @@
 ---
-id: "circular-3073"
+id: "bcb:circular:3073"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3073"
 titulo: "Circular Nº 3.073"
-data_publicacao: "2001-12-20"
+data: "2001-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre procedimentos referentes à intervenção ou à liquidação extrajudicial em administradora de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3073"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-12-20"
 ementa: "Dispõe sobre procedimentos referentes à intervenção ou à liquidação extrajudicial em administradora de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3073"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.073
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3466"
+id: "bcb:carta-circular:3466"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3466"
 titulo: "Carta Circular Nº 3.466"
-data_publicacao: "2010-08-25"
+data: "2010-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Define modelos de documentos necessários à instrução dos processos de interesse das cooperativas de crédito, visando ao cumprimento das disposições da Circular nº 3.502, de 26 de julho de 2010."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3466"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-25"
 ementa: "Define modelos de documentos necessários à instrução dos processos de interesse das cooperativas de crédito, visando ao cumprimento das disposições da Circular nº 3.502, de 26 de julho de 2010."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3466"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.466
 

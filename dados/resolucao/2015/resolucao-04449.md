@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4449"
+id: "bcb:resolucao:4449"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4449"
 titulo: "Resolução N° 4.449"
-data_publicacao: "2015-11-20"
+data: "2015-11-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento anexo à Resolução nº 3.308, de 31 de agosto de 2005, que disciplina a aplicação dos recursos das reservas, das provisões e dos fundos das sociedades seguradoras, das sociedades de capitalização e das entidades abertas de previdência complementar, bem como a aceitação dos ativos correspondentes como garantidores dos respectivos recursos, na forma da legislação e da regulamentação em vigor; a Resolução nº 3.792, de 24 de setembro de 2009, que dispõe sobre as diretrizes de aplicação dos recursos garantidores dos planos administrados pelas entidades fechadas de previdência complementar; e o Regulamento anexo à Resolução nº 4.444, de 13 de novembro de 2015, que disciplina a aplicação dos recursos das reservas técnicas, das provisões e dos fundos das sociedades seguradoras, das sociedades de capitalização, das entidades abertas de previdência complementar e dos resseguradores locais, sobre as aplicações dos recursos exigidos no País para a garantia das obrigações de ressegurador admitido e sobre a carteira dos Fundos de Aposentadoria Programada Individual (Fapi)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4449"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-11-20"
 ementa: "Altera o Regulamento anexo à Resolução nº 3.308, de 31 de agosto de 2005, que disciplina a aplicação dos recursos das reservas, das provisões e dos fundos das sociedades seguradoras, das sociedades de capitalização e das entidades abertas de previdência complementar, bem como a aceitação dos ativos correspondentes como garantidores dos respectivos recursos, na forma da legislação e da regulamentação em vigor; a Resolução nº 3.792, de 24 de setembro de 2009, que dispõe sobre as diretrizes de aplicação dos recursos garantidores dos planos administrados pelas entidades fechadas de previdência complementar; e o Regulamento anexo à Resolução nº 4.444, de 13 de novembro de 2015, que disciplina a aplicação dos recursos das reservas técnicas, das provisões e dos fundos das sociedades seguradoras, das sociedades de capitalização, das entidades abertas de previdência complementar e dos resseguradores locais, sobre as aplicações dos recursos exigidos no País para a garantia das obrigações de ressegurador admitido e sobre a carteira dos Fundos de Aposentadoria Programada Individual (Fapi)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4449"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.449
 

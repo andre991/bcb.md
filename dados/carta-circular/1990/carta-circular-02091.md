@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2091"
+id: "bcb:carta-circular:2091"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2091"
 titulo: "Carta Circular Nº 2.091"
-data_publicacao: "1990-05-25"
+data: "1990-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "Introduz alterações no Manual ENOC, que estabelece critérios de classificação para a estatística nacional das operações de câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2091"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-25"
 ementa: "Introduz alterações no Manual ENOC, que estabelece critérios de classificação para a estatística nacional das operações de câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2091"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.091
 

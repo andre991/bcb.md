@@ -1,15 +1,20 @@
 ---
-id: "circular-3225"
+id: "bcb:circular:3225"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3225"
 titulo: "Circular Nº 3.225"
-data_publicacao: "2004-02-12"
+data: "2004-02-12"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece forma, limites e condições de declaração de bens e de valores detidos no exterior por pessoas físicas ou jurídicas residentes, domiciliadas ou com sede no País."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3225"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-02-12"
 ementa: "Estabelece forma, limites e condições de declaração de bens e de valores detidos no exterior por pessoas físicas ou jurídicas residentes, domiciliadas ou com sede no País."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3225"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.225
 

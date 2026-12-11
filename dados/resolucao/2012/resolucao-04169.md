@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4169"
+id: "bcb:resolucao:4169"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4169"
 titulo: "Resolução Nº 4.169"
-data_publicacao: "2012-12-20"
+data: "2012-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o caput do art. 9º-R da Resolução nº 2.827, de 30 de março de 2001, com vistas a prorrogar o prazo estabelecido na linha de crédito para empreendimentos de mobilidade urbana associados à COPA de 2014."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4169"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-20"
 ementa: "Altera o caput do art. 9º-R da Resolução nº 2.827, de 30 de março de 2001, com vistas a prorrogar o prazo estabelecido na linha de crédito para empreendimentos de mobilidade urbana associados à COPA de 2014."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4169"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.169
 

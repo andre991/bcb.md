@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-504"
+id: "bcb:instrucao-normativa-bcb:504"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "504"
 titulo: "Instrução Normativa BCB N° 504"
-data_publicacao: "2024-08-12"
+data: "2024-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para solicitação de prorrogação dos prazos relacionados ao Programa da Atividade Agropecuária (Proagro), de que trata o MCR 12-1-1-“k”, e dos demais prazos previstos no Manual de Crédito Rural para alterações no registro de operações cadastradas no Sistema de Operações do Crédito Rural e do Proagro (Sicor)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=504"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-08-12"
 ementa: "Estabelece procedimentos para solicitação de prorrogação dos prazos relacionados ao Programa da Atividade Agropecuária (Proagro), de que trata o MCR 12-1-1-“k”, e dos demais prazos previstos no Manual de Crédito Rural para alterações no registro de operações cadastradas no Sistema de Operações do Crédito Rural e do Proagro (Sicor)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=504"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 504
 

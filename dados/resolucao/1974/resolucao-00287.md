@@ -1,15 +1,20 @@
 ---
-id: "resolucao-287"
+id: "bcb:resolucao:287"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "287"
 titulo: "Resolução Nº 287"
-data_publicacao: "1974-05-16"
+data: "1974-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "ADMINISTRACAO DO MEIO CIRCULANTE - MANTEM PARA 01/07/74 A DATA QUE PERDERAO SEU PODER LIBERATORIO AS CEDULAS ANTIGAS DE CR$5000 (CINCO MIL), CARIMBADAS OU NAO PELO BANCO CENTRAL DO BRASIL (BCB); E, ADIA PARA 01/07/75 A DATA EM QUE PERDERAO SEU PODER LIBERATORIO AS CEDULAS ANTIGAS DE CR$10000 (DEZ MIL), CARIMBADAS OU PELO BANCO CENTRAL DO DO BRASIL (BCB)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=287"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-05-16"
 ementa: "ADMINISTRACAO DO MEIO CIRCULANTE - MANTEM PARA 01/07/74 A DATA QUE PERDERAO SEU PODER LIBERATORIO AS CEDULAS ANTIGAS DE CR$5000 (CINCO MIL), CARIMBADAS OU NAO PELO BANCO CENTRAL DO BRASIL (BCB); E, ADIA PARA 01/07/75 A DATA EM QUE PERDERAO SEU PODER LIBERATORIO AS CEDULAS ANTIGAS DE CR$10000 (DEZ MIL), CARIMBADAS OU PELO BANCO CENTRAL DO DO BRASIL (BCB)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=287"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 287
 

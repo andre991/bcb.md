@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40315"
+id: "bcb:comunicado:40315"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40315"
 titulo: "Comunicado N° 40.315"
-data_publicacao: "2023-06-22"
+data: "2023-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) Santa Fé Administradora de Consórcios"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40315"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-06-22"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) Santa Fé Administradora de Consórcios"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40315"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.315
 

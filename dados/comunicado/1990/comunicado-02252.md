@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2252"
+id: "bcb:comunicado:2252"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2252"
 titulo: "COMUNICADO N. 002252"
-data_publicacao: "1990-12-18"
+data: "1990-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "PRESTA ESCLARECIMENTOS SOBRE A CONVER- SAO EM CRUZEIROS DE RECURSOS EM CRUZA- DOS NOVOS DE TITULARIDADE DE PESSOAS COM MAIS DE 65 ANOS DE IDADE, DE QUE TRATA A CIRCULAR N. 1.858, DE 13.12.90."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2252"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-18"
 ementa: "PRESTA ESCLARECIMENTOS SOBRE A CONVER- SAO EM CRUZEIROS DE RECURSOS EM CRUZA- DOS NOVOS DE TITULARIDADE DE PESSOAS COM MAIS DE 65 ANOS DE IDADE, DE QUE TRATA A CIRCULAR N. 1.858, DE 13.12.90."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2252"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002252
 

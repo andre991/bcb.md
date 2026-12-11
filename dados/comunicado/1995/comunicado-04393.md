@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4393"
+id: "bcb:comunicado:4393"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4393"
 titulo: "COMUNICADO N. 004393"
-data_publicacao: "1995-01-11"
+data: "1995-01-11"
 orgao: "Banco Central do Brasil"
+resumo: "Sistema Especial de Liquidacao e de Custodia (SELIC). Redefinicao de tipos de custodia no Subsistema de Movimenta- cao Especial"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4393"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-11"
 ementa: "Sistema Especial de Liquidacao e de Custodia (SELIC). Redefinicao de tipos de custodia no Subsistema de Movimenta- cao Especial"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4393"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004393
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26077"
+id: "bcb:comunicado:26077"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26077"
 titulo: "Comunicado Nº 26.077"
-data_publicacao: "2014-07-01"
+data: "2014-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Define os procedimentos a serem observados no dia do jogo do Brasil na fase de quartas de finais da Copa do Mundo de 2014 relativamente à apuração da taxa de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26077"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-07-01"
 ementa: "Define os procedimentos a serem observados no dia do jogo do Brasil na fase de quartas de finais da Copa do Mundo de 2014 relativamente à apuração da taxa de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26077"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.077
 

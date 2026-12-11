@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2942"
+id: "bcb:carta-circular:2942"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2942"
 titulo: "Carta Circular Nº 2.942"
-data_publicacao: "2000-11-03"
+data: "2000-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Institui códigos de \"Empreendimentos\" para registro no sistema Registro Comum de Operações Rurais - RECOR das operações contratadas ao amparo do Programa de Revitalização de Cooperativas de Produção Agropecuária - RECOOP."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2942"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-11-03"
 ementa: "Institui códigos de \"Empreendimentos\" para registro no sistema Registro Comum de Operações Rurais - RECOR das operações contratadas ao amparo do Programa de Revitalização de Cooperativas de Produção Agropecuária - RECOOP."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2942"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.942
 

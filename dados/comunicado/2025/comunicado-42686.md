@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42686"
+id: "bcb:comunicado:42686"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42686"
 titulo: "Comunicado N° 42.686"
-data_publicacao: "2025-01-10"
+data: "2025-01-10"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica procedimentos e prazos para a versão 5.10, ordinária, do Catálogo de Serviços do SFN."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42686"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-01-10"
 ementa: "Comunica procedimentos e prazos para a versão 5.10, ordinária, do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42686"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.686
 

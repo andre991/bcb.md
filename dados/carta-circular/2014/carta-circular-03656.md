@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3656"
+id: "bcb:carta-circular:3656"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3656"
 titulo: "Carta Circular Nº 3.656"
-data_publicacao: "2014-04-30"
+data: "2014-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga esclarecimentos e modelos relativos à instrução de pedido de autorização para arranjos de pagamento integrantes do Sistema de Pagamentos Brasileiro (SPB) e dispõe sobre a prestação de informações ao Banco Central do Brasil por instituidores de arranjos não integrantes do SPB, nos termos da Circular nº 3.682, de 4 de novembro de 2013, com a redação dada pela Circular nº 3.705, de 24 de abril de 2014."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3656"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-30"
 ementa: "Divulga esclarecimentos e modelos relativos à instrução de pedido de autorização para arranjos de pagamento integrantes do Sistema de Pagamentos Brasileiro (SPB) e dispõe sobre a prestação de informações ao Banco Central do Brasil por instituidores de arranjos não integrantes do SPB, nos termos da Circular nº 3.682, de 4 de novembro de 2013, com a redação dada pela Circular nº 3.705, de 24 de abril de 2014."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3656"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.656
 

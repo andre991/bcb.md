@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2468"
+id: "bcb:resolucao:2468"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2468"
 titulo: "Resolução Nº 2.468"
-data_publicacao: "1998-02-19"
+data: "1998-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 2.461, de 26.12.97 - Contigenciamento do Crédito ao setor público."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2468"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-02-19"
 ementa: "Altera a Resolução nº 2.461, de 26.12.97 - Contigenciamento do Crédito ao setor público."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2468"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.468
 

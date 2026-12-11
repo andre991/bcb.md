@@ -1,14 +1,18 @@
 ---
-id: "comunicado-conjunto-45"
+id: "bcb:comunicado-conjunto:45"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado Conjunto"
 numero: "45"
 titulo: "COMUNICADO-CONJUNTO N. 000045"
-data_publicacao: "1993-07-08"
+data: "1993-07-08"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado%20Conjunto&numero=45"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-08"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado%20Conjunto&numero=45"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO-CONJUNTO N. 000045
 

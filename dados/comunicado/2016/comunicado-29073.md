@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29073"
+id: "bcb:comunicado:29073"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29073"
 titulo: "Comunicado N° 29.073"
-data_publicacao: "2016-02-03"
+data: "2016-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Jamari Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29073"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-02-03"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Jamari Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29073"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.073
 

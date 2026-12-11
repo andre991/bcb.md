@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3165"
+id: "bcb:resolucao:3165"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3165"
 titulo: "Resolução Nº 3.165"
-data_publicacao: "2004-01-29"
+data: "2004-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a constituição de banco comercial sob controle direto de bolsa de mercadorias e futuros, para operar exclusivamente como liquidante das operações nela cursadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3165"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-01-29"
 ementa: "Dispõe sobre a constituição de banco comercial sob controle direto de bolsa de mercadorias e futuros, para operar exclusivamente como liquidante das operações nela cursadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3165"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.165
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1122"
+id: "bcb:ato-do-presidente:1122"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1122"
 titulo: "ATO-PRESI N. 001122"
-data_publicacao: "2006-11-01"
+data: "2006-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial do CONSÓRCIO NACIONAL CIDADELA LTDA. (CNPJ 82.282.401/0001-46), com sede em Curitiba (PR);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1122"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-11-01"
 ementa: "I - decretar a liquidação extrajudicial do CONSÓRCIO NACIONAL CIDADELA LTDA. (CNPJ 82.282.401/0001-46), com sede em Curitiba (PR);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1122"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001122
 

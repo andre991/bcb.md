@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3440"
+id: "bcb:resolucao:3440"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3440"
 titulo: "Resolução Nº 3.440"
-data_publicacao: "2007-02-02"
+data: "2007-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "Define novo prazo para formalização das operações de crédito de que tratam os arts. 15 e 15-A da Lei 11.322, de 2006, referentes às operações contratadas ao amparo das Resoluções 2.238, de 1996, 2.471, de 1998, e 2.681, de 1999, e alterações posteriores, e dispõe sobre o ressarcimento aos agentes financeiros do bônus de adimplência de que trata o art. 2º, incisos I e II, da Lei 10.437, de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3440"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-02-02"
 ementa: "Define novo prazo para formalização das operações de crédito de que tratam os arts. 15 e 15-A da Lei 11.322, de 2006, referentes às operações contratadas ao amparo das Resoluções 2.238, de 1996, 2.471, de 1998, e 2.681, de 1999, e alterações posteriores, e dispõe sobre o ressarcimento aos agentes financeiros do bônus de adimplência de que trata o art. 2º, incisos I e II, da Lei 10.437, de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3440"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.440
 

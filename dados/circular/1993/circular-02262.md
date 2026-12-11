@@ -1,15 +1,20 @@
 ---
-id: "circular-2262"
+id: "bcb:circular:2262"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2262"
 titulo: "Circular Nº 2.262"
-data_publicacao: "1993-01-06"
+data: "1993-01-06"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PROCEDIMENTOS ADICIONAIS PARA A ABERTURA DE CONTAS DE DEPÓSITOS À VISTA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2262"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-01-06"
 ementa: "ESTABELECE PROCEDIMENTOS ADICIONAIS PARA A ABERTURA DE CONTAS DE DEPÓSITOS À VISTA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2262"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.262
 

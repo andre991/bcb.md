@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38499"
+id: "bcb:comunicado:38499"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38499"
 titulo: "Comunicado N° 38.499"
-data_publicacao: "2022-03-30"
+data: "2022-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Credit Financier Invest Corretora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38499"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-30"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Credit Financier Invest Corretora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38499"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.499
 

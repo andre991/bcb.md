@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43458"
+id: "bcb:comunicado:43458"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43458"
 titulo: "Comunicado N° 43.458"
-data_publicacao: "2025-07-08"
+data: "2025-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumirem a condição de controladores de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 8 de maio de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43458"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-08"
 ementa: "Divulga nome de pessoas com interesse em assumirem a condição de controladores de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 8 de maio de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43458"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.458
 

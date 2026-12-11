@@ -1,15 +1,20 @@
 ---
-id: "resolucao-596"
+id: "bcb:resolucao:596"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "596"
 titulo: "Resolução Nº 596"
-data_publicacao: "1980-01-16"
+data: "1980-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - ALTERACAO DAS NORMAS VIGENTES SOBRE O IMPOSTO DE EXPORTACAO DE QUE TRATA A RESOLUCAO 592, DE 07/12/79."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=596"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-01-16"
 ementa: "IMPOSTO DE EXPORTACAO - ALTERACAO DAS NORMAS VIGENTES SOBRE O IMPOSTO DE EXPORTACAO DE QUE TRATA A RESOLUCAO 592, DE 07/12/79."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=596"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 596
 

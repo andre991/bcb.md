@@ -1,15 +1,20 @@
 ---
-id: "circular-3219"
+id: "bcb:circular:3219"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3219"
 titulo: "Circular Nº 3.219"
-data_publicacao: "2004-01-09"
+data: "2004-01-09"
 orgao: "Banco Central do Brasil"
+resumo: "Exclui subtítulos do Cosif e altera o anexo à Circular 3.164, de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3219"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-01-09"
 ementa: "Exclui subtítulos do Cosif e altera o anexo à Circular 3.164, de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3219"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.219
 

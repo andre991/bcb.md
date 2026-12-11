@@ -1,15 +1,20 @@
 ---
-id: "resolucao-796"
+id: "bcb:resolucao:796"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "796"
 titulo: "Resolução Nº 796"
-data_publicacao: "1983-01-11"
+data: "1983-01-11"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTO COMPULSORIO - LINHA ESPECIAL PARA SUBSCRICAO DE ACOES E OU DEBENTURES DE EMPRESAS PRIVADAS NACIONAIS - LEBERACAO DE ATE 5% DOS DEPOSITOS SUJEITOS A RECOLHIMENTO COMPULSORIO - PROPOE UM ESQUEMA SEMELHANTE, EM PARALELO, DESTINADO A SUPRIR RECURSOS A EMPRESAS PRIVADAS NACIONAIS, AO PROGRAMA CONSUBSTANCIADO NA RESOLUCAO 184, DE 20/05/71."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=796"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-01-11"
 ementa: "RECOLHIMENTO COMPULSORIO - LINHA ESPECIAL PARA SUBSCRICAO DE ACOES E OU DEBENTURES DE EMPRESAS PRIVADAS NACIONAIS - LEBERACAO DE ATE 5% DOS DEPOSITOS SUJEITOS A RECOLHIMENTO COMPULSORIO - PROPOE UM ESQUEMA SEMELHANTE, EM PARALELO, DESTINADO A SUPRIR RECURSOS A EMPRESAS PRIVADAS NACIONAIS, AO PROGRAMA CONSUBSTANCIADO NA RESOLUCAO 184, DE 20/05/71."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=796"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 796
 

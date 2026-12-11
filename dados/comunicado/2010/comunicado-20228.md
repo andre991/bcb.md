@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20228"
+id: "bcb:comunicado:20228"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20228"
 titulo: "COMUNICADO N. 020228"
-data_publicacao: "2010-10-19"
+data: "2010-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Ca- tálogo de Mensagens e de Arquivos da RSFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20228"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-10-19"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Ca- tálogo de Mensagens e de Arquivos da RSFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20228"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020228
 

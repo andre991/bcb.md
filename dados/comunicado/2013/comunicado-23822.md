@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23822"
+id: "bcb:comunicado:23822"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23822"
 titulo: "Comunicado Nº 23.822"
-data_publicacao: "2013-04-25"
+data: "2013-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados Centro Serra - Sicredi Centro Serra RS"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23822"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-25"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados Centro Serra - Sicredi Centro Serra RS"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23822"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.822
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1655"
+id: "bcb:circular:1655"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1655"
 titulo: "Circular Nº 1.655"
-data_publicacao: "1990-04-09"
+data: "1990-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZAÇÃO ECONÔMICA MEDIDA PROVISÓRIA Nº 168, DE 15.3.90 CÁLCULO DA ATUALIZAÇÃO MONETÁRIA E ABONO DE JUROS SOBRE OS SALDOS DAS CONTAS EM CRUZADOS NOVOS MANTIDAS JUNTO AO BANCO CENTRAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1655"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-09"
 ementa: "PLANO DE ESTABILIZAÇÃO ECONÔMICA MEDIDA PROVISÓRIA Nº 168, DE 15.3.90 CÁLCULO DA ATUALIZAÇÃO MONETÁRIA E ABONO DE JUROS SOBRE OS SALDOS DAS CONTAS EM CRUZADOS NOVOS MANTIDAS JUNTO AO BANCO CENTRAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1655"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.655
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5115"
+id: "bcb:comunicado:5115"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5115"
 titulo: "COMUNICADO N. 005115"
-data_publicacao: "1996-05-09"
+data: "1996-05-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 08 de maio de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5115"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-05-09"
 ementa: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 08 de maio de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5115"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005115
 

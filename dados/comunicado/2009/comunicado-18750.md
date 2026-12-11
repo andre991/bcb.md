@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18750"
+id: "bcb:comunicado:18750"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18750"
 titulo: "COMUNICADO N. 018750"
-data_publicacao: "2009-07-28"
+data: "2009-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas para cargos de administração em Administradora de Consórcio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18750"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-28"
 ementa: "Divulga nomes aprovados de pessoas eleitas para cargos de administração em Administradora de Consórcio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18750"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018750
 

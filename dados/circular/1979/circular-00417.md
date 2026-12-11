@@ -1,15 +1,20 @@
 ---
-id: "circular-417"
+id: "bcb:circular:417"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "417"
 titulo: "Circular Nº 417"
-data_publicacao: "1979-01-24"
+data: "1979-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "CONVERSAO DE EMPRESTIMOS OU FINANCIAMENTOS EXTERNOS EM ACOES PREFERENCIAIS, EM FACE DA NOVA REDACAO DADA, PELO DECRETO-LEI 1654, DE 29/12/78, AO INCISO I DO ARTIGO 59 DO DECRETO-LEI 1598, DE 26/12/77 - REVOGACAO DA RESOLUCAO 480, DE 20/06/78 E DA CIRCULAR 380, DE 20/06/78."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=417"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-01-24"
 ementa: "CONVERSAO DE EMPRESTIMOS OU FINANCIAMENTOS EXTERNOS EM ACOES PREFERENCIAIS, EM FACE DA NOVA REDACAO DADA, PELO DECRETO-LEI 1654, DE 29/12/78, AO INCISO I DO ARTIGO 59 DO DECRETO-LEI 1598, DE 26/12/77 - REVOGACAO DA RESOLUCAO 480, DE 20/06/78 E DA CIRCULAR 380, DE 20/06/78."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=417"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 417
 

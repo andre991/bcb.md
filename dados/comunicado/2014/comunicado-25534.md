@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25534"
+id: "bcb:comunicado:25534"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25534"
 titulo: "Comunicado Nº 25.534"
-data_publicacao: "2014-03-31"
+data: "2014-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco BNP Paribas Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25534"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-03-31"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco BNP Paribas Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25534"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.534
 

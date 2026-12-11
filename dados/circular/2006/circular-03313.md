@@ -1,15 +1,20 @@
 ---
-id: "circular-3313"
+id: "bcb:circular:3313"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3313"
 titulo: "Circular Nº 3.313"
-data_publicacao: "2006-02-02"
+data: "2006-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece forma, limites e condições de declaração de bens e de valores detidos no exterior por pessoas físicas ou jurídicas residentes, domiciliadas ou com sede no País."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3313"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-02-02"
 ementa: "Estabelece forma, limites e condições de declaração de bens e de valores detidos no exterior por pessoas físicas ou jurídicas residentes, domiciliadas ou com sede no País."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3313"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.313
 

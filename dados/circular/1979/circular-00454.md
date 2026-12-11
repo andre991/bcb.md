@@ -1,15 +1,20 @@
 ---
-id: "circular-454"
+id: "bcb:circular:454"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "454"
 titulo: "Circular Nº 454"
-data_publicacao: "1979-09-05"
+data: "1979-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - POLITICA DE GARANTIA DE PRECOS MINIMOS - ESTIMULOS A SAFRINHA DO MILHO - FIXACAO DE PRECOS MINIMOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=454"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-09-05"
 ementa: "CREDITO RURAL - POLITICA DE GARANTIA DE PRECOS MINIMOS - ESTIMULOS A SAFRINHA DO MILHO - FIXACAO DE PRECOS MINIMOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=454"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 454
 

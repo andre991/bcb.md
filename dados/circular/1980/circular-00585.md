@@ -1,15 +1,20 @@
 ---
-id: "circular-585"
+id: "bcb:circular:585"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "585"
 titulo: "Circular Nº 585"
-data_publicacao: "1980-12-05"
+data: "1980-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADE DE CREDITO, FINANCIAMENTO E INVESTIMENTO - INFORMACAO DAS TAXAS EFETIVAS AOS MUTUARIOS E AO BANCO CENTRAL - REVOGACAO DA CIRCULAR 436, DE 23/05/79 - NORMAS COMPLEMENTARES A RESOLUCAO 535, DE 18/04/79 - MINUTA DE CIRCULAR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=585"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-12-05"
 ementa: "SOCIEDADE DE CREDITO, FINANCIAMENTO E INVESTIMENTO - INFORMACAO DAS TAXAS EFETIVAS AOS MUTUARIOS E AO BANCO CENTRAL - REVOGACAO DA CIRCULAR 436, DE 23/05/79 - NORMAS COMPLEMENTARES A RESOLUCAO 535, DE 18/04/79 - MINUTA DE CIRCULAR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=585"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 585
 

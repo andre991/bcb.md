@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3166"
+id: "bcb:comunicado:3166"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3166"
 titulo: "COMUNICADO N. 003166"
-data_publicacao: "1993-01-29"
+data: "1993-01-29"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3166"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-01-29"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3166"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003166
 

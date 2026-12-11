@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2312"
+id: "bcb:comunicado:2312"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2312"
 titulo: "COMUNICADO N. 002312"
-data_publicacao: "1991-02-08"
+data: "1991-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA OS DIAS 13 E 14.02.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2312"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-08"
 ementa: "FIXA A TRD PARA OS DIAS 13 E 14.02.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2312"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002312
 

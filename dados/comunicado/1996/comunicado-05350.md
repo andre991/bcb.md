@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5350"
+id: "bcb:comunicado:5350"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5350"
 titulo: "COMUNICADO N. 005350"
-data_publicacao: "1996-10-29"
+data: "1996-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 26, 27 e 28 de ou- tubro de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5350"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-10-29"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 26, 27 e 28 de ou- tubro de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5350"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005350
 

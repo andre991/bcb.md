@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25852"
+id: "bcb:comunicado:25852"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25852"
 titulo: "Comunicado Nº 25.852"
-data_publicacao: "2014-05-15"
+data: "2014-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Portocred S.A. - Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25852"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-05-15"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Portocred S.A. - Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25852"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.852
 

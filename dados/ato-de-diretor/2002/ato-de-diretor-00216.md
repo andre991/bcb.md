@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-216"
+id: "bcb:ato-de-diretor:216"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "216"
 titulo: "ATO-DE-DIRETOR N. 000216"
-data_publicacao: "2002-09-12"
+data: "2002-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUÉRITO na empresa SBC SISTEMA BRASILEIRO DE CONSÓRCIOS S/C LTDA. - Em liquidação extrajudicial - (CNPJ 62.572.623/0001-96), com sede em São Paulo (SP), COMISSÃO composta por EDUARDO USSUI (matrícula 2.754.664-0), na função de Presidente, VANDERLEI ZANGROSSI (matrícula 9.456.316-0), na função de Relator, e MARIA APARECIDA PEREIRA (matrícula 6.828.824-7), como Secretária, todos funcionários do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=216"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-12"
 ementa: "nomear, para proceder a INQUÉRITO na empresa SBC SISTEMA BRASILEIRO DE CONSÓRCIOS S/C LTDA. - Em liquidação extrajudicial - (CNPJ 62.572.623/0001-96), com sede em São Paulo (SP), COMISSÃO composta por EDUARDO USSUI (matrícula 2.754.664-0), na função de Presidente, VANDERLEI ZANGROSSI (matrícula 9.456.316-0), na função de Relator, e MARIA APARECIDA PEREIRA (matrícula 6.828.824-7), como Secretária, todos funcionários do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=216"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000216
 

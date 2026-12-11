@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-492"
+id: "bcb:ato-do-presidente:492"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "492"
 titulo: "ATO-PRESI N. 000492"
-data_publicacao: "1996-03-12"
+data: "1996-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 21.06.95, publicado no Diario Oficial da Uniao de 22.06.95, a CONSORTE ADMINISTRADORA DE CONSORCIOS LTDA. (CGC n. 30.493.688/0001-50), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=492"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-03-12"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 21.06.95, publicado no Diario Oficial da Uniao de 22.06.95, a CONSORTE ADMINISTRADORA DE CONSORCIOS LTDA. (CGC n. 30.493.688/0001-50), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=492"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000492
 

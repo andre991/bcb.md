@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18932"
+id: "bcb:comunicado:18932"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18932"
 titulo: "COMUNICADO N. 018932"
-data_publicacao: "2009-09-24"
+data: "2009-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Cédula S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18932"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-09-24"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Cédula S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18932"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018932
 

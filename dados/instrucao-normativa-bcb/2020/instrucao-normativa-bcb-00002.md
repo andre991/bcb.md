@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-2"
+id: "bcb:instrucao-normativa-bcb:2"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "2"
 titulo: "Instrução Normativa BCB N° 2"
-data_publicacao: "2020-08-03"
+data: "2020-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a identificação de titulares e de seus representantes para fins de abertura de contas de depósitos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=2"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-03"
 ementa: "Esclarece sobre a identificação de titulares e de seus representantes para fins de abertura de contas de depósitos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=2"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 2
 

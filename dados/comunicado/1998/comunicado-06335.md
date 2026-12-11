@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6335"
+id: "bcb:comunicado:6335"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6335"
 titulo: "COMUNICADO N. 006335"
-data_publicacao: "1998-08-27"
+data: "1998-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 26 de agosto de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6335"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-27"
 ementa: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 26 de agosto de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6335"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006335
 

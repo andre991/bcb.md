@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-534"
+id: "bcb:ato-de-diretor:534"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "534"
 titulo: "Ato de Diretor Nº 534"
-data_publicacao: "2014-11-26"
+data: "2014-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "LC Administradora de Consórcios Ltda. - Em liquidação extrajudicial. Prorroga prazo para conclusão de inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=534"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-11-26"
 ementa: "LC Administradora de Consórcios Ltda. - Em liquidação extrajudicial. Prorroga prazo para conclusão de inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=534"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor Nº 534
 

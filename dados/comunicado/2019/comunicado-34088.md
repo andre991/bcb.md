@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34088"
+id: "bcb:comunicado:34088"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34088"
 titulo: "Comunicado N° 34.088"
-data_publicacao: "2019-08-28"
+data: "2019-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34088"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-28"
 ementa: "Divulga o resultado de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34088"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.088
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-330"
+id: "bcb:instrucao-normativa-bcb:330"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "330"
 titulo: "Instrução Normativa BCB N° 330"
-data_publicacao: "2022-11-24"
+data: "2022-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida os procedimentos para o registro de informações cadastrais no Sistema de Informações sobre Entidades de Interesse do Banco Central (Unicad) de que trata a Resolução BCB nº 209, de 22 de março de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=330"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-24"
 ementa: "Consolida os procedimentos para o registro de informações cadastrais no Sistema de Informações sobre Entidades de Interesse do Banco Central (Unicad) de que trata a Resolução BCB nº 209, de 22 de março de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=330"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 330
 

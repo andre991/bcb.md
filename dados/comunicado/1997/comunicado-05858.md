@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5858"
+id: "bcb:comunicado:5858"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5858"
 titulo: "COMUNICADO N. 005858"
-data_publicacao: "1997-10-21"
+data: "1997-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 18, 19 e 20 de outubro de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5858"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-10-21"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 18, 19 e 20 de outubro de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5858"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005858
 

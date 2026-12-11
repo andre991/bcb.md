@@ -1,15 +1,20 @@
 ---
-id: "circular-1084"
+id: "bcb:circular:1084"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1084"
 titulo: "Circular Nº 1.084"
-data_publicacao: "1986-10-31"
+data: "1986-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTA A RES CMN 1203/86, QUE PERMITE, AOS BANCOS AUTORIZADOS A OPERAR EM CAMBIO, CELEBRAR, COM CLIENTES, OPERACOES DE ARBITRAGEM."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1084"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-10-31"
 ementa: "REGULAMENTA A RES CMN 1203/86, QUE PERMITE, AOS BANCOS AUTORIZADOS A OPERAR EM CAMBIO, CELEBRAR, COM CLIENTES, OPERACOES DE ARBITRAGEM."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1084"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.084
 

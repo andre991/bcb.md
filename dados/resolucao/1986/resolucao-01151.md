@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1151"
+id: "bcb:resolucao:1151"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1151"
 titulo: "Resolução Nº 1.151"
-data_publicacao: "1986-07-18"
+data: "1986-07-18"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO A ZERO DA ALIQUOTA INCIDENTE SOBRE OPERACAO DE CAMBIO NA IMPORTACAO DE 15000 TONELADAS DE LEITE CONSERVADO, INTEGRAL OU GORDO DESTINADO A REPROCESSAMENTO E ACONDICIONAMENTOS EM EMBALAGENS APROPRIADAS PARA CONSUMO IMEDIATO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1151"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-07-18"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO A ZERO DA ALIQUOTA INCIDENTE SOBRE OPERACAO DE CAMBIO NA IMPORTACAO DE 15000 TONELADAS DE LEITE CONSERVADO, INTEGRAL OU GORDO DESTINADO A REPROCESSAMENTO E ACONDICIONAMENTOS EM EMBALAGENS APROPRIADAS PARA CONSUMO IMEDIATO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1151"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.151
 

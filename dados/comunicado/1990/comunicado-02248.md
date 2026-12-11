@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2248"
+id: "bcb:comunicado:2248"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2248"
 titulo: "COMUNICADO N. 002248"
-data_publicacao: "1990-12-07"
+data: "1990-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA CREDENCIAMENTO DE EMPRESA DE TRANSPORTE AEREO INTERNACIONAL NOS TER- MOS DO COMUNICADO DECAM N. 1.025, DE 10.07.87."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2248"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-07"
 ementa: "DIVULGA CREDENCIAMENTO DE EMPRESA DE TRANSPORTE AEREO INTERNACIONAL NOS TER- MOS DO COMUNICADO DECAM N. 1.025, DE 10.07.87."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2248"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002248
 

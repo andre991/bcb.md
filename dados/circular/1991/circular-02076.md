@@ -1,15 +1,20 @@
 ---
-id: "circular-2076"
+id: "bcb:circular:2076"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2076"
 titulo: "Circular Nº 2.076"
-data_publicacao: "1991-11-07"
+data: "1991-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "FACULTA A CONSTITUIÇÃO DE FUNDOS MÚTUOS DE RENDA FIXA COM APLICAÇÕES EM CÉDULAS DE CRÉDITO RURAL, INDUSTRIAL E COMERCIAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2076"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-07"
 ementa: "FACULTA A CONSTITUIÇÃO DE FUNDOS MÚTUOS DE RENDA FIXA COM APLICAÇÕES EM CÉDULAS DE CRÉDITO RURAL, INDUSTRIAL E COMERCIAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2076"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.076
 

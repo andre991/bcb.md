@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2005"
+id: "bcb:carta-circular:2005"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2005"
 titulo: "Carta Circular Nº 2.005"
-data_publicacao: "1989-10-06"
+data: "1989-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza o CADOC, instituido em novo modelo pela circ BCB 1481/89."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2005"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-10-06"
 ementa: "Atualiza o CADOC, instituido em novo modelo pela circ BCB 1481/89."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2005"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.005
 

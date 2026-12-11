@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1592"
+id: "bcb:resolucao:1592"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1592"
 titulo: "Resolução Nº 1.592"
-data_publicacao: "1989-03-29"
+data: "1989-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS DE DESENVOLVIMENTO. LIMITE DE ENDIVIDAMENTO. FIXA EM UMA VEZ O PATRIMONIO LIQUIDO AJUSTADO NA FORMA DA REGULAMENTACAO EM VIGOR, O LIMITE DE ENDIVIDAMENTO PREVISTO NO ITEM I DA RESOLUCAO 1556, DE DE 22/12/88. EVENTUAIS EXCESSOS DEVERAO SER ELIMINADOS, ATE 31/12/89."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1592"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-03-29"
 ementa: "BANCOS DE DESENVOLVIMENTO. LIMITE DE ENDIVIDAMENTO. FIXA EM UMA VEZ O PATRIMONIO LIQUIDO AJUSTADO NA FORMA DA REGULAMENTACAO EM VIGOR, O LIMITE DE ENDIVIDAMENTO PREVISTO NO ITEM I DA RESOLUCAO 1556, DE DE 22/12/88. EVENTUAIS EXCESSOS DEVERAO SER ELIMINADOS, ATE 31/12/89."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1592"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.592
 

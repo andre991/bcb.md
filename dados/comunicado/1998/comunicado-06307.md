@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6307"
+id: "bcb:comunicado:6307"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6307"
 titulo: "COMUNICADO N. 006307"
-data_publicacao: "1998-08-10"
+data: "1998-08-10"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O ITEM 8 DO COMUNICADO N. 6304, DE 07.08.98."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6307"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-10"
 ementa: "ALTERA O ITEM 8 DO COMUNICADO N. 6304, DE 07.08.98."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6307"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006307
 

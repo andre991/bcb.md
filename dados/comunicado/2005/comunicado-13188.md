@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13188"
+id: "bcb:comunicado:13188"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13188"
 titulo: "COMUNICADO N. 013188"
-data_publicacao: "2005-04-04"
+data: "2005-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituições financeiras e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13188"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-04-04"
 ementa: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituições financeiras e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13188"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013188
 

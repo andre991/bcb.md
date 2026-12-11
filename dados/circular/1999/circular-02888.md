@@ -1,15 +1,20 @@
 ---
-id: "circular-2888"
+id: "bcb:circular:2888"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2888"
 titulo: "Circular Nº 2.888"
-data_publicacao: "1999-05-20"
+data: "1999-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a atuação do Banco Central do Brasil no mercado de câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2888"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-05-20"
 ementa: "Dispõe sobre a atuação do Banco Central do Brasil no mercado de câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2888"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.888
 

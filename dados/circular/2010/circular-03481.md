@@ -1,15 +1,20 @@
 ---
-id: "circular-3481"
+id: "bcb:circular:3481"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3481"
 titulo: "Circular Nº 3.481"
-data_publicacao: "2010-01-15"
+data: "2010-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova novo Regulamento do Sistema Especial de Liquidação e de Custódia (Selic)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3481"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-01-15"
 ementa: "Aprova novo Regulamento do Sistema Especial de Liquidação e de Custódia (Selic)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3481"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.481
 

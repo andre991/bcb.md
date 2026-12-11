@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1877"
+id: "bcb:resolucao:1877"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1877"
 titulo: "Resolução Nº 1.877"
-data_publicacao: "1991-10-22"
+data: "1991-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivos dos regulamentos que disciplinam a constituição, o funcionamento e a administração de sociedades de investimento - capital estrangeiro, fundos de investimento – capital estrangeiro e carteiras de títulos e valores mobiliários mantidas no país por entidades mencionadas no art. 2º do Decreto- Lei nº 2.285, de 23.07.86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1877"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-22"
 ementa: "Altera dispositivos dos regulamentos que disciplinam a constituição, o funcionamento e a administração de sociedades de investimento - capital estrangeiro, fundos de investimento – capital estrangeiro e carteiras de títulos e valores mobiliários mantidas no país por entidades mencionadas no art. 2º do Decreto- Lei nº 2.285, de 23.07.86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1877"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.877
 

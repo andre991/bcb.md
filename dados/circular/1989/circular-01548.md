@@ -1,15 +1,20 @@
 ---
-id: "circular-1548"
+id: "bcb:circular:1548"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1548"
 titulo: "Circular Nº 1.548"
-data_publicacao: "1989-11-30"
+data: "1989-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa em NCz$ 999,99 o valor limite dos cheques a serem trocados, no prazo de 24 horas, nas sessões especificas de que trata o MNI 4-3-6-6."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1548"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-11-30"
 ementa: "Fixa em NCz$ 999,99 o valor limite dos cheques a serem trocados, no prazo de 24 horas, nas sessões especificas de que trata o MNI 4-3-6-6."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1548"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.548
 

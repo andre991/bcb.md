@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21486"
+id: "bcb:comunicado:21486"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21486"
 titulo: "COMUNICADO N. 021486"
-data_publicacao: "2011-09-15"
+data: "2011-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Citibank S.A. e no Banco Citicard S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21486"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-15"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Citibank S.A. e no Banco Citicard S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21486"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021486
 

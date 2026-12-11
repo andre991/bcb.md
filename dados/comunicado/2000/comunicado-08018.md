@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8018"
+id: "bcb:comunicado:8018"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8018"
 titulo: "COMUNICADO N. 008018"
-data_publicacao: "2000-11-22"
+data: "2000-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Calendario das Reunioes Ordinarias do Comite de Politica Mone- taria (COPOM) para o ano de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8018"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-11-22"
 ementa: "Divulga o Calendario das Reunioes Ordinarias do Comite de Politica Mone- taria (COPOM) para o ano de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8018"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008018
 

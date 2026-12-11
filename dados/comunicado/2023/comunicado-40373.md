@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40373"
+id: "bcb:comunicado:40373"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40373"
 titulo: "Comunicado N° 40.373"
-data_publicacao: "2023-07-05"
+data: "2023-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) Batel Administradora de Consórcio LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40373"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-07-05"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) Batel Administradora de Consórcio LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40373"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.373
 

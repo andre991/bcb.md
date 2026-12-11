@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28817"
+id: "bcb:comunicado:28817"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28817"
 titulo: "Comunicado N° 28.817"
-data_publicacao: "2015-12-01"
+data: "2015-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito e Investimento de Livre Admissão do Centro Sul do Paraná Sicredi Centro Sul PR/SC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28817"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-01"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito e Investimento de Livre Admissão do Centro Sul do Paraná Sicredi Centro Sul PR/SC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28817"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.817
 

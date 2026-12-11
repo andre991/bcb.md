@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3330"
+id: "bcb:resolucao:3330"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3330"
 titulo: "Resolução Nº 3.330"
-data_publicacao: "2005-11-25"
+data: "2005-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o Programa de Modernização do Parque Industrial Nacional (Modermaq), de que trata a Resolução 3.227, de 2004."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3330"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-11-25"
 ementa: "Dispõe sobre o Programa de Modernização do Parque Industrial Nacional (Modermaq), de que trata a Resolução 3.227, de 2004."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3330"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.330
 

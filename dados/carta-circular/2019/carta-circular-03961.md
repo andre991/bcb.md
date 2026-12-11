@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3961"
+id: "bcb:carta-circular:3961"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3961"
 titulo: "Carta Circular N° 3.961"
-data_publicacao: "2019-07-25"
+data: "2019-07-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Leiaute e as Instruções de Preenchimento do Documento 3040 - Dados de Risco de Crédito, de que tratam a Circular nº 3.870, de 19 de dezembro de 2017, e a Carta Circular nº 3.869, de 19 de março de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3961"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-07-25"
 ementa: "Altera o Leiaute e as Instruções de Preenchimento do Documento 3040 - Dados de Risco de Crédito, de que tratam a Circular nº 3.870, de 19 de dezembro de 2017, e a Carta Circular nº 3.869, de 19 de março de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3961"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.961
 

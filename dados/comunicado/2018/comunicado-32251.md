@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32251"
+id: "bcb:comunicado:32251"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32251"
 titulo: "Comunicado N° 32.251"
-data_publicacao: "2018-06-29"
+data: "2018-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, optantes pelo Segmento 5 (S5), a disponibilização para consulta do cálculo do requerimento mínimo de que trata a Resolução nº 4.606, de 19 de outubro de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32251"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-06-29"
 ementa: "Comunica às instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, optantes pelo Segmento 5 (S5), a disponibilização para consulta do cálculo do requerimento mínimo de que trata a Resolução nº 4.606, de 19 de outubro de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32251"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.251
 

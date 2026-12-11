@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39845"
+id: "bcb:comunicado:39845"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39845"
 titulo: "Comunicado N° 39.845"
-data_publicacao: "2023-02-28"
+data: "2023-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 25, 26 e 27 de fevereiro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39845"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-02-28"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 25, 26 e 27 de fevereiro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39845"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.845
 

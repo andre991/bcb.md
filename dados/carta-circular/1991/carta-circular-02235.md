@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2235"
+id: "bcb:carta-circular:2235"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2235"
 titulo: "Carta Circular Nº 2.235"
-data_publicacao: "1991-11-25"
+data: "1991-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE SOBRE VALORES BASICOS DE CUSTEIO (VBC) PARA A LAVOURA DE CACAU."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2235"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-25"
 ementa: "DISPOE SOBRE VALORES BASICOS DE CUSTEIO (VBC) PARA A LAVOURA DE CACAU."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2235"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.235
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17934"
+id: "bcb:comunicado:17934"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17934"
 titulo: "COMUNICADO N. 017934"
-data_publicacao: "2009-01-16"
+data: "2009-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Lisboa Corretora de Câmbio S.A. e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17934"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-01-16"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Lisboa Corretora de Câmbio S.A. e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17934"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017934
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19183"
+id: "bcb:comunicado:19183"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19183"
 titulo: "COMUNICADO N. 019183"
-data_publicacao: "2009-12-15"
+data: "2009-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados Vale do Cerrado - SICREDI Vale do Cerrado."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19183"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-15"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados Vale do Cerrado - SICREDI Vale do Cerrado."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19183"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019183
 

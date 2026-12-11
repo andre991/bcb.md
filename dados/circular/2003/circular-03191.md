@@ -1,15 +1,20 @@
 ---
-id: "circular-3191"
+id: "bcb:circular:3191"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3191"
 titulo: "Circular Nº 3.191"
-data_publicacao: "2003-05-29"
+data: "2003-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga disposições da Circular 3.169, de 19 de dezembro de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3191"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-05-29"
 ementa: "Revoga disposições da Circular 3.169, de 19 de dezembro de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3191"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.191
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13610"
+id: "bcb:comunicado:13610"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13610"
 titulo: "COMUNICADO N. 013610"
-data_publicacao: "2005-08-10"
+data: "2005-08-10"
 orgao: "Banco Central do Brasil"
+resumo: "Designa substituto de liquidante, por motivo de afastamento temporário do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13610"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-08-10"
 ementa: "Designa substituto de liquidante, por motivo de afastamento temporário do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13610"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013610
 

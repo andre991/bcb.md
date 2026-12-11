@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3173"
+id: "bcb:resolucao:3173"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3173"
 titulo: "Resolução Nº 3.173"
-data_publicacao: "2004-02-19"
+data: "2004-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Contingenciamento de Crédito ao Setor Público e Alteração de Limites - Alterações na Resolução nº 2.827, de 30 de março de 2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3173"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-02-19"
 ementa: "Contingenciamento de Crédito ao Setor Público e Alteração de Limites - Alterações na Resolução nº 2.827, de 30 de março de 2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3173"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.173
 

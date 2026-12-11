@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30623"
+id: "bcb:comunicado:30623"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30623"
 titulo: "Comunicado N° 30.623"
-data_publicacao: "2017-04-11"
+data: "2017-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 8, 9 e 10 de abril de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30623"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-04-11"
 ementa: "Divulga a Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 8, 9 e 10 de abril de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30623"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.623
 

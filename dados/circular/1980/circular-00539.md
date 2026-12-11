@@ -1,15 +1,20 @@
 ---
-id: "circular-539"
+id: "bcb:circular:539"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "539"
 titulo: "Circular Nº 539"
-data_publicacao: "1980-05-28"
+data: "1980-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO SOBRE MATERIAIS DESTINADOS AOS ESTADOS UNIDOS DE QUE TRATA A RESOLUCAO 599, DE 24/01/80 - REGULAMENTACOES COMPLEMENTARES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=539"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-05-28"
 ementa: "IMPOSTO DE EXPORTACAO SOBRE MATERIAIS DESTINADOS AOS ESTADOS UNIDOS DE QUE TRATA A RESOLUCAO 599, DE 24/01/80 - REGULAMENTACOES COMPLEMENTARES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=539"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 539
 

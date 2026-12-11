@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29084"
+id: "bcb:comunicado:29084"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29084"
 titulo: "Comunicado N° 29.084"
-data_publicacao: "2016-02-05"
+data: "2016-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29084"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-02-05"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29084"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.084
 

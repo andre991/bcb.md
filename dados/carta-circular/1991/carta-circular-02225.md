@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2225"
+id: "bcb:carta-circular:2225"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2225"
 titulo: "Carta Circular Nº 2.225"
-data_publicacao: "1991-10-23"
+data: "1991-10-23"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE QUE AS OPERACOES DE FINANCIAMENTO DESTINADAS A AQUISICOES DE TAXIS NAO SE SUJEITAM AS LIMITACOES ESTABELECIDAS NA RESOLUCAO 1715, DE 29/05/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2225"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-23"
 ementa: "ESCLARECE QUE AS OPERACOES DE FINANCIAMENTO DESTINADAS A AQUISICOES DE TAXIS NAO SE SUJEITAM AS LIMITACOES ESTABELECIDAS NA RESOLUCAO 1715, DE 29/05/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2225"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.225
 

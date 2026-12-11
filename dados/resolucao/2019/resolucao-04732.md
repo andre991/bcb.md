@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4732"
+id: "bcb:resolucao:4732"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4732"
 titulo: "Resolução N° 4.732"
-data_publicacao: "2019-06-27"
+data: "2019-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.427, de 21 de dezembro de 2006, para redefinir a periodicidade da elaboração do Relatório de Monitoramento de Riscos da Comissão de Valores Mobiliários (CVM)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4732"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-06-27"
 ementa: "Altera a Resolução nº 3.427, de 21 de dezembro de 2006, para redefinir a periodicidade da elaboração do Relatório de Monitoramento de Riscos da Comissão de Valores Mobiliários (CVM)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4732"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.732
 

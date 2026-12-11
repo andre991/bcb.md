@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3205"
+id: "bcb:carta-circular:3205"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3205"
 titulo: "Carta Circular Nº 3.205"
-data_publicacao: "2005-09-05"
+data: "2005-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga novas formas de credenciamento para acesso e uso do Sisbacen para usuários especiais pessoas físicas e procedimentos decorrentes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3205"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-05"
 ementa: "Divulga novas formas de credenciamento para acesso e uso do Sisbacen para usuários especiais pessoas físicas e procedimentos decorrentes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3205"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.205
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2718"
+id: "bcb:resolucao:2718"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2718"
 titulo: "Resolução Nº 2.718"
-data_publicacao: "2000-04-24"
+data: "2000-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA NACIONAL DE DESBUROCRATIZAÇÃO - Dispõe sobre a prestação de serviços de pagamento de salários, aposentadorias e similares sem cobrança de tarifas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2718"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-04-24"
 ementa: "PROGRAMA NACIONAL DE DESBUROCRATIZAÇÃO - Dispõe sobre a prestação de serviços de pagamento de salários, aposentadorias e similares sem cobrança de tarifas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2718"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.718
 

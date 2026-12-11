@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27904"
+id: "bcb:comunicado:27904"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27904"
 titulo: "Comunicado Nº 27.904"
-data_publicacao: "2015-05-20"
+data: "2015-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Pernambucanas Financiadora S.A. Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27904"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-20"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Pernambucanas Financiadora S.A. Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27904"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.904
 

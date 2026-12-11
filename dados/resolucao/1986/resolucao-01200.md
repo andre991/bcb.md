@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1200"
+id: "bcb:resolucao:1200"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1200"
 titulo: "Resolução Nº 1.200"
-data_publicacao: "1986-10-21"
+data: "1986-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - REDUCAO PARA ZERO DA ALIQUOTA DO IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF), INCIDENTES NAS IMPORTACOES DE MILHO - DISPENSA DAS EXIGENCIAS CONTIDAS NO COMUNICADO GECAM 312, DE 04/06/76 E DA RESOLUCAO 767, DE 06/10/82."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1200"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-10-21"
 ementa: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - REDUCAO PARA ZERO DA ALIQUOTA DO IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF), INCIDENTES NAS IMPORTACOES DE MILHO - DISPENSA DAS EXIGENCIAS CONTIDAS NO COMUNICADO GECAM 312, DE 04/06/76 E DA RESOLUCAO 767, DE 06/10/82."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1200"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.200
 

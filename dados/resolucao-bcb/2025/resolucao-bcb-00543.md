@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-543"
+id: "bcb:resolucao-bcb:543"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "543"
 titulo: "Resolução BCB N° 543"
-data_publicacao: "2025-12-18"
+data: "2025-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivos nos Regulamentos Anexos I, II e III à Resolução BCB nº 374, de 27 de março de 2024, que disciplina o funcionamento das Linhas Financeiras de Liquidez – LFL do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=543"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-18"
 ementa: "Altera dispositivos nos Regulamentos Anexos I, II e III à Resolução BCB nº 374, de 27 de março de 2024, que disciplina o funcionamento das Linhas Financeiras de Liquidez – LFL do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=543"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 543
 

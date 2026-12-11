@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6788"
+id: "bcb:comunicado:6788"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6788"
 titulo: "COMUNICADO N. 006788"
-data_publicacao: "1999-06-15"
+data: "1999-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "Define o codigo a ser utilizado no SELIC, relativamente as Notas do Te- souro Nacional - Serie A2 - NTN-A2."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6788"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-15"
 ementa: "Define o codigo a ser utilizado no SELIC, relativamente as Notas do Te- souro Nacional - Serie A2 - NTN-A2."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6788"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006788
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35979"
+id: "bcb:comunicado:35979"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35979"
 titulo: "Comunicado N° 35.979"
-data_publicacao: "2020-07-28"
+data: "2020-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga orientações sobre a abertura, a movimentação e o encerramento de contas de depósitos à vista de partidos políticos e de candidatos, bem como sobre os extratos eletrônicos dessas contas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35979"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-07-28"
 ementa: "Divulga orientações sobre a abertura, a movimentação e o encerramento de contas de depósitos à vista de partidos políticos e de candidatos, bem como sobre os extratos eletrônicos dessas contas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35979"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.979
 

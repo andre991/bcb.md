@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27718"
+id: "bcb:comunicado:27718"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27718"
 titulo: "Comunicado Nº 27.718"
-data_publicacao: "2015-04-27"
+data: "2015-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento do Estado do Amazonas S. A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27718"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-27"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento do Estado do Amazonas S. A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27718"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.718
 

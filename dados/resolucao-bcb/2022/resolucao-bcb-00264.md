@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-264"
+id: "bcb:resolucao-bcb:264"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "264"
 titulo: "Resolução BCB N° 264"
-data_publicacao: "2022-11-25"
+data: "2022-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o registro de recebíveis decorrentes de transações no âmbito de arranjo de pagamento baseado em conta pós-paga e de depósito à vista integrante do Sistema de Pagamentos Brasileiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=264"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-25"
 ementa: "Dispõe sobre o registro de recebíveis decorrentes de transações no âmbito de arranjo de pagamento baseado em conta pós-paga e de depósito à vista integrante do Sistema de Pagamentos Brasileiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=264"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 264
 

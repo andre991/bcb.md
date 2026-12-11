@@ -1,15 +1,20 @@
 ---
-id: "resolucao-506"
+id: "bcb:resolucao:506"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "506"
 titulo: "Resolução Nº 506"
-data_publicacao: "1978-12-21"
+data: "1978-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "AUTORIZA INSTITUICOES FINANCEIRAS PUBLICAS FEDERAIS E ESTADUAIS E INSTITUICOES FINANCEIRAS PRIVADAS INTEGRANTES DO SFH - SISTEMA FINANCEIRO DA HABITACAO A RECEBER, EM GARANTIA DE FINANCIAMENTOS CONCEDIDOS A ORGAOS PUBLICOS, OS DIREITOS DECORRENTES DE ACOES DE DESAPROPRIACAO EM CURSO, NAS CONDICOES QUE ESPECIFICA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=506"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-12-21"
 ementa: "AUTORIZA INSTITUICOES FINANCEIRAS PUBLICAS FEDERAIS E ESTADUAIS E INSTITUICOES FINANCEIRAS PRIVADAS INTEGRANTES DO SFH - SISTEMA FINANCEIRO DA HABITACAO A RECEBER, EM GARANTIA DE FINANCIAMENTOS CONCEDIDOS A ORGAOS PUBLICOS, OS DIREITOS DECORRENTES DE ACOES DE DESAPROPRIACAO EM CURSO, NAS CONDICOES QUE ESPECIFICA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=506"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 506
 

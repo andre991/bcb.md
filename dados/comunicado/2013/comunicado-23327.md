@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23327"
+id: "bcb:comunicado:23327"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23327"
 titulo: "Comunicado Nº 23.327"
-data_publicacao: "2013-01-02"
+data: "2013-01-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos aos dias 29, 30 e 31 de dezembro de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23327"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-02"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos aos dias 29, 30 e 31 de dezembro de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23327"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.327
 

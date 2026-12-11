@@ -1,15 +1,20 @@
 ---
-id: "circular-3611"
+id: "bcb:circular:3611"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3611"
 titulo: "Circular Nº 3.611"
-data_publicacao: "2012-10-31"
+data: "2012-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos relacionados com a instrução de processos de eleição ou nomeação para exercício de cargos em órgãos estatutários ou contratuais das instituições financeiras e das demais instituições autorizadas a funcionar pelo Banco Central do Brasil e altera disposições da Circular nº 3.502, de 26 de julho de 2010."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3611"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-10-31"
 ementa: "Estabelece procedimentos relacionados com a instrução de processos de eleição ou nomeação para exercício de cargos em órgãos estatutários ou contratuais das instituições financeiras e das demais instituições autorizadas a funcionar pelo Banco Central do Brasil e altera disposições da Circular nº 3.502, de 26 de julho de 2010."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3611"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.611
 

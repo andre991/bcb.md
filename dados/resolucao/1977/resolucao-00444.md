@@ -1,15 +1,20 @@
 ---
-id: "resolucao-444"
+id: "bcb:resolucao:444"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "444"
 titulo: "Resolução Nº 444"
-data_publicacao: "1977-09-14"
+data: "1977-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "PIS - PROGRAMA DE INTEGRACAO SOCIAL E PASEP - PROGRAMA DE FORMACAO DO PATRIMONIO DO SERVIDOR PUBLICO - COMISSOES PARA COBERTURA DAS DESPESAS DE CUSTEIO DO BNDE - BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO, DA CEF - CAIXA ECONOMICA FEDERAL E DO BANCO DO BRASIL S/A, A PARTIR DE 01/07/77."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=444"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-09-14"
 ementa: "PIS - PROGRAMA DE INTEGRACAO SOCIAL E PASEP - PROGRAMA DE FORMACAO DO PATRIMONIO DO SERVIDOR PUBLICO - COMISSOES PARA COBERTURA DAS DESPESAS DE CUSTEIO DO BNDE - BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO, DA CEF - CAIXA ECONOMICA FEDERAL E DO BANCO DO BRASIL S/A, A PARTIR DE 01/07/77."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=444"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 444
 

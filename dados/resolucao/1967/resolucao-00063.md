@@ -1,15 +1,20 @@
 ---
-id: "resolucao-63"
+id: "bcb:resolucao:63"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "63"
 titulo: "Resolução Nº 63"
-data_publicacao: "1967-08-21"
+data: "1967-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "FACULTA AOS BANCOS DE INVESTIMENTO OU DE DESENVOLVIMENTO PRIVADOS E AOS BANCOS COMERCIAIS AUTORIZADOS A OPERAR EM CAMBIO PROMOVEREM A CONTRATACAO DIRETA DE EMPRESTIMOS EXTERNOS DESTINADOS A SER REPASSADOS A EMPRESAS NO PAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=63"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-08-21"
 ementa: "FACULTA AOS BANCOS DE INVESTIMENTO OU DE DESENVOLVIMENTO PRIVADOS E AOS BANCOS COMERCIAIS AUTORIZADOS A OPERAR EM CAMBIO PROMOVEREM A CONTRATACAO DIRETA DE EMPRESTIMOS EXTERNOS DESTINADOS A SER REPASSADOS A EMPRESAS NO PAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=63"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 63
 

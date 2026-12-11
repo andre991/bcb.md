@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13940"
+id: "bcb:comunicado:13940"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13940"
 titulo: "COMUNICADO N. 013940"
-data_publicacao: "2005-12-07"
+data: "2005-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no BES - Investimento do Brasil S.A. - Banco de Investimento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13940"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-12-07"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no BES - Investimento do Brasil S.A. - Banco de Investimento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13940"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013940
 

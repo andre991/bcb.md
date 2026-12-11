@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5311"
+id: "bcb:resolucao-cmn:5311"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5311"
 titulo: "Resolução CMN N° 5.311"
-data_publicacao: "2026-06-25"
+data: "2026-06-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a liquidação de dívidas decorrentes das operações de crédito rural contratadas ao amparo do Programa Especial de Crédito para a Reforma Agrária – Procera."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5311"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-25"
 ementa: "Dispõe sobre a liquidação de dívidas decorrentes das operações de crédito rural contratadas ao amparo do Programa Especial de Crédito para a Reforma Agrária – Procera."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5311"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.311
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23429"
+id: "bcb:comunicado:23429"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23429"
 titulo: "Comunicado Nº 23.429"
-data_publicacao: "2013-01-30"
+data: "2013-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteração das grades de horários para registro e liquidação de ordens de transferência de fundos por conta de clientes, no último dia útil do ano, no âmbito do Sistema de Transferência de Reservas - STR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23429"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-30"
 ementa: "Divulga alteração das grades de horários para registro e liquidação de ordens de transferência de fundos por conta de clientes, no último dia útil do ano, no âmbito do Sistema de Transferência de Reservas - STR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23429"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.429
 

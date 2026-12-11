@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2573"
+id: "bcb:carta-circular:2573"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2573"
 titulo: "Carta Circular Nº 2.573"
-data_publicacao: "1995-08-28"
+data: "1995-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre o enquadramento das operacoes no ambito do Sistema Financeiro da Habitacao - SFH."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2573"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-28"
 ementa: "Esclarece sobre o enquadramento das operacoes no ambito do Sistema Financeiro da Habitacao - SFH."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2573"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.573
 

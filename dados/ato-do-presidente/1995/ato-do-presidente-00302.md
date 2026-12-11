@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-302"
+id: "bcb:ato-do-presidente:302"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "302"
 titulo: "ATO-PRESI N. 000302"
-data_publicacao: "1995-06-12"
+data: "1995-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. EDWALDO PARANHOS das funcoes de liquidante da BRASILAR ADMINISTRACAO E CONSORCIOS S/C LTDA., ora sob regime de liquidacao extrajudicial, com sede em Brasilia (DF);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=302"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-12"
 ementa: "I - dispensar o Sr. EDWALDO PARANHOS das funcoes de liquidante da BRASILAR ADMINISTRACAO E CONSORCIOS S/C LTDA., ora sob regime de liquidacao extrajudicial, com sede em Brasilia (DF);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=302"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000302
 

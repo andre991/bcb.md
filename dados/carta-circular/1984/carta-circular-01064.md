@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1064"
+id: "bcb:carta-circular:1064"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1064"
 titulo: "Carta Circular Nº 1.064"
-data_publicacao: "1984-08-14"
+data: "1984-08-14"
 orgao: "Banco Central do Brasil"
+resumo: "BAIXA NORMAS REFERENTES A INFORMACOES A SEREM PRESTADAS AO SISTEMA RECOR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1064"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-08-14"
 ementa: "BAIXA NORMAS REFERENTES A INFORMACOES A SEREM PRESTADAS AO SISTEMA RECOR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1064"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.064
 

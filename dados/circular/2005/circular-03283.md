@@ -1,15 +1,20 @@
 ---
-id: "circular-3283"
+id: "bcb:circular:3283"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3283"
 titulo: "Circular Nº 3.283"
-data_publicacao: "2005-04-29"
+data: "2005-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera procedimentos relativos ao registro de operações de câmbio interbancárias eletrônicas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3283"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-04-29"
 ementa: "Altera procedimentos relativos ao registro de operações de câmbio interbancárias eletrônicas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3283"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.283
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9676"
+id: "bcb:comunicado:9676"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9676"
 titulo: "COMUNICADO N. 009676"
-data_publicacao: "2002-06-27"
+data: "2002-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Informa a divulgacao do Relatorio de Gestão na \"internet\" e a disponibiliza- cao aos cidadaos, nas centrais de aten- dimento do Banco, das pecas integrantes da prestacao de contas ao Tribunal de Contas da Uniao."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9676"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-27"
 ementa: "Informa a divulgacao do Relatorio de Gestão na \"internet\" e a disponibiliza- cao aos cidadaos, nas centrais de aten- dimento do Banco, das pecas integrantes da prestacao de contas ao Tribunal de Contas da Uniao."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9676"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009676
 

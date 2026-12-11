@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3192"
+id: "bcb:resolucao:3192"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3192"
 titulo: "Resolução Nº 3.192"
-data_publicacao: "2004-04-30"
+data: "2004-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera disposições da Resolução 1.065, de 5.12.1985, que regulamenta a aplicação de penalidades."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3192"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-04-30"
 ementa: "Altera disposições da Resolução 1.065, de 5.12.1985, que regulamenta a aplicação de penalidades."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3192"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.192
 

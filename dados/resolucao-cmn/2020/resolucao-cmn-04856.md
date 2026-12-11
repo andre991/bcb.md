@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4856"
+id: "bcb:resolucao-cmn:4856"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4856"
 titulo: "Resolução CMN N° 4.856"
-data_publicacao: "2020-09-24"
+data: "2020-09-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 4.782, de 16 de março de 2020, que estabelece, por tempo determinado, em função de eventuais impactos da Covid-19 na economia, critérios temporários para a caracterização das reestruturações de operações de crédito, para fins de gerenciamento de risco de crédito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4856"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-09-24"
 ementa: "Altera a Resolução nº 4.782, de 16 de março de 2020, que estabelece, por tempo determinado, em função de eventuais impactos da Covid-19 na economia, critérios temporários para a caracterização das reestruturações de operações de crédito, para fins de gerenciamento de risco de crédito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4856"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.856
 

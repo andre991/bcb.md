@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4563"
+id: "bcb:resolucao:4563"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4563"
 titulo: "Resolução N° 4.563"
-data_publicacao: "2017-03-31"
+data: "2017-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o inciso X do § 1º do art. 9º e acrescenta o art. 9º-AB à Resolução nº 2.827, de 30 de março de 2001, ampliando o limite de crédito para empresas estaduais de energia elétrica e autorizando a contratação de novas operações de crédito por estados, Distrito Federal e municípios."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4563"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-03-31"
 ementa: "Altera o inciso X do § 1º do art. 9º e acrescenta o art. 9º-AB à Resolução nº 2.827, de 30 de março de 2001, ampliando o limite de crédito para empresas estaduais de energia elétrica e autorizando a contratação de novas operações de crédito por estados, Distrito Federal e municípios."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4563"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.563
 

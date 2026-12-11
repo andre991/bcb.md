@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28947"
+id: "bcb:comunicado:28947"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28947"
 titulo: "Comunicado N° 28.947"
-data_publicacao: "2015-12-29"
+data: "2015-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento e Desenvolvimento do Estado do Piauí S.A. Piauí Fomento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28947"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-29"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento e Desenvolvimento do Estado do Piauí S.A. Piauí Fomento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28947"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.947
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-216"
+id: "bcb:circular:216"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "216"
 titulo: "Circular Nº 216"
-data_publicacao: "1973-08-28"
+data: "1973-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "EXPORTACAO DE CARNE BOVINA - MUDANCA DE CRITERIOS - ALTERACAO DO PRAZO MAXIMO PARA 60 DIAS DAS OPERACOES DESCONTO DE NOTAS PROMISSORIAS RURAIS PREVISTAS NA CIRCULAR 194, DE 12/01/73."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=216"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-08-28"
 ementa: "EXPORTACAO DE CARNE BOVINA - MUDANCA DE CRITERIOS - ALTERACAO DO PRAZO MAXIMO PARA 60 DIAS DAS OPERACOES DESCONTO DE NOTAS PROMISSORIAS RURAIS PREVISTAS NA CIRCULAR 194, DE 12/01/73."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=216"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 216
 

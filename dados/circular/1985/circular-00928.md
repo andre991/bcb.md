@@ -1,15 +1,20 @@
 ---
-id: "circular-928"
+id: "bcb:circular:928"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "928"
 titulo: "Circular Nº 928"
-data_publicacao: "1985-05-07"
+data: "1985-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADE DE CREDITO FINANCIAMENTO E INVESTIMENTO - OPERACOES DE FINANCIAMENTO AS EMPRESAS COMERCIAIS VENDEDORAS PARA AQUISICAO DE ESTOQUE DE BENS DE CONSUMO DURAVEL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=928"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-05-07"
 ementa: "SOCIEDADE DE CREDITO FINANCIAMENTO E INVESTIMENTO - OPERACOES DE FINANCIAMENTO AS EMPRESAS COMERCIAIS VENDEDORAS PARA AQUISICAO DE ESTOQUE DE BENS DE CONSUMO DURAVEL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=928"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 928
 

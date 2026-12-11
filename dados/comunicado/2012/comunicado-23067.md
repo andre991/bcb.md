@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23067"
+id: "bcb:comunicado:23067"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23067"
 titulo: "Comunicado Nº 23.067"
-data_publicacao: "2012-10-25"
+data: "2012-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23067"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-10-25"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23067"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.067
 

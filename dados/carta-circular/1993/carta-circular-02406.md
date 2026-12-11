@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2406"
+id: "bcb:carta-circular:2406"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2406"
 titulo: "Carta Circular Nº 2.406"
-data_publicacao: "1993-09-22"
+data: "1993-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga demonstrativo de acompanhamento das aplicacoes dos recursos proprios das cooperativas de credito rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2406"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-09-22"
 ementa: "Divulga demonstrativo de acompanhamento das aplicacoes dos recursos proprios das cooperativas de credito rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2406"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.406
 

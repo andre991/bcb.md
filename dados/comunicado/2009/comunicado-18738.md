@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18738"
+id: "bcb:comunicado:18738"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18738"
 titulo: "COMUNICADO N. 018738"
-data_publicacao: "2009-07-23"
+data: "2009-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas nomeadas para cargo de administração em Administradora de Consórcio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18738"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-23"
 ementa: "Divulga nomes aprovados de pessoas nomeadas para cargo de administração em Administradora de Consórcio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18738"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018738
 

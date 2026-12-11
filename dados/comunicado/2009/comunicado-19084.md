@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19084"
+id: "bcb:comunicado:19084"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19084"
 titulo: "COMUNICADO N. 019084"
-data_publicacao: "2009-11-20"
+data: "2009-11-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Mútuo dos Servidores Públicos de Dois Vizinhos - Sicoob Creserv, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19084"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-11-20"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Mútuo dos Servidores Públicos de Dois Vizinhos - Sicoob Creserv, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19084"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019084
 

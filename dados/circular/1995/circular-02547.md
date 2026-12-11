@@ -1,15 +1,20 @@
 ---
-id: "circular-2547"
+id: "bcb:circular:2547"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2547"
 titulo: "Circular Nº 2.547"
-data_publicacao: "1995-03-10"
+data: "1995-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece prazos mínimos para as renovações ou prorrogações de operações de créditos externos mediante lançamento de títulos no exterior e para efeito de redução do imposto de renda sobre as remessas de juros, comissões e despesas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2547"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-10"
 ementa: "Estabelece prazos mínimos para as renovações ou prorrogações de operações de créditos externos mediante lançamento de títulos no exterior e para efeito de redução do imposto de renda sobre as remessas de juros, comissões e despesas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2547"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.547
 

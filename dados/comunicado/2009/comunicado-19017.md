@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19017"
+id: "bcb:comunicado:19017"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19017"
 titulo: "COMUNICADO N. 019017"
-data_publicacao: "2009-10-28"
+data: "2009-10-28"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19017"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-10-28"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19017"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019017
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-30"
+id: "bcb:resolucao:30"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "30"
 titulo: "Resolução Nº 30"
-data_publicacao: "1966-07-20"
+data: "1966-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTO COMPULSORIO - FIXACAO DE NOVOS NIVEIS - REDUCAO TEMPORARIA DOS RECOLHIMENTOS COMPULSORIOS SOBRE OS DEPOSITOS A VISTA OU DE AVISO PREVIO DOS ESTABELECIMENTOS BANCARIOS - MANUTENCAO PARA OS DEPOSITOS A PRAZO DAS TAXAS FIXADAS NA RESOLUCAO 10, DE 26/11/65."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=30"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-07-20"
 ementa: "RECOLHIMENTO COMPULSORIO - FIXACAO DE NOVOS NIVEIS - REDUCAO TEMPORARIA DOS RECOLHIMENTOS COMPULSORIOS SOBRE OS DEPOSITOS A VISTA OU DE AVISO PREVIO DOS ESTABELECIMENTOS BANCARIOS - MANUTENCAO PARA OS DEPOSITOS A PRAZO DAS TAXAS FIXADAS NA RESOLUCAO 10, DE 26/11/65."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=30"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 30
 

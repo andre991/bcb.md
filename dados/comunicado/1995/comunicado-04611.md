@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4611"
+id: "bcb:comunicado:4611"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4611"
 titulo: "COMUNICADO N. 004611"
-data_publicacao: "1995-05-30"
+data: "1995-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais - TR relativas aos dias 27, 28 e 29 de maio de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4611"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-30"
 ementa: "Divulga as taxas referenciais - TR relativas aos dias 27, 28 e 29 de maio de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4611"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004611
 

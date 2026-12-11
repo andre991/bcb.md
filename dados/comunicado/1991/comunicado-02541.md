@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2541"
+id: "bcb:comunicado:2541"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2541"
 titulo: "COMUNICADO N. 002541"
-data_publicacao: "1991-10-01"
+data: "1991-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS FATORES DIARIOS DE REMUNERA- CAO DOS SALDOS DAS CONTAS DE DEPOSITO DECORRENTES DA CONVERSAO DOS CRUZADOS NOVOS EM CRUZEIROS DE QUE TRATA A CIR- CULAR N. 2.001, DE 06.08.91, PARA OS DIAS 02, 03, 04, 05, 06 E 07 DE OUTUBRO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2541"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-01"
 ementa: "DIVULGA OS FATORES DIARIOS DE REMUNERA- CAO DOS SALDOS DAS CONTAS DE DEPOSITO DECORRENTES DA CONVERSAO DOS CRUZADOS NOVOS EM CRUZEIROS DE QUE TRATA A CIR- CULAR N. 2.001, DE 06.08.91, PARA OS DIAS 02, 03, 04, 05, 06 E 07 DE OUTUBRO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2541"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002541
 

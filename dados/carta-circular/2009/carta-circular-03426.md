@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3426"
+id: "bcb:carta-circular:3426"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3426"
 titulo: "Carta Circular Nº 3.426"
-data_publicacao: "2009-12-30"
+data: "2009-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os requisitos para prestação de serviços de tecnologia no âmbito do Sistema de Pagamentos Brasileiro - SPB."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3426"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-30"
 ementa: "Estabelece os requisitos para prestação de serviços de tecnologia no âmbito do Sistema de Pagamentos Brasileiro - SPB."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3426"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.426
 

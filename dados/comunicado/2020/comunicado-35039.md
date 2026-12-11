@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35039"
+id: "bcb:comunicado:35039"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35039"
 titulo: "Comunicado N° 35.039"
-data_publicacao: "2020-01-15"
+data: "2020-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito, Poupança e Investimento Terra dos Pinheirais do Paraná e Noroeste Paulista Sicredi Planalto das Águas PR/SP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35039"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-01-15"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito, Poupança e Investimento Terra dos Pinheirais do Paraná e Noroeste Paulista Sicredi Planalto das Águas PR/SP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35039"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.039
 

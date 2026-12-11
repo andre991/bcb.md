@@ -1,15 +1,20 @@
 ---
-id: "circular-1597"
+id: "bcb:circular:1597"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1597"
 titulo: "Circular Nº 1.597"
-data_publicacao: "1990-03-14"
+data: "1990-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA FINANCEIRO DA HABITACAO (SFH) - APLICACOES EM FINANCIAMENTOS HABITACIONAIS - FORNECIMENTO DE INFORMACOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1597"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-14"
 ementa: "SISTEMA FINANCEIRO DA HABITACAO (SFH) - APLICACOES EM FINANCIAMENTOS HABITACIONAIS - FORNECIMENTO DE INFORMACOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1597"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.597
 

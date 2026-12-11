@@ -1,15 +1,20 @@
 ---
-id: "circular-95"
+id: "bcb:circular:95"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "95"
 titulo: "Circular Nº 95"
-data_publicacao: "1967-08-04"
+data: "1967-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "COMERCIALIZACAO DE SAFRAS AGRICOLAS DAS REGIOES NORTE E NORDESTE - NOTAS PROMISSORIAS RURAIS - LIBERACAO PREVISTA NO ITEM I-A DA RESOLUCAO 05, DE 26/08/65."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=95"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-08-04"
 ementa: "COMERCIALIZACAO DE SAFRAS AGRICOLAS DAS REGIOES NORTE E NORDESTE - NOTAS PROMISSORIAS RURAIS - LIBERACAO PREVISTA NO ITEM I-A DA RESOLUCAO 05, DE 26/08/65."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=95"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 95
 

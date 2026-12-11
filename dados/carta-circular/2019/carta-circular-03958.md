@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3958"
+id: "bcb:carta-circular:3958"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3958"
 titulo: "Carta Circular N° 3.958"
-data_publicacao: "2019-07-05"
+data: "2019-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Altera Instruções de Preenchimento, Leiaute, Relação de Contas e Modelo de Cálculo do Documento de código 2170 - Demonstrativo do Indicador de Liquidez de Longo Prazo (DLP), de que trata a Carta Circular nº 3.900, de 14 de agosto de 2018."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3958"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-07-05"
 ementa: "Altera Instruções de Preenchimento, Leiaute, Relação de Contas e Modelo de Cálculo do Documento de código 2170 - Demonstrativo do Indicador de Liquidez de Longo Prazo (DLP), de que trata a Carta Circular nº 3.900, de 14 de agosto de 2018."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3958"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.958
 

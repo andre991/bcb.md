@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-245"
+id: "bcb:resolucao-bcb:245"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "245"
 titulo: "Resolução BCB N° 245"
-data_publicacao: "2022-09-14"
+data: "2022-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga atos normativos do Banco Central do Brasil que tratam do Extrato do Registro de Informações no Banco Central do Brasil (Sistema Registrato)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=245"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-09-14"
 ementa: "Revoga atos normativos do Banco Central do Brasil que tratam do Extrato do Registro de Informações no Banco Central do Brasil (Sistema Registrato)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=245"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 245
 

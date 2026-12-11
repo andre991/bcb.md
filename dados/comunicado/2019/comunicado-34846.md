@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34846"
+id: "bcb:comunicado:34846"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34846"
 titulo: "Comunicado N° 34.846"
-data_publicacao: "2019-12-09"
+data: "2019-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) Deutsche Sparkassen Leasing do Brasil S.A. - Sociedade de Arrendamento Mercantil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34846"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-09"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) Deutsche Sparkassen Leasing do Brasil S.A. - Sociedade de Arrendamento Mercantil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34846"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.846
 

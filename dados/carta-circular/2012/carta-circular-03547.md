@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3547"
+id: "bcb:carta-circular:3547"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3547"
 titulo: "Carta Circular Nº 3.547"
-data_publicacao: "2012-04-11"
+data: "2012-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca de dispositivos da Resolução nº 3.859, de 27 de maio de 2010, que dispõe sobre a constituição e o funcionamento de cooperativas de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3547"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-11"
 ementa: "Esclarece acerca de dispositivos da Resolução nº 3.859, de 27 de maio de 2010, que dispõe sobre a constituição e o funcionamento de cooperativas de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3547"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.547
 

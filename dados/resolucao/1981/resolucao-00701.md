@@ -1,15 +1,20 @@
 ---
-id: "resolucao-701"
+id: "bcb:resolucao:701"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "701"
 titulo: "Resolução Nº 701"
-data_publicacao: "1981-08-26"
+data: "1981-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDO DE PARTICIPACAO DO PIS/PASEP - REMUNERACAO DOS AGENTES NO PERIODO DE 01/07/81 ATE 30/06/82."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=701"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-08-26"
 ementa: "FUNDO DE PARTICIPACAO DO PIS/PASEP - REMUNERACAO DOS AGENTES NO PERIODO DE 01/07/81 ATE 30/06/82."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=701"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 701
 

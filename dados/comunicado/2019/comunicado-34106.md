@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34106"
+id: "bcb:comunicado:34106"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34106"
 titulo: "Comunicado N° 34.106"
-data_publicacao: "2019-08-30"
+data: "2019-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a disponibilização de nova plataforma de consulta aos dados de Declaração de Importação (DI) constantes no Sistema Integrado de Comércio Exterior - Siscomex."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34106"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-30"
 ementa: "Comunica a disponibilização de nova plataforma de consulta aos dados de Declaração de Importação (DI) constantes no Sistema Integrado de Comércio Exterior - Siscomex."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34106"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.106
 

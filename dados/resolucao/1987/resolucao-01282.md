@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1282"
+id: "bcb:resolucao:1282"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1282"
 titulo: "Resolução Nº 1.282"
-data_publicacao: "1987-03-20"
+data: "1987-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO PARA ZERO DA ALIQUOTA APLICADA NAS IMPORTACOES DE COURO DE BOVINO SEMITERMINADO (NBM 41-02-02-02), CUJO PRAZO FINAL DE DESEMBARACAO E DE 29/05/87 - ALTERACAO DO ITEM II DA RESOLUCAO 1161, DE 30/10/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1282"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-20"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO PARA ZERO DA ALIQUOTA APLICADA NAS IMPORTACOES DE COURO DE BOVINO SEMITERMINADO (NBM 41-02-02-02), CUJO PRAZO FINAL DE DESEMBARACAO E DE 29/05/87 - ALTERACAO DO ITEM II DA RESOLUCAO 1161, DE 30/10/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1282"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.282
 

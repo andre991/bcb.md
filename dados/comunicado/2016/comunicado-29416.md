@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29416"
+id: "bcb:comunicado:29416"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29416"
 titulo: "Comunicado N° 29.416"
-data_publicacao: "2016-04-27"
+data: "2016-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 28 de abril de 2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29416"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-04-27"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 28 de abril de 2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29416"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.416
 

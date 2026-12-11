@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28436"
+id: "bcb:comunicado:28436"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28436"
 titulo: "Comunicado N° 28.436"
-data_publicacao: "2015-09-10"
+data: "2015-09-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28436"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-09-10"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28436"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.436
 

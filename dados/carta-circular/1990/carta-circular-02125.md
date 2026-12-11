@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2125"
+id: "bcb:carta-circular:2125"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2125"
 titulo: "Carta Circular Nº 2.125"
-data_publicacao: "1990-11-29"
+data: "1990-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Cria títulos no COSIF. Exclui títulos do COSIF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2125"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-29"
 ementa: "Cria títulos no COSIF. Exclui títulos do COSIF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2125"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.125
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2096"
+id: "bcb:resolucao:2096"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2096"
 titulo: "Resolução Nº 2.096"
-data_publicacao: "1994-07-27"
+data: "1994-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento do Fundo de Assistência Habitacional (FUNDHAB)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2096"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-27"
 ementa: "Altera o Regulamento do Fundo de Assistência Habitacional (FUNDHAB)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2096"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.096
 

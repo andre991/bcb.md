@@ -1,15 +1,20 @@
 ---
-id: "circular-999"
+id: "bcb:circular:999"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "999"
 titulo: "Circular Nº 999"
-data_publicacao: "1986-02-20"
+data: "1986-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "VENDAS DE CAMBIO A VIAJANTES - EMPRESAS EXPORTADORAS - GASTOS DE REPRESENTACAO NO EXTERIOR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=999"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-02-20"
 ementa: "VENDAS DE CAMBIO A VIAJANTES - EMPRESAS EXPORTADORAS - GASTOS DE REPRESENTACAO NO EXTERIOR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=999"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 999
 

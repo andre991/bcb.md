@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3921"
+id: "bcb:carta-circular:3921"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3921"
 titulo: "Carta Circular N° 3.921"
-data_publicacao: "2018-12-07"
+data: "2018-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Carta Circular nº 3.896, de 7 de agosto de 2018, que cria, exclui e altera rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional para registro de empréstimos e de operações de crédito imobiliário."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3921"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-12-07"
 ementa: "Altera a Carta Circular nº 3.896, de 7 de agosto de 2018, que cria, exclui e altera rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional para registro de empréstimos e de operações de crédito imobiliário."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3921"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.921
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-218"
+id: "bcb:circular:218"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "218"
 titulo: "Circular Nº 218"
-data_publicacao: "1973-08-31"
+data: "1973-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "NORMAS COMPLEMENTARES A RESOLUCAO 265, DE 31/08/73, APLICAVEIS AS RENOVACOES DE EMPRESTIMOS EXTERNOS EM MOEDAS OBTIDAS NO EXTERIOR, NA FORMA DA LEI 4131, DE 03/09/62 E RESOLUCOES 236, DE 19/10/72, 265 DE 31/08/73, 63 DE 21/08/67 E CIRCULAR 190, DE 20/05/71."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=218"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-08-31"
 ementa: "NORMAS COMPLEMENTARES A RESOLUCAO 265, DE 31/08/73, APLICAVEIS AS RENOVACOES DE EMPRESTIMOS EXTERNOS EM MOEDAS OBTIDAS NO EXTERIOR, NA FORMA DA LEI 4131, DE 03/09/62 E RESOLUCOES 236, DE 19/10/72, 265 DE 31/08/73, 63 DE 21/08/67 E CIRCULAR 190, DE 20/05/71."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=218"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 218
 

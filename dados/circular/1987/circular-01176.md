@@ -1,15 +1,20 @@
 ---
-id: "circular-1176"
+id: "bcb:circular:1176"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1176"
 titulo: "Circular Nº 1.176"
-data_publicacao: "1987-05-29"
+data: "1987-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA NACIONAL DE ASSISTENCIA A AGROINDUSTRIA - FIXACAO DA TAXA DE JUROS. PROPOE QUE AS OPERACOES FORMALIZADAS AO AMPARO DO PROGRAMA NACIONAL DE ASSISTENCIA A AGROINDUSTRIA (PRONAGRI) NO PERIODO DE 01/03/87 A 31/08/87 CONTINUEM SUJEITAS AS REGRAS ESTIPULADAS PELA RESOLUCAO 1132, DE 15/05/1986."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1176"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-05-29"
 ementa: "PROGRAMA NACIONAL DE ASSISTENCIA A AGROINDUSTRIA - FIXACAO DA TAXA DE JUROS. PROPOE QUE AS OPERACOES FORMALIZADAS AO AMPARO DO PROGRAMA NACIONAL DE ASSISTENCIA A AGROINDUSTRIA (PRONAGRI) NO PERIODO DE 01/03/87 A 31/08/87 CONTINUEM SUJEITAS AS REGRAS ESTIPULADAS PELA RESOLUCAO 1132, DE 15/05/1986."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1176"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.176
 

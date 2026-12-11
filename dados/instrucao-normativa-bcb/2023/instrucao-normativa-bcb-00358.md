@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-358"
+id: "bcb:instrucao-normativa-bcb:358"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "358"
 titulo: "Instrução Normativa BCB N° 358"
-data_publicacao: "2023-03-02"
+data: "2023-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos para submissão ao Banco Central do Brasil de pleitos de dispensa de participação obrigatória do Open Finance"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=358"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-03-02"
 ementa: "Estabelece os procedimentos para submissão ao Banco Central do Brasil de pleitos de dispensa de participação obrigatória do Open Finance"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=358"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 358
 

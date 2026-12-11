@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-421"
+id: "bcb:ato-de-diretor:421"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "421"
 titulo: "ATO-DE-DIRETOR N. 000421"
-data_publicacao: "2011-06-10"
+data: "2011-06-10"
 orgao: "Banco Central do Brasil"
+resumo: "Fica prorrogado por 30 (trinta) dias, a partir de 15.06.2011, o prazo para conclusão do inquérito instaurado na Guarujá Veículos Administradora de Consórcios Ltda. - Em liquidação extrajudicial (CNPJ 48.699.607/0001-38), com sede em Santos (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=421"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-10"
 ementa: "Fica prorrogado por 30 (trinta) dias, a partir de 15.06.2011, o prazo para conclusão do inquérito instaurado na Guarujá Veículos Administradora de Consórcios Ltda. - Em liquidação extrajudicial (CNPJ 48.699.607/0001-38), com sede em Santos (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=421"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000421
 

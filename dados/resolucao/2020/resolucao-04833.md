@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4833"
+id: "bcb:resolucao:4833"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4833"
 titulo: "Resolução N° 4.833"
-data_publicacao: "2020-06-25"
+data: "2020-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Eleva o limite de crédito para operações de Financiamentos para Garantia de Preços ao Produtor (FGPP) para cana-de-açúcar e pescado; dispõe sobre a utilização de Recursos Obrigatórios em operações de FGPP; altera o prazo para produtores rurais e cooperativas singulares de produção agropecuária, que tenham sofrido perdas na renda em decorrência de seca ou estiagem, renegociarem suas operações de custeio e investimento; altera o prazo para contratação de linha especial de crédito ao amparo do Programa Nacional de Apoio ao Médio Produtor Rural (Pronamp) e Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), em localidades atingidas por seca ou estiagem ou pelas medidas de distanciamento provocadas pela Covid-19; e eleva o volume de recursos destinados para o financiamento de capital de giro ao amparo do Programa de Capitalização de Cooperativas Agropecuárias (Procap-Agro)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4833"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-25"
 ementa: "Eleva o limite de crédito para operações de Financiamentos para Garantia de Preços ao Produtor (FGPP) para cana-de-açúcar e pescado; dispõe sobre a utilização de Recursos Obrigatórios em operações de FGPP; altera o prazo para produtores rurais e cooperativas singulares de produção agropecuária, que tenham sofrido perdas na renda em decorrência de seca ou estiagem, renegociarem suas operações de custeio e investimento; altera o prazo para contratação de linha especial de crédito ao amparo do Programa Nacional de Apoio ao Médio Produtor Rural (Pronamp) e Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), em localidades atingidas por seca ou estiagem ou pelas medidas de distanciamento provocadas pela Covid-19; e eleva o volume de recursos destinados para o financiamento de capital de giro ao amparo do Programa de Capitalização de Cooperativas Agropecuárias (Procap-Agro)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4833"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.833
 

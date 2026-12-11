@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-260"
+id: "bcb:instrucao-normativa-bcb:260"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "260"
 titulo: "Instrução Normativa BCB N° 260"
-data_publicacao: "2022-03-30"
+data: "2022-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga expressamente Cartas Circulares do Banco Central do Brasil já revogadas tacitamente ou cujos efeitos tenham se exaurido no tempo, conforme determina o Decreto nº 10.139, de 28 de novembro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=260"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-30"
 ementa: "Revoga expressamente Cartas Circulares do Banco Central do Brasil já revogadas tacitamente ou cujos efeitos tenham se exaurido no tempo, conforme determina o Decreto nº 10.139, de 28 de novembro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=260"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 260
 

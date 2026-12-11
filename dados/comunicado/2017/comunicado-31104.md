@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31104"
+id: "bcb:comunicado:31104"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31104"
 titulo: "Comunicado N° 31.104"
-data_publicacao: "2017-08-18"
+data: "2017-08-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Lions Trust Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31104"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-08-18"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Lions Trust Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31104"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.104
 

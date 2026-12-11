@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-175"
+id: "bcb:resolucao-bcb:175"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "175"
 titulo: "Resolução BCB N° 175"
-data_publicacao: "2021-12-15"
+data: "2021-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina o redesconto do Banco Central do Brasil na modalidade compra com compromisso de revenda, intradia e de um dia útil, com instituições financeiras titulares de conta Reservas Bancárias e de Conta de Liquidação, no âmbito do Sistema de Transferência de Reservas (STR), e a linha de redesconto para instituições financeiras titulares de Conta Pagamentos Instantâneos (Conta PI), no âmbito do Sistema de Pagamentos Instantâneos (SPI)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=175"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-15"
 ementa: "Disciplina o redesconto do Banco Central do Brasil na modalidade compra com compromisso de revenda, intradia e de um dia útil, com instituições financeiras titulares de conta Reservas Bancárias e de Conta de Liquidação, no âmbito do Sistema de Transferência de Reservas (STR), e a linha de redesconto para instituições financeiras titulares de Conta Pagamentos Instantâneos (Conta PI), no âmbito do Sistema de Pagamentos Instantâneos (SPI)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=175"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 175
 

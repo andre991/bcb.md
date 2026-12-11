@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2386"
+id: "bcb:resolucao:2386"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2386"
 titulo: "Resolução Nº 2.386"
-data_publicacao: "1997-05-22"
+data: "1997-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivos relacionados ao direcionamento dos recursos oriundos de depósitos de poupança."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2386"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-22"
 ementa: "Altera dispositivos relacionados ao direcionamento dos recursos oriundos de depósitos de poupança."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2386"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.386
 

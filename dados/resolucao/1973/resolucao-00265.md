@@ -1,15 +1,20 @@
 ---
-id: "resolucao-265"
+id: "bcb:resolucao:265"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "265"
 titulo: "Resolução Nº 265"
-data_publicacao: "1973-08-31"
+data: "1973-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA MONETARIA - RESTABELECIMENTO, AO NIVEL DE 40% (QUARENTA POR CENTO), DO DEPOSITO INCIDENTE SOBRE O CONTRAVALOR EM CRUZEIROS RESULTANTE DA NEGOCIACAO DE DIVISAS GERADAS POR EMPRESTIMOS EXTGERNOS, EM MOEDA, DE QUE TRATA A RESOLUCAO 236, DE 19/10/72 - ALTERACAO DO PERCENTUAL REFERIDO NA CIRCULAR 190, DE 19/10/72 - REVIGORA A RESOLUCAO 236, COM EXCECAO DE SEU ITEM IV."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=265"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-08-31"
 ementa: "POLITICA MONETARIA - RESTABELECIMENTO, AO NIVEL DE 40% (QUARENTA POR CENTO), DO DEPOSITO INCIDENTE SOBRE O CONTRAVALOR EM CRUZEIROS RESULTANTE DA NEGOCIACAO DE DIVISAS GERADAS POR EMPRESTIMOS EXTGERNOS, EM MOEDA, DE QUE TRATA A RESOLUCAO 236, DE 19/10/72 - ALTERACAO DO PERCENTUAL REFERIDO NA CIRCULAR 190, DE 19/10/72 - REVIGORA A RESOLUCAO 236, COM EXCECAO DE SEU ITEM IV."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=265"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 265
 

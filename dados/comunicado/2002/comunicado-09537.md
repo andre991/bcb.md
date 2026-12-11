@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9537"
+id: "bcb:comunicado:9537"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9537"
 titulo: "COMUNICADO N. 009537"
-data_publicacao: "2002-05-21"
+data: "2002-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração do horário da reunião do Copom do dia 22.5.2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9537"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-21"
 ementa: "Comunica a alteração do horário da reunião do Copom do dia 22.5.2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9537"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009537
 

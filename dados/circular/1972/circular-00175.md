@@ -1,15 +1,20 @@
 ---
-id: "circular-175"
+id: "bcb:circular:175"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "175"
 titulo: "Circular Nº 175"
-data_publicacao: "1972-03-23"
+data: "1972-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "ENDIVIDAMENTO INTERNO DOS ESTADOS E MUNICIPIOS - DISCIPLINA OS EMPRESTIMOS AOS ESTADOS E MUNICIPIOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=175"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-03-23"
 ementa: "ENDIVIDAMENTO INTERNO DOS ESTADOS E MUNICIPIOS - DISCIPLINA OS EMPRESTIMOS AOS ESTADOS E MUNICIPIOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=175"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 175
 

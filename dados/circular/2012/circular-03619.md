@@ -1,15 +1,20 @@
 ---
-id: "circular-3619"
+id: "bcb:circular:3619"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3619"
 titulo: "Circular Nº 3.619"
-data_publicacao: "2012-12-18"
+data: "2012-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.548, de 8 de julho de 2011, que redefine e consolida as regras do recolhimento compulsório sobre posição vendida de câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3619"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-18"
 ementa: "Altera a Circular nº 3.548, de 8 de julho de 2011, que redefine e consolida as regras do recolhimento compulsório sobre posição vendida de câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3619"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.619
 

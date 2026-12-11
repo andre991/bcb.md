@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1459"
+id: "bcb:resolucao:1459"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1459"
 titulo: "Resolução Nº 1.459"
-data_publicacao: "1988-01-29"
+data: "1988-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "ESTIAGEM - SAFRA 1987 1988 NO RIO GRANDE DO SUL - MEDIDAS DE APOIO AO PRODUTORES RURAIS: CALENDARIO AGRICOLA PARA O PLANTIO E REPLANTIO DAS LAVOURAS DE MILHO, SOJA E SORGO, DESTINADO A CONTEMPLAR OS PRODUTORES EFETIVAMENTE PREJUDICADOS PELA ESTIAGEM QUE ASSOLA MICRORREGIOES NO ESTADO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1459"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-01-29"
 ementa: "ESTIAGEM - SAFRA 1987 1988 NO RIO GRANDE DO SUL - MEDIDAS DE APOIO AO PRODUTORES RURAIS: CALENDARIO AGRICOLA PARA O PLANTIO E REPLANTIO DAS LAVOURAS DE MILHO, SOJA E SORGO, DESTINADO A CONTEMPLAR OS PRODUTORES EFETIVAMENTE PREJUDICADOS PELA ESTIAGEM QUE ASSOLA MICRORREGIOES NO ESTADO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1459"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.459
 

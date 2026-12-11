@@ -1,15 +1,20 @@
 ---
-id: "circular-542"
+id: "bcb:circular:542"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "542"
 titulo: "Circular Nº 542"
-data_publicacao: "1980-06-04"
+data: "1980-06-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o regulamento aprovado pela Circular nº 536/1980."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=542"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-06-04"
 ementa: "Altera o regulamento aprovado pela Circular nº 536/1980."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=542"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 542
 

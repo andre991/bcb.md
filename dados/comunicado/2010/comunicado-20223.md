@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20223"
+id: "bcb:comunicado:20223"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20223"
 titulo: "COMUNICADO N. 020223"
-data_publicacao: "2010-10-15"
+data: "2010-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Calendário das Reuniões Ordinárias do Comitê de Política Monetária (Copom) para o ano de 2011."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20223"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-10-15"
 ementa: "Divulga o Calendário das Reuniões Ordinárias do Comitê de Política Monetária (Copom) para o ano de 2011."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20223"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020223
 

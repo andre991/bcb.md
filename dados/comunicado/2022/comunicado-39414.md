@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39414"
+id: "bcb:comunicado:39414"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39414"
 titulo: "Comunicado N° 39.414"
-data_publicacao: "2022-11-14"
+data: "2022-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 11 de novembro de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39414"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-14"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 11 de novembro de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39414"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.414
 

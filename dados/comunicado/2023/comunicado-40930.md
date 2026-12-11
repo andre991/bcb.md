@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40930"
+id: "bcb:comunicado:40930"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40930"
 titulo: "Comunicado N° 40.930"
-data_publicacao: "2023-11-21"
+data: "2023-11-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 18, 19 e 20 de novembro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40930"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-11-21"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 18, 19 e 20 de novembro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40930"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.930
 

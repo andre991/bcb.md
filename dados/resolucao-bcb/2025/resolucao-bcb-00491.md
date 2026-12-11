@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-491"
+id: "bcb:resolucao-bcb:491"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "491"
 titulo: "Resolução BCB N° 491"
-data_publicacao: "2025-08-06"
+data: "2025-08-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento do Comitê de Integridade do Banco Central do Brasil – CIBCB, anexo à Resolução BCB nº 422, de 9 de outubro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=491"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-08-06"
 ementa: "Altera o Regulamento do Comitê de Integridade do Banco Central do Brasil – CIBCB, anexo à Resolução BCB nº 422, de 9 de outubro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=491"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 491
 

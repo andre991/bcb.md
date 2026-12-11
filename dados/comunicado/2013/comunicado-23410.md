@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23410"
+id: "bcb:comunicado:23410"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23410"
 titulo: "Comunicado Nº 23.410"
-data_publicacao: "2013-01-25"
+data: "2013-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargos de administração no Paraná Banco S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23410"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-25"
 ementa: "Divulga Declaração de Propósito de pretendente a cargos de administração no Paraná Banco S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23410"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.410
 

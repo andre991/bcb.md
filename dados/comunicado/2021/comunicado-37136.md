@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37136"
+id: "bcb:comunicado:37136"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37136"
 titulo: "Comunicado N° 37.136"
-data_publicacao: "2021-05-13"
+data: "2021-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a forma de acompanhamento do processamento do Documento 3050 - Estatísticas Agregadas de Crédito e Arrendamento Mercantil no âmbito dos sistemas CRD e STA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37136"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-05-13"
 ementa: "Comunica a forma de acompanhamento do processamento do Documento 3050 - Estatísticas Agregadas de Crédito e Arrendamento Mercantil no âmbito dos sistemas CRD e STA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37136"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.136
 

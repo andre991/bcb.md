@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2093"
+id: "bcb:carta-circular:2093"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2093"
 titulo: "Carta Circular Nº 2.093"
-data_publicacao: "1990-07-07"
+data: "1990-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece procedimentos ligados à conversão de cruzados novos para cruzeiros de recursos oriundos dos fundos PIS/PASEP."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2093"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-07"
 ementa: "Esclarece procedimentos ligados à conversão de cruzados novos para cruzeiros de recursos oriundos dos fundos PIS/PASEP."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2093"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.093
 

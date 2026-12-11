@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28267"
+id: "bcb:comunicado:28267"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28267"
 titulo: "Comunicado Nº 28.267"
-data_publicacao: "2015-08-06"
+data: "2015-08-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/09/2015."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28267"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-08-06"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/09/2015."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28267"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.267
 

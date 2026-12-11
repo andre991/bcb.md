@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3102"
+id: "bcb:carta-circular:3102"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3102"
 titulo: "Carta Circular Nº 3.102"
-data_publicacao: "2003-09-19"
+data: "2003-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "Define os procedimentos a serem adotados pelas instituicoes financeiras para o acondicionamento e a troca das moedas de R$1,00 (um real), cunhadas em aco inoxidavel, chamadas a recolhimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3102"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-09-19"
 ementa: "Define os procedimentos a serem adotados pelas instituicoes financeiras para o acondicionamento e a troca das moedas de R$1,00 (um real), cunhadas em aco inoxidavel, chamadas a recolhimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3102"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.102
 

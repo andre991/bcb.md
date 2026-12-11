@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-447"
+id: "bcb:resolucao-bcb:447"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "447"
 titulo: "Resolução BCB N° 447"
-data_publicacao: "2024-12-19"
+data: "2024-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Circulares ns. 3.634, 3.635, 3.636, 3.637, 3.638, 3.639 e 3.641, de 4 de março de 2013, 3.809, de 25 de agosto de 2016, 3.846, de 13 de setembro de 2017, 3.861 e 3.863, de 7 de dezembro de 2017, 3.876, de 31 de janeiro de 2018, e 3.979, de 30 de janeiro de 2020, e as Resoluções BCB ns. 54, de 16 de dezembro de 2020, 111, de 6 de julho de 2021, 139, de 15 de setembro de 2021, 199, 200, 201 e 202, de 11 de março de 2022, 229, de 12 de maio de 2022, 265, de 25 de novembro de 2022, 291, de 8 de fevereiro de 2023, 303, de 16 de março de 2023, 307, de 23 de março de 2023, 313, de 26 de abril de 2023, 319, de 18 de maio de 2023, 331, de 27 de junho de 2023, e 356, de 28 de novembro de 2023, para incluir em seus escopos de aplicação as sociedades corretoras de títulos e valores mobiliários, as sociedades distribuidoras de títulos e valores mobiliários e as sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=447"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-19"
 ementa: "Altera as Circulares ns. 3.634, 3.635, 3.636, 3.637, 3.638, 3.639 e 3.641, de 4 de março de 2013, 3.809, de 25 de agosto de 2016, 3.846, de 13 de setembro de 2017, 3.861 e 3.863, de 7 de dezembro de 2017, 3.876, de 31 de janeiro de 2018, e 3.979, de 30 de janeiro de 2020, e as Resoluções BCB ns. 54, de 16 de dezembro de 2020, 111, de 6 de julho de 2021, 139, de 15 de setembro de 2021, 199, 200, 201 e 202, de 11 de março de 2022, 229, de 12 de maio de 2022, 265, de 25 de novembro de 2022, 291, de 8 de fevereiro de 2023, 303, de 16 de março de 2023, 307, de 23 de março de 2023, 313, de 26 de abril de 2023, 319, de 18 de maio de 2023, 331, de 27 de junho de 2023, e 356, de 28 de novembro de 2023, para incluir em seus escopos de aplicação as sociedades corretoras de títulos e valores mobiliários, as sociedades distribuidoras de títulos e valores mobiliários e as sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=447"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 447
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2621"
+id: "bcb:resolucao:2621"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2621"
 titulo: "Resolução Nº 2.621"
-data_publicacao: "1999-07-26"
+data: "1999-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Programa de Financiamento às Exportações - PROEX - Revogação das regras especiais para a condução das operações de financiamento às exportações realizadas pelo BNDESexim."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2621"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-07-26"
 ementa: "Programa de Financiamento às Exportações - PROEX - Revogação das regras especiais para a condução das operações de financiamento às exportações realizadas pelo BNDESexim."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2621"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.621
 

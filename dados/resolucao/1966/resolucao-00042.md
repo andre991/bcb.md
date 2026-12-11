@@ -1,15 +1,20 @@
 ---
-id: "resolucao-42"
+id: "bcb:resolucao:42"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "42"
 titulo: "Resolução Nº 42"
-data_publicacao: "1966-12-07"
+data: "1966-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "TRIBUTACAO AS EXPORTACOES DE COURO, COM BASE NA LEI 5072, DE 12/08/66 - FIXACAO DA ALIQUOTA DO IMPOSTO DE EXPORTACAO EM 20% - A LIBERACAO DAS EXPORTACOES DE COURO SERA AUTORIZADA PELO CONSELHO NACIONAL DE COMERCIO EXTERIOR, NOS TERMOS DE MINUTA ANEXA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=42"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-12-07"
 ementa: "TRIBUTACAO AS EXPORTACOES DE COURO, COM BASE NA LEI 5072, DE 12/08/66 - FIXACAO DA ALIQUOTA DO IMPOSTO DE EXPORTACAO EM 20% - A LIBERACAO DAS EXPORTACOES DE COURO SERA AUTORIZADA PELO CONSELHO NACIONAL DE COMERCIO EXTERIOR, NOS TERMOS DE MINUTA ANEXA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=42"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 42
 

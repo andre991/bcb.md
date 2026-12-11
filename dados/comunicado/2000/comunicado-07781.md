@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7781"
+id: "bcb:comunicado:7781"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7781"
 titulo: "COMUNICADO N. 007781"
-data_publicacao: "2000-08-15"
+data: "2000-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Eurodist Distribuidora de Titulos e Valores Mobiliarios S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7781"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-08-15"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Eurodist Distribuidora de Titulos e Valores Mobiliarios S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7781"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007781
 

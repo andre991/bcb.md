@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-342"
+id: "bcb:carta-circular:342"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "342"
 titulo: "Carta Circular Nº 342"
-data_publicacao: "1979-08-06"
+data: "1979-08-06"
 orgao: "Banco Central do Brasil"
+resumo: "BAIXA NORMAS SOBRE CADASTRO DE BENEFICIARIOS DO CREDITO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=342"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-08-06"
 ementa: "BAIXA NORMAS SOBRE CADASTRO DE BENEFICIARIOS DO CREDITO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=342"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 342
 

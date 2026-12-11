@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3950"
+id: "bcb:carta-circular:3950"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3950"
 titulo: "Carta Circular N° 3.950"
-data_publicacao: "2019-05-21"
+data: "2019-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos a serem observados no fornecimento de informações acerca da composição societária das instituições financeiras e das demais instituições autorizadas a funcionar pelo Banco Central do Brasil, de que trata a Circular nº 3.941, de 23 de abril de 2019."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3950"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-05-21"
 ementa: "Estabelece os procedimentos a serem observados no fornecimento de informações acerca da composição societária das instituições financeiras e das demais instituições autorizadas a funcionar pelo Banco Central do Brasil, de que trata a Circular nº 3.941, de 23 de abril de 2019."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3950"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.950
 

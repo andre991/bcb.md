@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4587"
+id: "bcb:resolucao:4587"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4587"
 titulo: "Resolução N° 4.587"
-data_publicacao: "2017-06-29"
+data: "2017-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta os procedimentos que devem ser utilizados pelas instituições financeiras e as disposições sobre as informações que devem ser fornecidas pelo mutuário nos financiamentos contratados com recursos controlados."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4587"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-06-29"
 ementa: "Ajusta os procedimentos que devem ser utilizados pelas instituições financeiras e as disposições sobre as informações que devem ser fornecidas pelo mutuário nos financiamentos contratados com recursos controlados."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4587"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.587
 

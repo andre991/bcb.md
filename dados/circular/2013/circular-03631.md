@@ -1,15 +1,20 @@
 ---
-id: "circular-3631"
+id: "bcb:circular:3631"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3631"
 titulo: "Circular Nº 3.631"
-data_publicacao: "2013-02-21"
+data: "2013-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os acréscimos à Taxa Selic para as operações de Redesconto do Banco Central."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3631"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-02-21"
 ementa: "Dispõe sobre os acréscimos à Taxa Selic para as operações de Redesconto do Banco Central."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3631"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.631
 

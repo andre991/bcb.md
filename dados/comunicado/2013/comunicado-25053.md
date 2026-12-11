@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25053"
+id: "bcb:comunicado:25053"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25053"
 titulo: "Comunicado Nº 25.053"
-data_publicacao: "2013-12-30"
+data: "2013-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão Paranapanema - Sicredi Paranapanema PR/SP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25053"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-30"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão Paranapanema - Sicredi Paranapanema PR/SP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25053"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.053
 

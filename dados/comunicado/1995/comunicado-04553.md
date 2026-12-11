@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4553"
+id: "bcb:comunicado:4553"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4553"
 titulo: "COMUNICADO N. 004553"
-data_publicacao: "1995-04-20"
+data: "1995-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga para 04.05.95 o prazo de re- messa de informacoes relativas aos di- versos recolhimentos compulsorios, do periodo de calculo de 24.04 a 28.04.95."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4553"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-04-20"
 ementa: "Prorroga para 04.05.95 o prazo de re- messa de informacoes relativas aos di- versos recolhimentos compulsorios, do periodo de calculo de 24.04 a 28.04.95."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4553"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004553
 

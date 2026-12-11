@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43162"
+id: "bcb:comunicado:43162"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43162"
 titulo: "Comunicado N° 43.162"
-data_publicacao: "2025-05-09"
+data: "2025-05-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o percentual mínimo de representatividade utilizado na definição das associações que terão voto na estrutura de governança responsável pela convenção do boleto, as associações representativas integrantes dessa estrutura, bem como a quantidade de votos de cada uma delas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43162"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-05-09"
 ementa: "Divulga o percentual mínimo de representatividade utilizado na definição das associações que terão voto na estrutura de governança responsável pela convenção do boleto, as associações representativas integrantes dessa estrutura, bem como a quantidade de votos de cada uma delas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43162"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.162
 

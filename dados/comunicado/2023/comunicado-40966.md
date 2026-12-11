@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40966"
+id: "bcb:comunicado:40966"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40966"
 titulo: "Comunicado N° 40.966"
-data_publicacao: "2023-11-29"
+data: "2023-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Sociedade de Crédito, Financiamento e Investimento, conforme consta no pedido de alteração de controle de 23 de novembro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40966"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-11-29"
 ementa: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Sociedade de Crédito, Financiamento e Investimento, conforme consta no pedido de alteração de controle de 23 de novembro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40966"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.966
 

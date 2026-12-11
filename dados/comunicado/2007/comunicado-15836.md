@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15836"
+id: "bcb:comunicado:15836"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15836"
 titulo: "COMUNICADO N. 015836"
-data_publicacao: "2007-06-29"
+data: "2007-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito Dos Pequenos Empresários, Microempresários e Microempreendedores De Marechal Cândido Rondon - Sicoob Marechal"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15836"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-06-29"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito Dos Pequenos Empresários, Microempresários e Microempreendedores De Marechal Cândido Rondon - Sicoob Marechal"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15836"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015836
 

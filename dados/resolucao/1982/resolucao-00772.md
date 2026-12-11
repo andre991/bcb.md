@@ -1,15 +1,20 @@
 ---
-id: "resolucao-772"
+id: "bcb:resolucao:772"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "772"
 titulo: "Resolução Nº 772"
-data_publicacao: "1982-11-03"
+data: "1982-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA A ALIQUOTA PARA APURACAO DO VALOR DOS RENDIMENTOS REAIS PRODUZIDOS POR TITULOS DE CREDITO EMITIDOS A PARTIR DE 03/11/82 - LETRAS DE CAMBIO COM ACEITE DE INSTITUICOES FINANCEIRAS E DEBENTURES EM GERAL - E DEPOSITOS A PRAZO FIXO COM OU SEM EMISSAO DE CERTIFICADO, COM CORRECAO MONETARIA PRE-FIXADA - REVOGACAO DA CIRCULAR 491, DE 02/01/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=772"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-11-03"
 ementa: "ALTERA A ALIQUOTA PARA APURACAO DO VALOR DOS RENDIMENTOS REAIS PRODUZIDOS POR TITULOS DE CREDITO EMITIDOS A PARTIR DE 03/11/82 - LETRAS DE CAMBIO COM ACEITE DE INSTITUICOES FINANCEIRAS E DEBENTURES EM GERAL - E DEPOSITOS A PRAZO FIXO COM OU SEM EMISSAO DE CERTIFICADO, COM CORRECAO MONETARIA PRE-FIXADA - REVOGACAO DA CIRCULAR 491, DE 02/01/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=772"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 772
 

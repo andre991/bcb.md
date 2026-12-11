@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2646"
+id: "bcb:resolucao:2646"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2646"
 titulo: "Resolução Nº 2.646"
-data_publicacao: "1999-09-22"
+data: "1999-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Faculta a utilização da Taxa de Juros de Longo Prazo - TJLP operações realizadas no mercado de valores mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2646"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-09-22"
 ementa: "Faculta a utilização da Taxa de Juros de Longo Prazo - TJLP operações realizadas no mercado de valores mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2646"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.646
 

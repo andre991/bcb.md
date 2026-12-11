@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-342"
+id: "bcb:ato-do-presidente:342"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "342"
 titulo: "ATO-PRESI N. 000342"
-data_publicacao: "1995-08-01"
+data: "1995-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. JAYR VIEGAS GAVALDAO das funcoes de liquidante da SANTANA ADMINISTRADORA DE CONSORCIOS S/C LTDA, sob regime de liquidacao extrajudicial e situada em Santos (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=342"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-01"
 ementa: "I - dispensar o Sr. JAYR VIEGAS GAVALDAO das funcoes de liquidante da SANTANA ADMINISTRADORA DE CONSORCIOS S/C LTDA, sob regime de liquidacao extrajudicial e situada em Santos (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=342"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000342
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31929"
+id: "bcb:comunicado:31929"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31929"
 titulo: "Comunicado N° 31.929"
-data_publicacao: "2018-04-24"
+data: "2018-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito, Poupança e Investimento Pantanal do Mato Grosso do Sul - Sicredi Pantanal MS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31929"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-04-24"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito, Poupança e Investimento Pantanal do Mato Grosso do Sul - Sicredi Pantanal MS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31929"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.929
 

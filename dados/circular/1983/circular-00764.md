@@ -1,15 +1,20 @@
 ---
-id: "circular-764"
+id: "bcb:circular:764"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "764"
 titulo: "Circular Nº 764"
-data_publicacao: "1983-03-02"
+data: "1983-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - NORMAS - ALTERACOES NO DISPOSTO NA CIRCULAR 746, DE 17/11/82, QUANTO A BASE CALCULO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=764"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-03-02"
 ementa: "IMPOSTO DE EXPORTACAO - NORMAS - ALTERACOES NO DISPOSTO NA CIRCULAR 746, DE 17/11/82, QUANTO A BASE CALCULO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=764"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 764
 

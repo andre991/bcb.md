@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2890"
+id: "bcb:resolucao:2890"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2890"
 titulo: "Resolução Nº 2.890"
-data_publicacao: "2001-09-26"
+data: "2001-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 1º da Resolução nº 2.515, de 29.6.1998, que estabelece critérios para credenciamento e autorização de operações de crédito externo de interesse dos Estados, do Distrito Federal, dos municípios, de suas autarquias, fundações e empresas não-financeiras, inclusive suas coligadas, controladas, afiliadas e subsidiárias, e das autarquias, fundações, empresas não-financeiras da União, inclusive suas coligadas, controladas, afiliadas e subsidiárias, sem garantia da União, bem como para captação de recursos externos por bancos estaduais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2890"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-09-26"
 ementa: "Altera o art. 1º da Resolução nº 2.515, de 29.6.1998, que estabelece critérios para credenciamento e autorização de operações de crédito externo de interesse dos Estados, do Distrito Federal, dos municípios, de suas autarquias, fundações e empresas não-financeiras, inclusive suas coligadas, controladas, afiliadas e subsidiárias, e das autarquias, fundações, empresas não-financeiras da União, inclusive suas coligadas, controladas, afiliadas e subsidiárias, sem garantia da União, bem como para captação de recursos externos por bancos estaduais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2890"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.890
 

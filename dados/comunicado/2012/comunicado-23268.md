@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23268"
+id: "bcb:comunicado:23268"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23268"
 titulo: "Comunicado Nº 23.268"
-data_publicacao: "2012-12-18"
+data: "2012-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 26 de dezembro de 2012, a autorização para operar no mercado de câmbio detida pela Nascente Agência de Viagens e Turismo Ltda. perderá a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23268"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-18"
 ementa: "Divulga que, em 26 de dezembro de 2012, a autorização para operar no mercado de câmbio detida pela Nascente Agência de Viagens e Turismo Ltda. perderá a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23268"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.268
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29579"
+id: "bcb:comunicado:29579"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29579"
 titulo: "Comunicado N° 29.579"
-data_publicacao: "2016-06-08"
+data: "2016-06-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 9 de junho de 2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29579"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-06-08"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 9 de junho de 2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29579"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.579
 

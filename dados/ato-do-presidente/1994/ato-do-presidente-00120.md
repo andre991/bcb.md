@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-120"
+id: "bcb:ato-do-presidente:120"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "120"
 titulo: "ATO-PRESI N. 000120"
-data_publicacao: "1994-11-14"
+data: "1994-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do BANCO ADOLPHO OLIVEIRA & ASSOCIADOS S.A. (CGC n. 29.956.208/0001-60), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=120"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-14"
 ementa: "I - decretar a liquidacao extrajudicial do BANCO ADOLPHO OLIVEIRA & ASSOCIADOS S.A. (CGC n. 29.956.208/0001-60), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=120"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000120
 

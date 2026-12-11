@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6840"
+id: "bcb:comunicado:6840"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6840"
 titulo: "COMUNICADO N. 006840"
-data_publicacao: "1999-07-13"
+data: "1999-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "Define procedimentos para o cadas- tramento de novo tipo de conta de subcustodia no Subsistema de Livre Movimentacao do SELIC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6840"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-07-13"
 ementa: "Define procedimentos para o cadas- tramento de novo tipo de conta de subcustodia no Subsistema de Livre Movimentacao do SELIC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6840"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006840
 

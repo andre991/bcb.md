@@ -1,15 +1,20 @@
 ---
-id: "resolucao-436"
+id: "bcb:resolucao:436"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "436"
 titulo: "Resolução Nº 436"
-data_publicacao: "1977-07-20"
+data: "1977-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "CONCEITO DE COMPANHIA ABERTA E DE SOCIEDADE DE CAPITAL ABERTO - VANTAGENS FISCAIS - NORMAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=436"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-07-20"
 ementa: "CONCEITO DE COMPANHIA ABERTA E DE SOCIEDADE DE CAPITAL ABERTO - VANTAGENS FISCAIS - NORMAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=436"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 436
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1759"
+id: "bcb:circular:1759"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1759"
 titulo: "Circular Nº 1.759"
-data_publicacao: "1990-06-15"
+data: "1990-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA DEMONSTRATIVO PARA APURACAO DO LIMITE DE DEFICIENCIA EM CRUZADOS NOVOS, DE QUE TRATAM AS CIRCULARES 1663, DE 11/10/90, 1687, DE 20/04/90, 1724, DE 10/05/90 E 1736, DE 24/05/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1759"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-06-15"
 ementa: "ALTERA DEMONSTRATIVO PARA APURACAO DO LIMITE DE DEFICIENCIA EM CRUZADOS NOVOS, DE QUE TRATAM AS CIRCULARES 1663, DE 11/10/90, 1687, DE 20/04/90, 1724, DE 10/05/90 E 1736, DE 24/05/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1759"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.759
 

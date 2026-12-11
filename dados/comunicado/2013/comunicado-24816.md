@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24816"
+id: "bcb:comunicado:24816"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24816"
 titulo: "Comunicado Nº 24.816"
-data_publicacao: "2013-11-13"
+data: "2013-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão de Curvelo Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24816"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-11-13"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão de Curvelo Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24816"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.816
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-594"
+id: "bcb:ato-do-presidente:594"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "594"
 titulo: "ATO-PRESI N. 000594"
-data_publicacao: "1996-12-02"
+data: "1996-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a partir desta data, o Sr. JOAO ALBERTO MAGRO do Conselho Diretor do BANCO DO ESTADO DE SAO PAU- LO S.A. (CGC n. 61.411.633/0001-87), em regime de administracao espe- cial temporaria, com sede em Sao Paulo (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=594"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-02"
 ementa: "I - dispensar, a partir desta data, o Sr. JOAO ALBERTO MAGRO do Conselho Diretor do BANCO DO ESTADO DE SAO PAU- LO S.A. (CGC n. 61.411.633/0001-87), em regime de administracao espe- cial temporaria, com sede em Sao Paulo (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=594"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000594
 

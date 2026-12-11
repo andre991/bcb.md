@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1403"
+id: "bcb:resolucao:1403"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1403"
 titulo: "Resolução Nº 1.403"
-data_publicacao: "1987-10-02"
+data: "1987-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "LINHA ESPECIAL DE REFINANCIAMENTO - SANEAMENTO DE DIVIDAS DE EMPRESAS DO SETOR SUCROALCOOLEIRO JUNTO A REDE BANCARIA EM GERAL, SEM O AVAL E OU FIANCA DO INSTITUTO DO ACUCAR E DO ALCOOL (IAA). DECRETO 93605, DE 21/11/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1403"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-10-02"
 ementa: "LINHA ESPECIAL DE REFINANCIAMENTO - SANEAMENTO DE DIVIDAS DE EMPRESAS DO SETOR SUCROALCOOLEIRO JUNTO A REDE BANCARIA EM GERAL, SEM O AVAL E OU FIANCA DO INSTITUTO DO ACUCAR E DO ALCOOL (IAA). DECRETO 93605, DE 21/11/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1403"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.403
 

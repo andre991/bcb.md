@@ -1,15 +1,20 @@
 ---
-id: "circular-698"
+id: "bcb:circular:698"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "698"
 titulo: "Circular Nº 698"
-data_publicacao: "1982-05-27"
+data: "1982-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Institui, no Plano Contábil dos Bancos Comerciais, a conta \"DEPÓSITOS TRANSITÓRIOS\", do Passivo Circulante - Depósitos, para registrar os valores relativos a créditos oriundos de operações com títulos de renda fixa, nos casos que indica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=698"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-05-27"
 ementa: "Institui, no Plano Contábil dos Bancos Comerciais, a conta \"DEPÓSITOS TRANSITÓRIOS\", do Passivo Circulante - Depósitos, para registrar os valores relativos a créditos oriundos de operações com títulos de renda fixa, nos casos que indica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=698"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 698
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3853"
+id: "bcb:circular:3853"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3853"
 titulo: "Circular N° 3.853"
-data_publicacao: "2017-10-18"
+data: "2017-10-18"
 orgao: "Banco Central do Brasil"
+resumo: "Institui tarifa sobre as operações realizadas pelas instituições financeiras no âmbito do Convênio de Pagamentos e Créditos Recíprocos (CCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3853"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-10-18"
 ementa: "Institui tarifa sobre as operações realizadas pelas instituições financeiras no âmbito do Convênio de Pagamentos e Créditos Recíprocos (CCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3853"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.853
 

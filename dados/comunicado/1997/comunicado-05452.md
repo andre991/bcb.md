@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5452"
+id: "bcb:comunicado:5452"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5452"
 titulo: "COMUNICADO N. 005452"
-data_publicacao: "1997-01-15"
+data: "1997-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica prorrogacao do prazo para constituicao do deposito voluntario com recursos dos Fundos de Investimento Fi- nanceiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5452"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-15"
 ementa: "Comunica prorrogacao do prazo para constituicao do deposito voluntario com recursos dos Fundos de Investimento Fi- nanceiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5452"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005452
 

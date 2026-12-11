@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2685"
+id: "bcb:resolucao:2685"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2685"
 titulo: "Resolução Nº 2.685"
-data_publicacao: "2000-01-26"
+data: "2000-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza o Banco Central do Brasil a instituir e disciplinar a concessão de Redesconto do Banco Central, nas modalidades de redesconto e de compra, com compromisso de revenda, de títulos, de créditos e de direitos creditórios integrantes do ativo de instituições financeiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2685"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-01-26"
 ementa: "Autoriza o Banco Central do Brasil a instituir e disciplinar a concessão de Redesconto do Banco Central, nas modalidades de redesconto e de compra, com compromisso de revenda, de títulos, de créditos e de direitos creditórios integrantes do ativo de instituições financeiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2685"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.685
 

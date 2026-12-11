@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3502"
+id: "bcb:carta-circular:3502"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3502"
 titulo: "Carta Circular Nº 3.502"
-data_publicacao: "2011-04-28"
+data: "2011-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o MCR - Documento 24."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3502"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-28"
 ementa: "Altera o MCR - Documento 24."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3502"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.502
 

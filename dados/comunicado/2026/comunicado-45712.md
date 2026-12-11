@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45712"
+id: "bcb:comunicado:45712"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45712"
 titulo: "Comunicado N° 45.712"
-data_publicacao: "2026-08-10"
+data: "2026-08-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45712"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-08-10"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45712"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.712
 

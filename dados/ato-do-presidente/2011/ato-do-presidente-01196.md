@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1196"
+id: "bcb:ato-do-presidente:1196"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1196"
 titulo: "ATO-PRESI N. 001196"
-data_publicacao: "2011-06-03"
+data: "2011-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "Art. 1º Fica cessada a liquidação extrajudicial a que o BANCO SANTOS NEVES S.A. (CNPJ 28.157.204/0001-50), com sede em Vitória (ES), foi submetido pelo Ato Presi nº 932, de 1º de agosto de 2001, publicado no Diário Oficial da União de 8 de agosto de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1196"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-03"
 ementa: "Art. 1º Fica cessada a liquidação extrajudicial a que o BANCO SANTOS NEVES S.A. (CNPJ 28.157.204/0001-50), com sede em Vitória (ES), foi submetido pelo Ato Presi nº 932, de 1º de agosto de 2001, publicado no Diário Oficial da União de 8 de agosto de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1196"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001196
 

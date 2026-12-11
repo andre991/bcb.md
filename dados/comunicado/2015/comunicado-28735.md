@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28735"
+id: "bcb:comunicado:28735"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28735"
 titulo: "Comunicado N° 28.735"
-data_publicacao: "2015-11-16"
+data: "2015-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Administradora de Consórcio Nacional Líder Ltda. e Acordos de Acionistas das Sociedades."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28735"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-11-16"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Administradora de Consórcio Nacional Líder Ltda. e Acordos de Acionistas das Sociedades."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28735"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.735
 

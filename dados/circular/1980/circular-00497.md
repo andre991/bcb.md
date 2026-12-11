@@ -1,15 +1,20 @@
 ---
-id: "circular-497"
+id: "bcb:circular:497"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "497"
 titulo: "Circular Nº 497"
-data_publicacao: "1980-01-23"
+data: "1980-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "REORGANIZACAO DOS SERVICOS RELACIONADOS COM INSTITUICOES FINANCEIRAS E DEMAIS ENTIDADES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL DO BRASIL - REMANEJAMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=497"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-01-23"
 ementa: "REORGANIZACAO DOS SERVICOS RELACIONADOS COM INSTITUICOES FINANCEIRAS E DEMAIS ENTIDADES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL DO BRASIL - REMANEJAMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=497"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 497
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1261"
+id: "bcb:circular:1261"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1261"
 titulo: "Circular Nº 1.261"
-data_publicacao: "1987-11-30"
+data: "1987-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "OBRIGACAO DO TESOURO NACIONAL (OTN) - PROPOE A DIVULGACAO DO COEFICIENTE DE ATUALIZACAO E O VALOR NOMINAL MENSAL - ITEM V DA DA RESOLUCAO 1338, DE 15/06/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1261"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-11-30"
 ementa: "OBRIGACAO DO TESOURO NACIONAL (OTN) - PROPOE A DIVULGACAO DO COEFICIENTE DE ATUALIZACAO E O VALOR NOMINAL MENSAL - ITEM V DA DA RESOLUCAO 1338, DE 15/06/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1261"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.261
 

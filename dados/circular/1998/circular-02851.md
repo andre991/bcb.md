@@ -1,15 +1,20 @@
 ---
-id: "circular-2851"
+id: "bcb:circular:2851"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2851"
 titulo: "Circular Nº 2.851"
-data_publicacao: "1998-12-02"
+data: "1998-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina a constituição de depósito voluntário remunerado de instituições financeiras no Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2851"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-12-02"
 ementa: "Disciplina a constituição de depósito voluntário remunerado de instituições financeiras no Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2851"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.851
 

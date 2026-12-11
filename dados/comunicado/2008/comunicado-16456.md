@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16456"
+id: "bcb:comunicado:16456"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16456"
 titulo: "COMUNICADO N. 016456"
-data_publicacao: "2008-01-23"
+data: "2008-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Economia e Crédito Mútuo dos Empresários de Americana, Limeira e Região - Sicoob Coopercred"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16456"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-01-23"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Economia e Crédito Mútuo dos Empresários de Americana, Limeira e Região - Sicoob Coopercred"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16456"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016456
 

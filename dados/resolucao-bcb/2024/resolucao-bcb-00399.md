@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-399"
+id: "bcb:resolucao-bcb:399"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "399"
 titulo: "Resolução BCB N° 399"
-data_publicacao: "2024-07-04"
+data: "2024-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 4.015, de 4 de maio de 2020, que dispõe sobre o escopo de dados e serviços do Open Finance."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=399"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-07-04"
 ementa: "Altera a Circular nº 4.015, de 4 de maio de 2020, que dispõe sobre o escopo de dados e serviços do Open Finance."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=399"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 399
 

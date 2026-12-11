@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21293"
+id: "bcb:comunicado:21293"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21293"
 titulo: "COMUNICADO N. 021293"
-data_publicacao: "2011-07-22"
+data: "2011-07-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Elta S/A Distribuidora de Títulos e Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21293"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-07-22"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Elta S/A Distribuidora de Títulos e Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21293"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021293
 

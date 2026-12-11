@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35152"
+id: "bcb:comunicado:35152"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35152"
 titulo: "Comunicado N° 35.152"
-data_publicacao: "2020-02-10"
+data: "2020-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão da Região Sudeste de Minas Gerais Ltda. SICOOB CREDISUCESSO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35152"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-02-10"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão da Região Sudeste de Minas Gerais Ltda. SICOOB CREDISUCESSO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35152"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.152
 

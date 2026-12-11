@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5484"
+id: "bcb:comunicado:5484"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5484"
 titulo: "COMUNICADO N. 005484"
-data_publicacao: "1997-02-03"
+data: "1997-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Finan- ceiras e Bolsas de Valores soli- citacao da SUSEP sobre decretacao de liquidacao extrajudicial da GNPP SEGURADORA S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5484"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-03"
 ementa: "Comunica as Instituicoes Finan- ceiras e Bolsas de Valores soli- citacao da SUSEP sobre decretacao de liquidacao extrajudicial da GNPP SEGURADORA S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5484"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005484
 

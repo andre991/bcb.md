@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8933"
+id: "bcb:comunicado:8933"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8933"
 titulo: "COMUNICADO N. 008933"
-data_publicacao: "2001-10-11"
+data: "2001-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as instituicoes financeiras e bolsas de valores a decretacao da liquida- cao extrajudicial da Cooperativa de Econo- mia e Credito Mutuo dos Servidores das Es- colas Tecnicas e Agrotecnicas Federais do Espirito Santo Ltda. - Coopetfes, a nomea- cao do respectivo liquidante e a inciden- cia de indisponibilidade sobre os bens dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8933"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-10-11"
 ementa: "Comunica as instituicoes financeiras e bolsas de valores a decretacao da liquida- cao extrajudicial da Cooperativa de Econo- mia e Credito Mutuo dos Servidores das Es- colas Tecnicas e Agrotecnicas Federais do Espirito Santo Ltda. - Coopetfes, a nomea- cao do respectivo liquidante e a inciden- cia de indisponibilidade sobre os bens dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8933"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008933
 

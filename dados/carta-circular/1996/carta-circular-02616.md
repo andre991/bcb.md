@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2616"
+id: "bcb:carta-circular:2616"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2616"
 titulo: "Carta Circular Nº 2.616"
-data_publicacao: "1996-02-13"
+data: "1996-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga codigos de classificacao das operacoes de cambio em face do disposto no Decreto n. 1.815, de 08.02.96 e na Portaria n. 28, de 08.02.96, do Ministro de Estado da Fazenda."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2616"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-13"
 ementa: "Divulga codigos de classificacao das operacoes de cambio em face do disposto no Decreto n. 1.815, de 08.02.96 e na Portaria n. 28, de 08.02.96, do Ministro de Estado da Fazenda."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2616"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.616
 

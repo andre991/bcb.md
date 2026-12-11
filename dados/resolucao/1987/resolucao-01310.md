@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1310"
+id: "bcb:resolucao:1310"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1310"
 titulo: "Resolução Nº 1.310"
-data_publicacao: "1987-04-24"
+data: "1987-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA FINANCEIRO DA HABITACAO - IMOVEIS USADOS - IMOVEIS COM MAIS DE 180 DIAS DE HABITE-SE - VALOR MAXIMO DE FINANCIAMENTO - PRAZO MAXIMO DE FINANCIAMENTO - COMPROMETIMENTO DE RENDA. PROPOE QUE SEJAM BAIXADOS NORMATIVOS DISCIPLINANDO AS CONDICOES DE FINANCIAMENTO PARA A COMERCIALIZACAO DE IMOVEIS, ESTABELECIDAS PARA O SISTEMA FINANCEIRO DA HABITACAO (SFH)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1310"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-04-24"
 ementa: "SISTEMA FINANCEIRO DA HABITACAO - IMOVEIS USADOS - IMOVEIS COM MAIS DE 180 DIAS DE HABITE-SE - VALOR MAXIMO DE FINANCIAMENTO - PRAZO MAXIMO DE FINANCIAMENTO - COMPROMETIMENTO DE RENDA. PROPOE QUE SEJAM BAIXADOS NORMATIVOS DISCIPLINANDO AS CONDICOES DE FINANCIAMENTO PARA A COMERCIALIZACAO DE IMOVEIS, ESTABELECIDAS PARA O SISTEMA FINANCEIRO DA HABITACAO (SFH)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1310"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.310
 

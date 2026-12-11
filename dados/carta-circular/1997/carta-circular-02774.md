@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2774"
+id: "bcb:carta-circular:2774"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2774"
 titulo: "Carta Circular Nº 2.774"
-data_publicacao: "1997-12-15"
+data: "1997-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca dos procedimentos a serem adotados relativamente às contestações de recolhimento de saldos de contas de depósitos não recadastradas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2774"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-15"
 ementa: "Esclarece acerca dos procedimentos a serem adotados relativamente às contestações de recolhimento de saldos de contas de depósitos não recadastradas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2774"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.774
 

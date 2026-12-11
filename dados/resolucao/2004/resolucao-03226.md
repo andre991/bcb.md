@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3226"
+id: "bcb:resolucao:3226"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3226"
 titulo: "Resolução Nº 3.226"
-data_publicacao: "2004-08-05"
+data: "2004-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "Define condições para concessão de crédito destinado ao financiamento de estocagem de café do período agrícola 2003/2004."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3226"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-08-05"
 ementa: "Define condições para concessão de crédito destinado ao financiamento de estocagem de café do período agrícola 2003/2004."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3226"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.226
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24130"
+id: "bcb:comunicado:24130"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24130"
 titulo: "Comunicado Nº 24.130"
-data_publicacao: "2013-06-27"
+data: "2013-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Deutsche Bank S.A. - Banco Alemão"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24130"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-27"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Deutsche Bank S.A. - Banco Alemão"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24130"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.130
 

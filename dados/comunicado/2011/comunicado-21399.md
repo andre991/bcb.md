@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21399"
+id: "bcb:comunicado:21399"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21399"
 titulo: "COMUNICADO N. 021399"
-data_publicacao: "2011-08-23"
+data: "2011-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar autorização para funcionamento de cooperativa de crédito, em consonância com o disposto no artigo 40, parágrafo único e incisos I e III, da Resolução nº 3.859, de 27 de maio 2010."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21399"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-23"
 ementa: "Divulga intenção de cancelar autorização para funcionamento de cooperativa de crédito, em consonância com o disposto no artigo 40, parágrafo único e incisos I e III, da Resolução nº 3.859, de 27 de maio 2010."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21399"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021399
 

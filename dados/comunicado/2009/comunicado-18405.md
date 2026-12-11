@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18405"
+id: "bcb:comunicado:18405"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18405"
 titulo: "COMUNICADO N. 018405"
-data_publicacao: "2009-05-04"
+data: "2009-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga resultado de leilão de taxas para concessão de empréstimo em moeda estrangeira pelo Banco Central do Brasil a instituições financeiras bancárias autorizadas a operar no mercado de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18405"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-05-04"
 ementa: "Divulga resultado de leilão de taxas para concessão de empréstimo em moeda estrangeira pelo Banco Central do Brasil a instituições financeiras bancárias autorizadas a operar no mercado de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18405"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018405
 

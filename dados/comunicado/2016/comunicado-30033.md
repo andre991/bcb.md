@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30033"
+id: "bcb:comunicado:30033"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30033"
 titulo: "Comunicado N° 30.033"
-data_publicacao: "2016-10-13"
+data: "2016-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Bradesco Asset Management S.A. Distribuidora de Títulos e Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30033"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-10-13"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Bradesco Asset Management S.A. Distribuidora de Títulos e Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30033"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.033
 

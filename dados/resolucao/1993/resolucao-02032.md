@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2032"
+id: "bcb:resolucao:2032"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2032"
 titulo: "Resolução Nº 2.032"
-data_publicacao: "1993-11-25"
+data: "1993-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os Valores Básicos de Custeio (VBC) para financiamento de lavouras da Região Nordeste e Estados de Roraima e Pará - Safra 1994."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2032"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-11-25"
 ementa: "Divulga os Valores Básicos de Custeio (VBC) para financiamento de lavouras da Região Nordeste e Estados de Roraima e Pará - Safra 1994."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2032"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.032
 

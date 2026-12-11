@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4605"
+id: "bcb:resolucao:4605"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4605"
 titulo: "Resolução N° 4.605"
-data_publicacao: "2017-10-19"
+data: "2017-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Define procedimentos para as instituições financeiras contratarem operações de crédito no âmbito do Regime de Recuperação Fiscal de que trata a Lei Complementar nº 159, de 19 de maio de 2017."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4605"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-10-19"
 ementa: "Define procedimentos para as instituições financeiras contratarem operações de crédito no âmbito do Regime de Recuperação Fiscal de que trata a Lei Complementar nº 159, de 19 de maio de 2017."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4605"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.605
 

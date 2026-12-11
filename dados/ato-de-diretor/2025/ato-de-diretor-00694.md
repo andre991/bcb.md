@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-694"
+id: "bcb:ato-de-diretor:694"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "694"
 titulo: "Ato de Diretor N° 694"
-data_publicacao: "2025-05-13"
+data: "2025-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa e nomeia liquidante da Disbrave Administradora de Consórcios Ltda. - em Liquidação Extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=694"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-05-13"
 ementa: "Dispensa e nomeia liquidante da Disbrave Administradora de Consórcios Ltda. - em Liquidação Extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=694"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 694
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-79"
+id: "bcb:ato-de-diretor:79"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "79"
 titulo: "ATO-DE-DIRETOR N. 000079"
-data_publicacao: "1998-01-08"
+data: "1998-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o INQUERITO a que procedeu na empresa VITORIA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A. (CGC N. 62.339.981/0001-53), em liquidacao extrajudicial, com sede em Sao Paulo (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=79"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-01-08"
 ementa: "arquivar o INQUERITO a que procedeu na empresa VITORIA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A. (CGC N. 62.339.981/0001-53), em liquidacao extrajudicial, com sede em Sao Paulo (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=79"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000079
 

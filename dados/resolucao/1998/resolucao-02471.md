@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2471"
+id: "bcb:resolucao:2471"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2471"
 titulo: "Resolução Nº 2.471"
-data_publicacao: "1998-02-26"
+data: "1998-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre renegociação de dívidas originárias do crédito rural, de que tratam o art. 5º, parágrafo 6º, da Lei nº 9.138, de 29.11.95, e a Resolução nº 2.238, de 31.01.96."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2471"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-02-26"
 ementa: "Dispõe sobre renegociação de dívidas originárias do crédito rural, de que tratam o art. 5º, parágrafo 6º, da Lei nº 9.138, de 29.11.95, e a Resolução nº 2.238, de 31.01.96."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2471"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.471
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22454"
+id: "bcb:comunicado:22454"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22454"
 titulo: "Comunicado Nº 22.454"
-data_publicacao: "2012-05-14"
+data: "2012-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar autorização para funcionamento de sociedade de crédito imobiliário, em consonância com o disposto nos incisos I e III e parágrafo único do artigo 18 do Regulamento Anexo à Resolução nº 3.040, de 28 de novembro de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22454"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-14"
 ementa: "Divulga intenção de cancelar autorização para funcionamento de sociedade de crédito imobiliário, em consonância com o disposto nos incisos I e III e parágrafo único do artigo 18 do Regulamento Anexo à Resolução nº 3.040, de 28 de novembro de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22454"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.454
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2855"
+id: "bcb:circular:2855"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2855"
 titulo: "Circular Nº 2.855"
-data_publicacao: "1999-01-13"
+data: "1999-01-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relação das instituições financeiras integrantes da amostra constituída para fins de cálculo da Taxa Referencial - TR e da Taxa Básica Financeira - TBF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2855"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-01-13"
 ementa: "Divulga relação das instituições financeiras integrantes da amostra constituída para fins de cálculo da Taxa Referencial - TR e da Taxa Básica Financeira - TBF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2855"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.855
 

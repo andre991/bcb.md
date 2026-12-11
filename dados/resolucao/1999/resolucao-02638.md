@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2638"
+id: "bcb:resolucao:2638"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2638"
 titulo: "Resolução Nº 2.638"
-data_publicacao: "1999-08-25"
+data: "1999-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a prorrogação do prazo dos financiamentos do Programa de Recuperação da Lavoura Cacaueira Baiana."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2638"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-08-25"
 ementa: "Dispõe sobre a prorrogação do prazo dos financiamentos do Programa de Recuperação da Lavoura Cacaueira Baiana."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2638"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.638
 

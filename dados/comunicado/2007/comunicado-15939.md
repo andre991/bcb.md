@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15939"
+id: "bcb:comunicado:15939"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15939"
 titulo: "COMUNICADO N. 015939"
-data_publicacao: "2007-07-27"
+data: "2007-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Volta Grande Ltda. Sicoob Credivoga, em transformação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15939"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-07-27"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Volta Grande Ltda. Sicoob Credivoga, em transformação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15939"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015939
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16619"
+id: "bcb:comunicado:16619"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16619"
 titulo: "COMUNICADO N. 016619"
-data_publicacao: "2008-03-11"
+data: "2008-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Biorc Financeira - Crédito, Financiamento e Investimento S/A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16619"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-03-11"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Biorc Financeira - Crédito, Financiamento e Investimento S/A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16619"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016619
 

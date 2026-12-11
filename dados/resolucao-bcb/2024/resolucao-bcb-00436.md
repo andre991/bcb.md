@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-436"
+id: "bcb:resolucao-bcb:436"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "436"
 titulo: "Resolução BCB N° 436"
-data_publicacao: "2024-11-28"
+data: "2024-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Classifica como Tipo 1, Tipo 2 ou Tipo 3 as instituições singulares autorizadas a funcionar pelo Banco Central do Brasil e os conglomerados prudenciais liderados por essas instituições e estabelece a segmentação das instituições e dos conglomerados classificados como Tipo 3."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=436"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-11-28"
 ementa: "Classifica como Tipo 1, Tipo 2 ou Tipo 3 as instituições singulares autorizadas a funcionar pelo Banco Central do Brasil e os conglomerados prudenciais liderados por essas instituições e estabelece a segmentação das instituições e dos conglomerados classificados como Tipo 3."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=436"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 436
 

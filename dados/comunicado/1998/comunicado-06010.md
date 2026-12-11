@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6010"
+id: "bcb:comunicado:6010"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6010"
 titulo: "COMUNICADO N. 006010"
-data_publicacao: "1998-01-27"
+data: "1998-01-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 24, 25 e 26 de janeiro de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6010"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-01-27"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 24, 25 e 26 de janeiro de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6010"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006010
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-222"
+id: "bcb:circular:222"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "222"
 titulo: "Circular Nº 222"
-data_publicacao: "1973-12-17"
+data: "1973-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTO DA PADRONIZACAO DO CHEQUE - ALTERACAO DAS NORMAS BAIXADAS COM A CIRCULAR 131, DE 17/10/69 - SISTEMA DE INTEGRACAO DE PRACAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=222"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-12-17"
 ementa: "REGULAMENTO DA PADRONIZACAO DO CHEQUE - ALTERACAO DAS NORMAS BAIXADAS COM A CIRCULAR 131, DE 17/10/69 - SISTEMA DE INTEGRACAO DE PRACAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=222"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 222
 

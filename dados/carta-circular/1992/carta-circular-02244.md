@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2244"
+id: "bcb:carta-circular:2244"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2244"
 titulo: "Carta Circular Nº 2.244"
-data_publicacao: "1992-01-08"
+data: "1992-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTACAO ESTABELECE CONDICOES PARA TRANSFERENCIAS AO EXTERIOR DAS RECEITAS AUFERIDAS, NO PAIS, COM O TRANSPORTE MARITIMO INTERNACIONAL DE CARGAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2244"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-08"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTACAO ESTABELECE CONDICOES PARA TRANSFERENCIAS AO EXTERIOR DAS RECEITAS AUFERIDAS, NO PAIS, COM O TRANSPORTE MARITIMO INTERNACIONAL DE CARGAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2244"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.244
 

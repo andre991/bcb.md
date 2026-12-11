@@ -1,15 +1,20 @@
 ---
-id: "circular-1424"
+id: "bcb:circular:1424"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1424"
 titulo: "Circular Nº 1.424"
-data_publicacao: "1989-01-18"
+data: "1989-01-18"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece que, para fins de recolhimento compulsório sobre depósitos à vista a que estão sujeitos os banco comerciais, será admitida a vinculação de Letras Financeiras do Tesouro - LFT, recebidas pelo valor nominal acrescido do respectivo rendimento até o dia, para a composição do recolhimento compulsório sobre depósitos à vista e sob aviso."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1424"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-01-18"
 ementa: "Estabelece que, para fins de recolhimento compulsório sobre depósitos à vista a que estão sujeitos os banco comerciais, será admitida a vinculação de Letras Financeiras do Tesouro - LFT, recebidas pelo valor nominal acrescido do respectivo rendimento até o dia, para a composição do recolhimento compulsório sobre depósitos à vista e sob aviso."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1424"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.424
 

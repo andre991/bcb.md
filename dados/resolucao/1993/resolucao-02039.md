@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2039"
+id: "bcb:resolucao:2039"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2039"
 titulo: "Resolução Nº 2.039"
-data_publicacao: "1993-12-24"
+data: "1993-12-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Valor de Financiamento para o sorgo Safra 1994 para as regiões Norte e Nordeste."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2039"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-24"
 ementa: "Divulga Valor de Financiamento para o sorgo Safra 1994 para as regiões Norte e Nordeste."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2039"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.039
 

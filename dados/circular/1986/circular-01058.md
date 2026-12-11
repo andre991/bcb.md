@@ -1,15 +1,20 @@
 ---
-id: "circular-1058"
+id: "bcb:circular:1058"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1058"
 titulo: "Circular Nº 1.058"
-data_publicacao: "1986-08-20"
+data: "1986-08-20"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUIU DEMONSTRATIVO CONSOLIDADO DAS OPERACOES SOB CONTROLE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1058"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-08-20"
 ementa: "INSTITUIU DEMONSTRATIVO CONSOLIDADO DAS OPERACOES SOB CONTROLE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1058"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.058
 

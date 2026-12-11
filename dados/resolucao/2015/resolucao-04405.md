@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4405"
+id: "bcb:resolucao:4405"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4405"
 titulo: "Resolução Nº 4.405"
-data_publicacao: "2015-03-26"
+data: "2015-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as normas aplicáveis ao Programa de Modernização da Frota de Tratores Agrícolas e Implementos Associados e Colheitadeiras (Moderfrota) amparado em recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4405"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-26"
 ementa: "Altera as normas aplicáveis ao Programa de Modernização da Frota de Tratores Agrícolas e Implementos Associados e Colheitadeiras (Moderfrota) amparado em recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4405"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.405
 

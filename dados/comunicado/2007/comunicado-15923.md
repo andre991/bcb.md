@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15923"
+id: "bcb:comunicado:15923"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15923"
 titulo: "COMUNICADO N. 015923"
-data_publicacao: "2007-07-25"
+data: "2007-07-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no BRB - Banco de Brasília S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15923"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-07-25"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no BRB - Banco de Brasília S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15923"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015923
 

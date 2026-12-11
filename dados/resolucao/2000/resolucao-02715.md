@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2715"
+id: "bcb:resolucao:2715"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2715"
 titulo: "Resolução Nº 2.715"
-data_publicacao: "2000-04-07"
+data: "2000-04-07"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre adiantamento à conta de crédito de custeio associado de que trata o MCR 10-5-3-\"a\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2715"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-04-07"
 ementa: "Dispõe sobre adiantamento à conta de crédito de custeio associado de que trata o MCR 10-5-3-\"a\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2715"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.715
 

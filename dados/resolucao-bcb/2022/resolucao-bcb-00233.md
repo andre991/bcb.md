@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-233"
+id: "bcb:resolucao-bcb:233"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "233"
 titulo: "Resolução BCB N° 233"
-data_publicacao: "2022-07-27"
+data: "2022-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina os processos de autorização relacionados ao funcionamento das administradoras de consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=233"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-07-27"
 ementa: "Disciplina os processos de autorização relacionados ao funcionamento das administradoras de consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=233"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 233
 

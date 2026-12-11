@@ -1,15 +1,20 @@
 ---
-id: "circular-2976"
+id: "bcb:circular:2976"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2976"
 titulo: "Circular Nº 2.976"
-data_publicacao: "2000-03-30"
+data: "2000-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o fator F\" aplicável às operações com ouro e com ativos e passivos referenciados em variação cambial, constante da fórmula do PLE de que trata o Regulamento Anexo IV à Resolução nº 2.099, de 1994, com a redação dada pela Resolução nº 2.692, de 2000."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2976"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-03-30"
 ementa: "Altera o fator F\" aplicável às operações com ouro e com ativos e passivos referenciados em variação cambial, constante da fórmula do PLE de que trata o Regulamento Anexo IV à Resolução nº 2.099, de 1994, com a redação dada pela Resolução nº 2.692, de 2000."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2976"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.976
 

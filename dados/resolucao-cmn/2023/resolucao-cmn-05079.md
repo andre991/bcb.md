@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5079"
+id: "bcb:resolucao-cmn:5079"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5079"
 titulo: "Resolução CMN N° 5.079"
-data_publicacao: "2023-06-29"
+data: "2023-06-29"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta normas nos Programas com Recursos do BNDES codificadas no Capítulo 11 do Manual de Crédito Rural (MCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5079"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-06-29"
 ementa: "Ajusta normas nos Programas com Recursos do BNDES codificadas no Capítulo 11 do Manual de Crédito Rural (MCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5079"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.079
 

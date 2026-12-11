@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11901"
+id: "bcb:comunicado:11901"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11901"
 titulo: "COMUNICADO N. 011901"
-data_publicacao: "2004-02-17"
+data: "2004-02-17"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica instruções às instituições financeiras para o recebimento de multas ou de outros valores devidos ao Banco Central do Brasil por pes- soas físicas e jurídicas não deten- toras de conta Reservas Bancárias."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11901"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-02-17"
 ementa: "Comunica instruções às instituições financeiras para o recebimento de multas ou de outros valores devidos ao Banco Central do Brasil por pes- soas físicas e jurídicas não deten- toras de conta Reservas Bancárias."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11901"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011901
 

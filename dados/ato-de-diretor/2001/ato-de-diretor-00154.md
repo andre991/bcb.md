@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-154"
+id: "bcb:ato-de-diretor:154"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "154"
 titulo: "ATO-DE-DIRETOR N. 000154"
-data_publicacao: "2001-05-03"
+data: "2001-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO na empresa ADCOM ADMINISTRADORA DE CONSORCIO MANATA MARTINS LTDA. - em liquidacao extrajudicial - (CNPJ 25.574.195/0001-04), com sede em Belo Horizonte (MG), COMISSAO composta por FLAVIO RAMOS TRIBUZI (matricula 3.312.550-3), na funcao de Presidente, MARCIA KIYOKA IDEO (matricula 6.626.334-4), na funcao de Relatora, e MARLY BOMFA SANTOS NUNES (matricula 7.004.247-0), como Secretaria, todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=154"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-05-03"
 ementa: "nomear, para proceder a INQUERITO na empresa ADCOM ADMINISTRADORA DE CONSORCIO MANATA MARTINS LTDA. - em liquidacao extrajudicial - (CNPJ 25.574.195/0001-04), com sede em Belo Horizonte (MG), COMISSAO composta por FLAVIO RAMOS TRIBUZI (matricula 3.312.550-3), na funcao de Presidente, MARCIA KIYOKA IDEO (matricula 6.626.334-4), na funcao de Relatora, e MARLY BOMFA SANTOS NUNES (matricula 7.004.247-0), como Secretaria, todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=154"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000154
 

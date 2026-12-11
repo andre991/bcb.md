@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-489"
+id: "bcb:resolucao-bcb:489"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "489"
 titulo: "Resolução BCB N° 489"
-data_publicacao: "2025-07-24"
+data: "2025-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga o Capítulo IV da Portaria nº 309, de 30 de novembro de 1959, que regula a constituição, o funcionamento e as atribuições das sociedades de crédito, financiamento e das de investimento e institui regime de fiscalização, o dispositivo XVI da Resolução nº 45, de 30 de dezembro de 1966, e a Circular nº 1.137, de 9 de março de 1987."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=489"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-24"
 ementa: "Revoga o Capítulo IV da Portaria nº 309, de 30 de novembro de 1959, que regula a constituição, o funcionamento e as atribuições das sociedades de crédito, financiamento e das de investimento e institui regime de fiscalização, o dispositivo XVI da Resolução nº 45, de 30 de dezembro de 1966, e a Circular nº 1.137, de 9 de março de 1987."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=489"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 489
 

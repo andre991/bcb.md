@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10698"
+id: "bcb:comunicado:10698"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10698"
 titulo: "COMUNICADO N. 010698"
-data_publicacao: "2003-02-03"
+data: "2003-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa nomeada para cargo de administracao em administradora de consorcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10698"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-02-03"
 ementa: "Divulga nome aprovado de pessoa nomeada para cargo de administracao em administradora de consorcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10698"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010698
 

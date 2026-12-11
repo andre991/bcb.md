@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12685"
+id: "bcb:comunicado:12685"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12685"
 titulo: "COMUNICADO N. 012685"
-data_publicacao: "2004-11-23"
+data: "2004-11-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na BMG Asset Management Distribuidora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12685"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-11-23"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na BMG Asset Management Distribuidora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12685"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012685
 

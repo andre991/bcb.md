@@ -1,15 +1,20 @@
 ---
-id: "circular-1897"
+id: "bcb:circular:1897"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1897"
 titulo: "Circular Nº 1.897"
-data_publicacao: "1991-02-15"
+data: "1991-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "SUSPENDE A AUTORIZAÇÃO PARA O FUNCIONAMENTO DAS INSTITUIÇÕES QUE MENCIONA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1897"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-15"
 ementa: "SUSPENDE A AUTORIZAÇÃO PARA O FUNCIONAMENTO DAS INSTITUIÇÕES QUE MENCIONA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1897"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.897
 

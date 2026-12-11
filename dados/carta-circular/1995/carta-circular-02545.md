@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2545"
+id: "bcb:carta-circular:2545"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2545"
 titulo: "Carta Circular Nº 2.545"
-data_publicacao: "1995-05-17"
+data: "1995-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece procedimento para o registro contabil das comissoes sobre vendas de quotas de consorcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2545"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-17"
 ementa: "Esclarece procedimento para o registro contabil das comissoes sobre vendas de quotas de consorcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2545"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.545
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11924"
+id: "bcb:comunicado:11924"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11924"
 titulo: "COMUNICADO N. 011924"
-data_publicacao: "2004-02-26"
+data: "2004-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 21, 22, 23, 24 e 25 de fevereiro de 2004."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11924"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-02-26"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 21, 22, 23, 24 e 25 de fevereiro de 2004."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11924"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011924
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4186"
+id: "bcb:comunicado:4186"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4186"
 titulo: "COMUNICADO N. 004186"
-data_publicacao: "1994-09-23"
+data: "1994-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas de instituicoes financeiras para compra de Bonus do Banco Central do Brasil (BBC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4186"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-23"
 ementa: "Divulga condicoes para acolhimento de propostas de instituicoes financeiras para compra de Bonus do Banco Central do Brasil (BBC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4186"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004186
 

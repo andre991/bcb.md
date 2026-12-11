@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5257"
+id: "bcb:comunicado:5257"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5257"
 titulo: "COMUNICADO N. 005257"
-data_publicacao: "1996-08-20"
+data: "1996-08-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica, as Instituicoes Finan- ceiras e Bolsas de Valores, a exclusao do nome do Sr. Ivan Fa- rias de Castro do Comunicado n. 005000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5257"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-08-20"
 ementa: "Comunica, as Instituicoes Finan- ceiras e Bolsas de Valores, a exclusao do nome do Sr. Ivan Fa- rias de Castro do Comunicado n. 005000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5257"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005257
 

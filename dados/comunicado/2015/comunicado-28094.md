@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28094"
+id: "bcb:comunicado:28094"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28094"
 titulo: "Comunicado Nº 28.094"
-data_publicacao: "2015-07-01"
+data: "2015-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre alterações introduzidas pela Resolução nº 4.418 na redação da alínea \"d\" do item 8 da Seção 1 do Capítulo 16 do Manual de Crédito Rural (MCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28094"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-07-01"
 ementa: "Esclarece sobre alterações introduzidas pela Resolução nº 4.418 na redação da alínea \"d\" do item 8 da Seção 1 do Capítulo 16 do Manual de Crédito Rural (MCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28094"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.094
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3702"
+id: "bcb:resolucao:3702"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3702"
 titulo: "Resolução Nº 3.702"
-data_publicacao: "2009-03-26"
+data: "2009-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os prazos para renegociação das operações de crédito rural, no âmbito da Lei nº 11.775, de 17 de setembro de 2008."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3702"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-26"
 ementa: "Altera os prazos para renegociação das operações de crédito rural, no âmbito da Lei nº 11.775, de 17 de setembro de 2008."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3702"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.702
 

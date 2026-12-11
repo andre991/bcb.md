@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4387"
+id: "bcb:resolucao:4387"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4387"
 titulo: "Resolução Nº 4.387"
-data_publicacao: "2014-12-18"
+data: "2014-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Resoluções ns. 4.314 e 4.315, de 27 de março de 2014, que autorizam a renegociação de operações de crédito contratadas ao amparo de recursos dos Fundos Constitucionais de Financiamento do Centro-Oeste (FCO), Nordeste (FNE) e Norte (FNO)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4387"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-18"
 ementa: "Altera as Resoluções ns. 4.314 e 4.315, de 27 de março de 2014, que autorizam a renegociação de operações de crédito contratadas ao amparo de recursos dos Fundos Constitucionais de Financiamento do Centro-Oeste (FCO), Nordeste (FNE) e Norte (FNO)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4387"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.387
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20048"
+id: "bcb:comunicado:20048"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20048"
 titulo: "COMUNICADO N. 020048"
-data_publicacao: "2010-08-20"
+data: "2010-08-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a dispensa de remessa dos relatórios semestrais de ouvidoria correspondentes às datas-base de junho e de dezembro de 2010."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20048"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-20"
 ementa: "Comunica a dispensa de remessa dos relatórios semestrais de ouvidoria correspondentes às datas-base de junho e de dezembro de 2010."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20048"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020048
 

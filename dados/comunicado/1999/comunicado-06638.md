@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6638"
+id: "bcb:comunicado:6638"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6638"
 titulo: "COMUNICADO N. 006638"
-data_publicacao: "1999-03-09"
+data: "1999-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas para compra de Notas do Banco Central do Brasil - Serie Especial (NBCE)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6638"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-09"
 ementa: "Divulga condicoes para acolhimento de propostas para compra de Notas do Banco Central do Brasil - Serie Especial (NBCE)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6638"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006638
 

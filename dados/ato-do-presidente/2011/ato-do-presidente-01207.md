@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1207"
+id: "bcb:ato-do-presidente:1207"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1207"
 titulo: "ATO-PRESI N. 001207"
-data_publicacao: "2011-10-25"
+data: "2011-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "Art. 1º Fica decretada, por extensão, a liquidação extrajudicial da Morada Administradora de Cartões de Crédito Ltda., CNPJ 00.065.180/0001-90, com sede na cidade do Rio de Janeiro (RJ), ora sob o regime de intervenção decretado pelo Ato Presi nº 1.187, de 28 de abril de 2011, publicado no Diário Oficial da União de 29 de abril de 2011."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1207"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-10-25"
 ementa: "Art. 1º Fica decretada, por extensão, a liquidação extrajudicial da Morada Administradora de Cartões de Crédito Ltda., CNPJ 00.065.180/0001-90, com sede na cidade do Rio de Janeiro (RJ), ora sob o regime de intervenção decretado pelo Ato Presi nº 1.187, de 28 de abril de 2011, publicado no Diário Oficial da União de 29 de abril de 2011."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1207"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001207
 

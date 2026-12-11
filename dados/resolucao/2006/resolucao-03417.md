@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3417"
+id: "bcb:resolucao:3417"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3417"
 titulo: "Resolução Nº 3.417"
-data_publicacao: "2006-10-27"
+data: "2006-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução 3.265, de 4 de março de 2005, que dispõe sobre o mercado de câmbio e dá outras providências, e a Resolução 3.389, de 4 de agosto de 2006, que dispõe sobre o recebimento do valor das exportações brasileiras e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3417"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-10-27"
 ementa: "Altera a Resolução 3.265, de 4 de março de 2005, que dispõe sobre o mercado de câmbio e dá outras providências, e a Resolução 3.389, de 4 de agosto de 2006, que dispõe sobre o recebimento do valor das exportações brasileiras e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3417"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.417
 

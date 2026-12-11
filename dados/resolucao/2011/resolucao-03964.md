@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3964"
+id: "bcb:resolucao:3964"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3964"
 titulo: "Resolução Nº 3.964"
-data_publicacao: "2011-03-31"
+data: "2011-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Eleva o limite de crédito dos agricultores familiares nas operações ao amparo da Linha de Investimento para Agregação de Renda à Atividade Rural (Pronaf Agroindústria)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3964"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-31"
 ementa: "Eleva o limite de crédito dos agricultores familiares nas operações ao amparo da Linha de Investimento para Agregação de Renda à Atividade Rural (Pronaf Agroindústria)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3964"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.964
 

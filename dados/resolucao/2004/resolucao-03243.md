@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3243"
+id: "bcb:resolucao:3243"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3243"
 titulo: "Resolução Nº 3.243"
-data_publicacao: "2004-10-28"
+data: "2004-10-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as condições para participação de agentes financeiros da habitação (SFH), com exceção das integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE) e das companhias hipotecárias, no Programa de Subsídio à Habitação de Interesse Social (PSH)"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3243"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-10-28"
 ementa: "Dispõe sobre as condições para participação de agentes financeiros da habitação (SFH), com exceção das integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE) e das companhias hipotecárias, no Programa de Subsídio à Habitação de Interesse Social (PSH)"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3243"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.243
 

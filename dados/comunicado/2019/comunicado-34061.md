@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34061"
+id: "bcb:comunicado:34061"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34061"
 titulo: "Comunicado N° 34.061"
-data_publicacao: "2019-08-26"
+data: "2019-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado conjunto da oferta simultânea de dólar à vista e de contratos de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34061"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-26"
 ementa: "Divulga o resultado conjunto da oferta simultânea de dólar à vista e de contratos de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34061"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.061
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28037"
+id: "bcb:comunicado:28037"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28037"
 titulo: "Comunicado Nº 28.037"
-data_publicacao: "2015-06-18"
+data: "2015-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco do Estado de Sergipe S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28037"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-06-18"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco do Estado de Sergipe S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28037"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.037
 

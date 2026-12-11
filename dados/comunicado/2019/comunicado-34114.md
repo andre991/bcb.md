@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34114"
+id: "bcb:comunicado:34114"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34114"
 titulo: "Comunicado N° 34.114"
-data_publicacao: "2019-09-02"
+data: "2019-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34114"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-09-02"
 ementa: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34114"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.114
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21679"
+id: "bcb:comunicado:21679"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21679"
 titulo: "COMUNICADO N. 021679"
-data_publicacao: "2011-11-16"
+data: "2011-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores, em aditamento aos Comunicados 020692, de 28.4.2011, e 21.058, de 16.5. 2011, a incidência da indisponibilidade sobre os bens dos controladores indiretos do Banco Morada S. A., Morada Informática e Serviços Técnicos Ltda., Morada Administradora de Cartões de Crédito Ltda., Morada Viagens e Turismo Ltda. - todas em liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21679"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-11-16"
 ementa: "Comunica às instituições financeiras e bolsas de valores, em aditamento aos Comunicados 020692, de 28.4.2011, e 21.058, de 16.5. 2011, a incidência da indisponibilidade sobre os bens dos controladores indiretos do Banco Morada S. A., Morada Informática e Serviços Técnicos Ltda., Morada Administradora de Cartões de Crédito Ltda., Morada Viagens e Turismo Ltda. - todas em liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21679"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021679
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2113"
+id: "bcb:carta-circular:2113"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2113"
 titulo: "Carta Circular Nº 2.113"
-data_publicacao: "1990-09-11"
+data: "1990-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta a Circular nº 1.803, de 16.08.90, e redefine critérios para negociação de câmbio sob a modalidade de \"Exportação com Pagamento Antecipado\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2113"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-11"
 ementa: "Regulamenta a Circular nº 1.803, de 16.08.90, e redefine critérios para negociação de câmbio sob a modalidade de \"Exportação com Pagamento Antecipado\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2113"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.113
 

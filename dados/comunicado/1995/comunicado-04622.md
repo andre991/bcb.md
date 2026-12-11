@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4622"
+id: "bcb:comunicado:4622"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4622"
 titulo: "COMUNICADO N. 004622"
-data_publicacao: "1995-06-07"
+data: "1995-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial - TR relativa ao dia 06 de junho de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4622"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-07"
 ementa: "Divulga a taxa referencial - TR relativa ao dia 06 de junho de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4622"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004622
 

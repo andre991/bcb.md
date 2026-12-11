@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-11"
+id: "bcb:resolucao-bcb:11"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "11"
 titulo: "Resolução BCB N° 11"
-data_publicacao: "2020-08-24"
+data: "2020-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimento de consulta ao Banco Central do Brasil pelas instituições financeiras no âmbito do Programa Emergencial de Acesso a Crédito na modalidade de garantia de recebíveis (Peac-Maquininhas), nos termos do disposto no art. 12 da Lei nº 14.042, de 19 de agosto de 2020."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=11"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-24"
 ementa: "Estabelece procedimento de consulta ao Banco Central do Brasil pelas instituições financeiras no âmbito do Programa Emergencial de Acesso a Crédito na modalidade de garantia de recebíveis (Peac-Maquininhas), nos termos do disposto no art. 12 da Lei nº 14.042, de 19 de agosto de 2020."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=11"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 11
 

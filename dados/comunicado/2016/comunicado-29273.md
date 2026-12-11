@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29273"
+id: "bcb:comunicado:29273"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29273"
 titulo: "Comunicado N° 29.273"
-data_publicacao: "2016-03-24"
+data: "2016-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da BRL Trust Distribuidora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29273"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-03-24"
 ementa: "Divulga Declaração de Propósito de responsabilidade da BRL Trust Distribuidora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29273"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.273
 

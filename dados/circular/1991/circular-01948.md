@@ -1,15 +1,20 @@
 ---
-id: "circular-1948"
+id: "bcb:circular:1948"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1948"
 titulo: "Circular Nº 1.948"
-data_publicacao: "1991-04-24"
+data: "1991-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "CONSIDERA COMO UMA ÚNICA INSTITUIÇÃO FINANCEIRA O CONJUNTO DE INSTITUIÇÕES CAPTADORAS DE DEPÓSITOS A PRAZO INTEGRANTES DE UM MESMO CONGLOMERADO, DIVULGA NOVA RELAÇÃO DAS INSTITUIÇÕES INTEGRANTES DA AMOSTRA, ESTABELECE OS CDB/RDB QUE SERVIRÃO DE BASE E COMUNICA A TRANSAÇÃO DO SISBACEN ATRAVÉS DA QUAL SERÃO PRESTADAS AS INFORMAÇÕES, PARA FINS DE CÁLCULO DA TAXA REFERENCIAL TR, NA FORMA ESTABELECIDA NA RESOLUÇÃO Nº 1.805, DE 27.03.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1948"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-24"
 ementa: "CONSIDERA COMO UMA ÚNICA INSTITUIÇÃO FINANCEIRA O CONJUNTO DE INSTITUIÇÕES CAPTADORAS DE DEPÓSITOS A PRAZO INTEGRANTES DE UM MESMO CONGLOMERADO, DIVULGA NOVA RELAÇÃO DAS INSTITUIÇÕES INTEGRANTES DA AMOSTRA, ESTABELECE OS CDB/RDB QUE SERVIRÃO DE BASE E COMUNICA A TRANSAÇÃO DO SISBACEN ATRAVÉS DA QUAL SERÃO PRESTADAS AS INFORMAÇÕES, PARA FINS DE CÁLCULO DA TAXA REFERENCIAL TR, NA FORMA ESTABELECIDA NA RESOLUÇÃO Nº 1.805, DE 27.03.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1948"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.948
 

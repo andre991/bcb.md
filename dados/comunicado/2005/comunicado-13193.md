@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13193"
+id: "bcb:comunicado:13193"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13193"
 titulo: "COMUNICADO N. 013193"
-data_publicacao: "2005-04-05"
+data: "2005-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Cooperativa de Crédito de Santa Cruz das Palmeiras e Região - Crediçucar"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13193"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-04-05"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Cooperativa de Crédito de Santa Cruz das Palmeiras e Região - Crediçucar"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13193"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013193
 

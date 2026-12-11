@@ -1,15 +1,20 @@
 ---
-id: "circular-569"
+id: "bcb:circular:569"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "569"
 titulo: "Circular Nº 569"
-data_publicacao: "1980-09-09"
+data: "1980-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "Enumera municípios incluídos na relação dos beneficiados pela linha especial de crédito destinada ao aproveitamento de recursos hídricos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=569"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-09-09"
 ementa: "Enumera municípios incluídos na relação dos beneficiados pela linha especial de crédito destinada ao aproveitamento de recursos hídricos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=569"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 569
 

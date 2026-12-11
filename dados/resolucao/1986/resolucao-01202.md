@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1202"
+id: "bcb:resolucao:1202"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1202"
 titulo: "Resolução Nº 1.202"
-data_publicacao: "1986-10-30"
+data: "1986-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "REDUCAO PARA ZERO DA ALIQUOTA SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS IMPOSTO SOBRE OPERACAO FINANCEIRA (IOF), INCIDENTE NAS OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE PRODUTOS SIDERURGICOS (ACO, ACOS LAMINADOS PLANO)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1202"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-10-30"
 ementa: "REDUCAO PARA ZERO DA ALIQUOTA SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS IMPOSTO SOBRE OPERACAO FINANCEIRA (IOF), INCIDENTE NAS OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE PRODUTOS SIDERURGICOS (ACO, ACOS LAMINADOS PLANO)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1202"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.202
 

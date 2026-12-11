@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2527"
+id: "bcb:comunicado:2527"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2527"
 titulo: "COMUNICADO N. 002527"
-data_publicacao: "1991-09-05"
+data: "1991-09-05"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2527"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-09-05"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2527"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002527
 

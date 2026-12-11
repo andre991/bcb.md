@@ -1,15 +1,20 @@
 ---
-id: "circular-121"
+id: "bcb:circular:121"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "121"
 titulo: "Circular Nº 121"
-data_publicacao: "1968-08-26"
+data: "1968-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 119/68, que trata das aplicações de reservas técnicas das sociedades seguradoras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=121"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1968-08-26"
 ementa: "Altera a Circular nº 119/68, que trata das aplicações de reservas técnicas das sociedades seguradoras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=121"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 121
 

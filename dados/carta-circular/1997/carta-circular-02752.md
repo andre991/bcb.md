@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2752"
+id: "bcb:carta-circular:2752"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2752"
 titulo: "Carta Circular Nº 2.752"
-data_publicacao: "1997-07-21"
+data: "1997-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a remessa de informacoes relativas a clientes, com vistas a implementacao do sistema Central de Risco de Credito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2752"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-07-21"
 ementa: "Estabelece procedimentos para a remessa de informacoes relativas a clientes, com vistas a implementacao do sistema Central de Risco de Credito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2752"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.752
 

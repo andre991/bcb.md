@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43731"
+id: "bcb:comunicado:43731"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43731"
 titulo: "Comunicado N° 43.731"
-data_publicacao: "2025-08-22"
+data: "2025-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43731"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-08-22"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43731"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.731
 

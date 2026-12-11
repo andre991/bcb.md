@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1218"
+id: "bcb:ato-do-presidente:1218"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1218"
 titulo: "Ato-Presi Nº 1.218"
-data_publicacao: "2012-06-04"
+data: "2012-06-04"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta, por extensão, Regime de Administração Especial Temporária, pelo prazo de 180 (cento e oitenta) dias, na Cruzeiro do Sul Holding Financeira S.A. (CNPJ nº 13.225.116/0001-70), com sede no Rio de Janeiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1218"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-04"
 ementa: "Decreta, por extensão, Regime de Administração Especial Temporária, pelo prazo de 180 (cento e oitenta) dias, na Cruzeiro do Sul Holding Financeira S.A. (CNPJ nº 13.225.116/0001-70), com sede no Rio de Janeiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1218"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato-Presi Nº 1.218
 

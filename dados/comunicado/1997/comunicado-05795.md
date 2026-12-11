@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5795"
+id: "bcb:comunicado:5795"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5795"
 titulo: "COMUNICADO N. 005795"
-data_publicacao: "1997-09-09"
+data: "1997-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 06, 07 e 08 de setembro de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5795"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-09"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 06, 07 e 08 de setembro de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5795"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005795
 

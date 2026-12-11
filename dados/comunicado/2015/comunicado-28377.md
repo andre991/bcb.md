@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28377"
+id: "bcb:comunicado:28377"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28377"
 titulo: "Comunicado N° 28.377"
-data_publicacao: "2015-08-31"
+data: "2015-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Barigui S/A Crédito, Financiamanto e Investimentos e na Barigui Companhia Hipotecária."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28377"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-08-31"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Barigui S/A Crédito, Financiamanto e Investimentos e na Barigui Companhia Hipotecária."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28377"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.377
 

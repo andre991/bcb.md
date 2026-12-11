@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3948"
+id: "bcb:carta-circular:3948"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3948"
 titulo: "Carta Circular N° 3.948"
-data_publicacao: "2019-04-22"
+data: "2019-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Carta Circular nº 3.515, de 11 de julho de 2011, que trata da retenção de cédulas danificadas por dispositivo antifurto."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3948"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-22"
 ementa: "Altera a Carta Circular nº 3.515, de 11 de julho de 2011, que trata da retenção de cédulas danificadas por dispositivo antifurto."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3948"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.948
 

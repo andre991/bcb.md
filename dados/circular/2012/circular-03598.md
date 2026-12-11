@@ -1,15 +1,20 @@
 ---
-id: "circular-3598"
+id: "bcb:circular:3598"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3598"
 titulo: "Circular Nº 3.598"
-data_publicacao: "2012-06-06"
+data: "2012-06-06"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o boleto de pagamento e suas espécies e dispõe sobre a sua emissão e apresentação e sobre a sistemática de liquidação das transferências de fundos a eles associadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3598"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-06"
 ementa: "Institui o boleto de pagamento e suas espécies e dispõe sobre a sua emissão e apresentação e sobre a sistemática de liquidação das transferências de fundos a eles associadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3598"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.598
 

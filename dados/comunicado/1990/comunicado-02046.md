@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2046"
+id: "bcb:comunicado:2046"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2046"
 titulo: "COMUNICADO N. 002046"
-data_publicacao: "1990-03-07"
+data: "1990-03-07"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O BLOQUEIO DAS CONTAS CORREN- TES, DO DESCONTO DE TITULOS CONSTITUTI- VOS DE DIVIDAS ATIVAS E DOS INVESTIMEN- TOS MOBILIARIOS, PELA FALENCIA DA FIRMA SELMU'S INDUSTRIA E COMERCIO DE MOVEIS LTDA.-ME."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2046"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-07"
 ementa: "COMUNICA O BLOQUEIO DAS CONTAS CORREN- TES, DO DESCONTO DE TITULOS CONSTITUTI- VOS DE DIVIDAS ATIVAS E DOS INVESTIMEN- TOS MOBILIARIOS, PELA FALENCIA DA FIRMA SELMU'S INDUSTRIA E COMERCIO DE MOVEIS LTDA.-ME."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2046"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002046
 

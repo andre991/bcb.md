@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21701"
+id: "bcb:comunicado:21701"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21701"
 titulo: "COMUNICADO N. 021701"
-data_publicacao: "2011-11-18"
+data: "2011-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa nomeada para cargo de órgão estatutário de sociedade autorizada a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21701"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-11-18"
 ementa: "Divulga nome aprovado de pessoa nomeada para cargo de órgão estatutário de sociedade autorizada a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21701"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021701
 

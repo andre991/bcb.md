@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10442"
+id: "bcb:comunicado:10442"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10442"
 titulo: "COMUNICADO N. 010442"
-data_publicacao: "2002-11-26"
+data: "2002-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA RESULTADO DO LEILÃO DE VENDA CONJUGADO COM LEILÃO DE COM- PRA DE MOEDA ESTRANGEIRA NO MERCADO INTERBANCÁRIO DE CÂMBIO"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10442"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-11-26"
 ementa: "DIVULGA RESULTADO DO LEILÃO DE VENDA CONJUGADO COM LEILÃO DE COM- PRA DE MOEDA ESTRANGEIRA NO MERCADO INTERBANCÁRIO DE CÂMBIO"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10442"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010442
 

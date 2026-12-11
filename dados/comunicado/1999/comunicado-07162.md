@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7162"
+id: "bcb:comunicado:7162"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7162"
 titulo: "COMUNICADO N. 007162"
-data_publicacao: "1999-12-21"
+data: "1999-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Informa as providencias a serem adotadas apos a assinatura do contrato de assuncao e refinanciamento de dividas ao amparo da MP 1.891/99, em relacao as operacoes registradas no CADIP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7162"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-21"
 ementa: "Informa as providencias a serem adotadas apos a assinatura do contrato de assuncao e refinanciamento de dividas ao amparo da MP 1.891/99, em relacao as operacoes registradas no CADIP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7162"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007162
 

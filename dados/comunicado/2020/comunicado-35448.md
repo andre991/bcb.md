@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35448"
+id: "bcb:comunicado:35448"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35448"
 titulo: "Comunicado N° 35.448"
-data_publicacao: "2020-04-01"
+data: "2020-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteração do procedimento relativo à comunicação da decisão e a suspensão do envio dos atos societários autenticados nos processos de autorização conduzidos pelo Departamento de Organização do Sistema Financeiro (Deorf)"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35448"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-01"
 ementa: "Divulga alteração do procedimento relativo à comunicação da decisão e a suspensão do envio dos atos societários autenticados nos processos de autorização conduzidos pelo Departamento de Organização do Sistema Financeiro (Deorf)"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35448"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.448
 

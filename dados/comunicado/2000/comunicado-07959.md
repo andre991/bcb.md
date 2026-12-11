@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7959"
+id: "bcb:comunicado:7959"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7959"
 titulo: "COMUNICADO N. 007959"
-data_publicacao: "2000-10-30"
+data: "2000-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Fiat Leasing S.A. Arrendamento Mercantil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7959"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-10-30"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Fiat Leasing S.A. Arrendamento Mercantil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7959"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007959
 

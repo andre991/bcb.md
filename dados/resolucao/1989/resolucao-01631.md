@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1631"
+id: "bcb:resolucao:1631"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1631"
 titulo: "Resolução Nº 1.631"
-data_publicacao: "1989-08-24"
+data: "1989-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa Regulamento para a abertura e movimentação de contas de depósitos à vista e autoriza o Banco Central do Brasil a baixar normas e a adotar as medidas julgadas necessárias à execução desta Resolução."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1631"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-08-24"
 ementa: "Baixa Regulamento para a abertura e movimentação de contas de depósitos à vista e autoriza o Banco Central do Brasil a baixar normas e a adotar as medidas julgadas necessárias à execução desta Resolução."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1631"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.631
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30357"
+id: "bcb:comunicado:30357"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30357"
 titulo: "Comunicado N° 30.357"
-data_publicacao: "2017-01-24"
+data: "2017-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "Informa a atualização do Resumo de Instruções para o beneficiário do Programa de Garantia da Atividade Agropecuária (Proagro)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30357"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-01-24"
 ementa: "Informa a atualização do Resumo de Instruções para o beneficiário do Programa de Garantia da Atividade Agropecuária (Proagro)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30357"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.357
 

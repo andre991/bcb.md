@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1514"
+id: "bcb:resolucao:1514"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1514"
 titulo: "Resolução Nº 1.514"
-data_publicacao: "1988-09-09"
+data: "1988-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "CAMBIO DE VIAJANTE - RESTRICOES A AQUISICAO DE MOEDA ESTRANGEIRA, A FIM DE ATENDER A GASTOS PESSOAIS DE RESIDENTES NO PAIS EM VIAGEM AO EXTERIOR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1514"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-09-09"
 ementa: "CAMBIO DE VIAJANTE - RESTRICOES A AQUISICAO DE MOEDA ESTRANGEIRA, A FIM DE ATENDER A GASTOS PESSOAIS DE RESIDENTES NO PAIS EM VIAGEM AO EXTERIOR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1514"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.514
 

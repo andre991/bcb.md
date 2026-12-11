@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13819"
+id: "bcb:comunicado:13819"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13819"
 titulo: "COMUNICADO N. 013819"
-data_publicacao: "2005-11-04"
+data: "2005-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a configuração das áreas de jurisdição do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13819"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-11-04"
 ementa: "Comunica a configuração das áreas de jurisdição do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13819"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013819
 

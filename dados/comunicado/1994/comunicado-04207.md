@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4207"
+id: "bcb:comunicado:4207"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4207"
 titulo: "COMUNICADO N. 004207"
-data_publicacao: "1994-09-29"
+data: "1994-09-29"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4207"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-29"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4207"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004207
 

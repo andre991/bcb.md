@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2965"
+id: "bcb:comunicado:2965"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2965"
 titulo: "COMUNICADO N. 002965"
-data_publicacao: "1992-08-11"
+data: "1992-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2965"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-08-11"
 ementa: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2965"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002965
 

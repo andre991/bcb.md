@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25827"
+id: "bcb:comunicado:25827"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25827"
 titulo: "Comunicado Nº 25.827"
-data_publicacao: "2014-05-13"
+data: "2014-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Define os procedimentos a serem observados nos dias de jogos da Seleção Brasileira, durante a Copa do Mundo FIFA de 2014, relativamente às operações de câmbio e respectivos registros no Sistema Câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25827"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-05-13"
 ementa: "Define os procedimentos a serem observados nos dias de jogos da Seleção Brasileira, durante a Copa do Mundo FIFA de 2014, relativamente às operações de câmbio e respectivos registros no Sistema Câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25827"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.827
 

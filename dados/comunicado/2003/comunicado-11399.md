@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11399"
+id: "bcb:comunicado:11399"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11399"
 titulo: "COMUNICADO N. 011399"
-data_publicacao: "2003-09-10"
+data: "2003-09-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa Iaquiense de Crédito Rural - Sicredi Itaqui, em transformação para cooperativa de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11399"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-09-10"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa Iaquiense de Crédito Rural - Sicredi Itaqui, em transformação para cooperativa de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11399"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011399
 

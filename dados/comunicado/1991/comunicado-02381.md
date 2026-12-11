@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2381"
+id: "bcb:comunicado:2381"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2381"
 titulo: "COMUNICADO N. 002381"
-data_publicacao: "1991-05-03"
+data: "1991-05-03"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2381"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-03"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2381"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002381
 

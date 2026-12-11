@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16912"
+id: "bcb:comunicado:16912"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16912"
 titulo: "COMUNICADO N. 016912"
-data_publicacao: "2008-05-20"
+data: "2008-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 17, 18 e 19 de maio de 2008."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16912"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-20"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 17, 18 e 19 de maio de 2008."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16912"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016912
 

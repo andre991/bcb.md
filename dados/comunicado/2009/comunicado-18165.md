@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18165"
+id: "bcb:comunicado:18165"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18165"
 titulo: "COMUNICADO N. 018165"
-data_publicacao: "2009-03-12"
+data: "2009-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica novas datas de desembolso de empréstimos em moeda estrangeira de que tratam a Circular n° 3.434, de 4 de fevereiro de 2009 e o Comunicado n° 18.040, de 5 de fevereiro de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18165"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-12"
 ementa: "Comunica novas datas de desembolso de empréstimos em moeda estrangeira de que tratam a Circular n° 3.434, de 4 de fevereiro de 2009 e o Comunicado n° 18.040, de 5 de fevereiro de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18165"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018165
 

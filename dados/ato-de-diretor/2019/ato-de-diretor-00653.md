@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-653"
+id: "bcb:ato-de-diretor:653"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "653"
 titulo: "Ato de Diretor N° 653"
-data_publicacao: "2019-05-07"
+data: "2019-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para conclusão do inquérito."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=653"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-05-07"
 ementa: "Prorroga o prazo para conclusão do inquérito."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=653"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 653
 

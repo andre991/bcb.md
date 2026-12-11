@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-755"
+id: "bcb:instrucao-normativa-bcb:755"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "755"
 titulo: "Instrução Normativa BCB N° 755"
-data_publicacao: "2026-07-01"
+data: "2026-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB n° 399, de 29 de junho de 2023, que consolida os procedimentos para remessa de informações sobre o controle da exposição ao risco de liquidez e sobre o indicador Liquidez de Curto Prazo - LCR, de que trata a Resolução BCB nº 207, de 22 de março de 2022, e altera as Instruções de preenchimento e o leiaute do documento de código 2160 - Demonstrativo de Risco de Liquidez - DRL, de que trata a Instrução Normativa BCB n° 399, de 29 de junho de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=755"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-01"
 ementa: "Altera a Instrução Normativa BCB n° 399, de 29 de junho de 2023, que consolida os procedimentos para remessa de informações sobre o controle da exposição ao risco de liquidez e sobre o indicador Liquidez de Curto Prazo - LCR, de que trata a Resolução BCB nº 207, de 22 de março de 2022, e altera as Instruções de preenchimento e o leiaute do documento de código 2160 - Demonstrativo de Risco de Liquidez - DRL, de que trata a Instrução Normativa BCB n° 399, de 29 de junho de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=755"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 755
 

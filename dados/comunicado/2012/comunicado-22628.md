@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22628"
+id: "bcb:comunicado:22628"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22628"
 titulo: "Comunicado Nº 22.628"
-data_publicacao: "2012-06-19"
+data: "2012-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituição financeira sediada no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22628"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-19"
 ementa: "Divulga nome de representante de instituição financeira sediada no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22628"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.628
 

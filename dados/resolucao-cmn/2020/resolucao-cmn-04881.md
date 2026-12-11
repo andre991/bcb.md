@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4881"
+id: "bcb:resolucao-cmn:4881"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4881"
 titulo: "Resolução CMN N° 4.881"
-data_publicacao: "2020-12-23"
+data: "2020-12-23"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre o cálculo e a informação do Custo Efetivo Total (CET) relativo a operações de crédito e de arrendamento mercantil financeiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4881"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-23"
 ementa: "Dispõe sobre o cálculo e a informação do Custo Efetivo Total (CET) relativo a operações de crédito e de arrendamento mercantil financeiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4881"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.881
 

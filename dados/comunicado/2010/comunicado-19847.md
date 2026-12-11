@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19847"
+id: "bcb:comunicado:19847"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19847"
 titulo: "COMUNICADO N. 019847"
-data_publicacao: "2010-06-23"
+data: "2010-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relação das agências de turismo cujas autorizações para operar no mercado de câmbio expirarão em 22 de julho de 2010."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19847"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-23"
 ementa: "Divulga relação das agências de turismo cujas autorizações para operar no mercado de câmbio expirarão em 22 de julho de 2010."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19847"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019847
 

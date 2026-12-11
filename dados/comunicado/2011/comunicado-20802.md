@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20802"
+id: "bcb:comunicado:20802"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20802"
 titulo: "COMUNICADO N. 020802"
-data_publicacao: "2011-03-28"
+data: "2011-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituição financeira sediada no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20802"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-28"
 ementa: "Divulga nome de representante de instituição financeira sediada no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20802"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020802
 

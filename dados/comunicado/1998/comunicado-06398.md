@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6398"
+id: "bcb:comunicado:6398"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6398"
 titulo: "COMUNICADO N. 006398"
-data_publicacao: "1998-10-01"
+data: "1998-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Servico de Compensacao de Cheques e Ou- tros Papeis (SCCOP) - Comunica alteracao na sistematica de processamento do movi- mento relativo a compensacao diurna e a devolucao de documentos de compensacoes anteriores para fins de sensibilizacao da conta Reservas Bancarias."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6398"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-10-01"
 ementa: "Servico de Compensacao de Cheques e Ou- tros Papeis (SCCOP) - Comunica alteracao na sistematica de processamento do movi- mento relativo a compensacao diurna e a devolucao de documentos de compensacoes anteriores para fins de sensibilizacao da conta Reservas Bancarias."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6398"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006398
 

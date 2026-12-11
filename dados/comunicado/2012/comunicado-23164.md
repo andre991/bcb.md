@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23164"
+id: "bcb:comunicado:23164"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23164"
 titulo: "Comunicado Nº 23.164"
-data_publicacao: "2012-11-27"
+data: "2012-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Boa Viagem Sociedade Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23164"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-11-27"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Boa Viagem Sociedade Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23164"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.164
 

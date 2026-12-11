@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26593"
+id: "bcb:comunicado:26593"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26593"
 titulo: "Comunicado Nº 26.593"
-data_publicacao: "2014-10-14"
+data: "2014-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários o levantamento da indisponibilidade de bens de ex-administradores da Unânime - Cooperativa de Economia e Crédito Mútuo dos Servidores Públicos do Poder Executivo do Estado do Ceará, na Região Metropolitana de Fortaleza Ltda - Em Liquidação Extrajudicial (CNPJ 04.428.988/0001-45)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26593"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-10-14"
 ementa: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários o levantamento da indisponibilidade de bens de ex-administradores da Unânime - Cooperativa de Economia e Crédito Mútuo dos Servidores Públicos do Poder Executivo do Estado do Ceará, na Região Metropolitana de Fortaleza Ltda - Em Liquidação Extrajudicial (CNPJ 04.428.988/0001-45)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26593"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.593
 

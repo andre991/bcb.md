@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3940"
+id: "bcb:resolucao:3940"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3940"
 titulo: "Resolução Nº 3.940"
-data_publicacao: "2010-12-31"
+data: "2010-12-31"
 orgao: "Banco Central do Brasil"
+resumo: "Exclui da aplicação da Resolução nº 2.827, de 30 de março de 2001, as empresas do grupo Eletrobras e suas subsidiárias e controladas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3940"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-31"
 ementa: "Exclui da aplicação da Resolução nº 2.827, de 30 de março de 2001, as empresas do grupo Eletrobras e suas subsidiárias e controladas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3940"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.940
 

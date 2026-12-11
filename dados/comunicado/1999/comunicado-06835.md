@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6835"
+id: "bcb:comunicado:6835"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6835"
 titulo: "COMUNICADO N. 006835"
-data_publicacao: "1999-07-12"
+data: "1999-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento dos inqueritos procedidos nas empresas PONTUAL LEASING S.A. ARRENDAMENTO MERCANTIL e BREEDING PARTICIPACOES S.A., ambas sob intervencao, e o levantamento de indisponibilidade de bens de ex- administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6835"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-07-12"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento dos inqueritos procedidos nas empresas PONTUAL LEASING S.A. ARRENDAMENTO MERCANTIL e BREEDING PARTICIPACOES S.A., ambas sob intervencao, e o levantamento de indisponibilidade de bens de ex- administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6835"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006835
 

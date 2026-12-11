@@ -1,15 +1,20 @@
 ---
-id: "resolucao-696"
+id: "bcb:resolucao:696"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "696"
 titulo: "Resolução Nº 696"
-data_publicacao: "1981-06-17"
+data: "1981-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - SUCOS DE LARANJA E DE TANGERINA - SUBSTITUI RELACAO ANEXA E REVOGA A RESOLUCAO 690, DE 29/04/81."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=696"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-06-17"
 ementa: "IMPOSTO DE EXPORTACAO - SUCOS DE LARANJA E DE TANGERINA - SUBSTITUI RELACAO ANEXA E REVOGA A RESOLUCAO 690, DE 29/04/81."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=696"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 696
 

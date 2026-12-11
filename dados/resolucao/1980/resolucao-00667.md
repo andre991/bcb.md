@@ -1,15 +1,20 @@
 ---
-id: "resolucao-667"
+id: "bcb:resolucao:667"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "667"
 titulo: "Resolução Nº 667"
-data_publicacao: "1980-12-17"
+data: "1980-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "EXPORTACAO - FECHAMENTO DE CAMBIO APOS O EMBARQUE - ALTERACAO E SIMPLIFICACAO DA SISTEMATICA DE FECHAMENTO DO CAMBIO PARA A EXPORTACAO, TENDO EM VISTA A INSTITUICAO PELO CONCEX - CONSELHO NACIONAL DO COMERCIO EXTERIOR, DA DECLARACAO DE EXPORTACAO - NORMAS - REVOGACAO DA RESOLUCAO 552, DE 21/06/79 - REVOGACAO DAS ALINEAS \"A\" E \"B\" DO ITEM 2 CIRCULAR 468, DE 26/10/79."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=667"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-12-17"
 ementa: "EXPORTACAO - FECHAMENTO DE CAMBIO APOS O EMBARQUE - ALTERACAO E SIMPLIFICACAO DA SISTEMATICA DE FECHAMENTO DO CAMBIO PARA A EXPORTACAO, TENDO EM VISTA A INSTITUICAO PELO CONCEX - CONSELHO NACIONAL DO COMERCIO EXTERIOR, DA DECLARACAO DE EXPORTACAO - NORMAS - REVOGACAO DA RESOLUCAO 552, DE 21/06/79 - REVOGACAO DAS ALINEAS \"A\" E \"B\" DO ITEM 2 CIRCULAR 468, DE 26/10/79."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=667"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 667
 

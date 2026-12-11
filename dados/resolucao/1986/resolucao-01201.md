@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1201"
+id: "bcb:resolucao:1201"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1201"
 titulo: "Resolução Nº 1.201"
-data_publicacao: "1986-10-30"
+data: "1986-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "IOF - REDUCAO A ZERO DA ALIQUOTA DO IMPOSTO INCIDENTE NAS OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE ZINCO EM BRUTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1201"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-10-30"
 ementa: "IOF - REDUCAO A ZERO DA ALIQUOTA DO IMPOSTO INCIDENTE NAS OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE ZINCO EM BRUTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1201"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.201
 

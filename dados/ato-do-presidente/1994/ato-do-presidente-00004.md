@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-4"
+id: "bcb:ato-do-presidente:4"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "4"
 titulo: "ATO-PRESI N. 000004"
-data_publicacao: "1994-02-23"
+data: "1994-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. FERNANDO CAMARA FERREIRA das fun- coes de liquidante da PARAIBAN CREDITO IMOBILIARIO S.A. - Em Liquida- cao Extrajudicial, com sede na cidade de Joao Pessoa (PB);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=4"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-02-23"
 ementa: "I - dispensar o Sr. FERNANDO CAMARA FERREIRA das fun- coes de liquidante da PARAIBAN CREDITO IMOBILIARIO S.A. - Em Liquida- cao Extrajudicial, com sede na cidade de Joao Pessoa (PB);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=4"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000004
 

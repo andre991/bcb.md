@@ -1,15 +1,20 @@
 ---
-id: "circular-3865"
+id: "bcb:circular:3865"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3865"
 titulo: "Circular N° 3.865"
-data_publicacao: "2017-12-07"
+data: "2017-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a política de conformidade (compliance) das administradoras de consórcio e das instituições de pagamento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3865"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-07"
 ementa: "Dispõe sobre a política de conformidade (compliance) das administradoras de consórcio e das instituições de pagamento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3865"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.865
 

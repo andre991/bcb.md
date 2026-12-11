@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37909"
+id: "bcb:comunicado:37909"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37909"
 titulo: "Comunicado N° 37.909"
-data_publicacao: "2021-11-09"
+data: "2021-11-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga designação de substituto de liquidante, por motivo de afastamento temporário do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37909"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-11-09"
 ementa: "Divulga designação de substituto de liquidante, por motivo de afastamento temporário do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37909"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.909
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5128"
+id: "bcb:resolucao-cmn:5128"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5128"
 titulo: "Resolução CMN N° 5.128"
-data_publicacao: "2024-04-08"
+data: "2024-04-08"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta, no âmbito do Programa de Garantia da Atividade Agropecuária (Proagro), a forma de cálculo e os limites da Garantia de Renda Mínima."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5128"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-04-08"
 ementa: "Ajusta, no âmbito do Programa de Garantia da Atividade Agropecuária (Proagro), a forma de cálculo e os limites da Garantia de Renda Mínima."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5128"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.128
 

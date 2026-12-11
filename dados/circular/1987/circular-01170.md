@@ -1,15 +1,20 @@
 ---
-id: "circular-1170"
+id: "bcb:circular:1170"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1170"
 titulo: "Circular Nº 1.170"
-data_publicacao: "1987-05-14"
+data: "1987-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "PRORROGACAO E COMPOSICAO DE DIVIDAS - RESOLUCAO 1267, DE 11/03/87, 1306, DE 24/04/87, 1311, DE 24/04/87, 1312, DE 24/04/87 E 1314, DE 24/04/87 - PRAZO PARA FORMALIZACAO - PROPOE, VISANDO A NAO OCASIONAR ACRESCIMO EXCESSIVO DE SERVICOS NAS AGENCIAS BANCARIAS POR OCASIAO DO PICO DE CONTRATACAO DO CUSTEIO AGRICOLA, QUE A DATA SEJA FIXADA EM 30/06/87 COMO PRAZO FINAL PARA REALIZACAO DAS PRORROGACOES/ COMPOSICOES DE DIVIDAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1170"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-05-14"
 ementa: "PRORROGACAO E COMPOSICAO DE DIVIDAS - RESOLUCAO 1267, DE 11/03/87, 1306, DE 24/04/87, 1311, DE 24/04/87, 1312, DE 24/04/87 E 1314, DE 24/04/87 - PRAZO PARA FORMALIZACAO - PROPOE, VISANDO A NAO OCASIONAR ACRESCIMO EXCESSIVO DE SERVICOS NAS AGENCIAS BANCARIAS POR OCASIAO DO PICO DE CONTRATACAO DO CUSTEIO AGRICOLA, QUE A DATA SEJA FIXADA EM 30/06/87 COMO PRAZO FINAL PARA REALIZACAO DAS PRORROGACOES/ COMPOSICOES DE DIVIDAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1170"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.170
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4743"
+id: "bcb:resolucao:4743"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4743"
 titulo: "Resolução N° 4.743"
-data_publicacao: "2019-08-29"
+data: "2019-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta normas de crédito rural para fixação de limites de financiamento destinados aos empreendimentos em regime de integração, de que trata o MCR 3-2-11, e às linhas de atendimento a cooperados, de que trata o Capítulo 5 do MCR; e altera o prazo de reembolso para operações de custeio de culturas permanentes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4743"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-29"
 ementa: "Ajusta normas de crédito rural para fixação de limites de financiamento destinados aos empreendimentos em regime de integração, de que trata o MCR 3-2-11, e às linhas de atendimento a cooperados, de que trata o Capítulo 5 do MCR; e altera o prazo de reembolso para operações de custeio de culturas permanentes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4743"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.743
 

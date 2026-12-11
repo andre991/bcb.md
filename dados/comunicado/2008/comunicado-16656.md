@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16656"
+id: "bcb:comunicado:16656"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16656"
 titulo: "COMUNICADO N. 016656"
-data_publicacao: "2008-03-18"
+data: "2008-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 15, 16 e 17 de março de 2008."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16656"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-03-18"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 15, 16 e 17 de março de 2008."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16656"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016656
 

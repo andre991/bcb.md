@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2435"
+id: "bcb:resolucao:2435"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2435"
 titulo: "Resolução Nº 2.435"
-data_publicacao: "1997-10-21"
+data: "1997-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prazo de contratação de financiamentos destinados à aquisição de tratores e colheitadeiras agrícolas, ao amparo de recursos administrados pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2435"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-10-21"
 ementa: "Dispõe sobre prazo de contratação de financiamentos destinados à aquisição de tratores e colheitadeiras agrícolas, ao amparo de recursos administrados pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2435"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.435
 

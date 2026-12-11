@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24557"
+id: "bcb:comunicado:24557"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24557"
 titulo: "Comunicado Nº 24.557"
-data_publicacao: "2013-09-26"
+data: "2013-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão da Serra Geral de Minas Ltda. - Sicoob Credigerais"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24557"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-09-26"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão da Serra Geral de Minas Ltda. - Sicoob Credigerais"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24557"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.557
 

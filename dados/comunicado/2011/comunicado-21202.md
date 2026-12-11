@@ -1,14 +1,18 @@
 ---
-id: "comunicado-21202"
+id: "bcb:comunicado:21202"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21202"
 titulo: "COMUNICADO N. 021202"
-data_publicacao: "2011-06-27"
+data: "2011-06-27"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21202"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-27"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21202"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021202
 

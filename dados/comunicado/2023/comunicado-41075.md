@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41075"
+id: "bcb:comunicado:41075"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41075"
 titulo: "Comunicado N° 41.075"
-data_publicacao: "2023-12-29"
+data: "2023-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa de Juros de Longo Prazo (TJLP) para o primeiro trimestre de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41075"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-12-29"
 ementa: "Divulga a Taxa de Juros de Longo Prazo (TJLP) para o primeiro trimestre de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41075"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.075
 

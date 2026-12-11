@@ -1,15 +1,20 @@
 ---
-id: "resolucao-697"
+id: "bcb:resolucao:697"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "697"
 titulo: "Resolução Nº 697"
-data_publicacao: "1981-06-17"
+data: "1981-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "COMISSAO CONSULTIVA DE MERCADO DE CAPITAIS (COMEC) - AMPLIACAO. INCLUSAO DE REPRESENTANTE DA ASSOCIACAO BRASILEIRA DOS BANCOS COMERCIAIS ESTADUAIS (ASBACE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=697"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-06-17"
 ementa: "COMISSAO CONSULTIVA DE MERCADO DE CAPITAIS (COMEC) - AMPLIACAO. INCLUSAO DE REPRESENTANTE DA ASSOCIACAO BRASILEIRA DOS BANCOS COMERCIAIS ESTADUAIS (ASBACE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=697"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 697
 

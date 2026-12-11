@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8108"
+id: "bcb:comunicado:8108"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8108"
 titulo: "COMUNICADO N. 008108"
-data_publicacao: "2000-12-28"
+data: "2000-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Define criterios para a abertura e para o funcionamento de conta gra- fica transitoria destinada as enti- dades mantenedoras de sistemas ele- tronicos de disseminacao de informa- coes credenciadas na forma da Reso- lucao 2.676, de 21 de dezembro de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8108"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-28"
 ementa: "Define criterios para a abertura e para o funcionamento de conta gra- fica transitoria destinada as enti- dades mantenedoras de sistemas ele- tronicos de disseminacao de informa- coes credenciadas na forma da Reso- lucao 2.676, de 21 de dezembro de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8108"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008108
 

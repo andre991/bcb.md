@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36983"
+id: "bcb:comunicado:36983"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36983"
 titulo: "Comunicado N° 36.983"
-data_publicacao: "2021-04-05"
+data: "2021-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36983"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-04-05"
 ementa: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36983"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.983
 

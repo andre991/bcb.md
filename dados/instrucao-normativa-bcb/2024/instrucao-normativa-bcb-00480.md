@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-480"
+id: "bcb:instrucao-normativa-bcb:480"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "480"
 titulo: "Instrução Normativa BCB N° 480"
-data_publicacao: "2024-06-13"
+data: "2024-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos referentes ao Programa de Gestão e Desempenho - PGD do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=480"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-06-13"
 ementa: "Estabelece procedimentos referentes ao Programa de Gestão e Desempenho - PGD do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=480"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 480
 

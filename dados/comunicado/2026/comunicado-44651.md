@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44651"
+id: "bcb:comunicado:44651"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44651"
 titulo: "Comunicado N° 44.651"
-data_publicacao: "2026-02-02"
+data: "2026-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44651"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-02-02"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44651"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.651
 

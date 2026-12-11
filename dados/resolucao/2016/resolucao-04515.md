@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4515"
+id: "bcb:resolucao:4515"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4515"
 titulo: "Resolução N° 4.515"
-data_publicacao: "2016-08-24"
+data: "2016-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.507, de 28 de julho de 2016, que define condições para refinanciamento de operações contratadas por produtores rurais ao amparo do art. 1º da Lei nº 12.096, de 24 de novembro de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4515"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-08-24"
 ementa: "Altera a Resolução nº 4.507, de 28 de julho de 2016, que define condições para refinanciamento de operações contratadas por produtores rurais ao amparo do art. 1º da Lei nº 12.096, de 24 de novembro de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4515"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.515
 

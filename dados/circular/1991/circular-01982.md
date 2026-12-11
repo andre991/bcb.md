@@ -1,15 +1,20 @@
 ---
-id: "circular-1982"
+id: "bcb:circular:1982"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1982"
 titulo: "Circular Nº 1.982"
-data_publicacao: "1991-06-28"
+data: "1991-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE CRITÉRIOS PARA TRANSFERÊNCIA PARA CRÉDITOS EM LIQUIDAÇÃO E APROPRIAÇÃO CONTÁBIL SOBRE CRÉDITOS DE RESPONSABILIDADE DA SIDERURGIA BRASILEIRA S.A. - SIDERBRÁS E, COM O AVAL DESSA, DE SUAS SUBSIDIÁRIAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1982"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-28"
 ementa: "ESTABELECE CRITÉRIOS PARA TRANSFERÊNCIA PARA CRÉDITOS EM LIQUIDAÇÃO E APROPRIAÇÃO CONTÁBIL SOBRE CRÉDITOS DE RESPONSABILIDADE DA SIDERURGIA BRASILEIRA S.A. - SIDERBRÁS E, COM O AVAL DESSA, DE SUAS SUBSIDIÁRIAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1982"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.982
 

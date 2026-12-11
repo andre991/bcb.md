@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3269"
+id: "bcb:comunicado:3269"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3269"
 titulo: "COMUNICADO N. 003269"
-data_publicacao: "1993-04-05"
+data: "1993-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o fator diario de remuneracao dos saldos das contas de deposito espe- cial remunerado decorrentes da conver- sao de que trata a Circular n. 2.001, de 06.08.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3269"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-04-05"
 ementa: "Divulga o fator diario de remuneracao dos saldos das contas de deposito espe- cial remunerado decorrentes da conver- sao de que trata a Circular n. 2.001, de 06.08.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3269"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003269
 

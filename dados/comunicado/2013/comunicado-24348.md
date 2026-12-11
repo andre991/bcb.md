@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24348"
+id: "bcb:comunicado:24348"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24348"
 titulo: "Comunicado Nº 24.348"
-data_publicacao: "2013-08-20"
+data: "2013-08-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 17, 18 e 19 de agosto de 2013"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24348"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-08-20"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 17, 18 e 19 de agosto de 2013"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24348"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.348
 

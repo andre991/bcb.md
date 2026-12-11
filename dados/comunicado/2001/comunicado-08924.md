@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8924"
+id: "bcb:comunicado:8924"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8924"
 titulo: "COMUNICADO N. 008924"
-data_publicacao: "2001-10-09"
+data: "2001-10-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Deutsche Bank S.A.-Banco Alemao"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8924"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-10-09"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Deutsche Bank S.A.-Banco Alemao"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8924"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008924
 

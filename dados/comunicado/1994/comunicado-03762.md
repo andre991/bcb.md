@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3762"
+id: "bcb:comunicado:3762"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3762"
 titulo: "COMUNICADO N. 003762"
-data_publicacao: "1994-03-10"
+data: "1994-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 08 DE MARCO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3762"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-10"
 ementa: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 08 DE MARCO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3762"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003762
 

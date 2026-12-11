@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11793"
+id: "bcb:comunicado:11793"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11793"
 titulo: "COMUNICADO N. 011793"
-data_publicacao: "2004-01-19"
+data: "2004-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Companhia de Crédito, Financiamento e Investimento Renault do Brasil e na Companhia de Arrendamento Mercantil Renault do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11793"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-01-19"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Companhia de Crédito, Financiamento e Investimento Renault do Brasil e na Companhia de Arrendamento Mercantil Renault do Brasil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11793"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011793
 

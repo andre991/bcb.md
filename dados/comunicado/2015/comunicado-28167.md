@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28167"
+id: "bcb:comunicado:28167"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28167"
 titulo: "Comunicado Nº 28.167"
-data_publicacao: "2015-07-16"
+data: "2015-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Ing Bank N.V. e na Ing Corretora de Câmbio e Títulos S.A.."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28167"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-07-16"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Ing Bank N.V. e na Ing Corretora de Câmbio e Títulos S.A.."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28167"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.167
 

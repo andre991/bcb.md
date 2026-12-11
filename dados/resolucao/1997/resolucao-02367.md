@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2367"
+id: "bcb:resolucao:2367"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2367"
 titulo: "Resolução Nº 2.367"
-data_publicacao: "1997-03-18"
+data: "1997-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Dá nova redação ao inciso III do art. 2º da Resolução nº 2.365, de 28.02.97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2367"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-03-18"
 ementa: "Dá nova redação ao inciso III do art. 2º da Resolução nº 2.365, de 28.02.97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2367"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.367
 

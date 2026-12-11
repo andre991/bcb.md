@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2391"
+id: "bcb:resolucao:2391"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2391"
 titulo: "Resolução Nº 2.391"
-data_publicacao: "1997-05-22"
+data: "1997-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a emissão de valores mobiliários representativos de dívida realizada por sociedades controladas direta ou indiretamente por estados, municípios e pelo Distrito Federal."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2391"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-22"
 ementa: "Dispõe sobre a emissão de valores mobiliários representativos de dívida realizada por sociedades controladas direta ou indiretamente por estados, municípios e pelo Distrito Federal."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2391"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.391
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12978"
+id: "bcb:comunicado:12978"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12978"
 titulo: "COMUNICADO N. 012978"
-data_publicacao: "2005-02-11"
+data: "2005-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a atuação do Banco Central do Brasil no Mercado de Câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12978"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-02-11"
 ementa: "Divulga a atuação do Banco Central do Brasil no Mercado de Câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12978"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012978
 

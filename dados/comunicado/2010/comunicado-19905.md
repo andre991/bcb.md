@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19905"
+id: "bcb:comunicado:19905"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19905"
 titulo: "COMUNICADO N. 019905"
-data_publicacao: "2010-07-08"
+data: "2010-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Agência de Fomento do Estado do Rio de Janeiro S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19905"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-08"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Agência de Fomento do Estado do Rio de Janeiro S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19905"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019905
 

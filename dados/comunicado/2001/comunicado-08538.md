@@ -1,14 +1,18 @@
 ---
-id: "comunicado-8538"
+id: "bcb:comunicado:8538"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8538"
 titulo: "COMUNICADO N. 008538"
-data_publicacao: "2001-06-13"
+data: "2001-06-13"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8538"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-13"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8538"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008538
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2414"
+id: "bcb:comunicado:2414"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2414"
 titulo: "COMUNICADO N. 002414"
-data_publicacao: "1991-06-10"
+data: "1991-06-10"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O EXTRAVIO DE CERTIFICADOS"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2414"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-10"
 ementa: "COMUNICA O EXTRAVIO DE CERTIFICADOS"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2414"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002414
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10290"
+id: "bcb:comunicado:10290"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10290"
 titulo: "COMUNICADO N. 010290"
-data_publicacao: "2002-10-18"
+data: "2002-10-18"
 orgao: "Banco Central do Brasil"
+resumo: "RETIFICAÇÃO DA DATA PARA ENTREGA DE REAIS DO COMUNICADO 10.288, REFE- RENTE AO RESULTADO DO LEILÃO DE VENDA DE MOEDA ESTRANGEIRA NO MER- CADO INTERBANCÁRIO DE CÂMBIO, VIN- CULADO À CONCESSÃO DE ADIANTAMENTOS SOBRE CONTRATOS DE CÂMBIO DE EXPOR- TAÇÃO"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10290"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-18"
 ementa: "RETIFICAÇÃO DA DATA PARA ENTREGA DE REAIS DO COMUNICADO 10.288, REFE- RENTE AO RESULTADO DO LEILÃO DE VENDA DE MOEDA ESTRANGEIRA NO MER- CADO INTERBANCÁRIO DE CÂMBIO, VIN- CULADO À CONCESSÃO DE ADIANTAMENTOS SOBRE CONTRATOS DE CÂMBIO DE EXPOR- TAÇÃO"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10290"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010290
 

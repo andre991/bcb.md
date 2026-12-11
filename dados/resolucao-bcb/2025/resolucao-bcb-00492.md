@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-492"
+id: "bcb:resolucao-bcb:492"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "492"
 titulo: "Resolução BCB N° 492"
-data_publicacao: "2025-08-14"
+data: "2025-08-14"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 278, de 31 de dezembro de 2022, para dispor sobre as operações de crédito externo, inclusive na forma de títulos sustentáveis, e a Resolução BCB nº 279, de 31 de dezembro de 2022, para dispor sobre a prestação de informações em capitais brasileiros no exterior na forma de títulos sustentáveis."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=492"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-08-14"
 ementa: "Altera a Resolução BCB nº 278, de 31 de dezembro de 2022, para dispor sobre as operações de crédito externo, inclusive na forma de títulos sustentáveis, e a Resolução BCB nº 279, de 31 de dezembro de 2022, para dispor sobre a prestação de informações em capitais brasileiros no exterior na forma de títulos sustentáveis."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=492"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 492
 

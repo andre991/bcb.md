@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2537"
+id: "bcb:carta-circular:2537"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2537"
 titulo: "Carta Circular Nº 2.537"
-data_publicacao: "1995-04-20"
+data: "1995-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa os percentuais de recolhimento adicional e os fatores de que trata a Circular n. 2.562, de 20.04.95."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2537"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-04-20"
 ementa: "Fixa os percentuais de recolhimento adicional e os fatores de que trata a Circular n. 2.562, de 20.04.95."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2537"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.537
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19226"
+id: "bcb:comunicado:19226"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19226"
 titulo: "COMUNICADO N. 019226"
-data_publicacao: "2009-12-29"
+data: "2009-12-29"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19226"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-29"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19226"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019226
 

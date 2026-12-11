@@ -1,15 +1,20 @@
 ---
-id: "circular-2001"
+id: "bcb:circular:2001"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2001"
 titulo: "Circular Nº 2.001"
-data_publicacao: "1991-08-06"
+data: "1991-08-06"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a conversão de cruzados novos nos termos da portaria nº 729, de 31.07.91, do MEFP."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2001"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-06"
 ementa: "Dispõe sobre a conversão de cruzados novos nos termos da portaria nº 729, de 31.07.91, do MEFP."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2001"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.001
 

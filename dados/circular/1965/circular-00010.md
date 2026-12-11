@@ -1,15 +1,20 @@
 ---
-id: "circular-10"
+id: "bcb:circular:10"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "10"
 titulo: "Circular Nº 10"
-data_publicacao: "1965-09-02"
+data: "1965-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas de controle e fiscalização para os bancos que, suplementando a atuação do Banco do Brasil, participam de convênios com os institutos de aposentadorias e pensões."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=10"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1965-09-02"
 ementa: "Baixa normas de controle e fiscalização para os bancos que, suplementando a atuação do Banco do Brasil, participam de convênios com os institutos de aposentadorias e pensões."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=10"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 10
 

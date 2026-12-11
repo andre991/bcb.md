@@ -1,15 +1,20 @@
 ---
-id: "resolucao-731"
+id: "bcb:resolucao:731"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "731"
 titulo: "Resolução Nº 731"
-data_publicacao: "1982-04-28"
+data: "1982-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - FIXACAO DE ALIQUOTA PARA AS OPERACOES DECREDITO DIRETO AO CONSUMIDOR OU USUARIO FINAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=731"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-04-28"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - FIXACAO DE ALIQUOTA PARA AS OPERACOES DECREDITO DIRETO AO CONSUMIDOR OU USUARIO FINAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=731"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 731
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17671"
+id: "bcb:comunicado:17671"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17671"
 titulo: "COMUNICADO N. 017671"
-data_publicacao: "2008-11-13"
+data: "2008-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a implementação no Bacen Jud 2.0 do Sistema Nacional de Cadastramento de Contas Únicas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17671"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-11-13"
 ementa: "Divulga a implementação no Bacen Jud 2.0 do Sistema Nacional de Cadastramento de Contas Únicas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17671"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017671
 

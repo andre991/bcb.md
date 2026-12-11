@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3802"
+id: "bcb:resolucao:3802"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3802"
 titulo: "Resolução Nº 3.802"
-data_publicacao: "2009-10-28"
+data: "2009-10-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o inciso X do § 1º do art. 9º da Resolução nº 2.827, de 30 de março de 2001, e revoga as Resoluções ns. 3.668, de 17 de dezembro de 2008, e 3.779, de 26 de agosto de 2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3802"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-10-28"
 ementa: "Altera o inciso X do § 1º do art. 9º da Resolução nº 2.827, de 30 de março de 2001, e revoga as Resoluções ns. 3.668, de 17 de dezembro de 2008, e 3.779, de 26 de agosto de 2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3802"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.802
 

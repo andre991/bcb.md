@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1194"
+id: "bcb:resolucao:1194"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1194"
 titulo: "Resolução Nº 1.194"
-data_publicacao: "1986-09-24"
+data: "1986-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - IMPORTACAO DE CARNE DE SUINO E DE FARINHAS DE CARNE PELO SETOR PRIVADO - PRORROGACAO PARA 31/12/87 DO PRAZO DE INTERNACAO PREVISTO NA RESOLUCAO 1171, DE 27/08/86 - REDUCAO A ZERO DA ALIQUOTA DO IOF - DISPENSA DAS OBRIGACOES DECORRENTES DA RESOLUCAO 767, DE 06/10/82 E DO DEPOSITO PREVIO DE QUE TRATA O COMUNICADO GECAM 312, DE 04/06/76."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1194"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-09-24"
 ementa: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - IMPORTACAO DE CARNE DE SUINO E DE FARINHAS DE CARNE PELO SETOR PRIVADO - PRORROGACAO PARA 31/12/87 DO PRAZO DE INTERNACAO PREVISTO NA RESOLUCAO 1171, DE 27/08/86 - REDUCAO A ZERO DA ALIQUOTA DO IOF - DISPENSA DAS OBRIGACOES DECORRENTES DA RESOLUCAO 767, DE 06/10/82 E DO DEPOSITO PREVIO DE QUE TRATA O COMUNICADO GECAM 312, DE 04/06/76."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1194"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.194
 

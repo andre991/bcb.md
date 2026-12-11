@@ -1,15 +1,20 @@
 ---
-id: "circular-1558"
+id: "bcb:circular:1558"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1558"
 titulo: "Circular Nº 1.558"
-data_publicacao: "1989-12-22"
+data: "1989-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo de validade para circulação de cédulas do antigo padrão cruzeiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1558"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-12-22"
 ementa: "Prorroga o prazo de validade para circulação de cédulas do antigo padrão cruzeiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1558"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.558
 

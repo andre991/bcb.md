@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2221"
+id: "bcb:resolucao:2221"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2221"
 titulo: "Resolução Nº 2.221"
-data_publicacao: "1995-12-06"
+data: "1995-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece normas complementares ao disposto na Resolução nº 2.218, de 05.12.95."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2221"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-12-06"
 ementa: "Estabelece normas complementares ao disposto na Resolução nº 2.218, de 05.12.95."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2221"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.221
 

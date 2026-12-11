@@ -1,15 +1,20 @@
 ---
-id: "circular-1531"
+id: "bcb:circular:1531"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1531"
 titulo: "Circular Nº 1.531"
-data_publicacao: "1989-09-06"
+data: "1989-09-06"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece a fórmula de cálculo para apuração do índice de inadimplência de que tratam os regulamentos anexos às Resoluções ns 1.625/1989 e 1.626/1989, que criaram o Programa Nacional de Desenvolvimento Agroindustrial (PNDA) e o Programa Nacional de Desenvolvimento Rural (PNDR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1531"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-09-06"
 ementa: "Estabelece a fórmula de cálculo para apuração do índice de inadimplência de que tratam os regulamentos anexos às Resoluções ns 1.625/1989 e 1.626/1989, que criaram o Programa Nacional de Desenvolvimento Agroindustrial (PNDA) e o Programa Nacional de Desenvolvimento Rural (PNDR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1531"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.531
 

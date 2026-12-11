@@ -1,14 +1,18 @@
 ---
-id: "comunicado-20206"
+id: "bcb:comunicado:20206"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20206"
 titulo: "COMUNICADO N. 020206"
-data_publicacao: "2010-10-07"
+data: "2010-10-07"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20206"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-10-07"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20206"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020206
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1064"
+id: "bcb:circular:1064"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1064"
 titulo: "Circular Nº 1.064"
-data_publicacao: "1986-08-27"
+data: "1986-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA A CIRCULAR 997, DE 04/02/96, REDUZINDO OS PERCENTUAIS DO ENCAIXE COMPULSORIO INCIDENTE SOBRE A CAPTACAO LIQUIDA DOS DEPOSITOS DE POUPANCA DOS AGENTES DO SBPE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1064"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-08-27"
 ementa: "ALTERA A CIRCULAR 997, DE 04/02/96, REDUZINDO OS PERCENTUAIS DO ENCAIXE COMPULSORIO INCIDENTE SOBRE A CAPTACAO LIQUIDA DOS DEPOSITOS DE POUPANCA DOS AGENTES DO SBPE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1064"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.064
 

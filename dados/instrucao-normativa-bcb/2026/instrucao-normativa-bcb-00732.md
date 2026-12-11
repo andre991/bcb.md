@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-732"
+id: "bcb:instrucao-normativa-bcb:732"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "732"
 titulo: "Instrução Normativa BCB N° 732"
-data_publicacao: "2026-05-04"
+data: "2026-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Carta Circular nº 4.001, de 29 de janeiro de 2020, que divulga relação de operações e situações que podem configurar indícios de ocorrência dos crimes de \"lavagem\" ou ocultação de bens, direitos e valores, de que trata a Lei nº 9.613, de 3 de março de 1998, e de financiamento ao terrorismo, previstos na Lei nº 13.260, de 16 de março de 2016, passíveis de comunicação ao Conselho de Controle de Atividades Financeiras (Coaf), e divulga decisão do Supremo Tribunal Federal (STF) sobre saques em espécie de valores provenientes de emendas parlamentares."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=732"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-05-04"
 ementa: "Altera a Carta Circular nº 4.001, de 29 de janeiro de 2020, que divulga relação de operações e situações que podem configurar indícios de ocorrência dos crimes de \"lavagem\" ou ocultação de bens, direitos e valores, de que trata a Lei nº 9.613, de 3 de março de 1998, e de financiamento ao terrorismo, previstos na Lei nº 13.260, de 16 de março de 2016, passíveis de comunicação ao Conselho de Controle de Atividades Financeiras (Coaf), e divulga decisão do Supremo Tribunal Federal (STF) sobre saques em espécie de valores provenientes de emendas parlamentares."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=732"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 732
 

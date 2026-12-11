@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44401"
+id: "bcb:comunicado:44401"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44401"
 titulo: "Comunicado N° 44.401"
-data_publicacao: "2025-12-17"
+data: "2025-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em assumir a condição de controlador de Sociedade de Crédito, Financiamento e Investimento, conforme consta do pedido de alteração de controle de 24 de junho de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44401"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-17"
 ementa: "Divulga nome de pessoa com interesse em assumir a condição de controlador de Sociedade de Crédito, Financiamento e Investimento, conforme consta do pedido de alteração de controle de 24 de junho de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44401"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.401
 

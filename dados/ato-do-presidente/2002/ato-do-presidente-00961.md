@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-961"
+id: "bcb:ato-do-presidente:961"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "961"
 titulo: "ATO-PRESI N. 000961"
-data_publicacao: "2002-03-13"
+data: "2002-03-13"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar retomada a liquidação extrajudicial do BANCO INTERUNION S.A. (CNPJ 33.861.907/0001-02), com sede no Rio de Janeiro (RJ), que se achava suspensa por força da medida liminar objeto do Agravo de Instrumento n. 2001.02.01.01053-6, do Tribunal Regional Federal da 2. Região, nomeando liquidante, com amplos poderes de administração e liquidação, SÉRGIO SALGADO PINHA JÚNIOR, carteira de identidade 280.083 - SSP/DF e CPF 296.845.447-15;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=961"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-13"
 ementa: "I - declarar retomada a liquidação extrajudicial do BANCO INTERUNION S.A. (CNPJ 33.861.907/0001-02), com sede no Rio de Janeiro (RJ), que se achava suspensa por força da medida liminar objeto do Agravo de Instrumento n. 2001.02.01.01053-6, do Tribunal Regional Federal da 2. Região, nomeando liquidante, com amplos poderes de administração e liquidação, SÉRGIO SALGADO PINHA JÚNIOR, carteira de identidade 280.083 - SSP/DF e CPF 296.845.447-15;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=961"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000961
 

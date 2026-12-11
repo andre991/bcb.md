@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-299"
+id: "bcb:ato-do-presidente:299"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "299"
 titulo: "ATO-PRESI N. 000299"
-data_publicacao: "1995-06-08"
+data: "1995-06-08"
 orgao: "Banco Central do Brasil"
+resumo: "nomear para integrar o Conselho Diretor do BANCO DO ESTADO DE SAO PAULO S.A., CGC n. 61.411.633, com sede em Sao Paulo (SP), ora sob regime de Administracao Especial Temporaria, os Srs:"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=299"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-08"
 ementa: "nomear para integrar o Conselho Diretor do BANCO DO ESTADO DE SAO PAULO S.A., CGC n. 61.411.633, com sede em Sao Paulo (SP), ora sob regime de Administracao Especial Temporaria, os Srs:"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=299"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000299
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-459"
+id: "bcb:resolucao-bcb:459"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "459"
 titulo: "Resolução BCB N° 459"
-data_publicacao: "2025-03-25"
+data: "2025-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 339, de 24 de agosto de 2023, para dispor sobre testes homologatórios para fins de autorização de sistemas de escrituração, registro e depósito centralizado de duplicatas escriturais e sobre o cronograma de implementação das funcionalidades de interoperabilidade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=459"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-03-25"
 ementa: "Altera a Resolução BCB nº 339, de 24 de agosto de 2023, para dispor sobre testes homologatórios para fins de autorização de sistemas de escrituração, registro e depósito centralizado de duplicatas escriturais e sobre o cronograma de implementação das funcionalidades de interoperabilidade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=459"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 459
 

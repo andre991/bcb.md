@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-591"
+id: "bcb:ato-do-presidente:591"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "591"
 titulo: "ATO-PRESI N. 000591"
-data_publicacao: "1996-11-20"
+data: "1996-11-20"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, pelo prazo de 06 (seis) meses, o regime de intervencao decretado pelo Ato PRESI N. 531, de 24.05.96, publicado no Diario Oficial da Uniao de 28.05.96, no BANCO BANORTE S.A. (CGC n. 10.781.532/0001-67), com sede em Recife (PE)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=591"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-11-20"
 ementa: "prorrogar, pelo prazo de 06 (seis) meses, o regime de intervencao decretado pelo Ato PRESI N. 531, de 24.05.96, publicado no Diario Oficial da Uniao de 28.05.96, no BANCO BANORTE S.A. (CGC n. 10.781.532/0001-67), com sede em Recife (PE)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=591"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000591
 

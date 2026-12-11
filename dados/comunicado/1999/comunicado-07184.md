@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7184"
+id: "bcb:comunicado:7184"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7184"
 titulo: "COMUNICADO N. 007184"
-data_publicacao: "1999-12-29"
+data: "1999-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de administracao na Fleming Graphus Asset Management S/A Distribuidora de Titulos e Valores Mobiliarios"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7184"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-29"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de administracao na Fleming Graphus Asset Management S/A Distribuidora de Titulos e Valores Mobiliarios"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7184"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007184
 

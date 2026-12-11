@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3335"
+id: "bcb:carta-circular:3335"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3335"
 titulo: "Carta Circular Nº 3.335"
-data_publicacao: "2008-08-01"
+data: "2008-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a remessa das informações relativas às operações de consórcio, de que trata a Circular nº 3.394, de 9 de julho de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3335"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-08-01"
 ementa: "Estabelece procedimentos para a remessa das informações relativas às operações de consórcio, de que trata a Circular nº 3.394, de 9 de julho de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3335"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.335
 

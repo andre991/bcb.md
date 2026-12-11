@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7744"
+id: "bcb:comunicado:7744"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7744"
 titulo: "COMUNICADO N. 007744"
-data_publicacao: "2000-07-31"
+data: "2000-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a nova regra de codificacao dos titulos publicos a serem registrados no SELIC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7744"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-07-31"
 ementa: "Divulga a nova regra de codificacao dos titulos publicos a serem registrados no SELIC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7744"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007744
 

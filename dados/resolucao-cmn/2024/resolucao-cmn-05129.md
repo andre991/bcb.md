@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5129"
+id: "bcb:resolucao-cmn:5129"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5129"
 titulo: "Resolução CMN N° 5.129"
-data_publicacao: "2024-04-25"
+data: "2024-04-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta normas do Programa de Garantia de Preços para Agricultura Familiar (PGPAF), de que trata a Seção 15 do Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf) do Manual de Crédito Rural (MCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5129"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-04-25"
 ementa: "Ajusta normas do Programa de Garantia de Preços para Agricultura Familiar (PGPAF), de que trata a Seção 15 do Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf) do Manual de Crédito Rural (MCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5129"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.129
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-82"
+id: "bcb:ato-de-diretor:82"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "82"
 titulo: "ATO-DE-DIRETOR N. 000082"
-data_publicacao: "1998-01-27"
+data: "1998-01-27"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o INQUERITO a que procedeu na empresa OLIMPIA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC N. 62.152.673/0001-14), em liquidacao extrajudicial, com sede em Sao Paulo (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=82"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-01-27"
 ementa: "arquivar o INQUERITO a que procedeu na empresa OLIMPIA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC N. 62.152.673/0001-14), em liquidacao extrajudicial, com sede em Sao Paulo (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=82"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000082
 

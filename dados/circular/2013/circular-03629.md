@@ -1,15 +1,20 @@
 ---
-id: "circular-3629"
+id: "bcb:circular:3629"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3629"
 titulo: "Circular Nº 3.629"
-data_publicacao: "2013-02-19"
+data: "2013-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova o regulamento de comunicação eletrônica de dados no âmbito do Sistema Financeiro Nacional (SFN)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3629"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-02-19"
 ementa: "Aprova o regulamento de comunicação eletrônica de dados no âmbito do Sistema Financeiro Nacional (SFN)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3629"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.629
 

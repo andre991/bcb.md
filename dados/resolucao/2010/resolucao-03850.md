@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3850"
+id: "bcb:resolucao:3850"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3850"
 titulo: "Resolução Nº 3.850"
-data_publicacao: "2010-04-15"
+data: "2010-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 1° da Resolução nº 3.759, de 9 de julho de 2009, para estabelecer prazos de reembolso e carência diferenciados para as operações de que trata a alínea \"c\" do inciso I do mesmo artigo, quando se tratar de produção ou aquisição de bens de capital necessários ao desenvolvimento de projetos de construção de grandes usinas hidroelétricas no âmbito da subvenção de que trata o art. 1° da Lei n° 12.096, de 24 de novembro de 2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3850"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-15"
 ementa: "Altera o art. 1° da Resolução nº 3.759, de 9 de julho de 2009, para estabelecer prazos de reembolso e carência diferenciados para as operações de que trata a alínea \"c\" do inciso I do mesmo artigo, quando se tratar de produção ou aquisição de bens de capital necessários ao desenvolvimento de projetos de construção de grandes usinas hidroelétricas no âmbito da subvenção de que trata o art. 1° da Lei n° 12.096, de 24 de novembro de 2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3850"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.850
 

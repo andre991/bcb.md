@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21271"
+id: "bcb:comunicado:21271"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21271"
 titulo: "COMUNICADO N. 021271"
-data_publicacao: "2011-07-15"
+data: "2011-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "Informa às instituições financeiras e bolsas de valores a situação de ex- administradores das empresas ECONÔMICO S.A. CCVM, ECONÔMICO S.A. DTVM e ECONÔMICO S.A. ARRENDAMENTO MERCANTIL - ECONLEASING referente à indisponibilidade de seus bens."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21271"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-07-15"
 ementa: "Informa às instituições financeiras e bolsas de valores a situação de ex- administradores das empresas ECONÔMICO S.A. CCVM, ECONÔMICO S.A. DTVM e ECONÔMICO S.A. ARRENDAMENTO MERCANTIL - ECONLEASING referente à indisponibilidade de seus bens."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21271"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021271
 

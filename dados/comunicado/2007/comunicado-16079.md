@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16079"
+id: "bcb:comunicado:16079"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16079"
 titulo: "COMUNICADO N. 016079"
-data_publicacao: "2007-09-10"
+data: "2007-09-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de alteração de controle societário da Sul América Investimentos Distribuidora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16079"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-09-10"
 ementa: "Divulga Declaração de Propósito de alteração de controle societário da Sul América Investimentos Distribuidora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16079"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016079
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3521"
+id: "bcb:carta-circular:3521"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3521"
 titulo: "Carta Circular Nº 3.521"
-data_publicacao: "2011-09-20"
+data: "2011-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o registro de responsável pelo envio de informações ao Sistema de Informações sobre Entidades de Interesse do Banco Central do Brasil (Unicad)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3521"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-20"
 ementa: "Dispõe sobre o registro de responsável pelo envio de informações ao Sistema de Informações sobre Entidades de Interesse do Banco Central do Brasil (Unicad)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3521"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.521
 

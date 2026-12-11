@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1994"
+id: "bcb:resolucao:1994"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1994"
 titulo: "Resolução Nº 1.994"
-data_publicacao: "1993-06-30"
+data: "1993-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO. DISPÕE SOBRE A SISTEMÁTICA DE PAGAMENTOS DE COMISSÕES DE AGENTE SOBRE IMPORTAÇÕES BRASILEIRAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1994"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-06-30"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO. DISPÕE SOBRE A SISTEMÁTICA DE PAGAMENTOS DE COMISSÕES DE AGENTE SOBRE IMPORTAÇÕES BRASILEIRAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1994"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.994
 

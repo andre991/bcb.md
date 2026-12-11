@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7848"
+id: "bcb:comunicado:7848"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7848"
 titulo: "COMUNICADO N. 007848"
-data_publicacao: "2000-09-14"
+data: "2000-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Quality Corretora de Cambio, Titulos e Valores Mobiliarios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7848"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-09-14"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Quality Corretora de Cambio, Titulos e Valores Mobiliarios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7848"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007848
 

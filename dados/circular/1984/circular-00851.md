@@ -1,15 +1,20 @@
 ---
-id: "circular-851"
+id: "bcb:circular:851"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "851"
 titulo: "Circular Nº 851"
-data_publicacao: "1984-03-29"
+data: "1984-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - SISTEMATIZACAO DO CONTROLE DE PAGAMENTO. COMUNICA QUE O IMPOSTO CUJOS FATOS GERADOS OCORRAM ATE 31/03/84, CONTINUARA SENDO PAGO E CONTROLADO EM CONFORMIDADE COM AS NORMAS VIGENTES EM 31/12/83. GUIA DE EXPORTACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=851"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-03-29"
 ementa: "IMPOSTO DE EXPORTACAO - SISTEMATIZACAO DO CONTROLE DE PAGAMENTO. COMUNICA QUE O IMPOSTO CUJOS FATOS GERADOS OCORRAM ATE 31/03/84, CONTINUARA SENDO PAGO E CONTROLADO EM CONFORMIDADE COM AS NORMAS VIGENTES EM 31/12/83. GUIA DE EXPORTACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=851"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 851
 

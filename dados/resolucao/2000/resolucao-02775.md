@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2775"
+id: "bcb:resolucao:2775"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2775"
 titulo: "Resolução Nº 2.775"
-data_publicacao: "2000-09-20"
+data: "2000-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "Define a Taxa de Juros de Longo Prazo (TJLP) para o último trimestre de 2000."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2775"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-09-20"
 ementa: "Define a Taxa de Juros de Longo Prazo (TJLP) para o último trimestre de 2000."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2775"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.775
 

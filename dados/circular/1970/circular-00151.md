@@ -1,15 +1,20 @@
 ---
-id: "circular-151"
+id: "bcb:circular:151"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "151"
 titulo: "Circular Nº 151"
-data_publicacao: "1970-12-24"
+data: "1970-12-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera normas sobre o cálculo do índice de imobilizações dos estabelecimentos bancários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=151"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-12-24"
 ementa: "Altera normas sobre o cálculo do índice de imobilizações dos estabelecimentos bancários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=151"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 151
 

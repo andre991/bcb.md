@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3858"
+id: "bcb:comunicado:3858"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3858"
 titulo: "COMUNICADO N. 003858"
-data_publicacao: "1994-04-28"
+data: "1994-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga esclarecimentos sobre a aplica- cao, em territorio nacional, das res- tricoes financeiras impostas pela ONU e pela OEA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3858"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-04-28"
 ementa: "Divulga esclarecimentos sobre a aplica- cao, em territorio nacional, das res- tricoes financeiras impostas pela ONU e pela OEA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3858"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003858
 

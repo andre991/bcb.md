@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2667"
+id: "bcb:comunicado:2667"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2667"
 titulo: "COMUNICADO N. 002667"
-data_publicacao: "1992-01-06"
+data: "1992-01-06"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS FATORES DIARIOS DE REMUNERA- CAO DOS SALDOS EM CRUZADOS NOVOS PARA OS DIAS ABAIXO RELACIONADOS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2667"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-06"
 ementa: "DIVULGA OS FATORES DIARIOS DE REMUNERA- CAO DOS SALDOS EM CRUZADOS NOVOS PARA OS DIAS ABAIXO RELACIONADOS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2667"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002667
 

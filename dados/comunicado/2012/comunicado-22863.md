@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22863"
+id: "bcb:comunicado:22863"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22863"
 titulo: "Comunicado Nº 22.863"
-data_publicacao: "2012-08-21"
+data: "2012-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutore-R e as Taxas Referenciais-TR relativos aos dias 18, 19 e 20 de agosto de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22863"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-21"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutore-R e as Taxas Referenciais-TR relativos aos dias 18, 19 e 20 de agosto de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22863"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.863
 

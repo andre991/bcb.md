@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-558"
+id: "bcb:resolucao-bcb:558"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "558"
 titulo: "Resolução BCB N° 558"
-data_publicacao: "2026-04-23"
+data: "2026-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regimento Interno do Conselho de Controle de Atividades Financeiras – Coaf, anexo à Resolução BCB nº 427, de 16 de outubro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=558"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-23"
 ementa: "Altera o Regimento Interno do Conselho de Controle de Atividades Financeiras – Coaf, anexo à Resolução BCB nº 427, de 16 de outubro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=558"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 558
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-319"
+id: "bcb:resolucao-bcb:319"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "319"
 titulo: "Resolução BCB N° 319"
-data_publicacao: "2023-05-18"
+data: "2023-05-18"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece limites máximos de exposição por cliente e limite máximo de exposições concentradas, e altera as Resoluções BCB ns. 201, de 11 de março de 2022, e 265, de 25 de novembro de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=319"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-05-18"
 ementa: "Estabelece limites máximos de exposição por cliente e limite máximo de exposições concentradas, e altera as Resoluções BCB ns. 201, de 11 de março de 2022, e 265, de 25 de novembro de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=319"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 319
 

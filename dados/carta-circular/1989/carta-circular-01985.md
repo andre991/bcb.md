@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1985"
+id: "bcb:carta-circular:1985"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1985"
 titulo: "Carta Circular Nº 1.985"
-data_publicacao: "1989-08-18"
+data: "1989-08-18"
 orgao: "Banco Central do Brasil"
+resumo: "Agentes financeiras do SFH - contribuição ao FGDLI - recolhimento - títulos contábeis."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1985"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-08-18"
 ementa: "Agentes financeiras do SFH - contribuição ao FGDLI - recolhimento - títulos contábeis."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1985"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.985
 

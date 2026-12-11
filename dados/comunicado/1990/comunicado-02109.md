@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2109"
+id: "bcb:comunicado:2109"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2109"
 titulo: "COMUNICADO N. 002109"
-data_publicacao: "1990-05-31"
+data: "1990-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O IMPEDIMENTO PARA A PRATICA DE OPERACOES DE CREDITO RURAL E AGROIN- DUSTRIAL, NA FORMA DO MCR 1-6-6-A E MCA 1-4-10-A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2109"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-31"
 ementa: "COMUNICA O IMPEDIMENTO PARA A PRATICA DE OPERACOES DE CREDITO RURAL E AGROIN- DUSTRIAL, NA FORMA DO MCR 1-6-6-A E MCA 1-4-10-A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2109"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002109
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33121"
+id: "bcb:comunicado:33121"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33121"
 titulo: "Comunicado N° 33.121"
-data_publicacao: "2019-02-06"
+data: "2019-02-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 7 de fevereiro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33121"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-02-06"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 7 de fevereiro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33121"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.121
 

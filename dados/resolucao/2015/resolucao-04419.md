@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4419"
+id: "bcb:resolucao:4419"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4419"
 titulo: "Resolução Nº 4.419"
-data_publicacao: "2015-06-25"
+data: "2015-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa a meta para a inflação e seu intervalo de tolerância para o ano de 2017."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4419"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-06-25"
 ementa: "Fixa a meta para a inflação e seu intervalo de tolerância para o ano de 2017."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4419"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.419
 

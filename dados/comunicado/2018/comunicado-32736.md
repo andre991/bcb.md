@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32736"
+id: "bcb:comunicado:32736"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32736"
 titulo: "Comunicado N° 32.736"
-data_publicacao: "2018-11-01"
+data: "2018-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica publicação de nova versão do Manual de Redes do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32736"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-11-01"
 ementa: "Comunica publicação de nova versão do Manual de Redes do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32736"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.736
 

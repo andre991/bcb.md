@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27211"
+id: "bcb:comunicado:27211"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27211"
 titulo: "Comunicado Nº 27.211"
-data_publicacao: "2015-02-05"
+data: "2015-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco de Desenvolvimento do Espirito Santo S.A Bandes."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27211"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-02-05"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco de Desenvolvimento do Espirito Santo S.A Bandes."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27211"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.211
 

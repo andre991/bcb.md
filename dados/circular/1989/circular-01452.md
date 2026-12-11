@@ -1,15 +1,20 @@
 ---
-id: "circular-1452"
+id: "bcb:circular:1452"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1452"
 titulo: "Circular Nº 1.452"
-data_publicacao: "1989-02-28"
+data: "1989-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta a Resolução nº 1.581/1989, aprovando as normas que deverão ser observadas na autenticação por chancela mecânica das duplicatas emitidas ou endossadas pelo emitente."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1452"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-02-28"
 ementa: "Regulamenta a Resolução nº 1.581/1989, aprovando as normas que deverão ser observadas na autenticação por chancela mecânica das duplicatas emitidas ou endossadas pelo emitente."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1452"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.452
 

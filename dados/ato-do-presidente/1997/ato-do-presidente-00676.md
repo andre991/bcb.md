@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-676"
+id: "bcb:ato-do-presidente:676"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "676"
 titulo: "ATO-PRESI N. 000676"
-data_publicacao: "1997-05-15"
+data: "1997-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do BANFORT - BANCO FORTALEZA S.A. (CGC n. 07.216.674/0001-77), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=676"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-15"
 ementa: "I - decretar a liquidacao extrajudicial do BANFORT - BANCO FORTALEZA S.A. (CGC n. 07.216.674/0001-77), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=676"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000676
 

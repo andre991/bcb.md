@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-285"
+id: "bcb:instrucao-normativa-bcb:285"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "285"
 titulo: "Instrução Normativa BCB N° 285"
-data_publicacao: "2022-07-01"
+data: "2022-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece o alcance do requisito adicional de admissibilidade para notas comerciais, no âmbito das Linhas Financeiras de Liquidez, de que trata o art. 27 do Regulamento anexo à Resolução BCB nº 110, de 1º de julho de 2021."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=285"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-07-01"
 ementa: "Esclarece o alcance do requisito adicional de admissibilidade para notas comerciais, no âmbito das Linhas Financeiras de Liquidez, de que trata o art. 27 do Regulamento anexo à Resolução BCB nº 110, de 1º de julho de 2021."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=285"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 285
 

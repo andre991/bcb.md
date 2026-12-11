@@ -1,15 +1,20 @@
 ---
-id: "circular-898"
+id: "bcb:circular:898"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "898"
 titulo: "Circular Nº 898"
-data_publicacao: "1984-11-16"
+data: "1984-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "WARRANTAGEM DE ACUCAR E ALCOOL - REGULAMENTACAO PARA A SAFRA DE 1984 E 1985."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=898"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-11-16"
 ementa: "WARRANTAGEM DE ACUCAR E ALCOOL - REGULAMENTACAO PARA A SAFRA DE 1984 E 1985."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=898"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 898
 

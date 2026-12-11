@@ -1,15 +1,20 @@
 ---
-id: "circular-869"
+id: "bcb:circular:869"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "869"
 titulo: "Circular Nº 869"
-data_publicacao: "1984-07-24"
+data: "1984-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL E AGROINDUSTRIAL - APURACAO DAS SANCOES POR INADIMPLENCIA NAS OPERACOES - A CORRECAO MONETARIA DEVE SER CALCULADA E INCORPORADA AO PRINCIPAL NO ULTIMO DIA UTIL DE CADA MES E NO DIA DO PAGAMENTO - RECOLHIMENTO DAS SANCOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=869"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-07-24"
 ementa: "CREDITO RURAL E AGROINDUSTRIAL - APURACAO DAS SANCOES POR INADIMPLENCIA NAS OPERACOES - A CORRECAO MONETARIA DEVE SER CALCULADA E INCORPORADA AO PRINCIPAL NO ULTIMO DIA UTIL DE CADA MES E NO DIA DO PAGAMENTO - RECOLHIMENTO DAS SANCOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=869"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 869
 

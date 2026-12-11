@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2966"
+id: "bcb:resolucao:2966"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2966"
 titulo: "Resolução Nº 2.966"
-data_publicacao: "2002-05-28"
+data: "2002-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece as condições gerais de alienação das ações de propriedade da UNIÃO, de emissão do Banco do Estado do Ceará S.A - BEC"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2966"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-28"
 ementa: "Estabelece as condições gerais de alienação das ações de propriedade da UNIÃO, de emissão do Banco do Estado do Ceará S.A - BEC"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2966"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.966
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3560"
+id: "bcb:circular:3560"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3560"
 titulo: "Circular Nº 3.560"
-data_publicacao: "2011-10-17"
+data: "2011-10-17"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa o envio de documentos contábeis por parte das administradoras de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3560"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-10-17"
 ementa: "Dispensa o envio de documentos contábeis por parte das administradoras de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3560"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.560
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38215"
+id: "bcb:comunicado:38215"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38215"
 titulo: "Comunicado N° 38.215"
-data_publicacao: "2022-01-20"
+data: "2022-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38215"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-01-20"
 ementa: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38215"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.215
 

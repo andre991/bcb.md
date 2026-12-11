@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3443"
+id: "bcb:carta-circular:3443"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3443"
 titulo: "Carta Circular Nº 3.443"
-data_publicacao: "2010-04-15"
+data: "2010-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os Anexos II e IV do MCR Documento 24."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3443"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-15"
 ementa: "Altera os Anexos II e IV do MCR Documento 24."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3443"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.443
 

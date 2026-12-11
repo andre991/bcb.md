@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1806"
+id: "bcb:resolucao:1806"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1806"
 titulo: "Resolução Nº 1.806"
-data_publicacao: "1991-03-27"
+data: "1991-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "AUTORIZA A CONSTITUIÇÃO DE FUNDOS DE INVESTIMENTO NOS TERMOS DE REGULAMENTAÇÃO A SER BAIXADA PELA COMISSÃO DE VALORES MOBILIÁRIOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1806"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-03-27"
 ementa: "AUTORIZA A CONSTITUIÇÃO DE FUNDOS DE INVESTIMENTO NOS TERMOS DE REGULAMENTAÇÃO A SER BAIXADA PELA COMISSÃO DE VALORES MOBILIÁRIOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1806"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.806
 

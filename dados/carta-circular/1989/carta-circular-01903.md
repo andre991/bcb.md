@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1903"
+id: "bcb:carta-circular:1903"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1903"
 titulo: "Carta Circular Nº 1.903"
-data_publicacao: "1989-03-02"
+data: "1989-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece que a proibição de que trata a circ BCB 1406/88 refere-se apenas a celebração de contratos de mútuos, tendo por objeto o empréstimo de recursos financeiros."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1903"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-03-02"
 ementa: "Esclarece que a proibição de que trata a circ BCB 1406/88 refere-se apenas a celebração de contratos de mútuos, tendo por objeto o empréstimo de recursos financeiros."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1903"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.903
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8436"
+id: "bcb:comunicado:8436"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8436"
 titulo: "COMUNICADO N. 008436"
-data_publicacao: "2001-05-16"
+data: "2001-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Terra Companhia de Credito Imobiliario"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8436"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-05-16"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Terra Companhia de Credito Imobiliario"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8436"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008436
 

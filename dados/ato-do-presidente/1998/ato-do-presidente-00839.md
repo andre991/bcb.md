@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-839"
+id: "bcb:ato-do-presidente:839"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "839"
 titulo: "ATO-PRESI N. 000839"
-data_publicacao: "1998-11-27"
+data: "1998-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a partir de 27.11.98, MARCELO CEY- LAO DE CARVALHO das funcoes de liquidante do BANCO DO ESTADO DE MATO GROSSO S.A. (CGC N. 03.468.907/0001-70), em liquidacao extrajudicial, com sede em Cuiaba (MT);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=839"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-11-27"
 ementa: "I - dispensar, a partir de 27.11.98, MARCELO CEY- LAO DE CARVALHO das funcoes de liquidante do BANCO DO ESTADO DE MATO GROSSO S.A. (CGC N. 03.468.907/0001-70), em liquidacao extrajudicial, com sede em Cuiaba (MT);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=839"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000839
 

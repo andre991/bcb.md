@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21643"
+id: "bcb:comunicado:21643"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21643"
 titulo: "COMUNICADO N. 021643"
-data_publicacao: "2011-10-31"
+data: "2011-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Informa a dilação do prazo estabelecido no item 3 do Comunicado nº 21.424, de 30 de agosto de 2011."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21643"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-10-31"
 ementa: "Informa a dilação do prazo estabelecido no item 3 do Comunicado nº 21.424, de 30 de agosto de 2011."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21643"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021643
 

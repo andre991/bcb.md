@@ -1,15 +1,20 @@
 ---
-id: "circular-3039"
+id: "bcb:circular:3039"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3039"
 titulo: "Circular Nº 3.039"
-data_publicacao: "2001-06-08"
+data: "2001-06-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização do Censo 2001 de Capitais Estrangeiros no País."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3039"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-08"
 ementa: "Divulga a realização do Censo 2001 de Capitais Estrangeiros no País."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3039"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.039
 

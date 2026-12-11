@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2442"
+id: "bcb:carta-circular:2442"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2442"
 titulo: "Carta Circular Nº 2.442"
-data_publicacao: "1994-02-22"
+data: "1994-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da Compensacao Eletronica de Cobranca."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2442"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-02-22"
 ementa: "Esclarece acerca da Compensacao Eletronica de Cobranca."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2442"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.442
 

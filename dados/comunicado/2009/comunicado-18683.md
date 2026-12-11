@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18683"
+id: "bcb:comunicado:18683"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18683"
 titulo: "COMUNICADO N. 018683"
-data_publicacao: "2009-07-09"
+data: "2009-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à transferência de controle societário da Theca S.A. Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18683"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-09"
 ementa: "Divulga Declaração de Propósito relativa à transferência de controle societário da Theca S.A. Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18683"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018683
 

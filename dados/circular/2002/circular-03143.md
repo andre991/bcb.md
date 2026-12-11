@@ -1,15 +1,20 @@
 ---
-id: "circular-3143"
+id: "bcb:circular:3143"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3143"
 titulo: "Circular Nº 3.143"
-data_publicacao: "2002-08-08"
+data: "2002-08-08"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e acrescenta dispositivos ao Regulamento do Sistema Especial de Liquidação e de Custódia (Selic), aprovado pela Circular 3.108, de 10 de abril de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3143"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-08"
 ementa: "Altera e acrescenta dispositivos ao Regulamento do Sistema Especial de Liquidação e de Custódia (Selic), aprovado pela Circular 3.108, de 10 de abril de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3143"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.143
 

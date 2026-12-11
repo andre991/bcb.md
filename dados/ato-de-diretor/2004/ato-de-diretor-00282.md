@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-282"
+id: "bcb:ato-de-diretor:282"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "282"
 titulo: "ATO-DE-DIRETOR N. 000282"
-data_publicacao: "2004-09-06"
+data: "2004-09-06"
 orgao: "Banco Central do Brasil"
+resumo: "I - prorrogar, por 60 (sessenta) dias, o prazo para conclusão do inquérito procedido no CONSÓRCIO UNIVOLKS LTDA - Em liquidação extrajudicial - (CNPJ 04.623.641/0001-53), com sede em Manaus (AM)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=282"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-09-06"
 ementa: "I - prorrogar, por 60 (sessenta) dias, o prazo para conclusão do inquérito procedido no CONSÓRCIO UNIVOLKS LTDA - Em liquidação extrajudicial - (CNPJ 04.623.641/0001-53), com sede em Manaus (AM)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=282"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000282
 

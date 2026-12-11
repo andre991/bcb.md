@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46045"
+id: "bcb:comunicado:46045"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46045"
 titulo: "Comunicado N° 46.045"
-data_publicacao: "2026-09-30"
+data: "2026-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga pedido de cancelamento da autorização para funcionamento da Eagle Instituição de Pagamento Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46045"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-09-30"
 ementa: "Divulga pedido de cancelamento da autorização para funcionamento da Eagle Instituição de Pagamento Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46045"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.045
 

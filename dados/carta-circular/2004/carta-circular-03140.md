@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3140"
+id: "bcb:carta-circular:3140"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3140"
 titulo: "Carta Circular Nº 3.140"
-data_publicacao: "2004-06-29"
+data: "2004-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os modelos e instruções de preenchimento dos demonstrativos relativos à prestação de serviços de microfinanças, de que trata a Circular 3.240, de 2004."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3140"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-06-29"
 ementa: "Divulga os modelos e instruções de preenchimento dos demonstrativos relativos à prestação de serviços de microfinanças, de que trata a Circular 3.240, de 2004."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3140"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.140
 

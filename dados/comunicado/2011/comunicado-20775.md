@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20775"
+id: "bcb:comunicado:20775"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20775"
 titulo: "COMUNICADO N. 020775"
-data_publicacao: "2011-03-23"
+data: "2011-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Caixa Estadual S.A. - Agência de Fomento/RS (CaixaRS)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20775"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-23"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Caixa Estadual S.A. - Agência de Fomento/RS (CaixaRS)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20775"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020775
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-550"
+id: "bcb:resolucao:550"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "550"
 titulo: "Resolução Nº 550"
-data_publicacao: "1979-06-21"
+data: "1979-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "ASSISTENCIA FINANCEIRA DE EMERGENCIA - MNI 16-12-1. ALTERACAO DE SUA DENOMINACAO PARA \"EMPRESTIMOS DE LIQUIDEZ\". GARANTIA DAS OPERACOES. GARANTIA COLATERAL DE TITULOS PUBLICOS FEDERAIS (ORTN E LTN) DE PROPRIEDADE DOS BANCOS COMERCIAIS. TAXAS DIFERENCIADAS. MODIFICACAO DAS NORMAS E DOS CUSTOS OPERACIONAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=550"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-06-21"
 ementa: "ASSISTENCIA FINANCEIRA DE EMERGENCIA - MNI 16-12-1. ALTERACAO DE SUA DENOMINACAO PARA \"EMPRESTIMOS DE LIQUIDEZ\". GARANTIA DAS OPERACOES. GARANTIA COLATERAL DE TITULOS PUBLICOS FEDERAIS (ORTN E LTN) DE PROPRIEDADE DOS BANCOS COMERCIAIS. TAXAS DIFERENCIADAS. MODIFICACAO DAS NORMAS E DOS CUSTOS OPERACIONAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=550"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 550
 

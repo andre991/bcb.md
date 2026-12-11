@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-382"
+id: "bcb:resolucao-bcb:382"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "382"
 titulo: "Resolução BCB N° 382"
-data_publicacao: "2024-05-22"
+data: "2024-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento do Comitê Executivo de Gestão (CEG) do Projeto-Piloto da Plataforma do Real Digital (Piloto RD) e o Regulamento do Projeto-Piloto da Plataforma do Real Digital (Piloto RD), Anexos I e II à Resolução BCB nº 315, de 27 de abril de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=382"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-05-22"
 ementa: "Altera o Regulamento do Comitê Executivo de Gestão (CEG) do Projeto-Piloto da Plataforma do Real Digital (Piloto RD) e o Regulamento do Projeto-Piloto da Plataforma do Real Digital (Piloto RD), Anexos I e II à Resolução BCB nº 315, de 27 de abril de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=382"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 382
 

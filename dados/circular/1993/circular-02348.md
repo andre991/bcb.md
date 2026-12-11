@@ -1,15 +1,20 @@
 ---
-id: "circular-2348"
+id: "bcb:circular:2348"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2348"
 titulo: "Circular Nº 2.348"
-data_publicacao: "1993-07-30"
+data: "1993-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE AS OPERAÇÕES DE PROTEÇÃO (\"HEDGE\") CONTRA RISCOS DE VARIAÇÕES DE TAXAS DE JUROS, PARIDADES ENTRE MOEDAS E PREÇOS DE MERCADORIAS, NO MERCADO INTERNACIONAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2348"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-30"
 ementa: "DISPÕE SOBRE AS OPERAÇÕES DE PROTEÇÃO (\"HEDGE\") CONTRA RISCOS DE VARIAÇÕES DE TAXAS DE JUROS, PARIDADES ENTRE MOEDAS E PREÇOS DE MERCADORIAS, NO MERCADO INTERNACIONAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2348"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.348
 

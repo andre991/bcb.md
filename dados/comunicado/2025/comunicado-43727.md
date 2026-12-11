@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43727"
+id: "bcb:comunicado:43727"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43727"
 titulo: "Comunicado N° 43.727"
-data_publicacao: "2025-08-22"
+data: "2025-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43727"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-08-22"
 ementa: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43727"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.727
 

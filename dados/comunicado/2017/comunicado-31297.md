@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31297"
+id: "bcb:comunicado:31297"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31297"
 titulo: "Comunicado N° 31.297"
-data_publicacao: "2017-10-17"
+data: "2017-10-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Semear S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31297"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-10-17"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Semear S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31297"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.297
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11923"
+id: "bcb:comunicado:11923"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11923"
 titulo: "COMUNICADO N. 011923"
-data_publicacao: "2004-02-26"
+data: "2004-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga novos códigos de empreendimentos para registro de operações de credito rural."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11923"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-02-26"
 ementa: "Divulga novos códigos de empreendimentos para registro de operações de credito rural."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11923"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011923
 

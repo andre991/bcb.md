@@ -1,15 +1,20 @@
 ---
-id: "resolucao-239"
+id: "bcb:resolucao:239"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "239"
 titulo: "Resolução Nº 239"
-data_publicacao: "1972-11-24"
+data: "1972-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE INTEGRACAO SOCIAL - PIS - RECOLHIMENTO DAS CONTRIBUICOES DOS FABRICANTES DE CIGARRO - INDUSTRIA E COMERCIO VAREJISTA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=239"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-11-24"
 ementa: "PROGRAMA DE INTEGRACAO SOCIAL - PIS - RECOLHIMENTO DAS CONTRIBUICOES DOS FABRICANTES DE CIGARRO - INDUSTRIA E COMERCIO VAREJISTA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=239"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 239
 

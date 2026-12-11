@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23618"
+id: "bcb:comunicado:23618"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23618"
 titulo: "Comunicado Nº 23.618"
-data_publicacao: "2013-03-18"
+data: "2013-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituição financeira sediada no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23618"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-18"
 ementa: "Divulga nome de representante de instituição financeira sediada no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23618"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.618
 

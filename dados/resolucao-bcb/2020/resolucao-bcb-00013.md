@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-13"
+id: "bcb:resolucao-bcb:13"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "13"
 titulo: "Resolução BCB N° 13"
-data_publicacao: "2020-09-09"
+data: "2020-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida os critérios gerais de contabilidade aplicáveis às administradoras de consórcio, às instituições de pagamento, às sociedades corretoras de títulos e valores mobiliários, às sociedades distribuidoras de títulos e valores mobiliários e às sociedades corretoras de câmbio em regime de liquidação extrajudicial, os procedimentos contábeis aplicáveis às instituições autorizadas a funcionar pelo Banco Central do Brasil em regime de liquidação extrajudicial na elaboração e divulgação de demonstrações financeiras e os procedimentos para registro contábil e divulgação de informações acerca dos ativos componentes das carteiras de ativos e das obrigações por emissão de Letra Imobiliária Garantida (LIG) pela instituição emissora de LIG e pelo agente fiduciário nas hipóteses de decretação de intervenção, liquidação extrajudicial ou falência da instituição emissora, ou de reconhecimento do seu estado de insolvência pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=13"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-09-09"
 ementa: "Consolida os critérios gerais de contabilidade aplicáveis às administradoras de consórcio, às instituições de pagamento, às sociedades corretoras de títulos e valores mobiliários, às sociedades distribuidoras de títulos e valores mobiliários e às sociedades corretoras de câmbio em regime de liquidação extrajudicial, os procedimentos contábeis aplicáveis às instituições autorizadas a funcionar pelo Banco Central do Brasil em regime de liquidação extrajudicial na elaboração e divulgação de demonstrações financeiras e os procedimentos para registro contábil e divulgação de informações acerca dos ativos componentes das carteiras de ativos e das obrigações por emissão de Letra Imobiliária Garantida (LIG) pela instituição emissora de LIG e pelo agente fiduciário nas hipóteses de decretação de intervenção, liquidação extrajudicial ou falência da instituição emissora, ou de reconhecimento do seu estado de insolvência pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=13"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 13
 

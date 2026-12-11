@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4083"
+id: "bcb:comunicado:4083"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4083"
 titulo: "COMUNICADO N. 004083"
-data_publicacao: "1994-08-04"
+data: "1994-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga taxa de juros para calculo dos encargos financeiros das operacoes ao amparo da Linha de Credito de Liquidez - Circular n. 2.455, de 27.07.94."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4083"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-04"
 ementa: "Divulga taxa de juros para calculo dos encargos financeiros das operacoes ao amparo da Linha de Credito de Liquidez - Circular n. 2.455, de 27.07.94."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4083"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004083
 

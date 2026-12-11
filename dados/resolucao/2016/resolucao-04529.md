@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4529"
+id: "bcb:resolucao:4529"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4529"
 titulo: "Resolução N° 4.529"
-data_publicacao: "2016-10-27"
+data: "2016-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta as normas do crédito rural, a fim de adaptá-las ao teor da Lei nº 13.295, de 14 de junho de 2016, e modifica condições relacionadas ao Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), ao Programa Nacional de Apoio ao Médio Produtor Rural (Pronamp) e ao Programa de Capitalização das Cooperativas de Produção Agropecuária (Procap-Agro)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4529"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-10-27"
 ementa: "Ajusta as normas do crédito rural, a fim de adaptá-las ao teor da Lei nº 13.295, de 14 de junho de 2016, e modifica condições relacionadas ao Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), ao Programa Nacional de Apoio ao Médio Produtor Rural (Pronamp) e ao Programa de Capitalização das Cooperativas de Produção Agropecuária (Procap-Agro)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4529"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.529
 

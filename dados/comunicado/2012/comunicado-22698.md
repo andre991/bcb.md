@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22698"
+id: "bcb:comunicado:22698"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22698"
 titulo: "Comunicado Nº 22.698"
-data_publicacao: "2012-07-05"
+data: "2012-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à constituição da COMPANHIA HIPOTECÁRIA PIRATINI - CHP e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22698"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-07-05"
 ementa: "Divulga Declaração de Propósito relativa à constituição da COMPANHIA HIPOTECÁRIA PIRATINI - CHP e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22698"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.698
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-755"
+id: "bcb:ato-do-presidente:755"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "755"
 titulo: "ATO-PRESI N. 000755"
-data_publicacao: "1997-11-05"
+data: "1997-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. ANTONIO DA SILVA das fun- coes de liquidante das empresas DUARTE ROSA S.A. CORRETORA DE CAMBIO E VALORES (CGC n. 35.768.001/0001-65) e TEC-INVEST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 62.213.632/0001-90), am- bas em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=755"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-05"
 ementa: "I - dispensar o Sr. ANTONIO DA SILVA das fun- coes de liquidante das empresas DUARTE ROSA S.A. CORRETORA DE CAMBIO E VALORES (CGC n. 35.768.001/0001-65) e TEC-INVEST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 62.213.632/0001-90), am- bas em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=755"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000755
 

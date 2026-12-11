@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5115"
+id: "bcb:resolucao-cmn:5115"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5115"
 titulo: "Resolução CMN N° 5.115"
-data_publicacao: "2024-01-25"
+data: "2024-01-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera os limites globais anuais autorizados para contratação de operações de crédito com os órgãos e as entidades do setor público para o triênio 2024-2026, por meio da modificação do Anexo à Resolução CMN nº 4.995, de 24 de março de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5115"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-01-25"
 ementa: "Altera os limites globais anuais autorizados para contratação de operações de crédito com os órgãos e as entidades do setor público para o triênio 2024-2026, por meio da modificação do Anexo à Resolução CMN nº 4.995, de 24 de março de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5115"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.115
 

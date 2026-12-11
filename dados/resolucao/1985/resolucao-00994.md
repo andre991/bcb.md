@@ -1,15 +1,20 @@
 ---
-id: "resolucao-994"
+id: "bcb:resolucao:994"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "994"
 titulo: "Resolução Nº 994"
-data_publicacao: "1985-01-08"
+data: "1985-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL E AGROINDUSTRIAL - FIXACAO DE ENCARGOS PARA O PRIMEIRO SEMESTRE DE 1985, PARA AS OPERACOES CONTRATADAS AO AMPARO DA RESOLUCAO 782, DE 16/12/82."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=994"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-01-08"
 ementa: "CREDITO RURAL E AGROINDUSTRIAL - FIXACAO DE ENCARGOS PARA O PRIMEIRO SEMESTRE DE 1985, PARA AS OPERACOES CONTRATADAS AO AMPARO DA RESOLUCAO 782, DE 16/12/82."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=994"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 994
 

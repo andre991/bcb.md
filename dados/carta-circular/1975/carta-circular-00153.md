@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-153"
+id: "bcb:carta-circular:153"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "153"
 titulo: "Carta Circular Nº 153"
-data_publicacao: "1975-10-23"
+data: "1975-10-23"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA OS NOVOS LIMITES PARA ADIANTAMENTOS MAXIMOS DE FINANCIAMENTOS DE CUSTEIO DAS LAVOURAS DE REGIOES QUE INDICA, LIMITES ESSES QUE SO ABRANGERAO OS CREDITOS ORIENTADOS QUE CONTAM COM ASSISTENCIA TECNICA DE SERVICOS DE EXTENSAO RURAL (MCR-9-2-4)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=153"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-10-23"
 ementa: "FIXA OS NOVOS LIMITES PARA ADIANTAMENTOS MAXIMOS DE FINANCIAMENTOS DE CUSTEIO DAS LAVOURAS DE REGIOES QUE INDICA, LIMITES ESSES QUE SO ABRANGERAO OS CREDITOS ORIENTADOS QUE CONTAM COM ASSISTENCIA TECNICA DE SERVICOS DE EXTENSAO RURAL (MCR-9-2-4)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=153"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 153
 

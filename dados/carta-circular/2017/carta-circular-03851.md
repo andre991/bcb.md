@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3851"
+id: "bcb:carta-circular:3851"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3851"
 titulo: "Carta Circular N° 3.851"
-data_publicacao: "2017-12-19"
+data: "2017-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Detalha rubricas contábeis a serem utilizadas no cálculo do limite de aplicação de recursos no Ativo Permanente a ser observado pelas instituições optantes pela apuração do Patrimônio de Referência Simplificado (PRS5)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3851"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-19"
 ementa: "Detalha rubricas contábeis a serem utilizadas no cálculo do limite de aplicação de recursos no Ativo Permanente a ser observado pelas instituições optantes pela apuração do Patrimônio de Referência Simplificado (PRS5)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3851"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.851
 

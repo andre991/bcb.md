@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3225"
+id: "bcb:resolucao:3225"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3225"
 titulo: "Resolução Nº 3.225"
-data_publicacao: "2004-08-05"
+data: "2004-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre ajustes no Programa de Modernização da Frota de Tratores Agrícolas e Implementos Associados e Colheitadeiras (Moderfrota)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3225"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-08-05"
 ementa: "Dispõe sobre ajustes no Programa de Modernização da Frota de Tratores Agrícolas e Implementos Associados e Colheitadeiras (Moderfrota)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3225"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.225
 

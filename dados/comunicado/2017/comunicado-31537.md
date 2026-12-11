@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31537"
+id: "bcb:comunicado:31537"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31537"
 titulo: "Comunicado N° 31.537"
-data_publicacao: "2017-12-29"
+data: "2017-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Informa sobre a obrigatoriedade de preenchimento dos Campos 13-A, 14-A, 19-B, 27-A e do número do recibo de inscrição no Cadastro Ambiental Rural (CAR) no Sistema de Operações do Crédito Rural e do Proagro (Sicor) e de suas críticas e validações."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31537"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-29"
 ementa: "Informa sobre a obrigatoriedade de preenchimento dos Campos 13-A, 14-A, 19-B, 27-A e do número do recibo de inscrição no Cadastro Ambiental Rural (CAR) no Sistema de Operações do Crédito Rural e do Proagro (Sicor) e de suas críticas e validações."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31537"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.537
 

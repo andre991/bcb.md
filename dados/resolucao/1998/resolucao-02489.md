@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2489"
+id: "bcb:resolucao:2489"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2489"
 titulo: "Resolução Nº 2.489"
-data_publicacao: "1998-04-30"
+data: "1998-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina a possibilidade da pactuação de encargos financeiros substitutivos aplicáveis em operações de crédito rural a partir do vencimento ordinário ou extraordinário da operação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2489"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-04-30"
 ementa: "Disciplina a possibilidade da pactuação de encargos financeiros substitutivos aplicáveis em operações de crédito rural a partir do vencimento ordinário ou extraordinário da operação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2489"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.489
 

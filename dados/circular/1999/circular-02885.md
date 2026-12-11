@@ -1,15 +1,20 @@
 ---
-id: "circular-2885"
+id: "bcb:circular:2885"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2885"
 titulo: "Circular Nº 2.885"
-data_publicacao: "1999-05-06"
+data: "1999-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera alíquota do recolhimento compulsório/encaixe obrigatório sobre depósitos a prazo, recursos de aceites cambiais, cédulas de debêntures e contratos de assunção de obrigações de que trata a Circular nº 2.759, de 4 de junho de 1997."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2885"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-05-06"
 ementa: "Altera alíquota do recolhimento compulsório/encaixe obrigatório sobre depósitos a prazo, recursos de aceites cambiais, cédulas de debêntures e contratos de assunção de obrigações de que trata a Circular nº 2.759, de 4 de junho de 1997."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2885"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.885
 

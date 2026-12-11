@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31188"
+id: "bcb:comunicado:31188"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31188"
 titulo: "Comunicado N° 31.188"
-data_publicacao: "2017-09-14"
+data: "2017-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o valor do Adicional Contracíclico de Capital Principal relativo ao Brasil (ACCPBrasil)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31188"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-09-14"
 ementa: "Divulga o valor do Adicional Contracíclico de Capital Principal relativo ao Brasil (ACCPBrasil)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31188"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.188
 

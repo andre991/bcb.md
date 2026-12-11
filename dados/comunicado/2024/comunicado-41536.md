@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41536"
+id: "bcb:comunicado:41536"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41536"
 titulo: "Comunicado N° 41.536"
-data_publicacao: "2024-04-24"
+data: "2024-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41536"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-04-24"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41536"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.536
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2830"
+id: "bcb:resolucao:2830"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2830"
 titulo: "Resolução Nº 2.830"
-data_publicacao: "2001-04-25"
+data: "2001-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a atuação das sociedades corretoras de títulos e valores mobiliários e das sociedades distribuidoras de títulos e valores mobiliários como agentes fiduciários em operações de crédito imobiliário com garantia hipotecária."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2830"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-04-25"
 ementa: "Dispõe sobre a atuação das sociedades corretoras de títulos e valores mobiliários e das sociedades distribuidoras de títulos e valores mobiliários como agentes fiduciários em operações de crédito imobiliário com garantia hipotecária."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2830"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.830
 

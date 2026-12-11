@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16471"
+id: "bcb:comunicado:16471"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16471"
 titulo: "COMUNICADO N. 016471"
-data_publicacao: "2008-01-28"
+data: "2008-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a prestação de informações relativas às operações de crédito praticadas no mercado financeiro, de que trata a Circular 2.957, de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16471"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-01-28"
 ementa: "Esclarece sobre a prestação de informações relativas às operações de crédito praticadas no mercado financeiro, de que trata a Circular 2.957, de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16471"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016471
 

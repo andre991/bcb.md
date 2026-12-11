@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-671"
+id: "bcb:instrucao-normativa-bcb:671"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "671"
 titulo: "Instrução Normativa BCB N° 671"
-data_publicacao: "2025-10-01"
+data: "2025-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Instruções Normativas BCB ns. 426, 427, 428, 429, 431 e 432, todas de 1º de dezembro de 2023, que definem rubricas contábeis do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=671"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-01"
 ementa: "Altera as Instruções Normativas BCB ns. 426, 427, 428, 429, 431 e 432, todas de 1º de dezembro de 2023, que definem rubricas contábeis do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=671"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 671
 

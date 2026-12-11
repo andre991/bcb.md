@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1382"
+id: "bcb:resolucao:1382"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1382"
 titulo: "Resolução Nº 1.382"
-data_publicacao: "1987-08-27"
+data: "1987-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES SEGURADORAS, SOCIEDADES DE CAPITALIZACAO E ENTIDADES ABERTAS DE PREVIDENCIA PRIVADA - DIRECIONAMENTO DE RECURSOS PARA QUOTAS DE FUNDOS MUTUOS DE ACOES E ACOES DE COMPANHIAS ABERTAS - PROPOSTA DE MODIFICACAO DO INDICE PERCENTUAL DAS APLICACOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1382"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-08-27"
 ementa: "SOCIEDADES SEGURADORAS, SOCIEDADES DE CAPITALIZACAO E ENTIDADES ABERTAS DE PREVIDENCIA PRIVADA - DIRECIONAMENTO DE RECURSOS PARA QUOTAS DE FUNDOS MUTUOS DE ACOES E ACOES DE COMPANHIAS ABERTAS - PROPOSTA DE MODIFICACAO DO INDICE PERCENTUAL DAS APLICACOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1382"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.382
 

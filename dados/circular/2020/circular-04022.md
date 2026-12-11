@@ -1,15 +1,20 @@
 ---
-id: "circular-4022"
+id: "bcb:circular:4022"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "4022"
 titulo: "Circular N° 4.022"
-data_publicacao: "2020-06-03"
+data: "2020-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre procedimentos para autorização e cancelamento de autorização de débitos em conta de pagamentos pré-paga."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4022"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-03"
 ementa: "Dispõe sobre procedimentos para autorização e cancelamento de autorização de débitos em conta de pagamentos pré-paga."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4022"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 4.022
 

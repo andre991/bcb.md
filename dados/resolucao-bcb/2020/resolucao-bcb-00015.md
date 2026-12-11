@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-15"
+id: "bcb:resolucao-bcb:15"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "15"
 titulo: "Resolução BCB N° 15"
-data_publicacao: "2020-09-17"
+data: "2020-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida os critérios gerais para mensuração e reconhecimento de ativos e passivos fiscais, correntes e diferidos, aplicáveis às administradoras de consórcio, às instituições de pagamento, às sociedades corretoras de títulos e valores mobiliários, às sociedades distribuidoras de títulos e valores mobiliários e às sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil e os procedimentos a serem observados pelas instituições autorizadas a funcionar pelo Banco Central do Brasil na apresentação de pedido para dispensa de critério para constituição do ativo fiscal diferido ou para sua baixa e na divulgação de informações em notas explicativas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=15"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-09-17"
 ementa: "Consolida os critérios gerais para mensuração e reconhecimento de ativos e passivos fiscais, correntes e diferidos, aplicáveis às administradoras de consórcio, às instituições de pagamento, às sociedades corretoras de títulos e valores mobiliários, às sociedades distribuidoras de títulos e valores mobiliários e às sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil e os procedimentos a serem observados pelas instituições autorizadas a funcionar pelo Banco Central do Brasil na apresentação de pedido para dispensa de critério para constituição do ativo fiscal diferido ou para sua baixa e na divulgação de informações em notas explicativas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=15"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 15
 

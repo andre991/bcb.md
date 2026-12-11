@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16306"
+id: "bcb:comunicado:16306"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16306"
 titulo: "COMUNICADO N. 016306"
-data_publicacao: "2007-11-28"
+data: "2007-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco GE Capital S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16306"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-11-28"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco GE Capital S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16306"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016306
 

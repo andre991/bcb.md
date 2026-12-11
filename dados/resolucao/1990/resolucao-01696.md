@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1696"
+id: "bcb:resolucao:1696"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1696"
 titulo: "Resolução Nº 1.696"
-data_publicacao: "1990-03-29"
+data: "1990-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga disposições sobre a constituição de depósitos registrados em moedas estrangeiras junto ao Banco Central, e estabelece providências para sua liberação."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1696"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-29"
 ementa: "Revoga disposições sobre a constituição de depósitos registrados em moedas estrangeiras junto ao Banco Central, e estabelece providências para sua liberação."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1696"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.696
 

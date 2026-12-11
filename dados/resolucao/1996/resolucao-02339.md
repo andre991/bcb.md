@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2339"
+id: "bcb:resolucao:2339"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2339"
 titulo: "Resolução Nº 2.339"
-data_publicacao: "1996-12-05"
+data: "1996-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições especiais de financiamento para tratores e colheitadeiras agrícolas, ao amparo de recursos administrados pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2339"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-05"
 ementa: "Estabelece condições especiais de financiamento para tratores e colheitadeiras agrícolas, ao amparo de recursos administrados pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2339"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.339
 

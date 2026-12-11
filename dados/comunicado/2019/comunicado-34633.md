@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34633"
+id: "bcb:comunicado:34633"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34633"
 titulo: "Comunicado N° 34.633"
-data_publicacao: "2019-11-06"
+data: "2019-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) Cooperativa de Crédito, Poupança e Investimento Noroeste RS - Sicredi Noroeste RS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34633"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-06"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) Cooperativa de Crédito, Poupança e Investimento Noroeste RS - Sicredi Noroeste RS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34633"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.633
 

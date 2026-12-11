@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4019"
+id: "bcb:comunicado:4019"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4019"
 titulo: "COMUNICADO N. 004019"
-data_publicacao: "1994-07-01"
+data: "1994-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Procedimentos adotados pelo Sistema Es- pecial de Liquidacao e de Custodia (SE- LIC) para a inclusao dos Bonus do Banco Central do Brasil (BBC) com valor nomi- nal fixado nos termos da Circular n. 2.437, de 30.06.94."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4019"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-01"
 ementa: "Procedimentos adotados pelo Sistema Es- pecial de Liquidacao e de Custodia (SE- LIC) para a inclusao dos Bonus do Banco Central do Brasil (BBC) com valor nomi- nal fixado nos termos da Circular n. 2.437, de 30.06.94."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4019"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004019
 

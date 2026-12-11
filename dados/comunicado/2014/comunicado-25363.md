@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25363"
+id: "bcb:comunicado:25363"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25363"
 titulo: "Comunicado Nº 25.363"
-data_publicacao: "2014-02-28"
+data: "2014-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilão de venda com recompra conjugado spot/termo de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25363"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-02-28"
 ementa: "Divulga o resultado de leilão de venda com recompra conjugado spot/termo de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25363"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.363
 

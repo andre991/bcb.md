@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-805"
+id: "bcb:ato-do-presidente:805"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "805"
 titulo: "ATO-PRESI N. 000805"
-data_publicacao: "1998-05-15"
+data: "1998-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar, por extensao, a liquidacao ex- trajudicial da BMD S.A. CORRETORA DE CAMBIO E VALORES MOBILIARIOS (CGC n. 61.829.644/0001-81), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=805"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-05-15"
 ementa: "I - decretar, por extensao, a liquidacao ex- trajudicial da BMD S.A. CORRETORA DE CAMBIO E VALORES MOBILIARIOS (CGC n. 61.829.644/0001-81), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=805"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000805
 

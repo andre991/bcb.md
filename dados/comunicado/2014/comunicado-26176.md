@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26176"
+id: "bcb:comunicado:26176"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26176"
 titulo: "Comunicado Nº 26.176"
-data_publicacao: "2014-07-22"
+data: "2014-07-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Badesul Desenvolvimento S.A. - Agência de Fomento/RS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26176"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-07-22"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Badesul Desenvolvimento S.A. - Agência de Fomento/RS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26176"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.176
 

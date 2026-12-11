@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10144"
+id: "bcb:comunicado:10144"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10144"
 titulo: "COMUNICADO N. 010144"
-data_publicacao: "2002-09-26"
+data: "2002-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a interrupção do processo de alienação do controle acionário do capital social do BANCO MERCANTIL S.A. - EM LIQUIDAÇÃO EXTRAJUDICIAL."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10144"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-26"
 ementa: "Comunica às instituições financeiras e bolsas de valores a interrupção do processo de alienação do controle acionário do capital social do BANCO MERCANTIL S.A. - EM LIQUIDAÇÃO EXTRAJUDICIAL."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10144"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010144
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2207"
+id: "bcb:circular:2207"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2207"
 titulo: "Circular Nº 2.207"
-data_publicacao: "1992-07-30"
+data: "1992-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUI MECANISMOS PARA IDENTIFICAÇÃO DE PESSOAS RESPONSÁVEIS POR PAGAMENTOS E RECEBIMENTOS E PORTADORES DE VALORES, EM ESPÉCIE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2207"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-07-30"
 ementa: "INSTITUI MECANISMOS PARA IDENTIFICAÇÃO DE PESSOAS RESPONSÁVEIS POR PAGAMENTOS E RECEBIMENTOS E PORTADORES DE VALORES, EM ESPÉCIE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2207"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.207
 

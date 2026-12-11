@@ -1,15 +1,20 @@
 ---
-id: "circular-927"
+id: "bcb:circular:927"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "927"
 titulo: "Circular Nº 927"
-data_publicacao: "1985-05-07"
+data: "1985-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "ASSOCIACAO NACIONAL DE BANCOS DE INVESTIMENTOS (ANBID) - RESOLUCAO 944, DE 21/08/84 - DESCONTO DE TITULOS DE CREDITO VINCULADOS A OPERACOES DE CAMBIO - POSSIBILIDADE DE SEREM AUTORIZADOS A OPERAR EM CAMBIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=927"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-05-07"
 ementa: "ASSOCIACAO NACIONAL DE BANCOS DE INVESTIMENTOS (ANBID) - RESOLUCAO 944, DE 21/08/84 - DESCONTO DE TITULOS DE CREDITO VINCULADOS A OPERACOES DE CAMBIO - POSSIBILIDADE DE SEREM AUTORIZADOS A OPERAR EM CAMBIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=927"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 927
 

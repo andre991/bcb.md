@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43558"
+id: "bcb:comunicado:43558"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43558"
 titulo: "Comunicado N° 43.558"
-data_publicacao: "2025-07-24"
+data: "2025-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o lançamento de moeda comemorativa de circulação comum, em alusão aos 60 Anos do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43558"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-24"
 ementa: "Divulga o lançamento de moeda comemorativa de circulação comum, em alusão aos 60 Anos do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43558"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.558
 

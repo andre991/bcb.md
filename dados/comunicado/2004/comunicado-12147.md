@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12147"
+id: "bcb:comunicado:12147"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12147"
 titulo: "COMUNICADO N. 012147"
-data_publicacao: "2004-05-13"
+data: "2004-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga autorização de funciona- mento do Sistema de Liquidação da Câmara de Ativos da Bolsa de Mer- cadoria & Futuros."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12147"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-05-13"
 ementa: "Divulga autorização de funciona- mento do Sistema de Liquidação da Câmara de Ativos da Bolsa de Mer- cadoria & Futuros."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12147"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012147
 

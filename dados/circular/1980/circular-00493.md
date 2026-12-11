@@ -1,15 +1,20 @@
 ---
-id: "circular-493"
+id: "bcb:circular:493"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "493"
 titulo: "Circular Nº 493"
-data_publicacao: "1980-01-10"
+data: "1980-01-10"
 orgao: "Banco Central do Brasil"
+resumo: "CORRECAO MONETARIA E AVALIACAO DE INVESTIMENTO EM COLIGADAS E CONTROLADAS - EXIGENCIA DE PROCEDIMENTOS UNIFORMES NOS BALANCOS GERAIS DE 30 DE JUNHO E 31 DE DEZEMBRO DE CADA ANO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=493"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-01-10"
 ementa: "CORRECAO MONETARIA E AVALIACAO DE INVESTIMENTO EM COLIGADAS E CONTROLADAS - EXIGENCIA DE PROCEDIMENTOS UNIFORMES NOS BALANCOS GERAIS DE 30 DE JUNHO E 31 DE DEZEMBRO DE CADA ANO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=493"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 493
 

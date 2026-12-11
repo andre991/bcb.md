@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3377"
+id: "bcb:resolucao:3377"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3377"
 titulo: "Resolução Nº 3.377"
-data_publicacao: "2006-06-29"
+data: "2006-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Define a Taxa de Juros de Longo Prazo (TJLP) para o terceiro trimestre de 2006."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3377"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-06-29"
 ementa: "Define a Taxa de Juros de Longo Prazo (TJLP) para o terceiro trimestre de 2006."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3377"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.377
 

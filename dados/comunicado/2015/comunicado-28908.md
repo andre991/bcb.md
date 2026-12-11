@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28908"
+id: "bcb:comunicado:28908"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28908"
 titulo: "Comunicado N° 28.908"
-data_publicacao: "2015-12-18"
+data: "2015-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituição financeira sediada no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28908"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-18"
 ementa: "Divulga nome de representante de instituição financeira sediada no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28908"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.908
 

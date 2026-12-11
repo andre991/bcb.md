@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40063"
+id: "bcb:comunicado:40063"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40063"
 titulo: "Comunicado N° 40.063"
-data_publicacao: "2023-04-18"
+data: "2023-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) JORLAN ADMINISTRADORA DE CONSÓRCIO LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40063"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-04-18"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) JORLAN ADMINISTRADORA DE CONSÓRCIO LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40063"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.063
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2760"
+id: "bcb:carta-circular:2760"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2760"
 titulo: "Carta Circular Nº 2.760"
-data_publicacao: "1997-08-22"
+data: "1997-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "Dispoe sobre registro no sistema RECOR de operacoes de credito rural alongadas ou renegociadas ao amparo da Lei n. 9.138, de 29.11.95, e da Resolucao n. 2.238, de 31.01.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2760"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-08-22"
 ementa: "Dispoe sobre registro no sistema RECOR de operacoes de credito rural alongadas ou renegociadas ao amparo da Lei n. 9.138, de 29.11.95, e da Resolucao n. 2.238, de 31.01.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2760"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.760
 

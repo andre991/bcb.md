@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-150"
+id: "bcb:resolucao-bcb:150"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "150"
 titulo: "Resolução BCB N° 150"
-data_publicacao: "2021-10-06"
+data: "2021-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida normas sobre os arranjos de pagamento, aprova o regulamento que disciplina a prestação de serviço de pagamento no âmbito dos arranjos de pagamento integrantes do Sistema de Pagamentos Brasileiro (SPB), estabelece os critérios segundo os quais os arranjos de pagamento não integrarão o SPB e dá outras providências."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=150"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-06"
 ementa: "Consolida normas sobre os arranjos de pagamento, aprova o regulamento que disciplina a prestação de serviço de pagamento no âmbito dos arranjos de pagamento integrantes do Sistema de Pagamentos Brasileiro (SPB), estabelece os critérios segundo os quais os arranjos de pagamento não integrarão o SPB e dá outras providências."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=150"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 150
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4111"
+id: "bcb:comunicado:4111"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4111"
 titulo: "COMUNICADO N. 004111"
-data_publicacao: "1994-08-16"
+data: "1994-08-16"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RELATIVAS AOS DIAS 13, 14 E 15 DE AGOSTO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4111"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-16"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RELATIVAS AOS DIAS 13, 14 E 15 DE AGOSTO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4111"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004111
 

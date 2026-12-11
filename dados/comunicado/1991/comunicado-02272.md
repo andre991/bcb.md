@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2272"
+id: "bcb:comunicado:2272"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2272"
 titulo: "COMUNICADO N. 002272"
-data_publicacao: "1991-01-02"
+data: "1991-01-02"
 orgao: "Banco Central do Brasil"
+resumo: "RATIFICA A APLICABILIDADE DO PRINCIPIO DA PROPORCIONALIDADE NOS FECHAMENTOS DE CAMBIO PARA PAGAMENTO DE DIVIDA EXTERNA - RESOLUCAO N. 1.781/CIRCULAR N. 1.871 E RESOLUCAO N. 1.541/CARTA-CIRCULAR N. 2.133."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2272"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-01-02"
 ementa: "RATIFICA A APLICABILIDADE DO PRINCIPIO DA PROPORCIONALIDADE NOS FECHAMENTOS DE CAMBIO PARA PAGAMENTO DE DIVIDA EXTERNA - RESOLUCAO N. 1.781/CIRCULAR N. 1.871 E RESOLUCAO N. 1.541/CARTA-CIRCULAR N. 2.133."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2272"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002272
 

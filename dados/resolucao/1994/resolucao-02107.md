@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2107"
+id: "bcb:resolucao:2107"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2107"
 titulo: "Resolução Nº 2.107"
-data_publicacao: "1994-08-31"
+data: "1994-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Veda a negociação pelas instituições financeiras de títulos de renda fixa de emissão ou aceite próprio ou de instituições ligadas enquanto não decorrido o prazo mínimo regulamentar."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2107"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-31"
 ementa: "Veda a negociação pelas instituições financeiras de títulos de renda fixa de emissão ou aceite próprio ou de instituições ligadas enquanto não decorrido o prazo mínimo regulamentar."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2107"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.107
 

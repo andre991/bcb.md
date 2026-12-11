@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23238"
+id: "bcb:comunicado:23238"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23238"
 titulo: "Comunicado Nº 23.238"
-data_publicacao: "2012-12-12"
+data: "2012-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Comerciantes de Confecções do Sul e Sudoeste Mineiro Ltda. - Sicoob Crediacip, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23238"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-12"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Comerciantes de Confecções do Sul e Sudoeste Mineiro Ltda. - Sicoob Crediacip, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23238"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.238
 

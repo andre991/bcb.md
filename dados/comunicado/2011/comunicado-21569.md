@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21569"
+id: "bcb:comunicado:21569"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21569"
 titulo: "COMUNICADO N. 021569"
-data_publicacao: "2011-10-11"
+data: "2011-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargos de administração no Banco Honda S.A., na Honda Leasing S.A. - Arrendamento Mercantil e na Administradora de Consórcio Nacional Honda Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21569"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-10-11"
 ementa: "Divulga Declaração de Propósito de pretendente a cargos de administração no Banco Honda S.A., na Honda Leasing S.A. - Arrendamento Mercantil e na Administradora de Consórcio Nacional Honda Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21569"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021569
 

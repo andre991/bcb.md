@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29870"
+id: "bcb:comunicado:29870"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29870"
 titulo: "Comunicado N° 29.870"
-data_publicacao: "2016-08-26"
+data: "2016-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29870"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-08-26"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29870"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.870
 

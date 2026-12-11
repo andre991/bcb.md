@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-401"
+id: "bcb:ato-do-presidente:401"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "401"
 titulo: "ATO-PRESI N. 000401"
-data_publicacao: "1995-11-03"
+data: "1995-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 17.01.94, publicado no Diario Oficial da Uniao de 19.01.94, a REALBRAS ADMINISTRADORA BRASILEIRA DE SERVICOS S/C LTDA. (CGC n. 20.452.256/0001-47), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=401"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-11-03"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 17.01.94, publicado no Diario Oficial da Uniao de 19.01.94, a REALBRAS ADMINISTRADORA BRASILEIRA DE SERVICOS S/C LTDA. (CGC n. 20.452.256/0001-47), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=401"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000401
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2252"
+id: "bcb:circular:2252"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2252"
 titulo: "Circular Nº 2.252"
-data_publicacao: "1992-11-18"
+data: "1992-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe acerca da remessa, ao Banco Central, de informações sobre os fundos de investimento em \"commodities\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2252"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-11-18"
 ementa: "Dispõe acerca da remessa, ao Banco Central, de informações sobre os fundos de investimento em \"commodities\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2252"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.252
 

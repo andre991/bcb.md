@@ -1,15 +1,20 @@
 ---
-id: "circular-126"
+id: "bcb:circular:126"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "126"
 titulo: "Circular Nº 126"
-data_publicacao: "1969-03-20"
+data: "1969-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera normas sobre a participação societária de instituições financeiras - exceto as de investimento - no capital de outras empresas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=126"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1969-03-20"
 ementa: "Altera normas sobre a participação societária de instituições financeiras - exceto as de investimento - no capital de outras empresas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=126"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 126
 

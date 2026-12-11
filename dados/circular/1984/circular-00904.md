@@ -1,15 +1,20 @@
 ---
-id: "circular-904"
+id: "bcb:circular:904"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "904"
 titulo: "Circular Nº 904"
-data_publicacao: "1984-12-19"
+data: "1984-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "PROPOSTA DE REVOGACAO DOS PROGRAMAS DE FOMENTO COM RECURSOS DOS RECOLHIMENTOS COMPULSORIOS INSTITUIDOS PELA RESOLUCAO 356 (APLICACAO EM CREDITO EDUCATIVO) E PELA RESOLUCAO 796 (SUBSCRICAO DE DEBENTURES DE EMPRESAS ALTAMENTE ENDIVIDADAS) - ESTABELECE QUE OS BANCOS COMERCIAIS DEVERAO RECOMPOR EM MOEDA SUAS EXIGIBILIDADES DE RECOLHIMENTO COMPULSORIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=904"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-12-19"
 ementa: "PROPOSTA DE REVOGACAO DOS PROGRAMAS DE FOMENTO COM RECURSOS DOS RECOLHIMENTOS COMPULSORIOS INSTITUIDOS PELA RESOLUCAO 356 (APLICACAO EM CREDITO EDUCATIVO) E PELA RESOLUCAO 796 (SUBSCRICAO DE DEBENTURES DE EMPRESAS ALTAMENTE ENDIVIDADAS) - ESTABELECE QUE OS BANCOS COMERCIAIS DEVERAO RECOMPOR EM MOEDA SUAS EXIGIBILIDADES DE RECOLHIMENTO COMPULSORIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=904"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 904
 

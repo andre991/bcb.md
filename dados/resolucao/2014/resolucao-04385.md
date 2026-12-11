@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4385"
+id: "bcb:resolucao:4385"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4385"
 titulo: "Resolução Nº 4.385"
-data_publicacao: "2014-12-18"
+data: "2014-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera disposições do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), de que trata o Capítulo 10 do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4385"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-18"
 ementa: "Altera disposições do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), de que trata o Capítulo 10 do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4385"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.385
 

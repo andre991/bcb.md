@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5654"
+id: "bcb:comunicado:5654"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5654"
 titulo: "COMUNICADO N. 005654"
-data_publicacao: "1997-05-30"
+data: "1997-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Finan- ceiras e Bolsas de Valores soli- citacao de autoridade judiciaria."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5654"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-30"
 ementa: "Transmite as Instituicoes Finan- ceiras e Bolsas de Valores soli- citacao de autoridade judiciaria."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5654"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005654
 

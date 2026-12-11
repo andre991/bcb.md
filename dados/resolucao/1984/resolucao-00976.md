@@ -1,15 +1,20 @@
 ---
-id: "resolucao-976"
+id: "bcb:resolucao:976"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "976"
 titulo: "Resolução Nº 976"
-data_publicacao: "1984-12-07"
+data: "1984-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS(IOF) - REDUCAO PARA ZERO A ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE MINERIOS DE CHUMBO, (NBM 26-01-06-00), NO INTERESSE DA POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=976"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-12-07"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS(IOF) - REDUCAO PARA ZERO A ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE MINERIOS DE CHUMBO, (NBM 26-01-06-00), NO INTERESSE DA POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=976"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 976
 

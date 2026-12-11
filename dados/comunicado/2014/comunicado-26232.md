@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26232"
+id: "bcb:comunicado:26232"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26232"
 titulo: "Comunicado Nº 26.232"
-data_publicacao: "2014-07-31"
+data: "2014-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco KDB do Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26232"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-07-31"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco KDB do Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26232"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.232
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-78"
+id: "bcb:circular:78"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "78"
 titulo: "Circular Nº 78"
-data_publicacao: "1967-03-06"
+data: "1967-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "PARTICIPACAO DE BANCOS EM SOCIEDADES SEGURADORAS, EM ADITAMENTO AO ITEM V DA CIRCULAR Nº 30, DE 28/03/66."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=78"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-03-06"
 ementa: "PARTICIPACAO DE BANCOS EM SOCIEDADES SEGURADORAS, EM ADITAMENTO AO ITEM V DA CIRCULAR Nº 30, DE 28/03/66."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=78"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 78
 

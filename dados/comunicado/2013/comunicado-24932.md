@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24932"
+id: "bcb:comunicado:24932"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24932"
 titulo: "Comunicado Nº 24.932"
-data_publicacao: "2013-12-05"
+data: "2013-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o lançamento de moeda de prata comemorativa de Diamantina - Patrimônio da Humanidade - Unesco."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24932"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-05"
 ementa: "Divulga o lançamento de moeda de prata comemorativa de Diamantina - Patrimônio da Humanidade - Unesco."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24932"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.932
 

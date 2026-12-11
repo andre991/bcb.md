@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36956"
+id: "bcb:comunicado:36956"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36956"
 titulo: "Comunicado N° 36.956"
-data_publicacao: "2021-03-26"
+data: "2021-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga orientações sobre agendamento, registro e realização de reuniões de membros da Diretoria Colegiada do Banco Central com audientes externos para tratar de conjuntura econômica."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36956"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-03-26"
 ementa: "Divulga orientações sobre agendamento, registro e realização de reuniões de membros da Diretoria Colegiada do Banco Central com audientes externos para tratar de conjuntura econômica."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36956"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.956
 

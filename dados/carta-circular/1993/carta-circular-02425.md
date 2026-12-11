@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2425"
+id: "bcb:carta-circular:2425"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2425"
 titulo: "Carta Circular Nº 2.425"
-data_publicacao: "1993-12-17"
+data: "1993-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos relativos as operacoes de cambio em que haja incidencia de IOF na forma do Decreto n. 995, de 25.11.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2425"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-17"
 ementa: "Divulga procedimentos relativos as operacoes de cambio em que haja incidencia de IOF na forma do Decreto n. 995, de 25.11.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2425"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.425
 

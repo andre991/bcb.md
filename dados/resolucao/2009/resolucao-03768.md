@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3768"
+id: "bcb:resolucao:3768"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3768"
 titulo: "Resolução Nº 3.768"
-data_publicacao: "2009-07-29"
+data: "2009-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as instituições financeiras e agentes financeiros do Sistema Financeiro da Habitação (SFH) autorizados a operacionalizar o Programa Minha Casa, Minha Vida (PMCMV) nos municípios com até 50.000 (cinquenta mil) habitantes e para atendimento a beneficiários com renda familiar mensal de até três salários mínimos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3768"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-29"
 ementa: "Dispõe sobre as instituições financeiras e agentes financeiros do Sistema Financeiro da Habitação (SFH) autorizados a operacionalizar o Programa Minha Casa, Minha Vida (PMCMV) nos municípios com até 50.000 (cinquenta mil) habitantes e para atendimento a beneficiários com renda familiar mensal de até três salários mínimos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3768"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.768
 

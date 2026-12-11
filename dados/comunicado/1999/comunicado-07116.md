@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7116"
+id: "bcb:comunicado:7116"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7116"
 titulo: "COMUNICADO N. 007116"
-data_publicacao: "1999-12-06"
+data: "1999-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento do inquerito procedido na empresa Distribuidora United de Titulos e Valores Mobiliarios Ltda., Em Liquidacao Extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7116"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-06"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento do inquerito procedido na empresa Distribuidora United de Titulos e Valores Mobiliarios Ltda., Em Liquidacao Extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7116"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007116
 

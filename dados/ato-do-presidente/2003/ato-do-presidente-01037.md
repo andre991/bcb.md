@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1037"
+id: "bcb:ato-do-presidente:1037"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1037"
 titulo: "ATO-PRESI N. 001037"
-data_publicacao: "2003-07-25"
+data: "2003-07-25"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetido, pelo Ato PRESI 980, de 01.08.2002, publicado no Diário Oficial da União de 02.08.2002, o CONSÓRCIO NACIONAL DE UTILIDADES UTILAR UTICAR S/C LTDA. (CNPJ 33.638.701/0001-00), com sede em Goiânia (GO);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1037"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-07-25"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetido, pelo Ato PRESI 980, de 01.08.2002, publicado no Diário Oficial da União de 02.08.2002, o CONSÓRCIO NACIONAL DE UTILIDADES UTILAR UTICAR S/C LTDA. (CNPJ 33.638.701/0001-00), com sede em Goiânia (GO);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1037"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001037
 

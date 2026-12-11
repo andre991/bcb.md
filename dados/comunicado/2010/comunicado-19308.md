@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19308"
+id: "bcb:comunicado:19308"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19308"
 titulo: "COMUNICADO N. 019308"
-data_publicacao: "2010-01-27"
+data: "2010-01-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 28 de janeiro de 2010."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19308"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-01-27"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 28 de janeiro de 2010."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19308"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019308
 

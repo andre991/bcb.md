@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23564"
+id: "bcb:comunicado:23564"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23564"
 titulo: "Comunicado Nº 23.564"
-data_publicacao: "2013-03-07"
+data: "2013-03-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o valor da Unidade Padrão de Capital - UPC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23564"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-07"
 ementa: "Divulga o valor da Unidade Padrão de Capital - UPC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23564"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.564
 

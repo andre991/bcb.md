@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5314"
+id: "bcb:resolucao-cmn:5314"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5314"
 titulo: "Resolução CMN N° 5.314"
-data_publicacao: "2026-06-25"
+data: "2026-06-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta normas aplicáveis a definições relativas às fontes de recursos e a prorrogações de operações de crédito rural."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5314"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-25"
 ementa: "Ajusta normas aplicáveis a definições relativas às fontes de recursos e a prorrogações de operações de crédito rural."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5314"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.314
 

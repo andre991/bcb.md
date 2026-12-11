@@ -1,15 +1,20 @@
 ---
-id: "circular-634"
+id: "bcb:circular:634"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "634"
 titulo: "Circular Nº 634"
-data_publicacao: "1981-05-14"
+data: "1981-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - CAPITALIZACAO DE ENCARGOS FINANCEIROS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=634"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-05-14"
 ementa: "CREDITO RURAL - CAPITALIZACAO DE ENCARGOS FINANCEIROS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=634"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 634
 

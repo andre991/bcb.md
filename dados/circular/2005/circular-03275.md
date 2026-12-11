@@ -1,15 +1,20 @@
 ---
-id: "circular-3275"
+id: "bcb:circular:3275"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3275"
 titulo: "Circular Nº 3.275"
-data_publicacao: "2005-02-18"
+data: "2005-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o regulamento anexo à Circular 3.232, de 6 de abril de 2004."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3275"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-02-18"
 ementa: "Altera o regulamento anexo à Circular 3.232, de 6 de abril de 2004."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3275"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.275
 

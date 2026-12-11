@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-354"
+id: "bcb:ato-do-presidente:354"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "354"
 titulo: "ATO-PRESI N. 000354"
-data_publicacao: "1995-08-11"
+data: "1995-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a intervencao na ECONOMICO S.A. COR- RETORA DE CAMBIO E VALORES MOBILIARIOS (CGC n. 61.923.504/0001-78), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=354"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-11"
 ementa: "I - decretar a intervencao na ECONOMICO S.A. COR- RETORA DE CAMBIO E VALORES MOBILIARIOS (CGC n. 61.923.504/0001-78), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=354"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000354
 

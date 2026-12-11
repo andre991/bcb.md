@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4180"
+id: "bcb:resolucao:4180"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4180"
 titulo: "Resolução Nº 4.180"
-data_publicacao: "2013-01-07"
+data: "2013-01-07"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o redirecionamento de recursos do exercício de 2012 do Fundo de Defesa da Economia Cafeeira (Funcafé)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4180"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-07"
 ementa: "Dispõe sobre o redirecionamento de recursos do exercício de 2012 do Fundo de Defesa da Economia Cafeeira (Funcafé)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4180"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.180
 

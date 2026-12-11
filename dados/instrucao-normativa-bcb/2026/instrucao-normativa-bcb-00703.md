@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-703"
+id: "bcb:instrucao-normativa-bcb:703"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "703"
 titulo: "Instrução Normativa BCB N° 703"
-data_publicacao: "2026-01-28"
+data: "2026-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 511, de 30 de agosto de 2024, que estabelece os procedimentos necessários para a adesão ao Pix, para incluir dispositivos referentes à comprovação de capital social e de patrimônio líquido, e ajustar dispositivo referente ao teste de recuperação de valores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=703"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-01-28"
 ementa: "Altera a Instrução Normativa BCB nº 511, de 30 de agosto de 2024, que estabelece os procedimentos necessários para a adesão ao Pix, para incluir dispositivos referentes à comprovação de capital social e de patrimônio líquido, e ajustar dispositivo referente ao teste de recuperação de valores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=703"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 703
 

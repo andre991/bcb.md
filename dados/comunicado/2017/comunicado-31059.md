@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31059"
+id: "bcb:comunicado:31059"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31059"
 titulo: "Comunicado N° 31.059"
-data_publicacao: "2017-08-03"
+data: "2017-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga autorização para alteração de regulamento de sistema de liquidação e de registro de ativos financeiros."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31059"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-08-03"
 ementa: "Divulga autorização para alteração de regulamento de sistema de liquidação e de registro de ativos financeiros."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31059"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.059
 

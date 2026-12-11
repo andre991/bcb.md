@@ -1,15 +1,20 @@
 ---
-id: "circular-3858"
+id: "bcb:circular:3858"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3858"
 titulo: "Circular N° 3.858"
-data_publicacao: "2017-11-14"
+data: "2017-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta os parâmetros para a aplicação das penalidades administrativas previstas na Lei nº 9.613, de 3 de março de 1998."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3858"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-11-14"
 ementa: "Regulamenta os parâmetros para a aplicação das penalidades administrativas previstas na Lei nº 9.613, de 3 de março de 1998."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3858"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.858
 

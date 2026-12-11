@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15839"
+id: "bcb:comunicado:15839"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15839"
 titulo: "COMUNICADO N. 015839"
-data_publicacao: "2007-06-29"
+data: "2007-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica instruções às instituições financeiras para o recebimento de multas e de outros valores devidos ao Banco Central do Brasil por pes- soas físicas e jurídicas não deten- toras de conta Reservas Bancárias."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15839"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-06-29"
 ementa: "Comunica instruções às instituições financeiras para o recebimento de multas e de outros valores devidos ao Banco Central do Brasil por pes- soas físicas e jurídicas não deten- toras de conta Reservas Bancárias."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15839"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015839
 

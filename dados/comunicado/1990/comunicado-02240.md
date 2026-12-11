@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2240"
+id: "bcb:comunicado:2240"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2240"
 titulo: "COMUNICADO N. 002240"
-data_publicacao: "1990-12-03"
+data: "1990-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA ESCLARECIMENTO QUANTO A ELABO- RACAO DA RELACAO DE PENDENCIAS DE QUE TRATA A CIRCULAR N. 1.851, DE 26.11.90."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2240"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-03"
 ementa: "DIVULGA ESCLARECIMENTO QUANTO A ELABO- RACAO DA RELACAO DE PENDENCIAS DE QUE TRATA A CIRCULAR N. 1.851, DE 26.11.90."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2240"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002240
 

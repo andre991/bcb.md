@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4181"
+id: "bcb:comunicado:4181"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4181"
 titulo: "COMUNICADO N. 004181"
-data_publicacao: "1994-09-20"
+data: "1994-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RELATIVAS AOS DIAS 17, 18 E 19 DE SETEMBRO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4181"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-20"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RELATIVAS AOS DIAS 17, 18 E 19 DE SETEMBRO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4181"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004181
 

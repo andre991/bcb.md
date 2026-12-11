@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-582"
+id: "bcb:instrucao-normativa-bcb:582"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "582"
 titulo: "Instrução Normativa BCB N° 582"
-data_publicacao: "2025-01-09"
+data: "2025-01-09"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o cálculo do limite de alavancagem aplicável às operações de consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=582"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-01-09"
 ementa: "Dispõe sobre o cálculo do limite de alavancagem aplicável às operações de consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=582"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 582
 

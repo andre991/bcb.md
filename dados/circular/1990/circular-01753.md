@@ -1,15 +1,20 @@
 ---
-id: "circular-1753"
+id: "bcb:circular:1753"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1753"
 titulo: "Circular Nº 1.753"
-data_publicacao: "1990-06-07"
+data: "1990-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "REMESSA DE INFORMACOES AO BANCO CENTRAL, POR PARTE DAS INSTITUICOES FINANCEIRAS - PROGRAMA DE RACIONALIZACAO DO FLUXO DE INFORMACOES (PRFI)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1753"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-06-07"
 ementa: "REMESSA DE INFORMACOES AO BANCO CENTRAL, POR PARTE DAS INSTITUICOES FINANCEIRAS - PROGRAMA DE RACIONALIZACAO DO FLUXO DE INFORMACOES (PRFI)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1753"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.753
 

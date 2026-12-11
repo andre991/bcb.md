@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15843"
+id: "bcb:comunicado:15843"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15843"
 titulo: "COMUNICADO N. 015843"
-data_publicacao: "2007-07-03"
+data: "2007-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "Prestação de informação de que trata a Circular 3.351, de 2007, relativa ao acompanhamento e ao controle da exposição em ouro, em moedas estrangeiras e em ativos e passivos sujeitos à variação cambial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15843"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-07-03"
 ementa: "Prestação de informação de que trata a Circular 3.351, de 2007, relativa ao acompanhamento e ao controle da exposição em ouro, em moedas estrangeiras e em ativos e passivos sujeitos à variação cambial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15843"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015843
 

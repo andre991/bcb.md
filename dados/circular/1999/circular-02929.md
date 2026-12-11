@@ -1,15 +1,20 @@
 ---
-id: "circular-2929"
+id: "bcb:circular:2929"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2929"
 titulo: "Circular Nº 2.929"
-data_publicacao: "1999-09-14"
+data: "1999-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para o atendimento às disposições do art. 7º da Circular nº 2.893, de 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2929"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-09-14"
 ementa: "Prorroga o prazo para o atendimento às disposições do art. 7º da Circular nº 2.893, de 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2929"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.929
 

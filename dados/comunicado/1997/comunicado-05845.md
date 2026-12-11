@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5845"
+id: "bcb:comunicado:5845"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5845"
 titulo: "COMUNICADO N. 005845"
-data_publicacao: "1997-10-13"
+data: "1997-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA ALTERACAO DO ANEXO AO CO- MUNICADO N. 5.008, DE 14.02.96."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5845"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-10-13"
 ementa: "DIVULGA ALTERACAO DO ANEXO AO CO- MUNICADO N. 5.008, DE 14.02.96."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5845"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005845
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4693"
+id: "bcb:comunicado:4693"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4693"
 titulo: "COMUNICADO N. 004693"
-data_publicacao: "1995-07-25"
+data: "1995-07-25"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4693"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-07-25"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4693"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004693
 

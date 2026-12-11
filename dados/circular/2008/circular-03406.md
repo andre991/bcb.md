@@ -1,15 +1,20 @@
 ---
-id: "circular-3406"
+id: "bcb:circular:3406"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3406"
 titulo: "Circular Nº 3.406"
-data_publicacao: "2008-09-26"
+data: "2008-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o Sistema de Pagamentos em Moeda Local entre o Banco Central do Brasil e o Banco Central da República Argentina."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3406"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-09-26"
 ementa: "Dispõe sobre o Sistema de Pagamentos em Moeda Local entre o Banco Central do Brasil e o Banco Central da República Argentina."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3406"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.406
 

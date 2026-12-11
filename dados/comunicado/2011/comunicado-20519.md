@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20519"
+id: "bcb:comunicado:20519"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20519"
 titulo: "COMUNICADO N. 020519"
-data_publicacao: "2011-01-20"
+data: "2011-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito pretendentes a cargo na administração Cooperativa de Crédito de Livre Admiss do Alto e Médio São Francisco Ltda SICOOB SÃO FRANCISCO"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20519"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-01-20"
 ementa: "Divulga Declaração de Propósito pretendentes a cargo na administração Cooperativa de Crédito de Livre Admiss do Alto e Médio São Francisco Ltda SICOOB SÃO FRANCISCO"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20519"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020519
 

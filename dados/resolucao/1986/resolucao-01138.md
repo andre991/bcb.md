@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1138"
+id: "bcb:resolucao:1138"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1138"
 titulo: "Resolução Nº 1.138"
-data_publicacao: "1986-06-23"
+data: "1986-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - REDUCAO PARA ZERO DA ALIQUOTA DE (IOF) INCIDENTE SOBRE AS IMPORTACOES GOVERNAMENTAIS OU PRIVADAS, ATE 31/12/86, DOS SEGUINTES PRODUTOS: ARROZ, CARNE BOVINA, FARELO DE SOJA, LEITE EM PO DESNATADO, MANTEIGA SEM SAL, MILHO, OLEO DE MANTEIGA, OLEO DE SOJA. ISENCAO TAMBEM PARA FEIJAO, DESDE QUE O PRODUTO TENHA SIDO INTERNADO ATE 30/04/86 - REVOGACAO DA RESOLUCAO 1086, DE 30/01/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1138"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-06-23"
 ementa: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - REDUCAO PARA ZERO DA ALIQUOTA DE (IOF) INCIDENTE SOBRE AS IMPORTACOES GOVERNAMENTAIS OU PRIVADAS, ATE 31/12/86, DOS SEGUINTES PRODUTOS: ARROZ, CARNE BOVINA, FARELO DE SOJA, LEITE EM PO DESNATADO, MANTEIGA SEM SAL, MILHO, OLEO DE MANTEIGA, OLEO DE SOJA. ISENCAO TAMBEM PARA FEIJAO, DESDE QUE O PRODUTO TENHA SIDO INTERNADO ATE 30/04/86 - REVOGACAO DA RESOLUCAO 1086, DE 30/01/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1138"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.138
 

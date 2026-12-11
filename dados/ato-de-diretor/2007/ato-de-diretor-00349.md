@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-349"
+id: "bcb:ato-de-diretor:349"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "349"
 titulo: "ATO-DE-DIRETOR N. 000349"
-data_publicacao: "2007-08-03"
+data: "2007-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "I - designar, para proceder a INQUÉRITO na empresa CONTEMPLA CONSÓRCIO NACIONAL S/C LTDA. - Em liquidação extrajudicial (CNPJ 55.753.958/0001-45), com sede em Birigui (SP), COMISSÃO composta por EDUARDO FÉLIX BIANCHINI (Matrícula 2.731.250-X) na função de Presidente, SÉRGIO RICARDO MACEDO (Matrícula 9.096.386-5) na função de Relator e MARCELO HIRAMATSU AZEVEDO (Matrícula 6.768.522 6), na função de Secretário, todos servidores do Banco Central do Brasil;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=349"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-08-03"
 ementa: "I - designar, para proceder a INQUÉRITO na empresa CONTEMPLA CONSÓRCIO NACIONAL S/C LTDA. - Em liquidação extrajudicial (CNPJ 55.753.958/0001-45), com sede em Birigui (SP), COMISSÃO composta por EDUARDO FÉLIX BIANCHINI (Matrícula 2.731.250-X) na função de Presidente, SÉRGIO RICARDO MACEDO (Matrícula 9.096.386-5) na função de Relator e MARCELO HIRAMATSU AZEVEDO (Matrícula 6.768.522 6), na função de Secretário, todos servidores do Banco Central do Brasil;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=349"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000349
 

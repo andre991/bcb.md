@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17984"
+id: "bcb:comunicado:17984"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17984"
 titulo: "COMUNICADO N. 017984"
-data_publicacao: "2009-01-28"
+data: "2009-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17984"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-01-28"
 ementa: "Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17984"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017984
 

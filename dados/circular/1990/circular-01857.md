@@ -1,15 +1,20 @@
 ---
-id: "circular-1857"
+id: "bcb:circular:1857"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1857"
 titulo: "Circular Nº 1.857"
-data_publicacao: "1990-12-12"
+data: "1990-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - ALTERACAO DO PRAZO PARA REMESSA DE RELACAO CONTENDO AS PENDENCIAS RELACIONADAS COM A CONVERSAO DE CRUZADOS NOVOS PARA CRUZEIROS, DE 07/12/90 PARA 28/12/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1857"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-12"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - ALTERACAO DO PRAZO PARA REMESSA DE RELACAO CONTENDO AS PENDENCIAS RELACIONADAS COM A CONVERSAO DE CRUZADOS NOVOS PARA CRUZEIROS, DE 07/12/90 PARA 28/12/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1857"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.857
 

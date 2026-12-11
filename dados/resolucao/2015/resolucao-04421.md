@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4421"
+id: "bcb:resolucao:4421"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4421"
 titulo: "Resolução Nº 4.421"
-data_publicacao: "2015-06-25"
+data: "2015-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta as normas para contratação de operações de crédito rural a partir de 1º de julho de 2015."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4421"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-06-25"
 ementa: "Ajusta as normas para contratação de operações de crédito rural a partir de 1º de julho de 2015."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4421"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.421
 

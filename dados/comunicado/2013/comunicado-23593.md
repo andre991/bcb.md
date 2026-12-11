@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23593"
+id: "bcb:comunicado:23593"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23593"
 titulo: "Comunicado Nº 23.593"
-data_publicacao: "2013-03-12"
+data: "2013-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a disponibilidade de nova versão de leiaute dos arquivos ACIC003 e ACIC004."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23593"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-12"
 ementa: "Comunica a disponibilidade de nova versão de leiaute dos arquivos ACIC003 e ACIC004."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23593"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.593
 

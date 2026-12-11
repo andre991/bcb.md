@@ -1,15 +1,20 @@
 ---
-id: "circular-1579"
+id: "bcb:circular:1579"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1579"
 titulo: "Circular Nº 1.579"
-data_publicacao: "1990-02-14"
+data: "1990-02-14"
 orgao: "Banco Central do Brasil"
+resumo: "BANCO DO BRASIL S/A - MODIFICACAO DA NORMA RELATIVA A DISPONIBILIDADE DE CHEQUES ADMINISTRATIVOS EMITIDOS PELO BANCO DO BRASIL - MOVIMENTACAO DA CONTA \"RESERVAS BANCARIAS\" MANTIDA JUNTO AO BANCO CENTRAL PELAS INSTITUICOES PARTICIPANTES DO SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1579"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-02-14"
 ementa: "BANCO DO BRASIL S/A - MODIFICACAO DA NORMA RELATIVA A DISPONIBILIDADE DE CHEQUES ADMINISTRATIVOS EMITIDOS PELO BANCO DO BRASIL - MOVIMENTACAO DA CONTA \"RESERVAS BANCARIAS\" MANTIDA JUNTO AO BANCO CENTRAL PELAS INSTITUICOES PARTICIPANTES DO SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1579"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.579
 

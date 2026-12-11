@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3808"
+id: "bcb:carta-circular:3808"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3808"
 titulo: "Carta Circular N° 3.808"
-data_publicacao: "2017-03-10"
+data: "2017-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Exclui títulos e subtítulo do Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3808"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-03-10"
 ementa: "Exclui títulos e subtítulo do Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3808"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.808
 

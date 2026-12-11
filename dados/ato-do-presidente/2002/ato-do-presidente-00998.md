@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-998"
+id: "bcb:ato-do-presidente:998"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "998"
 titulo: "ATO-PRESI N. 000998"
-data_publicacao: "2002-11-28"
+data: "2002-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da ACAUÃ ADMINISTRADORA DE CONSÓRCIO S/C LTDA. (CNPJ 15.939.432/0001-30), com sede em Campo Grande (MS);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=998"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-11-28"
 ementa: "I - decretar a liquidação extrajudicial da ACAUÃ ADMINISTRADORA DE CONSÓRCIO S/C LTDA. (CNPJ 15.939.432/0001-30), com sede em Campo Grande (MS);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=998"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000998
 

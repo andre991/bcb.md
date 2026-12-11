@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1607"
+id: "bcb:resolucao:1607"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1607"
 titulo: "Resolução Nº 1.607"
-data_publicacao: "1989-05-24"
+data: "1989-05-24"
 orgao: "Banco Central do Brasil"
+resumo: "FIXACAO DO PRECO-BASE PARA AQUISICAO DO TRIGO E TRITICALE, SAFRA DE 1989 E REMANESCENTE DA SAFRA DE 1988 - PROPOE PARA O TRITICALE O PRECO EQUIVALENTE A 90% DO PRECO DO TRIGO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1607"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-05-24"
 ementa: "FIXACAO DO PRECO-BASE PARA AQUISICAO DO TRIGO E TRITICALE, SAFRA DE 1989 E REMANESCENTE DA SAFRA DE 1988 - PROPOE PARA O TRITICALE O PRECO EQUIVALENTE A 90% DO PRECO DO TRIGO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1607"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.607
 

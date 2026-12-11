@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27677"
+id: "bcb:comunicado:27677"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27677"
 titulo: "Comunicado Nº 27.677"
-data_publicacao: "2015-04-17"
+data: "2015-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão de Associados Serro Azul - Sicredi União RS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27677"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-17"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão de Associados Serro Azul - Sicredi União RS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27677"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.677
 

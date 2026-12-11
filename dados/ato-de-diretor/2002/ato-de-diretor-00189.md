@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-189"
+id: "bcb:ato-de-diretor:189"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "189"
 titulo: "ATO-DE-DIRETOR N. 000189"
-data_publicacao: "2002-03-07"
+data: "2002-03-07"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUÉRITO na empresa BEMFACIL ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. - Em liquidação extrajudicial - (CNPJ 68.327.295/0001-49), com sede em Ribeirão Preto (SP), COMISSÃO composta por ROBERTO FLÁVIO ALVES CORDEIRO (matrícula 8.651.728-7), na função de Presidente, DILSON CARVALHO DA CUNHA FILHO (matrícula 2.429.104-8), na função de Relator, e ARTHUR COX VILLELA (matrícula 1.362.840-2), como Secretário, todos funcionários do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=189"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-07"
 ementa: "nomear, para proceder a INQUÉRITO na empresa BEMFACIL ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. - Em liquidação extrajudicial - (CNPJ 68.327.295/0001-49), com sede em Ribeirão Preto (SP), COMISSÃO composta por ROBERTO FLÁVIO ALVES CORDEIRO (matrícula 8.651.728-7), na função de Presidente, DILSON CARVALHO DA CUNHA FILHO (matrícula 2.429.104-8), na função de Relator, e ARTHUR COX VILLELA (matrícula 1.362.840-2), como Secretário, todos funcionários do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=189"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000189
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-979"
+id: "bcb:circular:979"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "979"
 titulo: "Circular Nº 979"
-data_publicacao: "1985-12-19"
+data: "1985-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTO COMPULSORIO SOBRE DEPOSITOS A PRAZO - PROPOSTA DE REDUCAO DO PERCENTUAL INCIDENTE SOBRE OS DEPOSITOS A PRAZO DOS BANCOS COMERCIAIS, DE INVESTIMENTO, E DE DESENVOLVIMENTO PARA 7%, COM BASE NA POSICAO DE 30/11/85 - PROPOE QUE O BANCO CENTRAL SEJA AUTORIZADO A ALTERAR OS PERCENTUAIS DE RECOLHIMENTO, SEMPRE OBSERVADO O LIMITE MAXIMO DE 11% ESTABELECIDO PELA RESOLUCAO 1030, DE 28/06/85."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=979"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-12-19"
 ementa: "RECOLHIMENTO COMPULSORIO SOBRE DEPOSITOS A PRAZO - PROPOSTA DE REDUCAO DO PERCENTUAL INCIDENTE SOBRE OS DEPOSITOS A PRAZO DOS BANCOS COMERCIAIS, DE INVESTIMENTO, E DE DESENVOLVIMENTO PARA 7%, COM BASE NA POSICAO DE 30/11/85 - PROPOE QUE O BANCO CENTRAL SEJA AUTORIZADO A ALTERAR OS PERCENTUAIS DE RECOLHIMENTO, SEMPRE OBSERVADO O LIMITE MAXIMO DE 11% ESTABELECIDO PELA RESOLUCAO 1030, DE 28/06/85."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=979"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 979
 

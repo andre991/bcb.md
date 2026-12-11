@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18251"
+id: "bcb:comunicado:18251"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18251"
 titulo: "COMUNICADO N. 018251"
-data_publicacao: "2009-03-30"
+data: "2009-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição do Brickell Banco de Investimento S.A. e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18251"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-30"
 ementa: "Divulga Declaração de Propósito de constituição do Brickell Banco de Investimento S.A. e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18251"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018251
 

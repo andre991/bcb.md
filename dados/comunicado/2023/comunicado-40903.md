@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40903"
+id: "bcb:comunicado:40903"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40903"
 titulo: "Comunicado N° 40.903"
-data_publicacao: "2023-11-13"
+data: "2023-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 26.10.2022"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40903"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-11-13"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 26.10.2022"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40903"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.903
 

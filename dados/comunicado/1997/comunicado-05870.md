@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5870"
+id: "bcb:comunicado:5870"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5870"
 titulo: "COMUNICADO N. 005870"
-data_publicacao: "1997-10-28"
+data: "1997-10-28"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica o desimpedimento para prestar servicos para o Pro- grama de Garantia da Ativi- dade Agropecuaria-PROAGRO, na forma do MCR 7-9-13."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5870"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-10-28"
 ementa: "Comunica o desimpedimento para prestar servicos para o Pro- grama de Garantia da Ativi- dade Agropecuaria-PROAGRO, na forma do MCR 7-9-13."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5870"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005870
 

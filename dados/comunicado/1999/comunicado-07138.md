@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7138"
+id: "bcb:comunicado:7138"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7138"
 titulo: "COMUNICADO N. 007138"
-data_publicacao: "1999-12-13"
+data: "1999-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de administracao na Intermedium _ Credito, Financiamento e Investimento S/A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7138"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-13"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de administracao na Intermedium _ Credito, Financiamento e Investimento S/A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7138"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007138
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30940"
+id: "bcb:comunicado:30940"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30940"
 titulo: "Comunicado N° 30.940"
-data_publicacao: "2017-07-05"
+data: "2017-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a decretação da liquidação extrajudicial de Alpes Corretora de Câmbio, Títulos e Valores Mobiliários Ltda., a nomeação do liquidante extrajudicial e a indisponibilidade dos bens do controlador e ex-administrador."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30940"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-07-05"
 ementa: "Comunica a decretação da liquidação extrajudicial de Alpes Corretora de Câmbio, Títulos e Valores Mobiliários Ltda., a nomeação do liquidante extrajudicial e a indisponibilidade dos bens do controlador e ex-administrador."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30940"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.940
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26354"
+id: "bcb:comunicado:26354"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26354"
 titulo: "Comunicado Nº 26.354"
-data_publicacao: "2014-08-26"
+data: "2014-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 23, 24 e 25 de agosto de 2014"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26354"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-08-26"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 23, 24 e 25 de agosto de 2014"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26354"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.354
 

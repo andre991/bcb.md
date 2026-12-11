@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23311"
+id: "bcb:comunicado:23311"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23311"
 titulo: "Comunicado Nº 23.311"
-data_publicacao: "2012-12-27"
+data: "2012-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Acrescenta o Decreto nº 7.869, de 19 de dezembro de 2012, à relação dos Decretos em vigor que dispõem sobre a execução, no território nacional, das Resoluções do Conselho de Segurança das Nações Unidas (CSNU)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23311"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-27"
 ementa: "Acrescenta o Decreto nº 7.869, de 19 de dezembro de 2012, à relação dos Decretos em vigor que dispõem sobre a execução, no território nacional, das Resoluções do Conselho de Segurança das Nações Unidas (CSNU)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23311"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.311
 

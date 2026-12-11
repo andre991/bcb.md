@@ -1,15 +1,20 @@
 ---
-id: "resolucao-688"
+id: "bcb:resolucao:688"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "688"
 titulo: "Resolução Nº 688"
-data_publicacao: "1981-03-26"
+data: "1981-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA DE GARANTIA DE PRECOS MINIMOS - ALTERA AS TAXAS DE JUROS DOS EMPRESTIMOS DO GOVERNO FEDERAL (EGF'S), EM 40% (QUARENTA POR CENTO), PARA AS AREAS DA SUDAM E DA SUDENE E 50% (CINQUENTA POR CENTO) PARA AS DEMAIS REGIOES DEFERIDOS A INDUSTRIAS, BENEFICIADORES E COMERCIANTES (EXCLUSIVAMENTE PARA MATERIA-PRIMA RURAL), MANTENDO PARA AS COOPERATIVAS E PRODUTORES RURAIS O TRATAMENTO DEFINIDO PELA RESOLUCAO 671, DE 17/12/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=688"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-03-26"
 ementa: "POLITICA DE GARANTIA DE PRECOS MINIMOS - ALTERA AS TAXAS DE JUROS DOS EMPRESTIMOS DO GOVERNO FEDERAL (EGF'S), EM 40% (QUARENTA POR CENTO), PARA AS AREAS DA SUDAM E DA SUDENE E 50% (CINQUENTA POR CENTO) PARA AS DEMAIS REGIOES DEFERIDOS A INDUSTRIAS, BENEFICIADORES E COMERCIANTES (EXCLUSIVAMENTE PARA MATERIA-PRIMA RURAL), MANTENDO PARA AS COOPERATIVAS E PRODUTORES RURAIS O TRATAMENTO DEFINIDO PELA RESOLUCAO 671, DE 17/12/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=688"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 688
 

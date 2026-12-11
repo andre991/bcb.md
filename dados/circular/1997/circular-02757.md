@@ -1,15 +1,20 @@
 ---
-id: "circular-2757"
+id: "bcb:circular:2757"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2757"
 titulo: "Circular Nº 2.757"
-data_publicacao: "1997-05-23"
+data: "1997-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o valor do Coeficiente de Equiparação Salarial (CES) para os financiamentos habitacionais contratados ao amparo do Plano de Equivalência Salarial (PES) instituído pela Lei nº 8.692, de 28.07.93."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2757"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-23"
 ementa: "Altera o valor do Coeficiente de Equiparação Salarial (CES) para os financiamentos habitacionais contratados ao amparo do Plano de Equivalência Salarial (PES) instituído pela Lei nº 8.692, de 28.07.93."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2757"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.757
 

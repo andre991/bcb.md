@@ -1,15 +1,20 @@
 ---
-id: "circular-3239"
+id: "bcb:circular:3239"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3239"
 titulo: "Circular Nº 3.239"
-data_publicacao: "2004-05-27"
+data: "2004-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre encaminhamento de dados relativos às aplicações de recursos provenientes de depósitos de poupança em financiamentos imobiliários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3239"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-05-27"
 ementa: "Dispõe sobre encaminhamento de dados relativos às aplicações de recursos provenientes de depósitos de poupança em financiamentos imobiliários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3239"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.239
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25984"
+id: "bcb:comunicado:25984"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25984"
 titulo: "Comunicado Nº 25.984"
-data_publicacao: "2014-06-10"
+data: "2014-06-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Brascan Cia. Hipotecária."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25984"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-06-10"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Brascan Cia. Hipotecária."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25984"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.984
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-713"
+id: "bcb:instrucao-normativa-bcb:713"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "713"
 titulo: "Instrução Normativa BCB N° 713"
-data_publicacao: "2026-02-27"
+data: "2026-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos para a remessa, ao Banco Central do Brasil, das informações relativas à prestação de serviços de ativos virtuais, de que trata o art. 88, inciso III, alíneas “b”, “c”, “d” e “e” da Resolução BCB nº 520, de 10 de novembro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=713"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-02-27"
 ementa: "Estabelece os procedimentos para a remessa, ao Banco Central do Brasil, das informações relativas à prestação de serviços de ativos virtuais, de que trata o art. 88, inciso III, alíneas “b”, “c”, “d” e “e” da Resolução BCB nº 520, de 10 de novembro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=713"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 713
 

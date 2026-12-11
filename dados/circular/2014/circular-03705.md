@@ -1,15 +1,20 @@
 ---
-id: "circular-3705"
+id: "bcb:circular:3705"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3705"
 titulo: "Circular Nº 3.705"
-data_publicacao: "2014-04-24"
+data: "2014-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Circulares ns. 3.681, 3.682 e 3.683, todas de 4 de novembro de 2013, que dispõem sobre os arranjos e as instituições de pagamento, e a Circular nº 3.347, de 11 de abril de 2007, que dispõe sobre o Cadastro de Clientes do Sistema Financeiro Nacional (CCS)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3705"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-24"
 ementa: "Altera as Circulares ns. 3.681, 3.682 e 3.683, todas de 4 de novembro de 2013, que dispõem sobre os arranjos e as instituições de pagamento, e a Circular nº 3.347, de 11 de abril de 2007, que dispõe sobre o Cadastro de Clientes do Sistema Financeiro Nacional (CCS)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3705"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.705
 

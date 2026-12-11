@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24592"
+id: "bcb:comunicado:24592"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24592"
 titulo: "Comunicado Nº 24.592"
-data_publicacao: "2013-10-02"
+data: "2013-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga designação de substituto de liquidante, por motivo de afastamento temporário do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24592"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-10-02"
 ementa: "Divulga designação de substituto de liquidante, por motivo de afastamento temporário do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24592"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.592
 

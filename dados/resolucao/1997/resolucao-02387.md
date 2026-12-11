@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2387"
+id: "bcb:resolucao:2387"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2387"
 titulo: "Resolução Nº 2.387"
-data_publicacao: "1997-05-22"
+data: "1997-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece fórmula de cálculo do redutor \"R\" da Taxa Referencial (TR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2387"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-22"
 ementa: "Estabelece fórmula de cálculo do redutor \"R\" da Taxa Referencial (TR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2387"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.387
 

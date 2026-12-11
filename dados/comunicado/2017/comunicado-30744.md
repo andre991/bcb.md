@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30744"
+id: "bcb:comunicado:30744"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30744"
 titulo: "Comunicado N° 30.744"
-data_publicacao: "2017-05-16"
+data: "2017-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a disponibilização do novo Sistema de Gerência de Autorizações do Sisbacen (Autran)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30744"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-05-16"
 ementa: "Divulga a disponibilização do novo Sistema de Gerência de Autorizações do Sisbacen (Autran)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30744"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.744
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2361"
+id: "bcb:comunicado:2361"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2361"
 titulo: "COMUNICADO N. 002361"
-data_publicacao: "1991-04-17"
+data: "1991-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "LANCAMENTO EM CIRCULACAO E CARACTERIS- TICAS DA CEDULA DE DEZ MIL CRUZEIROS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2361"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-17"
 ementa: "LANCAMENTO EM CIRCULACAO E CARACTERIS- TICAS DA CEDULA DE DEZ MIL CRUZEIROS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2361"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002361
 

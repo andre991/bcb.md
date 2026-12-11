@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4392"
+id: "bcb:resolucao:4392"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4392"
 titulo: "Resolução Nº 4.392"
-data_publicacao: "2014-12-19"
+data: "2014-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.922, de 25 de novembro de 2010, que dispõe sobre as aplicações dos recursos dos regimes próprios de previdência social instituídos pela União, Estados, Distrito Federal e Municípios."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4392"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-19"
 ementa: "Altera a Resolução nº 3.922, de 25 de novembro de 2010, que dispõe sobre as aplicações dos recursos dos regimes próprios de previdência social instituídos pela União, Estados, Distrito Federal e Municípios."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4392"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.392
 

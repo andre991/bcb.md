@@ -1,15 +1,20 @@
 ---
-id: "circular-1091"
+id: "bcb:circular:1091"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1091"
 titulo: "Circular Nº 1.091"
-data_publicacao: "1986-11-14"
+data: "1986-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS REGISTRADOS EM MOEDAS ESTRANGEIRAS - RESOLUCAO 432, DE 23/06/77 - CONDICOES PARA CONSTITUICAO - GUIA DE IMPORTACAO, DECLARACAO DE IMPORTACAO E AVISO DE DESEMBOLSO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1091"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-11-14"
 ementa: "DEPOSITOS REGISTRADOS EM MOEDAS ESTRANGEIRAS - RESOLUCAO 432, DE 23/06/77 - CONDICOES PARA CONSTITUICAO - GUIA DE IMPORTACAO, DECLARACAO DE IMPORTACAO E AVISO DE DESEMBOLSO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1091"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.091
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19052"
+id: "bcb:comunicado:19052"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19052"
 titulo: "COMUNICADO N. 019052"
-data_publicacao: "2009-11-09"
+data: "2009-11-09"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19052"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-11-09"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19052"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019052
 

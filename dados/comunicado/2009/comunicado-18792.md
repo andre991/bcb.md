@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18792"
+id: "bcb:comunicado:18792"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18792"
 titulo: "COMUNICADO N. 018792"
-data_publicacao: "2009-08-11"
+data: "2009-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituições financeiras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18792"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-08-11"
 ementa: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituições financeiras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18792"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018792
 

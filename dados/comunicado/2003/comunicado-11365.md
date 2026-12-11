@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11365"
+id: "bcb:comunicado:11365"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11365"
 titulo: "COMUNICADO N. 011365"
-data_publicacao: "2003-09-02"
+data: "2003-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 30 e 31 de agosto e 01 de setembro de 2003."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11365"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-09-02"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 30 e 31 de agosto e 01 de setembro de 2003."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11365"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011365
 

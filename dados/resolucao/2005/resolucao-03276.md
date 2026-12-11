@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3276"
+id: "bcb:resolucao:3276"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3276"
 titulo: "Resolução Nº 3.276"
-data_publicacao: "2005-03-28"
+data: "2005-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a ampliação do grupo de beneficiárias do Pronaf Mulher, no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3276"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-28"
 ementa: "Dispõe sobre a ampliação do grupo de beneficiárias do Pronaf Mulher, no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3276"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.276
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2884"
+id: "bcb:circular:2884"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2884"
 titulo: "Circular Nº 2.884"
-data_publicacao: "1999-05-06"
+data: "1999-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a atuação do Banco Central do Brasil nos mercados de câmbio e de títulos da dívida pública interna."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2884"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-05-06"
 ementa: "Dispõe sobre a atuação do Banco Central do Brasil nos mercados de câmbio e de títulos da dívida pública interna."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2884"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.884
 

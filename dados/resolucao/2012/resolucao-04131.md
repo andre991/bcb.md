@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4131"
+id: "bcb:resolucao:4131"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4131"
 titulo: "Resolução Nº 4.131"
-data_publicacao: "2012-09-05"
+data: "2012-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a renegociação de operações de crédito rural de custeio e investimento contratadas por avicultores não integrados e altera as Resoluções ns. 4.117, 4.118 e 4.119, de 2 de agosto de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4131"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-09-05"
 ementa: "Autoriza a renegociação de operações de crédito rural de custeio e investimento contratadas por avicultores não integrados e altera as Resoluções ns. 4.117, 4.118 e 4.119, de 2 de agosto de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4131"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.131
 

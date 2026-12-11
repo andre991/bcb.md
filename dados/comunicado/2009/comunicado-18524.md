@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18524"
+id: "bcb:comunicado:18524"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18524"
 titulo: "COMUNICADO N. 018524"
-data_publicacao: "2009-05-29"
+data: "2009-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Adeltour Corretora de Câmbio Ltda. e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18524"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-05-29"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Adeltour Corretora de Câmbio Ltda. e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18524"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018524
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2434"
+id: "bcb:carta-circular:2434"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2434"
 titulo: "Carta Circular Nº 2.434"
-data_publicacao: "1994-01-14"
+data: "1994-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "Elenca titulos e subtitulo contabeis a serem computados no limite de diversificacao de risco por cliente."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2434"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-01-14"
 ementa: "Elenca titulos e subtitulo contabeis a serem computados no limite de diversificacao de risco por cliente."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2434"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.434
 

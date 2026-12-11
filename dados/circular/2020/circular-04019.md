@@ -1,15 +1,20 @@
 ---
-id: "circular-4019"
+id: "bcb:circular:4019"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "4019"
 titulo: "Circular N° 4.019"
-data_publicacao: "2020-05-13"
+data: "2020-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.691, de 16 de dezembro de 2013, que dispõe sobre o mercado de câmbio, para aprimorar dispositivos relativos a operações que podem ser realizadas por instituições autorizadas a operar no mercado de câmbio e a correspondentes em operações de câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4019"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-13"
 ementa: "Altera a Circular nº 3.691, de 16 de dezembro de 2013, que dispõe sobre o mercado de câmbio, para aprimorar dispositivos relativos a operações que podem ser realizadas por instituições autorizadas a operar no mercado de câmbio e a correspondentes em operações de câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4019"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 4.019
 

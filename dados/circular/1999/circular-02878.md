@@ -1,15 +1,20 @@
 ---
-id: "circular-2878"
+id: "bcb:circular:2878"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2878"
 titulo: "Circular Nº 2.878"
-data_publicacao: "1999-03-18"
+data: "1999-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o prazo mínimo e explicita os critérios de cálculo para pagamento de juros das Notas do Banco Central do Brasil - Série Especial (NBCE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2878"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-18"
 ementa: "Altera o prazo mínimo e explicita os critérios de cálculo para pagamento de juros das Notas do Banco Central do Brasil - Série Especial (NBCE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2878"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.878
 

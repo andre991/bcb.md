@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25067"
+id: "bcb:comunicado:25067"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25067"
 titulo: "Comunicado Nº 25.067"
-data_publicacao: "2014-01-03"
+data: "2014-01-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na INTL FCStone Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25067"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-01-03"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na INTL FCStone Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25067"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.067
 

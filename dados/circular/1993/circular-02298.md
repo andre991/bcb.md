@@ -1,15 +1,20 @@
 ---
-id: "circular-2298"
+id: "bcb:circular:2298"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2298"
 titulo: "Circular Nº 2.298"
-data_publicacao: "1993-04-14"
+data: "1993-04-14"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA RELAÇÃO DAS INSTITUIÇÕES FINANCEIRAS INTEGRANTES DA NOVA AMOSTRA CONSTITUÍDA PARA FINS DE CÁLCULO DA TR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2298"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-04-14"
 ementa: "DIVULGA RELAÇÃO DAS INSTITUIÇÕES FINANCEIRAS INTEGRANTES DA NOVA AMOSTRA CONSTITUÍDA PARA FINS DE CÁLCULO DA TR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2298"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.298
 

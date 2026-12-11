@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8349"
+id: "bcb:comunicado:8349"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8349"
 titulo: "COMUNICADO N. 008349"
-data_publicacao: "2001-04-10"
+data: "2001-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 07, 08 e 09 de abril de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8349"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-04-10"
 ementa: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 07, 08 e 09 de abril de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8349"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008349
 

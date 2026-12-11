@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5104"
+id: "bcb:resolucao-cmn:5104"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5104"
 titulo: "Resolução CMN N° 5.104"
-data_publicacao: "2023-09-28"
+data: "2023-09-28"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta normas aplicáveis às operações de crédito rural contratadas no âmbito do Fundo de Terras e da Reforma Agrária e do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5104"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-09-28"
 ementa: "Ajusta normas aplicáveis às operações de crédito rural contratadas no âmbito do Fundo de Terras e da Reforma Agrária e do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5104"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.104
 

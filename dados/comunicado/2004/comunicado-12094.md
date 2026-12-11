@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12094"
+id: "bcb:comunicado:12094"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12094"
 titulo: "COMUNICADO N. 012094"
-data_publicacao: "2004-04-28"
+data: "2004-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 27 de abril de 2004."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12094"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-04-28"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 27 de abril de 2004."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12094"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012094
 

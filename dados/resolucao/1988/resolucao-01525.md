@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1525"
+id: "bcb:resolucao:1525"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1525"
 titulo: "Resolução Nº 1.525"
-data_publicacao: "1988-10-26"
+data: "1988-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "OBRIGACOES FINANCEIRAS JUNTO A ENTIDADES OFICIAIS ESTRANGEIRAS - ACORDO COM O CLUBE DE PARIS (AGUED MINUTE OF THE CONSOLIDATION OF THE DEBT OF BRAZIL) - DEPOSITO DOS VALORES NO BANCO CENTRRL, EM MOEDA ESTRANGEIRA CORRESPONDENTE AO VALOR INTEGRAL DAS OPERACOES DE CAMBIO, PARA FINS DE PAGAMENTO DAS OBRIGACOES EXTERNAS DE NATUREZA FINANCEIRA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1525"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-10-26"
 ementa: "OBRIGACOES FINANCEIRAS JUNTO A ENTIDADES OFICIAIS ESTRANGEIRAS - ACORDO COM O CLUBE DE PARIS (AGUED MINUTE OF THE CONSOLIDATION OF THE DEBT OF BRAZIL) - DEPOSITO DOS VALORES NO BANCO CENTRRL, EM MOEDA ESTRANGEIRA CORRESPONDENTE AO VALOR INTEGRAL DAS OPERACOES DE CAMBIO, PARA FINS DE PAGAMENTO DAS OBRIGACOES EXTERNAS DE NATUREZA FINANCEIRA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1525"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.525
 

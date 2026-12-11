@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-691"
+id: "bcb:ato-de-diretor:691"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "691"
 titulo: "Ato de Diretor N° 691"
-data_publicacao: "2024-08-19"
+data: "2024-08-19"
 orgao: "Banco Central do Brasil"
+resumo: "Designa servidores para compor a Comissão que procederá a inquérito na DISBRAVE ADMINISTRADORA DE CONSORCIOS LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=691"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-08-19"
 ementa: "Designa servidores para compor a Comissão que procederá a inquérito na DISBRAVE ADMINISTRADORA DE CONSORCIOS LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=691"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 691
 

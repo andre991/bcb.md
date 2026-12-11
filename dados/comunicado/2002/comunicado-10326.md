@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10326"
+id: "bcb:comunicado:10326"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10326"
 titulo: "COMUNICADO N. 010326"
-data_publicacao: "2002-10-25"
+data: "2002-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para acolhimen- to de propostas de instituições financeiras para venda de Letras Financeiras do Tesouro (LFT)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10326"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-25"
 ementa: "Divulga condições para acolhimen- to de propostas de instituições financeiras para venda de Letras Financeiras do Tesouro (LFT)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10326"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010326
 

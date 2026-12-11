@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1744"
+id: "bcb:resolucao:1744"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1744"
 titulo: "Resolução Nº 1.744"
-data_publicacao: "1990-08-30"
+data: "1990-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO REVOGA NORMATIVOS APLICÁVEIS AO PROGRAMA DE FINANCIAMENTO À PRODUÇÃO PARA EXPORTAÇÃO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1744"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-30"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO REVOGA NORMATIVOS APLICÁVEIS AO PROGRAMA DE FINANCIAMENTO À PRODUÇÃO PARA EXPORTAÇÃO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1744"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.744
 

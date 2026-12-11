@@ -1,15 +1,20 @@
 ---
-id: "circular-1003"
+id: "bcb:circular:1003"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1003"
 titulo: "Circular Nº 1.003"
-data_publicacao: "1986-03-04"
+data: "1986-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Reforma econômica - programa econômico antiinflacionário. Plano cruzado. Medidas complementares. Edição de normativos, visando o disciplinamento do mercado financeiro. Implantação do mercado interbancário. Decreto-lei nº 2.283, de 28/02/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1003"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-03-04"
 ementa: "Reforma econômica - programa econômico antiinflacionário. Plano cruzado. Medidas complementares. Edição de normativos, visando o disciplinamento do mercado financeiro. Implantação do mercado interbancário. Decreto-lei nº 2.283, de 28/02/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1003"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.003
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27066"
+id: "bcb:comunicado:27066"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27066"
 titulo: "Comunicado Nº 27.066"
-data_publicacao: "2015-01-09"
+data: "2015-01-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Standard Chartered Bank (Brasil) S.A. Banco de Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27066"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-01-09"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Standard Chartered Bank (Brasil) S.A. Banco de Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27066"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.066
 

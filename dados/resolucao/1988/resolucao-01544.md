@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1544"
+id: "bcb:resolucao:1544"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1544"
 titulo: "Resolução Nº 1.544"
-data_publicacao: "1988-12-22"
+data: "1988-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "CONTINGENCIAMENTO DO CREDITO AO SETOR PUBLICO - ALTERACAO E INCLUSAO DE NORMAS NA RESOLUCAO 1469, DE 21/03/88 - LIMITACAO DOS EMPRESTIMOS AO SETOR PUBLICO - ALTERACAO DO ITEM III E REVOGACAO DO ITEM I DA RESOLUCAO 1486, DE 25/05/88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1544"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-12-22"
 ementa: "CONTINGENCIAMENTO DO CREDITO AO SETOR PUBLICO - ALTERACAO E INCLUSAO DE NORMAS NA RESOLUCAO 1469, DE 21/03/88 - LIMITACAO DOS EMPRESTIMOS AO SETOR PUBLICO - ALTERACAO DO ITEM III E REVOGACAO DO ITEM I DA RESOLUCAO 1486, DE 25/05/88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1544"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.544
 

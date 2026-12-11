@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42362"
+id: "bcb:comunicado:42362"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42362"
 titulo: "Comunicado N° 42.362"
-data_publicacao: "2024-11-04"
+data: "2024-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Instituição de Pagamento, conforme consta do pedido de autorização para funcionamento de 28.5.2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42362"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-11-04"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Instituição de Pagamento, conforme consta do pedido de autorização para funcionamento de 28.5.2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42362"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.362
 

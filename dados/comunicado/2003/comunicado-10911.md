@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10911"
+id: "bcb:comunicado:10911"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10911"
 titulo: "COMUNICADO N. 010911"
-data_publicacao: "2003-04-08"
+data: "2003-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Sul Financeira S.A.-Crédito, Financiamento e Investimentos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10911"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-04-08"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Sul Financeira S.A.-Crédito, Financiamento e Investimentos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10911"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010911
 

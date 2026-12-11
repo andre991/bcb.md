@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33935"
+id: "bcb:comunicado:33935"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33935"
 titulo: "Comunicado N° 33.935"
-data_publicacao: "2019-08-01"
+data: "2019-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece atualizações no MCR - Documento 5-A, que trata dos requisitos para o cadastramento de operações no Sistema de Operações do Crédito Rural e do Programa de Garantia da Atividade Agropecuária (Sicor), em decorrência da edição da Carta Circular nº 3.965, de 31 de julho de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33935"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-01"
 ementa: "Esclarece atualizações no MCR - Documento 5-A, que trata dos requisitos para o cadastramento de operações no Sistema de Operações do Crédito Rural e do Programa de Garantia da Atividade Agropecuária (Sicor), em decorrência da edição da Carta Circular nº 3.965, de 31 de julho de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33935"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.935
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2145"
+id: "bcb:comunicado:2145"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2145"
 titulo: "COMUNICADO N. 002145"
-data_publicacao: "1990-07-20"
+data: "1990-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS TIPOS DE TRANSFERENCIAS AO EXTE- RIOR SUJEITAS A DEPOSITO NO BANCO CENTRAL SOB O REGIME DA RESOLUCAO N. 1.564 E CIRCU- LAR N. 1.422, AMBAS DE 16.01.89."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2145"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-20"
 ementa: "DIVULGA OS TIPOS DE TRANSFERENCIAS AO EXTE- RIOR SUJEITAS A DEPOSITO NO BANCO CENTRAL SOB O REGIME DA RESOLUCAO N. 1.564 E CIRCU- LAR N. 1.422, AMBAS DE 16.01.89."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2145"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002145
 

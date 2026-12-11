@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43179"
+id: "bcb:comunicado:43179"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43179"
 titulo: "Comunicado N° 43.179"
-data_publicacao: "2025-05-14"
+data: "2025-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 2/6/2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43179"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-05-14"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 2/6/2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43179"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.179
 

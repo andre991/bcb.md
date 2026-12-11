@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2112"
+id: "bcb:carta-circular:2112"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2112"
 titulo: "Carta Circular Nº 2.112"
-data_publicacao: "1990-09-10"
+data: "1990-09-10"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a reposição das linhas de credito especiais de que trata a Circular nº 1.525, de 14.08.89."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2112"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-10"
 ementa: "Estabelece procedimentos para a reposição das linhas de credito especiais de que trata a Circular nº 1.525, de 14.08.89."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2112"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.112
 

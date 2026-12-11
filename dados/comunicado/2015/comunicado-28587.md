@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28587"
+id: "bcb:comunicado:28587"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28587"
 titulo: "Comunicado N° 28.587"
-data_publicacao: "2015-10-07"
+data: "2015-10-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a decretação da liquidação extrajudicial da Previbank S.A. Distribuidora de Títulos e Valores Mobiliários, a nomeação do respectivo liquidante e a indisponibilidade dos bens do controlador e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28587"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-07"
 ementa: "Divulga a decretação da liquidação extrajudicial da Previbank S.A. Distribuidora de Títulos e Valores Mobiliários, a nomeação do respectivo liquidante e a indisponibilidade dos bens do controlador e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28587"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.587
 

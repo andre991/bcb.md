@@ -1,15 +1,20 @@
 ---
-id: "circular-1830"
+id: "bcb:circular:1830"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1830"
 titulo: "Circular Nº 1.830"
-data_publicacao: "1990-10-25"
+data: "1990-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "INCLUSAO DAS COOPERATIVAS DE ECONOMIA E DE CREDITOMUTUO E DE CREDITO POPULAR NO CONTINGENCIAMENTO DE QUE TRATA A RESOLUCAO 1715, DE 29/05/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1830"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-10-25"
 ementa: "INCLUSAO DAS COOPERATIVAS DE ECONOMIA E DE CREDITOMUTUO E DE CREDITO POPULAR NO CONTINGENCIAMENTO DE QUE TRATA A RESOLUCAO 1715, DE 29/05/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1830"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.830
 

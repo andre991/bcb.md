@@ -1,15 +1,20 @@
 ---
-id: "circular-794"
+id: "bcb:circular:794"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "794"
 titulo: "Circular Nº 794"
-data_publicacao: "1983-07-07"
+data: "1983-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "ARRECADACAO DE TRIBUTOS FEDERAIS - ALTERACAO NA SISTEMATICA DE REPASSES AO BANCO DO BRASIL S/A."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=794"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-07-07"
 ementa: "ARRECADACAO DE TRIBUTOS FEDERAIS - ALTERACAO NA SISTEMATICA DE REPASSES AO BANCO DO BRASIL S/A."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=794"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 794
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39409"
+id: "bcb:comunicado:39409"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39409"
 titulo: "Comunicado N° 39.409"
-data_publicacao: "2022-11-11"
+data: "2022-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39409"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-11"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39409"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.409
 

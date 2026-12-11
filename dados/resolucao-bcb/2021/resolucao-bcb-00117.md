@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-117"
+id: "bcb:resolucao-bcb:117"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "117"
 titulo: "Resolução BCB N° 117"
-data_publicacao: "2021-07-21"
+data: "2021-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 32, de 29 de outubro de 2020, que estabelece os requisitos técnicos e procedimentos operacionais para a implementação no País do Sistema Financeiro Aberto (Open Banking)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=117"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-07-21"
 ementa: "Altera a Resolução BCB nº 32, de 29 de outubro de 2020, que estabelece os requisitos técnicos e procedimentos operacionais para a implementação no País do Sistema Financeiro Aberto (Open Banking)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=117"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 117
 

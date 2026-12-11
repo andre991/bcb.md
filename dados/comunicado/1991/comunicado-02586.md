@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2586"
+id: "bcb:comunicado:2586"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2586"
 titulo: "COMUNICADO N. 002586"
-data_publicacao: "1991-11-06"
+data: "1991-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA O FATOR DIARIO DE REMUNERACAO DOS SALDOS DAS CONTAS DE DEPOSITO ESPE- CIAL REMUNERADO DECORRENTES DA CONVER- SAO DOS CRUZADOS NOVOS EM CRUZEIROS DE QUE TRATA A CIRCULAR N. 2.001, DE 06.08.91, PARA O DIA 08 DE NOVEMBRO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2586"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-06"
 ementa: "DIVULGA O FATOR DIARIO DE REMUNERACAO DOS SALDOS DAS CONTAS DE DEPOSITO ESPE- CIAL REMUNERADO DECORRENTES DA CONVER- SAO DOS CRUZADOS NOVOS EM CRUZEIROS DE QUE TRATA A CIRCULAR N. 2.001, DE 06.08.91, PARA O DIA 08 DE NOVEMBRO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2586"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002586
 

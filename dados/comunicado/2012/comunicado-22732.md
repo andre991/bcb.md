@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22732"
+id: "bcb:comunicado:22732"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22732"
 titulo: "Comunicado Nº 22.732"
-data_publicacao: "2012-07-16"
+data: "2012-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a liberação da funcionalidade de Correção Online e a permanência, no Sistema de Informações de Créditos (SCR), da obrigatoriedade de cadastramento das decisões judiciais e dos vícios de contratos e de marcação de informações negativas acima de 5 (cinco) anos, para o documento de código 3040, de que trata a Carta Circular nº 3.540, de 23 de fevereiro de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22732"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-07-16"
 ementa: "Comunica a liberação da funcionalidade de Correção Online e a permanência, no Sistema de Informações de Créditos (SCR), da obrigatoriedade de cadastramento das decisões judiciais e dos vícios de contratos e de marcação de informações negativas acima de 5 (cinco) anos, para o documento de código 3040, de que trata a Carta Circular nº 3.540, de 23 de fevereiro de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22732"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.732
 

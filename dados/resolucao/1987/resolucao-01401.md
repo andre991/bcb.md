@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1401"
+id: "bcb:resolucao:1401"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1401"
 titulo: "Resolução Nº 1.401"
-data_publicacao: "1987-09-30"
+data: "1987-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA FINANCEIRO NACIONAL - TRIBUTACAO DE TITULOS E APLICACOES FINANCEIRAS - PROPOSTA DE ALTERACAO DOS ITENS I A IV, VI, IX, XIV E XXIII, DA RESOLUCAO 1395, DE 22/09/87 - REVOGACAO DAS RESOLUCOES 1242, DE 31/12/86, 1246, DE 14/01/87, 1381, DE 27/08/87, 1386, DE 27/08/87 E 1395, DE 22/09/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1401"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-09-30"
 ementa: "SISTEMA FINANCEIRO NACIONAL - TRIBUTACAO DE TITULOS E APLICACOES FINANCEIRAS - PROPOSTA DE ALTERACAO DOS ITENS I A IV, VI, IX, XIV E XXIII, DA RESOLUCAO 1395, DE 22/09/87 - REVOGACAO DAS RESOLUCOES 1242, DE 31/12/86, 1246, DE 14/01/87, 1381, DE 27/08/87, 1386, DE 27/08/87 E 1395, DE 22/09/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1401"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.401
 

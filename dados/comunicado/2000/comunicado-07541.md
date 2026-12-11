@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7541"
+id: "bcb:comunicado:7541"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7541"
 titulo: "COMUNICADO N. 007541"
-data_publicacao: "2000-05-17"
+data: "2000-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na BV Leasing _ Arrendamento Mercantil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7541"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-05-17"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na BV Leasing _ Arrendamento Mercantil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7541"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007541
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14230"
+id: "bcb:comunicado:14230"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14230"
 titulo: "COMUNICADO N. 014230"
-data_publicacao: "2006-03-02"
+data: "2006-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural Centro Serra - Sicredi Centro Serra, em transformação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14230"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-02"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural Centro Serra - Sicredi Centro Serra, em transformação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14230"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014230
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3750"
+id: "bcb:carta-circular:3750"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3750"
 titulo: "Carta Circular N° 3.750"
-data_publicacao: "2016-01-25"
+data: "2016-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Cria títulos e subtítulos, e altera o nome e a função de títulos contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3750"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-01-25"
 ementa: "Cria títulos e subtítulos, e altera o nome e a função de títulos contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3750"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.750
 

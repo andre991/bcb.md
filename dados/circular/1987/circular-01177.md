@@ -1,15 +1,20 @@
 ---
-id: "circular-1177"
+id: "bcb:circular:1177"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1177"
 titulo: "Circular Nº 1.177"
-data_publicacao: "1987-06-03"
+data: "1987-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS DE POUPANCA - CADERNETA VINCULADA - RESOLUCAO 1298, DE 26/03/87 - ESTABELECE LIMITE PARA O CREDITO HABITACIONAL PREVISTO NO ITEM II DA RESOLUCAO 1298, DE 26/03/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1177"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-06-03"
 ementa: "DEPOSITOS DE POUPANCA - CADERNETA VINCULADA - RESOLUCAO 1298, DE 26/03/87 - ESTABELECE LIMITE PARA O CREDITO HABITACIONAL PREVISTO NO ITEM II DA RESOLUCAO 1298, DE 26/03/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1177"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.177
 

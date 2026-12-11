@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3526"
+id: "bcb:resolucao:3526"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3526"
 titulo: "Resolução Nº 3.526"
-data_publicacao: "2007-12-20"
+data: "2007-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o estabelecimento de alíquotas de adicional do Programa de Garantia da Atividade Agropecuária (Proagro) para enquadramento no programa de operações de custeio agrícola de amendoim, ameixa, nectarina, pêra e pêssego, observadas as condições do Zoneamento Agrícola de Risco Climático."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3526"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-12-20"
 ementa: "Dispõe sobre o estabelecimento de alíquotas de adicional do Programa de Garantia da Atividade Agropecuária (Proagro) para enquadramento no programa de operações de custeio agrícola de amendoim, ameixa, nectarina, pêra e pêssego, observadas as condições do Zoneamento Agrícola de Risco Climático."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3526"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.526
 

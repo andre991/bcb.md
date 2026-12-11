@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32039"
+id: "bcb:comunicado:32039"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32039"
 titulo: "Comunicado N° 32.039"
-data_publicacao: "2018-05-15"
+data: "2018-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da BB Administradora de Consórcios S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32039"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-15"
 ementa: "Divulga Declaração de Propósito de responsabilidade da BB Administradora de Consórcios S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32039"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.039
 

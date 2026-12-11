@@ -1,15 +1,20 @@
 ---
-id: "circular-872"
+id: "bcb:circular:872"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "872"
 titulo: "Circular Nº 872"
-data_publicacao: "1984-08-09"
+data: "1984-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas complementares sobre o crescimento do saldo das operações das instituições financeiras e sociedades de arrendamento mercantil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=872"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-08-09"
 ementa: "Baixa normas complementares sobre o crescimento do saldo das operações das instituições financeiras e sociedades de arrendamento mercantil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=872"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 872
 

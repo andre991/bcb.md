@@ -1,15 +1,20 @@
 ---
-id: "circular-1568"
+id: "bcb:circular:1568"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1568"
 titulo: "Circular Nº 1.568"
-data_publicacao: "1990-01-26"
+data: "1990-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERACAO DAS NORMAS CONTABEIS SOBRE FUSAO, INCORPORACAO E CISAO - REVISAO DA CIRCULAR 1456, DE 09/03/89 (REVOGACAO)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1568"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-01-26"
 ementa: "ALTERACAO DAS NORMAS CONTABEIS SOBRE FUSAO, INCORPORACAO E CISAO - REVISAO DA CIRCULAR 1456, DE 09/03/89 (REVOGACAO)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1568"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.568
 

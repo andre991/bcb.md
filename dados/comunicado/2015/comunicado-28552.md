@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28552"
+id: "bcb:comunicado:28552"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28552"
 titulo: "Comunicado N° 28.552"
-data_publicacao: "2015-09-30"
+data: "2015-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica os períodos de realização de testes de envio dos arquivos relativos ao documento 2300 - Captações de Recursos no Exterior, de que trata a Circular nº 3.737, de 4 de dezembro de 2014, e de solicitação antecipada de inclusão de credores no ambiente de produção."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28552"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-09-30"
 ementa: "Comunica os períodos de realização de testes de envio dos arquivos relativos ao documento 2300 - Captações de Recursos no Exterior, de que trata a Circular nº 3.737, de 4 de dezembro de 2014, e de solicitação antecipada de inclusão de credores no ambiente de produção."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28552"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.552
 

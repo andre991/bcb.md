@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10968"
+id: "bcb:comunicado:10968"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10968"
 titulo: "COMUNICADO N. 010968"
-data_publicacao: "2003-04-25"
+data: "2003-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios de avaliação e inspeção e padrões de apresentação de relatórios resultantes da atividade de supervisão das cooperativas filiadas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10968"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-04-25"
 ementa: "Estabelece critérios de avaliação e inspeção e padrões de apresentação de relatórios resultantes da atividade de supervisão das cooperativas filiadas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10968"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010968
 

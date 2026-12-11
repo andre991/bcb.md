@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35091"
+id: "bcb:comunicado:35091"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35091"
 titulo: "Comunicado N° 35.091"
-data_publicacao: "2020-01-29"
+data: "2020-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco CNH Industrial Capital S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35091"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-01-29"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco CNH Industrial Capital S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35091"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.091
 

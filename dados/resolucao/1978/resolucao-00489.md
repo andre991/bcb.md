@@ -1,15 +1,20 @@
 ---
-id: "resolucao-489"
+id: "bcb:resolucao:489"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "489"
 titulo: "Resolução Nº 489"
-data_publicacao: "1978-08-16"
+data: "1978-08-16"
 orgao: "Banco Central do Brasil"
+resumo: "CUSTEIO AGRICOLA - LIBERACAO PARCIAL DE GARANTIAS - CONCESSAO DE FINANCIAMENTOS COMPLEMENTARES - O PENHOR DE SAFRAS, NOS CASOS DE CUSTEIO AGRICOLA, SERA CONSTITUIDO PROPORCIONALMENTE AO LIMITE DE ADIANTAMENTO AUTORIZADO PELA CIRCULAR 366, DE 27/02/78 - ESQUEMA PERCENTUAL PARA LIMITE DE GARANTIA E MARGEM RESIDUAL - GARANTIA E ALTERACAO DO ITEM V DA RESOLUCAO 416, DE 26/01/77."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=489"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-08-16"
 ementa: "CUSTEIO AGRICOLA - LIBERACAO PARCIAL DE GARANTIAS - CONCESSAO DE FINANCIAMENTOS COMPLEMENTARES - O PENHOR DE SAFRAS, NOS CASOS DE CUSTEIO AGRICOLA, SERA CONSTITUIDO PROPORCIONALMENTE AO LIMITE DE ADIANTAMENTO AUTORIZADO PELA CIRCULAR 366, DE 27/02/78 - ESQUEMA PERCENTUAL PARA LIMITE DE GARANTIA E MARGEM RESIDUAL - GARANTIA E ALTERACAO DO ITEM V DA RESOLUCAO 416, DE 26/01/77."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=489"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 489
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18716"
+id: "bcb:comunicado:18716"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18716"
 titulo: "COMUNICADO N. 018716"
-data_publicacao: "2009-07-20"
+data: "2009-07-20"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18716"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-20"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18716"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018716
 

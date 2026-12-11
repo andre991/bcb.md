@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10591"
+id: "bcb:comunicado:10591"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10591"
 titulo: "COMUNICADO N. 010591"
-data_publicacao: "2003-01-02"
+data: "2003-01-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operação de compra de títulos com com- promisso de revenda ao Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10591"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-01-02"
 ementa: "Divulga condições para a realização de operação de compra de títulos com com- promisso de revenda ao Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10591"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010591
 

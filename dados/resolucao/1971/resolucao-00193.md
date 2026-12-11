@@ -1,15 +1,20 @@
 ---
-id: "resolucao-193"
+id: "bcb:resolucao:193"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "193"
 titulo: "Resolução Nº 193"
-data_publicacao: "1971-11-04"
+data: "1971-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "TRANSAMAZONICA - ABERTURA DE AGENCIAS BANCARIAS. REGULAMENTA A CONCORRENCIA ENTRE BANCOS, DE CAPITAL ABERTO, OBJETIVANDO ADQUIRIR DEZ CARTAS-PATENTES PARA INSTALAR AGENCIAS BANCARIAS AO LONGO DA RODOVIA TRANSAMAZONICA, COMO FORMA DE APOIO AOS NUCLEOS URBANOS. POLOS DE DESENVOLVIMENTO. E COMPLEMENTANDO O PIN. PROGRAMA DE INTEGRACAO NACIONAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=193"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-11-04"
 ementa: "TRANSAMAZONICA - ABERTURA DE AGENCIAS BANCARIAS. REGULAMENTA A CONCORRENCIA ENTRE BANCOS, DE CAPITAL ABERTO, OBJETIVANDO ADQUIRIR DEZ CARTAS-PATENTES PARA INSTALAR AGENCIAS BANCARIAS AO LONGO DA RODOVIA TRANSAMAZONICA, COMO FORMA DE APOIO AOS NUCLEOS URBANOS. POLOS DE DESENVOLVIMENTO. E COMPLEMENTANDO O PIN. PROGRAMA DE INTEGRACAO NACIONAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=193"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 193
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38265"
+id: "bcb:comunicado:38265"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38265"
 titulo: "Comunicado N° 38.265"
-data_publicacao: "2022-01-31"
+data: "2022-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições para a realização de operações compromissadas conjugadas com instituições credenciadas a operar como dealers com o Demab."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38265"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-01-31"
 ementa: "Divulga as condições para a realização de operações compromissadas conjugadas com instituições credenciadas a operar como dealers com o Demab."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38265"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.265
 

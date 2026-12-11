@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20196"
+id: "bcb:comunicado:20196"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20196"
 titulo: "COMUNICADO N. 020196"
-data_publicacao: "2010-10-05"
+data: "2010-10-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituições financeiras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20196"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-10-05"
 ementa: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituições financeiras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20196"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020196
 

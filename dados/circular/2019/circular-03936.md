@@ -1,15 +1,20 @@
 ---
-id: "circular-3936"
+id: "bcb:circular:3936"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3936"
 titulo: "Circular N° 3.936"
-data_publicacao: "2019-04-04"
+data: "2019-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.432, de 3 de fevereiro de 2009, que dispõe sobre a constituição e o funcionamento de grupos de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3936"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-04"
 ementa: "Altera a Circular nº 3.432, de 3 de fevereiro de 2009, que dispõe sobre a constituição e o funcionamento de grupos de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3936"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.936
 

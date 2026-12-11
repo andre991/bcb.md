@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2428"
+id: "bcb:carta-circular:2428"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2428"
 titulo: "Carta Circular Nº 2.428"
-data_publicacao: "1993-12-23"
+data: "1993-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Cria titulo e subtitulos no COSIF e esclarece sobre a contabilizacao de aplicacoes pelos Fundos de Investimento em \"Commodities\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2428"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-23"
 ementa: "Cria titulo e subtitulos no COSIF e esclarece sobre a contabilizacao de aplicacoes pelos Fundos de Investimento em \"Commodities\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2428"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.428
 

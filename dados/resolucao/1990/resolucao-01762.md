@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1762"
+id: "bcb:resolucao:1762"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1762"
 titulo: "Resolução Nº 1.762"
-data_publicacao: "1990-10-31"
+data: "1990-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90 ESTABELECE E CONSOLIDA NORMAS SOBRE CESSÕES DE CRÉDITO ENTRE INSTITUIÇÕES FINANCEIRAS E SOCIEDADES DE ARRENDAMENTO MERCANTIL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1762"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-10-31"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90 ESTABELECE E CONSOLIDA NORMAS SOBRE CESSÕES DE CRÉDITO ENTRE INSTITUIÇÕES FINANCEIRAS E SOCIEDADES DE ARRENDAMENTO MERCANTIL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1762"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.762
 

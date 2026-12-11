@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2436"
+id: "bcb:comunicado:2436"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2436"
 titulo: "COMUNICADO N. 002436"
-data_publicacao: "1991-06-27"
+data: "1991-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "DISPENSA DO DEPOSITO NO BANCO CENTRAL, SOB O REGIME DA RESOLUCAO N. 1.564, DE 16.01.89 E CIRCULAR N. 1.686, DE 20.04.90, AS OPERACOES QUE ESPECIFICA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2436"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-27"
 ementa: "DISPENSA DO DEPOSITO NO BANCO CENTRAL, SOB O REGIME DA RESOLUCAO N. 1.564, DE 16.01.89 E CIRCULAR N. 1.686, DE 20.04.90, AS OPERACOES QUE ESPECIFICA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2436"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002436
 

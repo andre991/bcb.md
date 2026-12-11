@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25190"
+id: "bcb:comunicado:25190"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25190"
 titulo: "Comunicado Nº 25.190"
-data_publicacao: "2014-01-29"
+data: "2014-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da LC Administradora de Consórcios Ltda, a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens do controlador e do ex-administrador."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25190"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-01-29"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da LC Administradora de Consórcios Ltda, a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens do controlador e do ex-administrador."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25190"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.190
 

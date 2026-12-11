@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-693"
+id: "bcb:ato-de-diretor:693"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "693"
 titulo: "Ato de Diretor N° 693"
-data_publicacao: "2025-03-07"
+data: "2025-03-07"
 orgao: "Banco Central do Brasil"
+resumo: "Designação de servidores para compor a Comissão que procederá a inquérito na VKN ADMINISTRADORA DE CONSÓRCIO LTDA. – Em Liquidação Extrajudicial"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=693"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-03-07"
 ementa: "Designação de servidores para compor a Comissão que procederá a inquérito na VKN ADMINISTRADORA DE CONSÓRCIO LTDA. – Em Liquidação Extrajudicial"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=693"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 693
 

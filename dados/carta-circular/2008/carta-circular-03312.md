@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3312"
+id: "bcb:carta-circular:3312"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3312"
 titulo: "Carta Circular Nº 3.312"
-data_publicacao: "2008-04-28"
+data: "2008-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos para a remessa das informações relativas às exposições de que trata a Circular nº 3.381, de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3312"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-04-28"
 ementa: "Dispõe sobre os procedimentos para a remessa das informações relativas às exposições de que trata a Circular nº 3.381, de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3312"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.312
 

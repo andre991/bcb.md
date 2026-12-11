@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7990"
+id: "bcb:comunicado:7990"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7990"
 titulo: "COMUNICADO N. 007990"
-data_publicacao: "2000-11-14"
+data: "2000-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "Informa o funcionamento, em regime de plantao, das mesas de operacoes do De- partamento de Operacoes das Reservas In- ternacionais - DEPIN, no feriado distri- TAL DE 30.11.2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7990"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-11-14"
 ementa: "Informa o funcionamento, em regime de plantao, das mesas de operacoes do De- partamento de Operacoes das Reservas In- ternacionais - DEPIN, no feriado distri- TAL DE 30.11.2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7990"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007990
 

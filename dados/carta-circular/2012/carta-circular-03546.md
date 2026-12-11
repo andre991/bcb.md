@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3546"
+id: "bcb:carta-circular:3546"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3546"
 titulo: "Carta Circular Nº 3.546"
-data_publicacao: "2012-04-11"
+data: "2012-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos relativos à prestação das informações das aplicações em crédito rural amparadas na Circular nº 3.573, de 2012, e altera o Documento 24 do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3546"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-11"
 ementa: "Divulga os procedimentos relativos à prestação das informações das aplicações em crédito rural amparadas na Circular nº 3.573, de 2012, e altera o Documento 24 do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3546"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.546
 

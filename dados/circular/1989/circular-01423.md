@@ -1,15 +1,20 @@
 ---
-id: "circular-1423"
+id: "bcb:circular:1423"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1423"
 titulo: "Circular Nº 1.423"
-data_publicacao: "1989-01-18"
+data: "1989-01-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os limites para a realização de operações compromissadas de que trata o regulamento anexo a Resolução nº 1.088/1986."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1423"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-01-18"
 ementa: "Altera os limites para a realização de operações compromissadas de que trata o regulamento anexo a Resolução nº 1.088/1986."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1423"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.423
 

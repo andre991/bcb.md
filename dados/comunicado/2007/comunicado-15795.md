@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15795"
+id: "bcb:comunicado:15795"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15795"
 titulo: "COMUNICADO N. 015795"
-data_publicacao: "2007-06-18"
+data: "2007-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de BRB - Banco de Brásilia S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15795"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-06-18"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de BRB - Banco de Brásilia S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15795"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015795
 

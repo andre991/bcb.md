@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5006"
+id: "bcb:resolucao-cmn:5006"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5006"
 titulo: "Resolução CMN N° 5.006"
-data_publicacao: "2022-03-24"
+data: "2022-03-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a Letra de Crédito do Agronegócio (LCA)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5006"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-24"
 ementa: "Dispõe sobre a Letra de Crédito do Agronegócio (LCA)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5006"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.006
 

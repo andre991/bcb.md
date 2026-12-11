@@ -1,15 +1,20 @@
 ---
-id: "circular-2935"
+id: "bcb:circular:2935"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2935"
 titulo: "Circular Nº 2.935"
-data_publicacao: "1999-10-11"
+data: "1999-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga instruções relativas às regras do contingenciamento do crédito ao setor público e aos limites para a realização de novas operações."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2935"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-11"
 ementa: "Divulga instruções relativas às regras do contingenciamento do crédito ao setor público e aos limites para a realização de novas operações."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2935"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.935
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-823"
+id: "bcb:circular:823"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "823"
 titulo: "Circular Nº 823"
-data_publicacao: "1983-10-14"
+data: "1983-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "BANCO INTERNACIONAL PARA RECONSTRUCAO E DESENVOLVIMENTO (BIRD) - CONTRATO DE EMPRESTIMO 317/BR - PROGRAMA AGROINDUSTRIA (PAGRI) - LIBERACAO DA CONTRAPARTIDA OBRIGATORIA DOS AGENTES FINANCEIROS NOS FINANCIAMENTOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=823"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-10-14"
 ementa: "BANCO INTERNACIONAL PARA RECONSTRUCAO E DESENVOLVIMENTO (BIRD) - CONTRATO DE EMPRESTIMO 317/BR - PROGRAMA AGROINDUSTRIA (PAGRI) - LIBERACAO DA CONTRAPARTIDA OBRIGATORIA DOS AGENTES FINANCEIROS NOS FINANCIAMENTOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=823"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 823
 

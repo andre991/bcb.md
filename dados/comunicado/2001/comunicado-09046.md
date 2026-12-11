@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9046"
+id: "bcb:comunicado:9046"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9046"
 titulo: "COMUNICADO N. 009046"
-data_publicacao: "2001-11-26"
+data: "2001-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às instituições financeiras e bolsas de valores comunicação de autoridade judiciária referente a liberação da indisponibilidade dos bens de ex-administrador do Banco do Estado do Piauí - S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9046"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-11-26"
 ementa: "Transmite às instituições financeiras e bolsas de valores comunicação de autoridade judiciária referente a liberação da indisponibilidade dos bens de ex-administrador do Banco do Estado do Piauí - S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9046"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009046
 

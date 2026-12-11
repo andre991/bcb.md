@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2297"
+id: "bcb:comunicado:2297"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2297"
 titulo: "COMUNICADO N. 002297"
-data_publicacao: "1991-02-02"
+data: "1991-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA A SE- REM APLICADOS ATE 07 DE FEVEREIRO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2297"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-02"
 ementa: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA A SE- REM APLICADOS ATE 07 DE FEVEREIRO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2297"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002297
 

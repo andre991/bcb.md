@@ -1,15 +1,20 @@
 ---
-id: "circular-1422"
+id: "bcb:circular:1422"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1422"
 titulo: "Circular Nº 1.422"
-data_publicacao: "1989-01-16"
+data: "1989-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece que estão sujeitas a depósito, nos termos da Resolução nº 1.564/1989, as operações de câmbio de natureza financeira a serem indicadas, em cada caso, quando do seu registro no SISBACEN/CÂMBIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1422"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-01-16"
 ementa: "Estabelece que estão sujeitas a depósito, nos termos da Resolução nº 1.564/1989, as operações de câmbio de natureza financeira a serem indicadas, em cada caso, quando do seu registro no SISBACEN/CÂMBIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1422"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.422
 

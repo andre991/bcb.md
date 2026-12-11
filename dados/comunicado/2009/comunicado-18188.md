@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18188"
+id: "bcb:comunicado:18188"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18188"
 titulo: "COMUNICADO N. 018188"
-data_publicacao: "2009-03-17"
+data: "2009-03-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco do Estado Pará S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18188"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-17"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco do Estado Pará S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18188"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018188
 

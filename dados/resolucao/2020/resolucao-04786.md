@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4786"
+id: "bcb:resolucao:4786"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4786"
 titulo: "Resolução N° 4.786"
-data_publicacao: "2020-03-23"
+data: "2020-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza o Banco Central do Brasil a conceder operações de empréstimo por meio de Linha Temporária Especial de Liquidez."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4786"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-23"
 ementa: "Autoriza o Banco Central do Brasil a conceder operações de empréstimo por meio de Linha Temporária Especial de Liquidez."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4786"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.786
 

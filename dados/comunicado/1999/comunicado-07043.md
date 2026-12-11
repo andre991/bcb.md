@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7043"
+id: "bcb:comunicado:7043"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7043"
 titulo: "COMUNICADO N. 007043"
-data_publicacao: "1999-11-09"
+data: "1999-11-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 06, 07 e 08 de novembro de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7043"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-09"
 ementa: "Divulga as Taxas Basicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 06, 07 e 08 de novembro de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7043"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007043
 

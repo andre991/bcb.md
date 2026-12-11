@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36124"
+id: "bcb:comunicado:36124"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36124"
 titulo: "Comunicado N° 36.124"
-data_publicacao: "2020-09-01"
+data: "2020-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 29, 30 e 31 de agosto de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36124"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-09-01"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 29, 30 e 31 de agosto de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36124"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.124
 

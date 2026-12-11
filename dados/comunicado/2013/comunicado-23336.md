@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23336"
+id: "bcb:comunicado:23336"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23336"
 titulo: "Comunicado Nº 23.336"
-data_publicacao: "2013-01-04"
+data: "2013-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "Designa substituto de liquidante, por motivo de afastamento temporário do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23336"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-04"
 ementa: "Designa substituto de liquidante, por motivo de afastamento temporário do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23336"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.336
 

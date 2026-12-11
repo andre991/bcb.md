@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-185"
+id: "bcb:instrucao-normativa-bcb:185"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "185"
 titulo: "Instrução Normativa BCB N° 185"
-data_publicacao: "2021-11-19"
+data: "2021-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 160, de 1º de outubro de 2021, que dispõe sobre os limites de valor para as transações no âmbito do Pix, para ajustar dispositivos relativos ao estabelecimento de limites de valor por período e à funcionalidade para gestão de limites."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=185"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-11-19"
 ementa: "Altera a Instrução Normativa BCB nº 160, de 1º de outubro de 2021, que dispõe sobre os limites de valor para as transações no âmbito do Pix, para ajustar dispositivos relativos ao estabelecimento de limites de valor por período e à funcionalidade para gestão de limites."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=185"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 185
 

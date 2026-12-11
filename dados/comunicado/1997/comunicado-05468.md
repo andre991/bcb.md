@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5468"
+id: "bcb:comunicado:5468"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5468"
 titulo: "COMUNICADO N. 005468"
-data_publicacao: "1997-01-23"
+data: "1997-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 22 de janeiro de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5468"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-23"
 ementa: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 22 de janeiro de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5468"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005468
 

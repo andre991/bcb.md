@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-258"
+id: "bcb:ato-do-presidente:258"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "258"
 titulo: "ATO-PRESI N. 000258"
-data_publicacao: "1995-05-12"
+data: "1995-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. JOSE VIEIRA ASSUMPCAO das funcoes de liquidante da BANCO ATLANTIS S.A., ora sob regime de liquidacao extrajudicial, com sede na cidade do Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=258"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-12"
 ementa: "I - dispensar o Sr. JOSE VIEIRA ASSUMPCAO das funcoes de liquidante da BANCO ATLANTIS S.A., ora sob regime de liquidacao extrajudicial, com sede na cidade do Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=258"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000258
 

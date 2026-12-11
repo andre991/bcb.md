@@ -1,14 +1,18 @@
 ---
-id: "comunicado-conjunto-46"
+id: "bcb:comunicado-conjunto:46"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado Conjunto"
 numero: "46"
 titulo: "COMUNICADO-CONJUNTO N. 000046"
-data_publicacao: "1993-08-11"
+data: "1993-08-11"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado%20Conjunto&numero=46"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-08-11"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado%20Conjunto&numero=46"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO-CONJUNTO N. 000046
 

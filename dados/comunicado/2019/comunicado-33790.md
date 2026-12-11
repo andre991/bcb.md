@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33790"
+id: "bcb:comunicado:33790"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33790"
 titulo: "Comunicado N° 33.790"
-data_publicacao: "2019-06-28"
+data: "2019-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o percentual e o limite máximo de taxa de juros para os contratos firmados a taxas prefixadas no âmbito do Sistema Financeiro da Habitação (SFH) com vigência em julho de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33790"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-06-28"
 ementa: "Divulga o percentual e o limite máximo de taxa de juros para os contratos firmados a taxas prefixadas no âmbito do Sistema Financeiro da Habitação (SFH) com vigência em julho de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33790"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.790
 

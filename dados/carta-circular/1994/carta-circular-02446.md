@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2446"
+id: "bcb:carta-circular:2446"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2446"
 titulo: "Carta Circular Nº 2.446"
-data_publicacao: "1994-03-24"
+data: "1994-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteracao no valor-limite dos cheques trocados nas sessoes especificas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2446"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-24"
 ementa: "Divulga alteracao no valor-limite dos cheques trocados nas sessoes especificas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2446"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.446
 

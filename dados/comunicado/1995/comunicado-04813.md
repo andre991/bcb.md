@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4813"
+id: "bcb:comunicado:4813"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4813"
 titulo: "COMUNICADO N. 004813"
-data_publicacao: "1995-10-03"
+data: "1995-10-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF refe- rentes aos dias 30 de setembro, 01 e 02 de outubro de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4813"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-10-03"
 ementa: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF refe- rentes aos dias 30 de setembro, 01 e 02 de outubro de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4813"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004813
 

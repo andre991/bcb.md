@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-732"
+id: "bcb:ato-do-presidente:732"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "732"
 titulo: "ATO-PRESI N. 000732"
-data_publicacao: "1997-09-10"
+data: "1997-09-10"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. LUIZ FERNANDO MENEZES NEIVA das funcoes de liquidante das empresas BANCO DE CREDITO COMERCIAL S.A. (CGC n. 60.633.294/0001-10), BELL EMPREENDIMENTOS E PARTICIPACOES LTDA. (CGC n. 27.924.042/0001-75), BETA CORRETORA DE CAMBIO E VALORES MOBILIARIOS S.A. (CGC n. 33.837.568/0001-10), COROA ADMINISTRACAO E PARTICIPACOES LTDA. (CGC n. 30.262.042/0001-61) e COROA S.A. DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS (CGC n. 33.860.925/0001-61), todas em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=732"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-10"
 ementa: "I - dispensar o Sr. LUIZ FERNANDO MENEZES NEIVA das funcoes de liquidante das empresas BANCO DE CREDITO COMERCIAL S.A. (CGC n. 60.633.294/0001-10), BELL EMPREENDIMENTOS E PARTICIPACOES LTDA. (CGC n. 27.924.042/0001-75), BETA CORRETORA DE CAMBIO E VALORES MOBILIARIOS S.A. (CGC n. 33.837.568/0001-10), COROA ADMINISTRACAO E PARTICIPACOES LTDA. (CGC n. 30.262.042/0001-61) e COROA S.A. DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS (CGC n. 33.860.925/0001-61), todas em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=732"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000732
 

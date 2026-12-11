@@ -1,15 +1,20 @@
 ---
-id: "resolucao-11"
+id: "bcb:resolucao:11"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "11"
 titulo: "Resolução Nº 11"
-data_publicacao: "1965-12-20"
+data: "1965-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "COOPERATIVAS DE CREDITO OU COM SECAO DE CREDITO - NORMAS PARA O FUNCIONAMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=11"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1965-12-20"
 ementa: "COOPERATIVAS DE CREDITO OU COM SECAO DE CREDITO - NORMAS PARA O FUNCIONAMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=11"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 11
 

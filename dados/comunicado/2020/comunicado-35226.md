@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35226"
+id: "bcb:comunicado:35226"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35226"
 titulo: "Comunicado N° 35.226"
-data_publicacao: "2020-02-26"
+data: "2020-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35226"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-02-26"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35226"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.226
 

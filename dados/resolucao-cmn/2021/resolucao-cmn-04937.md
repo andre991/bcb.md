@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4937"
+id: "bcb:resolucao-cmn:4937"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4937"
 titulo: "Resolução CMN N° 4.937"
-data_publicacao: "2021-07-29"
+data: "2021-07-29"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre operações de crédito contratadas no âmbito do Programa de Estímulo ao Crédito pelas instituições que especifica."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4937"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-07-29"
 ementa: "Dispõe sobre operações de crédito contratadas no âmbito do Programa de Estímulo ao Crédito pelas instituições que especifica."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4937"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.937
 

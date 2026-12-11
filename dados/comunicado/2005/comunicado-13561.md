@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13561"
+id: "bcb:comunicado:13561"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13561"
 titulo: "COMUNICADO N. 013561"
-data_publicacao: "2005-07-26"
+data: "2005-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de representantes de instituições financeiras ou assemelhadas sediadas no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13561"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-07-26"
 ementa: "Divulga nomes de representantes de instituições financeiras ou assemelhadas sediadas no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13561"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013561
 

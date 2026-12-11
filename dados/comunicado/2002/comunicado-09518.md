@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9518"
+id: "bcb:comunicado:9518"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9518"
 titulo: "COMUNICADO N. 009518"
-data_publicacao: "2002-05-16"
+data: "2002-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as instituicoes financeiras e bolsas de valores a decretacao da liquidacao extrajudicial da Bomsenso Promocoes Patrimoniais Ltda., a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens dos controladores e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9518"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-16"
 ementa: "Comunica as instituicoes financeiras e bolsas de valores a decretacao da liquidacao extrajudicial da Bomsenso Promocoes Patrimoniais Ltda., a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens dos controladores e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9518"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009518
 

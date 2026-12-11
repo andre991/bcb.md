@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42936"
+id: "bcb:comunicado:42936"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42936"
 titulo: "Comunicado N° 42.936"
-data_publicacao: "2025-03-13"
+data: "2025-03-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 12 de março de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42936"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-03-13"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 12 de março de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42936"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.936
 

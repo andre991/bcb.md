@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13276"
+id: "bcb:comunicado:13276"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13276"
 titulo: "COMUNICADO N. 013276"
-data_publicacao: "2005-04-27"
+data: "2005-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica os limites para consulta às informações de cliente no âmbito do Sistema de Informações de Crédito do Banco Central - SCR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13276"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-04-27"
 ementa: "Comunica os limites para consulta às informações de cliente no âmbito do Sistema de Informações de Crédito do Banco Central - SCR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13276"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013276
 

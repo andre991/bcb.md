@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2814"
+id: "bcb:resolucao:2814"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2814"
 titulo: "Resolução Nº 2.814"
-data_publicacao: "2001-01-24"
+data: "2001-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA NACIONAL DE DESBUROCRATIZAÇÃO - Dispõe sobre procedimentos a serem observados pelas instituições financeiras no acolhimento de depósitos de consignação em pagamento de que trata a Lei nº 8.951, de 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2814"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-01-24"
 ementa: "PROGRAMA NACIONAL DE DESBUROCRATIZAÇÃO - Dispõe sobre procedimentos a serem observados pelas instituições financeiras no acolhimento de depósitos de consignação em pagamento de que trata a Lei nº 8.951, de 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2814"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.814
 

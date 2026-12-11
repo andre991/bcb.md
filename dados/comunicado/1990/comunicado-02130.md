@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2130"
+id: "bcb:comunicado:2130"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2130"
 titulo: "COMUNICADO N. 002130"
-data_publicacao: "1990-06-29"
+data: "1990-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DAS CONTAS DE POUPANCA, O VALOR DA UNIDADE PADRAO DE CAPITAL - UPC E O FATOR DE CONVERSAO DOS LIMITES OPERACIO- NAIS E DE GARANTIA (VALOR REFERENCIAL DE FINANCIAMENTO- VRF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2130"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-06-29"
 ementa: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DAS CONTAS DE POUPANCA, O VALOR DA UNIDADE PADRAO DE CAPITAL - UPC E O FATOR DE CONVERSAO DOS LIMITES OPERACIO- NAIS E DE GARANTIA (VALOR REFERENCIAL DE FINANCIAMENTO- VRF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2130"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002130
 

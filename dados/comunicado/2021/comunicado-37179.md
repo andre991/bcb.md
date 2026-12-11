@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37179"
+id: "bcb:comunicado:37179"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37179"
 titulo: "Comunicado N° 37.179"
-data_publicacao: "2021-05-25"
+data: "2021-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 22, 23 e 24 de maio de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37179"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-05-25"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 22, 23 e 24 de maio de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37179"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.179
 

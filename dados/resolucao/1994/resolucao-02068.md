@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2068"
+id: "bcb:resolucao:2068"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2068"
 titulo: "Resolução Nº 2.068"
-data_publicacao: "1994-04-28"
+data: "1994-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a redução do prazo contratual de financiamentos habitacionais no âmbito do Sistema Financeiro da Habitação (SFH)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2068"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-04-28"
 ementa: "Dispõe sobre a redução do prazo contratual de financiamentos habitacionais no âmbito do Sistema Financeiro da Habitação (SFH)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2068"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.068
 

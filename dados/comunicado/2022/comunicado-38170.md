@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38170"
+id: "bcb:comunicado:38170"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38170"
 titulo: "Comunicado N° 38.170"
-data_publicacao: "2022-01-11"
+data: "2022-01-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Sociedade de Empréstimo entre Pessoas"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38170"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-01-11"
 ementa: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Sociedade de Empréstimo entre Pessoas"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38170"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.170
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24631"
+id: "bcb:comunicado:24631"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24631"
 titulo: "Comunicado Nº 24.631"
-data_publicacao: "2013-10-09"
+data: "2013-10-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Badesul Desenvolvimento S.A. - Agência de Fomento/RS"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24631"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-10-09"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Badesul Desenvolvimento S.A. - Agência de Fomento/RS"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24631"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.631
 

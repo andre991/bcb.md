@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12287"
+id: "bcb:comunicado:12287"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12287"
 titulo: "COMUNICADO N. 012287"
-data_publicacao: "2004-06-25"
+data: "2004-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Cooperativa de Crédito Mútuo dos Comerciantes de Veículos, Peças e Acessórios para Veículos de Curitiba e Região - Sicredi Sincocred"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12287"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-06-25"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Cooperativa de Crédito Mútuo dos Comerciantes de Veículos, Peças e Acessórios para Veículos de Curitiba e Região - Sicredi Sincocred"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12287"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012287
 

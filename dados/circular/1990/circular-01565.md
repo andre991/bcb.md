@@ -1,15 +1,20 @@
 ---
-id: "circular-1565"
+id: "bcb:circular:1565"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1565"
 titulo: "Circular Nº 1.565"
-data_publicacao: "1990-01-18"
+data: "1990-01-18"
 orgao: "Banco Central do Brasil"
+resumo: "SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS - ESTENDE A FEDERACAO NACIONAL DOS BANCOS (FEBRABAN), A ASSOCIACAO BRASILEIRA DE BANCOS COMERCIAIS ESTADUAIS (ASBACE) E A ASSOCIACAO BRASILEIRA DE BANCOS COMERCIAIS E MULTIPLOS (ABBC) A AUTORIZACAO PARA REPRESENTAREM INSTITUICOES PARTICIPANTES DO SERVICO A EPIGRAFE NAS CAMARAS DE COMPENSACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1565"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-01-18"
 ementa: "SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS - ESTENDE A FEDERACAO NACIONAL DOS BANCOS (FEBRABAN), A ASSOCIACAO BRASILEIRA DE BANCOS COMERCIAIS ESTADUAIS (ASBACE) E A ASSOCIACAO BRASILEIRA DE BANCOS COMERCIAIS E MULTIPLOS (ABBC) A AUTORIZACAO PARA REPRESENTAREM INSTITUICOES PARTICIPANTES DO SERVICO A EPIGRAFE NAS CAMARAS DE COMPENSACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1565"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.565
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-754"
+id: "bcb:circular:754"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "754"
 titulo: "Circular Nº 754"
-data_publicacao: "1983-01-05"
+data: "1983-01-05"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS COMERCIAIS - MANUTENCAO DO CONTROLE QUANTITATIVO DO CREDITO PARA 1983. FIXACAO DOS LIMITES DE EXPANSAO PARA O PRIMEIRO TRIMESTRE DE 1982, INCIDENTES SOBRE OS VALORES MAXIMOS DE OPERACOES DE CREDITO PERMITIDOS EM 1982, NA VIGENCIA DA RESOLUCAO 718, DE 22/12/81, PARA OS BANCOS NAO AUTORIZADOS A OPERAR EM CAMBIO E BANCOS AUTORIZADOS A OPERAR EM CAMBIO (PEQUENOS E MEDIOS)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=754"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-01-05"
 ementa: "BANCOS COMERCIAIS - MANUTENCAO DO CONTROLE QUANTITATIVO DO CREDITO PARA 1983. FIXACAO DOS LIMITES DE EXPANSAO PARA O PRIMEIRO TRIMESTRE DE 1982, INCIDENTES SOBRE OS VALORES MAXIMOS DE OPERACOES DE CREDITO PERMITIDOS EM 1982, NA VIGENCIA DA RESOLUCAO 718, DE 22/12/81, PARA OS BANCOS NAO AUTORIZADOS A OPERAR EM CAMBIO E BANCOS AUTORIZADOS A OPERAR EM CAMBIO (PEQUENOS E MEDIOS)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=754"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 754
 

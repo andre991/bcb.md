@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18206"
+id: "bcb:comunicado:18206"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18206"
 titulo: "COMUNICADO N. 018206"
-data_publicacao: "2009-03-23"
+data: "2009-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração na Cooperativa de Crédito de Bom Sucesso Ltda. SICOOB CREDISUCESSO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18206"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-23"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração na Cooperativa de Crédito de Bom Sucesso Ltda. SICOOB CREDISUCESSO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18206"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018206
 

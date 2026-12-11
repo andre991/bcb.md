@@ -1,15 +1,20 @@
 ---
-id: "resolucao-656"
+id: "bcb:resolucao:656"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "656"
 titulo: "Resolução Nº 656"
-data_publicacao: "1980-12-17"
+data: "1980-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "DIRECIONAMENTO OBRIGATORIO DE CREDITO DE QUE TRATA O ITEM I DA DA RESOLUCAO 623, DE 25/06/80 - ELEVACAO DO PERCENTUAL MINIMO DE ASSISTENCIA A PESSOAS FISICAS BRASILEIRAS E A EMPRESAS CONTROLADAS POR CAPITAIS PRIVADOS NACIONAIS E A TRATAMENTO ESPECIAL QUANTO AS OPERACOES SOB A RESOLUCAO 63, DE 21/08/67 - REVOGACAO DA RESOLUCAO 623."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=656"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-12-17"
 ementa: "DIRECIONAMENTO OBRIGATORIO DE CREDITO DE QUE TRATA O ITEM I DA DA RESOLUCAO 623, DE 25/06/80 - ELEVACAO DO PERCENTUAL MINIMO DE ASSISTENCIA A PESSOAS FISICAS BRASILEIRAS E A EMPRESAS CONTROLADAS POR CAPITAIS PRIVADOS NACIONAIS E A TRATAMENTO ESPECIAL QUANTO AS OPERACOES SOB A RESOLUCAO 63, DE 21/08/67 - REVOGACAO DA RESOLUCAO 623."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=656"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 656
 

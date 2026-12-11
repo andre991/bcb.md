@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4981"
+id: "bcb:resolucao-cmn:4981"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4981"
 titulo: "Resolução CMN N° 4.981"
-data_publicacao: "2022-01-27"
+data: "2022-01-27"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 3.844, de 23 de março de 2010, que dispõe sobre o capital estrangeiro no País e seu registro no Banco Central do Brasil, e dá outras providências."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4981"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-01-27"
 ementa: "Altera a Resolução nº 3.844, de 23 de março de 2010, que dispõe sobre o capital estrangeiro no País e seu registro no Banco Central do Brasil, e dá outras providências."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4981"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.981
 

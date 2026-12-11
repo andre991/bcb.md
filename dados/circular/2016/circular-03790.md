@@ -1,15 +1,20 @@
 ---
-id: "circular-3790"
+id: "bcb:circular:3790"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3790"
 titulo: "Circular N° 3.790"
-data_publicacao: "2016-05-05"
+data: "2016-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos a serem observados no processo de credenciamento de Entidade de Auditoria Cooperativa (EAC) e de empresa de auditoria independente para a realização das atividades de auditoria cooperativa de que trata a Resolução nº 4.454, de 17 de dezembro de 2015."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3790"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-05-05"
 ementa: "Estabelece procedimentos a serem observados no processo de credenciamento de Entidade de Auditoria Cooperativa (EAC) e de empresa de auditoria independente para a realização das atividades de auditoria cooperativa de que trata a Resolução nº 4.454, de 17 de dezembro de 2015."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3790"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.790
 

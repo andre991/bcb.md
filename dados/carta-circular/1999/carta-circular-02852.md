@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2852"
+id: "bcb:carta-circular:2852"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2852"
 titulo: "Carta Circular Nº 2.852"
-data_publicacao: "1999-05-26"
+data: "1999-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece horario limite para a prestacao das informacoes sobre recursos captados no exterior, nos termos da Resolucao n. 63, de 21 de agosto de 1967."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2852"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-05-26"
 ementa: "Estabelece horario limite para a prestacao das informacoes sobre recursos captados no exterior, nos termos da Resolucao n. 63, de 21 de agosto de 1967."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2852"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.852
 

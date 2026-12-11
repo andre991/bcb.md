@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2317"
+id: "bcb:carta-circular:2317"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2317"
 titulo: "Carta Circular Nº 2.317"
-data_publicacao: "1992-09-03"
+data: "1992-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE CRITERIOS E PROCEDIMENTOS PARA A REALIZACAO DE LEILOES DE CAMBIO, EM CONSONANCIA COM A CIRCULAR N. 2.220, DE 02.09.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2317"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-03"
 ementa: "ESTABELECE CRITERIOS E PROCEDIMENTOS PARA A REALIZACAO DE LEILOES DE CAMBIO, EM CONSONANCIA COM A CIRCULAR N. 2.220, DE 02.09.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2317"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.317
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5078"
+id: "bcb:resolucao-cmn:5078"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5078"
 titulo: "Resolução CMN N° 5.078"
-data_publicacao: "2023-06-29"
+data: "2023-06-29"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre ajustes nas normas gerais do crédito rural do Programa Nacional de Apoio ao Médio Produtor Rural (Pronamp) e do Fundo de Defesa da Economia Cafeeira (Funcafé) a serem aplicadas a partir de 3 de julho de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5078"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-06-29"
 ementa: "Dispõe sobre ajustes nas normas gerais do crédito rural do Programa Nacional de Apoio ao Médio Produtor Rural (Pronamp) e do Fundo de Defesa da Economia Cafeeira (Funcafé) a serem aplicadas a partir de 3 de julho de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5078"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.078
 

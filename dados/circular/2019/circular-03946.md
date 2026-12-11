@@ -1,15 +1,20 @@
 ---
-id: "circular-3946"
+id: "bcb:circular:3946"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3946"
 titulo: "Circular N° 3.946"
-data_publicacao: "2019-06-25"
+data: "2019-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece cobrança de custo financeiro proporcional das instituições financeiras que apresentarem deficiência nas exigibilidades adicionais de aplicação em crédito rural de que trata a Seção 9 (Normas Transitórias) do Capítulo 6 (Recursos) do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3946"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-06-25"
 ementa: "Estabelece cobrança de custo financeiro proporcional das instituições financeiras que apresentarem deficiência nas exigibilidades adicionais de aplicação em crédito rural de que trata a Seção 9 (Normas Transitórias) do Capítulo 6 (Recursos) do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3946"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.946
 

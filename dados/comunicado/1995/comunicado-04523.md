@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4523"
+id: "bcb:comunicado:4523"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4523"
 titulo: "COMUNICADO N. 004523"
-data_publicacao: "1995-03-28"
+data: "1995-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais - TR relativas aos dias 25, 26 e 27 de mar¦o."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4523"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-28"
 ementa: "Divulga as taxas referenciais - TR relativas aos dias 25, 26 e 27 de mar¦o."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4523"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004523
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21982"
+id: "bcb:comunicado:21982"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21982"
 titulo: "Comunicado Nº 21.982"
-data_publicacao: "2012-02-09"
+data: "2012-02-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Walpires S/A Corretora de Câmbio, Títulos e Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21982"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-09"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Walpires S/A Corretora de Câmbio, Títulos e Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21982"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 21.982
 

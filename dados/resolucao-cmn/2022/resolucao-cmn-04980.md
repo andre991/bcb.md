@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4980"
+id: "bcb:resolucao-cmn:4980"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4980"
 titulo: "Resolução CMN N° 4.980"
-data_publicacao: "2022-01-27"
+data: "2022-01-27"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a abertura e a movimentação de contas em moeda estrangeira no País para depósitos de fundos de provisionamento em garantia a despesas com o descomissionamento de instalações de produção em campos de petróleo e gás natural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4980"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-01-27"
 ementa: "Dispõe sobre a abertura e a movimentação de contas em moeda estrangeira no País para depósitos de fundos de provisionamento em garantia a despesas com o descomissionamento de instalações de produção em campos de petróleo e gás natural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4980"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.980
 

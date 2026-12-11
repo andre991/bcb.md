@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5196"
+id: "bcb:resolucao-cmn:5196"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5196"
 titulo: "Resolução CMN N° 5.196"
-data_publicacao: "2024-12-19"
+data: "2024-12-19"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera o Anexo I da Resolução nº 4.222, de 23 de maio de 2013, que trata do Estatuto do Fundo Garantidor de Créditos – FGC, para disciplinar a governança relativa à celebração de parcerias do FGC com entidades privadas e órgãos da administração pública para o desenvolvimento de ações voltadas à consecução de suas finalidades."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5196"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-19"
 ementa: "Altera o Anexo I da Resolução nº 4.222, de 23 de maio de 2013, que trata do Estatuto do Fundo Garantidor de Créditos – FGC, para disciplinar a governança relativa à celebração de parcerias do FGC com entidades privadas e órgãos da administração pública para o desenvolvimento de ações voltadas à consecução de suas finalidades."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5196"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.196
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4652"
+id: "bcb:resolucao:4652"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4652"
 titulo: "Resolução N° 4.652"
-data_publicacao: "2018-04-26"
+data: "2018-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Define requisitos mínimos para a contratação de seguro rural como substituto ao enquadramento no Programa de Garantia da Atividade Agropecuária (Proagro) e altera regra que impede o produtor beneficiado pelo Programa de Garantia de Preços para a Agricultura Familiar (PGPAF) de receber a indenização do Proagro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4652"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-04-26"
 ementa: "Define requisitos mínimos para a contratação de seguro rural como substituto ao enquadramento no Programa de Garantia da Atividade Agropecuária (Proagro) e altera regra que impede o produtor beneficiado pelo Programa de Garantia de Preços para a Agricultura Familiar (PGPAF) de receber a indenização do Proagro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4652"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.652
 

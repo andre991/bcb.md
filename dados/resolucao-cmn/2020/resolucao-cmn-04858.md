@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4858"
+id: "bcb:resolucao-cmn:4858"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4858"
 titulo: "Resolução CMN N° 4.858"
-data_publicacao: "2020-10-23"
+data: "2020-10-23"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre o Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4858"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-23"
 ementa: "Dispõe sobre o Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4858"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.858
 

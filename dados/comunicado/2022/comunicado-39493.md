@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39493"
+id: "bcb:comunicado:39493"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39493"
 titulo: "Comunicado N° 39.493"
-data_publicacao: "2022-12-02"
+data: "2022-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39493"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-12-02"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39493"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.493
 

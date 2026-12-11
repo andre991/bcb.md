@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7423"
+id: "bcb:comunicado:7423"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7423"
 titulo: "COMUNICADO N. 007423"
-data_publicacao: "2000-04-05"
+data: "2000-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao no Banco Cooperativo Sicredi S.A. - Bansicredi"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7423"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-04-05"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao no Banco Cooperativo Sicredi S.A. - Bansicredi"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7423"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007423
 

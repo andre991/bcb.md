@@ -1,15 +1,20 @@
 ---
-id: "circular-1794"
+id: "bcb:circular:1794"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1794"
 titulo: "Circular Nº 1.794"
-data_publicacao: "1990-08-10"
+data: "1990-08-10"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA DISPOSIÇÕES SOBRE A REALIZAÇÃO DE DEPÓSITOS INTERFINANCEIROS, EM CRUZADOS NOVOS, ENTRE INTEGRANTES DE UM MESMO CONGLOMERADO FINANCEIRO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1794"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-10"
 ementa: "ALTERA DISPOSIÇÕES SOBRE A REALIZAÇÃO DE DEPÓSITOS INTERFINANCEIROS, EM CRUZADOS NOVOS, ENTRE INTEGRANTES DE UM MESMO CONGLOMERADO FINANCEIRO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1794"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.794
 

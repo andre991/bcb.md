@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30710"
+id: "bcb:comunicado:30710"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30710"
 titulo: "Comunicado N° 30.710"
-data_publicacao: "2017-05-08"
+data: "2017-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Credito de Livre Admissão de Associados do Vale do Juruena Sicredi Univales MT/RO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30710"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-05-08"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Credito de Livre Admissão de Associados do Vale do Juruena Sicredi Univales MT/RO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30710"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.710
 

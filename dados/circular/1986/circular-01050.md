@@ -1,15 +1,20 @@
 ---
-id: "circular-1050"
+id: "bcb:circular:1050"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1050"
 titulo: "Circular Nº 1.050"
-data_publicacao: "1986-07-23"
+data: "1986-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "CAMBIO MANUAL - VENDAS DE CAMBIO PARA ATENDER A GASTOS PESSOAIS DE VIAJANTES AO EXTERIOR - INSTITUICAO DE ENCARGOS FINANCEIROS - O PAGAMENTO DOS ENCARGOS DEVERA SER FEITO A COMPANHIA DE TRANSPORTE E AO ESTABELECIMENTO AUTORIZADO, VENDEDOR DE MOEDA ESTRANGEIRA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1050"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-07-23"
 ementa: "CAMBIO MANUAL - VENDAS DE CAMBIO PARA ATENDER A GASTOS PESSOAIS DE VIAJANTES AO EXTERIOR - INSTITUICAO DE ENCARGOS FINANCEIROS - O PAGAMENTO DOS ENCARGOS DEVERA SER FEITO A COMPANHIA DE TRANSPORTE E AO ESTABELECIMENTO AUTORIZADO, VENDEDOR DE MOEDA ESTRANGEIRA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1050"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.050
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12877"
+id: "bcb:comunicado:12877"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12877"
 titulo: "COMUNICADO N. 012877"
-data_publicacao: "2005-01-13"
+data: "2005-01-13"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre credenciamento e descredenciamento de instituições que operam no Mercado de Câmbio de Taxas Flutuantes."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12877"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-01-13"
 ementa: "Esclarece sobre credenciamento e descredenciamento de instituições que operam no Mercado de Câmbio de Taxas Flutuantes."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12877"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012877
 

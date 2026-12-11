@@ -1,15 +1,20 @@
 ---
-id: "circular-631"
+id: "bcb:circular:631"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "631"
 titulo: "Circular Nº 631"
-data_publicacao: "1981-05-06"
+data: "1981-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA NACIONAL DO ALCOOL - COMUNICA A PRORROGACAO ATE 30/06/81, DO PRAZO DE FORMALIZACAO DOS FINANCIAMENTOS DE QUE TRATAM A ALINEA A DO ITEM I DA CIRCULAR 590 E O ITEM 26 DA CIRCULAR 603."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=631"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-05-06"
 ementa: "PROGRAMA NACIONAL DO ALCOOL - COMUNICA A PRORROGACAO ATE 30/06/81, DO PRAZO DE FORMALIZACAO DOS FINANCIAMENTOS DE QUE TRATAM A ALINEA A DO ITEM I DA CIRCULAR 590 E O ITEM 26 DA CIRCULAR 603."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=631"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 631
 

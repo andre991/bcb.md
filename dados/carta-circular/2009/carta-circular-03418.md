@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3418"
+id: "bcb:carta-circular:3418"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3418"
 titulo: "Carta Circular Nº 3.418"
-data_publicacao: "2009-10-22"
+data: "2009-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos a serem observados na remessa de informações de natureza específica sobre operações de crédito, no âmbito do Sistema de Informações de Crédito (SCR) de que trata a Circular nº 3.445, de 2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3418"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-10-22"
 ementa: "Estabelece os procedimentos a serem observados na remessa de informações de natureza específica sobre operações de crédito, no âmbito do Sistema de Informações de Crédito (SCR) de que trata a Circular nº 3.445, de 2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3418"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.418
 

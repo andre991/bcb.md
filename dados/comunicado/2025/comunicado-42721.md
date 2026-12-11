@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42721"
+id: "bcb:comunicado:42721"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42721"
 titulo: "Comunicado N° 42.721"
-data_publicacao: "2025-01-20"
+data: "2025-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de pessoas com interesse em integrar o grupo de controle em administradora de consórcio, conforme consta do pedido de alteração de controle de 27 de novembro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42721"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-01-20"
 ementa: "Divulga nomes de pessoas com interesse em integrar o grupo de controle em administradora de consórcio, conforme consta do pedido de alteração de controle de 27 de novembro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42721"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.721
 

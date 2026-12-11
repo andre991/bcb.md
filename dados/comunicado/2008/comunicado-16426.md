@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16426"
+id: "bcb:comunicado:16426"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16426"
 titulo: "COMUNICADO N. 016426"
-data_publicacao: "2008-01-11"
+data: "2008-01-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa nomeada para cargo de administração de Administradora de Consórcio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16426"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-01-11"
 ementa: "Divulga nome aprovado de pessoa nomeada para cargo de administração de Administradora de Consórcio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16426"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016426
 

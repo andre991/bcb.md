@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39703"
+id: "bcb:comunicado:39703"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39703"
 titulo: "Comunicado N° 39.703"
-data_publicacao: "2023-01-20"
+data: "2023-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 19 de janeiro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39703"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-01-20"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 19 de janeiro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39703"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.703
 

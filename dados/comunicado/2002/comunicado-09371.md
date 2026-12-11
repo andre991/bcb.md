@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9371"
+id: "bcb:comunicado:9371"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9371"
 titulo: "COMUNICADO N. 009371"
-data_publicacao: "2002-04-04"
+data: "2002-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 03 de abril de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9371"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-04"
 ementa: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 03 de abril de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9371"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009371
 

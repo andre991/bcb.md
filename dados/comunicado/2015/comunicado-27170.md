@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27170"
+id: "bcb:comunicado:27170"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27170"
 titulo: "Comunicado Nº 27.170"
-data_publicacao: "2015-01-29"
+data: "2015-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica procedimentos e prazos para a versão 4.06, ordinária, do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27170"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-01-29"
 ementa: "Comunica procedimentos e prazos para a versão 4.06, ordinária, do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27170"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.170
 

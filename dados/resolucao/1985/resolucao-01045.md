@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1045"
+id: "bcb:resolucao:1045"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1045"
 titulo: "Resolução Nº 1.045"
-data_publicacao: "1985-08-15"
+data: "1985-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "EXCLUI AS SOCIEDADES CORRETORAS DE TITULOS E VALORES MOBILIARIOS E SOCIEDADES DISTRIBUIDORAS DE TITULOS E VALORES MOBILIARIOS DAS LIMITACOES DE HORARIO DE ATENDIMENTO AO PUBLICO A QUE SE REFEREM AS RESOLUCOES 428, DE 26/05/77 E CIRCULAR 400, DE 19/10/78."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1045"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-08-15"
 ementa: "EXCLUI AS SOCIEDADES CORRETORAS DE TITULOS E VALORES MOBILIARIOS E SOCIEDADES DISTRIBUIDORAS DE TITULOS E VALORES MOBILIARIOS DAS LIMITACOES DE HORARIO DE ATENDIMENTO AO PUBLICO A QUE SE REFEREM AS RESOLUCOES 428, DE 26/05/77 E CIRCULAR 400, DE 19/10/78."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1045"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.045
 

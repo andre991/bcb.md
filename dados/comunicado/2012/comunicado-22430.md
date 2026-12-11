@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22430"
+id: "bcb:comunicado:22430"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22430"
 titulo: "Comunicado Nº 22.430"
-data_publicacao: "2012-05-08"
+data: "2012-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos ao dia 05, 06 e 07 de maio de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22430"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-08"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos ao dia 05, 06 e 07 de maio de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22430"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.430
 

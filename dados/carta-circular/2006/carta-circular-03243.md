@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3243"
+id: "bcb:carta-circular:3243"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3243"
 titulo: "Carta Circular Nº 3.243"
-data_publicacao: "2006-10-02"
+data: "2006-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca do registro de cotas de fundos de investimento em sistemas de registro e liquidação financeira de ativos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3243"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-10-02"
 ementa: "Esclarece acerca do registro de cotas de fundos de investimento em sistemas de registro e liquidação financeira de ativos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3243"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.243
 

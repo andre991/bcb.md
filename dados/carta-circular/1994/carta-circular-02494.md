@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2494"
+id: "bcb:carta-circular:2494"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2494"
 titulo: "Carta Circular Nº 2.494"
-data_publicacao: "1994-09-08"
+data: "1994-09-08"
 orgao: "Banco Central do Brasil"
+resumo: "Presta esclarecimento a respeito dos valores objeto de deposito em \"escrow account\" nos moldes da Carta-Circular n. 2.464, de 06.06.94 (Memorando de Entendimento Brasil/Cuba)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2494"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-08"
 ementa: "Presta esclarecimento a respeito dos valores objeto de deposito em \"escrow account\" nos moldes da Carta-Circular n. 2.464, de 06.06.94 (Memorando de Entendimento Brasil/Cuba)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2494"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.494
 

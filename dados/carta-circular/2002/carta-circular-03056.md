@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3056"
+id: "bcb:carta-circular:3056"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3056"
 titulo: "Carta Circular Nº 3.056"
-data_publicacao: "2002-11-13"
+data: "2002-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a data de início do envio das informações de que trata a Carta-Circular 3.032, de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3056"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-11-13"
 ementa: "Altera a data de início do envio das informações de que trata a Carta-Circular 3.032, de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3056"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.056
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14396"
+id: "bcb:comunicado:14396"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14396"
 titulo: "COMUNICADO N. 014396"
-data_publicacao: "2006-04-18"
+data: "2006-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga oferta de venda de títulos com compromisso de revenda assumido pelas instituições credenciadas a operar com o Demab."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14396"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-04-18"
 ementa: "Divulga oferta de venda de títulos com compromisso de revenda assumido pelas instituições credenciadas a operar com o Demab."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14396"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014396
 

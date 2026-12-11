@@ -1,15 +1,20 @@
 ---
-id: "circular-430"
+id: "bcb:circular:430"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "430"
 titulo: "Circular Nº 430"
-data_publicacao: "1979-05-16"
+data: "1979-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "RENOVACAO DE EMPRESTIMOS EXTERNOS AO AMPARO DA RESOLUCA 63, DE 21/08/67 - ENQUADRAMENTO NO ITEM V DA RESOLUCAO 236, DE 18/11/74 - REVOGACAO DOS ITENS DA CIRCULAR 218 QUE COLIDIREM COM A CIRCULAR 430, DE 16/05/79."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=430"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-05-16"
 ementa: "RENOVACAO DE EMPRESTIMOS EXTERNOS AO AMPARO DA RESOLUCA 63, DE 21/08/67 - ENQUADRAMENTO NO ITEM V DA RESOLUCAO 236, DE 18/11/74 - REVOGACAO DOS ITENS DA CIRCULAR 218 QUE COLIDIREM COM A CIRCULAR 430, DE 16/05/79."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=430"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 430
 

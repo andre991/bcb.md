@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22603"
+id: "bcb:comunicado:22603"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22603"
 titulo: "Comunicado Nº 22.603"
-data_publicacao: "2012-06-11"
+data: "2012-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22603"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-11"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22603"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.603
 

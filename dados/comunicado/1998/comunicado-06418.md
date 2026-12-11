@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6418"
+id: "bcb:comunicado:6418"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6418"
 titulo: "COMUNICADO N. 006418"
-data_publicacao: "1998-10-14"
+data: "1998-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 10, 11, 12 e 13 de outubro de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6418"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-10-14"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 10, 11, 12 e 13 de outubro de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6418"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006418
 

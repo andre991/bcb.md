@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24398"
+id: "bcb:comunicado:24398"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24398"
 titulo: "Comunicado Nº 24.398"
-data_publicacao: "2013-08-29"
+data: "2013-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão Campos Gerais - Sicredi Campos Gerais PR/SP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24398"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-08-29"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão Campos Gerais - Sicredi Campos Gerais PR/SP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24398"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.398
 

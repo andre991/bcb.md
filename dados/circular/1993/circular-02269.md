@@ -1,15 +1,20 @@
 ---
-id: "circular-2269"
+id: "bcb:circular:2269"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2269"
 titulo: "Circular Nº 2.269"
-data_publicacao: "1993-01-20"
+data: "1993-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "REDEFINE O DIRECIONAMENTO DE APLICAÇÕES DOS RECURSOS ORIUNDOS DOS DEPÓSITOS ESPECIAIS REMUNERADOS - DER."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2269"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-01-20"
 ementa: "REDEFINE O DIRECIONAMENTO DE APLICAÇÕES DOS RECURSOS ORIUNDOS DOS DEPÓSITOS ESPECIAIS REMUNERADOS - DER."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2269"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.269
 

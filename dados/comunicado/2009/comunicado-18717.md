@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18717"
+id: "bcb:comunicado:18717"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18717"
 titulo: "COMUNICADO N. 018717"
-data_publicacao: "2009-07-20"
+data: "2009-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Bradesco S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18717"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-20"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Bradesco S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18717"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018717
 

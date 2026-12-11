@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2415"
+id: "bcb:comunicado:2415"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2415"
 titulo: "COMUNICADO N. 002415"
-data_publicacao: "1991-06-10"
+data: "1991-06-10"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O CANCELAMENTO DE CERTIFICA- DOS DE REGISTRO"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2415"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-10"
 ementa: "COMUNICA O CANCELAMENTO DE CERTIFICA- DOS DE REGISTRO"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2415"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002415
 

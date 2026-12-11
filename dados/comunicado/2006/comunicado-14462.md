@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14462"
+id: "bcb:comunicado:14462"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14462"
 titulo: "COMUNICADO N. 014462"
-data_publicacao: "2006-05-04"
+data: "2006-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores, o encerramento da liquidação extrajudicial da Leasing Progresso S.A. - Arrendamento Mercantil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14462"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-05-04"
 ementa: "Comunica às instituições financeiras e bolsas de valores, o encerramento da liquidação extrajudicial da Leasing Progresso S.A. - Arrendamento Mercantil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14462"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014462
 

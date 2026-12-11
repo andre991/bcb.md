@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5085"
+id: "bcb:comunicado:5085"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5085"
 titulo: "COMUNICADO N. 005085"
-data_publicacao: "1996-04-17"
+data: "1996-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial do BFI - BANCO DE FINANCIAMENTO INTERNACIONAL S.A. e da BFI - DTVM S.A., a nomea- cao do respectivo liquidante e a incidencia de indisponibilidade so- bre os bens dos controladores e ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5085"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-04-17"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial do BFI - BANCO DE FINANCIAMENTO INTERNACIONAL S.A. e da BFI - DTVM S.A., a nomea- cao do respectivo liquidante e a incidencia de indisponibilidade so- bre os bens dos controladores e ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5085"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005085
 

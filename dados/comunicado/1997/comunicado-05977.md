@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5977"
+id: "bcb:comunicado:5977"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5977"
 titulo: "COMUNICADO N. 005977"
-data_publicacao: "1997-12-30"
+data: "1997-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 27, 28 e 29 de dezembro de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5977"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-30"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 27, 28 e 29 de dezembro de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5977"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005977
 

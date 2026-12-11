@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4132"
+id: "bcb:resolucao:4132"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4132"
 titulo: "Resolução Nº 4.132"
-data_publicacao: "2012-09-05"
+data: "2012-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.759, de 9 de julho de 2009, para reduzir taxas de juros em linhas de financiamento passíveis de subvenção econômica pela União ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4132"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-09-05"
 ementa: "Altera a Resolução nº 3.759, de 9 de julho de 2009, para reduzir taxas de juros em linhas de financiamento passíveis de subvenção econômica pela União ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4132"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.132
 

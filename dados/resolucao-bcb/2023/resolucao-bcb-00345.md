@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-345"
+id: "bcb:resolucao-bcb:345"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "345"
 titulo: "Resolução BCB N° 345"
-data_publicacao: "2023-10-04"
+data: "2023-10-04"
 orgao: "Banco Central do Brasil"
+resumo: "Institui a Política de Negociações Internacionais do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=345"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-10-04"
 ementa: "Institui a Política de Negociações Internacionais do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=345"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 345
 

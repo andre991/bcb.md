@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43930"
+id: "bcb:comunicado:43930"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43930"
 titulo: "Comunicado N° 43.930"
-data_publicacao: "2025-09-25"
+data: "2025-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controlador de sociedade distribuidora de títulos e valores mobiliários, conforme consta do pedido de autorização para alteração de controle de 4 de julho de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43930"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-09-25"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controlador de sociedade distribuidora de títulos e valores mobiliários, conforme consta do pedido de autorização para alteração de controle de 4 de julho de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43930"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.930
 

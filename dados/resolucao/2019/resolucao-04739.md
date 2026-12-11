@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4739"
+id: "bcb:resolucao:4739"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4739"
 titulo: "Resolução N° 4.739"
-data_publicacao: "2019-08-19"
+data: "2019-08-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.676, de 31 de julho de 2018, que dispõe sobre o direcionamento dos recursos captados em depósitos de poupança pelas entidades integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4739"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-19"
 ementa: "Altera a Resolução nº 4.676, de 31 de julho de 2018, que dispõe sobre o direcionamento dos recursos captados em depósitos de poupança pelas entidades integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4739"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.739
 

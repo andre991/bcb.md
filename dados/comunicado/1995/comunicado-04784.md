@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4784"
+id: "bcb:comunicado:4784"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4784"
 titulo: "COMUNICADO N. 004784"
-data_publicacao: "1995-09-25"
+data: "1995-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o fator de remuneracao das contas \"Depositos Especiais Remune- rados - DER\"."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4784"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-25"
 ementa: "Divulga o fator de remuneracao das contas \"Depositos Especiais Remune- rados - DER\"."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4784"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004784
 

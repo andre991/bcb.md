@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-353"
+id: "bcb:instrucao-normativa-bcb:353"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "353"
 titulo: "Instrução Normativa BCB N° 353"
-data_publicacao: "2023-02-16"
+data: "2023-02-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre procedimento a ser observado por cooperativa de crédito previamente ao início de sua atuação no Programa de Garantia da Atividade Agropecuária, relativo à utilização de conta Reservas Bancárias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=353"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-02-16"
 ementa: "Dispõe sobre procedimento a ser observado por cooperativa de crédito previamente ao início de sua atuação no Programa de Garantia da Atividade Agropecuária, relativo à utilização de conta Reservas Bancárias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=353"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 353
 

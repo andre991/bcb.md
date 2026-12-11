@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30165"
+id: "bcb:comunicado:30165"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30165"
 titulo: "Comunicado N° 30.165"
-data_publicacao: "2016-11-22"
+data: "2016-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da BRX Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30165"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-11-22"
 ementa: "Divulga Declaração de Propósito de responsabilidade da BRX Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30165"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.165
 

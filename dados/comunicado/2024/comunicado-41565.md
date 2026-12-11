@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41565"
+id: "bcb:comunicado:41565"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41565"
 titulo: "Comunicado N° 41.565"
-data_publicacao: "2024-04-30"
+data: "2024-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Fator de Inflação Implícita (FII) aplicável às operações de crédito rural com recursos controlados para o período de 1º de julho de 2024 a 30 de junho de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41565"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-04-30"
 ementa: "Divulga o Fator de Inflação Implícita (FII) aplicável às operações de crédito rural com recursos controlados para o período de 1º de julho de 2024 a 30 de junho de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41565"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.565
 

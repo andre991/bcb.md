@@ -1,15 +1,20 @@
 ---
-id: "circular-3597"
+id: "bcb:circular:3597"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3597"
 titulo: "Circular Nº 3.597"
-data_publicacao: "2012-05-31"
+data: "2012-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga a Circular nº 2.617, de 20 de setembro de 1995."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3597"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-31"
 ementa: "Revoga a Circular nº 2.617, de 20 de setembro de 1995."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3597"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.597
 

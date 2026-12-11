@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3449"
+id: "bcb:carta-circular:3449"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3449"
 titulo: "Carta Circular Nº 3.449"
-data_publicacao: "2010-06-07"
+data: "2010-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Manual do Declarante de Capitais Brasileiros no Exterior referente à Data-Base 2009 e a forma da apresentação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3449"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-07"
 ementa: "Divulga o Manual do Declarante de Capitais Brasileiros no Exterior referente à Data-Base 2009 e a forma da apresentação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3449"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.449
 

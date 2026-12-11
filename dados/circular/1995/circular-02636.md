@@ -1,15 +1,20 @@
 ---
-id: "circular-2636"
+id: "bcb:circular:2636"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2636"
 titulo: "Circular Nº 2.636"
-data_publicacao: "1995-11-17"
+data: "1995-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta a Linha Especial de Assistência Financeira do Programa de Estímulo à Reestruturação e ao Fortalecimento do Sistema Financeiro Nacional (PROER), instituído pela Resolução nº 2.208, de 03.11.95, no que concerne a operações com base em títulos ou direitos relativos a operações de responsabilidade do Tesouro Nacional ou de entidades da administração federal indireta."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2636"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-11-17"
 ementa: "Regulamenta a Linha Especial de Assistência Financeira do Programa de Estímulo à Reestruturação e ao Fortalecimento do Sistema Financeiro Nacional (PROER), instituído pela Resolução nº 2.208, de 03.11.95, no que concerne a operações com base em títulos ou direitos relativos a operações de responsabilidade do Tesouro Nacional ou de entidades da administração federal indireta."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2636"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.636
 

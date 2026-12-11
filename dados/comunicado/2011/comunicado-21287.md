@@ -1,14 +1,18 @@
 ---
-id: "comunicado-21287"
+id: "bcb:comunicado:21287"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21287"
 titulo: "COMUNICADO N. 021287"
-data_publicacao: "2011-07-21"
+data: "2011-07-21"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21287"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-07-21"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21287"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021287
 

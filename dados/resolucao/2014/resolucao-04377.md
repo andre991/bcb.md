@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4377"
+id: "bcb:resolucao:4377"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4377"
 titulo: "Resolução Nº 4.377"
-data_publicacao: "2014-10-30"
+data: "2014-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Eleva o percentual da exigibilidade da Poupança Rural (MCR 6-4) de 67% (sessenta e sete por cento) para 72% (setenta e dois por cento) e reduz o percentual de encaixe obrigatório de 18% (dezoito por cento) para 13% (treze por cento), para o período de 1º/11/2014 a 30/6/2015, com ajustes a partir de 1º/7/2015."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4377"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-10-30"
 ementa: "Eleva o percentual da exigibilidade da Poupança Rural (MCR 6-4) de 67% (sessenta e sete por cento) para 72% (setenta e dois por cento) e reduz o percentual de encaixe obrigatório de 18% (dezoito por cento) para 13% (treze por cento), para o período de 1º/11/2014 a 30/6/2015, com ajustes a partir de 1º/7/2015."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4377"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.377
 

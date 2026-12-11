@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18051"
+id: "bcb:comunicado:18051"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18051"
 titulo: "COMUNICADO N. 018051"
-data_publicacao: "2009-02-10"
+data: "2009-02-10"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18051"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-10"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18051"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018051
 

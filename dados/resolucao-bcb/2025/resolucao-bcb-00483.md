@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-483"
+id: "bcb:resolucao-bcb:483"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "483"
 titulo: "Resolução BCB N° 483"
-data_publicacao: "2025-06-11"
+data: "2025-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 146, de 28 de setembro de 2021, a Resolução BCB nº 168, de 1º de dezembro de 2021, e a Resolução BCB nº 352, de 23 de novembro de 2023, para dispor sobre o subconglomerado prudencial e os conceitos contábeis aplicáveis a instrumentos financeiros."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=483"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-11"
 ementa: "Altera a Resolução BCB nº 146, de 28 de setembro de 2021, a Resolução BCB nº 168, de 1º de dezembro de 2021, e a Resolução BCB nº 352, de 23 de novembro de 2023, para dispor sobre o subconglomerado prudencial e os conceitos contábeis aplicáveis a instrumentos financeiros."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=483"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 483
 

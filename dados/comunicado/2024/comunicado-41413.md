@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41413"
+id: "bcb:comunicado:41413"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41413"
 titulo: "Comunicado N° 41.413"
-data_publicacao: "2024-03-26"
+data: "2024-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a cessação da liquidação extrajudicial da BRK S.A. Crédito, Financiamento e Investimento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41413"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-03-26"
 ementa: "Comunica a cessação da liquidação extrajudicial da BRK S.A. Crédito, Financiamento e Investimento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41413"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.413
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19572"
+id: "bcb:comunicado:19572"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19572"
 titulo: "COMUNICADO N. 019572"
-data_publicacao: "2010-04-12"
+data: "2010-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Sumitomo Mitsui Brasileiro S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19572"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-12"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Sumitomo Mitsui Brasileiro S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19572"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019572
 

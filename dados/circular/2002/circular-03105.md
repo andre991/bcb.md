@@ -1,15 +1,20 @@
 ---
-id: "circular-3105"
+id: "bcb:circular:3105"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3105"
 titulo: "Circular Nº 3.105"
-data_publicacao: "2002-04-05"
+data: "2002-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o Redesconto do Banco Central, aprova seu regulamento e consolida suas normas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3105"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-05"
 ementa: "Institui o Redesconto do Banco Central, aprova seu regulamento e consolida suas normas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3105"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.105
 

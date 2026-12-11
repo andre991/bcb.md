@@ -1,15 +1,20 @@
 ---
-id: "circular-1067"
+id: "bcb:circular:1067"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1067"
 titulo: "Circular Nº 1.067"
-data_publicacao: "1986-09-04"
+data: "1986-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS INTERFINANCEIROS - ESTABELECIMENTO DE NORMAS COMPLEMENTARES A RESOLUCAO 1102/86, EM RELACAO A CONDICOES E LIMITES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1067"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-09-04"
 ementa: "DEPOSITOS INTERFINANCEIROS - ESTABELECIMENTO DE NORMAS COMPLEMENTARES A RESOLUCAO 1102/86, EM RELACAO A CONDICOES E LIMITES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1067"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.067
 

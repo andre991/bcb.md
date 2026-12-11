@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26744"
+id: "bcb:comunicado:26744"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26744"
 titulo: "Comunicado Nº 26.744"
-data_publicacao: "2014-11-11"
+data: "2014-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a aplicação das normas constantes do MCR 16-10*, no tocante ao enquadramento, no Proagro Mais, de parcelas de financiamento e de recursos próprios."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26744"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-11-11"
 ementa: "Esclarece sobre a aplicação das normas constantes do MCR 16-10*, no tocante ao enquadramento, no Proagro Mais, de parcelas de financiamento e de recursos próprios."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26744"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.744
 

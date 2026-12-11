@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-643"
+id: "bcb:carta-circular:643"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "643"
 titulo: "Carta Circular Nº 643"
-data_publicacao: "1981-08-17"
+data: "1981-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA A INCLUSAO DA SUINOCULTURA ENTRE AS PRIORIDADES SELECIONADAS PARA O ESTADO DE SANTA CATARINA NO PROASE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=643"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-08-17"
 ementa: "COMUNICA A INCLUSAO DA SUINOCULTURA ENTRE AS PRIORIDADES SELECIONADAS PARA O ESTADO DE SANTA CATARINA NO PROASE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=643"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 643
 

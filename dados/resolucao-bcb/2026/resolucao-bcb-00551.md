@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-551"
+id: "bcb:resolucao-bcb:551"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "551"
 titulo: "Resolução BCB N° 551"
-data_publicacao: "2026-03-03"
+data: "2026-03-03"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece dedução sobre a exigibilidade de recolhimento compulsório sobre recursos à vista, de que trata a Resolução BCB nº 189, de 23 de fevereiro de 2022, e sobre recursos a prazo, de que trata a Resolução BCB nº 145, de 24 de setembro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=551"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-03"
 ementa: "Estabelece dedução sobre a exigibilidade de recolhimento compulsório sobre recursos à vista, de que trata a Resolução BCB nº 189, de 23 de fevereiro de 2022, e sobre recursos a prazo, de que trata a Resolução BCB nº 145, de 24 de setembro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=551"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 551
 

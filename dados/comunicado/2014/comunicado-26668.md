@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26668"
+id: "bcb:comunicado:26668"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26668"
 titulo: "Comunicado Nº 26.668"
-data_publicacao: "2014-10-29"
+data: "2014-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a decretação da liquidação extrajudicial da Distri-Cash Distribuidora de Títulos e Valores Mobiliários S.A., a nomeação do respectivo liquidante e a indisponibilidade dos bens dos controladores e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26668"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-10-29"
 ementa: "Comunica a decretação da liquidação extrajudicial da Distri-Cash Distribuidora de Títulos e Valores Mobiliários S.A., a nomeação do respectivo liquidante e a indisponibilidade dos bens dos controladores e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26668"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.668
 

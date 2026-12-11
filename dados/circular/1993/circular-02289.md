@@ -1,15 +1,20 @@
 ---
-id: "circular-2289"
+id: "bcb:circular:2289"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2289"
 titulo: "Circular Nº 2.289"
-data_publicacao: "1993-03-18"
+data: "1993-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "PRORROGA O PRAZO PARA A ELIMINAÇÃO DE EXCESSOS SOBRE OS LIMITES DE ENDIVIDAMENTO E DE DIVERSIFICAÇÃO DE RISCO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2289"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-03-18"
 ementa: "PRORROGA O PRAZO PARA A ELIMINAÇÃO DE EXCESSOS SOBRE OS LIMITES DE ENDIVIDAMENTO E DE DIVERSIFICAÇÃO DE RISCO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2289"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.289
 

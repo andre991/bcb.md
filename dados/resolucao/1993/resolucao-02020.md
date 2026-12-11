@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2020"
+id: "bcb:resolucao:2020"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2020"
 titulo: "Resolução Nº 2.020"
-data_publicacao: "1993-10-18"
+data: "1993-10-18"
 orgao: "Banco Central do Brasil"
+resumo: "Extingue o mecanismo de venda a termo de Letras do Banco Central (LBC), de que trata a Resolução nº 1.813, de 05.04.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2020"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-10-18"
 ementa: "Extingue o mecanismo de venda a termo de Letras do Banco Central (LBC), de que trata a Resolução nº 1.813, de 05.04.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2020"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.020
 

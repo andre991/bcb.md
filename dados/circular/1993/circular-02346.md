@@ -1,15 +1,20 @@
 ---
-id: "circular-2346"
+id: "bcb:circular:2346"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2346"
 titulo: "Circular Nº 2.346"
-data_publicacao: "1993-07-26"
+data: "1993-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE A TRANSFERÊNCIA DE RECURSOS DE QUE TRATAM OS ARTS. 3º E 8º DA LEI COMPLEMENTAR Nº 77, DE 13.07.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2346"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-26"
 ementa: "DISPÕE SOBRE A TRANSFERÊNCIA DE RECURSOS DE QUE TRATAM OS ARTS. 3º E 8º DA LEI COMPLEMENTAR Nº 77, DE 13.07.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2346"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.346
 

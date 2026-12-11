@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17096"
+id: "bcb:comunicado:17096"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17096"
 titulo: "COMUNICADO N. 017096"
-data_publicacao: "2008-07-10"
+data: "2008-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "Designa substituto de Liquidante, por motivo de afastamento temporário do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17096"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-10"
 ementa: "Designa substituto de Liquidante, por motivo de afastamento temporário do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17096"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017096
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10011"
+id: "bcb:comunicado:10011"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10011"
 titulo: "COMUNICADO N. 010011"
-data_publicacao: "2002-09-03"
+data: "2002-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às instituições financeiras e bolsas de valores solicitação da Agên- cia Nacional de Saúde Suplementar, re- ferente a indisponibilidade de bens de administradores da Amic Assistência Mé- dica Integrada Ltda. - Sob regime de direção fiscal."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10011"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-03"
 ementa: "Transmite às instituições financeiras e bolsas de valores solicitação da Agên- cia Nacional de Saúde Suplementar, re- ferente a indisponibilidade de bens de administradores da Amic Assistência Mé- dica Integrada Ltda. - Sob regime de direção fiscal."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10011"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010011
 

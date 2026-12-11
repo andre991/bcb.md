@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-258"
+id: "bcb:resolucao-bcb:258"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "258"
 titulo: "Resolução BCB N° 258"
-data_publicacao: "2022-11-18"
+data: "2022-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Posterga a entrada em vigor das Resoluções BCB ns. 197, 198, 199, 200, 201 e 202, todas de 11 de março de 2022, e das Resoluções BCB ns. 229, de 12 de maio de 2022, 230, de 27 de julho de 2022, e 240, de 1º de setembro de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=258"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-18"
 ementa: "Posterga a entrada em vigor das Resoluções BCB ns. 197, 198, 199, 200, 201 e 202, todas de 11 de março de 2022, e das Resoluções BCB ns. 229, de 12 de maio de 2022, 230, de 27 de julho de 2022, e 240, de 1º de setembro de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=258"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 258
 

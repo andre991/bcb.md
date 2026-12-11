@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2397"
+id: "bcb:comunicado:2397"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2397"
 titulo: "COMUNICADO N. 002397"
-data_publicacao: "1991-05-28"
+data: "1991-05-28"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2397"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-28"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2397"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002397
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-12"
+id: "bcb:ato-do-presidente:12"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "12"
 titulo: "ATO-PRESI N. 000012"
-data_publicacao: "1994-03-22"
+data: "1994-03-22"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. MARCOS JOSE TELLES DE MIRANDA das funcoes de liquidante da CELTON CORRETORA DE TITULOS E VALORES MOBI- LIARIOS LTDA. - Em Liquidacao Extrajudicial, com sede na cidade do Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=12"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-22"
 ementa: "I - dispensar o Sr. MARCOS JOSE TELLES DE MIRANDA das funcoes de liquidante da CELTON CORRETORA DE TITULOS E VALORES MOBI- LIARIOS LTDA. - Em Liquidacao Extrajudicial, com sede na cidade do Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=12"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000012
 

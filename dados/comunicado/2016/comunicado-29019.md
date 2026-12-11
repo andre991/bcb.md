@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29019"
+id: "bcb:comunicado:29019"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29019"
 titulo: "Comunicado N° 29.019"
-data_publicacao: "2016-01-20"
+data: "2016-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Itaú Unibanco S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29019"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-01-20"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Itaú Unibanco S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29019"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.019
 

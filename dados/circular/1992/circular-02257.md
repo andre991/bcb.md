@@ -1,15 +1,20 @@
 ---
-id: "circular-2257"
+id: "bcb:circular:2257"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2257"
 titulo: "Circular Nº 2.257"
-data_publicacao: "1992-12-18"
+data: "1992-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "SERVIÇO DE COMPENSAÇÃO DE CHEQUES E OUTROS PAPÉIS - ALTERA VALORES DE TAXA DE SERVIÇO E DE MULTA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2257"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-12-18"
 ementa: "SERVIÇO DE COMPENSAÇÃO DE CHEQUES E OUTROS PAPÉIS - ALTERA VALORES DE TAXA DE SERVIÇO E DE MULTA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2257"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.257
 

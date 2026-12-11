@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-14"
+id: "bcb:resolucao-bcb:14"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "14"
 titulo: "Resolução BCB N° 14"
-data_publicacao: "2020-09-09"
+data: "2020-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida as normas sobre o processo de registro de gestor de banco de dados para a recepção de informações de adimplemento de que trata a Lei nº 12.414, de 9 de junho de 2011, oriundas de instituições autorizadas a funcionar pelo Banco Central do Brasil, sobre os processos de cancelamento do referido registro, de comunicação de designação ou desligamento de diretor responsável e de comunicação de alteração no grupo de controle e sobre os procedimentos para o fornecimento de informações pelas administradoras de consórcio a gestores de banco de dados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=14"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-09-09"
 ementa: "Consolida as normas sobre o processo de registro de gestor de banco de dados para a recepção de informações de adimplemento de que trata a Lei nº 12.414, de 9 de junho de 2011, oriundas de instituições autorizadas a funcionar pelo Banco Central do Brasil, sobre os processos de cancelamento do referido registro, de comunicação de designação ou desligamento de diretor responsável e de comunicação de alteração no grupo de controle e sobre os procedimentos para o fornecimento de informações pelas administradoras de consórcio a gestores de banco de dados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=14"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 14
 

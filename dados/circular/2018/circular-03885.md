@@ -1,15 +1,20 @@
 ---
-id: "circular-3885"
+id: "bcb:circular:3885"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3885"
 titulo: "Circular N° 3.885"
-data_publicacao: "2018-03-26"
+data: "2018-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os requisitos e os procedimentos para autorização para funcionamento, alteração de controle e reorganização societária, cancelamento da autorização para funcionamento, condições para o exercício de cargos de administração nas instituições de pagamento e autorização para a prestação de serviços de pagamento por instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3885"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-26"
 ementa: "Estabelece os requisitos e os procedimentos para autorização para funcionamento, alteração de controle e reorganização societária, cancelamento da autorização para funcionamento, condições para o exercício de cargos de administração nas instituições de pagamento e autorização para a prestação de serviços de pagamento por instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3885"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.885
 

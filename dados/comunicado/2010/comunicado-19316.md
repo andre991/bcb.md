@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19316"
+id: "bcb:comunicado:19316"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19316"
 titulo: "COMUNICADO N. 019316"
-data_publicacao: "2010-01-29"
+data: "2010-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural do Noroeste de Mato Grosso - SICREDI Noroeste MT, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19316"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-01-29"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural do Noroeste de Mato Grosso - SICREDI Noroeste MT, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19316"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019316
 

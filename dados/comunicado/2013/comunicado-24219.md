@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24219"
+id: "bcb:comunicado:24219"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24219"
 titulo: "Comunicado Nº 24.219"
-data_publicacao: "2013-07-19"
+data: "2013-07-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Pine S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24219"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-07-19"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Pine S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24219"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.219
 

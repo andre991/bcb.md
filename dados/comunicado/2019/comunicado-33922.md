@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33922"
+id: "bcb:comunicado:33922"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33922"
 titulo: "Comunicado N° 33.922"
-data_publicacao: "2019-07-30"
+data: "2019-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco RCI Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33922"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-07-30"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco RCI Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33922"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.922
 

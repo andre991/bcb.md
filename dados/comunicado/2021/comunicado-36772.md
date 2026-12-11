@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36772"
+id: "bcb:comunicado:36772"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36772"
 titulo: "Comunicado N° 36.772"
-data_publicacao: "2021-02-19"
+data: "2021-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda conjugado com leilão de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic, para fins de rolagem do vencimento de 2/3/2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36772"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-02-19"
 ementa: "Divulga a realização de leilão de venda conjugado com leilão de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic, para fins de rolagem do vencimento de 2/3/2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36772"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.772
 

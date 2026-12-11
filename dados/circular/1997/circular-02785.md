@@ -1,15 +1,20 @@
 ---
-id: "circular-2785"
+id: "bcb:circular:2785"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2785"
 titulo: "Circular Nº 2.785"
-data_publicacao: "1997-11-28"
+data: "1997-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe acerca da atuação de fundos de investimento financeiro e de fundos de renda fixa - capital estrangeiro nos mercados de derivativos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2785"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-28"
 ementa: "Dispõe acerca da atuação de fundos de investimento financeiro e de fundos de renda fixa - capital estrangeiro nos mercados de derivativos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2785"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.785
 

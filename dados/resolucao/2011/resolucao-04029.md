@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4029"
+id: "bcb:resolucao:4029"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4029"
 titulo: "Resolução Nº 4.029"
-data_publicacao: "2011-11-18"
+data: "2011-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a renegociação de operações de crédito fundiário contratadas ao amparo do Fundo de Terras e da Reforma Agrária, inclusive as operações do Programa Cédula da Terra contratadas no âmbito do Acordo de Empréstimo 4.147-BR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4029"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-11-18"
 ementa: "Autoriza a renegociação de operações de crédito fundiário contratadas ao amparo do Fundo de Terras e da Reforma Agrária, inclusive as operações do Programa Cédula da Terra contratadas no âmbito do Acordo de Empréstimo 4.147-BR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4029"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.029
 

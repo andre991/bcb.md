@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-77"
+id: "bcb:resolucao-bcb:77"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "77"
 titulo: "Resolução BCB N° 77"
-data_publicacao: "2021-03-03"
+data: "2021-03-03"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o Comitê Estratégico de Gestão do Sandbox Regulatório (CESB) e divulga seu Regulamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=77"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-03-03"
 ementa: "Institui o Comitê Estratégico de Gestão do Sandbox Regulatório (CESB) e divulga seu Regulamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=77"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 77
 

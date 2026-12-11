@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2808"
+id: "bcb:carta-circular:2808"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2808"
 titulo: "Carta Circular Nº 2.808"
-data_publicacao: "1998-08-10"
+data: "1998-08-10"
 orgao: "Banco Central do Brasil"
+resumo: "Dispoe sobre os encargos financeiros aplicaveis aos financiamentos do PRONAGRI nos periodos de 01.07.98 a 31.12.98 e 01.01.99 a 30.06.99."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2808"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-10"
 ementa: "Dispoe sobre os encargos financeiros aplicaveis aos financiamentos do PRONAGRI nos periodos de 01.07.98 a 31.12.98 e 01.01.99 a 30.06.99."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2808"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.808
 

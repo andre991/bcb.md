@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35131"
+id: "bcb:comunicado:35131"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35131"
 titulo: "Comunicado N° 35.131"
-data_publicacao: "2020-02-05"
+data: "2020-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 6 de fevereiro de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35131"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-02-05"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 6 de fevereiro de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35131"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.131
 

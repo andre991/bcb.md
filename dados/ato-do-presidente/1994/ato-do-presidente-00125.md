@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-125"
+id: "bcb:ato-do-presidente:125"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "125"
 titulo: "ATO-PRESI N. 000125"
-data_publicacao: "1994-11-17"
+data: "1994-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da SILVA & CIA. LTDA., CGC n. 49.863.921/0001-77, com sede em Lins (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=125"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-17"
 ementa: "I - decretar a liquidacao extrajudicial da SILVA & CIA. LTDA., CGC n. 49.863.921/0001-77, com sede em Lins (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=125"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000125
 

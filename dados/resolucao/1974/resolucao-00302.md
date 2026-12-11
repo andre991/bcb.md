@@ -1,15 +1,20 @@
 ---
-id: "resolucao-302"
+id: "bcb:resolucao:302"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "302"
 titulo: "Resolução Nº 302"
-data_publicacao: "1974-10-10"
+data: "1974-10-10"
 orgao: "Banco Central do Brasil"
+resumo: "FIXACAO DA QUOTA DE CONTRIBUICAO SOBRE OS PRECOS MINIMOS DE EXPORTACAO PARA O QUARTZO EM LASCAS - PROPOE QUE OS RECURSOS GERADOS PELA QUOTA DE CONTRIBUICAO SEJAM RECOLHIDOS AO BANCO CENTRAL DO BRASIL A DISPOSICAO DO FUNDO NACIONAL DE AMPARO A TECNOLOGIA - FUNAT - PARA APLICACAO NO DESENVOLVIMENTO INDUSTRIAL E TECNOLOGICO DO QUARTZO BRASILEIRO - REVOGACAO DO COMUNICADO 486 DA CACEX. VER VOTO CMN 042/74-A."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=302"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-10-10"
 ementa: "FIXACAO DA QUOTA DE CONTRIBUICAO SOBRE OS PRECOS MINIMOS DE EXPORTACAO PARA O QUARTZO EM LASCAS - PROPOE QUE OS RECURSOS GERADOS PELA QUOTA DE CONTRIBUICAO SEJAM RECOLHIDOS AO BANCO CENTRAL DO BRASIL A DISPOSICAO DO FUNDO NACIONAL DE AMPARO A TECNOLOGIA - FUNAT - PARA APLICACAO NO DESENVOLVIMENTO INDUSTRIAL E TECNOLOGICO DO QUARTZO BRASILEIRO - REVOGACAO DO COMUNICADO 486 DA CACEX. VER VOTO CMN 042/74-A."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=302"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 302
 

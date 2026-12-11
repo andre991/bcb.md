@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32782"
+id: "bcb:comunicado:32782"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32782"
 titulo: "Comunicado N° 32.782"
-data_publicacao: "2018-11-16"
+data: "2018-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 03/12/2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32782"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-11-16"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 03/12/2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32782"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.782
 

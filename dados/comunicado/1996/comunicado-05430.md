@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5430"
+id: "bcb:comunicado:5430"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5430"
 titulo: "COMUNICADO N. 005430"
-data_publicacao: "1996-12-24"
+data: "1996-12-24"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financei- ras e Bolsas de Valores a decreta- cao da liquidacao extrajudicial do CONSORCIO NORTE SUL LTDA., a nome- acao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens dos controladores e ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5430"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-24"
 ementa: "Comunica as Instituicoes Financei- ras e Bolsas de Valores a decreta- cao da liquidacao extrajudicial do CONSORCIO NORTE SUL LTDA., a nome- acao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens dos controladores e ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5430"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005430
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46149"
+id: "bcb:comunicado:46149"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46149"
 titulo: "Comunicado N° 46.149"
-data_publicacao: "2026-10-20"
+data: "2026-10-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em assumir a condição de controlador de Sociedade Distribuidora de Títulos e Valores Mobiliários, conforme consta no pedido de autorização para funcionamento de 10 de setembro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46149"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-10-20"
 ementa: "Divulga nome de pessoa com interesse em assumir a condição de controlador de Sociedade Distribuidora de Títulos e Valores Mobiliários, conforme consta no pedido de autorização para funcionamento de 10 de setembro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46149"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.149
 

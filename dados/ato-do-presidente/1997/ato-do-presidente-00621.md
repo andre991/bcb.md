@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-621"
+id: "bcb:ato-do-presidente:621"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "621"
 titulo: "ATO-PRESI N. 000621"
-data_publicacao: "1997-02-05"
+data: "1997-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "I - determinar a cessacao, a partir desta data, do regime de intervencao a que foi submetida, por Ato de 07.02.96, publicado no Diario Oficial da Uniao de 08.02.96, e prorro- gado por Ato de 06.08.96, publicado no Diario Oficial da Uniao de 09.08.96, a ECONOMICO S.A. EMPREENDIMENTOS (CGC n. 13.587.050/0001- 69), com sede em Salvador (BA);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=621"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-05"
 ementa: "I - determinar a cessacao, a partir desta data, do regime de intervencao a que foi submetida, por Ato de 07.02.96, publicado no Diario Oficial da Uniao de 08.02.96, e prorro- gado por Ato de 06.08.96, publicado no Diario Oficial da Uniao de 09.08.96, a ECONOMICO S.A. EMPREENDIMENTOS (CGC n. 13.587.050/0001- 69), com sede em Salvador (BA);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=621"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000621
 

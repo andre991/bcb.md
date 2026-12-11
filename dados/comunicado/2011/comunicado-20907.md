@@ -1,14 +1,18 @@
 ---
-id: "comunicado-20907"
+id: "bcb:comunicado:20907"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20907"
 titulo: "COMUNICADO N. 020907"
-data_publicacao: "2011-04-14"
+data: "2011-04-14"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20907"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-14"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20907"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020907
 

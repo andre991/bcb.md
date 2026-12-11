@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10035"
+id: "bcb:comunicado:10035"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10035"
 titulo: "COMUNICADO N. 010035"
-data_publicacao: "2002-09-06"
+data: "2002-09-06"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA àS INSTITUICõES FINANCEIRAS E BOLSAS DE VALORES A REALIZACãO DE LEILãO DE VENDA DO CONTROLE ACIONáRIO DO CAPITAL SOCIAL DO BANCO MERCANTIL S.A. - EM LIQUIDAÇÃO EXTRAJUDICIAL."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10035"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-06"
 ementa: "COMUNICA àS INSTITUICõES FINANCEIRAS E BOLSAS DE VALORES A REALIZACãO DE LEILãO DE VENDA DO CONTROLE ACIONáRIO DO CAPITAL SOCIAL DO BANCO MERCANTIL S.A. - EM LIQUIDAÇÃO EXTRAJUDICIAL."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10035"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010035
 

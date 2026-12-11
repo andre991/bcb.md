@@ -1,15 +1,20 @@
 ---
-id: "circular-1621"
+id: "bcb:circular:1621"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1621"
 titulo: "Circular Nº 1.621"
-data_publicacao: "1990-03-23"
+data: "1990-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZAÇÃO ECONÔMICA MEDIDA PROVISÓRIA Nº 168, DE 15.03.90 MEDIDAS COMPLEMENTARES"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1621"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-23"
 ementa: "PLANO DE ESTABILIZAÇÃO ECONÔMICA MEDIDA PROVISÓRIA Nº 168, DE 15.03.90 MEDIDAS COMPLEMENTARES"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1621"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.621
 

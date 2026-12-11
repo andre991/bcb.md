@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2732"
+id: "bcb:resolucao:2732"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2732"
 titulo: "Resolução Nº 2.732"
-data_publicacao: "2000-06-14"
+data: "2000-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha de crédito, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ), destinada ao financiamento de estocagem de café, tipo exportação, na rede oficial de armazéns."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2732"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-14"
 ementa: "Institui linha de crédito, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ), destinada ao financiamento de estocagem de café, tipo exportação, na rede oficial de armazéns."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2732"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.732
 

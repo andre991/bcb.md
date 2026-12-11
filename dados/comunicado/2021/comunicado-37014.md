@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37014"
+id: "bcb:comunicado:37014"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37014"
 titulo: "Comunicado N° 37.014"
-data_publicacao: "2021-04-13"
+data: "2021-04-13"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece o tratamento a ser dado, no âmbito do Programa de Garantia da Atividade Agropecuária (Proagro), às perdas decorrentes da cigarrinha Dalbulus maidis na lavoura de milho."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37014"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-04-13"
 ementa: "Esclarece o tratamento a ser dado, no âmbito do Programa de Garantia da Atividade Agropecuária (Proagro), às perdas decorrentes da cigarrinha Dalbulus maidis na lavoura de milho."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37014"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.014
 

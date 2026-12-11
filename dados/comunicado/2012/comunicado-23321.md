@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23321"
+id: "bcb:comunicado:23321"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23321"
 titulo: "Comunicado Nº 23.321"
-data_publicacao: "2012-12-28"
+data: "2012-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Santander (Brasil) S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23321"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-28"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Santander (Brasil) S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23321"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.321
 

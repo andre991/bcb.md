@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-434"
+id: "bcb:instrucao-normativa-bcb:434"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "434"
 titulo: "Instrução Normativa BCB N° 434"
-data_publicacao: "2023-12-04"
+data: "2023-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 244, de 21 de março de 2022, que consolida os procedimentos para a remessa de informações para avaliação da importância sistêmica global (IAISG), de que trata a Resolução BCB nº 171, de 9 de dezembro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=434"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-12-04"
 ementa: "Altera a Instrução Normativa BCB nº 244, de 21 de março de 2022, que consolida os procedimentos para a remessa de informações para avaliação da importância sistêmica global (IAISG), de que trata a Resolução BCB nº 171, de 9 de dezembro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=434"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 434
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-576"
+id: "bcb:ato-do-presidente:576"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "576"
 titulo: "ATO-PRESI N. 000576"
-data_publicacao: "1996-09-27"
+data: "1996-09-27"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudicial a que foi submetida, por Ato de 17.11.94, publicado no Diario Oficial da Uniao de 18.11.94, a REALCAR ADMINISTRADORA DE CONSORCIO LTDA. (CGC n. 49.889.850/0001-81), com sede em Lins (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=576"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-09-27"
 ementa: "I - declarar cessada a liquidacao extrajudicial a que foi submetida, por Ato de 17.11.94, publicado no Diario Oficial da Uniao de 18.11.94, a REALCAR ADMINISTRADORA DE CONSORCIO LTDA. (CGC n. 49.889.850/0001-81), com sede em Lins (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=576"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000576
 

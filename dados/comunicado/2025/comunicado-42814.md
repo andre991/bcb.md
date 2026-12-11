@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42814"
+id: "bcb:comunicado:42814"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42814"
 titulo: "Comunicado N° 42.814"
-data_publicacao: "2025-02-10"
+data: "2025-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controlador de sociedade de crédito direto, conforme consta do pedido de alteração de controle de 9 de janeiro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42814"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-02-10"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controlador de sociedade de crédito direto, conforme consta do pedido de alteração de controle de 9 de janeiro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42814"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.814
 

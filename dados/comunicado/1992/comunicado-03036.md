@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3036"
+id: "bcb:comunicado:3036"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3036"
 titulo: "COMUNICADO N. 003036"
-data_publicacao: "1992-10-05"
+data: "1992-10-05"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA O DIA 06 DE OUTUBRO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3036"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-10-05"
 ementa: "FIXA A TRD PARA O DIA 06 DE OUTUBRO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3036"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003036
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2884"
+id: "bcb:comunicado:2884"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2884"
 titulo: "COMUNICADO N. 002884"
-data_publicacao: "1992-06-17"
+data: "1992-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O IMPEDIMENTO PARA A PRATICA DE OPERACOES DE CREDITO RURAL E AGROIN- DUSTRIAL, NA FORMA DO MCR 1-6-6-A E MCA 1-4-10-A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2884"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-06-17"
 ementa: "COMUNICA O IMPEDIMENTO PARA A PRATICA DE OPERACOES DE CREDITO RURAL E AGROIN- DUSTRIAL, NA FORMA DO MCR 1-6-6-A E MCA 1-4-10-A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2884"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002884
 

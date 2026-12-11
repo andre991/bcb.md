@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12060"
+id: "bcb:comunicado:12060"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12060"
 titulo: "COMUNICADO N. 012060"
-data_publicacao: "2004-04-19"
+data: "2004-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Prestação de informação de que trata a Circular 3.229, de 2004, relativa ao acompanhamento e ao controle da exposição em ouro, em moedas estrangeiras e em ativos e passivos sujeitos à variação cambial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12060"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-04-19"
 ementa: "Prestação de informação de que trata a Circular 3.229, de 2004, relativa ao acompanhamento e ao controle da exposição em ouro, em moedas estrangeiras e em ativos e passivos sujeitos à variação cambial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12060"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012060
 

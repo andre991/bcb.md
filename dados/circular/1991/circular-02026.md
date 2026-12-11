@@ -1,15 +1,20 @@
 ---
-id: "circular-2026"
+id: "bcb:circular:2026"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2026"
 titulo: "Circular Nº 2.026"
-data_publicacao: "1991-08-27"
+data: "1991-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "INTRODUZ ALTERAÇÕES NO MERCADO DE CÂMBIO DE TAXAS FLUTUANTES QUANTO À FORMA DE APURAÇÃO DA POSIÇÃO DE CÂMBIO E ESTABELECE LIMITES PARA AS POSIÇÕES COMPRADA E VENDIDA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2026"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-27"
 ementa: "INTRODUZ ALTERAÇÕES NO MERCADO DE CÂMBIO DE TAXAS FLUTUANTES QUANTO À FORMA DE APURAÇÃO DA POSIÇÃO DE CÂMBIO E ESTABELECE LIMITES PARA AS POSIÇÕES COMPRADA E VENDIDA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2026"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.026
 

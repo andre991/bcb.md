@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2184"
+id: "bcb:carta-circular:2184"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2184"
 titulo: "Carta Circular Nº 2.184"
-data_publicacao: "1991-07-04"
+data: "1991-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA ALTERACAO NO VALOR-LIMITE DOS CHEQUES TROCADOS NAS SESSOES ESPECIFICAS E DA OUTRAS PROVIDENCIAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2184"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-04"
 ementa: "DIVULGA ALTERACAO NO VALOR-LIMITE DOS CHEQUES TROCADOS NAS SESSOES ESPECIFICAS E DA OUTRAS PROVIDENCIAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2184"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.184
 

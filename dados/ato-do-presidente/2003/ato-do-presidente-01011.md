@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1011"
+id: "bcb:ato-do-presidente:1011"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1011"
 titulo: "ATO-PRESI N. 001011"
-data_publicacao: "2003-03-05"
+data: "2003-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 941, de 13.09.01, publicado no Diário Oficial da União de 14.09.01, a CONVERT ADMINISTRADORA NACIONAL DE BENS S/C LTDA (CNPJ 61.303.897/0001-17), com sede em São Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1011"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-03-05"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 941, de 13.09.01, publicado no Diário Oficial da União de 14.09.01, a CONVERT ADMINISTRADORA NACIONAL DE BENS S/C LTDA (CNPJ 61.303.897/0001-17), com sede em São Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1011"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001011
 

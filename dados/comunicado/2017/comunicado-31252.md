@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31252"
+id: "bcb:comunicado:31252"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31252"
 titulo: "Comunicado N° 31.252"
-data_publicacao: "2017-10-03"
+data: "2017-10-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 30 de setembro e 1 e 2 de outubro de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31252"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-10-03"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 30 de setembro e 1 e 2 de outubro de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31252"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.252
 

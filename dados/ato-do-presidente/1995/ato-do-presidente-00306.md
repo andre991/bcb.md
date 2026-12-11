@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-306"
+id: "bcb:ato-do-presidente:306"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "306"
 titulo: "ATO-PRESI N. 000306"
-data_publicacao: "1995-06-21"
+data: "1995-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da FYBER ADMINISTRADORA DE CONSORCIOS S/C LTDA. (CGC n. 12.460.150/0001-67), com sede em Fortaleza (CE);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=306"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-21"
 ementa: "I - decretar a liquidacao extrajudicial da FYBER ADMINISTRADORA DE CONSORCIOS S/C LTDA. (CGC n. 12.460.150/0001-67), com sede em Fortaleza (CE);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=306"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000306
 

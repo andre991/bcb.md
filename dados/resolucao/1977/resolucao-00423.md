@@ -1,15 +1,20 @@
 ---
-id: "resolucao-423"
+id: "bcb:resolucao:423"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "423"
 titulo: "Resolução Nº 423"
-data_publicacao: "1977-04-19"
+data: "1977-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "RESOLUCAO 366, DE 09/04/76 - OPERACOES A PRECOS FIXOS. CRIACAO DE DE LIMITES ESPECIFICOS PARA OPERACOES PACTUADAS COM PESSOAS JURIDICAS E COM LASTRO DE DETERMINADOS TITULOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=423"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-04-19"
 ementa: "RESOLUCAO 366, DE 09/04/76 - OPERACOES A PRECOS FIXOS. CRIACAO DE DE LIMITES ESPECIFICOS PARA OPERACOES PACTUADAS COM PESSOAS JURIDICAS E COM LASTRO DE DETERMINADOS TITULOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=423"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 423
 

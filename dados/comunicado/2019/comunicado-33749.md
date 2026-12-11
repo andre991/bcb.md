@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33749"
+id: "bcb:comunicado:33749"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33749"
 titulo: "Comunicado N° 33.749"
-data_publicacao: "2019-06-19"
+data: "2019-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Guide Investimentos S.A. Corretora de Valores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33749"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-06-19"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Guide Investimentos S.A. Corretora de Valores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33749"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.749
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3413"
+id: "bcb:carta-circular:3413"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3413"
 titulo: "Carta Circular Nº 3.413"
-data_publicacao: "2009-09-15"
+data: "2009-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a dispensa de envio das informações de que trata o inciso I do art. 1º da Circular nº 3.445, de 2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3413"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-09-15"
 ementa: "Estabelece procedimentos para a dispensa de envio das informações de que trata o inciso I do art. 1º da Circular nº 3.445, de 2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3413"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.413
 

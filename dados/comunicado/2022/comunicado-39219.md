@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39219"
+id: "bcb:comunicado:39219"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39219"
 titulo: "Comunicado N° 39.219"
-data_publicacao: "2022-10-03"
+data: "2022-10-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 30 de setembro de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39219"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-10-03"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 30 de setembro de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39219"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.219
 

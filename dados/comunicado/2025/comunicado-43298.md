@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43298"
+id: "bcb:comunicado:43298"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43298"
 titulo: "Comunicado N° 43.298"
-data_publicacao: "2025-06-10"
+data: "2025-06-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 7, 8 e 9 de junho de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43298"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-10"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 7, 8 e 9 de junho de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43298"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.298
 

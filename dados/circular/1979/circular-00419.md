@@ -1,15 +1,20 @@
 ---
-id: "circular-419"
+id: "bcb:circular:419"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "419"
 titulo: "Circular Nº 419"
-data_publicacao: "1979-02-21"
+data: "1979-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "RESOLUCAO 443, DE 14/09/77 - RECOLHIMENTO RESTITUIVEL SOBRE IMPORTACOES DE EQUIPAMENTOS DESTINADOS A AEROLEVANTAMENTO. VER VOTO BCB 105/79."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=419"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-02-21"
 ementa: "RESOLUCAO 443, DE 14/09/77 - RECOLHIMENTO RESTITUIVEL SOBRE IMPORTACOES DE EQUIPAMENTOS DESTINADOS A AEROLEVANTAMENTO. VER VOTO BCB 105/79."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=419"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 419
 

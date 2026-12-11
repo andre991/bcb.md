@@ -1,15 +1,20 @@
 ---
-id: "resolucao-648"
+id: "bcb:resolucao:648"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "648"
 titulo: "Resolução Nº 648"
-data_publicacao: "1980-10-22"
+data: "1980-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS COMPULSORIOS - ALTERACOES NA SISTEMATICA DE CALCULO - ALTERACAO DA RESOLUCAO 533, ITEM I-A, DE 18/04/79 - OS PERCENTUAIS DE RECOLHIMENTO PASSARAO A INCIDIR SOBRE MEDIA ARITMETICA MOVEL OU SOBRE SALDO DO ULTIMO DIA DO MES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=648"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-10-22"
 ementa: "DEPOSITOS COMPULSORIOS - ALTERACOES NA SISTEMATICA DE CALCULO - ALTERACAO DA RESOLUCAO 533, ITEM I-A, DE 18/04/79 - OS PERCENTUAIS DE RECOLHIMENTO PASSARAO A INCIDIR SOBRE MEDIA ARITMETICA MOVEL OU SOBRE SALDO DO ULTIMO DIA DO MES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=648"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 648
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-132"
+id: "bcb:ato-de-diretor:132"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "132"
 titulo: "ATO-DE-DIRETOR N. 000132"
-data_publicacao: "1999-09-15"
+data: "1999-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO na empresa SOPOUPE ADMINISTRADORA DE CONSORCIOS S/C LTDA. (CGC n. 51.946.945/0001-31), em falencia, com sede em Sao Paulo (SP), COMISSAO composta por LUIZ ANTONIO TRIGO CISNE DO ESPIRITO SANTO (matricula n. 6.394.488-X), na funcao de Presidente, DILSON CARVALHO DA CUNHA FILHO (matricula n. 2.429.104-8) e ARTHUR COX VILLELA (matricula n. 1.362.840-2), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=132"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-09-15"
 ementa: "nomear, para proceder a INQUERITO na empresa SOPOUPE ADMINISTRADORA DE CONSORCIOS S/C LTDA. (CGC n. 51.946.945/0001-31), em falencia, com sede em Sao Paulo (SP), COMISSAO composta por LUIZ ANTONIO TRIGO CISNE DO ESPIRITO SANTO (matricula n. 6.394.488-X), na funcao de Presidente, DILSON CARVALHO DA CUNHA FILHO (matricula n. 2.429.104-8) e ARTHUR COX VILLELA (matricula n. 1.362.840-2), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=132"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000132
 

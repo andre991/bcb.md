@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3458"
+id: "bcb:carta-circular:3458"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3458"
 titulo: "Carta Circular Nº 3.458"
-data_publicacao: "2010-07-07"
+data: "2010-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga a Carta-Circular nº 3.366, de 26 de dezembro de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3458"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-07"
 ementa: "Revoga a Carta-Circular nº 3.366, de 26 de dezembro de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3458"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.458
 

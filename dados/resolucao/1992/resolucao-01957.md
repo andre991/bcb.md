@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1957"
+id: "bcb:resolucao:1957"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1957"
 titulo: "Resolução Nº 1.957"
-data_publicacao: "1992-08-07"
+data: "1992-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA VALORES BÁSICOS DE CUSTEIO (VBC) PARA PRODUTOS DA SAFRA DE VERÃO 1992/1993."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1957"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-08-07"
 ementa: "DIVULGA VALORES BÁSICOS DE CUSTEIO (VBC) PARA PRODUTOS DA SAFRA DE VERÃO 1992/1993."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1957"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.957
 

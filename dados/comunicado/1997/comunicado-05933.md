@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5933"
+id: "bcb:comunicado:5933"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5933"
 titulo: "COMUNICADO N. 005933"
-data_publicacao: "1997-12-03"
+data: "1997-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Finan- ceiras e Bolsas de Valores soli- citacao de autoridade judiciaria referente a ex-administrador do Banco Commercio e Industria de Sao Paulo S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5933"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-03"
 ementa: "Transmite as Instituicoes Finan- ceiras e Bolsas de Valores soli- citacao de autoridade judiciaria referente a ex-administrador do Banco Commercio e Industria de Sao Paulo S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5933"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005933
 

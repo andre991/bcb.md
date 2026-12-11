@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3115"
+id: "bcb:comunicado:3115"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3115"
 titulo: "COMUNICADO N. 003115"
-data_publicacao: "1992-12-09"
+data: "1992-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA SUSPENSAO DE IMPEDIMENTO PARA PRATICA DE OPERACOES DE CREDITO RURAL E AGROINDUSTRIAL - DETERMINACAO JUDICIAL."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3115"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-12-09"
 ementa: "COMUNICA SUSPENSAO DE IMPEDIMENTO PARA PRATICA DE OPERACOES DE CREDITO RURAL E AGROINDUSTRIAL - DETERMINACAO JUDICIAL."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3115"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003115
 

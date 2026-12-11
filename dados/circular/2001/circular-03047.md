@@ -1,15 +1,20 @@
 ---
-id: "circular-3047"
+id: "bcb:circular:3047"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3047"
 titulo: "Circular Nº 3.047"
-data_publicacao: "2001-07-13"
+data: "2001-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece a obrigatoriedade de elaboração e remessa do documento Estatísticas Bancárias Internacionais (EBI)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3047"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-13"
 ementa: "Estabelece a obrigatoriedade de elaboração e remessa do documento Estatísticas Bancárias Internacionais (EBI)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3047"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.047
 

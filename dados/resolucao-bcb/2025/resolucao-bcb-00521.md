@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-521"
+id: "bcb:resolucao-bcb:521"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "521"
 titulo: "Resolução BCB N° 521"
-data_publicacao: "2025-11-10"
+data: "2025-11-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 277, de 31 de dezembro de 2022, a Resolução BCB nº 278, de 31 de dezembro de 2022, e a Resolução BCB nº 279, de 31 de dezembro de 2022, que regulamentam a Lei nº 14.286, de 29 de dezembro de 2021, para regulamentar o disposto no art. 7º, caput, inciso V, da Lei nº 14.478, de 21 de dezembro de 2022, combinado com o art. 1º do Decreto nº 11.563, de 13 de junho de 2023, a fim de incluir atividades ou operações das prestadoras de serviços de ativos virtuais no mercado de câmbio e dispor sobre as situações sujeitas à regulamentação de capitais brasileiros no exterior e capitais estrangeiros no país."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=521"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-11-10"
 ementa: "Altera a Resolução BCB nº 277, de 31 de dezembro de 2022, a Resolução BCB nº 278, de 31 de dezembro de 2022, e a Resolução BCB nº 279, de 31 de dezembro de 2022, que regulamentam a Lei nº 14.286, de 29 de dezembro de 2021, para regulamentar o disposto no art. 7º, caput, inciso V, da Lei nº 14.478, de 21 de dezembro de 2022, combinado com o art. 1º do Decreto nº 11.563, de 13 de junho de 2023, a fim de incluir atividades ou operações das prestadoras de serviços de ativos virtuais no mercado de câmbio e dispor sobre as situações sujeitas à regulamentação de capitais brasileiros no exterior e capitais estrangeiros no país."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=521"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 521
 

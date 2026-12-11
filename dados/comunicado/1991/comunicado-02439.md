@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2439"
+id: "bcb:comunicado:2439"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2439"
 titulo: "COMUNICADO N. 002439"
-data_publicacao: "1991-06-28"
+data: "1991-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA OS DIAS 01 E 02 DE JU- LHO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2439"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-28"
 ementa: "FIXA A TRD PARA OS DIAS 01 E 02 DE JU- LHO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2439"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002439
 

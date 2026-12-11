@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-822"
+id: "bcb:ato-do-presidente:822"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "822"
 titulo: "ATO-PRESI N. 000822"
-data_publicacao: "1998-08-07"
+data: "1998-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, pelo Ato PRESI N. 716, de 11.08.97, publi- cado no D.O.U. de 12.08.97, a CEDRO DISTRIBUIDORA DE TITULOS E VALO- RES MOBILIARIOS LTDA. (CGC n. 33.858.630/0001-50), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=822"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-07"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, pelo Ato PRESI N. 716, de 11.08.97, publi- cado no D.O.U. de 12.08.97, a CEDRO DISTRIBUIDORA DE TITULOS E VALO- RES MOBILIARIOS LTDA. (CGC n. 33.858.630/0001-50), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=822"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000822
 

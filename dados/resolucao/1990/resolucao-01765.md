@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1765"
+id: "bcb:resolucao:1765"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1765"
 titulo: "Resolução Nº 1.765"
-data_publicacao: "1990-10-31"
+data: "1990-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90 SUPRIME A NECESSIDADE DE PRÉVIA AUTORIZAÇÃO DO BANCO CENTRAL DO BRASIL PARA A CONSTITUIÇÃO E O FUNCIONAMENTO DE FUNDOS DE APLICAÇÕES DE CURTO PRAZO E DE FUNDOS MÚTUOS DE RENDA FIXA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1765"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-10-31"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90 SUPRIME A NECESSIDADE DE PRÉVIA AUTORIZAÇÃO DO BANCO CENTRAL DO BRASIL PARA A CONSTITUIÇÃO E O FUNCIONAMENTO DE FUNDOS DE APLICAÇÕES DE CURTO PRAZO E DE FUNDOS MÚTUOS DE RENDA FIXA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1765"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.765
 

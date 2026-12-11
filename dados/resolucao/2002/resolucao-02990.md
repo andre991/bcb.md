@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2990"
+id: "bcb:resolucao:2990"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2990"
 titulo: "Resolução Nº 2.990"
-data_publicacao: "2002-07-03"
+data: "2002-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prazo de renegociação de dívidas originárias do crédito rural, de que tratam as Resoluções 2.471, de 1998, e 2.963, de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2990"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-03"
 ementa: "Dispõe sobre prazo de renegociação de dívidas originárias do crédito rural, de que tratam as Resoluções 2.471, de 1998, e 2.963, de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2990"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.990
 

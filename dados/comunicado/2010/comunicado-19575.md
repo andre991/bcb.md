@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19575"
+id: "bcb:comunicado:19575"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19575"
 titulo: "COMUNICADO N. 019575"
-data_publicacao: "2010-04-12"
+data: "2010-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Crefisa S.A. - Crédito, Financiamento e Investimentos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19575"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-12"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Crefisa S.A. - Crédito, Financiamento e Investimentos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19575"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019575
 

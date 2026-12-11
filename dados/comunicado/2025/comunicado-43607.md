@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43607"
+id: "bcb:comunicado:43607"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43607"
 titulo: "Comunicado N° 43.607"
-data_publicacao: "2025-08-05"
+data: "2025-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 2, 3 e 4 de agosto de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43607"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-08-05"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 2, 3 e 4 de agosto de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43607"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.607
 

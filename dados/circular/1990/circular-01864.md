@@ -1,15 +1,20 @@
 ---
-id: "circular-1864"
+id: "bcb:circular:1864"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1864"
 titulo: "Circular Nº 1.864"
-data_publicacao: "1990-12-14"
+data: "1990-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - FUNDOS DE APLICACOES DE CURTO PRAZO E FUNDOS MUTUOS DE RENDA FIXA. APLICACOES EM LETRAS FINANCEIRAS DO BANCO CENTRAL (LBC). COMPUTO NO DIRECIONAMENTO DE RECURSOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1864"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-14"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - FUNDOS DE APLICACOES DE CURTO PRAZO E FUNDOS MUTUOS DE RENDA FIXA. APLICACOES EM LETRAS FINANCEIRAS DO BANCO CENTRAL (LBC). COMPUTO NO DIRECIONAMENTO DE RECURSOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1864"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.864
 

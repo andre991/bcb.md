@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1898"
+id: "bcb:resolucao:1898"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1898"
 titulo: "Resolução Nº 1.898"
-data_publicacao: "1992-01-29"
+data: "1992-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE CONDIÇÕES PARA FINANCIAMENTO DE HABITAÇÃO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1898"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-29"
 ementa: "ESTABELECE CONDIÇÕES PARA FINANCIAMENTO DE HABITAÇÃO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1898"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.898
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10097"
+id: "bcb:comunicado:10097"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10097"
 titulo: "COMUNICADO N. 010097"
-data_publicacao: "2002-09-18"
+data: "2002-09-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas/nomeadas para cargos de órgaos estatutários de instituições financeiras e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10097"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-18"
 ementa: "Divulga nomes aprovados de pessoas eleitas/nomeadas para cargos de órgaos estatutários de instituições financeiras e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10097"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010097
 

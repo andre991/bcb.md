@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6986"
+id: "bcb:comunicado:6986"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6986"
 titulo: "COMUNICADO N. 006986"
-data_publicacao: "1999-10-11"
+data: "1999-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "Dispoe sobre a sistematica para o cadastramento de pleitos para a contratacao de novas operacoes de credito no CADIP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6986"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-11"
 ementa: "Dispoe sobre a sistematica para o cadastramento de pleitos para a contratacao de novas operacoes de credito no CADIP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6986"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006986
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25228"
+id: "bcb:comunicado:25228"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25228"
 titulo: "Comunicado Nº 25.228"
-data_publicacao: "2014-02-05"
+data: "2014-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a nova estrutura do Departamento de Assuntos Internacionais (Derin)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25228"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-02-05"
 ementa: "Divulga a nova estrutura do Departamento de Assuntos Internacionais (Derin)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25228"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.228
 

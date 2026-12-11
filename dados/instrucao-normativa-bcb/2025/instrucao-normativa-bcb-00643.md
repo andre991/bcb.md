@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-643"
+id: "bcb:instrucao-normativa-bcb:643"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "643"
 titulo: "Instrução Normativa BCB N° 643"
-data_publicacao: "2025-07-17"
+data: "2025-07-17"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 560, de 6 de dezembro de 2024, que esclarece critérios a serem observados na aplicação da Resolução CMN nº 4.966, de 25 de novembro de 2021, e da Resolução BCB nº 352, de 23 de novembro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=643"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-17"
 ementa: "Altera a Instrução Normativa BCB nº 560, de 6 de dezembro de 2024, que esclarece critérios a serem observados na aplicação da Resolução CMN nº 4.966, de 25 de novembro de 2021, e da Resolução BCB nº 352, de 23 de novembro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=643"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 643
 

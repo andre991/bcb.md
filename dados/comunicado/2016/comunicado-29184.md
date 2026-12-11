@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29184"
+id: "bcb:comunicado:29184"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29184"
 titulo: "Comunicado N° 29.184"
-data_publicacao: "2016-03-07"
+data: "2016-03-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão Vale do Piquiri ABCD Sicredi Vale do Piquiri ABCD PR/SP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29184"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-03-07"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão Vale do Piquiri ABCD Sicredi Vale do Piquiri ABCD PR/SP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29184"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.184
 

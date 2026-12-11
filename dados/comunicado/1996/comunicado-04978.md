@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4978"
+id: "bcb:comunicado:4978"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4978"
 titulo: "COMUNICADO N. 004978"
-data_publicacao: "1996-01-23"
+data: "1996-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF referen- tes aos dias 20, 21 e 22 de janeiro de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4978"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-23"
 ementa: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF referen- tes aos dias 20, 21 e 22 de janeiro de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4978"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004978
 

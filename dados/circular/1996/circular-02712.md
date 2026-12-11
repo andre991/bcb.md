@@ -1,15 +1,20 @@
 ---
-id: "circular-2712"
+id: "bcb:circular:2712"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2712"
 titulo: "Circular Nº 2.712"
-data_publicacao: "1996-08-28"
+data: "1996-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições para a concessão de assistência financeira aos bancos múltiplos com carteira comercial, bancos comerciais e caixas econômicas, de que trata a Resolução nº 2.308, de 28.08.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2712"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-08-28"
 ementa: "Estabelece condições para a concessão de assistência financeira aos bancos múltiplos com carteira comercial, bancos comerciais e caixas econômicas, de que trata a Resolução nº 2.308, de 28.08.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2712"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.712
 

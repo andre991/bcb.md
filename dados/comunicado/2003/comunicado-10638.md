@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10638"
+id: "bcb:comunicado:10638"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10638"
 titulo: "COMUNICADO N. 010638"
-data_publicacao: "2003-01-16"
+data: "2003-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Geral Record Empreendimentos Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10638"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-01-16"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Geral Record Empreendimentos Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10638"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010638
 

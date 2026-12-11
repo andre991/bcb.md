@@ -1,15 +1,20 @@
 ---
-id: "resolucao-655"
+id: "bcb:resolucao:655"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "655"
 titulo: "Resolução Nº 655"
-data_publicacao: "1980-12-17"
+data: "1980-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES A PRECOS FIXOS - REQUISITOS DE CAPITAL PARA SUA PRATICA PELOS BANCOS COMERCIAIS E DE INVESTIMENTO E PELAS SOCIEDADES CORRETORAS E DISTRIBUIDORAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=655"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-12-17"
 ementa: "OPERACOES A PRECOS FIXOS - REQUISITOS DE CAPITAL PARA SUA PRATICA PELOS BANCOS COMERCIAIS E DE INVESTIMENTO E PELAS SOCIEDADES CORRETORAS E DISTRIBUIDORAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=655"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 655
 

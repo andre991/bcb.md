@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39462"
+id: "bcb:comunicado:39462"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39462"
 titulo: "Comunicado N° 39.462"
-data_publicacao: "2022-11-25"
+data: "2022-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39462"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-25"
 ementa: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39462"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.462
 

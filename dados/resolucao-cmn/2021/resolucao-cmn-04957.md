@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4957"
+id: "bcb:resolucao-cmn:4957"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4957"
 titulo: "Resolução CMN N° 4.957"
-data_publicacao: "2021-10-21"
+data: "2021-10-21"
 orgao: "Conselho Monetário Nacional"
+resumo: "Estabelece limite máximo para a aplicação de recursos no Ativo Permanente."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4957"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-21"
 ementa: "Estabelece limite máximo para a aplicação de recursos no Ativo Permanente."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4957"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.957
 

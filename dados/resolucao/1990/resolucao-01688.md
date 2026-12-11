@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1688"
+id: "bcb:resolucao:1688"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1688"
 titulo: "Resolução Nº 1.688"
-data_publicacao: "1990-02-21"
+data: "1990-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA AS DISPOSIÇÕES DA RESOLUÇÃO Nº 1.685, DE 15.02.90, QUE TRATA DO ACOLHIMENTO DE DEPÓSITOS VOLUNTÁRIOS NO BANCO CENTRAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1688"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-02-21"
 ementa: "ALTERA AS DISPOSIÇÕES DA RESOLUÇÃO Nº 1.685, DE 15.02.90, QUE TRATA DO ACOLHIMENTO DE DEPÓSITOS VOLUNTÁRIOS NO BANCO CENTRAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1688"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.688
 

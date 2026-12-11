@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19378"
+id: "bcb:comunicado:19378"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19378"
 titulo: "COMUNICADO N. 019378"
-data_publicacao: "2010-02-24"
+data: "2010-02-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituições financeiras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19378"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-02-24"
 ementa: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituições financeiras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19378"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019378
 

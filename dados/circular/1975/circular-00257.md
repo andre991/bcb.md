@@ -1,15 +1,20 @@
 ---
-id: "circular-257"
+id: "bcb:circular:257"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "257"
 titulo: "Circular Nº 257"
-data_publicacao: "1975-06-17"
+data: "1975-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa novo regulamento do programa de subsídios ao preço de fertilizantes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=257"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-06-17"
 ementa: "Baixa novo regulamento do programa de subsídios ao preço de fertilizantes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=257"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 257
 

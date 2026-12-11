@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9825"
+id: "bcb:comunicado:9825"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9825"
 titulo: "COMUNICADO N. 009825"
-data_publicacao: "2002-07-31"
+data: "2002-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a atuacao do Banco Central do Brasil no Mercado de Cambio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9825"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-31"
 ementa: "Divulga a atuacao do Banco Central do Brasil no Mercado de Cambio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9825"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009825
 

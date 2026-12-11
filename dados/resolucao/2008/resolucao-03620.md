@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3620"
+id: "bcb:resolucao:3620"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3620"
 titulo: "Resolução Nº 3.620"
-data_publicacao: "2008-09-30"
+data: "2008-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios relativos ao registro contábil de operações de incorporação, fusão e cisão de empresas realizadas entre partes independentes e vinculadas à efetiva transferência de controle em que sejam parte instituições financeiras ou demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3620"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-09-30"
 ementa: "Estabelece critérios relativos ao registro contábil de operações de incorporação, fusão e cisão de empresas realizadas entre partes independentes e vinculadas à efetiva transferência de controle em que sejam parte instituições financeiras ou demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3620"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.620
 

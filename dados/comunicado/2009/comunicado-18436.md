@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18436"
+id: "bcb:comunicado:18436"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18436"
 titulo: "COMUNICADO N. 018436"
-data_publicacao: "2009-05-11"
+data: "2009-05-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga data de início dos testes do Siscoaf - Sistema de Controle de Atividades Financeiras, do Conselho de Controle de Atividades Financei- ras - Coaf"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18436"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-05-11"
 ementa: "Divulga data de início dos testes do Siscoaf - Sistema de Controle de Atividades Financeiras, do Conselho de Controle de Atividades Financei- ras - Coaf"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18436"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018436
 

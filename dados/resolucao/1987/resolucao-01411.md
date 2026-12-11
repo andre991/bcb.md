@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1411"
+id: "bcb:resolucao:1411"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1411"
 titulo: "Resolução Nº 1.411"
-data_publicacao: "1987-10-29"
+data: "1987-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - PRORROGA A ISENCAO DE CORRECAO MONETARIA (ATE 30/06/87) DOS SALDOS REMANESCENTES DE OPERACOES ENQUADRADAS NAS CIRCULARES 973, DE 02/12/85, 980, DE 20/12/85, 985, DE 08/01/86 E 986, DE 14/01/86, RESPECTIVAMENTE, OU NA RESOLUCAO 1306, DE 10/04/87 E 1352, DE 01/07/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1411"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-10-29"
 ementa: "CREDITO RURAL - PRORROGA A ISENCAO DE CORRECAO MONETARIA (ATE 30/06/87) DOS SALDOS REMANESCENTES DE OPERACOES ENQUADRADAS NAS CIRCULARES 973, DE 02/12/85, 980, DE 20/12/85, 985, DE 08/01/86 E 986, DE 14/01/86, RESPECTIVAMENTE, OU NA RESOLUCAO 1306, DE 10/04/87 E 1352, DE 01/07/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1411"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.411
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5541"
+id: "bcb:comunicado:5541"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5541"
 titulo: "COMUNICADO N. 005541"
-data_publicacao: "1997-03-04"
+data: "1997-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referen- tes aos dias 01, 02 e 03 de marco de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5541"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-03-04"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referen- tes aos dias 01, 02 e 03 de marco de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5541"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005541
 

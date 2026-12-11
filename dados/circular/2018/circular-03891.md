@@ -1,15 +1,20 @@
 ---
-id: "circular-3891"
+id: "bcb:circular:3891"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3891"
 titulo: "Circular N° 3.891"
-data_publicacao: "2018-03-28"
+data: "2018-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a autorização para o exercício da função de agente fiduciário em emissão de Letra Imobiliária Garantida, de que trata a Lei nº 13.097, de 19 de janeiro de 2015."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3891"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-28"
 ementa: "Dispõe sobre a autorização para o exercício da função de agente fiduciário em emissão de Letra Imobiliária Garantida, de que trata a Lei nº 13.097, de 19 de janeiro de 2015."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3891"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.891
 

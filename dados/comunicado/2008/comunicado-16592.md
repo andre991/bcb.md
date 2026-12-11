@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16592"
+id: "bcb:comunicado:16592"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16592"
 titulo: "COMUNICADO N. 016592"
-data_publicacao: "2008-03-05"
+data: "2008-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito Maxi Alfa de Livre Admissão de Associados - SICOOB MaxiCrédito/SC"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16592"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-03-05"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito Maxi Alfa de Livre Admissão de Associados - SICOOB MaxiCrédito/SC"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16592"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016592
 

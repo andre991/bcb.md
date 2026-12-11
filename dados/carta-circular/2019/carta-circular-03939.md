@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3939"
+id: "bcb:carta-circular:3939"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3939"
 titulo: "Carta Circular N° 3.939"
-data_publicacao: "2019-03-12"
+data: "2019-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Carta Circular nº 3.914, de 6 de novembro de 2018, que estabelece os procedimentos para a prestação de informações relativas ao direcionamento dos recursos captados em depósitos de poupança."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3939"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-03-12"
 ementa: "Altera a Carta Circular nº 3.914, de 6 de novembro de 2018, que estabelece os procedimentos para a prestação de informações relativas ao direcionamento dos recursos captados em depósitos de poupança."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3939"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.939
 

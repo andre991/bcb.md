@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35693"
+id: "bcb:comunicado:35693"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35693"
 titulo: "Comunicado N° 35.693"
-data_publicacao: "2020-05-19"
+data: "2020-05-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Guarapiranga Veículos Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35693"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-19"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Guarapiranga Veículos Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35693"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.693
 

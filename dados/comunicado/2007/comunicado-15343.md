@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15343"
+id: "bcb:comunicado:15343"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15343"
 titulo: "COMUNICADO N. 015343"
-data_publicacao: "2007-02-15"
+data: "2007-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco do Estado do Rio Grande do Sul S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15343"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-02-15"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco do Estado do Rio Grande do Sul S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15343"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015343
 

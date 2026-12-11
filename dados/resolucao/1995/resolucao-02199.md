@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2199"
+id: "bcb:resolucao:2199"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2199"
 titulo: "Resolução Nº 2.199"
-data_publicacao: "1995-09-05"
+data: "1995-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza as entidades integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE) a acolherem depósitos de poupança na modalidade vinculada, na forma que disciplina."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2199"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-05"
 ementa: "Autoriza as entidades integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE) a acolherem depósitos de poupança na modalidade vinculada, na forma que disciplina."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2199"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.199
 

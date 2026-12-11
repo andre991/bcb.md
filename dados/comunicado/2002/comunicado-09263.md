@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9263"
+id: "bcb:comunicado:9263"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9263"
 titulo: "COMUNICADO N. 009263"
-data_publicacao: "2002-02-19"
+data: "2002-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de representantes de instituicoes financeiras ou assemelhadas sediadas no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9263"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-02-19"
 ementa: "Divulga nomes de representantes de instituicoes financeiras ou assemelhadas sediadas no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9263"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009263
 

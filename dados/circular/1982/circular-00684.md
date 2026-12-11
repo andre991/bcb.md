@@ -1,15 +1,20 @@
 ---
-id: "circular-684"
+id: "bcb:circular:684"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "684"
 titulo: "Circular Nº 684"
-data_publicacao: "1982-03-25"
+data: "1982-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a instituição do “Plano de Custeio Especial para Recuperação de Cafezais da Região do Jequitinhonha, em Minas Gerais”."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=684"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-03-25"
 ementa: "Comunica a instituição do “Plano de Custeio Especial para Recuperação de Cafezais da Região do Jequitinhonha, em Minas Gerais”."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=684"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 684
 

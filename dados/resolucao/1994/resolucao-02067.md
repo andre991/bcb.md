@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2067"
+id: "bcb:resolucao:2067"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2067"
 titulo: "Resolução Nº 2.067"
-data_publicacao: "1994-04-27"
+data: "1994-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o prazo de recolhimento das contribuições ao Fundo de Compensação de Variações Salariais (FCVS)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2067"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-04-27"
 ementa: "Dispõe sobre o prazo de recolhimento das contribuições ao Fundo de Compensação de Variações Salariais (FCVS)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2067"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.067
 

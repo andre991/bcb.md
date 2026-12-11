@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6807"
+id: "bcb:comunicado:6807"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6807"
 titulo: "COMUNICADO N. 006807"
-data_publicacao: "1999-06-23"
+data: "1999-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta da Taxa SELIC e seu vies, a partir de 24 de junho de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6807"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-23"
 ementa: "Divulga a meta da Taxa SELIC e seu vies, a partir de 24 de junho de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6807"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006807
 

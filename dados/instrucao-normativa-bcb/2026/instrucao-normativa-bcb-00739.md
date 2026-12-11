@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-739"
+id: "bcb:instrucao-normativa-bcb:739"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "739"
 titulo: "Instrução Normativa BCB N° 739"
-data_publicacao: "2026-05-29"
+data: "2026-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 704, de 29 de janeiro de 2026, que divulga procedimentos, documentos, prazos e informações necessários à instrução dos pedidos de autorização relacionados ao funcionamento das sociedades corretoras de câmbio, das sociedades corretoras de títulos e valores mobiliários, das sociedades distribuidoras de títulos e valores mobiliários e das sociedades prestadoras de serviços de ativos virtuais."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=739"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-05-29"
 ementa: "Altera a Instrução Normativa BCB nº 704, de 29 de janeiro de 2026, que divulga procedimentos, documentos, prazos e informações necessários à instrução dos pedidos de autorização relacionados ao funcionamento das sociedades corretoras de câmbio, das sociedades corretoras de títulos e valores mobiliários, das sociedades distribuidoras de títulos e valores mobiliários e das sociedades prestadoras de serviços de ativos virtuais."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=739"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 739
 

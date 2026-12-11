@@ -1,15 +1,20 @@
 ---
-id: "circular-2282"
+id: "bcb:circular:2282"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2282"
 titulo: "Circular Nº 2.282"
-data_publicacao: "1993-03-01"
+data: "1993-03-01"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTA O PROGRAMA DE CRÉDITO EDUCATIVO DE QUE TRATA A LEI Nº 8.436, DE 25.06.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2282"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-03-01"
 ementa: "REGULAMENTA O PROGRAMA DE CRÉDITO EDUCATIVO DE QUE TRATA A LEI Nº 8.436, DE 25.06.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2282"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.282
 

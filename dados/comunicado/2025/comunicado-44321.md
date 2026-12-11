@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44321"
+id: "bcb:comunicado:44321"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44321"
 titulo: "Comunicado N° 44.321"
-data_publicacao: "2025-12-03"
+data: "2025-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilões de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44321"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-03"
 ementa: "Divulga o resultado de leilões de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44321"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.321
 

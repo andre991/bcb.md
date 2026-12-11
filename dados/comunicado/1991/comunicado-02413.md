@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2413"
+id: "bcb:comunicado:2413"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2413"
 titulo: "COMUNICADO N. 002413"
-data_publicacao: "1991-06-07"
+data: "1991-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS FATORES DIARIOS DE REMUNERA- CAO DOS SALDOS EM CRUZADOS NOVOS PARA OS DIAS 08, 09 E 10.06.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2413"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-07"
 ementa: "DIVULGA OS FATORES DIARIOS DE REMUNERA- CAO DOS SALDOS EM CRUZADOS NOVOS PARA OS DIAS 08, 09 E 10.06.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2413"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002413
 

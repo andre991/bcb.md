@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11240"
+id: "bcb:comunicado:11240"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11240"
 titulo: "COMUNICADO N. 011240"
-data_publicacao: "2003-07-22"
+data: "2003-07-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito dos Profissionais do Comércio de Confecções de Tecidos e Afins da Região Metropolitana de Florianópolis -CDLCCOP"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11240"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-07-22"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito dos Profissionais do Comércio de Confecções de Tecidos e Afins da Região Metropolitana de Florianópolis -CDLCCOP"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11240"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011240
 

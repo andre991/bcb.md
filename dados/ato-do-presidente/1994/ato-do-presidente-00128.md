@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-128"
+id: "bcb:ato-do-presidente:128"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "128"
 titulo: "ATO-PRESI N. 000128"
-data_publicacao: "1994-11-18"
+data: "1994-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da SELLER CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS S.A. (CGC n. 58.228.446/0001-58), com sede em Santos-SP;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=128"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-18"
 ementa: "I - decretar a liquidacao extrajudicial da SELLER CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS S.A. (CGC n. 58.228.446/0001-58), com sede em Santos-SP;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=128"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000128
 

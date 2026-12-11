@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13069"
+id: "bcb:comunicado:13069"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13069"
 titulo: "COMUNICADO N. 013069"
-data_publicacao: "2005-03-04"
+data: "2005-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituição financeira sediada no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13069"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-04"
 ementa: "Divulga nome de representante de instituição financeira sediada no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13069"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013069
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2797"
+id: "bcb:comunicado:2797"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2797"
 titulo: "COMUNICADO N. 002797"
-data_publicacao: "1992-04-10"
+data: "1992-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TR PARA O MES DE ABRIL DE 1992 E A TRD PARA OS DIAS 13, 14, 15, 20, 22, 23, 24, 27, 28, 29 E 30 DE ABRIL DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2797"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-04-10"
 ementa: "FIXA A TR PARA O MES DE ABRIL DE 1992 E A TRD PARA OS DIAS 13, 14, 15, 20, 22, 23, 24, 27, 28, 29 E 30 DE ABRIL DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2797"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002797
 

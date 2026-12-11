@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2485"
+id: "bcb:carta-circular:2485"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2485"
 titulo: "Carta Circular Nº 2.485"
-data_publicacao: "1994-08-10"
+data: "1994-08-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Demonstrativo do Saldo Exigivel - Depositos Judiciais de que trata a Circular n. 2.462, de 10.08.94"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2485"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-10"
 ementa: "Divulga o Demonstrativo do Saldo Exigivel - Depositos Judiciais de que trata a Circular n. 2.462, de 10.08.94"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2485"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.485
 

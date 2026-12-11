@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1466"
+id: "bcb:resolucao:1466"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1466"
 titulo: "Resolução Nº 1.466"
-data_publicacao: "1988-03-01"
+data: "1988-03-01"
 orgao: "Banco Central do Brasil"
+resumo: "CONVERSAO, EM INVESTIMENTO, DE DEPOSITOS EM MOEDA ESTRANGEIRA - PROPOSTAS APRESENTADAS ATE 20/07/87 SOBRE CONVERSAO DE CREDITOS EXTERNOS - OS PARTICIPANTES NA CONVERSAO TERAO PRAZOS PRORROGADOS PARA CONFIRMAR A OPERACAO E ATENDER AS EXIGENCIAS DO BANCO CENTRAL DO BRASIL, CONFORME PREVISTO NO ARTIGO 20, INCISOS I E II DO REGULAMENTO ANEXO A RESOLUCAO 1460, DE 01/02/88. VER VOTO CMN 028/88, 070/88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1466"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-03-01"
 ementa: "CONVERSAO, EM INVESTIMENTO, DE DEPOSITOS EM MOEDA ESTRANGEIRA - PROPOSTAS APRESENTADAS ATE 20/07/87 SOBRE CONVERSAO DE CREDITOS EXTERNOS - OS PARTICIPANTES NA CONVERSAO TERAO PRAZOS PRORROGADOS PARA CONFIRMAR A OPERACAO E ATENDER AS EXIGENCIAS DO BANCO CENTRAL DO BRASIL, CONFORME PREVISTO NO ARTIGO 20, INCISOS I E II DO REGULAMENTO ANEXO A RESOLUCAO 1460, DE 01/02/88. VER VOTO CMN 028/88, 070/88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1466"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.466
 

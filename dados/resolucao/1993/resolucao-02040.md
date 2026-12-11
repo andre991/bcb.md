@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2040"
+id: "bcb:resolucao:2040"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2040"
 titulo: "Resolução Nº 2.040"
-data_publicacao: "1993-12-28"
+data: "1993-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a periodicidade de atualização da Unidade de Referência Rural e Agroindustrial (UREF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2040"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-28"
 ementa: "Altera a periodicidade de atualização da Unidade de Referência Rural e Agroindustrial (UREF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2040"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.040
 

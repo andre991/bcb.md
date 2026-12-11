@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2357"
+id: "bcb:carta-circular:2357"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2357"
 titulo: "Carta Circular Nº 2.357"
-data_publicacao: "1993-04-02"
+data: "1993-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga inclusoes e exclusoes de codigos numericos no Regulamento sobre Contratos de Cambio e Classificacao de Operacoes, instituido pela Circular n. 2.231, de 25.09.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2357"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-04-02"
 ementa: "Divulga inclusoes e exclusoes de codigos numericos no Regulamento sobre Contratos de Cambio e Classificacao de Operacoes, instituido pela Circular n. 2.231, de 25.09.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2357"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.357
 

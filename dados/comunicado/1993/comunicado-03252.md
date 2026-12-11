@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3252"
+id: "bcb:comunicado:3252"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3252"
 titulo: "COMUNICADO N. 003252"
-data_publicacao: "1993-03-26"
+data: "1993-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE DESCENTRALIZACAO - DESCEN- TRALIZA OS SERVICOS DE CONTROLE DE PA- GAMENTOS RELATIVOS A OPERACOES REGIS- TRADAS NO FIRCE"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3252"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-03-26"
 ementa: "PROGRAMA DE DESCENTRALIZACAO - DESCEN- TRALIZA OS SERVICOS DE CONTROLE DE PA- GAMENTOS RELATIVOS A OPERACOES REGIS- TRADAS NO FIRCE"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3252"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003252
 

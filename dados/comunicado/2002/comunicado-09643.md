@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9643"
+id: "bcb:comunicado:9643"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9643"
 titulo: "COMUNICADO N. 009643"
-data_publicacao: "2002-06-18"
+data: "2002-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A ATUACAO DO BANCO CENTRAL DO BRASIL NO MERCADO DE CAMBIO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9643"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-18"
 ementa: "DIVULGA A ATUACAO DO BANCO CENTRAL DO BRASIL NO MERCADO DE CAMBIO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9643"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009643
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-20324"
+id: "bcb:comunicado:20324"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20324"
 titulo: "COMUNICADO N. 020324"
-data_publicacao: "2010-11-19"
+data: "2010-11-19"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20324"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-19"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20324"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020324
 

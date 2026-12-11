@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3898"
+id: "bcb:resolucao:3898"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3898"
 titulo: "Resolução Nº 3.898"
-data_publicacao: "2010-08-26"
+data: "2010-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Institui, ao amparo do Fundo de Defesa da Economia Cafeeira (Funcafé), linha de crédito de comercialização para financiar a constituição de margem de garantia e ajustes diários nas vendas a futuro, a aquisição de prêmios nos contratos de opções de vendas e as taxas e emolumentos afetos a essas transações, quando referenciadas em café da safra 2010/2011."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3898"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-26"
 ementa: "Institui, ao amparo do Fundo de Defesa da Economia Cafeeira (Funcafé), linha de crédito de comercialização para financiar a constituição de margem de garantia e ajustes diários nas vendas a futuro, a aquisição de prêmios nos contratos de opções de vendas e as taxas e emolumentos afetos a essas transações, quando referenciadas em café da safra 2010/2011."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3898"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.898
 

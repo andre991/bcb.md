@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8387"
+id: "bcb:comunicado:8387"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8387"
 titulo: "COMUNICADO N. 008387"
-data_publicacao: "2001-04-24"
+data: "2001-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 21, 22 e 23 de abril de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8387"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-04-24"
 ementa: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 21, 22 e 23 de abril de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8387"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008387
 

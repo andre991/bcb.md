@@ -1,15 +1,20 @@
 ---
-id: "circular-63"
+id: "bcb:circular:63"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "63"
 titulo: "Circular Nº 63"
-data_publicacao: "1966-12-20"
+data: "1966-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "IOF - REGULAMENTACAO DO RECOLHIMENTO DO IMPOSTO SOBRE OPERACOES OPERACOES FINANCEIRAS POR INSTITUICOES FINANCEIRAS E SOCIEDADES SEGURADORAS - NORMAS COMPLEMENTARES DE QUE TRATAM A RESOLUCAO 40, DE 28/10/66 E A LEI 5143, DE 20/10/66."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=63"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-12-20"
 ementa: "IOF - REGULAMENTACAO DO RECOLHIMENTO DO IMPOSTO SOBRE OPERACOES OPERACOES FINANCEIRAS POR INSTITUICOES FINANCEIRAS E SOCIEDADES SEGURADORAS - NORMAS COMPLEMENTARES DE QUE TRATAM A RESOLUCAO 40, DE 28/10/66 E A LEI 5143, DE 20/10/66."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=63"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 63
 

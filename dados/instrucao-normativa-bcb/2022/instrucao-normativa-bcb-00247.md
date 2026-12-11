@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-247"
+id: "bcb:instrucao-normativa-bcb:247"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "247"
 titulo: "Instrução Normativa BCB N° 247"
-data_publicacao: "2022-03-24"
+data: "2022-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece o conteúdo e a forma de prestação de informações por instituidores de arranjos de pagamento integrantes do Sistema de Pagamentos Brasileiro autorizados pelo Banco Central do Brasil e por instituições de pagamento, por instituições financeiras e pelas demais instituições autorizadas a funcionar pelo Banco Central do Brasil que prestem serviços de pagamento no âmbito desses arranjos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=247"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-24"
 ementa: "Estabelece o conteúdo e a forma de prestação de informações por instituidores de arranjos de pagamento integrantes do Sistema de Pagamentos Brasileiro autorizados pelo Banco Central do Brasil e por instituições de pagamento, por instituições financeiras e pelas demais instituições autorizadas a funcionar pelo Banco Central do Brasil que prestem serviços de pagamento no âmbito desses arranjos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=247"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 247
 

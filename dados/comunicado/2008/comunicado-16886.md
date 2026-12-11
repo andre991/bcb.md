@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16886"
+id: "bcb:comunicado:16886"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16886"
 titulo: "COMUNICADO N. 016886"
-data_publicacao: "2008-05-12"
+data: "2008-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos administração na Cooperativa de Crédito de Livre Admissão de Associados do Vale do Rio Camaquã - SICREDI Vale do Camaquã"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16886"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-12"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos administração na Cooperativa de Crédito de Livre Admissão de Associados do Vale do Rio Camaquã - SICREDI Vale do Camaquã"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16886"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016886
 

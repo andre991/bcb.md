@@ -1,15 +1,20 @@
 ---
-id: "circular-3585"
+id: "bcb:circular:3585"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3585"
 titulo: "Circular Nº 3.585"
-data_publicacao: "2012-03-15"
+data: "2012-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre procedimentos para elaboração e remessa de demonstrações contábeis das instituições que tenham dependência ou participação societária no exterior."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3585"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-15"
 ementa: "Dispõe sobre procedimentos para elaboração e remessa de demonstrações contábeis das instituições que tenham dependência ou participação societária no exterior."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3585"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.585
 

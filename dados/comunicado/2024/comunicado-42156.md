@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42156"
+id: "bcb:comunicado:42156"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42156"
 titulo: "Comunicado N° 42.156"
-data_publicacao: "2024-09-19"
+data: "2024-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a amostra de instituições que devem enviar o documento Estatísticas Bancárias Internacionais (EBI)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42156"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-19"
 ementa: "Divulga a amostra de instituições que devem enviar o documento Estatísticas Bancárias Internacionais (EBI)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42156"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.156
 

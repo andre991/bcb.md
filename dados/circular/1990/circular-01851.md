@@ -1,15 +1,20 @@
 ---
-id: "circular-1851"
+id: "bcb:circular:1851"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1851"
 titulo: "Circular Nº 1.851"
-data_publicacao: "1990-11-26"
+data: "1990-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "DETERMINA QUE AS INSTITUICOES FINANCEIRAS QUE TENHAM PENDENCIAS NA CONTA DE RESERVAS BANCARIAS EM CRUZADOS NOVOS, EM DECORRENCIA DE CONVERSOES DE CRUZADOS NOVOS PARA CRUZEIROS, REMETAM AO DEPARTAMENTO DE FISCALIZACAO (DEFIS) OU A DELEGACIA REGIONAL, RELACAO COMPLETA DESSAS PENDENCIAS, CONTENDO DADOS DO BENEFICIARIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1851"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-26"
 ementa: "DETERMINA QUE AS INSTITUICOES FINANCEIRAS QUE TENHAM PENDENCIAS NA CONTA DE RESERVAS BANCARIAS EM CRUZADOS NOVOS, EM DECORRENCIA DE CONVERSOES DE CRUZADOS NOVOS PARA CRUZEIROS, REMETAM AO DEPARTAMENTO DE FISCALIZACAO (DEFIS) OU A DELEGACIA REGIONAL, RELACAO COMPLETA DESSAS PENDENCIAS, CONTENDO DADOS DO BENEFICIARIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1851"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.851
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42499"
+id: "bcb:comunicado:42499"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42499"
 titulo: "Comunicado N° 42.499"
-data_publicacao: "2024-12-05"
+data: "2024-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de pessoas com interesse em participar do controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42499"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-05"
 ementa: "Divulga nomes de pessoas com interesse em participar do controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42499"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.499
 

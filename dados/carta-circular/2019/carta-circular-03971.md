@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3971"
+id: "bcb:carta-circular:3971"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3971"
 titulo: "Carta Circular N° 3.971"
-data_publicacao: "2019-09-02"
+data: "2019-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Instruções de Preenchimento do documento de código 2060 - Demonstrativo de Risco de Mercado (DRM), de que trata a Carta Circular nº 3.687, de 26 de dezembro de 2014."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3971"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-09-02"
 ementa: "Altera as Instruções de Preenchimento do documento de código 2060 - Demonstrativo de Risco de Mercado (DRM), de que trata a Carta Circular nº 3.687, de 26 de dezembro de 2014."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3971"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.971
 

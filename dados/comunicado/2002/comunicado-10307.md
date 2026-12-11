@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10307"
+id: "bcb:comunicado:10307"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10307"
 titulo: "COMUNICADO N. 010307"
-data_publicacao: "2002-10-22"
+data: "2002-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco de La Nacion Argentina."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10307"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-22"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco de La Nacion Argentina."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10307"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010307
 

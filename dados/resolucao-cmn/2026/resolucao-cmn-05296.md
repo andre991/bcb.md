@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5296"
+id: "bcb:resolucao-cmn:5296"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5296"
 titulo: "Resolução CMN N° 5.296"
-data_publicacao: "2026-04-23"
+data: "2026-04-23"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre os limites mínimos do indicador Liquidez de Curto Prazo – LCR e do indicador Liquidez de Curto Prazo Simplificado – LCRS e as condições para seu cumprimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5296"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-23"
 ementa: "Dispõe sobre os limites mínimos do indicador Liquidez de Curto Prazo – LCR e do indicador Liquidez de Curto Prazo Simplificado – LCRS e as condições para seu cumprimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5296"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.296
 

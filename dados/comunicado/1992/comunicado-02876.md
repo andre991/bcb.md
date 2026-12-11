@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2876"
+id: "bcb:comunicado:2876"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2876"
 titulo: "COMUNICADO N. 002876"
-data_publicacao: "1992-06-10"
+data: "1992-06-10"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2876"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-06-10"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2876"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002876
 

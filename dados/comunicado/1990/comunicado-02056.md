@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2056"
+id: "bcb:comunicado:2056"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2056"
 titulo: "COMUNICADO N. 002056"
-data_publicacao: "1990-03-18"
+data: "1990-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA TAXAS DE CAMBIO PARA FINS DE ABERTURA DO BALANCO PATRIMONIAL DAS INSTITUICOES FINANCEIRAS DENOMINADO EM CRUZEIROS, NA FORMA DO ARTIGO 15 DA MEDIDA PROVISORIA N. 168, DE 15.3.90."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2056"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-18"
 ementa: "DIVULGA TAXAS DE CAMBIO PARA FINS DE ABERTURA DO BALANCO PATRIMONIAL DAS INSTITUICOES FINANCEIRAS DENOMINADO EM CRUZEIROS, NA FORMA DO ARTIGO 15 DA MEDIDA PROVISORIA N. 168, DE 15.3.90."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2056"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002056
 

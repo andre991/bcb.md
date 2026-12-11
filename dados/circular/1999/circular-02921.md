@@ -1,15 +1,20 @@
 ---
-id: "circular-2921"
+id: "bcb:circular:2921"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2921"
 titulo: "Circular Nº 2.921"
-data_publicacao: "1999-08-24"
+data: "1999-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a base de incidência do recolhimento compulsório/encaixe obrigatório de que trata a Circular nº 2.759, de 4 de junho de 1997."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2921"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-08-24"
 ementa: "Altera a base de incidência do recolhimento compulsório/encaixe obrigatório de que trata a Circular nº 2.759, de 4 de junho de 1997."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2921"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.921
 

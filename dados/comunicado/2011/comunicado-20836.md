@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20836"
+id: "bcb:comunicado:20836"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20836"
 titulo: "COMUNICADO N. 020836"
-data_publicacao: "2011-04-01"
+data: "2011-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural Campos Novos, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20836"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-01"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural Campos Novos, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20836"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020836
 

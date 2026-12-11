@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5043"
+id: "bcb:resolucao-cmn:5043"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5043"
 titulo: "Resolução CMN N° 5.043"
-data_publicacao: "2022-11-25"
+data: "2022-11-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Disciplina a participação societária, no País e no exterior, e a instalação de dependências, no exterior, por instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5043"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-25"
 ementa: "Disciplina a participação societária, no País e no exterior, e a instalação de dependências, no exterior, por instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5043"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.043
 

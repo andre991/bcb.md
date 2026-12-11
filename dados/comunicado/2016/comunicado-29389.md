@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29389"
+id: "bcb:comunicado:29389"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29389"
 titulo: "Comunicado N° 29.389"
-data_publicacao: "2016-04-20"
+data: "2016-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cobansa Companhia Hipotecária."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29389"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-04-20"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cobansa Companhia Hipotecária."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29389"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.389
 

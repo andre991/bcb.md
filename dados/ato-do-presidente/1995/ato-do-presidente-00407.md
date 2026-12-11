@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-407"
+id: "bcb:ato-do-presidente:407"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "407"
 titulo: "ATO-PRESI N. 000407"
-data_publicacao: "1995-11-18"
+data: "1995-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar, por extensao, regime de admi- nistracao especial temporaria, pelo prazo de 12 (doze) meses, na SI- NAL S/A SOCIEDADE CORRETORA DE VALORES (CGC n. 33.747.221/0001-87), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=407"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-11-18"
 ementa: "I - decretar, por extensao, regime de admi- nistracao especial temporaria, pelo prazo de 12 (doze) meses, na SI- NAL S/A SOCIEDADE CORRETORA DE VALORES (CGC n. 33.747.221/0001-87), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=407"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000407
 

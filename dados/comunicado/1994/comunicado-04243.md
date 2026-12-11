@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4243"
+id: "bcb:comunicado:4243"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4243"
 titulo: "COMUNICADO N. 004243"
-data_publicacao: "1994-10-21"
+data: "1994-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial - TR relativa ao dia 20 de outubro de 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4243"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-21"
 ementa: "Divulga a taxa referencial - TR relativa ao dia 20 de outubro de 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4243"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004243
 

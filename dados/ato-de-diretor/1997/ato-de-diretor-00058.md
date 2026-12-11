@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-58"
+id: "bcb:ato-de-diretor:58"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "58"
 titulo: "ATO-DE-DIRETOR N. 000058"
-data_publicacao: "1997-09-17"
+data: "1997-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO nas empresas BANCO INTERFINANCE S.A. (CGC n. 64.875.610/0001-11) e DISTRIBUIDORA INTERFINANCE DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 00.239.991/0001-60), ambas em liquidacao extrajudicial, com sede em Sao Paulo (SP), COMISSAO composta pelo Sr. CARLOS AUGUSTO DOS SANTOS FAIAS (matricula n. 1.777.444-6), na funcao de Presidente, e pelos Srs. VANDERLEI ZANGROSSI (matricula n. 9.456.316-0) e SONIA MARIA DO CARMO (matricula n. 9.194.964-5), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=58"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-17"
 ementa: "nomear, para proceder a INQUERITO nas empresas BANCO INTERFINANCE S.A. (CGC n. 64.875.610/0001-11) e DISTRIBUIDORA INTERFINANCE DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 00.239.991/0001-60), ambas em liquidacao extrajudicial, com sede em Sao Paulo (SP), COMISSAO composta pelo Sr. CARLOS AUGUSTO DOS SANTOS FAIAS (matricula n. 1.777.444-6), na funcao de Presidente, e pelos Srs. VANDERLEI ZANGROSSI (matricula n. 9.456.316-0) e SONIA MARIA DO CARMO (matricula n. 9.194.964-5), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=58"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000058
 

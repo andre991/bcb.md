@@ -1,15 +1,20 @@
 ---
-id: "circular-3579"
+id: "bcb:circular:3579"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3579"
 titulo: "Circular Nº 3.579"
-data_publicacao: "2012-02-16"
+data: "2012-02-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre procedimentos aplicáveis às políticas contábeis, mudança de estimativa e retificação de erro pelas administradoras de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3579"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-16"
 ementa: "Dispõe sobre procedimentos aplicáveis às políticas contábeis, mudança de estimativa e retificação de erro pelas administradoras de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3579"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.579
 

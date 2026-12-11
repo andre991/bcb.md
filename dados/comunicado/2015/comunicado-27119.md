@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27119"
+id: "bcb:comunicado:27119"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27119"
 titulo: "Comunicado Nº 27.119"
-data_publicacao: "2015-01-20"
+data: "2015-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão da Serra Geral de Minas Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27119"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-01-20"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão da Serra Geral de Minas Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27119"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.119
 

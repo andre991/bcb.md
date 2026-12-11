@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25622"
+id: "bcb:comunicado:25622"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25622"
 titulo: "Comunicado Nº 25.622"
-data_publicacao: "2014-04-10"
+data: "2014-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco ABC Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25622"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-10"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco ABC Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25622"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.622
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13055"
+id: "bcb:comunicado:13055"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13055"
 titulo: "COMUNICADO N. 013055"
-data_publicacao: "2005-03-02"
+data: "2005-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco de Desenvolvimento do Espírito Santo S/A - BANDES"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13055"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-02"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco de Desenvolvimento do Espírito Santo S/A - BANDES"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13055"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013055
 

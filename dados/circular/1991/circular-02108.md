@@ -1,15 +1,20 @@
 ---
-id: "circular-2108"
+id: "bcb:circular:2108"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2108"
 titulo: "Circular Nº 2.108"
-data_publicacao: "1991-12-30"
+data: "1991-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "VEDA A TRANSFERÊNCIA AUTOMÁTICA DE RECURSOS DE DEPÓSITOS À VISTA PARA OUTRAS CONTAS OU TÍTULOS CONTÁBEIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2108"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-30"
 ementa: "VEDA A TRANSFERÊNCIA AUTOMÁTICA DE RECURSOS DE DEPÓSITOS À VISTA PARA OUTRAS CONTAS OU TÍTULOS CONTÁBEIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2108"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.108
 

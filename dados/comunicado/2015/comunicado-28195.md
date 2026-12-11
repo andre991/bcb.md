@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28195"
+id: "bcb:comunicado:28195"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28195"
 titulo: "Comunicado Nº 28.195"
-data_publicacao: "2015-07-23"
+data: "2015-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) Govesa Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28195"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-07-23"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) Govesa Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28195"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.195
 

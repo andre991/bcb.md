@@ -1,15 +1,20 @@
 ---
-id: "circular-318"
+id: "bcb:circular:318"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "318"
 titulo: "Circular Nº 318"
-data_publicacao: "1976-12-07"
+data: "1976-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova medidas de assistência financeira aos canavicultores atingidos pela estiagem nas regiões Norte e Nordeste."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=318"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-12-07"
 ementa: "Aprova medidas de assistência financeira aos canavicultores atingidos pela estiagem nas regiões Norte e Nordeste."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=318"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 318
 

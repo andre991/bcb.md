@@ -1,15 +1,20 @@
 ---
-id: "circular-74"
+id: "bcb:circular:74"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "74"
 titulo: "Circular Nº 74"
-data_publicacao: "1967-02-10"
+data: "1967-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "APLICACAO PELAS INSTITUICOES FINANCEIRAS E SOCIEDADES SEGURADORAS, DA COBRANCA DO IMPOSTO SOBRE OPERACOES FINANCEIRAS, DE QUE TRATAM A LEI 5143, DE 20/10/66, A RESOLUCAO 40, DE 28/10/66 E A CIRCULAR 63, DE 20/12/66."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=74"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-02-10"
 ementa: "APLICACAO PELAS INSTITUICOES FINANCEIRAS E SOCIEDADES SEGURADORAS, DA COBRANCA DO IMPOSTO SOBRE OPERACOES FINANCEIRAS, DE QUE TRATAM A LEI 5143, DE 20/10/66, A RESOLUCAO 40, DE 28/10/66 E A CIRCULAR 63, DE 20/12/66."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=74"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 74
 

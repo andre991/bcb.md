@@ -1,15 +1,20 @@
 ---
-id: "circular-1383"
+id: "bcb:circular:1383"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1383"
 titulo: "Circular Nº 1.383"
-data_publicacao: "1988-11-30"
+data: "1988-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTO COMPULSORIO E ENCAIXE OBRIGATORIO SOBRE DEPOSITOS A VISTA E SOB AVISO DOS BANCOS COMERCIAIS E DE ENCAIXE OBRIGATORIO SOBRE DEPOSITOS A VISTA MOVIMENTAVEIS POR CHEQUES DAS CAIXAS ECONOMICAS - ALTERACAO DAS ALIQUOTAS DE INCIDENCIA - REVOGACAO DAS CIRCULARES 1216, DE 13/08/87 E 1292, DE 26/02/88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1383"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-11-30"
 ementa: "RECOLHIMENTO COMPULSORIO E ENCAIXE OBRIGATORIO SOBRE DEPOSITOS A VISTA E SOB AVISO DOS BANCOS COMERCIAIS E DE ENCAIXE OBRIGATORIO SOBRE DEPOSITOS A VISTA MOVIMENTAVEIS POR CHEQUES DAS CAIXAS ECONOMICAS - ALTERACAO DAS ALIQUOTAS DE INCIDENCIA - REVOGACAO DAS CIRCULARES 1216, DE 13/08/87 E 1292, DE 26/02/88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1383"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.383
 

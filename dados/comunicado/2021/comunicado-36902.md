@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36902"
+id: "bcb:comunicado:36902"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36902"
 titulo: "Comunicado N° 36.902"
-data_publicacao: "2021-03-17"
+data: "2021-03-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 18 de março de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36902"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-03-17"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 18 de março de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36902"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.902
 

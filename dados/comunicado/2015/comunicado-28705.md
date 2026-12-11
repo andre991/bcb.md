@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28705"
+id: "bcb:comunicado:28705"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28705"
 titulo: "Comunicado N° 28.705"
-data_publicacao: "2015-11-10"
+data: "2015-11-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Associados de Carlos Barbosa -Sicredi Serrana - RS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28705"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-11-10"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Associados de Carlos Barbosa -Sicredi Serrana - RS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28705"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.705
 

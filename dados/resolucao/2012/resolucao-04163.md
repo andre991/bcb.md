@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4163"
+id: "bcb:resolucao:4163"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4163"
 titulo: "Resolução Nº 4.163"
-data_publicacao: "2012-12-20"
+data: "2012-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta normas gerais do crédito rural e normas referentes ao Programa Nacional de Apoio ao Médio Produtor Rural (Pronamp)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4163"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-20"
 ementa: "Ajusta normas gerais do crédito rural e normas referentes ao Programa Nacional de Apoio ao Médio Produtor Rural (Pronamp)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4163"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.163
 

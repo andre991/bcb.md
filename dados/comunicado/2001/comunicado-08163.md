@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8163"
+id: "bcb:comunicado:8163"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8163"
 titulo: "COMUNICADO N. 008163"
-data_publicacao: "2001-01-23"
+data: "2001-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 20 e 21 de janeiro de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8163"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-01-23"
 ementa: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 20 e 21 de janeiro de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8163"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008163
 

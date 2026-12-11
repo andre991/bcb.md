@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34711"
+id: "bcb:comunicado:34711"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34711"
 titulo: "Comunicado N° 34.711"
-data_publicacao: "2019-11-19"
+data: "2019-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/01/2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34711"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-19"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/01/2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34711"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.711
 

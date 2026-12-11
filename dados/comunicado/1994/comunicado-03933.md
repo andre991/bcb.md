@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3933"
+id: "bcb:comunicado:3933"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3933"
 titulo: "COMUNICADO N. 003933"
-data_publicacao: "1994-05-31"
+data: "1994-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "RESERVA BANCARIA - Nao cumprimento do saldo minimo diario e/ou \"saque a des- coberto\" - APRESENTACAO DE JUSTIFICATI- VA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3933"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-05-31"
 ementa: "RESERVA BANCARIA - Nao cumprimento do saldo minimo diario e/ou \"saque a des- coberto\" - APRESENTACAO DE JUSTIFICATI- VA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3933"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003933
 

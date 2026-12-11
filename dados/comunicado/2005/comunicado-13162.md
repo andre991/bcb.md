@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13162"
+id: "bcb:comunicado:13162"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13162"
 titulo: "COMUNICADO N. 013162"
-data_publicacao: "2005-03-24"
+data: "2005-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Novo Mundo Corretora de Câmbio S/A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13162"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-24"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Novo Mundo Corretora de Câmbio S/A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13162"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013162
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2511"
+id: "bcb:resolucao:2511"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2511"
 titulo: "Resolução Nº 2.511"
-data_publicacao: "1998-06-17"
+data: "1998-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe acerca da liberação de encaixe obrigatório sobre recursos captados em caderneta de poupança rural para aplicação em financiamentos rurais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2511"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-06-17"
 ementa: "Dispõe acerca da liberação de encaixe obrigatório sobre recursos captados em caderneta de poupança rural para aplicação em financiamentos rurais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2511"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.511
 

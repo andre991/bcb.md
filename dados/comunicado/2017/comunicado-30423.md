@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30423"
+id: "bcb:comunicado:30423"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30423"
 titulo: "Comunicado N° 30.423"
-data_publicacao: "2017-02-10"
+data: "2017-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30423"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-02-10"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30423"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.423
 

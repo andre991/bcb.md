@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1620"
+id: "bcb:resolucao:1620"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1620"
 titulo: "Resolução Nº 1.620"
-data_publicacao: "1989-07-26"
+data: "1989-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "AUTORIZACAO PARA A PRATICA DE OPERACOES DE CAMBIO - REFORMULACAO DE CRITERIOS - REVOGACAO DAS RESOLUCOES 663, DE 17/12/80, 1250, DE 28/01/87 E 1496, DE 30/06/88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1620"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-07-26"
 ementa: "AUTORIZACAO PARA A PRATICA DE OPERACOES DE CAMBIO - REFORMULACAO DE CRITERIOS - REVOGACAO DAS RESOLUCOES 663, DE 17/12/80, 1250, DE 28/01/87 E 1496, DE 30/06/88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1620"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.620
 

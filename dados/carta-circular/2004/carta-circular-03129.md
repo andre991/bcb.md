@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3129"
+id: "bcb:carta-circular:3129"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3129"
 titulo: "Carta Circular Nº 3.129"
-data_publicacao: "2004-04-01"
+data: "2004-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimento relativo à instrução de processos por parte de instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e de administradoras de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3129"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-04-01"
 ementa: "Divulga procedimento relativo à instrução de processos por parte de instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e de administradoras de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3129"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.129
 

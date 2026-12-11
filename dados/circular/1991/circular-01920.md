@@ -1,15 +1,20 @@
 ---
-id: "circular-1920"
+id: "bcb:circular:1920"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1920"
 titulo: "Circular Nº 1.920"
-data_publicacao: "1991-03-26"
+data: "1991-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS DE ENTIDADES PUBLICAS EM INSTITUICOES FINANCEIRAS PRIVADAS - ARTIGO 164, PARAGRAFO 3, DA CONSTITUICAO FEDERAL - PRORROGACAO DO PRAZO DE VIGENCIA DA CIRCULAR 1861 PARA 31/05/91 E REVOGACAO A CIRCULAR 1882, DE 17/01/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1920"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-03-26"
 ementa: "DEPOSITOS DE ENTIDADES PUBLICAS EM INSTITUICOES FINANCEIRAS PRIVADAS - ARTIGO 164, PARAGRAFO 3, DA CONSTITUICAO FEDERAL - PRORROGACAO DO PRAZO DE VIGENCIA DA CIRCULAR 1861 PARA 31/05/91 E REVOGACAO A CIRCULAR 1882, DE 17/01/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1920"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.920
 

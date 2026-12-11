@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4638"
+id: "bcb:resolucao:4638"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4638"
 titulo: "Resolução N° 4.638"
-data_publicacao: "2018-02-22"
+data: "2018-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.593, de 28 de agosto de 2017, que dispõe sobre o registro e o depósito centralizado de ativos financeiros e valores mobiliários por parte de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, bem como sobre a prestação de serviços de custódia de ativos financeiros."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4638"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-02-22"
 ementa: "Altera a Resolução nº 4.593, de 28 de agosto de 2017, que dispõe sobre o registro e o depósito centralizado de ativos financeiros e valores mobiliários por parte de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, bem como sobre a prestação de serviços de custódia de ativos financeiros."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4638"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.638
 

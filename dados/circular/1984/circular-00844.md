@@ -1,15 +1,20 @@
 ---
-id: "circular-844"
+id: "bcb:circular:844"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "844"
 titulo: "Circular Nº 844"
-data_publicacao: "1984-02-01"
+data: "1984-02-01"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o crescimento acumulado do saldo das operações das instituições financeiras e sociedades de arrendamento mercantil, classificáveis nas contas discriminadas no anexo da Resolução nº 831/1983, em relação ao mês de fevereiro/1984."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=844"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-02-01"
 ementa: "Dispõe sobre o crescimento acumulado do saldo das operações das instituições financeiras e sociedades de arrendamento mercantil, classificáveis nas contas discriminadas no anexo da Resolução nº 831/1983, em relação ao mês de fevereiro/1984."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=844"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 844
 

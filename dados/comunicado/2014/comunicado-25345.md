@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25345"
+id: "bcb:comunicado:25345"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25345"
 titulo: "Comunicado Nº 25.345"
-data_publicacao: "2014-02-26"
+data: "2014-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Fomento Paraná"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25345"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-02-26"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Fomento Paraná"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25345"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.345
 

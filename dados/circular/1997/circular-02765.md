@@ -1,15 +1,20 @@
 ---
-id: "circular-2765"
+id: "bcb:circular:2765"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2765"
 titulo: "Circular Nº 2.765"
-data_publicacao: "1997-07-02"
+data: "1997-07-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a redação do art. 1º da Circular nº 2.613, de 05.09.95."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2765"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-07-02"
 ementa: "Altera a redação do art. 1º da Circular nº 2.613, de 05.09.95."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2765"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.765
 

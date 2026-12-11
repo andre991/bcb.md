@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33945"
+id: "bcb:comunicado:33945"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33945"
 titulo: "Comunicado N° 33.945"
-data_publicacao: "2019-08-02"
+data: "2019-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão Sul do Espírito Santo Sicoob Sul."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33945"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-02"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão Sul do Espírito Santo Sicoob Sul."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33945"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.945
 

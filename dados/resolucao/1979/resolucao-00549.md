@@ -1,15 +1,20 @@
 ---
-id: "resolucao-549"
+id: "bcb:resolucao:549"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "549"
 titulo: "Resolução Nº 549"
-data_publicacao: "1979-06-21"
+data: "1979-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa, para as instituições financeiras, normas para operações com títulos de renda fixa."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=549"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-06-21"
 ementa: "Baixa, para as instituições financeiras, normas para operações com títulos de renda fixa."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=549"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 549
 

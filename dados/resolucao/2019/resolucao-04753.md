@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4753"
+id: "bcb:resolucao:4753"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4753"
 titulo: "Resolução N° 4.753"
-data_publicacao: "2019-09-26"
+data: "2019-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a abertura, a manutenção e o encerramento de conta de depósitos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4753"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-09-26"
 ementa: "Dispõe sobre a abertura, a manutenção e o encerramento de conta de depósitos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4753"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.753
 

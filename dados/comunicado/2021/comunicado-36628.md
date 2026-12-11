@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36628"
+id: "bcb:comunicado:36628"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36628"
 titulo: "Comunicado N° 36.628"
-data_publicacao: "2021-01-13"
+data: "2021-01-13"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a ativação dos certificados digitais do Banco Central do Brasil, para uso exclusivo no ambiente de homologação do SPI/ICOM, DICT e ARQ, na Rede do Sistema Financeiro Nacional (RSFN)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36628"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-01-13"
 ementa: "Comunica a ativação dos certificados digitais do Banco Central do Brasil, para uso exclusivo no ambiente de homologação do SPI/ICOM, DICT e ARQ, na Rede do Sistema Financeiro Nacional (RSFN)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36628"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.628
 

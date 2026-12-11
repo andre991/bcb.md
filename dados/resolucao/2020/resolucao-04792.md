@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4792"
+id: "bcb:resolucao:4792"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4792"
 titulo: "Resolução N° 4.792"
-data_publicacao: "2020-03-26"
+data: "2020-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.656, de 26 de abril de 2018, que dispõe sobre a sociedade de crédito direto e a sociedade de empréstimo entre pessoas, disciplina a realização de operações de empréstimo e de financiamento entre pessoas por meio de plataforma eletrônica e estabelece os requisitos e os procedimentos para autorização para funcionamento, transferência de controle societário, reorganização societária e cancelamento da autorização dessas instituições."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4792"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-26"
 ementa: "Altera a Resolução nº 4.656, de 26 de abril de 2018, que dispõe sobre a sociedade de crédito direto e a sociedade de empréstimo entre pessoas, disciplina a realização de operações de empréstimo e de financiamento entre pessoas por meio de plataforma eletrônica e estabelece os requisitos e os procedimentos para autorização para funcionamento, transferência de controle societário, reorganização societária e cancelamento da autorização dessas instituições."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4792"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.792
 

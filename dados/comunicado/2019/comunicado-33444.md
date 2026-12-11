@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33444"
+id: "bcb:comunicado:33444"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33444"
 titulo: "Comunicado N° 33.444"
-data_publicacao: "2019-04-23"
+data: "2019-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Safra Corretora de Valores e Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33444"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-23"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Safra Corretora de Valores e Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33444"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.444
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-610"
+id: "bcb:instrucao-normativa-bcb:610"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "610"
 titulo: "Instrução Normativa BCB N° 610"
-data_publicacao: "2025-04-16"
+data: "2025-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre procedimentos e orientações técnicas aplicáveis às instituições financeiras que optarem por utilizar operação de crédito rural vinculada a repasse interfinanceiro para cumprimento de exigibilidades do crédito rural, na forma do MCR 6-1-14."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=610"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-04-16"
 ementa: "Dispõe sobre procedimentos e orientações técnicas aplicáveis às instituições financeiras que optarem por utilizar operação de crédito rural vinculada a repasse interfinanceiro para cumprimento de exigibilidades do crédito rural, na forma do MCR 6-1-14."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=610"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 610
 

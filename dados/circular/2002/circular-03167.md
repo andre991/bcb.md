@@ -1,15 +1,20 @@
 ---
-id: "circular-3167"
+id: "bcb:circular:3167"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3167"
 titulo: "Circular Nº 3.167"
-data_publicacao: "2002-12-05"
+data: "2002-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre limites operacionais para administradoras de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3167"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-05"
 ementa: "Dispõe sobre limites operacionais para administradoras de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3167"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.167
 

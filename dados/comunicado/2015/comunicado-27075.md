@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27075"
+id: "bcb:comunicado:27075"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27075"
 titulo: "Comunicado Nº 27.075"
-data_publicacao: "2015-01-13"
+data: "2015-01-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Crediare S.A. Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27075"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-01-13"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Crediare S.A. Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27075"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.075
 

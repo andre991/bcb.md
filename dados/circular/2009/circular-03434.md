@@ -1,15 +1,20 @@
 ---
-id: "circular-3434"
+id: "bcb:circular:3434"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3434"
 titulo: "Circular Nº 3.434"
-data_publicacao: "2009-02-04"
+data: "2009-02-04"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as operações de empréstimo em moeda estrangeira de que trata a Resolução nº 3.672, de 17 de dezembro de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3434"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-04"
 ementa: "Dispõe sobre as operações de empréstimo em moeda estrangeira de que trata a Resolução nº 3.672, de 17 de dezembro de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3434"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.434
 

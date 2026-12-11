@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2941"
+id: "bcb:carta-circular:2941"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2941"
 titulo: "Carta Circular Nº 2.941"
-data_publicacao: "2000-10-04"
+data: "2000-10-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera funcao de titulos no COSIF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2941"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-10-04"
 ementa: "Altera funcao de titulos no COSIF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2941"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.941
 

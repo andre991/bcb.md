@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4033"
+id: "bcb:resolucao:4033"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4033"
 titulo: "Resolução Nº 4.033"
-data_publicacao: "2011-11-30"
+data: "2011-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a aplicação no exterior das disponibilidades em moeda estrangeira dos bancos autorizados a operar no mercado de câmbio e sobre a captação de recursos externos para as finalidades que especifica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4033"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-11-30"
 ementa: "Dispõe sobre a aplicação no exterior das disponibilidades em moeda estrangeira dos bancos autorizados a operar no mercado de câmbio e sobre a captação de recursos externos para as finalidades que especifica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4033"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.033
 

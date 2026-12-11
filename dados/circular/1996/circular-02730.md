@@ -1,15 +1,20 @@
 ---
-id: "circular-2730"
+id: "bcb:circular:2730"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2730"
 titulo: "Circular Nº 2.730"
-data_publicacao: "1996-12-13"
+data: "1996-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Regulamento de Importação e promove outras alterações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2730"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-13"
 ementa: "Divulga o Regulamento de Importação e promove outras alterações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2730"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.730
 

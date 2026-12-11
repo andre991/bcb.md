@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36059"
+id: "bcb:comunicado:36059"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36059"
 titulo: "Comunicado N° 36.059"
-data_publicacao: "2020-08-19"
+data: "2020-08-19"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a inclusão de tipo Resolução CMN no sistema BC Correio e atualização de descritor de interface Web Services."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36059"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-19"
 ementa: "Comunica a inclusão de tipo Resolução CMN no sistema BC Correio e atualização de descritor de interface Web Services."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36059"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.059
 

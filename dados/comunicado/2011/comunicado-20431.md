@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20431"
+id: "bcb:comunicado:20431"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20431"
 titulo: "COMUNICADO N. 020431"
-data_publicacao: "2011-01-13"
+data: "2011-01-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargo de administração no BANCO SANTANDER (BRASIL) S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20431"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-01-13"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargo de administração no BANCO SANTANDER (BRASIL) S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20431"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020431
 

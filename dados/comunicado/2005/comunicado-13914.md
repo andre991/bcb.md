@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13914"
+id: "bcb:comunicado:13914"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13914"
 titulo: "COMUNICADO N. 013914"
-data_publicacao: "2005-11-30"
+data: "2005-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Define procedimentos a serem observados no dia 30 de dezembro de 2005, relativamente as operações de cambio e respectivos registros no SISBACEN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13914"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-11-30"
 ementa: "Define procedimentos a serem observados no dia 30 de dezembro de 2005, relativamente as operações de cambio e respectivos registros no SISBACEN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13914"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013914
 

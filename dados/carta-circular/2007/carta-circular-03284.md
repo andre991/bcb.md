@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3284"
+id: "bcb:carta-circular:3284"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3284"
 titulo: "Carta Circular Nº 3.284"
-data_publicacao: "2007-09-18"
+data: "2007-09-18"
 orgao: "Banco Central do Brasil"
+resumo: "Sistema de Registro de Operações de Crédito com o Setor Público - Cadip. Divulga instruções para o registro de contratações de operações de crédito vinculadas ao Programa de Geração e Transmissão de Energia Elétrica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3284"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-09-18"
 ementa: "Sistema de Registro de Operações de Crédito com o Setor Público - Cadip. Divulga instruções para o registro de contratações de operações de crédito vinculadas ao Programa de Geração e Transmissão de Energia Elétrica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3284"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.284
 

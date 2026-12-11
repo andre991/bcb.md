@@ -1,15 +1,20 @@
 ---
-id: "resolucao-623"
+id: "bcb:resolucao:623"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "623"
 titulo: "Resolução Nº 623"
-data_publicacao: "1980-06-25"
+data: "1980-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "DIRECIONAMENTO OBRIGATORIO DE CREDITO DE QUE TRATA O ITEM I DA RESOLUCAO 521, DE 14/03/79 - ELEVACAO DE 50% PARA 60% DO PERCENTUAL MINIMO DE CREDITO OBRIGATORIAMENTE DIRECIONADO, AS EMPRESAS CONTROLADAS POR CAPITAIS PRIVADOS NACIONAIS, POR PARTE DE INSTITUICOES FINANCEIRAS E SOCIEDADES DE ARRENDAMENTO MERCANTIL - REVOGACAO DA RESOLUCAO 521, DE 14/03/79."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=623"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-06-25"
 ementa: "DIRECIONAMENTO OBRIGATORIO DE CREDITO DE QUE TRATA O ITEM I DA RESOLUCAO 521, DE 14/03/79 - ELEVACAO DE 50% PARA 60% DO PERCENTUAL MINIMO DE CREDITO OBRIGATORIAMENTE DIRECIONADO, AS EMPRESAS CONTROLADAS POR CAPITAIS PRIVADOS NACIONAIS, POR PARTE DE INSTITUICOES FINANCEIRAS E SOCIEDADES DE ARRENDAMENTO MERCANTIL - REVOGACAO DA RESOLUCAO 521, DE 14/03/79."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=623"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 623
 

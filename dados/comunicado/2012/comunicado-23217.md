@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23217"
+id: "bcb:comunicado:23217"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23217"
 titulo: "Comunicado Nº 23.217"
-data_publicacao: "2012-12-07"
+data: "2012-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar a autorização para funcionamento da Lira S.A. Corretora de Câmbio, em consonância com o disposto nos incisos II, III e IV e no §1º inciso I do artigo 21 do Regulamento Anexo I à Resolução nº 4.122, de 2 de agosto de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23217"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-07"
 ementa: "Divulga intenção de cancelar a autorização para funcionamento da Lira S.A. Corretora de Câmbio, em consonância com o disposto nos incisos II, III e IV e no §1º inciso I do artigo 21 do Regulamento Anexo I à Resolução nº 4.122, de 2 de agosto de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23217"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.217
 

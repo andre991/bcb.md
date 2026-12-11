@@ -1,15 +1,20 @@
 ---
-id: "circular-350"
+id: "bcb:circular:350"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "350"
 titulo: "Circular Nº 350"
-data_publicacao: "1977-06-23"
+data: "1977-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Institui contas na padronização da contabilidade dos estabelecimentos bancários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=350"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-06-23"
 ementa: "Institui contas na padronização da contabilidade dos estabelecimentos bancários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=350"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 350
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-840"
+id: "bcb:resolucao:840"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "840"
 titulo: "Resolução Nº 840"
-data_publicacao: "1983-06-22"
+data: "1983-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - REDUCAO (PARA 5% E ZERO, CONFORME O PRAZO), DA ALIQUOTA INCIDENTE SOBRE \"FUMO OU TABACO EM BRUTO OU NAO ELABORADO, DESPERDICIOS OU RESIDUOS DE FUMO OU TABACO\" - ALTERACAO DO ANEXO A RESOLUCAO 811, DE 29/03/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=840"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-06-22"
 ementa: "IMPOSTO DE EXPORTACAO - REDUCAO (PARA 5% E ZERO, CONFORME O PRAZO), DA ALIQUOTA INCIDENTE SOBRE \"FUMO OU TABACO EM BRUTO OU NAO ELABORADO, DESPERDICIOS OU RESIDUOS DE FUMO OU TABACO\" - ALTERACAO DO ANEXO A RESOLUCAO 811, DE 29/03/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=840"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 840
 

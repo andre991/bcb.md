@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4423"
+id: "bcb:comunicado:4423"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4423"
 titulo: "COMUNICADO N. 004423"
-data_publicacao: "1995-01-27"
+data: "1995-01-27"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a suspensao do impedimento pa- ra a pratica de operacoes de credito rural e agroindustrial, na forma do MCR 1-6-12 e MCA 1-4-12."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4423"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-27"
 ementa: "Comunica a suspensao do impedimento pa- ra a pratica de operacoes de credito rural e agroindustrial, na forma do MCR 1-6-12 e MCA 1-4-12."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4423"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004423
 

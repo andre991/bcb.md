@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14826"
+id: "bcb:comunicado:14826"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14826"
 titulo: "COMUNICADO N. 014826"
-data_publicacao: "2006-08-31"
+data: "2006-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga oferta de venda, conjugada a compra, de Letras do Tesouro Nacio- nal (LTN)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14826"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-08-31"
 ementa: "Divulga oferta de venda, conjugada a compra, de Letras do Tesouro Nacio- nal (LTN)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14826"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014826
 

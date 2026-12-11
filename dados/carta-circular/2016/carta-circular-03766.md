@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3766"
+id: "bcb:carta-circular:3766"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3766"
 titulo: "Carta Circular N° 3.766"
-data_publicacao: "2016-05-13"
+data: "2016-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Dá nova redação ao § 3º do art. 3º da Carta Circular nº 3.763, de 31 de março de 2016, que altera o Manual de Restrições Legais e Administrativas do Sistema de Informações de Créditos (SCR), o Leiaute e as Instruções de Preenchimento do Documento 3040 - Dados de Risco de Crédito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3766"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-05-13"
 ementa: "Dá nova redação ao § 3º do art. 3º da Carta Circular nº 3.763, de 31 de março de 2016, que altera o Manual de Restrições Legais e Administrativas do Sistema de Informações de Créditos (SCR), o Leiaute e as Instruções de Preenchimento do Documento 3040 - Dados de Risco de Crédito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3766"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.766
 

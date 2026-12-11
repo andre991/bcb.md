@@ -1,15 +1,20 @@
 ---
-id: "circular-1626"
+id: "bcb:circular:1626"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1626"
 titulo: "Circular Nº 1.626"
-data_publicacao: "1990-03-26"
+data: "1990-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - DEPOSITOS A VISTA DE ASSOCIADOS DE COOPERATIVA DE CREDITO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1626"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-26"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - DEPOSITOS A VISTA DE ASSOCIADOS DE COOPERATIVA DE CREDITO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1626"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.626
 

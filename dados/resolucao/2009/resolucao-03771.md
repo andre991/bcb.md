@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3771"
+id: "bcb:resolucao:3771"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3771"
 titulo: "Resolução Nº 3.771"
-data_publicacao: "2009-08-26"
+data: "2009-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.198, de 2004, que regulamenta a prestação de serviços de auditoria independente para as instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e para as câmaras e prestadores de serviços de compensação e de liquidação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3771"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-08-26"
 ementa: "Altera a Resolução nº 3.198, de 2004, que regulamenta a prestação de serviços de auditoria independente para as instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e para as câmaras e prestadores de serviços de compensação e de liquidação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3771"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.771
 

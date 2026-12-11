@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24858"
+id: "bcb:comunicado:24858"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24858"
 titulo: "Comunicado Nº 24.858"
-data_publicacao: "2013-11-22"
+data: "2013-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Luizacred S.A. Sociedade de Crédito, Financiamento e Investimento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24858"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-11-22"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Luizacred S.A. Sociedade de Crédito, Financiamento e Investimento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24858"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.858
 

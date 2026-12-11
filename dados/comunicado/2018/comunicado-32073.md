@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32073"
+id: "bcb:comunicado:32073"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32073"
 titulo: "Comunicado N° 32.073"
-data_publicacao: "2018-05-22"
+data: "2018-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a decretação da liquidação extrajudicial da Domus Companhia Hipotecária, a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores daquela instituição."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32073"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-22"
 ementa: "Comunica a decretação da liquidação extrajudicial da Domus Companhia Hipotecária, a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores daquela instituição."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32073"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.073
 

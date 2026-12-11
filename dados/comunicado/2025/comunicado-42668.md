@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42668"
+id: "bcb:comunicado:42668"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42668"
 titulo: "Comunicado N° 42.668"
-data_publicacao: "2025-01-07"
+data: "2025-01-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controlador de instituição de pagamento, conforme consta do pedido de autorização para funcionamento de 31 de maio de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42668"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-01-07"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controlador de instituição de pagamento, conforme consta do pedido de autorização para funcionamento de 31 de maio de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42668"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.668
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1922"
+id: "bcb:circular:1922"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1922"
 titulo: "Circular Nº 1.922"
-data_publicacao: "1991-03-27"
+data: "1991-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUICAO DE NORMAS CONTABEIS PARA OS FUNDOS DE INVESTIMENTO - FUNDOS DE APLICACAO FINANCEIRA, FUNDOS DE INVESTIMENTO EM QUOTAS DE FUNDOS DE APLICACAO FINANCEIRA E FUNDOS MUTUOS DE RENDA FIXA - INCLUSAO DE SESSAO ESPECIFICA NO COSIF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1922"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-03-27"
 ementa: "INSTITUICAO DE NORMAS CONTABEIS PARA OS FUNDOS DE INVESTIMENTO - FUNDOS DE APLICACAO FINANCEIRA, FUNDOS DE INVESTIMENTO EM QUOTAS DE FUNDOS DE APLICACAO FINANCEIRA E FUNDOS MUTUOS DE RENDA FIXA - INCLUSAO DE SESSAO ESPECIFICA NO COSIF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1922"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.922
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12217"
+id: "bcb:comunicado:12217"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12217"
 titulo: "COMUNICADO N. 012217"
-data_publicacao: "2004-06-02"
+data: "2004-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o número de instituições a serem credenciadas como 'dealers' de câmbio do Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12217"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-06-02"
 ementa: "Divulga o número de instituições a serem credenciadas como 'dealers' de câmbio do Banco Central do Brasil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12217"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012217
 

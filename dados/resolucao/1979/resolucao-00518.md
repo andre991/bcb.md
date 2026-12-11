@@ -1,15 +1,20 @@
 ---
-id: "resolucao-518"
+id: "bcb:resolucao:518"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "518"
 titulo: "Resolução Nº 518"
-data_publicacao: "1979-03-14"
+data: "1979-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTO, NO BANCO CENTRAL, DAS QUANTIAS RECEBIDAS DOS SUBSCRITORES DE AUMENTO DE CAPITAL, EM MOEDA CORRENTE OU EM LETRAS DO TESOURO NACIONAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=518"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-03-14"
 ementa: "RECOLHIMENTO, NO BANCO CENTRAL, DAS QUANTIAS RECEBIDAS DOS SUBSCRITORES DE AUMENTO DE CAPITAL, EM MOEDA CORRENTE OU EM LETRAS DO TESOURO NACIONAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=518"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 518
 

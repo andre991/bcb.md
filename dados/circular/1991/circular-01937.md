@@ -1,15 +1,20 @@
 ---
-id: "circular-1937"
+id: "bcb:circular:1937"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1937"
 titulo: "Circular Nº 1.937"
-data_publicacao: "1991-04-15"
+data: "1991-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA DECISÃO DA DIRETORIA, RELACIONADA COM A EMISSÃO DE CERTIFICADOS DE DEPÓSITO DE MÉDIO OU DE LONGO PRAZO (CDS), EM MOEDA ESTRANGEIRA, POR BANCOS BRASILEIROS COM AGÊNCIAS, FILIAIS E/OU SUBSIDIÁRIAS BANCÁRIAS NO EXTERIOR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1937"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-15"
 ementa: "DIVULGA DECISÃO DA DIRETORIA, RELACIONADA COM A EMISSÃO DE CERTIFICADOS DE DEPÓSITO DE MÉDIO OU DE LONGO PRAZO (CDS), EM MOEDA ESTRANGEIRA, POR BANCOS BRASILEIROS COM AGÊNCIAS, FILIAIS E/OU SUBSIDIÁRIAS BANCÁRIAS NO EXTERIOR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1937"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.937
 

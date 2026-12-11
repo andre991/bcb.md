@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19708"
+id: "bcb:comunicado:19708"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19708"
 titulo: "COMUNICADO N. 019708"
-data_publicacao: "2010-05-13"
+data: "2010-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Commercial Investment Trust do Brasil S.A. - Banco Múltiplo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19708"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-13"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Commercial Investment Trust do Brasil S.A. - Banco Múltiplo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19708"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019708
 

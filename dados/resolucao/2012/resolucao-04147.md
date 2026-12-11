@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4147"
+id: "bcb:resolucao:4147"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4147"
 titulo: "Resolução Nº 4.147"
-data_publicacao: "2012-10-25"
+data: "2012-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha de crédito rural, com recursos dos Fundos Constitucionais de Financiamento do Nordeste (FNE) e do Norte (FNO), para liquidação de operações de crédito rural de custeio e de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4147"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-10-25"
 ementa: "Institui linha de crédito rural, com recursos dos Fundos Constitucionais de Financiamento do Nordeste (FNE) e do Norte (FNO), para liquidação de operações de crédito rural de custeio e de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4147"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.147
 

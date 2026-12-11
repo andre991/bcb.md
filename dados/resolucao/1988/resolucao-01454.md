@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1454"
+id: "bcb:resolucao:1454"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1454"
 titulo: "Resolução Nº 1.454"
-data_publicacao: "1988-01-27"
+data: "1988-01-27"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - PROPOE POR PERIODO TEMPORARIO, QUE SE PERMITA A REDE BANCARIA COMPUTAR OS FINANCIAMENTOS DESTINADOS A RENOVACAO DE LAVOURAS DE CANA-DE-ACUCAR DE FORNECEDORES, EM TODO TERRITORIO NACIONAL, PARA SATISFACAO DE SUAS EXIGIBILIDADES NO CREDITO RURAL (MCR-18)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1454"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-01-27"
 ementa: "CREDITO RURAL - PROPOE POR PERIODO TEMPORARIO, QUE SE PERMITA A REDE BANCARIA COMPUTAR OS FINANCIAMENTOS DESTINADOS A RENOVACAO DE LAVOURAS DE CANA-DE-ACUCAR DE FORNECEDORES, EM TODO TERRITORIO NACIONAL, PARA SATISFACAO DE SUAS EXIGIBILIDADES NO CREDITO RURAL (MCR-18)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1454"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.454
 

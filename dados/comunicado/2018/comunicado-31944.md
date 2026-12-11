@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31944"
+id: "bcb:comunicado:31944"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31944"
 titulo: "Comunicado N° 31.944"
-data_publicacao: "2018-04-27"
+data: "2018-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as alterações e as publicações do Dicionário de Domínios e da Relação de Códigos de Erros associados ao Catálogo de Serviços"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31944"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-04-27"
 ementa: "Comunica as alterações e as publicações do Dicionário de Domínios e da Relação de Códigos de Erros associados ao Catálogo de Serviços"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31944"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.944
 

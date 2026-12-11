@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1046"
+id: "bcb:resolucao:1046"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1046"
 titulo: "Resolução Nº 1.046"
-data_publicacao: "1985-08-15"
+data: "1985-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERACAO DO ARTIGO 10 DO REGULAMENTO ANEXO A RESOLUCAO 726, DE 25/01/82 A RESPEITO DA DOTACAO DE CAIXAS AVANCADOS (CAVS) DOS BANCOS COMERCIAIS. A QUANTIDADE SER IGUAL A DOTACAO DE POSTOS ESPECIAIS DE PRESTACAO DE SERVICOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1046"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-08-15"
 ementa: "ALTERACAO DO ARTIGO 10 DO REGULAMENTO ANEXO A RESOLUCAO 726, DE 25/01/82 A RESPEITO DA DOTACAO DE CAIXAS AVANCADOS (CAVS) DOS BANCOS COMERCIAIS. A QUANTIDADE SER IGUAL A DOTACAO DE POSTOS ESPECIAIS DE PRESTACAO DE SERVICOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1046"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.046
 

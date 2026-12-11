@@ -1,15 +1,20 @@
 ---
-id: "circular-1740"
+id: "bcb:circular:1740"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1740"
 titulo: "Circular Nº 1.740"
-data_publicacao: "1990-05-29"
+data: "1990-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTO COMPULSORIO E ENCAIXE OBRIGATORIO SOBRE DEPOSITOS A VISTA E SOB AVISO - PROPOSTA DE ALTERACAO DO SALDO MINIMO DIARIO DAS RESERVAS BANCARIAS NO PERIODO DE 04/06 A 03/08/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1740"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-29"
 ementa: "RECOLHIMENTO COMPULSORIO E ENCAIXE OBRIGATORIO SOBRE DEPOSITOS A VISTA E SOB AVISO - PROPOSTA DE ALTERACAO DO SALDO MINIMO DIARIO DAS RESERVAS BANCARIAS NO PERIODO DE 04/06 A 03/08/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1740"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.740
 

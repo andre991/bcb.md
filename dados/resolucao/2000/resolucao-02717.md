@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2717"
+id: "bcb:resolucao:2717"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2717"
 titulo: "Resolução Nº 2.717"
-data_publicacao: "2000-04-12"
+data: "2000-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a aplicação de recursos das sociedades seguradoras, sociedades de capitalização e entidades abertas de previdência privada em em certificados de depósito de valores mobiliários com lastro em ações de emissão de companhia aberta, ou de companhia que tenha características semelhantes às companhias abertas brasileiras, com sede no exterior, cuja distribuição tenha sido autorizada pela Comissão de Valores Mobiliários (\"Brazilian Depositary Receipts\" - BDRs)"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2717"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-04-12"
 ementa: "Dispõe sobre a aplicação de recursos das sociedades seguradoras, sociedades de capitalização e entidades abertas de previdência privada em em certificados de depósito de valores mobiliários com lastro em ações de emissão de companhia aberta, ou de companhia que tenha características semelhantes às companhias abertas brasileiras, com sede no exterior, cuja distribuição tenha sido autorizada pela Comissão de Valores Mobiliários (\"Brazilian Depositary Receipts\" - BDRs)"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2717"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.717
 

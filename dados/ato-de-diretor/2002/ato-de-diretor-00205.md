@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-205"
+id: "bcb:ato-de-diretor:205"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "205"
 titulo: "ATO-DE-DIRETOR N. 000205"
-data_publicacao: "2002-06-28"
+data: "2002-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusão do inquérito procedido na empresa CONSÓRCIO NACIONAL LIDERAUTO LTDA. - Em liquidação extrajudicial - (CNPJ 65.144.404/0001-02), com sede em Belo Horizonte (MG)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=205"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-28"
 ementa: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusão do inquérito procedido na empresa CONSÓRCIO NACIONAL LIDERAUTO LTDA. - Em liquidação extrajudicial - (CNPJ 65.144.404/0001-02), com sede em Belo Horizonte (MG)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=205"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000205
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22267"
+id: "bcb:comunicado:22267"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22267"
 titulo: "Comunicado Nº 22.267"
-data_publicacao: "2012-04-09"
+data: "2012-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito dos Empresários de Manaus - SICOOB CREDEMPRESAS - AM"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22267"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-09"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito dos Empresários de Manaus - SICOOB CREDEMPRESAS - AM"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22267"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.267
 

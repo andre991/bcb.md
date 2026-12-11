@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44333"
+id: "bcb:comunicado:44333"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44333"
 titulo: "Comunicado N° 44.333"
-data_publicacao: "2025-12-04"
+data: "2025-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/01/2026"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44333"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-04"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/01/2026"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44333"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.333
 

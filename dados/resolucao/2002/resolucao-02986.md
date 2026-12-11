@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2986"
+id: "bcb:resolucao:2986"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2986"
 titulo: "Resolução Nº 2.986"
-data_publicacao: "2002-07-03"
+data: "2002-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o Programa de Apoio à Agricultura Irrigada (Proirriga), ao amparo de recursos equalizados pelo Tesouro Nacional junto ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2986"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-03"
 ementa: "Institui o Programa de Apoio à Agricultura Irrigada (Proirriga), ao amparo de recursos equalizados pelo Tesouro Nacional junto ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2986"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.986
 

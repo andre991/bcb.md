@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7719"
+id: "bcb:comunicado:7719"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7719"
 titulo: "COMUNICADO N. 007719"
-data_publicacao: "2000-07-24"
+data: "2000-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 21 de julho de 2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7719"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-07-24"
 ementa: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 21 de julho de 2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7719"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007719
 

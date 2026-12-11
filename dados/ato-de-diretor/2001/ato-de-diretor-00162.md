@@ -1,14 +1,18 @@
 ---
-id: "ato-de-diretor-162"
+id: "bcb:ato-de-diretor:162"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "162"
 titulo: "ATO-DE-DIRETOR N. 000162"
-data_publicacao: "2001-05-11"
+data: "2001-05-11"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=162"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-05-11"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=162"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000162
 

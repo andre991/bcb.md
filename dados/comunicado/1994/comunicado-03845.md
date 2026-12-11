@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3845"
+id: "bcb:comunicado:3845"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3845"
 titulo: "COMUNICADO N. 003845"
-data_publicacao: "1994-04-20"
+data: "1994-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 16, 17 E 18 DE ABRIL DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3845"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-04-20"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 16, 17 E 18 DE ABRIL DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3845"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003845
 

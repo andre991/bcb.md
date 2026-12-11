@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15437"
+id: "bcb:comunicado:15437"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15437"
 titulo: "COMUNICADO N. 015437"
-data_publicacao: "2007-03-13"
+data: "2007-03-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 10, 11 e 12 de março de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15437"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-03-13"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 10, 11 e 12 de março de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15437"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015437
 

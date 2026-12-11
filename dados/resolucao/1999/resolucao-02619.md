@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2619"
+id: "bcb:resolucao:2619"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2619"
 titulo: "Resolução Nº 2.619"
-data_publicacao: "1999-07-07"
+data: "1999-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o Programa de Revitalização de Cooperativas de Produção Agropecuária - RECOOP, de que tratam a Medida Provisória nº 1.898-11, de 29 de junho de 1999, e o Decreto nº 2.936, de 11 de janeiro de 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2619"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-07-07"
 ementa: "Dispõe sobre o Programa de Revitalização de Cooperativas de Produção Agropecuária - RECOOP, de que tratam a Medida Provisória nº 1.898-11, de 29 de junho de 1999, e o Decreto nº 2.936, de 11 de janeiro de 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2619"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.619
 

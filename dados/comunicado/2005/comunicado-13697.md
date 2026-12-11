@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13697"
+id: "bcb:comunicado:13697"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13697"
 titulo: "COMUNICADO N. 013697"
-data_publicacao: "2005-09-08"
+data: "2005-09-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 06 de setembro de 2005."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13697"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-08"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 06 de setembro de 2005."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13697"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013697
 

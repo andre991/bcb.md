@@ -1,15 +1,20 @@
 ---
-id: "circular-2466"
+id: "bcb:circular:2466"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2466"
 titulo: "Circular Nº 2.466"
-data_publicacao: "1994-08-18"
+data: "1994-08-18"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida os normativos relacionados com o encaminhamento de dados sobre captação e a aplicação de recursos provenientes de depósitos de poupança."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2466"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-18"
 ementa: "Consolida os normativos relacionados com o encaminhamento de dados sobre captação e a aplicação de recursos provenientes de depósitos de poupança."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2466"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.466
 

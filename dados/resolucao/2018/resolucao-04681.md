@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4681"
+id: "bcb:resolucao:4681"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4681"
 titulo: "Resolução N° 4.681"
-data_publicacao: "2018-07-31"
+data: "2018-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Estatuto do Fundo Garantidor do Cooperativismo de Crédito (FGCoop), de que trata o Anexo I à Resolução nº 4.284, de 5 de novembro de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4681"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-07-31"
 ementa: "Altera o Estatuto do Fundo Garantidor do Cooperativismo de Crédito (FGCoop), de que trata o Anexo I à Resolução nº 4.284, de 5 de novembro de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4681"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.681
 

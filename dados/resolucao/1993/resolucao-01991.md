@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1991"
+id: "bcb:resolucao:1991"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1991"
 titulo: "Resolução Nº 1.991"
-data_publicacao: "1993-06-30"
+data: "1993-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "DÁ NOVA REDAÇÃO AOS ITENS VI E VII DO ART. 1º DA RESOLUÇÃO Nº 1.841, DE 16.07.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1991"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-06-30"
 ementa: "DÁ NOVA REDAÇÃO AOS ITENS VI E VII DO ART. 1º DA RESOLUÇÃO Nº 1.841, DE 16.07.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1991"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.991
 

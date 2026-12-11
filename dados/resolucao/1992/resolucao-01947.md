@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1947"
+id: "bcb:resolucao:1947"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1947"
 titulo: "Resolução Nº 1.947"
-data_publicacao: "1992-07-29"
+data: "1992-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA E CONSOLIDA AS NORMAS QUE REGULAMENTAM AS APLICAÇÕES DAS SOCIEDADES SEGURADORAS, SOCIEDADES DE CAPITALIZAÇÃO E ENTIDADES ABERTAS DE PREVIDÊNCIA PRIVADA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1947"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-07-29"
 ementa: "ALTERA E CONSOLIDA AS NORMAS QUE REGULAMENTAM AS APLICAÇÕES DAS SOCIEDADES SEGURADORAS, SOCIEDADES DE CAPITALIZAÇÃO E ENTIDADES ABERTAS DE PREVIDÊNCIA PRIVADA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1947"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.947
 

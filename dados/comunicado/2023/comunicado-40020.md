@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40020"
+id: "bcb:comunicado:40020"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40020"
 titulo: "Comunicado N° 40.020"
-data_publicacao: "2023-04-06"
+data: "2023-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o término da suspensão parcial dos efeitos do Comunicado nº 38.877, de 14 de julho de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40020"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-04-06"
 ementa: "Divulga o término da suspensão parcial dos efeitos do Comunicado nº 38.877, de 14 de julho de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40020"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.020
 

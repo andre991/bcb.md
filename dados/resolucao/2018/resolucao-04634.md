@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4634"
+id: "bcb:resolucao:4634"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4634"
 titulo: "Resolução N° 4.634"
-data_publicacao: "2018-02-22"
+data: "2018-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Define condições para o direcionamento da subexigibilidade do Programa Nacional de Apoio ao Médio Produtor Rural (Pronamp) e ajusta normas no Pronamp e no Programa para Construção e Ampliação de Armazéns (PCA)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4634"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-02-22"
 ementa: "Define condições para o direcionamento da subexigibilidade do Programa Nacional de Apoio ao Médio Produtor Rural (Pronamp) e ajusta normas no Pronamp e no Programa para Construção e Ampliação de Armazéns (PCA)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4634"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.634
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4724"
+id: "bcb:comunicado:4724"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4724"
 titulo: "COMUNICADO N. 004724"
-data_publicacao: "1995-08-12"
+data: "1995-08-12"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4724"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-12"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4724"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004724
 

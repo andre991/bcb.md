@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9566"
+id: "bcb:comunicado:9566"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9566"
 titulo: "COMUNICADO N. 009566"
-data_publicacao: "2002-06-03"
+data: "2002-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para acolhimento de propostas para venda de Letras Financeiras do Tesouro(LFT) com ven- cimentos em 2004, 2005 e 2006, con- jugada com oferta pública de LFT da carteira do Banco Central do Brasil, com vencimento em 2003."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9566"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-03"
 ementa: "Divulga condições para acolhimento de propostas para venda de Letras Financeiras do Tesouro(LFT) com ven- cimentos em 2004, 2005 e 2006, con- jugada com oferta pública de LFT da carteira do Banco Central do Brasil, com vencimento em 2003."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9566"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009566
 

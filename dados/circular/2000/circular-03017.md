@@ -1,15 +1,20 @@
 ---
-id: "circular-3017"
+id: "bcb:circular:3017"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3017"
 titulo: "Circular Nº 3.017"
-data_publicacao: "2000-12-06"
+data: "2000-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida procedimentos contábeis a serem observados nos processos de incorporação, fusão e cisão."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3017"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-06"
 ementa: "Altera e consolida procedimentos contábeis a serem observados nos processos de incorporação, fusão e cisão."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3017"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.017
 

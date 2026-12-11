@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-569"
+id: "bcb:ato-do-presidente:569"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "569"
 titulo: "ATO-PRESI N. 000569"
-data_publicacao: "1996-09-06"
+data: "1996-09-06"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada, a partir desta data, a liquida- cao extrajudicial a que foi submetida, pelo ATO PRESI n. 382, de 26.09.95, publicado no Diario Oficial da Uniao de 27.09.95, a COOPE- RATIVA DE CREDITO DOS LAVRADORES DE CANA DE ACUCAR DO ESTADO DO RIO DE JANEIRO LTDA. (CGC n. 28.952.679/0001-38), com sede em Campos dos Goytacazes (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=569"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-09-06"
 ementa: "I - declarar cessada, a partir desta data, a liquida- cao extrajudicial a que foi submetida, pelo ATO PRESI n. 382, de 26.09.95, publicado no Diario Oficial da Uniao de 27.09.95, a COOPE- RATIVA DE CREDITO DOS LAVRADORES DE CANA DE ACUCAR DO ESTADO DO RIO DE JANEIRO LTDA. (CGC n. 28.952.679/0001-38), com sede em Campos dos Goytacazes (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=569"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000569
 

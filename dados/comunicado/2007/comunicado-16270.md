@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16270"
+id: "bcb:comunicado:16270"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16270"
 titulo: "COMUNICADO N. 016270"
-data_publicacao: "2007-11-16"
+data: "2007-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 14 de novembro de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16270"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-11-16"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 14 de novembro de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16270"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016270
 

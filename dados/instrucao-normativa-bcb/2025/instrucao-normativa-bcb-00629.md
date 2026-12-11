@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-629"
+id: "bcb:instrucao-normativa-bcb:629"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "629"
 titulo: "Instrução Normativa BCB N° 629"
-data_publicacao: "2025-06-05"
+data: "2025-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa nº 512, de 30 de agosto de 2024, que dispõe sobre os limites de valor para as transações no âmbito do Pix, para incluir dispositivos relacionados ao limite de valor que deve ser observado para iniciação de transações por aproximação."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=629"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-05"
 ementa: "Altera a Instrução Normativa nº 512, de 30 de agosto de 2024, que dispõe sobre os limites de valor para as transações no âmbito do Pix, para incluir dispositivos relacionados ao limite de valor que deve ser observado para iniciação de transações por aproximação."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=629"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 629
 

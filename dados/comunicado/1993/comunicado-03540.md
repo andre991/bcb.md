@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3540"
+id: "bcb:comunicado:3540"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3540"
 titulo: "COMUNICADO N. 003540"
-data_publicacao: "1993-10-07"
+data: "1993-10-07"
 orgao: "Banco Central do Brasil"
+resumo: "Servico de Compensacao de Cheques e Ou- tros Papeis - Altera valores de taxa de servico e de multa."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3540"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-10-07"
 ementa: "Servico de Compensacao de Cheques e Ou- tros Papeis - Altera valores de taxa de servico e de multa."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3540"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003540
 

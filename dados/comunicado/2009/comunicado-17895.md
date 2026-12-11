@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17895"
+id: "bcb:comunicado:17895"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17895"
 titulo: "COMUNICADO N. 017895"
-data_publicacao: "2009-01-09"
+data: "2009-01-09"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração nas Instruções de Preenchimento do Demonstrativo de Limites Operacionais - DLO (Circular 3398/08 e Carta-Circular 3368/08)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17895"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-01-09"
 ementa: "Comunica a alteração nas Instruções de Preenchimento do Demonstrativo de Limites Operacionais - DLO (Circular 3398/08 e Carta-Circular 3368/08)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17895"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017895
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3168"
+id: "bcb:comunicado:3168"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3168"
 titulo: "COMUNICADO N. 003168"
-data_publicacao: "1993-01-29"
+data: "1993-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA O DIA 01 DE FEVEREIRO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3168"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-01-29"
 ementa: "FIXA A TRD PARA O DIA 01 DE FEVEREIRO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3168"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003168
 

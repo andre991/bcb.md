@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32387"
+id: "bcb:comunicado:32387"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32387"
 titulo: "Comunicado N° 32.387"
-data_publicacao: "2018-08-03"
+data: "2018-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Woori Bank do Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32387"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-08-03"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Woori Bank do Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32387"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.387
 

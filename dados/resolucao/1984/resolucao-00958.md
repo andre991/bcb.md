@@ -1,15 +1,20 @@
 ---
-id: "resolucao-958"
+id: "bcb:resolucao:958"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "958"
 titulo: "Resolução Nº 958"
-data_publicacao: "1984-09-12"
+data: "1984-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "AUTORIZACAO AOS BANCOS DE INVESTIMENTO E AS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO PARA PRATICAREM DE OPERACOES DE CREDITO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=958"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-09-12"
 ementa: "AUTORIZACAO AOS BANCOS DE INVESTIMENTO E AS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO PARA PRATICAREM DE OPERACOES DE CREDITO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=958"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 958
 

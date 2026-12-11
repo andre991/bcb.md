@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39387"
+id: "bcb:comunicado:39387"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39387"
 titulo: "Comunicado N° 39.387"
-data_publicacao: "2022-11-08"
+data: "2022-11-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 5, 6 e 7 de novembro de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39387"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-08"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 5, 6 e 7 de novembro de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39387"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.387
 

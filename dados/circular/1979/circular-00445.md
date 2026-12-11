@@ -1,15 +1,20 @@
 ---
-id: "circular-445"
+id: "bcb:circular:445"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "445"
 titulo: "Circular Nº 445"
-data_publicacao: "1979-07-26"
+data: "1979-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL PARA PEQUENOS PRODUTORES - ESTABELECIMENTO DO CREDITO DE CUSTEIO ROTATIVO - VOTO CMN 167/79."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=445"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-07-26"
 ementa: "CREDITO RURAL PARA PEQUENOS PRODUTORES - ESTABELECIMENTO DO CREDITO DE CUSTEIO ROTATIVO - VOTO CMN 167/79."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=445"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 445
 

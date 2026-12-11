@@ -1,15 +1,20 @@
 ---
-id: "circular-3909"
+id: "bcb:circular:3909"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3909"
 titulo: "Circular N° 3.909"
-data_publicacao: "2018-08-16"
+data: "2018-08-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a política de segurança cibernética e sobre os requisitos para a contratação de serviços de processamento e armazenamento de dados e de computação em nuvem a serem observados pelas instituições de pagamento autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3909"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-08-16"
 ementa: "Dispõe sobre a política de segurança cibernética e sobre os requisitos para a contratação de serviços de processamento e armazenamento de dados e de computação em nuvem a serem observados pelas instituições de pagamento autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3909"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.909
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-412"
+id: "bcb:carta-circular:412"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "412"
 titulo: "Carta Circular Nº 412"
-data_publicacao: "1980-02-15"
+data: "1980-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O MCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=412"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-02-15"
 ementa: "ALTERA O MCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=412"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 412
 

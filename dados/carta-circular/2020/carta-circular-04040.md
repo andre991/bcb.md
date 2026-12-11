@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4040"
+id: "bcb:carta-circular:4040"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4040"
 titulo: "Carta Circular N° 4.040"
-data_publicacao: "2020-04-29"
+data: "2020-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dá nova redação à Carta Circular nº 3.967, de 2 de agosto de 2019, que estabelece procedimentos para remessa de informações sobre cotistas de fundos de investimento, em função dos impactos da Covid-19 na economia."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4040"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-29"
 ementa: "Dá nova redação à Carta Circular nº 3.967, de 2 de agosto de 2019, que estabelece procedimentos para remessa de informações sobre cotistas de fundos de investimento, em função dos impactos da Covid-19 na economia."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4040"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.040
 

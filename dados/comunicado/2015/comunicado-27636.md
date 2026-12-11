@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27636"
+id: "bcb:comunicado:27636"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27636"
 titulo: "Comunicado Nº 27.636"
-data_publicacao: "2015-04-10"
+data: "2015-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários a incidência da indisponibilidade sobre os bens de ex-administrador da Corval Corretora de Valores Mobiliários S.A. - Em liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27636"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-10"
 ementa: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários a incidência da indisponibilidade sobre os bens de ex-administrador da Corval Corretora de Valores Mobiliários S.A. - Em liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27636"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.636
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19811"
+id: "bcb:comunicado:19811"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19811"
 titulo: "COMUNICADO N. 019811"
-data_publicacao: "2010-06-14"
+data: "2010-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Empresários de Rio Claro - Sicoob Crediacirc."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19811"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-14"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Empresários de Rio Claro - Sicoob Crediacirc."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19811"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019811
 

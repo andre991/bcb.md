@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1199"
+id: "bcb:ato-do-presidente:1199"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1199"
 titulo: "ATO-PRESI N. 001199"
-data_publicacao: "2011-09-15"
+data: "2011-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "Art. 1º Fica decretada a liquidação extrajudicial da Motomax Administradora de Consórcios Ltda., CNPJ 64.476.807/0001-88, com sede na cidade de Sacramento (MG)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1199"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-15"
 ementa: "Art. 1º Fica decretada a liquidação extrajudicial da Motomax Administradora de Consórcios Ltda., CNPJ 64.476.807/0001-88, com sede na cidade de Sacramento (MG)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1199"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001199
 

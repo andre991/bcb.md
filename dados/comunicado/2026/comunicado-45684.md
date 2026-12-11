@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45684"
+id: "bcb:comunicado:45684"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45684"
 titulo: "Comunicado N° 45.684"
-data_publicacao: "2026-08-05"
+data: "2026-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45684"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-08-05"
 ementa: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45684"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.684
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7133"
+id: "bcb:comunicado:7133"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7133"
 titulo: "COMUNICADO N. 007133"
-data_publicacao: "1999-12-10"
+data: "1999-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA RESULTADO DE LEILAO DE VEN- DA A TERMO CONJUGADO COM LEILAO DE COMPRA A TERMO DE MOEDA ESTRANGEIRA"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7133"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-10"
 ementa: "DIVULGA RESULTADO DE LEILAO DE VEN- DA A TERMO CONJUGADO COM LEILAO DE COMPRA A TERMO DE MOEDA ESTRANGEIRA"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7133"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007133
 

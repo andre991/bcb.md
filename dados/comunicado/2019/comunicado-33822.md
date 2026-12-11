@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33822"
+id: "bcb:comunicado:33822"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33822"
 titulo: "Comunicado N° 33.822"
-data_publicacao: "2019-07-05"
+data: "2019-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco de la Provincia de Buenos Aires."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33822"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-07-05"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco de la Provincia de Buenos Aires."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33822"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.822
 

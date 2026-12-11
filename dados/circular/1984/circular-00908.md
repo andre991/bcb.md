@@ -1,15 +1,20 @@
 ---
-id: "circular-908"
+id: "bcb:circular:908"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "908"
 titulo: "Circular Nº 908"
-data_publicacao: "1984-12-28"
+data: "1984-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL E AGROINDUSTRIAL - REVISAO DOS ENCARGOS E SANCOES APLICAVEIS EM CASOS DE INADIMPLEMENTO DE OBRIGACOES DE CREDITO RURAL E AGROINDUSTRIAL, DE MUTUARIOS E AGENTES FINANCEIROS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=908"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-12-28"
 ementa: "CREDITO RURAL E AGROINDUSTRIAL - REVISAO DOS ENCARGOS E SANCOES APLICAVEIS EM CASOS DE INADIMPLEMENTO DE OBRIGACOES DE CREDITO RURAL E AGROINDUSTRIAL, DE MUTUARIOS E AGENTES FINANCEIROS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=908"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 908
 

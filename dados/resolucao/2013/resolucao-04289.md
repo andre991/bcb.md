@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4289"
+id: "bcb:resolucao:4289"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4289"
 titulo: "Resolução Nº 4.289"
-data_publicacao: "2013-11-22"
+data: "2013-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a renegociação de parcelas de financiamentos rurais vinculados a lavouras de café arábica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4289"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-11-22"
 ementa: "Autoriza a renegociação de parcelas de financiamentos rurais vinculados a lavouras de café arábica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4289"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.289
 

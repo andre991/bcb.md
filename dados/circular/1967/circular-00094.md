@@ -1,15 +1,20 @@
 ---
-id: "circular-94"
+id: "bcb:circular:94"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "94"
 titulo: "Circular Nº 94"
-data_publicacao: "1967-07-21"
+data: "1967-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "NORMAS COMPLEMENTARES A RESOLUCAO 53, DE 11/05/67 - DESTINACAO DE 50% DAS OPERACOES DAS INSTITUICOES FINANCEIRAS A BRASILEIROS OU A PESSOAS FISICAS NATURALIZADAS, OU AS ESTRANGEIRAS RESIDENTES OU DOMICILIADOS NO PAIS OU A PESSOAS JURIDICAS NACIONAIS OU COM SEDE NO PAIS, CUJO CAPITAL SOCIAL PERTENCA A PESSOAS FISICAS NAS CONDICOES CITADAS ACIMA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=94"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-07-21"
 ementa: "NORMAS COMPLEMENTARES A RESOLUCAO 53, DE 11/05/67 - DESTINACAO DE 50% DAS OPERACOES DAS INSTITUICOES FINANCEIRAS A BRASILEIROS OU A PESSOAS FISICAS NATURALIZADAS, OU AS ESTRANGEIRAS RESIDENTES OU DOMICILIADOS NO PAIS OU A PESSOAS JURIDICAS NACIONAIS OU COM SEDE NO PAIS, CUJO CAPITAL SOCIAL PERTENCA A PESSOAS FISICAS NAS CONDICOES CITADAS ACIMA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=94"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 94
 

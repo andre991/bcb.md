@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20164"
+id: "bcb:comunicado:20164"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20164"
 titulo: "COMUNICADO N. 020164"
-data_publicacao: "2010-09-24"
+data: "2010-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alterações a serem implantadas no Catálogo de Mensagens e de Arquivos da RSFN e no Dicionário de Domínios, em atendimento à Circular nº 3.494, de 3 de maio de 2010."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20164"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-09-24"
 ementa: "Comunica alterações a serem implantadas no Catálogo de Mensagens e de Arquivos da RSFN e no Dicionário de Domínios, em atendimento à Circular nº 3.494, de 3 de maio de 2010."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20164"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020164
 

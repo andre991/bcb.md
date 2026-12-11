@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8730"
+id: "bcb:comunicado:8730"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8730"
 titulo: "COMUNICADO N. 008730"
-data_publicacao: "2001-08-09"
+data: "2001-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as instituicoes financeiras e bolsas de valores solicitacao da Superintendencia de Seguros Privados - SUSEP, referente a levantamento de indisponibilidade de bens de ex- administrador da Edel Seguradora S.A. - Em liquidacao extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8730"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-09"
 ementa: "Transmite as instituicoes financeiras e bolsas de valores solicitacao da Superintendencia de Seguros Privados - SUSEP, referente a levantamento de indisponibilidade de bens de ex- administrador da Edel Seguradora S.A. - Em liquidacao extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8730"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008730
 

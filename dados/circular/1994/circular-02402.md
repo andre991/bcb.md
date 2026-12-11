@@ -1,15 +1,20 @@
 ---
-id: "circular-2402"
+id: "bcb:circular:2402"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2402"
 titulo: "Circular Nº 2.402"
-data_publicacao: "1994-01-13"
+data: "1994-01-13"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o registro e os limites operacionais das operações de \"swap\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2402"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-01-13"
 ementa: "Dispõe sobre o registro e os limites operacionais das operações de \"swap\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2402"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.402
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42013"
+id: "bcb:comunicado:42013"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42013"
 titulo: "Comunicado N° 42.013"
-data_publicacao: "2024-08-20"
+data: "2024-08-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/10/2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42013"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-08-20"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/10/2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42013"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.013
 

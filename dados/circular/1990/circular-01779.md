@@ -1,15 +1,20 @@
 ---
-id: "circular-1779"
+id: "bcb:circular:1779"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1779"
 titulo: "Circular Nº 1.779"
-data_publicacao: "1990-07-18"
+data: "1990-07-18"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDOS MUTUOS DE RENDA FIXA - REGULAMENTO ANEXO A RESOLUCAO 1779, DE 18/07/90 - TRATA DE SISTEMATICA DE RESGATE DE QUOTAS DOS FUNDOS MUTUOS DE RENDA FIXA, EMITIDAS ANTERIORMENTE A 25/07/90, PODENDO SER RESGATADAS A QUALQUER TEMPO COM RENDIMENTO INTEGRAL, INDEPENDENTEMENTE DA OBSERVANCIA DO INTERVALO DE VINTE E UM DIAS, UMA VEZ DECORRIDO O PRAZO DE CARENCIA ESTABELECIDO NO REGULAMENTO DO CITADO FUNDO. ."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1779"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-18"
 ementa: "FUNDOS MUTUOS DE RENDA FIXA - REGULAMENTO ANEXO A RESOLUCAO 1779, DE 18/07/90 - TRATA DE SISTEMATICA DE RESGATE DE QUOTAS DOS FUNDOS MUTUOS DE RENDA FIXA, EMITIDAS ANTERIORMENTE A 25/07/90, PODENDO SER RESGATADAS A QUALQUER TEMPO COM RENDIMENTO INTEGRAL, INDEPENDENTEMENTE DA OBSERVANCIA DO INTERVALO DE VINTE E UM DIAS, UMA VEZ DECORRIDO O PRAZO DE CARENCIA ESTABELECIDO NO REGULAMENTO DO CITADO FUNDO. ."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1779"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.779
 

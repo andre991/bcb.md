@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8280"
+id: "bcb:comunicado:8280"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8280"
 titulo: "COMUNICADO N. 008280"
-data_publicacao: "2001-03-16"
+data: "2001-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pre- tendente a cargo de direcao na Lloyds TSB Leasing S.A. Arrendamento Mercantil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8280"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-16"
 ementa: "Divulga Declaracao de Proposito de pre- tendente a cargo de direcao na Lloyds TSB Leasing S.A. Arrendamento Mercantil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8280"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008280
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-70"
+id: "bcb:resolucao:70"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "70"
 titulo: "Resolução Nº 70"
-data_publicacao: "1967-10-13"
+data: "1967-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "INTERMEDIACAO OBRIGATORIA, NAS OPERACOES DE CAMBIO, DAS SOCIEDADES OU FIRMAS CORRETORAS - PRORROGACAO DO PRAZO FIXADO PELA RESOLUCAO 38, DE 15/10/66, PARA OS ATUAIS CORRETORES DE FUNDOS PUBLICOS INTERMEDIAREM EM CAMBIO - INDEPENDENTEMENTE DA OBRIGATORIEDADE DE SE TRANSFORMAR EM FIRMA INDIVIDUAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=70"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-10-13"
 ementa: "INTERMEDIACAO OBRIGATORIA, NAS OPERACOES DE CAMBIO, DAS SOCIEDADES OU FIRMAS CORRETORAS - PRORROGACAO DO PRAZO FIXADO PELA RESOLUCAO 38, DE 15/10/66, PARA OS ATUAIS CORRETORES DE FUNDOS PUBLICOS INTERMEDIAREM EM CAMBIO - INDEPENDENTEMENTE DA OBRIGATORIEDADE DE SE TRANSFORMAR EM FIRMA INDIVIDUAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=70"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 70
 

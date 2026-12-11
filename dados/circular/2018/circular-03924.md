@@ -1,15 +1,20 @@
 ---
-id: "circular-3924"
+id: "bcb:circular:3924"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3924"
 titulo: "Circular N° 3.924"
-data_publicacao: "2018-12-19"
+data: "2018-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a utilização de recebíveis de arranjo de pagamento em garantia de operações de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3924"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-12-19"
 ementa: "Dispõe sobre a utilização de recebíveis de arranjo de pagamento em garantia de operações de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3924"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.924
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2798"
+id: "bcb:carta-circular:2798"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2798"
 titulo: "Carta Circular Nº 2.798"
-data_publicacao: "1998-05-13"
+data: "1998-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da possibilidade da guarda da documentacao a que se refere o MCR 3.5.23 em forma de microfilme."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2798"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-05-13"
 ementa: "Esclarece acerca da possibilidade da guarda da documentacao a que se refere o MCR 3.5.23 em forma de microfilme."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2798"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.798
 

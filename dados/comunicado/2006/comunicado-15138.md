@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15138"
+id: "bcb:comunicado:15138"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15138"
 titulo: "COMUNICADO N. 015138"
-data_publicacao: "2006-12-12"
+data: "2006-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Nominal Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15138"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-12-12"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Nominal Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15138"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015138
 

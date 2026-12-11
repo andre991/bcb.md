@@ -1,15 +1,20 @@
 ---
-id: "circular-3771"
+id: "bcb:circular:3771"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3771"
 titulo: "Circular N° 3.771"
-data_publicacao: "2015-11-04"
+data: "2015-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos a serem observados pelas cooperativas de crédito para instrução de processos referentes a pedidos de autorização e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3771"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-11-04"
 ementa: "Dispõe sobre os procedimentos a serem observados pelas cooperativas de crédito para instrução de processos referentes a pedidos de autorização e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3771"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.771
 

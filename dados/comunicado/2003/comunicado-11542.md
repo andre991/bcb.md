@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11542"
+id: "bcb:comunicado:11542"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11542"
 titulo: "COMUNICADO N. 011542"
-data_publicacao: "2003-10-24"
+data: "2003-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 23 de outubro de 2003."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11542"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-10-24"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 23 de outubro de 2003."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11542"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011542
 

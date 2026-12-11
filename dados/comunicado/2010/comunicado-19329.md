@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19329"
+id: "bcb:comunicado:19329"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19329"
 titulo: "COMUNICADO N. 019329"
-data_publicacao: "2010-02-04"
+data: "2010-02-04"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19329"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-02-04"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19329"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019329
 

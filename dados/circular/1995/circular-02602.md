@@ -1,15 +1,20 @@
 ---
-id: "circular-2602"
+id: "bcb:circular:2602"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2602"
 titulo: "Circular Nº 2.602"
-data_publicacao: "1995-08-14"
+data: "1995-08-14"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine regras para efeito do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2602"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-14"
 ementa: "Redefine regras para efeito do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2602"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.602
 

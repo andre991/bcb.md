@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22067"
+id: "bcb:comunicado:22067"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22067"
 titulo: "Comunicado Nº 22.067"
-data_publicacao: "2012-02-29"
+data: "2012-02-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Dadalto Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22067"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-29"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Dadalto Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22067"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.067
 

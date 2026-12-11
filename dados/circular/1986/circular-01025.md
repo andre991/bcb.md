@@ -1,15 +1,20 @@
 ---
-id: "circular-1025"
+id: "bcb:circular:1025"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1025"
 titulo: "Circular Nº 1.025"
-data_publicacao: "1986-04-17"
+data: "1986-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "EXPORTACAO DE PEDRAS PRECIOSAS E ARTEFATOS DE PEDRAS PRECIOSAS E DE OURO - ESQUEMA CAMBIAL ESPECIFICO - VENDA NO MERCADO INTERNO DE OURO ADQUIRIDO JUNTO AO BANCO CENTRAL DEVE SER CONSIDERADA COMO PARTE INTEGRANTE DA OPERACAO DE EXPORTACAO. VER VOTO BCB 134/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1025"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-04-17"
 ementa: "EXPORTACAO DE PEDRAS PRECIOSAS E ARTEFATOS DE PEDRAS PRECIOSAS E DE OURO - ESQUEMA CAMBIAL ESPECIFICO - VENDA NO MERCADO INTERNO DE OURO ADQUIRIDO JUNTO AO BANCO CENTRAL DEVE SER CONSIDERADA COMO PARTE INTEGRANTE DA OPERACAO DE EXPORTACAO. VER VOTO BCB 134/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1025"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.025
 

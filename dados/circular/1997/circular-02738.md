@@ -1,15 +1,20 @@
 ---
-id: "circular-2738"
+id: "bcb:circular:2738"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2738"
 titulo: "Circular Nº 2.738"
-data_publicacao: "1997-01-23"
+data: "1997-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece normas a serem observadas pelos fundos de investimento financeiro e fundos de aplicação em quotas de fundos de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2738"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-23"
 ementa: "Estabelece normas a serem observadas pelos fundos de investimento financeiro e fundos de aplicação em quotas de fundos de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2738"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.738
 

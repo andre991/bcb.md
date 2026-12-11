@@ -1,15 +1,20 @@
 ---
-id: "circular-1455"
+id: "bcb:circular:1455"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1455"
 titulo: "Circular Nº 1.455"
-data_publicacao: "1989-03-09"
+data: "1989-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas complementares à Resolução nº 1.558/1988, que dispõe sobre os limites de recursos aplicados no ativo permanente (COSIF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1455"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-03-09"
 ementa: "Baixa normas complementares à Resolução nº 1.558/1988, que dispõe sobre os limites de recursos aplicados no ativo permanente (COSIF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1455"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.455
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3808"
+id: "bcb:resolucao:3808"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3808"
 titulo: "Resolução Nº 3.808"
-data_publicacao: "2009-10-28"
+data: "2009-10-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a concessão de prazo adicional para pagamento de prestações de operações de custeio contratadas no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3808"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-10-28"
 ementa: "Dispõe sobre a concessão de prazo adicional para pagamento de prestações de operações de custeio contratadas no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3808"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.808
 

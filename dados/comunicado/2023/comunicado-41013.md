@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41013"
+id: "bcb:comunicado:41013"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41013"
 titulo: "Comunicado N° 41.013"
-data_publicacao: "2023-12-12"
+data: "2023-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 9, 10 e 11 de dezembro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41013"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-12-12"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 9, 10 e 11 de dezembro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41013"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.013
 

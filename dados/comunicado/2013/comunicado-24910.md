@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24910"
+id: "bcb:comunicado:24910"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24910"
 titulo: "Comunicado Nº 24.910"
-data_publicacao: "2013-12-02"
+data: "2013-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão do Centro Sul Rondoniense - Sicoob Credip."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24910"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-02"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão do Centro Sul Rondoniense - Sicoob Credip."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24910"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.910
 

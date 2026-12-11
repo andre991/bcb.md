@@ -1,15 +1,20 @@
 ---
-id: "resolucao-255"
+id: "bcb:resolucao:255"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "255"
 titulo: "Resolução Nº 255"
-data_publicacao: "1973-04-26"
+data: "1973-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "CAPITAL MINIMO DOS ESTABELECIMENTOS BANCARIOS - PRORROGACAO DO PRAZO FIXADO NO ITEM I-1-B, DA RESOLUCAO 204, DE 20/12/71 PARA 30/09/73."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=255"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-04-26"
 ementa: "CAPITAL MINIMO DOS ESTABELECIMENTOS BANCARIOS - PRORROGACAO DO PRAZO FIXADO NO ITEM I-1-B, DA RESOLUCAO 204, DE 20/12/71 PARA 30/09/73."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=255"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 255
 

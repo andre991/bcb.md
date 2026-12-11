@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-868"
+id: "bcb:ato-do-presidente:868"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "868"
 titulo: "ATO-PRESI N. 000868"
-data_publicacao: "1999-07-28"
+data: "1999-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "I _ declarar cessada a liquidacao extrajudicial a que foi submetido pelo Ato PRESI N. 728, de 03.09.97, publicado no Diario Oficial da Uniao de 04.09.97, o BANCO DO ESTADO DO AMAPA S.A. (CGC n. 34.943.654/0001-70), com sede em Macapa (AP); II _ dispensar JOAO FREIRE DOS SANTOS das funcoes de liquidante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=868"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-07-28"
 ementa: "I _ declarar cessada a liquidacao extrajudicial a que foi submetido pelo Ato PRESI N. 728, de 03.09.97, publicado no Diario Oficial da Uniao de 04.09.97, o BANCO DO ESTADO DO AMAPA S.A. (CGC n. 34.943.654/0001-70), com sede em Macapa (AP); II _ dispensar JOAO FREIRE DOS SANTOS das funcoes de liquidante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=868"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000868
 

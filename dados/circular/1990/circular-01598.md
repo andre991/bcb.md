@@ -1,15 +1,20 @@
 ---
-id: "circular-1598"
+id: "bcb:circular:1598"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1598"
 titulo: "Circular Nº 1.598"
-data_publicacao: "1990-03-14"
+data: "1990-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "AQUISICAO COMPULSORIA DE LETRAS HIPOTECARIAS - FIXACAO DE CRITERIO. ."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1598"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-14"
 ementa: "AQUISICAO COMPULSORIA DE LETRAS HIPOTECARIAS - FIXACAO DE CRITERIO. ."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1598"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.598
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29316"
+id: "bcb:comunicado:29316"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29316"
 titulo: "Comunicado N° 29.316"
-data_publicacao: "2016-04-05"
+data: "2016-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cobansa Companhia Hipotecária."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29316"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-04-05"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cobansa Companhia Hipotecária."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29316"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.316
 

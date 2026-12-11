@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1064"
+id: "bcb:ato-do-presidente:1064"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1064"
 titulo: "ATO-PRESI N. 001064"
-data_publicacao: "2004-05-13"
+data: "2004-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetido, pelo Ato PRESI 054, de 28.07.94, publicado no Diário Oficial da União de 29.07.94, o BANCO HÉRCULES S.A. (CNPJ 17.204.694/0001-81), com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1064"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-05-13"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetido, pelo Ato PRESI 054, de 28.07.94, publicado no Diário Oficial da União de 29.07.94, o BANCO HÉRCULES S.A. (CNPJ 17.204.694/0001-81), com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1064"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001064
 

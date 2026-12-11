@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-270"
+id: "bcb:ato-de-diretor:270"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "270"
 titulo: "ATO-DE-DIRETOR N. 000270"
-data_publicacao: "2004-01-20"
+data: "2004-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 60 (sessenta) dias, o prazo para conclusão do inquérito procedido na REGIONAL CORRETORA, ADMINISTRAÇÃO E CONSÓRCIOS S/C LTDA. - Em liquidação extrajudicial - (CNPJ 50.422.625/0001-10), com sede em Ribeirão Preto (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=270"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-01-20"
 ementa: "prorrogar, por 60 (sessenta) dias, o prazo para conclusão do inquérito procedido na REGIONAL CORRETORA, ADMINISTRAÇÃO E CONSÓRCIOS S/C LTDA. - Em liquidação extrajudicial - (CNPJ 50.422.625/0001-10), com sede em Ribeirão Preto (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=270"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000270
 

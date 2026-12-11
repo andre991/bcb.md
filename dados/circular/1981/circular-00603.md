@@ -1,15 +1,20 @@
 ---
-id: "circular-603"
+id: "bcb:circular:603"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "603"
 titulo: "Circular Nº 603"
-data_publicacao: "1981-02-10"
+data: "1981-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL, AGROINDUSTRIAL E DE EXPORTACAO - NORMAS COMPLEMENTARES E EXPLICATIVAS - RESOLUCAO 671, DE 17/12/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=603"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-02-10"
 ementa: "CREDITO RURAL, AGROINDUSTRIAL E DE EXPORTACAO - NORMAS COMPLEMENTARES E EXPLICATIVAS - RESOLUCAO 671, DE 17/12/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=603"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 603
 

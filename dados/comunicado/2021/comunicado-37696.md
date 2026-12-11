@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37696"
+id: "bcb:comunicado:37696"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37696"
 titulo: "Comunicado N° 37.696"
-data_publicacao: "2021-09-21"
+data: "2021-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37696"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-21"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37696"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.696
 

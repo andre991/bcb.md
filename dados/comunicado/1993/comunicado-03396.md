@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3396"
+id: "bcb:comunicado:3396"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3396"
 titulo: "COMUNICADO N. 003396"
-data_publicacao: "1993-07-08"
+data: "1993-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA O FATOR DE REMUNERACAO DAS CON- TAS \"DEPOSITOS ESPECIAIS REMUNERADOS- DER\"."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3396"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-08"
 ementa: "DIVULGA O FATOR DE REMUNERACAO DAS CON- TAS \"DEPOSITOS ESPECIAIS REMUNERADOS- DER\"."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3396"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003396
 

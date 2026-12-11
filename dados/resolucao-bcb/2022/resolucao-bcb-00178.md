@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-178"
+id: "bcb:resolucao-bcb:178"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "178"
 titulo: "Resolução BCB N° 178"
-data_publicacao: "2022-01-19"
+data: "2022-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os critérios contábeis aplicáveis às operações de arrendamento mercantil contratadas pelas administradoras de consórcio e pelas instituições de pagamento autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=178"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-01-19"
 ementa: "Dispõe sobre os critérios contábeis aplicáveis às operações de arrendamento mercantil contratadas pelas administradoras de consórcio e pelas instituições de pagamento autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=178"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 178
 

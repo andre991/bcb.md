@@ -1,15 +1,20 @@
 ---
-id: "resolucao-221"
+id: "bcb:resolucao:221"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "221"
 titulo: "Resolução Nº 221"
-data_publicacao: "1972-05-10"
+data: "1972-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA O MINIMO DE 25% DO VALOR GLOBAL DOS FUNDOS DE INVESTIMENTOS PARA QUE, AS RESPECTIVAS ADMINISTRADORAS DE FUNDOS, APLIQUEM EM DEBENTURES CONVERSIVEIS EM ACOES OU EM ACOES NOVAS EMITIDAS PELAS S/A DE CAPITAL ABERTO DE PEQUENO E MEDIO PORTE - CONCEITUA S/A DE CAPITAL ABERTO DE PEQUENO E MEDIO PORTE - PERMITE A AQUISICAO DE ACOES E DEBENTURES EM BOLSA DE VALORES - REVOGACAO DA RESOLUCAO 185."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=221"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-05-10"
 ementa: "FIXA O MINIMO DE 25% DO VALOR GLOBAL DOS FUNDOS DE INVESTIMENTOS PARA QUE, AS RESPECTIVAS ADMINISTRADORAS DE FUNDOS, APLIQUEM EM DEBENTURES CONVERSIVEIS EM ACOES OU EM ACOES NOVAS EMITIDAS PELAS S/A DE CAPITAL ABERTO DE PEQUENO E MEDIO PORTE - CONCEITUA S/A DE CAPITAL ABERTO DE PEQUENO E MEDIO PORTE - PERMITE A AQUISICAO DE ACOES E DEBENTURES EM BOLSA DE VALORES - REVOGACAO DA RESOLUCAO 185."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=221"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 221
 

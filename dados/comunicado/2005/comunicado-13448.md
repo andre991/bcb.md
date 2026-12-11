@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13448"
+id: "bcb:comunicado:13448"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13448"
 titulo: "COMUNICADO N. 013448"
-data_publicacao: "2005-06-15"
+data: "2005-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às instituições financeiras e bolsas de valores, determinação de autoridade judiciária referente à suspensão do gravame de indisponibilidade de bens de ex-administrador e/ou controlador do Milbanco S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13448"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-06-15"
 ementa: "Transmite às instituições financeiras e bolsas de valores, determinação de autoridade judiciária referente à suspensão do gravame de indisponibilidade de bens de ex-administrador e/ou controlador do Milbanco S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13448"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013448
 

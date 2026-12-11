@@ -1,15 +1,20 @@
 ---
-id: "circular-2598"
+id: "bcb:circular:2598"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2598"
 titulo: "Circular Nº 2.598"
-data_publicacao: "1995-08-07"
+data: "1995-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "Determina envio de informações sobre recadastramento de contas de depósitos ao Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2598"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-07"
 ementa: "Determina envio de informações sobre recadastramento de contas de depósitos ao Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2598"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.598
 

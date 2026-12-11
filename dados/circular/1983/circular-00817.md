@@ -1,15 +1,20 @@
 ---
-id: "circular-817"
+id: "bcb:circular:817"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "817"
 titulo: "Circular Nº 817"
-data_publicacao: "1983-09-26"
+data: "1983-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alterações introduzidas no capítulo 33 do Manual de Crédito Rural (Programa de Investimentos Agrícolas - PROINVEST)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=817"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-09-26"
 ementa: "Comunica alterações introduzidas no capítulo 33 do Manual de Crédito Rural (Programa de Investimentos Agrícolas - PROINVEST)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=817"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 817
 

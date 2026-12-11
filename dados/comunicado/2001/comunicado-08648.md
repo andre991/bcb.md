@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8648"
+id: "bcb:comunicado:8648"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8648"
 titulo: "COMUNICADO N. 008648"
-data_publicacao: "2001-07-16"
+data: "2001-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pre- tendente a cargo de direcao no BankBos- ton Banco Multiplo S/A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8648"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-16"
 ementa: "Divulga Declaracao de Proposito de pre- tendente a cargo de direcao no BankBos- ton Banco Multiplo S/A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8648"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008648
 

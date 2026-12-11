@@ -1,15 +1,20 @@
 ---
-id: "resolucao-55"
+id: "bcb:resolucao:55"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "55"
 titulo: "Resolução Nº 55"
-data_publicacao: "1967-05-22"
+data: "1967-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "COMISSAO CONSULTIVA DE MERCADO DE CAPITAIS - INCLUSAO DE REPRESENTANTES DO COMERCIO, DA INDUSTRIA E DOS BANCOS PRIVADOS DE INVESTIMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=55"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-05-22"
 ementa: "COMISSAO CONSULTIVA DE MERCADO DE CAPITAIS - INCLUSAO DE REPRESENTANTES DO COMERCIO, DA INDUSTRIA E DOS BANCOS PRIVADOS DE INVESTIMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=55"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 55
 

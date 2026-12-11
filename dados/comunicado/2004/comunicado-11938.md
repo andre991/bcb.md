@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11938"
+id: "bcb:comunicado:11938"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11938"
 titulo: "COMUNICADO N. 011938"
-data_publicacao: "2004-03-02"
+data: "2004-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operação junto às instituições credenciadas a operar com o Demab."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11938"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-03-02"
 ementa: "Divulga condições para a realização de operação junto às instituições credenciadas a operar com o Demab."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11938"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011938
 

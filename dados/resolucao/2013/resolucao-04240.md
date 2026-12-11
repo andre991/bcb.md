@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4240"
+id: "bcb:resolucao:4240"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4240"
 titulo: "Resolução Nº 4.240"
-data_publicacao: "2013-06-28"
+data: "2013-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.354, de 31 de março de 2006, que dispõe sobre a metodologia de cálculo da Taxa Básica Financeira (TBF) e da Taxa Referencial (TR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4240"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-28"
 ementa: "Altera a Resolução nº 3.354, de 31 de março de 2006, que dispõe sobre a metodologia de cálculo da Taxa Básica Financeira (TBF) e da Taxa Referencial (TR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4240"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.240
 

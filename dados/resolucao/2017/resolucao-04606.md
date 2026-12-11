@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4606"
+id: "bcb:resolucao:4606"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4606"
 titulo: "Resolução N° 4.606"
-data_publicacao: "2017-10-19"
+data: "2017-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a metodologia facultativa simplificada para apuração do requerimento mínimo de Patrimônio de Referência Simplificado (PRS5), os requisitos para opção por essa metodologia e os requisitos adicionais para a estrutura simplificada de gerenciamento contínuo de riscos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4606"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-10-19"
 ementa: "Dispõe sobre a metodologia facultativa simplificada para apuração do requerimento mínimo de Patrimônio de Referência Simplificado (PRS5), os requisitos para opção por essa metodologia e os requisitos adicionais para a estrutura simplificada de gerenciamento contínuo de riscos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4606"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.606
 

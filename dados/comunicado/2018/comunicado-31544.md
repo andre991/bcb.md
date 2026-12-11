@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31544"
+id: "bcb:comunicado:31544"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31544"
 titulo: "Comunicado N° 31.544"
-data_publicacao: "2018-01-03"
+data: "2018-01-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 30 de dezembro de 2017, 31 de dezembro de 2017, 1 de janeiro de 2018 e 2 de janeiro de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31544"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-01-03"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 30 de dezembro de 2017, 31 de dezembro de 2017, 1 de janeiro de 2018 e 2 de janeiro de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31544"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.544
 

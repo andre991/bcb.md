@@ -1,15 +1,20 @@
 ---
-id: "circular-2330"
+id: "bcb:circular:2330"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2330"
 titulo: "Circular Nº 2.330"
-data_publicacao: "1993-07-07"
+data: "1993-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "REVOGA A CIRCULAR Nº 2.117, DE 08.01.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2330"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-07"
 ementa: "REVOGA A CIRCULAR Nº 2.117, DE 08.01.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2330"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.330
 

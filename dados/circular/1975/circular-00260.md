@@ -1,15 +1,20 @@
 ---
-id: "circular-260"
+id: "bcb:circular:260"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "260"
 titulo: "Circular Nº 260"
-data_publicacao: "1975-07-02"
+data: "1975-07-02"
 orgao: "Banco Central do Brasil"
+resumo: "ADMINISTRACAO DO MEIO CIRCULANTE (MECIR) - ALTERACAO DAS CARACTERISTICAS DO REVERSO DAS MOEDAS DE CR$0,01, CR$0,02 E CR$0,05, DE MODO A RELACIONA-LAS COM A CAMPANHA FOOD FOR ALL (ALIMENTO PARA TODOS), DESENVOLVIDA PELA ORGANIZACAO DAS NACOES UNIDAS PARA AGRICULTURA E ALIMENTACAO (FAO), DESTINADA A ESTIMULAR A PRODUCAO DE ALIMENTOS EM TODO O MUNDO. SERAO LANCADAS EM CIRCULACAO A PARTIR DE 04/07/75."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=260"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-07-02"
 ementa: "ADMINISTRACAO DO MEIO CIRCULANTE (MECIR) - ALTERACAO DAS CARACTERISTICAS DO REVERSO DAS MOEDAS DE CR$0,01, CR$0,02 E CR$0,05, DE MODO A RELACIONA-LAS COM A CAMPANHA FOOD FOR ALL (ALIMENTO PARA TODOS), DESENVOLVIDA PELA ORGANIZACAO DAS NACOES UNIDAS PARA AGRICULTURA E ALIMENTACAO (FAO), DESTINADA A ESTIMULAR A PRODUCAO DE ALIMENTOS EM TODO O MUNDO. SERAO LANCADAS EM CIRCULACAO A PARTIR DE 04/07/75."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=260"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 260
 

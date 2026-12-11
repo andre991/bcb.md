@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22479"
+id: "bcb:comunicado:22479"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22479"
 titulo: "Comunicado Nº 22.479"
-data_publicacao: "2012-05-15"
+data: "2012-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Patrocínio e Região Ltda"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22479"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-15"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Patrocínio e Região Ltda"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22479"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.479
 

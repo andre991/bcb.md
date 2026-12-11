@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2145"
+id: "bcb:resolucao:2145"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2145"
 titulo: "Resolução Nº 2.145"
-data_publicacao: "1995-02-24"
+data: "1995-02-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera disposições da Resolução nº 2.121, de 30.11.94, que regulamenta a Taxa de Juros de Longo Prazo (TJLP)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2145"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-02-24"
 ementa: "Altera disposições da Resolução nº 2.121, de 30.11.94, que regulamenta a Taxa de Juros de Longo Prazo (TJLP)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2145"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.145
 

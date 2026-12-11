@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8251"
+id: "bcb:comunicado:8251"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8251"
 titulo: "COMUNICADO N. 008251"
-data_publicacao: "2001-03-07"
+data: "2001-03-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 06 de marco de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8251"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-07"
 ementa: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 06 de marco de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8251"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008251
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32353"
+id: "bcb:comunicado:32353"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32353"
 titulo: "Comunicado N° 32.353"
-data_publicacao: "2018-07-25"
+data: "2018-07-25"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza o Resumo de Instruções para o beneficiário do Programa de Garantia da Atividade Agropecuária (Proagro)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32353"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-07-25"
 ementa: "Atualiza o Resumo de Instruções para o beneficiário do Programa de Garantia da Atividade Agropecuária (Proagro)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32353"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.353
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4020"
+id: "bcb:comunicado:4020"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4020"
 titulo: "COMUNICADO N. 004020"
-data_publicacao: "1994-07-01"
+data: "1994-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Sistema Especial de Liquidacao e de Custodia (SELIC). Criacao de tipos de custodia no Subsistema de Movimentacao Especial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4020"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-01"
 ementa: "Sistema Especial de Liquidacao e de Custodia (SELIC). Criacao de tipos de custodia no Subsistema de Movimentacao Especial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4020"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004020
 

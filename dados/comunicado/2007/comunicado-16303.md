@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16303"
+id: "bcb:comunicado:16303"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16303"
 titulo: "COMUNICADO N. 016303"
-data_publicacao: "2007-11-28"
+data: "2007-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Máxima S/A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16303"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-11-28"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Máxima S/A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16303"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016303
 

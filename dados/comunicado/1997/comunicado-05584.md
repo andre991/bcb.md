@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5584"
+id: "bcb:comunicado:5584"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5584"
 titulo: "COMUNICADO N. 005584"
-data_publicacao: "1997-04-02"
+data: "1997-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "Informa o inicio de distribuicao de ce- dulas de Real, provenientes de novo sis- tema automatizado de corte e embalagem adotado pela Casa da Moeda do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5584"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-04-02"
 ementa: "Informa o inicio de distribuicao de ce- dulas de Real, provenientes de novo sis- tema automatizado de corte e embalagem adotado pela Casa da Moeda do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5584"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005584
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1566"
+id: "bcb:circular:1566"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1566"
 titulo: "Circular Nº 1.566"
-data_publicacao: "1990-01-22"
+data: "1990-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "MERCADO DE CAMBIO DE TAXAS FLUTUANTES - EMPRESAS EXPORTADORAS - CARTOES DE CREDITO INTERNACIONAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1566"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-01-22"
 ementa: "MERCADO DE CAMBIO DE TAXAS FLUTUANTES - EMPRESAS EXPORTADORAS - CARTOES DE CREDITO INTERNACIONAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1566"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.566
 

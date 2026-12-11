@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14621"
+id: "bcb:comunicado:14621"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14621"
 titulo: "COMUNICADO N. 014621"
-data_publicacao: "2006-06-21"
+data: "2006-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes aos cargos de direção no Banco ABN Amro Real S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14621"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-06-21"
 ementa: "Divulga Declaração de Propósito de pretendentes aos cargos de direção no Banco ABN Amro Real S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14621"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014621
 

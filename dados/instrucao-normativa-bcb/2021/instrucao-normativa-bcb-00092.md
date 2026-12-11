@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-92"
+id: "bcb:instrucao-normativa-bcb:92"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "92"
 titulo: "Instrução Normativa BCB N° 92"
-data_publicacao: "2021-03-31"
+data: "2021-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga a Carta Circular nº 2.401, de 26 de agosto de 1993, e a Carta Circular nº 3.863, de 29 de janeiro de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=92"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-03-31"
 ementa: "Revoga a Carta Circular nº 2.401, de 26 de agosto de 1993, e a Carta Circular nº 3.863, de 29 de janeiro de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=92"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 92
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5054"
+id: "bcb:resolucao-cmn:5054"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5054"
 titulo: "Resolução CMN N° 5.054"
-data_publicacao: "2022-12-15"
+data: "2022-12-15"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 4.995, de 24 de março de 2022, para incluir novas exceções ao limite anual de contratação de operações de crédito internas listadas no art. 9º."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5054"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-12-15"
 ementa: "Altera a Resolução CMN nº 4.995, de 24 de março de 2022, para incluir novas exceções ao limite anual de contratação de operações de crédito internas listadas no art. 9º."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5054"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.054
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-756"
+id: "bcb:ato-do-presidente:756"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "756"
 titulo: "ATO-PRESI N. 000756"
-data_publicacao: "1997-11-11"
+data: "1997-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 15.01.97, publicado no Diario Oficial da Uniao de 17.01.97, a CAVESA ADMINISTRADORA DE CONSORCIO S/C LTDA. (CGC n. 02.561.355/0001-85), com sede em Brasilia (DF);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=756"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-11"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 15.01.97, publicado no Diario Oficial da Uniao de 17.01.97, a CAVESA ADMINISTRADORA DE CONSORCIO S/C LTDA. (CGC n. 02.561.355/0001-85), com sede em Brasilia (DF);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=756"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000756
 

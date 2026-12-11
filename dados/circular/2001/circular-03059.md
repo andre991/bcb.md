@@ -1,15 +1,20 @@
 ---
-id: "circular-3059"
+id: "bcb:circular:3059"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3059"
 titulo: "Circular Nº 3.059"
-data_publicacao: "2001-09-20"
+data: "2001-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece prazos e procedimentos relativos à liquidação de ativos e à sistemática de emissão e de resgates de cotas de fundos de investimentos, no âmbito da Reestruturação do Sistema de Pagamentos Brasileiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3059"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-09-20"
 ementa: "Estabelece prazos e procedimentos relativos à liquidação de ativos e à sistemática de emissão e de resgates de cotas de fundos de investimentos, no âmbito da Reestruturação do Sistema de Pagamentos Brasileiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3059"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.059
 

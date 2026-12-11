@@ -1,15 +1,20 @@
 ---
-id: "circular-2473"
+id: "bcb:circular:2473"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2473"
 titulo: "Circular Nº 2.473"
-data_publicacao: "1994-08-31"
+data: "1994-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relação das instituições financeiras integrantes da nova amostra constituída para fins de cálculo da TR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2473"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-31"
 ementa: "Divulga relação das instituições financeiras integrantes da nova amostra constituída para fins de cálculo da TR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2473"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.473
 

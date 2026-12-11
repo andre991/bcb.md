@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5222"
+id: "bcb:comunicado:5222"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5222"
 titulo: "COMUNICADO N. 005222"
-data_publicacao: "1996-07-26"
+data: "1996-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Finan- ceiras e Bolsas de Valores o le- vantamento do gravame de indispo- nibilidade de bens de ex-adminis- trador."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5222"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-07-26"
 ementa: "Comunica as Instituicoes Finan- ceiras e Bolsas de Valores o le- vantamento do gravame de indispo- nibilidade de bens de ex-adminis- trador."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5222"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005222
 

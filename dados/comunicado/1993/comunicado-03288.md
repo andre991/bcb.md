@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3288"
+id: "bcb:comunicado:3288"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3288"
 titulo: "COMUNICADO N. 003288"
-data_publicacao: "1993-04-15"
+data: "1993-04-15"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3288"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-04-15"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3288"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003288
 

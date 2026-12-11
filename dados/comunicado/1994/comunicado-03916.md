@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3916"
+id: "bcb:comunicado:3916"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3916"
 titulo: "COMUNICADO N. 003916"
-data_publicacao: "1994-05-24"
+data: "1994-05-24"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 20 DE MAIO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3916"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-05-24"
 ementa: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 20 DE MAIO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3916"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003916
 

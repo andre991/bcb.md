@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20219"
+id: "bcb:comunicado:20219"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20219"
 titulo: "COMUNICADO N. 020219"
-data_publicacao: "2010-10-14"
+data: "2010-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras partici- pantes do módulo Oferta Pública Formal Eletrônica (OFPUB)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20219"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-10-14"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras partici- pantes do módulo Oferta Pública Formal Eletrônica (OFPUB)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20219"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020219
 

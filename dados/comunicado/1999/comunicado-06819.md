@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6819"
+id: "bcb:comunicado:6819"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6819"
 titulo: "COMUNICADO N. 006819"
-data_publicacao: "1999-07-01"
+data: "1999-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa de Juros de Longo Prazo - TJLP a vigorar no periodo de 01.07.1999 a 30.09.1999, inclusive."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6819"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-07-01"
 ementa: "Divulga a Taxa de Juros de Longo Prazo - TJLP a vigorar no periodo de 01.07.1999 a 30.09.1999, inclusive."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6819"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006819
 

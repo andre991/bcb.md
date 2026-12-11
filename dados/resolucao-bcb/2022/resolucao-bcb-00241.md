@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-241"
+id: "bcb:resolucao-bcb:241"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "241"
 titulo: "Resolução BCB N° 241"
-data_publicacao: "2022-09-06"
+data: "2022-09-06"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o procedimento para o cálculo da taxa de juros “PRE” aplicável no cálculo das Taxas de Juros do Crédito Rural (TCRpré), das Taxas de Juros Rurais dos Fundos Constitucionais de Financiamento (TRFCpré) e da Taxas de Juros Não Rurais dos Fundos Constitucionais de Financiamento (TFCpré), de que trata, respectivamente, a alínea “a” do item 9 da Seção 4 do Capítulo 2 do Manual de Crédito Rural, anexo à Resolução CMN nº 4.883, de 23 de dezembro de 2020, e o art. 5º, parágrafo único, inciso I, da Resolução CMN nº 5.013, de 28 de abril de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=241"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-09-06"
 ementa: "Dispõe sobre o procedimento para o cálculo da taxa de juros “PRE” aplicável no cálculo das Taxas de Juros do Crédito Rural (TCRpré), das Taxas de Juros Rurais dos Fundos Constitucionais de Financiamento (TRFCpré) e da Taxas de Juros Não Rurais dos Fundos Constitucionais de Financiamento (TFCpré), de que trata, respectivamente, a alínea “a” do item 9 da Seção 4 do Capítulo 2 do Manual de Crédito Rural, anexo à Resolução CMN nº 4.883, de 23 de dezembro de 2020, e o art. 5º, parágrafo único, inciso I, da Resolução CMN nº 5.013, de 28 de abril de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=241"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 241
 

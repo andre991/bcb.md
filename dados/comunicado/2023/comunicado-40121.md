@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40121"
+id: "bcb:comunicado:40121"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40121"
 titulo: "Comunicado N° 40.121"
-data_publicacao: "2023-05-03"
+data: "2023-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 4 de maio de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40121"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-05-03"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 4 de maio de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40121"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.121
 

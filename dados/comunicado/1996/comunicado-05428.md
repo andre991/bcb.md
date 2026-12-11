@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5428"
+id: "bcb:comunicado:5428"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5428"
 titulo: "COMUNICADO N. 005428"
-data_publicacao: "1996-12-23"
+data: "1996-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financei- ras e Bolsas de Valores solicitacao de autoridade judiciaria sobre le- vantamento do gravame de indisponi- bilidade de bens de ex-administradores da ARATU EMPRE- ENDIMENTOS E CORRETAGEM DE SEGUROS LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5428"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-23"
 ementa: "Transmite as Instituicoes Financei- ras e Bolsas de Valores solicitacao de autoridade judiciaria sobre le- vantamento do gravame de indisponi- bilidade de bens de ex-administradores da ARATU EMPRE- ENDIMENTOS E CORRETAGEM DE SEGUROS LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5428"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005428
 

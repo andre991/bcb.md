@@ -1,15 +1,20 @@
 ---
-id: "circular-1554"
+id: "bcb:circular:1554"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1554"
 titulo: "Circular Nº 1.554"
-data_publicacao: "1989-12-13"
+data: "1989-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa novo regulamento do Programa de Cooperação Nipo-brasileira para o Desenvolvimento dos Cerrados (Prodecer II), que passa a constituir o capítulo 8 da seção 3 do MCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1554"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-12-13"
 ementa: "Baixa novo regulamento do Programa de Cooperação Nipo-brasileira para o Desenvolvimento dos Cerrados (Prodecer II), que passa a constituir o capítulo 8 da seção 3 do MCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1554"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.554
 

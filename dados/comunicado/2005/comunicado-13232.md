@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13232"
+id: "bcb:comunicado:13232"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13232"
 titulo: "COMUNICADO N. 013232"
-data_publicacao: "2005-04-14"
+data: "2005-04-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Agência de Fomento do Estado do Tocantins S/A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13232"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-04-14"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Agência de Fomento do Estado do Tocantins S/A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13232"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013232
 

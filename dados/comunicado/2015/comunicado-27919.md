@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27919"
+id: "bcb:comunicado:27919"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27919"
 titulo: "Comunicado Nº 27.919"
-data_publicacao: "2015-05-22"
+data: "2015-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Brasil Central S/A Distribuidora de Títulos e Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27919"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-22"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Brasil Central S/A Distribuidora de Títulos e Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27919"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.919
 

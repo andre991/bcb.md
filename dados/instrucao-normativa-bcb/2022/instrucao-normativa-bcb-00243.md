@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-243"
+id: "bcb:instrucao-normativa-bcb:243"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "243"
 titulo: "Instrução Normativa BCB N° 243"
-data_publicacao: "2022-03-16"
+data: "2022-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos a serem observados para participação direta no Sistema de Pagamentos Instantâneos (SPI), para a abertura da Conta Pagamentos Instantâneos (Conta PI) e define os limites máximos de tempo para validação e para liquidação das ordens de pagamentos instantâneos, de que trata o Regulamento anexo à Resolução BCB nº 195, de 3 de março de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=243"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-16"
 ementa: "Divulga procedimentos a serem observados para participação direta no Sistema de Pagamentos Instantâneos (SPI), para a abertura da Conta Pagamentos Instantâneos (Conta PI) e define os limites máximos de tempo para validação e para liquidação das ordens de pagamentos instantâneos, de que trata o Regulamento anexo à Resolução BCB nº 195, de 3 de março de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=243"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 243
 

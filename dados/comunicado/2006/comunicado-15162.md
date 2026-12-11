@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15162"
+id: "bcb:comunicado:15162"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15162"
 titulo: "COMUNICADO N. 015162"
-data_publicacao: "2006-12-20"
+data: "2006-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica publicação de nova versão do Catálogo de Mensagens do Siste- ma de Pagamentos Brasileiro e do Dicionário de Domínios."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15162"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-12-20"
 ementa: "Comunica publicação de nova versão do Catálogo de Mensagens do Siste- ma de Pagamentos Brasileiro e do Dicionário de Domínios."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15162"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015162
 

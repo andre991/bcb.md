@@ -1,15 +1,20 @@
 ---
-id: "circular-110"
+id: "bcb:circular:110"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "110"
 titulo: "Circular Nº 110"
-data_publicacao: "1967-12-28"
+data: "1967-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "CONTABILIZACAO DO RESULTADO DA CORRECAO MONETARIA DO VALOR NOMINAL DAS OBRIGACOES DO TESOURO NACIONAL - TIPO REAJUSTAVEL. REVOGACAO DA CIRCULAR 68, DE 28/12/66, EM VISTA DA DIVULGACAO DO DECRETO-LEI 338, DE 19/12/67, QUE ALTEROU O ARTIGO 12, PARAGRAFO PRIMEIRO, DO DECRETO-LEI 157, DE 10/02/67."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=110"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-12-28"
 ementa: "CONTABILIZACAO DO RESULTADO DA CORRECAO MONETARIA DO VALOR NOMINAL DAS OBRIGACOES DO TESOURO NACIONAL - TIPO REAJUSTAVEL. REVOGACAO DA CIRCULAR 68, DE 28/12/66, EM VISTA DA DIVULGACAO DO DECRETO-LEI 338, DE 19/12/67, QUE ALTEROU O ARTIGO 12, PARAGRAFO PRIMEIRO, DO DECRETO-LEI 157, DE 10/02/67."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=110"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 110
 

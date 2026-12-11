@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2376"
+id: "bcb:comunicado:2376"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2376"
 titulo: "COMUNICADO N. 002376"
-data_publicacao: "1991-04-30"
+data: "1991-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA OS DIAS 2 E 3 DE MAIO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2376"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-30"
 ementa: "FIXA A TRD PARA OS DIAS 2 E 3 DE MAIO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2376"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002376
 

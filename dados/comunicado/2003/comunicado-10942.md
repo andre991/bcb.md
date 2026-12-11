@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10942"
+id: "bcb:comunicado:10942"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10942"
 titulo: "COMUNICADO N. 010942"
-data_publicacao: "2003-04-15"
+data: "2003-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas/nomeadas para cargos de órgãos estatutários de instituições financeiras e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10942"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-04-15"
 ementa: "Divulga nomes aprovados de pessoas eleitas/nomeadas para cargos de órgãos estatutários de instituições financeiras e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10942"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010942
 

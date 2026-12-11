@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-258"
+id: "bcb:instrucao-normativa-bcb:258"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "258"
 titulo: "Instrução Normativa BCB N° 258"
-data_publicacao: "2022-03-30"
+data: "2022-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as informações utilizadas para a apuração do LCR de que trata a Resolução nº 4.401, de 27 de fevereiro de 2015, e a Circular nº 3.749, de 5 de março de 2015."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=258"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-30"
 ementa: "Dispõe sobre as informações utilizadas para a apuração do LCR de que trata a Resolução nº 4.401, de 27 de fevereiro de 2015, e a Circular nº 3.749, de 5 de março de 2015."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=258"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 258
 

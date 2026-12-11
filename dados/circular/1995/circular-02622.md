@@ -1,15 +1,20 @@
 ---
-id: "circular-2622"
+id: "bcb:circular:2622"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2622"
 titulo: "Circular Nº 2.622"
-data_publicacao: "1995-09-28"
+data: "1995-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a constituição de depósito voluntário no Banco Central do Brasil com recursos dos Fundos de Investimento Financeiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2622"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-28"
 ementa: "Autoriza a constituição de depósito voluntário no Banco Central do Brasil com recursos dos Fundos de Investimento Financeiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2622"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.622
 

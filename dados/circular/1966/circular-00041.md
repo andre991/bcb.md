@@ -1,15 +1,20 @@
 ---
-id: "circular-41"
+id: "bcb:circular:41"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "41"
 titulo: "Circular Nº 41"
-data_publicacao: "1966-06-13"
+data: "1966-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas sobre as cambiais de exportação de café para a Argentina."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=41"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-06-13"
 ementa: "Baixa normas sobre as cambiais de exportação de café para a Argentina."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=41"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 41
 

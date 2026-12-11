@@ -1,15 +1,20 @@
 ---
-id: "resolucao-37"
+id: "bcb:resolucao:37"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "37"
 titulo: "Resolução Nº 37"
-data_publicacao: "1966-09-23"
+data: "1966-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "ABOLICAO DO ENCARGO FINANCEIRO SOBRE AS TRANSFERENCIAS FINANCEIRAS PARA O EXTERIOR, DE QUE TRATA O ITEM III DA RESOLUCAO 09, DE 13/11/65, EM COMPLEMENTACAO DAS MEDIDAS TOMADAS ATRAVES DA RESOLUCAO 35, DE 17/09/66, QUE ABOLIU A OBRIGATORIEDADE DO FECHAMENTO ANTECIPADO DE CONTRATO DE CAMBIO PARA A IMPORTACAO. VER VOTO BCB SNR/66, DE 22/09/66 (SESSAO 73)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=37"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-09-23"
 ementa: "ABOLICAO DO ENCARGO FINANCEIRO SOBRE AS TRANSFERENCIAS FINANCEIRAS PARA O EXTERIOR, DE QUE TRATA O ITEM III DA RESOLUCAO 09, DE 13/11/65, EM COMPLEMENTACAO DAS MEDIDAS TOMADAS ATRAVES DA RESOLUCAO 35, DE 17/09/66, QUE ABOLIU A OBRIGATORIEDADE DO FECHAMENTO ANTECIPADO DE CONTRATO DE CAMBIO PARA A IMPORTACAO. VER VOTO BCB SNR/66, DE 22/09/66 (SESSAO 73)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=37"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 37
 

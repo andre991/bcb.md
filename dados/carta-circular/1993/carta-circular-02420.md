@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2420"
+id: "bcb:carta-circular:2420"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2420"
 titulo: "Carta Circular Nº 2.420"
-data_publicacao: "1993-11-26"
+data: "1993-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga codigos de classificacao das operacoes de cambio em face do disposto no Decreto n. 995, de 25.11.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2420"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-11-26"
 ementa: "Divulga codigos de classificacao das operacoes de cambio em face do disposto no Decreto n. 995, de 25.11.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2420"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.420
 

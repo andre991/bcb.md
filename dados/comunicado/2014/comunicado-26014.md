@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26014"
+id: "bcb:comunicado:26014"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26014"
 titulo: "Comunicado Nº 26.014"
-data_publicacao: "2014-06-17"
+data: "2014-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 14, 15 e 16 de junho de 2014"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26014"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-06-17"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 14, 15 e 16 de junho de 2014"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26014"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.014
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9139"
+id: "bcb:comunicado:9139"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9139"
 titulo: "COMUNICADO N. 009139"
-data_publicacao: "2002-01-03"
+data: "2002-01-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 29, 30 e 31 de dezembro de 2001 e 01 e 02 de janeiro de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9139"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-03"
 ementa: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 29, 30 e 31 de dezembro de 2001 e 01 e 02 de janeiro de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9139"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009139
 

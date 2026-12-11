@@ -1,15 +1,20 @@
 ---
-id: "circular-2515"
+id: "bcb:circular:2515"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2515"
 titulo: "Circular Nº 2.515"
-data_publicacao: "1994-12-08"
+data: "1994-12-08"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o direcionamento de recursos captados em depósitos de poupança rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2515"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-08"
 ementa: "Dispõe sobre o direcionamento de recursos captados em depósitos de poupança rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2515"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.515
 

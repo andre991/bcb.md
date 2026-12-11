@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4898"
+id: "bcb:resolucao-cmn:4898"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4898"
 titulo: "Resolução CMN N° 4.898"
-data_publicacao: "2021-03-25"
+data: "2021-03-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera o art. 2º da Resolução CMN nº 4.890, de 26 de fevereiro de 2021, para estabelecer taxa efetiva de juros de até 6% a.a. (seis por cento ao ano) nas contratações de Financiamento para Garantia de Preços ao Produtor (FGPP), ao amparo de Recursos Obrigatórios, para o beneficiamento e industrialização de leite."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4898"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-03-25"
 ementa: "Altera o art. 2º da Resolução CMN nº 4.890, de 26 de fevereiro de 2021, para estabelecer taxa efetiva de juros de até 6% a.a. (seis por cento ao ano) nas contratações de Financiamento para Garantia de Preços ao Produtor (FGPP), ao amparo de Recursos Obrigatórios, para o beneficiamento e industrialização de leite."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4898"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.898
 

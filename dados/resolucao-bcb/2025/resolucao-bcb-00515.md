@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-515"
+id: "bcb:resolucao-bcb:515"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "515"
 titulo: "Resolução BCB N° 515"
-data_publicacao: "2025-10-21"
+data: "2025-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 443, de 12 de dezembro de 2024, que disciplina o arranjo de pagamento do boleto, as espécies do instrumento boleto, sua emissão e formas de apresentação, bem como a forma de liquidação das transferências de fundos a ele associadas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=515"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-21"
 ementa: "Altera a Resolução BCB nº 443, de 12 de dezembro de 2024, que disciplina o arranjo de pagamento do boleto, as espécies do instrumento boleto, sua emissão e formas de apresentação, bem como a forma de liquidação das transferências de fundos a ele associadas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=515"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 515
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35206"
+id: "bcb:comunicado:35206"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35206"
 titulo: "Comunicado N° 35.206"
-data_publicacao: "2020-02-19"
+data: "2020-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/04/2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35206"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-02-19"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/04/2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35206"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.206
 

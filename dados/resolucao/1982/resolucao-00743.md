@@ -1,15 +1,20 @@
 ---
-id: "resolucao-743"
+id: "bcb:resolucao:743"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "743"
 titulo: "Resolução Nº 743"
-data_publicacao: "1982-06-16"
+data: "1982-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS- REDUCAO A ZERO DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE COURO CURTIDO, SEMI-ACABADO E ACABADO, GERALMENTE REALIZADAS POR INDUSTRIAS DE CURTIMENTO E/OU DE PROCESSAMENTO, PARA CONSUMO PROPRIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=743"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-06-16"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS- REDUCAO A ZERO DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE COURO CURTIDO, SEMI-ACABADO E ACABADO, GERALMENTE REALIZADAS POR INDUSTRIAS DE CURTIMENTO E/OU DE PROCESSAMENTO, PARA CONSUMO PROPRIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=743"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 743
 

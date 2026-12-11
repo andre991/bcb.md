@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13770"
+id: "bcb:comunicado:13770"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13770"
 titulo: "COMUNICADO N. 013770"
-data_publicacao: "2005-10-10"
+data: "2005-10-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 07 de outubro de 2005."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13770"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-10-10"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 07 de outubro de 2005."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13770"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013770
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2296"
+id: "bcb:resolucao:2296"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2296"
 titulo: "Resolução Nº 2.296"
-data_publicacao: "1996-06-28"
+data: "1996-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera condições aplicáveis aos financiamentos ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF), de que trata a Resolução nº 2.191, de 24.08.95."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2296"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-28"
 ementa: "Altera condições aplicáveis aos financiamentos ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF), de que trata a Resolução nº 2.191, de 24.08.95."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2296"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.296
 

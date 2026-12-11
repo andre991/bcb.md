@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15965"
+id: "bcb:comunicado:15965"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15965"
 titulo: "COMUNICADO N. 015965"
-data_publicacao: "2007-08-06"
+data: "2007-08-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção do Banco BMG S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15965"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-08-06"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção do Banco BMG S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15965"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015965
 

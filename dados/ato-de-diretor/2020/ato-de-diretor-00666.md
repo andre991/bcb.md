@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-666"
+id: "bcb:ato-de-diretor:666"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "666"
 titulo: "Ato de Diretor N° 666"
-data_publicacao: "2020-03-25"
+data: "2020-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta o encerramento da liquidação extrajudicial da Lojicred Administração e Participação Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=666"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-25"
 ementa: "Decreta o encerramento da liquidação extrajudicial da Lojicred Administração e Participação Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=666"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 666
 

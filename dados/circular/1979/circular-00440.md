@@ -1,15 +1,20 @@
 ---
-id: "circular-440"
+id: "bcb:circular:440"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "440"
 titulo: "Circular Nº 440"
-data_publicacao: "1979-06-27"
+data: "1979-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "ASSISTENCIA FINANCEIRA ESPECIAL AOS AGROPECUARISTAS DOS ESTADOS DE MINAS GERAIS, DO ESPIRITO SANTO E DA REGIAO NORDESTE, QUE TIVERAM SUAS ATIVIDADES PREJUDICADOS PELAS ENCHENTES VERIFICADAS NO INICIO DE 1979. VER VOTO CMN 202/79."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=440"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-06-27"
 ementa: "ASSISTENCIA FINANCEIRA ESPECIAL AOS AGROPECUARISTAS DOS ESTADOS DE MINAS GERAIS, DO ESPIRITO SANTO E DA REGIAO NORDESTE, QUE TIVERAM SUAS ATIVIDADES PREJUDICADOS PELAS ENCHENTES VERIFICADAS NO INICIO DE 1979. VER VOTO CMN 202/79."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=440"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 440
 

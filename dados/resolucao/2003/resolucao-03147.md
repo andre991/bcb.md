@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3147"
+id: "bcb:resolucao:3147"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3147"
 titulo: "Resolução Nº 3.147"
-data_publicacao: "2003-11-28"
+data: "2003-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o Programa de Desenvolvimento Cooperativo para Agregação de Valor à Produção Agropecuária (Prodecoop)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3147"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-11-28"
 ementa: "Dispõe sobre o Programa de Desenvolvimento Cooperativo para Agregação de Valor à Produção Agropecuária (Prodecoop)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3147"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.147
 

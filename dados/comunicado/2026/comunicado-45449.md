@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45449"
+id: "bcb:comunicado:45449"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45449"
 titulo: "Comunicado N° 45.449"
-data_publicacao: "2026-06-23"
+data: "2026-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45449"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-23"
 ementa: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45449"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.449
 

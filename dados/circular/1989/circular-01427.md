@@ -1,15 +1,20 @@
 ---
-id: "circular-1427"
+id: "bcb:circular:1427"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1427"
 titulo: "Circular Nº 1.427"
-data_publicacao: "1989-01-18"
+data: "1989-01-18"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece que os encargos financeiros para empréstimos de liquidez, de que trata a Resolução nº 1.532/1988, serão correspondentes à remuneração das LFT, ocorrida no período de vigência do empréstimo, acrescidos de 3% ao ano."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1427"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-01-18"
 ementa: "Estabelece que os encargos financeiros para empréstimos de liquidez, de que trata a Resolução nº 1.532/1988, serão correspondentes à remuneração das LFT, ocorrida no período de vigência do empréstimo, acrescidos de 3% ao ano."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1427"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.427
 

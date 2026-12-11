@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9493"
+id: "bcb:comunicado:9493"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9493"
 titulo: "COMUNICADO N. 009493"
-data_publicacao: "2002-05-09"
+data: "2002-05-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco de Tokyo-Mitsubishi Brasil S/A, BTM Leasing do Brasil S/A, Arrendamento Mercantil e BTM Participacoes e Empreendimentos S/A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9493"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-09"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco de Tokyo-Mitsubishi Brasil S/A, BTM Leasing do Brasil S/A, Arrendamento Mercantil e BTM Participacoes e Empreendimentos S/A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9493"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009493
 

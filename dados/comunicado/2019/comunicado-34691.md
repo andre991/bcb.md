@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34691"
+id: "bcb:comunicado:34691"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34691"
 titulo: "Comunicado N° 34.691"
-data_publicacao: "2019-11-14"
+data: "2019-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) Banco BNP Paribas Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34691"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-14"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) Banco BNP Paribas Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34691"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.691
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23422"
+id: "bcb:comunicado:23422"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23422"
 titulo: "Comunicado Nº 23.422"
-data_publicacao: "2013-01-30"
+data: "2013-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 29 de janeiro de 2013."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23422"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-30"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 29 de janeiro de 2013."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23422"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.422
 

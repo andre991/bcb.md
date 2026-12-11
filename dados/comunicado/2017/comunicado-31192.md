@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31192"
+id: "bcb:comunicado:31192"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31192"
 titulo: "Comunicado N° 31.192"
-data_publicacao: "2017-09-15"
+data: "2017-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga autorização de alteração de regulamentos de câmaras e prestadores de serviços de compensação e de liquidação."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31192"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-09-15"
 ementa: "Divulga autorização de alteração de regulamentos de câmaras e prestadores de serviços de compensação e de liquidação."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31192"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.192
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1074"
+id: "bcb:circular:1074"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1074"
 titulo: "Circular Nº 1.074"
-data_publicacao: "1986-10-01"
+data: "1986-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO) - ADICIONAL PROGRESSIVO. CASOS ESPECIAIS. SECRETARIA DA AGRICULTURA DO PARANA (PR). ASSOCIACAO DE DESENVOLVIMENTO COMUNITARIO DE QUERENCIA DO NORTE (PR). BANCO DO BRASIL S/A."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1074"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-10-01"
 ementa: "PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO) - ADICIONAL PROGRESSIVO. CASOS ESPECIAIS. SECRETARIA DA AGRICULTURA DO PARANA (PR). ASSOCIACAO DE DESENVOLVIMENTO COMUNITARIO DE QUERENCIA DO NORTE (PR). BANCO DO BRASIL S/A."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1074"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.074
 

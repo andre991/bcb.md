@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12573"
+id: "bcb:comunicado:12573"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12573"
 titulo: "COMUNICADO N. 012573"
-data_publicacao: "2004-10-11"
+data: "2004-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 08 de outubro de 2004."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12573"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-10-11"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 08 de outubro de 2004."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12573"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012573
 

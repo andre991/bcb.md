@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3588"
+id: "bcb:resolucao:3588"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3588"
 titulo: "Resolução Nº 3.588"
-data_publicacao: "2008-06-30"
+data: "2008-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Institui, no âmbito BNDES, o Programa de Estímulo à Produção Agropecuária Sustentável e promove ajustes nas normas dos programas de investimento Moderinfra, Moderagro, Moderfrota, Propflora e Prodecoop."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3588"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-06-30"
 ementa: "Institui, no âmbito BNDES, o Programa de Estímulo à Produção Agropecuária Sustentável e promove ajustes nas normas dos programas de investimento Moderinfra, Moderagro, Moderfrota, Propflora e Prodecoop."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3588"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.588
 

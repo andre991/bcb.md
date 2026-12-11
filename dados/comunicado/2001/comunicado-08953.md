@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8953"
+id: "bcb:comunicado:8953"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8953"
 titulo: "COMUNICADO N. 008953"
-data_publicacao: "2001-10-17"
+data: "2001-10-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa SELIC, a partir de 18 de outubro de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8953"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-10-17"
 ementa: "Divulga a meta para a Taxa SELIC, a partir de 18 de outubro de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8953"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008953
 

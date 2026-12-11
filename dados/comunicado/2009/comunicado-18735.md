@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18735"
+id: "bcb:comunicado:18735"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18735"
 titulo: "COMUNICADO N. 018735"
-data_publicacao: "2009-07-22"
+data: "2009-07-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 23 de julho de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18735"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-22"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 23 de julho de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18735"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018735
 

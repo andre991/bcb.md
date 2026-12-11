@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9198"
+id: "bcb:comunicado:9198"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9198"
 titulo: "COMUNICADO N. 009198"
-data_publicacao: "2002-01-21"
+data: "2002-01-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco do Estado de Sao Paulo S.A.-Banespa"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9198"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-21"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco do Estado de Sao Paulo S.A.-Banespa"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9198"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009198
 

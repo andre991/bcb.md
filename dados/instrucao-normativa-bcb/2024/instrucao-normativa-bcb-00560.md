@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-560"
+id: "bcb:instrucao-normativa-bcb:560"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "560"
 titulo: "Instrução Normativa BCB N° 560"
-data_publicacao: "2024-12-06"
+data: "2024-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece critérios a serem observados na aplicação da Resolução CMN nº 4.966, de 25 de novembro de 2021, e da Resolução BCB nº 352, de 23 de novembro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=560"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-06"
 ementa: "Esclarece critérios a serem observados na aplicação da Resolução CMN nº 4.966, de 25 de novembro de 2021, e da Resolução BCB nº 352, de 23 de novembro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=560"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 560
 

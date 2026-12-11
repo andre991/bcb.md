@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19471"
+id: "bcb:comunicado:19471"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19471"
 titulo: "COMUNICADO N. 019471"
-data_publicacao: "2010-03-19"
+data: "2010-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito do Vale do Paranaíba Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19471"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-19"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito do Vale do Paranaíba Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19471"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019471
 

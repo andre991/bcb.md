@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-765"
+id: "bcb:instrucao-normativa-bcb:765"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "765"
 titulo: "Instrução Normativa BCB N° 765"
-data_publicacao: "2026-07-21"
+data: "2026-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos para a prestação de informações relativas ao direcionamento dos recursos captados em depósitos de poupança e em depósitos interfinanceiros imobiliários, de que trata a Resolução nº 4.676, de 31 de julho de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=765"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-21"
 ementa: "Estabelece os procedimentos para a prestação de informações relativas ao direcionamento dos recursos captados em depósitos de poupança e em depósitos interfinanceiros imobiliários, de que trata a Resolução nº 4.676, de 31 de julho de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=765"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 765
 

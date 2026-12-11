@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2234"
+id: "bcb:resolucao:2234"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2234"
 titulo: "Resolução Nº 2.234"
-data_publicacao: "1996-01-30"
+data: "1996-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Regula a atuação do Banco Central do Brasil no mercado de câmbio e revoga a Resolução nº 2.110, de 20.09.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2234"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-30"
 ementa: "Regula a atuação do Banco Central do Brasil no mercado de câmbio e revoga a Resolução nº 2.110, de 20.09.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2234"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.234
 

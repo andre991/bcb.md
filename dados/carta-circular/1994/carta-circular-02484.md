@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2484"
+id: "bcb:carta-circular:2484"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2484"
 titulo: "Carta Circular Nº 2.484"
-data_publicacao: "1994-08-09"
+data: "1994-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece a respeito da base de calculo para o recolhimento de contribuicoes ao Fundo de Garantia dos Depositos e Letras Imobiliarias (FGDLI)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2484"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-09"
 ementa: "Esclarece a respeito da base de calculo para o recolhimento de contribuicoes ao Fundo de Garantia dos Depositos e Letras Imobiliarias (FGDLI)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2484"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.484
 

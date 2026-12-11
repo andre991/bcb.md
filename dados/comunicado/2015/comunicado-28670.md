@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28670"
+id: "bcb:comunicado:28670"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28670"
 titulo: "Comunicado N° 28.670"
-data_publicacao: "2015-10-29"
+data: "2015-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Clear Corretora de Títulos e Valores Mobiliários S/A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28670"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-29"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Clear Corretora de Títulos e Valores Mobiliários S/A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28670"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.670
 

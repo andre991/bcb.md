@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3186"
+id: "bcb:carta-circular:3186"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3186"
 titulo: "Carta Circular Nº 3.186"
-data_publicacao: "2005-04-25"
+data: "2005-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos relativos à isenção de que trata o art. 2º, § 1º, da Circular 3.274, de 10 de fevereiro de 2005."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3186"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-04-25"
 ementa: "Divulga procedimentos relativos à isenção de que trata o art. 2º, § 1º, da Circular 3.274, de 10 de fevereiro de 2005."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3186"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.186
 

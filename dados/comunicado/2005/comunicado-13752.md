@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13752"
+id: "bcb:comunicado:13752"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13752"
 titulo: "COMUNICADO N. 013752"
-data_publicacao: "2005-09-29"
+data: "2005-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA ALTERACAO DAS TAXA DE CAM- BIO DO BOLETIM DE FECHAMENTO N.2831 DO DIA 28.09.2005."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13752"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-29"
 ementa: "DIVULGA ALTERACAO DAS TAXA DE CAM- BIO DO BOLETIM DE FECHAMENTO N.2831 DO DIA 28.09.2005."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13752"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013752
 

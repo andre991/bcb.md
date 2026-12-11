@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3291"
+id: "bcb:carta-circular:3291"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3291"
 titulo: "Carta Circular Nº 3.291"
-data_publicacao: "2008-01-18"
+data: "2008-01-18"
 orgao: "Banco Central do Brasil"
+resumo: "Cria rubricas no Cosif para registro das participações mantidas por cooperativas de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3291"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-01-18"
 ementa: "Cria rubricas no Cosif para registro das participações mantidas por cooperativas de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3291"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.291
 

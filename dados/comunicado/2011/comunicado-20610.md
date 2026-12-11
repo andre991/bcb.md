@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20610"
+id: "bcb:comunicado:20610"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20610"
 titulo: "COMUNICADO N. 020610"
-data_publicacao: "2011-02-15"
+data: "2011-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito dos Empresários do SECOVI-GO Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20610"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-15"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito dos Empresários do SECOVI-GO Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20610"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020610
 

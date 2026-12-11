@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3059"
+id: "bcb:resolucao:3059"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3059"
 titulo: "Resolução Nº 3.059"
-data_publicacao: "2002-12-20"
+data: "2002-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre registro contábil de créditos tributários das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3059"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-20"
 ementa: "Dispõe sobre registro contábil de créditos tributários das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3059"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.059
 

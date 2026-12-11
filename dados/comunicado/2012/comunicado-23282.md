@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23282"
+id: "bcb:comunicado:23282"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23282"
 titulo: "Comunicado Nº 23.282"
-data_publicacao: "2012-12-20"
+data: "2012-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores, em aditamento aos Comunicados 020962, de 28.4.2011, 021058, de 16.5.2011 e 021679, de 16.11.2011, a incidência da indisponibilidade sobre os bens dos controladores do Banco Morada S.A. e Morada Viagens e Turismo Ltda. - ambas em liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23282"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-20"
 ementa: "Comunica às instituições financeiras e bolsas de valores, em aditamento aos Comunicados 020962, de 28.4.2011, 021058, de 16.5.2011 e 021679, de 16.11.2011, a incidência da indisponibilidade sobre os bens dos controladores do Banco Morada S.A. e Morada Viagens e Turismo Ltda. - ambas em liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23282"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.282
 

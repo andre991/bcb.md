@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36809"
+id: "bcb:comunicado:36809"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36809"
 titulo: "Comunicado N° 36.809"
-data_publicacao: "2021-02-26"
+data: "2021-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36809"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-02-26"
 ementa: "Divulga o resultado de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36809"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.809
 

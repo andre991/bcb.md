@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8551"
+id: "bcb:comunicado:8551"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8551"
 titulo: "COMUNICADO N. 008551"
-data_publicacao: "2001-06-19"
+data: "2001-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 16, 17 e 18 de junho de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8551"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-19"
 ementa: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 16, 17 e 18 de junho de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8551"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008551
 

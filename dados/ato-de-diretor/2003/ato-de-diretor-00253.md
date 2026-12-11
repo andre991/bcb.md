@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-253"
+id: "bcb:ato-de-diretor:253"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "253"
 titulo: "ATO-DE-DIRETOR N. 000253"
-data_publicacao: "2003-06-12"
+data: "2003-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "I - nomear, para proceder a INQUÉRITO na empresa Southecca Consórcios S/C Ltda. - Em liquidação extrajudicial - (CNPJ 60.111.275/0001-24), com sede em Sorocaba (SP), COMISSÃO composta por Ronaldo Fonseca de Paiva (matrícula 8.764.054-6), na função de Presidente, Dílson Carvalho da Cunha Filho (matrícula 2.429.104-8), na função de Relator, e Maria Aparecida Pereira (matrícula 6.828.824- 7), como Secretária, todos funcionários do Banco Central do Brasil;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=253"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-06-12"
 ementa: "I - nomear, para proceder a INQUÉRITO na empresa Southecca Consórcios S/C Ltda. - Em liquidação extrajudicial - (CNPJ 60.111.275/0001-24), com sede em Sorocaba (SP), COMISSÃO composta por Ronaldo Fonseca de Paiva (matrícula 8.764.054-6), na função de Presidente, Dílson Carvalho da Cunha Filho (matrícula 2.429.104-8), na função de Relator, e Maria Aparecida Pereira (matrícula 6.828.824- 7), como Secretária, todos funcionários do Banco Central do Brasil;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=253"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000253
 

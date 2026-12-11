@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3897"
+id: "bcb:resolucao:3897"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3897"
 titulo: "Resolução Nº 3.897"
-data_publicacao: "2010-08-25"
+data: "2010-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Resoluções ns. 3.464, de 26 de junho de 2007, e 3.490, de 29 de agosto de 2007, que dispõem, respectivamente, sobre a implementação de estrutura de gerenciamento de risco de mercado e sobre a apuração do Patrimônio de Referência Exigido (PRE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3897"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-25"
 ementa: "Altera as Resoluções ns. 3.464, de 26 de junho de 2007, e 3.490, de 29 de agosto de 2007, que dispõem, respectivamente, sobre a implementação de estrutura de gerenciamento de risco de mercado e sobre a apuração do Patrimônio de Referência Exigido (PRE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3897"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.897
 

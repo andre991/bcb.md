@@ -1,15 +1,20 @@
 ---
-id: "circular-935"
+id: "bcb:circular:935"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "935"
 titulo: "Circular Nº 935"
-data_publicacao: "1985-06-05"
+data: "1985-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "BAIXA NORMAS COMPLEMENTARES A RES CMN 1022/85, A QUAL APROVOU O REGULAMENTO QUE MODIFICA E CONSOLIDA NORMAS CONCERNENTES A CONSTITUICAO E AO FUNCIONAMENTO DOS FUNDOS MUTUOS DE INVESTIMENTO, SOB A FORMA DE CONDOMINIO ABERTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=935"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-06-05"
 ementa: "BAIXA NORMAS COMPLEMENTARES A RES CMN 1022/85, A QUAL APROVOU O REGULAMENTO QUE MODIFICA E CONSOLIDA NORMAS CONCERNENTES A CONSTITUICAO E AO FUNCIONAMENTO DOS FUNDOS MUTUOS DE INVESTIMENTO, SOB A FORMA DE CONDOMINIO ABERTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=935"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 935
 

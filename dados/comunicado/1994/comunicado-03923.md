@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3923"
+id: "bcb:comunicado:3923"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3923"
 titulo: "COMUNICADO N. 003923"
-data_publicacao: "1994-05-26"
+data: "1994-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "Faculta a abertura e prorrogacao de ex- pediente das agencias das Instituicoes Financeiras Oficiais, Federais e Esta- duais, autorizadas a receber as Decla- racoes do Imposto de Renda / 1994 e da outras providencias."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3923"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-05-26"
 ementa: "Faculta a abertura e prorrogacao de ex- pediente das agencias das Instituicoes Financeiras Oficiais, Federais e Esta- duais, autorizadas a receber as Decla- racoes do Imposto de Renda / 1994 e da outras providencias."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3923"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003923
 

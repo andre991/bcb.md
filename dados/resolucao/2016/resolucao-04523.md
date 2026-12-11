@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4523"
+id: "bcb:resolucao:4523"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4523"
 titulo: "Resolução N° 4.523"
-data_publicacao: "2016-09-29"
+data: "2016-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga a Resolução nº 2.676, de 21 de dezembro de 1999, que dispõe sobre a utilização de serviços prestados por entidades que se dediquem à divulgação e negociação no País de ofertas firmes de preços e de negócios praticados nos mercados financeiro e de capitais, bem como de cotações de operações praticadas nesses mercados."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4523"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-09-29"
 ementa: "Revoga a Resolução nº 2.676, de 21 de dezembro de 1999, que dispõe sobre a utilização de serviços prestados por entidades que se dediquem à divulgação e negociação no País de ofertas firmes de preços e de negócios praticados nos mercados financeiro e de capitais, bem como de cotações de operações praticadas nesses mercados."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4523"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.523
 

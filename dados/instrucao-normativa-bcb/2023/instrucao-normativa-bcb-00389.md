@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-389"
+id: "bcb:instrucao-normativa-bcb:389"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "389"
 titulo: "Instrução Normativa BCB N° 389"
-data_publicacao: "2023-06-06"
+data: "2023-06-06"
 orgao: "Banco Central do Brasil"
+resumo: "Detalha rubricas contábeis a serem utilizadas na apuração da parcela dos ativos ponderados pelo risco relativa aos serviços de pagamento prestados (RWASP) por instituição de pagamento singular, por conglomerado do Tipo 2 e por conglomerado do Tipo 3 enquadrado no segmento 5 (S5)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=389"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-06-06"
 ementa: "Detalha rubricas contábeis a serem utilizadas na apuração da parcela dos ativos ponderados pelo risco relativa aos serviços de pagamento prestados (RWASP) por instituição de pagamento singular, por conglomerado do Tipo 2 e por conglomerado do Tipo 3 enquadrado no segmento 5 (S5)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=389"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 389
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2350"
+id: "bcb:circular:2350"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2350"
 titulo: "Circular Nº 2.350"
-data_publicacao: "1993-08-04"
+data: "1993-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "MERCADO DE CÂMBIO DE TAXAS FLUTUANTES ATUALIZAÇÃO Nº 29 - OPERAÇÕES COM OURO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2350"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-08-04"
 ementa: "MERCADO DE CÂMBIO DE TAXAS FLUTUANTES ATUALIZAÇÃO Nº 29 - OPERAÇÕES COM OURO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2350"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.350
 

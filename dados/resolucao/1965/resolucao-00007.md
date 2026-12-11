@@ -1,15 +1,20 @@
 ---
-id: "resolucao-7"
+id: "bcb:resolucao:7"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "7"
 titulo: "Resolução Nº 7"
-data_publicacao: "1965-09-13"
+data: "1965-09-13"
 orgao: "Banco Central do Brasil"
+resumo: "MERCADO DE CAPITAIS - REGULAMENTACAO - REGIME DE REGISTRO E FUNCIONAMENTO DE AUDITORES INDEPENDENTES, DE TRATA A LEI 4728, DE 14/07/65."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=7"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1965-09-13"
 ementa: "MERCADO DE CAPITAIS - REGULAMENTACAO - REGIME DE REGISTRO E FUNCIONAMENTO DE AUDITORES INDEPENDENTES, DE TRATA A LEI 4728, DE 14/07/65."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=7"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 7
 

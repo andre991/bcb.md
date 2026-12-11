@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-826"
+id: "bcb:ato-do-presidente:826"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "826"
 titulo: "ATO-PRESI N. 000826"
-data_publicacao: "1998-08-24"
+data: "1998-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudicial a que foi submetida, por Ato de 15.03.91, publicado no D.O.U. de 20.03.91, a CAIXA ECONOMICA DO ESTADO DE MINAS GERAIS (CGC n. 17.176.033/0001-90), com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=826"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-24"
 ementa: "I - declarar cessada a liquidacao extrajudicial a que foi submetida, por Ato de 15.03.91, publicado no D.O.U. de 20.03.91, a CAIXA ECONOMICA DO ESTADO DE MINAS GERAIS (CGC n. 17.176.033/0001-90), com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=826"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000826
 

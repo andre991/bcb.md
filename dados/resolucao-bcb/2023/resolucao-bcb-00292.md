@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-292"
+id: "bcb:resolucao-bcb:292"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "292"
 titulo: "Resolução BCB N° 292"
-data_publicacao: "2023-02-14"
+data: "2023-02-14"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a data de entrada em vigor da Resolução BCB nº 208, de 22 de março de 2022, que consolida atos normativos referentes à remessa de informações diárias ao Banco Central do Brasil, e dispõe sobre a captação diária de informações relativas a “outras obrigações”."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=292"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-02-14"
 ementa: "Altera a data de entrada em vigor da Resolução BCB nº 208, de 22 de março de 2022, que consolida atos normativos referentes à remessa de informações diárias ao Banco Central do Brasil, e dispõe sobre a captação diária de informações relativas a “outras obrigações”."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=292"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 292
 

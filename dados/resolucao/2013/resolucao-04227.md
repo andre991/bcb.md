@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4227"
+id: "bcb:resolucao:4227"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4227"
 titulo: "Resolução Nº 4.227"
-data_publicacao: "2013-06-18"
+data: "2013-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta as normas dos programas de investimento agropecuários amparados por recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), a partir de 1º de julho de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4227"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-18"
 ementa: "Ajusta as normas dos programas de investimento agropecuários amparados por recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), a partir de 1º de julho de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4227"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.227
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32159"
+id: "bcb:comunicado:32159"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32159"
 titulo: "Comunicado N° 32.159"
-data_publicacao: "2018-06-12"
+data: "2018-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Intrader Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32159"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-06-12"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Intrader Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32159"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.159
 

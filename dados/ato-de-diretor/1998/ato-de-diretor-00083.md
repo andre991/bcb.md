@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-83"
+id: "bcb:ato-de-diretor:83"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "83"
 titulo: "ATO-DE-DIRETOR N. 000083"
-data_publicacao: "1998-02-06"
+data: "1998-02-06"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar CLAUDIO MAURICIO COLPAERT PINTO AMANDO da funcao de presidente das Comissoes que procedem a INQUERITO nas empresas ASTRA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 17.338.450/0001-91), CEDRO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 33.858.630/0001-50), HOT DISTRIBUI- D O RA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 27.683.465/0001-40) e TRADER DISTRIBUIDORA DE TITULOS E VALORES MOBI- LIARIOS LTDA. (CGC n. 27.911.387/0001-94), todas em liquidacao extra- judicial, com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=83"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-02-06"
 ementa: "I - dispensar CLAUDIO MAURICIO COLPAERT PINTO AMANDO da funcao de presidente das Comissoes que procedem a INQUERITO nas empresas ASTRA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 17.338.450/0001-91), CEDRO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 33.858.630/0001-50), HOT DISTRIBUI- D O RA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 27.683.465/0001-40) e TRADER DISTRIBUIDORA DE TITULOS E VALORES MOBI- LIARIOS LTDA. (CGC n. 27.911.387/0001-94), todas em liquidacao extra- judicial, com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=83"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000083
 

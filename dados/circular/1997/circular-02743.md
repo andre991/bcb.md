@@ -1,15 +1,20 @@
 ---
-id: "circular-2743"
+id: "bcb:circular:2743"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2743"
 titulo: "Circular Nº 2.743"
-data_publicacao: "1997-02-28"
+data: "1997-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta a linha especial de assistência financeira, vinculada a títulos ou direitos relativos a operações de responsabilidade do Tesouro Nacional ou de entidades da Administração Pública Federal Indireta, contemplada pelo Programa de Incentivo à Redução do Setor Público Estadual na Atividade Bancária (PROES)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2743"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-28"
 ementa: "Regulamenta a linha especial de assistência financeira, vinculada a títulos ou direitos relativos a operações de responsabilidade do Tesouro Nacional ou de entidades da Administração Pública Federal Indireta, contemplada pelo Programa de Incentivo à Redução do Setor Público Estadual na Atividade Bancária (PROES)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2743"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.743
 

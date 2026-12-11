@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4434"
+id: "bcb:resolucao:4434"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4434"
 titulo: "Resolução Nº 4.434"
-data_publicacao: "2015-08-05"
+data: "2015-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a constituição, a autorização para funcionamento, o funcionamento, as alterações estatutárias e o cancelamento de autorização para funcionamento das cooperativas de crédito e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4434"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-08-05"
 ementa: "Dispõe sobre a constituição, a autorização para funcionamento, o funcionamento, as alterações estatutárias e o cancelamento de autorização para funcionamento das cooperativas de crédito e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4434"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.434
 

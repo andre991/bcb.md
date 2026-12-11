@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-222"
+id: "bcb:ato-do-presidente:222"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "222"
 titulo: "ATO-PRESI N. 000222"
-data_publicacao: "1995-02-20"
+data: "1995-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "dispensar o Sr. JOSE VIEIRA ASSUMPCAO das funcoes de liquidante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=222"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-02-20"
 ementa: "dispensar o Sr. JOSE VIEIRA ASSUMPCAO das funcoes de liquidante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=222"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000222
 

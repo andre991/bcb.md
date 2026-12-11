@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45077"
+id: "bcb:comunicado:45077"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45077"
 titulo: "Comunicado N° 45.077"
-data_publicacao: "2026-04-16"
+data: "2026-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a decretação da liquidação extrajudicial da Cooperativa de Crédito, Poupança e Serviços Financeiros - Creditag, a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos ex-administradores da instituição."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45077"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-16"
 ementa: "Comunica a decretação da liquidação extrajudicial da Cooperativa de Crédito, Poupança e Serviços Financeiros - Creditag, a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos ex-administradores da instituição."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45077"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.077
 

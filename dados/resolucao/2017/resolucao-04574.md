@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4574"
+id: "bcb:resolucao:4574"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4574"
 titulo: "Resolução N° 4.574"
-data_publicacao: "2017-05-26"
+data: "2017-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.000, de 25 de agosto de 2011, que dispõe sobre o direcionamento de depósitos à vista captados pelas instituições financeiras para operações de crédito destinadas à população de baixa renda e a microempreendedores."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4574"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-05-26"
 ementa: "Altera a Resolução nº 4.000, de 25 de agosto de 2011, que dispõe sobre o direcionamento de depósitos à vista captados pelas instituições financeiras para operações de crédito destinadas à população de baixa renda e a microempreendedores."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4574"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.574
 

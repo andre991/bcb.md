@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4459"
+id: "bcb:comunicado:4459"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4459"
 titulo: "COMUNICADO N. 004459"
-data_publicacao: "1995-02-20"
+data: "1995-02-20"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4459"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-02-20"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4459"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004459
 

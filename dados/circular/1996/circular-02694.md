@@ -1,15 +1,20 @@
 ---
-id: "circular-2694"
+id: "bcb:circular:2694"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2694"
 titulo: "Circular Nº 2.694"
-data_publicacao: "1996-06-20"
+data: "1996-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições para registro de capitais estrangeiros aplicados em Fundos de Investimento Imobiliário, constituídos ao amparo da Instrução CVM nº 205, de 14.01.94, e regulamentação subseqüente e da Resolução nº 2.248, de 08.02.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2694"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-20"
 ementa: "Estabelece condições para registro de capitais estrangeiros aplicados em Fundos de Investimento Imobiliário, constituídos ao amparo da Instrução CVM nº 205, de 14.01.94, e regulamentação subseqüente e da Resolução nº 2.248, de 08.02.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2694"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.694
 

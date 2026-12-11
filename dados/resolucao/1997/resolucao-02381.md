@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2381"
+id: "bcb:resolucao:2381"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2381"
 titulo: "Resolução Nº 2.381"
-data_publicacao: "1997-04-25"
+data: "1997-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 2.224, de 20.12.95, que trata de operações de financiamento no âmbito do Programa de Financiamento às Exportações - PROEX."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2381"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-04-25"
 ementa: "Altera a Resolução nº 2.224, de 20.12.95, que trata de operações de financiamento no âmbito do Programa de Financiamento às Exportações - PROEX."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2381"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.381
 

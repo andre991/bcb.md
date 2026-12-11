@@ -1,15 +1,20 @@
 ---
-id: "circular-2597"
+id: "bcb:circular:2597"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2597"
 titulo: "Circular Nº 2.597"
-data_publicacao: "1995-08-03"
+data: "1995-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "Promove alterações no Regulamento de Câmbio de Exportação instituído pela Circular nº 2.231, de 25.09.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2597"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-03"
 ementa: "Promove alterações no Regulamento de Câmbio de Exportação instituído pela Circular nº 2.231, de 25.09.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2597"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.597
 

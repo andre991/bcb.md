@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2216"
+id: "bcb:comunicado:2216"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2216"
 titulo: "COMUNICADO N. 002216"
-data_publicacao: "1990-10-31"
+data: "1990-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA TAXAS DE CAMBIO PARA FINS DE DEMONSTRACOES FINANCEIRAS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2216"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-10-31"
 ementa: "DIVULGA TAXAS DE CAMBIO PARA FINS DE DEMONSTRACOES FINANCEIRAS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2216"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002216
 

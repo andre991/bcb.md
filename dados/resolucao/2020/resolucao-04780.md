@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4780"
+id: "bcb:resolucao:4780"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4780"
 titulo: "Resolução N° 4.780"
-data_publicacao: "2020-02-20"
+data: "2020-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Seção 5 (Assistência Técnica) do Capítulo 1 (Disposições Preliminares) e a Seção 10 (\"Proagro Mais\" - Safras a partir de 1º/7/2015) do Capítulo 16 (Programa de Garantia da Atividade Agropecuária - Proagro) do Manual de Crédito Rural (MCR), para incluir os profissionais do Conselho Federal ou Regional dos Técnicos Agrícolas (CFTA) como prestadores de assistência técnica e extensão rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4780"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-02-20"
 ementa: "Altera a Seção 5 (Assistência Técnica) do Capítulo 1 (Disposições Preliminares) e a Seção 10 (\"Proagro Mais\" - Safras a partir de 1º/7/2015) do Capítulo 16 (Programa de Garantia da Atividade Agropecuária - Proagro) do Manual de Crédito Rural (MCR), para incluir os profissionais do Conselho Federal ou Regional dos Técnicos Agrícolas (CFTA) como prestadores de assistência técnica e extensão rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4780"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.780
 

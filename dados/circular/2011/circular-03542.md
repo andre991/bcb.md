@@ -1,15 +1,20 @@
 ---
-id: "circular-3542"
+id: "bcb:circular:3542"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3542"
 titulo: "Circular Nº 3.542"
-data_publicacao: "2011-06-24"
+data: "2011-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.427, de 19 de dezembro de 2008, prorrogando o prazo para a aquisição de ativos e a realização de depósitos interfinanceiros passíveis de dedução de recolhimento compulsório sobre recursos a prazo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3542"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-24"
 ementa: "Altera a Circular nº 3.427, de 19 de dezembro de 2008, prorrogando o prazo para a aquisição de ativos e a realização de depósitos interfinanceiros passíveis de dedução de recolhimento compulsório sobre recursos a prazo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3542"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.542
 

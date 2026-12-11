@@ -1,15 +1,20 @@
 ---
-id: "circular-2449"
+id: "bcb:circular:2449"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2449"
 titulo: "Circular Nº 2.449"
-data_publicacao: "1994-07-14"
+data: "1994-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o valor acima do qual o excedente da posição de câmbio comprada deve ser objeto de depósito em moeda estrangeira no Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2449"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-14"
 ementa: "Altera o valor acima do qual o excedente da posição de câmbio comprada deve ser objeto de depósito em moeda estrangeira no Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2449"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.449
 

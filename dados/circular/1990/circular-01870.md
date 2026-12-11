@@ -1,15 +1,20 @@
 ---
-id: "circular-1870"
+id: "bcb:circular:1870"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1870"
 titulo: "Circular Nº 1.870"
-data_publicacao: "1990-12-27"
+data: "1990-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O PRAZO PARA INFORMAR AO BANCO CENTRAL AS CONVERSÕES REALIZADAS PARA PESSOAS COM MAIS DE 65 ANOS, DE QUE TRATA A CIRCULAR Nº 1.858, DE 13.12.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1870"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-27"
 ementa: "ALTERA O PRAZO PARA INFORMAR AO BANCO CENTRAL AS CONVERSÕES REALIZADAS PARA PESSOAS COM MAIS DE 65 ANOS, DE QUE TRATA A CIRCULAR Nº 1.858, DE 13.12.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1870"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.870
 

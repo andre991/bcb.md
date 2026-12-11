@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22459"
+id: "bcb:comunicado:22459"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22459"
 titulo: "Comunicado Nº 22.459"
-data_publicacao: "2012-05-15"
+data: "2012-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 6 de junho de 2012, a autorização para operar no mercado de câmbio detida pela Cattoni Tur Passagens Turismo e Câmbio Ltda. perderá a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22459"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-15"
 ementa: "Divulga que, em 6 de junho de 2012, a autorização para operar no mercado de câmbio detida pela Cattoni Tur Passagens Turismo e Câmbio Ltda. perderá a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22459"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.459
 

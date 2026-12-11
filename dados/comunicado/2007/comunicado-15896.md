@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15896"
+id: "bcb:comunicado:15896"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15896"
 titulo: "COMUNICADO N. 015896"
-data_publicacao: "2007-07-19"
+data: "2007-07-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Eurolease S.A. Arrendamento Mercantil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15896"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-07-19"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Eurolease S.A. Arrendamento Mercantil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15896"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015896
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3561"
+id: "bcb:resolucao:3561"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3561"
 titulo: "Resolução Nº 3.561"
-data_publicacao: "2008-04-14"
+data: "2008-04-14"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as disposições estabelecidas no Manual de Crédito Rural, Capítulos 3 e 4."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3561"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-04-14"
 ementa: "Altera as disposições estabelecidas no Manual de Crédito Rural, Capítulos 3 e 4."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3561"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.561
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2380"
+id: "bcb:resolucao:2380"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2380"
 titulo: "Resolução Nº 2.380"
-data_publicacao: "1997-04-25"
+data: "1997-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine critérios aplicáveis ao previsto no art. 2º da Lei nº 8.187, de 1.6.91, em operações amparadas pelo Programa de Financiamento às Exportações PROEX."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2380"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-04-25"
 ementa: "Redefine critérios aplicáveis ao previsto no art. 2º da Lei nº 8.187, de 1.6.91, em operações amparadas pelo Programa de Financiamento às Exportações PROEX."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2380"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.380
 

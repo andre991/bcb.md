@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14714"
+id: "bcb:comunicado:14714"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14714"
 titulo: "COMUNICADO N. 014714"
-data_publicacao: "2006-07-25"
+data: "2006-07-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituição financeira ou assemelhada sediada no exterior"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14714"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-07-25"
 ementa: "Divulga nome de representante de instituição financeira ou assemelhada sediada no exterior"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14714"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014714
 

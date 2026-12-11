@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26031"
+id: "bcb:comunicado:26031"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26031"
 titulo: "Comunicado Nº 26.031"
-data_publicacao: "2014-06-23"
+data: "2014-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 19 e 20 de junho de 2014."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26031"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-06-23"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 19 e 20 de junho de 2014."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26031"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.031
 

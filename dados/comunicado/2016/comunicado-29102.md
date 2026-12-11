@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29102"
+id: "bcb:comunicado:29102"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29102"
 titulo: "Comunicado N° 29.102"
-data_publicacao: "2016-02-12"
+data: "2016-02-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/03/2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29102"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-02-12"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/03/2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29102"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.102
 

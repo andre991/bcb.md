@@ -1,15 +1,20 @@
 ---
-id: "circular-516"
+id: "bcb:circular:516"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "516"
 titulo: "Circular Nº 516"
-data_publicacao: "1980-03-27"
+data: "1980-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE O VALOR BASICO DE CUSTEIO PARA AS LAVOURAS DE TRIGO DA SAFRA 1980 - ESTABELECE QUE A COBERTURA DO PROAGRO PARA CUSTEIO DA LAVOURA DE TRIGO NAO EXCEDERA 80% DO VBC - PROPOE AINDA QUE OS VALORES DE FINANCIAMENTO DAS LAVOURAS DE SEMENTES DE TRIGO SEJAM 20% SUPERIORES AOS VALORES PROPOSTOS PARA OS RESPECTIVOS GRAOS. PROPOSTOS PARA OS RESPECTIVOS GRAOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=516"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-03-27"
 ementa: "ESTABELECE O VALOR BASICO DE CUSTEIO PARA AS LAVOURAS DE TRIGO DA SAFRA 1980 - ESTABELECE QUE A COBERTURA DO PROAGRO PARA CUSTEIO DA LAVOURA DE TRIGO NAO EXCEDERA 80% DO VBC - PROPOE AINDA QUE OS VALORES DE FINANCIAMENTO DAS LAVOURAS DE SEMENTES DE TRIGO SEJAM 20% SUPERIORES AOS VALORES PROPOSTOS PARA OS RESPECTIVOS GRAOS. PROPOSTOS PARA OS RESPECTIVOS GRAOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=516"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 516
 

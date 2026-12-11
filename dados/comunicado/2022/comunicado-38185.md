@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38185"
+id: "bcb:comunicado:38185"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38185"
 titulo: "Comunicado N° 38.185"
-data_publicacao: "2022-01-13"
+data: "2022-01-13"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a ativação dos certificados digitais do Banco Central do Brasil, para uso exclusivo nos ambientes de homologação e de produção do SPI/ICOM, DICT e ARQ, na Rede do Sistema Financeiro Nacional (RSFN)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38185"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-01-13"
 ementa: "Comunica a ativação dos certificados digitais do Banco Central do Brasil, para uso exclusivo nos ambientes de homologação e de produção do SPI/ICOM, DICT e ARQ, na Rede do Sistema Financeiro Nacional (RSFN)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38185"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.185
 

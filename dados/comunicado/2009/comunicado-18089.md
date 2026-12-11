@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18089"
+id: "bcb:comunicado:18089"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18089"
 titulo: "COMUNICADO N. 018089"
-data_publicacao: "2009-02-18"
+data: "2009-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a comunicação sobre a dispensa ou a liberação da remessa do Demonstrativo de Risco de Mercado (DRM), de que tratam a Circular nº 3.429 e a Carta-Circular nº 3.376, ambas de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18089"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-18"
 ementa: "Estabelece procedimentos para a comunicação sobre a dispensa ou a liberação da remessa do Demonstrativo de Risco de Mercado (DRM), de que tratam a Circular nº 3.429 e a Carta-Circular nº 3.376, ambas de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18089"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018089
 

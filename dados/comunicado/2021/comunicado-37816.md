@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37816"
+id: "bcb:comunicado:37816"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37816"
 titulo: "Comunicado N° 37.816"
-data_publicacao: "2021-10-18"
+data: "2021-10-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da CashMe Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37816"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-18"
 ementa: "Divulga Declaração de Propósito de responsabilidade da CashMe Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37816"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.816
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-294"
+id: "bcb:resolucao-bcb:294"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "294"
 titulo: "Resolução BCB N° 294"
-data_publicacao: "2023-02-23"
+data: "2023-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 32, de 29 de outubro de 2020, que estabelece os requisitos técnicos e procedimentos operacionais para a implementação no País do Sistema Financeiro Aberto (Open Finance)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=294"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-02-23"
 ementa: "Altera a Resolução BCB nº 32, de 29 de outubro de 2020, que estabelece os requisitos técnicos e procedimentos operacionais para a implementação no País do Sistema Financeiro Aberto (Open Finance)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=294"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 294
 

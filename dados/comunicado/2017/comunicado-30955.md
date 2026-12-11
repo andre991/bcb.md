@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30955"
+id: "bcb:comunicado:30955"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30955"
 titulo: "Comunicado N° 30.955"
-data_publicacao: "2017-07-07"
+data: "2017-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições participantes do sistema Bacen Jud 2.0 que o novo layout dos arquivos de remessa de dados relativos a ordens judiciais transmitidas pelo sistema está disponível na página do Banco Central do Brasil na internet."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30955"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-07-07"
 ementa: "Comunica às instituições participantes do sistema Bacen Jud 2.0 que o novo layout dos arquivos de remessa de dados relativos a ordens judiciais transmitidas pelo sistema está disponível na página do Banco Central do Brasil na internet."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30955"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.955
 

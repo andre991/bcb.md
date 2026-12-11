@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37928"
+id: "bcb:comunicado:37928"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37928"
 titulo: "Comunicado N° 37.928"
-data_publicacao: "2021-11-16"
+data: "2021-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37928"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-11-16"
 ementa: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37928"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.928
 

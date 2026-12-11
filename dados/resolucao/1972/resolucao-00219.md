@@ -1,15 +1,20 @@
 ---
-id: "resolucao-219"
+id: "bcb:resolucao:219"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "219"
 titulo: "Resolução Nº 219"
-data_publicacao: "1972-04-20"
+data: "1972-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDOS MUTUOS DE INVESTIMENTO - REDUCAO DO LIMITE ESTABELECIDO NO ITEM II DO REGULAMENTO ANEXO A RESOLUCAO 145 - ESTABELECE TAMBEM CONDICOES PARA NOVAS APLICACOES NOS FUNDOS MUTUOS DE INVESTIMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=219"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-04-20"
 ementa: "FUNDOS MUTUOS DE INVESTIMENTO - REDUCAO DO LIMITE ESTABELECIDO NO ITEM II DO REGULAMENTO ANEXO A RESOLUCAO 145 - ESTABELECE TAMBEM CONDICOES PARA NOVAS APLICACOES NOS FUNDOS MUTUOS DE INVESTIMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=219"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 219
 

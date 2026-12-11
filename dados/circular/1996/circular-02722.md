@@ -1,15 +1,20 @@
 ---
-id: "circular-2722"
+id: "bcb:circular:2722"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2722"
 titulo: "Circular Nº 2.722"
-data_publicacao: "1996-09-25"
+data: "1996-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições para remessa de juros a titular, sócios ou acionistas estrangeiros, a título de remuneração do capital próprio, calculado sobre as contas do patrimônio líquido, bem como para registro de participações estrangeiras nas capitalizações desses juros."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2722"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-09-25"
 ementa: "Estabelece condições para remessa de juros a titular, sócios ou acionistas estrangeiros, a título de remuneração do capital próprio, calculado sobre as contas do patrimônio líquido, bem como para registro de participações estrangeiras nas capitalizações desses juros."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2722"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.722
 

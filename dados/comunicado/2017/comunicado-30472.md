@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30472"
+id: "bcb:comunicado:30472"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30472"
 titulo: "Comunicado N° 30.472"
-data_publicacao: "2017-03-01"
+data: "2017-03-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o percentual e o limite máximo de taxa de juros para utilização em contratos de financiamento prefixados celebrados no âmbito do Sistema Financeiro da Habitação (SFH), de que trata a Resolução 3.409, de 2006, ambos relativos ao mês de março de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30472"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-03-01"
 ementa: "Divulga o percentual e o limite máximo de taxa de juros para utilização em contratos de financiamento prefixados celebrados no âmbito do Sistema Financeiro da Habitação (SFH), de que trata a Resolução 3.409, de 2006, ambos relativos ao mês de março de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30472"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.472
 

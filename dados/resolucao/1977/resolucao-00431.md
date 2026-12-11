@@ -1,15 +1,20 @@
 ---
-id: "resolucao-431"
+id: "bcb:resolucao:431"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "431"
 titulo: "Resolução Nº 431"
-data_publicacao: "1977-06-23"
+data: "1977-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS A PRAZO FIXO - RECEBIMENTO DE DEPOSITOS A PRAZOS INFERIORES A 180 DIAS - ALTERACAO DO LIMITE DE 20% PARA 10% DO VALOR TOTAL DOS DEPOSITOS A PRAZO FIXO, COM OU SEM EMISSAO DE CERTIFICADOS, DA INSTITUICAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=431"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-06-23"
 ementa: "DEPOSITOS A PRAZO FIXO - RECEBIMENTO DE DEPOSITOS A PRAZOS INFERIORES A 180 DIAS - ALTERACAO DO LIMITE DE 20% PARA 10% DO VALOR TOTAL DOS DEPOSITOS A PRAZO FIXO, COM OU SEM EMISSAO DE CERTIFICADOS, DA INSTITUICAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=431"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 431
 

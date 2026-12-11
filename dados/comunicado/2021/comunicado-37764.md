@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37764"
+id: "bcb:comunicado:37764"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37764"
 titulo: "Comunicado N° 37.764"
-data_publicacao: "2021-10-05"
+data: "2021-10-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 2, 3 e 4 de outubro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37764"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-05"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 2, 3 e 4 de outubro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37764"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.764
 

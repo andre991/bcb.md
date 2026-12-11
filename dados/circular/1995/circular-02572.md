@@ -1,15 +1,20 @@
 ---
-id: "circular-2572"
+id: "bcb:circular:2572"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2572"
 titulo: "Circular Nº 2.572"
-data_publicacao: "1995-05-18"
+data: "1995-05-18"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta o art. 3º da Resolução nº 2.099/94, que trata do depósito em conta vinculada, e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2572"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-18"
 ementa: "Regulamenta o art. 3º da Resolução nº 2.099/94, que trata do depósito em conta vinculada, e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2572"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.572
 

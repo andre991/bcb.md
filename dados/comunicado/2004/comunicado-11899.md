@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11899"
+id: "bcb:comunicado:11899"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11899"
 titulo: "COMUNICADO N. 011899"
-data_publicacao: "2004-02-17"
+data: "2004-02-17"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publica- ção do Dicionário de Domínios as- sociado ao Catálogo de Mensagens do Sistema de Pagamentos Brasilei- ro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11899"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-02-17"
 ementa: "Comunica a alteração e a publica- ção do Dicionário de Domínios as- sociado ao Catálogo de Mensagens do Sistema de Pagamentos Brasilei- ro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11899"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011899
 

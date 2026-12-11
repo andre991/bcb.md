@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37405"
+id: "bcb:comunicado:37405"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37405"
 titulo: "Comunicado N° 37.405"
-data_publicacao: "2021-07-14"
+data: "2021-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Induscred de Investimento S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37405"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-07-14"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Induscred de Investimento S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37405"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.405
 

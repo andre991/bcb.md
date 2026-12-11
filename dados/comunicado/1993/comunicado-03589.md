@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3589"
+id: "bcb:comunicado:3589"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3589"
 titulo: "COMUNICADO N. 003589"
-data_publicacao: "1993-11-16"
+data: "1993-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 11 DE NOVEMBRO DE 1993"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3589"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-11-16"
 ementa: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 11 DE NOVEMBRO DE 1993"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3589"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003589
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27902"
+id: "bcb:comunicado:27902"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27902"
 titulo: "Comunicado Nº 27.902"
-data_publicacao: "2015-05-20"
+data: "2015-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários ordem judicial de levantamento da indisponibilidade de bens."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27902"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-20"
 ementa: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários ordem judicial de levantamento da indisponibilidade de bens."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27902"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.902
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1471"
+id: "bcb:circular:1471"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1471"
 titulo: "Circular Nº 1.471"
-data_publicacao: "1989-04-12"
+data: "1989-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga o MCR 38-1-6, sem prejuízo da possibilidade de concessão de crédito rotativo de custeio agrícola, se de interesse da instituição financeira, com observância das normas gerais do Crédito Rural e atualiza o MCR 38-1."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1471"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-04-12"
 ementa: "Revoga o MCR 38-1-6, sem prejuízo da possibilidade de concessão de crédito rotativo de custeio agrícola, se de interesse da instituição financeira, com observância das normas gerais do Crédito Rural e atualiza o MCR 38-1."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1471"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.471
 

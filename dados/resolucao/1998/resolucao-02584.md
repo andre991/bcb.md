@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2584"
+id: "bcb:resolucao:2584"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2584"
 titulo: "Resolução Nº 2.584"
-data_publicacao: "1998-12-23"
+data: "1998-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prazo de carência em créditos de investimento ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar Assistência Financeira (PRONAF MCR 8-10)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2584"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-12-23"
 ementa: "Dispõe sobre prazo de carência em créditos de investimento ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar Assistência Financeira (PRONAF MCR 8-10)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2584"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.584
 

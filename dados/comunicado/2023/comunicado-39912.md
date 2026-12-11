@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39912"
+id: "bcb:comunicado:39912"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39912"
 titulo: "Comunicado N° 39.912"
-data_publicacao: "2023-03-14"
+data: "2023-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/05/2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39912"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-03-14"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/05/2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39912"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.912
 

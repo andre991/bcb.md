@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3260"
+id: "bcb:carta-circular:3260"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3260"
 titulo: "Carta Circular Nº 3.260"
-data_publicacao: "2006-12-29"
+data: "2006-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca de procedimentos relativos à Circular 3.290, de 2005, que dispõe sobre a identificação e o registro de operações de depósitos em cheque e de liquidação de cheques depositados em outra instituição financeira, bem como de emissões de instrumentos de transferência de recursos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3260"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-12-29"
 ementa: "Esclarece acerca de procedimentos relativos à Circular 3.290, de 2005, que dispõe sobre a identificação e o registro de operações de depósitos em cheque e de liquidação de cheques depositados em outra instituição financeira, bem como de emissões de instrumentos de transferência de recursos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3260"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.260
 

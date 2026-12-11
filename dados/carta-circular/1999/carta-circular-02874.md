@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2874"
+id: "bcb:carta-circular:2874"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2874"
 titulo: "Carta Circular Nº 2.874"
-data_publicacao: "1999-10-01"
+data: "1999-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE A REMESSA DAS INFORMACOES RELATIVAS A CIRCULAR 2.894, DE 27 DE MAIO DE 1999 E CARTA-CIRCULAR 2.866, DE 13 DE AGOSTO DE 1999 - ACOMPANHAMENTO E CONTROLE DA EXPOSICAO EM OURO E EM ATIVOS E PASSIVOS REFERENCIADOS EM VARIACAO CAMBIAL"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2874"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-01"
 ementa: "ESCLARECE SOBRE A REMESSA DAS INFORMACOES RELATIVAS A CIRCULAR 2.894, DE 27 DE MAIO DE 1999 E CARTA-CIRCULAR 2.866, DE 13 DE AGOSTO DE 1999 - ACOMPANHAMENTO E CONTROLE DA EXPOSICAO EM OURO E EM ATIVOS E PASSIVOS REFERENCIADOS EM VARIACAO CAMBIAL"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2874"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.874
 

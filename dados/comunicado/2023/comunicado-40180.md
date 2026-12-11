@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40180"
+id: "bcb:comunicado:40180"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40180"
 titulo: "Comunicado N° 40.180"
-data_publicacao: "2023-05-18"
+data: "2023-05-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40180"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-05-18"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40180"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.180
 

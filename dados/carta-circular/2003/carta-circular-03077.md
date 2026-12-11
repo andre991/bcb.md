@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3077"
+id: "bcb:carta-circular:3077"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3077"
 titulo: "Carta Circular Nº 3.077"
-data_publicacao: "2003-01-07"
+data: "2003-01-07"
 orgao: "Banco Central do Brasil"
+resumo: "Exclui o título 2 do Regulamento sobre Países com Disposições Cambiais Especiais da Consolidação das Normas Cambiais - CNC."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3077"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-01-07"
 ementa: "Exclui o título 2 do Regulamento sobre Países com Disposições Cambiais Especiais da Consolidação das Normas Cambiais - CNC."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3077"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.077
 

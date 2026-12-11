@@ -1,15 +1,20 @@
 ---
-id: "circular-1980"
+id: "bcb:circular:1980"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1980"
 titulo: "Circular Nº 1.980"
-data_publicacao: "1991-06-27"
+data: "1991-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTA A RESOLUÇÃO Nº 1.838, DE 26.06.91 E REVOGA A CIRCULAR Nº 1.879, DE 09.01.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1980"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-27"
 ementa: "REGULAMENTA A RESOLUÇÃO Nº 1.838, DE 26.06.91 E REVOGA A CIRCULAR Nº 1.879, DE 09.01.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1980"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.980
 

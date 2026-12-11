@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3982"
+id: "bcb:resolucao:3982"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3982"
 titulo: "Resolução Nº 3.982"
-data_publicacao: "2011-06-20"
+data: "2011-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a alínea \"b\" do inciso III do art. 8º da Resolução nº 2.238, de 31 de janeiro de 1996, que regulamenta as condições e os procedimentos para formalização das operações de alongamento de dívidas originárias de crédito rural, de que trata a Lei nº 9.138, de 29 de novembro de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3982"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-20"
 ementa: "Altera a alínea \"b\" do inciso III do art. 8º da Resolução nº 2.238, de 31 de janeiro de 1996, que regulamenta as condições e os procedimentos para formalização das operações de alongamento de dívidas originárias de crédito rural, de que trata a Lei nº 9.138, de 29 de novembro de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3982"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.982
 

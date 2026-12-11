@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3508"
+id: "bcb:resolucao:3508"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3508"
 titulo: "Resolução Nº 3.508"
-data_publicacao: "2007-11-30"
+data: "2007-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Inclui § 3º ao art. 7º e § 3º ao art. 9º, ambos da Resolução nº 2.827, de 30 de março de 2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3508"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-11-30"
 ementa: "Inclui § 3º ao art. 7º e § 3º ao art. 9º, ambos da Resolução nº 2.827, de 30 de março de 2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3508"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.508
 

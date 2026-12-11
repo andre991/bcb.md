@@ -1,15 +1,20 @@
 ---
-id: "circular-2215"
+id: "bcb:circular:2215"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2215"
 titulo: "Circular Nº 2.215"
-data_publicacao: "1992-08-14"
+data: "1992-08-14"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE METODOLOGIA DE CÁLCULO DE ENCARGOS FINANCEIROS INCIDENTES SOBRE PAGAMENTOS E RESSARCIMENTOS À CONTA DO PROAGRO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2215"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-08-14"
 ementa: "DISPÕE SOBRE METODOLOGIA DE CÁLCULO DE ENCARGOS FINANCEIROS INCIDENTES SOBRE PAGAMENTOS E RESSARCIMENTOS À CONTA DO PROAGRO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2215"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.215
 

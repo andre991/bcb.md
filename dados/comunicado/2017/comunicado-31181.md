@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31181"
+id: "bcb:comunicado:31181"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31181"
 titulo: "Comunicado N° 31.181"
-data_publicacao: "2017-09-13"
+data: "2017-09-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituição financeira sediada no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31181"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-09-13"
 ementa: "Divulga nome de representante de instituição financeira sediada no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31181"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.181
 

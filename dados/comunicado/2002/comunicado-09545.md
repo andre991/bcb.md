@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9545"
+id: "bcb:comunicado:9545"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9545"
 titulo: "COMUNICADO N. 009545"
-data_publicacao: "2002-05-22"
+data: "2002-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Pilla Corretora de Valores Mobiliarios e Cambio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9545"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-22"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Pilla Corretora de Valores Mobiliarios e Cambio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9545"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009545
 

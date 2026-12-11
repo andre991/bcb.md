@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15786"
+id: "bcb:comunicado:15786"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15786"
 titulo: "COMUNICADO N. 015786"
-data_publicacao: "2007-06-14"
+data: "2007-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operação compromissada com as instituições credenciadas a operar com o Demab."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15786"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-06-14"
 ementa: "Divulga condições para a realização de operação compromissada com as instituições credenciadas a operar com o Demab."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15786"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015786
 

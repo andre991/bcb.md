@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-683"
+id: "bcb:ato-do-presidente:683"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "683"
 titulo: "ATO-PRESI N. 000683"
-data_publicacao: "1997-05-21"
+data: "1997-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da BANORTE LEASING - ARRENDAMENTO MERCANTIL S.A. (CGC n. 34.260.158/0001-12), com sede em Barueri (SP), ora sob regime de in- tervencao, determinado pelo Ato PRESI N. 532, de 24.05.96, publicado no Diario Oficial da Uniao de 28.05.96;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=683"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-21"
 ementa: "I - decretar a liquidacao extrajudicial da BANORTE LEASING - ARRENDAMENTO MERCANTIL S.A. (CGC n. 34.260.158/0001-12), com sede em Barueri (SP), ora sob regime de in- tervencao, determinado pelo Ato PRESI N. 532, de 24.05.96, publicado no Diario Oficial da Uniao de 28.05.96;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=683"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000683
 

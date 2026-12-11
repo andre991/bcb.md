@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3206"
+id: "bcb:carta-circular:3206"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3206"
 titulo: "Carta Circular Nº 3.206"
-data_publicacao: "2005-09-08"
+data: "2005-09-08"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga a Carta-Circular 2.976, de 2001, e esclarece acerca de citação contida na Carta-Circular 2.966, de 2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3206"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-08"
 ementa: "Revoga a Carta-Circular 2.976, de 2001, e esclarece acerca de citação contida na Carta-Circular 2.966, de 2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3206"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.206
 

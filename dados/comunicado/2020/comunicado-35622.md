@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35622"
+id: "bcb:comunicado:35622"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35622"
 titulo: "Comunicado N° 35.622"
-data_publicacao: "2020-04-30"
+data: "2020-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Integral Access Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35622"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-30"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Integral Access Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35622"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.622
 

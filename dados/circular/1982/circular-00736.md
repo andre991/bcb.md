@@ -1,15 +1,20 @@
 ---
-id: "circular-736"
+id: "bcb:circular:736"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "736"
 titulo: "Circular Nº 736"
-data_publicacao: "1982-10-04"
+data: "1982-10-04"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alterações nos capítulos 28-2, 28-3, 28-4, 28-5 e 28-6 do Manual de Normas e Instruções - MNI (Crédito Industrial e Programas Especiais)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=736"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-10-04"
 ementa: "Comunica alterações nos capítulos 28-2, 28-3, 28-4, 28-5 e 28-6 do Manual de Normas e Instruções - MNI (Crédito Industrial e Programas Especiais)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=736"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 736
 

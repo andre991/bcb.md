@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-518"
+id: "bcb:ato-de-diretor:518"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "518"
 titulo: "Ato de Diretor Nº 518"
-data_publicacao: "2014-01-24"
+data: "2014-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa e nomeia liquidante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=518"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-01-24"
 ementa: "Dispensa e nomeia liquidante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=518"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor Nº 518
 

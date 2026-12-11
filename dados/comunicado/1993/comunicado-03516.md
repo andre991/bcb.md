@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3516"
+id: "bcb:comunicado:3516"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3516"
 titulo: "COMUNICADO N. 003516"
-data_publicacao: "1993-09-20"
+data: "1993-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa o valor da Unidade de Referencia Rural e Agroindustrial (UREF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3516"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-09-20"
 ementa: "Fixa o valor da Unidade de Referencia Rural e Agroindustrial (UREF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3516"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003516
 

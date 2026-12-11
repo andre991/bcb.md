@@ -1,15 +1,20 @@
 ---
-id: "circular-2137"
+id: "bcb:circular:2137"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2137"
 titulo: "Circular Nº 2.137"
-data_publicacao: "1992-02-13"
+data: "1992-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "CONTRATOS DE FINANCIAMENTO HABITACIONAL COM COBERTURA DO FCVS - QUITACOES - INSTITUICAO DE MAPA SUBSTITUTIVO DE DEMONSTRATIVO PARA REMESSA DE INFORMACOES - SFH - CONTRATOS COM COBERTURA DO FCVS - REVOGACAO DA CIRCULAR 2111."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2137"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-02-13"
 ementa: "CONTRATOS DE FINANCIAMENTO HABITACIONAL COM COBERTURA DO FCVS - QUITACOES - INSTITUICAO DE MAPA SUBSTITUTIVO DE DEMONSTRATIVO PARA REMESSA DE INFORMACOES - SFH - CONTRATOS COM COBERTURA DO FCVS - REVOGACAO DA CIRCULAR 2111."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2137"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.137
 

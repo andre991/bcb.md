@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6411"
+id: "bcb:comunicado:6411"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6411"
 titulo: "COMUNICADO N. 006411"
-data_publicacao: "1998-10-08"
+data: "1998-10-08"
 orgao: "Banco Central do Brasil"
+resumo: "Informa atualizacao de manual."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6411"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-10-08"
 ementa: "Informa atualizacao de manual."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6411"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006411
 

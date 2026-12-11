@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4015"
+id: "bcb:carta-circular:4015"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4015"
 titulo: "Carta Circular N° 4.015"
-data_publicacao: "2020-03-18"
+data: "2020-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Leiaute e as Instruções de preenchimento do documento de código 2061 - Demonstrativo de Limites Operacionais (DLO), de que trata a Carta Circular nº 3.663, de 27 de junho de 2014."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4015"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-18"
 ementa: "Altera o Leiaute e as Instruções de preenchimento do documento de código 2061 - Demonstrativo de Limites Operacionais (DLO), de que trata a Carta Circular nº 3.663, de 27 de junho de 2014."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4015"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.015
 

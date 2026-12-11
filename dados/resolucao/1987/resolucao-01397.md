@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1397"
+id: "bcb:resolucao:1397"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1397"
 titulo: "Resolução Nº 1.397"
-data_publicacao: "1987-09-22"
+data: "1987-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "OBRIGACAO DO TESOURO NACIONAL - INDEXACAO DE OPERACOES E CONTRATOS, EM SUBSTITUICAO A LETRA DO BANCO CENTRAL - RESTAURACAO DA CONDICAO DA LBC DE TITULO DE EXECUCAO DA POLITICA MONETARIA, COMO REGULADORA DA LIQUIDEZ DO SISTEMA EM OPERACOES DE OVERNIGHT - REVOGACAO DAS RESOLUCOES 1114, DE 19/03/86, 1225, DE 01/12/86, 1226, DE 01/12/86, 1260, DE 28/01/87 2 1278, DE 20/03/87, ALTERACAO DAS RESOLUCOES 1094, DE 20/02/86 E 1359, DE 22/07/87 E REVOGACAO DA CIRCULAR 1219, DE 19/08/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1397"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-09-22"
 ementa: "OBRIGACAO DO TESOURO NACIONAL - INDEXACAO DE OPERACOES E CONTRATOS, EM SUBSTITUICAO A LETRA DO BANCO CENTRAL - RESTAURACAO DA CONDICAO DA LBC DE TITULO DE EXECUCAO DA POLITICA MONETARIA, COMO REGULADORA DA LIQUIDEZ DO SISTEMA EM OPERACOES DE OVERNIGHT - REVOGACAO DAS RESOLUCOES 1114, DE 19/03/86, 1225, DE 01/12/86, 1226, DE 01/12/86, 1260, DE 28/01/87 2 1278, DE 20/03/87, ALTERACAO DAS RESOLUCOES 1094, DE 20/02/86 E 1359, DE 22/07/87 E REVOGACAO DA CIRCULAR 1219, DE 19/08/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1397"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.397
 

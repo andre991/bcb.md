@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1115"
+id: "bcb:ato-do-presidente:1115"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1115"
 titulo: "ATO-PRESI N. 001115"
-data_publicacao: "2006-03-16"
+data: "2006-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da FLORISA ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. (CNPJ 80.670.136/0001-48), com sede em Florianópolis (SC);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1115"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-16"
 ementa: "I - decretar a liquidação extrajudicial da FLORISA ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. (CNPJ 80.670.136/0001-48), com sede em Florianópolis (SC);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1115"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001115
 

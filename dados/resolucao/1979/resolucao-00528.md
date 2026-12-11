@@ -1,15 +1,20 @@
 ---
-id: "resolucao-528"
+id: "bcb:resolucao:528"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "528"
 titulo: "Resolução Nº 528"
-data_publicacao: "1979-03-29"
+data: "1979-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - REDUCAO DA ALIQUOTA INCIDENTE SOBRE MATERIAS TEXTEIS E SUAS OBRAS, OBRAS DE COURO, BORRACHA, PLASTICO E OUTRAS EXPORTADAS PARA OS ESTADOS UNIDOS DA AMERICA - ALTERACAO DO ITEM I DA RESOLUCAO 496, DE 06/11/78 E REVOGACAO DA RESOLUCAO 513, DE 24/01/79."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=528"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-03-29"
 ementa: "IMPOSTO DE EXPORTACAO - REDUCAO DA ALIQUOTA INCIDENTE SOBRE MATERIAS TEXTEIS E SUAS OBRAS, OBRAS DE COURO, BORRACHA, PLASTICO E OUTRAS EXPORTADAS PARA OS ESTADOS UNIDOS DA AMERICA - ALTERACAO DO ITEM I DA RESOLUCAO 496, DE 06/11/78 E REVOGACAO DA RESOLUCAO 513, DE 24/01/79."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=528"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 528
 

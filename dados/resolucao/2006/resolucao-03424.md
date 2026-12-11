@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3424"
+id: "bcb:resolucao:3424"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3424"
 titulo: "Resolução Nº 3.424"
-data_publicacao: "2006-12-21"
+data: "2006-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo estabelecido no art. 1º da Resolução 3.402, de 2006, e dispõe sobre a aplicação do contido naquele normativo à prestação dos serviços objeto de convênios ou contratos efetivamente implementados pelas instituições financeiras até 5 de setembro de 2006."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3424"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-12-21"
 ementa: "Prorroga o prazo estabelecido no art. 1º da Resolução 3.402, de 2006, e dispõe sobre a aplicação do contido naquele normativo à prestação dos serviços objeto de convênios ou contratos efetivamente implementados pelas instituições financeiras até 5 de setembro de 2006."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3424"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.424
 

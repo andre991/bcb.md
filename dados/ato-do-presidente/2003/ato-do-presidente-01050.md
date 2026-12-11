@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1050"
+id: "bcb:ato-do-presidente:1050"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1050"
 titulo: "ATO-PRESI N. 001050"
-data_publicacao: "2003-11-27"
+data: "2003-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetido, pelo Ato PRESI 421, de 05.12.95, publicado no Diário Oficial da União de 06.12.95, o BANCO GNPP S.A. (CNPJ 42.159.129/0001 97), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1050"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-11-27"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetido, pelo Ato PRESI 421, de 05.12.95, publicado no Diário Oficial da União de 06.12.95, o BANCO GNPP S.A. (CNPJ 42.159.129/0001 97), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1050"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001050
 

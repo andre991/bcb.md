@@ -1,15 +1,20 @@
 ---
-id: "circular-2372"
+id: "bcb:circular:2372"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2372"
 titulo: "Circular Nº 2.372"
-data_publicacao: "1993-10-19"
+data: "1993-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos relativamente ao cumprimento da exigibilidade adicional de recursos de que trata a Resolução nº 1.981, de 30.04.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2372"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-10-19"
 ementa: "Estabelece procedimentos relativamente ao cumprimento da exigibilidade adicional de recursos de que trata a Resolução nº 1.981, de 30.04.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2372"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.372
 

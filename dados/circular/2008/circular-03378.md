@@ -1,15 +1,20 @@
 ---
-id: "circular-3378"
+id: "bcb:circular:3378"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3378"
 titulo: "Circular Nº 3.378"
-data_publicacao: "2008-02-27"
+data: "2008-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a remessa de informações diárias relativas à apuração de que tratam as Circulares nºs 2.972, de 2000, e 3.367, de 2007."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3378"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-02-27"
 ementa: "Dispõe sobre a remessa de informações diárias relativas à apuração de que tratam as Circulares nºs 2.972, de 2000, e 3.367, de 2007."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3378"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.378
 

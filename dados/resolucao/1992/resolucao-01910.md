@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1910"
+id: "bcb:resolucao:1910"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1910"
 titulo: "Resolução Nº 1.910"
-data_publicacao: "1992-02-26"
+data: "1992-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE NORMAS ESPECIAIS DE CUSTEIO PARA AQUISIÇÃO ANTECIPADA DE SEMENTES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1910"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-02-26"
 ementa: "ESTABELECE NORMAS ESPECIAIS DE CUSTEIO PARA AQUISIÇÃO ANTECIPADA DE SEMENTES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1910"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.910
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24709"
+id: "bcb:comunicado:24709"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24709"
 titulo: "Comunicado Nº 24.709"
-data_publicacao: "2013-10-23"
+data: "2013-10-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga às instituições financeiras e às bolsas de valores a exclusão, do rol dos atingidos pela indisponibilidade de bens, das pessoas naturais com participação minoritária no con-trole indireto do Banco Rural S.A., Banco Rural de Investimentos S.A., Banco Mais S.A., Rural Distribuidora de Títulos e Valores Mobiliários S.A. e Banco Simples S.A., e retifica, a pedido, o estado civil de ex-administrador."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24709"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-10-23"
 ementa: "Divulga às instituições financeiras e às bolsas de valores a exclusão, do rol dos atingidos pela indisponibilidade de bens, das pessoas naturais com participação minoritária no con-trole indireto do Banco Rural S.A., Banco Rural de Investimentos S.A., Banco Mais S.A., Rural Distribuidora de Títulos e Valores Mobiliários S.A. e Banco Simples S.A., e retifica, a pedido, o estado civil de ex-administrador."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24709"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.709
 

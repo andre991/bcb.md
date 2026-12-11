@@ -1,15 +1,20 @@
 ---
-id: "circular-3067"
+id: "bcb:circular:3067"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3067"
 titulo: "Circular Nº 3.067"
-data_publicacao: "2001-11-01"
+data: "2001-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a análise de defesa e de pedidos de reconsideração e de revisão referentes à aplicação de penalidades."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3067"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-11-01"
 ementa: "Estabelece procedimentos para a análise de defesa e de pedidos de reconsideração e de revisão referentes à aplicação de penalidades."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3067"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.067
 

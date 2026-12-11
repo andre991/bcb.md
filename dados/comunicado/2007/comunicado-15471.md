@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15471"
+id: "bcb:comunicado:15471"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15471"
 titulo: "COMUNICADO N. 015471"
-data_publicacao: "2007-03-21"
+data: "2007-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Presta esclarecimentos sobre causas de cobertura do Programa de Garantia da Atividade Agropecuária (Proagro)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15471"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-03-21"
 ementa: "Presta esclarecimentos sobre causas de cobertura do Programa de Garantia da Atividade Agropecuária (Proagro)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15471"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015471
 

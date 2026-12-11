@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18582"
+id: "bcb:comunicado:18582"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18582"
 titulo: "COMUNICADO N. 018582"
-data_publicacao: "2009-06-17"
+data: "2009-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa KLT Distribuidora de Títulos e Valores Mobiliários S.A. e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18582"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-17"
 ementa: "Divulga Declaração de Propósito de constituição da empresa KLT Distribuidora de Títulos e Valores Mobiliários S.A. e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18582"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018582
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21113"
+id: "bcb:comunicado:21113"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21113"
 titulo: "COMUNICADO N. 021113"
-data_publicacao: "2011-05-27"
+data: "2011-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alterações nas Instruções de Preenchimento do Demonstrativo de Limites Operacionais (DLO), de que tratam as Circulares ns. 3.398, de 23 de julho de 2008 e 3.508, de 19 de outubro de 2010 e Carta Circular nº 3.471 de 11 de novembro de 2010."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21113"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-05-27"
 ementa: "Divulga alterações nas Instruções de Preenchimento do Demonstrativo de Limites Operacionais (DLO), de que tratam as Circulares ns. 3.398, de 23 de julho de 2008 e 3.508, de 19 de outubro de 2010 e Carta Circular nº 3.471 de 11 de novembro de 2010."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21113"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021113
 

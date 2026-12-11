@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6578"
+id: "bcb:comunicado:6578"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6578"
 titulo: "COMUNICADO N. 006578"
-data_publicacao: "1999-01-26"
+data: "1999-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 23, 24 e 25 de janeiro de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6578"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-01-26"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 23, 24 e 25 de janeiro de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6578"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006578
 

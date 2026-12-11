@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9463"
+id: "bcb:comunicado:9463"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9463"
 titulo: "COMUNICADO N. 009463"
-data_publicacao: "2002-04-30"
+data: "2002-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 27, 28 e 29 de abril de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9463"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-30"
 ementa: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 27, 28 e 29 de abril de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9463"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009463
 

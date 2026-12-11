@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42960"
+id: "bcb:comunicado:42960"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42960"
 titulo: "Comunicado N° 42.960"
-data_publicacao: "2025-03-18"
+data: "2025-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic, para fins de rolagem do vencimento de 2/4/2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42960"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-03-18"
 ementa: "Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic, para fins de rolagem do vencimento de 2/4/2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42960"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.960
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8503"
+id: "bcb:comunicado:8503"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8503"
 titulo: "COMUNICADO N. 008503"
-data_publicacao: "2001-06-01"
+data: "2001-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as instituicoes financeiras e bolsas de valores solicitacao da Superin- tendencia de Seguros Privados - SUSEP, re- ferente a indisponibilidade de bens de ex- administradores da Nova York Companhia de Seguros - Em liquidacao extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8503"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-01"
 ementa: "Transmite as instituicoes financeiras e bolsas de valores solicitacao da Superin- tendencia de Seguros Privados - SUSEP, re- ferente a indisponibilidade de bens de ex- administradores da Nova York Companhia de Seguros - Em liquidacao extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8503"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008503
 

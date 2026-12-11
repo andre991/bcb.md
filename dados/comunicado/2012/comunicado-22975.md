@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22975"
+id: "bcb:comunicado:22975"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22975"
 titulo: "Comunicado Nº 22.975"
-data_publicacao: "2012-09-26"
+data: "2012-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar a autorização para administrar grupos de consórcio da Trescinco Administradora de Consórcio Ltda., em consonância com o disposto no inciso I e § 1º do artigo 19 da Circular nº 3.433, de 3 de fevereiro de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22975"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-09-26"
 ementa: "Divulga intenção de cancelar a autorização para administrar grupos de consórcio da Trescinco Administradora de Consórcio Ltda., em consonância com o disposto no inciso I e § 1º do artigo 19 da Circular nº 3.433, de 3 de fevereiro de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22975"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.975
 

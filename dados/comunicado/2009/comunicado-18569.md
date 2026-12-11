@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18569"
+id: "bcb:comunicado:18569"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18569"
 titulo: "COMUNICADO N. 018569"
-data_publicacao: "2009-06-16"
+data: "2009-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Euro Distribuidora de Títulos e Valores Mobiliários S.A., a nomeação do res- pectivo liquidante e a incidência de indisponibilidade sobre os bens do Controlador e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18569"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-16"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Euro Distribuidora de Títulos e Valores Mobiliários S.A., a nomeação do res- pectivo liquidante e a incidência de indisponibilidade sobre os bens do Controlador e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18569"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018569
 

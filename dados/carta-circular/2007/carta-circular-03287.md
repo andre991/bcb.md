@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3287"
+id: "bcb:carta-circular:3287"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3287"
 titulo: "Carta Circular Nº 3.287"
-data_publicacao: "2007-12-04"
+data: "2007-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Sistema de Registro de Operações de Crédito com o Setor Público - Cadip. Divulga instruções para o registro de operações oriundas do controle societário de caráter transitório, pelo setor público."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3287"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-12-04"
 ementa: "Sistema de Registro de Operações de Crédito com o Setor Público - Cadip. Divulga instruções para o registro de operações oriundas do controle societário de caráter transitório, pelo setor público."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3287"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.287
 

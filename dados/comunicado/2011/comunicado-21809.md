@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21809"
+id: "bcb:comunicado:21809"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21809"
 titulo: "COMUNICADO N. 021809"
-data_publicacao: "2011-12-20"
+data: "2011-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a estrutura administrativa do Departamento de Organização do Sistema Financeiro - Deorf"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21809"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-20"
 ementa: "Divulga a estrutura administrativa do Departamento de Organização do Sistema Financeiro - Deorf"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21809"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021809
 

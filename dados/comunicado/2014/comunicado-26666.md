@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26666"
+id: "bcb:comunicado:26666"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26666"
 titulo: "Comunicado Nº 26.666"
-data_publicacao: "2014-10-29"
+data: "2014-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a observância das normas referentes às Faculdades de aplicação dos Recursos Obrigatórios, de que trata o MCR 6-2-13."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26666"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-10-29"
 ementa: "Esclarece sobre a observância das normas referentes às Faculdades de aplicação dos Recursos Obrigatórios, de que trata o MCR 6-2-13."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26666"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.666
 

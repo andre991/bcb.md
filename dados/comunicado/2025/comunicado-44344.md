@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44344"
+id: "bcb:comunicado:44344"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44344"
 titulo: "Comunicado N° 44.344"
-data_publicacao: "2025-12-08"
+data: "2025-12-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44344"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-08"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44344"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.344
 

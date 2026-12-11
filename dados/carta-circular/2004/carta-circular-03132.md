@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3132"
+id: "bcb:carta-circular:3132"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3132"
 titulo: "Carta Circular Nº 3.132"
-data_publicacao: "2004-04-16"
+data: "2004-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera disposições relativas ao cadastramento de medidas judiciais no Sistema de Informações de Crédito do Banco Central - SCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3132"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-04-16"
 ementa: "Altera disposições relativas ao cadastramento de medidas judiciais no Sistema de Informações de Crédito do Banco Central - SCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3132"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.132
 

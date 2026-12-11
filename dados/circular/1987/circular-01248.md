@@ -1,15 +1,20 @@
 ---
-id: "circular-1248"
+id: "bcb:circular:1248"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1248"
 titulo: "Circular Nº 1.248"
-data_publicacao: "1987-10-29"
+data: "1987-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA FINANCEIRO DA HABITACAO - ESTABELECIMENTO DO LIMITE DE ENDIVIDAMENTO DAS SOCIEDADES DE CREDITO IMOBILIARIO EM MONTANTE EQUIVALENTE A 15 VEZES O PATRIMONIO LIQUIDO AJUSTADO - ALTERACAO DAS RESOLUCOES 20, DE 04/03/66, 29, DE 01/07/66, REVOGACAO DA RESOLUCAO 320, DE 18/03/75."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1248"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-10-29"
 ementa: "SISTEMA FINANCEIRO DA HABITACAO - ESTABELECIMENTO DO LIMITE DE ENDIVIDAMENTO DAS SOCIEDADES DE CREDITO IMOBILIARIO EM MONTANTE EQUIVALENTE A 15 VEZES O PATRIMONIO LIQUIDO AJUSTADO - ALTERACAO DAS RESOLUCOES 20, DE 04/03/66, 29, DE 01/07/66, REVOGACAO DA RESOLUCAO 320, DE 18/03/75."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1248"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.248
 

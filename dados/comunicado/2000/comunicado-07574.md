@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7574"
+id: "bcb:comunicado:7574"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7574"
 titulo: "COMUNICADO N. 007574"
-data_publicacao: "2000-05-26"
+data: "2000-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Solid Distribuidora de Titulos e Valores Mobiliarios Ltda.- Em constituicao."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7574"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-05-26"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Solid Distribuidora de Titulos e Valores Mobiliarios Ltda.- Em constituicao."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7574"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007574
 

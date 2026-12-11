@@ -1,15 +1,20 @@
 ---
-id: "circular-2440"
+id: "bcb:circular:2440"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2440"
 titulo: "Circular Nº 2.440"
-data_publicacao: "1994-07-01"
+data: "1994-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUI RECOLHIMENTO COMPULSÓRIO/ENCAIXE OBRIGATÓRIO SOBRE DEPÓSITOS A PRAZO, ACEITES CAMBIAIS E CÉDULAS PIGNORATÍCIAS DE DEBÊNTURES"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2440"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-01"
 ementa: "INSTITUI RECOLHIMENTO COMPULSÓRIO/ENCAIXE OBRIGATÓRIO SOBRE DEPÓSITOS A PRAZO, ACEITES CAMBIAIS E CÉDULAS PIGNORATÍCIAS DE DEBÊNTURES"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2440"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.440
 

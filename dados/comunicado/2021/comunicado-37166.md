@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37166"
+id: "bcb:comunicado:37166"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37166"
 titulo: "Comunicado N° 37.166"
-data_publicacao: "2021-05-20"
+data: "2021-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Sinosserra Financeira S.A. Sociedade de Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37166"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-05-20"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Sinosserra Financeira S.A. Sociedade de Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37166"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.166
 

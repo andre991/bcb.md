@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13665"
+id: "bcb:comunicado:13665"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13665"
 titulo: "COMUNICADO N. 013665"
-data_publicacao: "2005-08-30"
+data: "2005-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente ao cargo de direção na J. Malucelli Corretora de Valores Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13665"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-08-30"
 ementa: "Divulga Declaração de Propósito de pretendente ao cargo de direção na J. Malucelli Corretora de Valores Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13665"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013665
 

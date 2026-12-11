@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2521"
+id: "bcb:comunicado:2521"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2521"
 titulo: "COMUNICADO N. 002521"
-data_publicacao: "1991-08-30"
+data: "1991-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "PRESTA ESCLARECIMENTOS QUANTO AO RELA- CIONAMENTO ENTRE O BANCO CENTRAL DO BRASIL E OS ESTABELECIMENTOS BANCARIOS CREDENCIADOS A OPERAR NO MERCADO DE CAMBIO DE TAXAS FLUTUANTES."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2521"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-30"
 ementa: "PRESTA ESCLARECIMENTOS QUANTO AO RELA- CIONAMENTO ENTRE O BANCO CENTRAL DO BRASIL E OS ESTABELECIMENTOS BANCARIOS CREDENCIADOS A OPERAR NO MERCADO DE CAMBIO DE TAXAS FLUTUANTES."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2521"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002521
 

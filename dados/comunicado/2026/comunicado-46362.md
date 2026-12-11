@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46362"
+id: "bcb:comunicado:46362"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46362"
 titulo: "Comunicado N° 46.362"
-data_publicacao: "2026-11-25"
+data: "2026-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a decisão do valor do Adicional Contracíclico de Capital Principal relativo ao Brasil (ACCPBrasil) e os aspectos nela considerados, conforme Regulamento anexo à Resolução BCB nº 173, de 9 de dezembro de 2021 (\"Regulamento do Comef\")."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46362"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-11-25"
 ementa: "Divulga a decisão do valor do Adicional Contracíclico de Capital Principal relativo ao Brasil (ACCPBrasil) e os aspectos nela considerados, conforme Regulamento anexo à Resolução BCB nº 173, de 9 de dezembro de 2021 (\"Regulamento do Comef\")."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46362"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.362
 

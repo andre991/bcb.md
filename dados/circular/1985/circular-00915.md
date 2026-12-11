@@ -1,15 +1,20 @@
 ---
-id: "circular-915"
+id: "bcb:circular:915"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "915"
 titulo: "Circular Nº 915"
-data_publicacao: "1985-02-13"
+data: "1985-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas e procedimentos de controle interno, de uso obrigatório em toda e qualquer negociação de títulos de renda fixa, independentemente de ser a instituição habilitada a operar a preços fixos"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=915"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-02-13"
 ementa: "Baixa normas e procedimentos de controle interno, de uso obrigatório em toda e qualquer negociação de títulos de renda fixa, independentemente de ser a instituição habilitada a operar a preços fixos"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=915"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 915
 

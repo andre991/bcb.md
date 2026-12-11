@@ -1,15 +1,20 @@
 ---
-id: "circular-1604"
+id: "bcb:circular:1604"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1604"
 titulo: "Circular Nº 1.604"
-data_publicacao: "1990-03-19"
+data: "1990-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE A CONTRATAÇÃO E LIQUIDAÇÃO DAS OPERAÇÕES DE CÂMBIO QUE RELACIONA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1604"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-19"
 ementa: "DISPÕE SOBRE A CONTRATAÇÃO E LIQUIDAÇÃO DAS OPERAÇÕES DE CÂMBIO QUE RELACIONA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1604"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.604
 

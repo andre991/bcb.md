@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28582"
+id: "bcb:comunicado:28582"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28582"
 titulo: "Comunicado N° 28.582"
-data_publicacao: "2015-10-06"
+data: "2015-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 03, 04 e 05 de outubro de 2015"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28582"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-06"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 03, 04 e 05 de outubro de 2015"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28582"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.582
 

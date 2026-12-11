@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1379"
+id: "bcb:resolucao:1379"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1379"
 titulo: "Resolução Nº 1.379"
-data_publicacao: "1987-08-27"
+data: "1987-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL E AGROINDUSTRIAL - PROPOE QUE AS OPERACOES CONTRATADAS SOB AS CONDICOES DA RESOLUCAO 782, DE 16/12/82, CONTINUEM SUJEITAS, A PARTIR DE 01/07/87, AO REGIME DE REAJUSTE PERIODICO DE TAXAS DE JUROS - FIXACAO DAS TAXAS DE JUROS EM 55% AA PARA O CREDITO RURAL E 63% PARA O CREDITO INDUSTRIAL, PARA O PERIODO DE 01/07 A 31/12/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1379"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-08-27"
 ementa: "CREDITO RURAL E AGROINDUSTRIAL - PROPOE QUE AS OPERACOES CONTRATADAS SOB AS CONDICOES DA RESOLUCAO 782, DE 16/12/82, CONTINUEM SUJEITAS, A PARTIR DE 01/07/87, AO REGIME DE REAJUSTE PERIODICO DE TAXAS DE JUROS - FIXACAO DAS TAXAS DE JUROS EM 55% AA PARA O CREDITO RURAL E 63% PARA O CREDITO INDUSTRIAL, PARA O PERIODO DE 01/07 A 31/12/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1379"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.379
 

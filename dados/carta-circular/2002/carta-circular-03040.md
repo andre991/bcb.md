@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3040"
+id: "bcb:carta-circular:3040"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3040"
 titulo: "Carta Circular Nº 3.040"
-data_publicacao: "2002-08-30"
+data: "2002-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece procedimentos para operação de participante em regime de contingência no âmbito do Sistema de Pagamentos Brasileiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3040"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-30"
 ementa: "Esclarece procedimentos para operação de participante em regime de contingência no âmbito do Sistema de Pagamentos Brasileiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3040"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.040
 

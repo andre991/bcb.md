@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2713"
+id: "bcb:carta-circular:2713"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2713"
 titulo: "Carta Circular Nº 2.713"
-data_publicacao: "1997-01-13"
+data: "1997-01-13"
 orgao: "Banco Central do Brasil"
+resumo: "Cria, no ambito do Servico de Compensacao de Cheques e Outros Papeis, os motivos de devolucao 36 e 62 e estende os motivos 57 e 58 para utilizacao no Documento de Transferencia - DOC \"D\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2713"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-13"
 ementa: "Cria, no ambito do Servico de Compensacao de Cheques e Outros Papeis, os motivos de devolucao 36 e 62 e estende os motivos 57 e 58 para utilizacao no Documento de Transferencia - DOC \"D\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2713"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.713
 

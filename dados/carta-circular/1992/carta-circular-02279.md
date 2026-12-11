@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2279"
+id: "bcb:carta-circular:2279"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2279"
 titulo: "Carta Circular Nº 2.279"
-data_publicacao: "1992-05-26"
+data: "1992-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS TITULOS CONTABEIS CUJOS SALDOS DEVERAO SER COMPUTADOS COMO OPERACOES REALIZADAS NO MERCADO INTERBANCARIO DE CAMBIO, PARA FINS DO DISPOSTO NO ITEM II DA RESOLUCAO N. 1.556, DE 22.12.88, ALTERADA PELA RESOLUCAO N. 1.909, DE 26.02.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2279"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-05-26"
 ementa: "DIVULGA OS TITULOS CONTABEIS CUJOS SALDOS DEVERAO SER COMPUTADOS COMO OPERACOES REALIZADAS NO MERCADO INTERBANCARIO DE CAMBIO, PARA FINS DO DISPOSTO NO ITEM II DA RESOLUCAO N. 1.556, DE 22.12.88, ALTERADA PELA RESOLUCAO N. 1.909, DE 26.02.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2279"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.279
 

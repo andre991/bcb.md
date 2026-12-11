@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3785"
+id: "bcb:resolucao:3785"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3785"
 titulo: "Resolução Nº 3.785"
-data_publicacao: "2009-09-16"
+data: "2009-09-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre operações de crédito para café com recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3785"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-09-16"
 ementa: "Dispõe sobre operações de crédito para café com recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3785"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.785
 

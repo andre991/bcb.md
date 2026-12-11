@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2639"
+id: "bcb:resolucao:2639"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2639"
 titulo: "Resolução Nº 2.639"
-data_publicacao: "1999-08-25"
+data: "1999-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a aplicação de recursos das sociedades seguradoras, sociedades de capitalização e entidades abertas de previdência privada em títulos de emissão do Tesouro Nacional e/ou do Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2639"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-08-25"
 ementa: "Dispõe sobre a aplicação de recursos das sociedades seguradoras, sociedades de capitalização e entidades abertas de previdência privada em títulos de emissão do Tesouro Nacional e/ou do Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2639"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.639
 

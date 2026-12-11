@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2991"
+id: "bcb:comunicado:2991"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2991"
 titulo: "COMUNICADO N. 002991"
-data_publicacao: "1992-09-03"
+data: "1992-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TRANSACOES RELATIVAS AO \"LEILAO ELETRONICO DE CAMBIO\" INSTITUIDO PELA CIRCU- LAR N. 2.220, DE 02.09.92, E PELA CARTA-CIR- CULAR N. 2.317, DE 03.09.92,BEM COMO ESCLA- RECIMENTOS BASICOS PARA OPERACAO DA TRANSA- CAO \"PLEI650 - REGISTRO DE PROPOSTAS DO LEI- LAO - INSTITUICOES FINANCEIRAS\" NO SISBACEN, VISANDO A REALIZACAO DOS LEILOES."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2991"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-03"
 ementa: "DIVULGA AS TRANSACOES RELATIVAS AO \"LEILAO ELETRONICO DE CAMBIO\" INSTITUIDO PELA CIRCU- LAR N. 2.220, DE 02.09.92, E PELA CARTA-CIR- CULAR N. 2.317, DE 03.09.92,BEM COMO ESCLA- RECIMENTOS BASICOS PARA OPERACAO DA TRANSA- CAO \"PLEI650 - REGISTRO DE PROPOSTAS DO LEI- LAO - INSTITUICOES FINANCEIRAS\" NO SISBACEN, VISANDO A REALIZACAO DOS LEILOES."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2991"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002991
 

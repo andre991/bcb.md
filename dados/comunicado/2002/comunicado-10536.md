@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10536"
+id: "bcb:comunicado:10536"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10536"
 titulo: "COMUNICADO N. 010536"
-data_publicacao: "2002-12-17"
+data: "2002-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao no Banco Comercial e Banco de Investimento Sudameris S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10536"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-17"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao no Banco Comercial e Banco de Investimento Sudameris S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10536"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010536
 

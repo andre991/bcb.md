@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2395"
+id: "bcb:resolucao:2395"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2395"
 titulo: "Resolução Nº 2.395"
-data_publicacao: "1997-06-25"
+data: "1997-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Faculta a aplicação dos recursos captados para os fins previstos nas Resoluções nº 2.148, de 16.03.95, nº 2.170, de 30.06.95, e nº 2.312, de 05.09.96, em Nota do Tesouro Nacional, série \"D\" (NTN-D)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2395"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-25"
 ementa: "Faculta a aplicação dos recursos captados para os fins previstos nas Resoluções nº 2.148, de 16.03.95, nº 2.170, de 30.06.95, e nº 2.312, de 05.09.96, em Nota do Tesouro Nacional, série \"D\" (NTN-D)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2395"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.395
 

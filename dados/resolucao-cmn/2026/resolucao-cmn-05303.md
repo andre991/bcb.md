@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5303"
+id: "bcb:resolucao-cmn:5303"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5303"
 titulo: "Resolução CMN N° 5.303"
-data_publicacao: "2026-05-12"
+data: "2026-05-12"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera normas da Seção 9 (Impedimentos Sociais, Ambientais e Climáticos) do Capítulo 2 (Condições Básicas) do Manual de Crédito Rural – MCR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5303"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-05-12"
 ementa: "Altera normas da Seção 9 (Impedimentos Sociais, Ambientais e Climáticos) do Capítulo 2 (Condições Básicas) do Manual de Crédito Rural – MCR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5303"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.303
 

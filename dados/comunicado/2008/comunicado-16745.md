@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16745"
+id: "bcb:comunicado:16745"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16745"
 titulo: "COMUNICADO N. 016745"
-data_publicacao: "2008-04-04"
+data: "2008-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados de Mirassol e Região - Sicredi Noroeste Paulista"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16745"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-04-04"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados de Mirassol e Região - Sicredi Noroeste Paulista"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16745"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016745
 

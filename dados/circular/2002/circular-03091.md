@@ -1,15 +1,20 @@
 ---
-id: "circular-3091"
+id: "bcb:circular:3091"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3091"
 titulo: "Circular Nº 3.091"
-data_publicacao: "2002-03-01"
+data: "2002-03-01"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine as regras do recolhimento compulsório e do encaixe obrigatório sobre recursos a prazo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3091"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-01"
 ementa: "Redefine as regras do recolhimento compulsório e do encaixe obrigatório sobre recursos a prazo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3091"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.091
 

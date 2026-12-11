@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32774"
+id: "bcb:comunicado:32774"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32774"
 titulo: "Comunicado N° 32.774"
-data_publicacao: "2018-11-13"
+data: "2018-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Stone Pagamentos S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32774"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-11-13"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Stone Pagamentos S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32774"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.774
 

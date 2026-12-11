@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13488"
+id: "bcb:comunicado:13488"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13488"
 titulo: "COMUNICADO N. 013488"
-data_publicacao: "2005-06-30"
+data: "2005-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Credito Rural Pestanense, em transformação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13488"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-06-30"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Credito Rural Pestanense, em transformação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13488"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013488
 

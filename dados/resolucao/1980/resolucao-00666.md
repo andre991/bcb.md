@@ -1,15 +1,20 @@
 ---
-id: "resolucao-666"
+id: "bcb:resolucao:666"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "666"
 titulo: "Resolução Nº 666"
-data_publicacao: "1980-12-17"
+data: "1980-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "ARRENDAMENTO MERCANTIL (\"LEASING\") DE BESN DE CAPITAL PRODUZIDOS NO EXTERIOR - IMPORTACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=666"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-12-17"
 ementa: "ARRENDAMENTO MERCANTIL (\"LEASING\") DE BESN DE CAPITAL PRODUZIDOS NO EXTERIOR - IMPORTACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=666"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 666
 

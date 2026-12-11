@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-467"
+id: "bcb:resolucao-bcb:467"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "467"
 titulo: "Resolução BCB N° 467"
-data_publicacao: "2025-04-30"
+data: "2025-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 443, de 12 de dezembro de 2024, que disciplina o arranjo de pagamento do boleto, as espécies do instrumento boleto, sua emissão e formas de apresentação, bem como a forma de liquidação das transferências de fundos a ele associadas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=467"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-04-30"
 ementa: "Altera a Resolução BCB nº 443, de 12 de dezembro de 2024, que disciplina o arranjo de pagamento do boleto, as espécies do instrumento boleto, sua emissão e formas de apresentação, bem como a forma de liquidação das transferências de fundos a ele associadas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=467"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 467
 

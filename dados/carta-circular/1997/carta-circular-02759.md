@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2759"
+id: "bcb:carta-circular:2759"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2759"
 titulo: "Carta Circular Nº 2.759"
-data_publicacao: "1997-08-14"
+data: "1997-08-14"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a submissao, ao Banco Central do Brasil, de campanhas de captacao de recursos do publico."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2759"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-08-14"
 ementa: "Esclarece sobre a submissao, ao Banco Central do Brasil, de campanhas de captacao de recursos do publico."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2759"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.759
 

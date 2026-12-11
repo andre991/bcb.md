@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11798"
+id: "bcb:comunicado:11798"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11798"
 titulo: "COMUNICADO N. 011798"
-data_publicacao: "2004-01-20"
+data: "2004-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Ford S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11798"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-01-20"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Ford S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11798"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011798
 

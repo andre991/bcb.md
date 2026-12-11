@@ -1,15 +1,20 @@
 ---
-id: "circular-3315"
+id: "bcb:circular:3315"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3315"
 titulo: "Circular Nº 3.315"
-data_publicacao: "2006-02-17"
+data: "2006-02-17"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o capítulo 16 do título 1 do Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI), para atualizá-lo no tocante a Resoluções do Conselho de Segurança das Nações Unidas (CSNU)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3315"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-02-17"
 ementa: "Altera o capítulo 16 do título 1 do Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI), para atualizá-lo no tocante a Resoluções do Conselho de Segurança das Nações Unidas (CSNU)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3315"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.315
 

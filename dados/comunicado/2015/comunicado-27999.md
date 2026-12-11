@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27999"
+id: "bcb:comunicado:27999"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27999"
 titulo: "Comunicado Nº 27.999"
-data_publicacao: "2015-06-10"
+data: "2015-06-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Jamari Administradora de Consórcios Ltda.."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27999"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-06-10"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Jamari Administradora de Consórcios Ltda.."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27999"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.999
 

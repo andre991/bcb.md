@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2128"
+id: "bcb:carta-circular:2128"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2128"
 titulo: "Carta Circular Nº 2.128"
-data_publicacao: "1990-12-18"
+data: "1990-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Cria subtítulos no COSIF em decorrência do disposto na Circular nº 1.858, de 13.12.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2128"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-18"
 ementa: "Cria subtítulos no COSIF em decorrência do disposto na Circular nº 1.858, de 13.12.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2128"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.128
 

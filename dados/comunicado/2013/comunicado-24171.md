@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24171"
+id: "bcb:comunicado:24171"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24171"
 titulo: "Comunicado Nº 24.171"
-data_publicacao: "2013-07-08"
+data: "2013-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Pentágono S.A. Distribuidora de Títulos e Valores Mobiliários"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24171"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-07-08"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Pentágono S.A. Distribuidora de Títulos e Valores Mobiliários"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24171"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.171
 

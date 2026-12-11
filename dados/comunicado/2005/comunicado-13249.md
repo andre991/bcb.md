@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13249"
+id: "bcb:comunicado:13249"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13249"
 titulo: "COMUNICADO N. 013249"
-data_publicacao: "2005-04-19"
+data: "2005-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às instituições financeiras e bolsas de valores, determinação de autoridade judiciária referente à suspensão do gravame de indisponibilidade de bens de ex- administrador e/ou controlador de empresas do grupo Milbanco."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13249"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-04-19"
 ementa: "Transmite às instituições financeiras e bolsas de valores, determinação de autoridade judiciária referente à suspensão do gravame de indisponibilidade de bens de ex- administrador e/ou controlador de empresas do grupo Milbanco."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13249"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013249
 

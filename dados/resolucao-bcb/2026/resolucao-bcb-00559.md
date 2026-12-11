@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-559"
+id: "bcb:resolucao-bcb:559"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "559"
 titulo: "Resolução BCB N° 559"
-data_publicacao: "2026-04-23"
+data: "2026-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o regulamento anexo à Resolução BCB nº 1, de 12 de agosto de 2020, que institui o arranjo de pagamentos Pix e aprova o seu Regulamento, para aprimorar dispositivos relacionados ao facilitador de serviço de saque e ao ressarcimento de custos operacionais no âmbito do Pix Saque e do Pix Troco; para ajustar obrigações das instituições de pagamento não autorizadas a funcionar pelo Banco Central do Brasil; para incluir novo caso que gera perda de condição de participação; para alterar dispositivo relacionado à funcionalidade de recuperação de valores; para alterar dispositivo relacionado à notificação sobre ocorrências de descumprimento do Regulamento do Pix; para incluir dispositivo relacionado à verificação de aderência da atuação dos participantes ao Regulamento do Pix; e para alterar regras relacionadas ao Mecanismo Especial de Devolução."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=559"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-23"
 ementa: "Altera o regulamento anexo à Resolução BCB nº 1, de 12 de agosto de 2020, que institui o arranjo de pagamentos Pix e aprova o seu Regulamento, para aprimorar dispositivos relacionados ao facilitador de serviço de saque e ao ressarcimento de custos operacionais no âmbito do Pix Saque e do Pix Troco; para ajustar obrigações das instituições de pagamento não autorizadas a funcionar pelo Banco Central do Brasil; para incluir novo caso que gera perda de condição de participação; para alterar dispositivo relacionado à funcionalidade de recuperação de valores; para alterar dispositivo relacionado à notificação sobre ocorrências de descumprimento do Regulamento do Pix; para incluir dispositivo relacionado à verificação de aderência da atuação dos participantes ao Regulamento do Pix; e para alterar regras relacionadas ao Mecanismo Especial de Devolução."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=559"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 559
 

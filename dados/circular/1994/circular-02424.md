@@ -1,15 +1,20 @@
 ---
-id: "circular-2424"
+id: "bcb:circular:2424"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2424"
 titulo: "Circular Nº 2.424"
-data_publicacao: "1994-06-01"
+data: "1994-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa em ZERO a posição de câmbio exclusivamente em 29 e 30.06.94 e dispõe sobre a regularização de eventuais excessos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2424"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-01"
 ementa: "Fixa em ZERO a posição de câmbio exclusivamente em 29 e 30.06.94 e dispõe sobre a regularização de eventuais excessos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2424"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.424
 

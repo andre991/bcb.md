@@ -1,15 +1,20 @@
 ---
-id: "resolucao-47"
+id: "bcb:resolucao:47"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "47"
 titulo: "Resolução Nº 47"
-data_publicacao: "1967-02-08"
+data: "1967-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA MONETARIO NACIONAL - INSTITUICAO DO CRUZEIRO NOVO (NCR$). NCR$1,00 EQUIVALE A CR$1.000,00. DECRETO-LEI 01, DE 13/11/65. EXPOSICAO DE MOTIVOS DO PRESIDENTE DA REPUBLICA. AUTORIZACAO DAS DESPESAS COM A DIVULGACAO DO CRUZEIRO NOVO. FIXACAO DA QUANTIDADE DE CEDULAS A SEREM EMITIDAS. ESQUEMA DE RECOLHIMENTO DO DINHEIRO COM O ANTIGO PADRAO MONETARIO. DECRETO 60190, DE 08/02/67."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=47"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-02-08"
 ementa: "SISTEMA MONETARIO NACIONAL - INSTITUICAO DO CRUZEIRO NOVO (NCR$). NCR$1,00 EQUIVALE A CR$1.000,00. DECRETO-LEI 01, DE 13/11/65. EXPOSICAO DE MOTIVOS DO PRESIDENTE DA REPUBLICA. AUTORIZACAO DAS DESPESAS COM A DIVULGACAO DO CRUZEIRO NOVO. FIXACAO DA QUANTIDADE DE CEDULAS A SEREM EMITIDAS. ESQUEMA DE RECOLHIMENTO DO DINHEIRO COM O ANTIGO PADRAO MONETARIO. DECRETO 60190, DE 08/02/67."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=47"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 47
 

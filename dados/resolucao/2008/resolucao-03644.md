@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3644"
+id: "bcb:resolucao:3644"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3644"
 titulo: "Resolução Nº 3.644"
-data_publicacao: "2008-11-26"
+data: "2008-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera limite de crédito e itens financiáveis do Programa de Desenvolvimento Cooperativo para Agregação de Valor à Produção Agropecuária (Prodecoop)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3644"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-11-26"
 ementa: "Altera limite de crédito e itens financiáveis do Programa de Desenvolvimento Cooperativo para Agregação de Valor à Produção Agropecuária (Prodecoop)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3644"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.644
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1613"
+id: "bcb:resolucao:1613"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1613"
 titulo: "Resolução Nº 1.613"
-data_publicacao: "1989-06-29"
+data: "1989-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ATUALIZACAO MONETARIA DOS VALORES BASICOS DE CUSTEIO DE FEIJAO IRRIGADO, NAS REGIOES NORTE, CENTRO-OESTE, SUDESTE E SUL - SAFRA 1989."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1613"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-06-29"
 ementa: "CREDITO RURAL - ATUALIZACAO MONETARIA DOS VALORES BASICOS DE CUSTEIO DE FEIJAO IRRIGADO, NAS REGIOES NORTE, CENTRO-OESTE, SUDESTE E SUL - SAFRA 1989."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1613"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.613
 

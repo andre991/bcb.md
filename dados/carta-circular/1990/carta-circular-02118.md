@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2118"
+id: "bcb:carta-circular:2118"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2118"
 titulo: "Carta Circular Nº 2.118"
-data_publicacao: "1990-10-16"
+data: "1990-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "Solicita remessa de informações atinentes as operações da espécie."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2118"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-10-16"
 ementa: "Solicita remessa de informações atinentes as operações da espécie."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2118"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.118
 

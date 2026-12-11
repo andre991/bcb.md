@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43623"
+id: "bcb:comunicado:43623"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43623"
 titulo: "Comunicado N° 43.623"
-data_publicacao: "2025-08-06"
+data: "2025-08-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em assumir a condição de controlador, conforme consta do pedido de autorização para funcionamento de 15 de julho de 2025 (PE 292206)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43623"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-08-06"
 ementa: "Divulga nome de pessoa com interesse em assumir a condição de controlador, conforme consta do pedido de autorização para funcionamento de 15 de julho de 2025 (PE 292206)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43623"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.623
 

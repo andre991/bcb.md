@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3840"
+id: "bcb:resolucao:3840"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3840"
 titulo: "Resolução Nº 3.840"
-data_publicacao: "2010-02-25"
+data: "2010-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Promove ajustes nas normas dos créditos de investimento do Pronaf e da Linha Especial de Crédito Pronaf Mais Alimentos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3840"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-02-25"
 ementa: "Promove ajustes nas normas dos créditos de investimento do Pronaf e da Linha Especial de Crédito Pronaf Mais Alimentos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3840"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.840
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30923"
+id: "bcb:comunicado:30923"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30923"
 titulo: "Comunicado N° 30.923"
-data_publicacao: "2017-06-30"
+data: "2017-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Volkswagen S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30923"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-06-30"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Volkswagen S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30923"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.923
 

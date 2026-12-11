@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34005"
+id: "bcb:comunicado:34005"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34005"
 titulo: "Comunicado N° 34.005"
-data_publicacao: "2019-08-14"
+data: "2019-08-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga atuação do Banco Central do Brasil no mercado de câmbio por meio de oferta simultânea de dólar à vista e de contratos de swap (swap reverso)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34005"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-14"
 ementa: "Divulga atuação do Banco Central do Brasil no mercado de câmbio por meio de oferta simultânea de dólar à vista e de contratos de swap (swap reverso)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34005"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.005
 

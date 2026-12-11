@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27401"
+id: "bcb:comunicado:27401"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27401"
 titulo: "Comunicado Nº 27.401"
-data_publicacao: "2015-03-10"
+data: "2015-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 07, 08 e 09 de março de 2015"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27401"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-10"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 07, 08 e 09 de março de 2015"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27401"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.401
 

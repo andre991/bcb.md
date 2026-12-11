@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4900"
+id: "bcb:comunicado:4900"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4900"
 titulo: "COMUNICADO N. 004900"
-data_publicacao: "1995-11-30"
+data: "1995-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa de Juros de Longo Prazo - TJLP a vigorar no periodo de 01.12.95 a 29.02.96, inclusive."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4900"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-11-30"
 ementa: "Divulga a Taxa de Juros de Longo Prazo - TJLP a vigorar no periodo de 01.12.95 a 29.02.96, inclusive."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4900"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004900
 

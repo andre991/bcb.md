@@ -1,15 +1,20 @@
 ---
-id: "circular-3247"
+id: "bcb:circular:3247"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3247"
 titulo: "Circular Nº 3.247"
-data_publicacao: "2004-07-14"
+data: "2004-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a manutenção de depósitos judiciais em instituições financeiras submetidas a processo de privatização."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3247"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-07-14"
 ementa: "Dispõe sobre a manutenção de depósitos judiciais em instituições financeiras submetidas a processo de privatização."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3247"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.247
 

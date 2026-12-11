@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42257"
+id: "bcb:comunicado:42257"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42257"
 titulo: "Comunicado N° 42.257"
-data_publicacao: "2024-10-10"
+data: "2024-10-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Corretora de Câmbio, conforme consta do pedido de alteração de controle societário de 27 de junho de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42257"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-10-10"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Corretora de Câmbio, conforme consta do pedido de alteração de controle societário de 27 de junho de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42257"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.257
 

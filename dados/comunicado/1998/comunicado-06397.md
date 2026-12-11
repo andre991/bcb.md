@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6397"
+id: "bcb:comunicado:6397"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6397"
 titulo: "COMUNICADO N. 006397"
-data_publicacao: "1998-10-01"
+data: "1998-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga credenciamento de em- presa de transporte aereo in- ternacional nos termos do Comu- n i cado DECAM n. 1.025, de 10.07.87."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6397"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-10-01"
 ementa: "Divulga credenciamento de em- presa de transporte aereo in- ternacional nos termos do Comu- n i cado DECAM n. 1.025, de 10.07.87."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6397"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006397
 

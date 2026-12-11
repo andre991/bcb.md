@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-36"
+id: "bcb:resolucao-bcb:36"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "36"
 titulo: "Resolução BCB N° 36"
-data_publicacao: "2020-11-04"
+data: "2020-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.953, de 10 de julho de 2019, que institui a identificação padronizada de operações de crédito na remessa de informações ao Sistema de Informações de Créditos (SCR), de que trata a Resolução nº 4.571, de 26 de maio de 2017, e em todos os registros que identifiquem operações de crédito, realizados em entidades autorizadas a exercer as atividades de registro ou de depósito centralizado de ativos financeiros e valores mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=36"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-04"
 ementa: "Altera a Circular nº 3.953, de 10 de julho de 2019, que institui a identificação padronizada de operações de crédito na remessa de informações ao Sistema de Informações de Créditos (SCR), de que trata a Resolução nº 4.571, de 26 de maio de 2017, e em todos os registros que identifiquem operações de crédito, realizados em entidades autorizadas a exercer as atividades de registro ou de depósito centralizado de ativos financeiros e valores mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=36"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 36
 

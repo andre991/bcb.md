@@ -1,15 +1,20 @@
 ---
-id: "circular-2971"
+id: "bcb:circular:2971"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2971"
 titulo: "Circular Nº 2.971"
-data_publicacao: "2000-03-17"
+data: "2000-03-17"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta as Resoluções nº 2.644, de 1999, nº 2.694 e nº 2.695, ambas de 2000, e divulga o Regulamento sobre Contas em Moedas Estrangeiras no País."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2971"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-03-17"
 ementa: "Regulamenta as Resoluções nº 2.644, de 1999, nº 2.694 e nº 2.695, ambas de 2000, e divulga o Regulamento sobre Contas em Moedas Estrangeiras no País."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2971"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.971
 

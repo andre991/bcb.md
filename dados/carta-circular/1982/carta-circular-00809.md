@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-809"
+id: "bcb:carta-circular:809"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "809"
 titulo: "Carta Circular Nº 809"
-data_publicacao: "1982-10-04"
+data: "1982-10-04"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA QUE FORAM EFETUADAS ALTERACOES NO REGULAMENTO DO PROGRAMA NACIONAL DO ALCOOL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=809"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-10-04"
 ementa: "COMUNICA QUE FORAM EFETUADAS ALTERACOES NO REGULAMENTO DO PROGRAMA NACIONAL DO ALCOOL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=809"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 809
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3536"
+id: "bcb:resolucao:3536"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3536"
 titulo: "Resolução Nº 3.536"
-data_publicacao: "2008-01-31"
+data: "2008-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "CONTINGENCIAMENTO DE CRÉDITO AO SETOR PÚBLICO. Altera o art. 9º-J da Resolução nº 2.827, de 30 de março de 2001, acrescentado pela Resolução nº 3.453, de 26 de abril de 2007. Amplia limite para a contratação de operações de crédito no âmbito do Programa Caminho da Escola."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3536"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-01-31"
 ementa: "CONTINGENCIAMENTO DE CRÉDITO AO SETOR PÚBLICO. Altera o art. 9º-J da Resolução nº 2.827, de 30 de março de 2001, acrescentado pela Resolução nº 3.453, de 26 de abril de 2007. Amplia limite para a contratação de operações de crédito no âmbito do Programa Caminho da Escola."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3536"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.536
 

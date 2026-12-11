@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3896"
+id: "bcb:resolucao:3896"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3896"
 titulo: "Resolução Nº 3.896"
-data_publicacao: "2010-08-17"
+data: "2010-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "Institui, no âmbito do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), o Programa para Redução da Emissão de Gases de Efeito Estufa na Agricultura (Programa ABC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3896"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-17"
 ementa: "Institui, no âmbito do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), o Programa para Redução da Emissão de Gases de Efeito Estufa na Agricultura (Programa ABC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3896"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.896
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-153"
+id: "bcb:resolucao-bcb:153"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "153"
 titulo: "Resolução BCB N° 153"
-data_publicacao: "2021-10-07"
+data: "2021-10-07"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivos do Regulamento anexo à Resolução BCB nº 105, 9 de junho de 2021, que disciplina o funcionamento do Sistema de Transferência de Reservas (STR), da conta Reservas Bancárias e da Conta de Liquidação no Banco Central do Brasil, em razão da instituição das novas Linhas Financeiras de Liquidez (LFL)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=153"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-07"
 ementa: "Altera dispositivos do Regulamento anexo à Resolução BCB nº 105, 9 de junho de 2021, que disciplina o funcionamento do Sistema de Transferência de Reservas (STR), da conta Reservas Bancárias e da Conta de Liquidação no Banco Central do Brasil, em razão da instituição das novas Linhas Financeiras de Liquidez (LFL)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=153"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 153
 

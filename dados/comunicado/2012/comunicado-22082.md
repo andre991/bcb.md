@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22082"
+id: "bcb:comunicado:22082"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22082"
 titulo: "Comunicado Nº 22.082"
-data_publicacao: "2012-03-05"
+data: "2012-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Mútuo dos Profissionais da Área da Saúde e dos Pequenos Empresários, Microempresários e Microempreendedores da Região Centro Oeste Paulista - Sicredi Centro Oeste SP, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22082"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-05"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Mútuo dos Profissionais da Área da Saúde e dos Pequenos Empresários, Microempresários e Microempreendedores da Região Centro Oeste Paulista - Sicredi Centro Oeste SP, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22082"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.082
 

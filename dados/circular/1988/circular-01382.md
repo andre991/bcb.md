@@ -1,15 +1,20 @@
 ---
-id: "circular-1382"
+id: "bcb:circular:1382"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1382"
 titulo: "Circular Nº 1.382"
-data_publicacao: "1988-11-30"
+data: "1988-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "OTN - DIVULGACAO DO VALOR NOMINAL MENSAL - DEZEMBRO DE 1988 - ITEM V DA RESOLUCAO 1338, DE 15/06/87 - 1,26919960."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1382"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-11-30"
 ementa: "OTN - DIVULGACAO DO VALOR NOMINAL MENSAL - DEZEMBRO DE 1988 - ITEM V DA RESOLUCAO 1338, DE 15/06/87 - 1,26919960."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1382"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.382
 

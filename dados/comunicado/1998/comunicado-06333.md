@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6333"
+id: "bcb:comunicado:6333"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6333"
 titulo: "COMUNICADO N. 006333"
-data_publicacao: "1998-08-26"
+data: "1998-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores a incidencia da indisponibilidade sobre os bens dos ex-administradores do CONSORCIO NACIONAL CODIVE LTDA., em falencia."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6333"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-26"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores a incidencia da indisponibilidade sobre os bens dos ex-administradores do CONSORCIO NACIONAL CODIVE LTDA., em falencia."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6333"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006333
 

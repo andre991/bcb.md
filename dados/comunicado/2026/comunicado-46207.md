@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46207"
+id: "bcb:comunicado:46207"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46207"
 titulo: "Comunicado N° 46.207"
-data_publicacao: "2026-10-29"
+data: "2026-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga informações complementares acerca dos subcenários de utilização das mensagens de afastamento de sigilo bancário do Catálogo 5.13 do CCS (mensagens CCS0011 e CCS0012), para contemplar o envio das informações solicitadas por meio do Sistema de Transferência de Arquivos (STA). Substituição da hashtag #extratoMovimentacaoCartaCircular3454 por #extratoMovimentacaoSimba e da hashtag #SaldoPis por #SaldoPisFGTS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46207"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-10-29"
 ementa: "Divulga informações complementares acerca dos subcenários de utilização das mensagens de afastamento de sigilo bancário do Catálogo 5.13 do CCS (mensagens CCS0011 e CCS0012), para contemplar o envio das informações solicitadas por meio do Sistema de Transferência de Arquivos (STA). Substituição da hashtag #extratoMovimentacaoCartaCircular3454 por #extratoMovimentacaoSimba e da hashtag #SaldoPis por #SaldoPisFGTS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46207"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.207
 

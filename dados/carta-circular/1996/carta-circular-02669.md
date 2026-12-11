@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2669"
+id: "bcb:carta-circular:2669"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2669"
 titulo: "Carta Circular Nº 2.669"
-data_publicacao: "1996-07-16"
+data: "1996-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispoe sobre os encargos financeiros aplicaveis aos financiamentos do PRONAGRI no periodo de 01.07.96 a 31.12.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2669"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-07-16"
 ementa: "Dispoe sobre os encargos financeiros aplicaveis aos financiamentos do PRONAGRI no periodo de 01.07.96 a 31.12.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2669"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.669
 

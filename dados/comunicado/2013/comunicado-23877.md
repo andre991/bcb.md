@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23877"
+id: "bcb:comunicado:23877"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23877"
 titulo: "Comunicado Nº 23.877"
-data_publicacao: "2013-05-06"
+data: "2013-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargos de administração no Banco Votorantim S.A., na BV Financeira S.A. - Crédito, Financiamento e Investimento, na BV Leasing - Arrendamento Mercantil S.A., na Votorantim Corretora de Títulos e Valores Mobiliários Ltda. e na Votorantim Asset Management Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23877"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-06"
 ementa: "Divulga Declaração de Propósito de pretendente a cargos de administração no Banco Votorantim S.A., na BV Financeira S.A. - Crédito, Financiamento e Investimento, na BV Leasing - Arrendamento Mercantil S.A., na Votorantim Corretora de Títulos e Valores Mobiliários Ltda. e na Votorantim Asset Management Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23877"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.877
 

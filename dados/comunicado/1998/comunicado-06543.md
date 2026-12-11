@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6543"
+id: "bcb:comunicado:6543"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6543"
 titulo: "COMUNICADO N. 006543"
-data_publicacao: "1998-12-29"
+data: "1998-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao do Liquidante da CIA. INSS DE SEGURIDADE SOCIAL - Em Liquidacao Extrajudicial - a respeito da incidencia de indisponibilidade sobre os bens dos ex- administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6543"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-12-29"
 ementa: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao do Liquidante da CIA. INSS DE SEGURIDADE SOCIAL - Em Liquidacao Extrajudicial - a respeito da incidencia de indisponibilidade sobre os bens dos ex- administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6543"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006543
 

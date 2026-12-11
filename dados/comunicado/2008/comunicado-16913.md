@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16913"
+id: "bcb:comunicado:16913"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16913"
 titulo: "COMUNICADO N. 016913"
-data_publicacao: "2008-05-20"
+data: "2008-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica orientações sobre a prestação de informações relativas à escolha da metodologia de apuração da parcela de capital para cobertura de Risco Operacional (Popr), de que trata a Circular nº 3.383, de 2008."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16913"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-20"
 ementa: "Comunica orientações sobre a prestação de informações relativas à escolha da metodologia de apuração da parcela de capital para cobertura de Risco Operacional (Popr), de que trata a Circular nº 3.383, de 2008."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16913"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016913
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1703"
+id: "bcb:circular:1703"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1703"
 titulo: "Circular Nº 1.703"
-data_publicacao: "1990-05-02"
+data: "1990-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - DEPOSITOS VOLUNTARIOS MANTIDOS NO BANCO CENTRAL COM BASE NA CAPTACAO DE DEPOSITOS EM CADERNETA DE POUPANCA - FIXACAO DE NORMAS PARA CONVERSAO E AJUSTES - FORMULAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1703"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-02"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - DEPOSITOS VOLUNTARIOS MANTIDOS NO BANCO CENTRAL COM BASE NA CAPTACAO DE DEPOSITOS EM CADERNETA DE POUPANCA - FIXACAO DE NORMAS PARA CONVERSAO E AJUSTES - FORMULAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1703"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.703
 

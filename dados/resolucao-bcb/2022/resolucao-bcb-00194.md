@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-194"
+id: "bcb:resolucao-bcb:194"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "194"
 titulo: "Resolução BCB N° 194"
-data_publicacao: "2022-02-24"
+data: "2022-02-24"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece regras e critérios a serem adotados na execução dos serviços de saneamento do meio circulante pela instituição Custodiante e instituições autorizadas pelo Banco Central do Brasil que realizam operações de meio circulante, detentoras de conta Reservas Bancárias ou de Conta de Liquidação."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=194"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-02-24"
 ementa: "Estabelece regras e critérios a serem adotados na execução dos serviços de saneamento do meio circulante pela instituição Custodiante e instituições autorizadas pelo Banco Central do Brasil que realizam operações de meio circulante, detentoras de conta Reservas Bancárias ou de Conta de Liquidação."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=194"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 194
 

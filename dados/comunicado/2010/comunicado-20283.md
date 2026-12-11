@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20283"
+id: "bcb:comunicado:20283"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20283"
 titulo: "COMUNICADO N. 020283"
-data_publicacao: "2010-11-04"
+data: "2010-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga novo código de empreendimento para registro de operações de crédito rural no Recor."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20283"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-04"
 ementa: "Divulga novo código de empreendimento para registro de operações de crédito rural no Recor."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20283"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020283
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-107"
+id: "bcb:circular:107"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "107"
 titulo: "Circular Nº 107"
-data_publicacao: "1967-12-18"
+data: "1967-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "NORMAS PARA APLICACAO AOS PROCESSOS DAS COOPERATIVAS DE CREDITO E MISTAS COM SECAO DE CREDITO - ATUALIZACAO DO ANEXO II DA CIRCULAR, 45, DE 06/07/66. PROPOE SEJA PROIBIDA A PARTICIPACAO DE CONJUGES EM ORGAOS DE ADMINISTRACAO E FISCALIZACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=107"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-12-18"
 ementa: "NORMAS PARA APLICACAO AOS PROCESSOS DAS COOPERATIVAS DE CREDITO E MISTAS COM SECAO DE CREDITO - ATUALIZACAO DO ANEXO II DA CIRCULAR, 45, DE 06/07/66. PROPOE SEJA PROIBIDA A PARTICIPACAO DE CONJUGES EM ORGAOS DE ADMINISTRACAO E FISCALIZACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=107"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 107
 

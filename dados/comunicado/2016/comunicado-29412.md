@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29412"
+id: "bcb:comunicado:29412"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29412"
 titulo: "Comunicado N° 29.412"
-data_publicacao: "2016-04-26"
+data: "2016-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Cooperativo do Brasil S.A. Bancoob."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29412"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-04-26"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Cooperativo do Brasil S.A. Bancoob."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29412"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.412
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3323"
+id: "bcb:comunicado:3323"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3323"
 titulo: "COMUNICADO N. 003323"
-data_publicacao: "1993-05-20"
+data: "1993-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA O VALOR DA UNIDADE DE REFERENCIA RURAL E AGROINDUSTRIAL (UREF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3323"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-05-20"
 ementa: "FIXA O VALOR DA UNIDADE DE REFERENCIA RURAL E AGROINDUSTRIAL (UREF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3323"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003323
 

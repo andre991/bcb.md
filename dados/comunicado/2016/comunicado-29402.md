@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29402"
+id: "bcb:comunicado:29402"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29402"
 titulo: "Comunicado N° 29.402"
-data_publicacao: "2016-04-22"
+data: "2016-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento de Alagoas S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29402"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-04-22"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento de Alagoas S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29402"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.402
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-785"
+id: "bcb:circular:785"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "785"
 titulo: "Circular Nº 785"
-data_publicacao: "1983-06-13"
+data: "1983-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO (PRODUEX) - AS OPERACOES REALIZADAS ATE 31/12/83 FICARAO SUJEITAS AO CUSTO TOTAL DE ATE 60% AO ANO, IRREAJUSTAVEL, NO CURSO DA OPERACAO - REVOGACAO DOS ITENS VIII E XI DA RESOLUCAO 674, DE 22/01/81."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=785"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-06-13"
 ementa: "PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO (PRODUEX) - AS OPERACOES REALIZADAS ATE 31/12/83 FICARAO SUJEITAS AO CUSTO TOTAL DE ATE 60% AO ANO, IRREAJUSTAVEL, NO CURSO DA OPERACAO - REVOGACAO DOS ITENS VIII E XI DA RESOLUCAO 674, DE 22/01/81."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=785"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 785
 

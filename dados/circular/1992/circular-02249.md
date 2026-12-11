@@ -1,15 +1,20 @@
 ---
-id: "circular-2249"
+id: "bcb:circular:2249"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2249"
 titulo: "Circular Nº 2.249"
-data_publicacao: "1992-11-13"
+data: "1992-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO. MERCADO DE CÂMBIO DE TAXAS FLUTUANTES ATUALIZAÇÃO Nº 24."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2249"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-11-13"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO. MERCADO DE CÂMBIO DE TAXAS FLUTUANTES ATUALIZAÇÃO Nº 24."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2249"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.249
 

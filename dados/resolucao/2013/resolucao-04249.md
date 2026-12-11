@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4249"
+id: "bcb:resolucao:4249"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4249"
 titulo: "Resolução Nº 4.249"
-data_publicacao: "2013-07-16"
+data: "2013-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a documentação exigida para concessão de crédito rural em municípios do bioma Amazônia em substituição ao Certificado de Cadastro de Imóvel Rural (CCIR) e ajustes nas normas gerais do crédito rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4249"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-07-16"
 ementa: "Dispõe sobre a documentação exigida para concessão de crédito rural em municípios do bioma Amazônia em substituição ao Certificado de Cadastro de Imóvel Rural (CCIR) e ajustes nas normas gerais do crédito rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4249"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.249
 

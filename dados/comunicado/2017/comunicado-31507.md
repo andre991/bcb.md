@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31507"
+id: "bcb:comunicado:31507"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31507"
 titulo: "Comunicado N° 31.507"
-data_publicacao: "2017-12-22"
+data: "2017-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a cessação da liquidação extrajudicial da Cooperativa de Crédito Rural Horizontes Novos de Novo Sarandi - Crehnor Sarandi"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31507"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-22"
 ementa: "Comunica a cessação da liquidação extrajudicial da Cooperativa de Crédito Rural Horizontes Novos de Novo Sarandi - Crehnor Sarandi"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31507"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.507
 

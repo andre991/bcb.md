@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-451"
+id: "bcb:ato-do-presidente:451"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "451"
 titulo: "ATO-PRESI N. 000451"
-data_publicacao: "1996-01-03"
+data: "1996-01-03"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. ZENOBIO LINS ARAGAO das funcoes de liquidante da BANDERN CREDITO IMOBILIARIO S.A., em liqui- dacao extrajudicial e com sede em Natal (RN);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=451"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-03"
 ementa: "I - dispensar o Sr. ZENOBIO LINS ARAGAO das funcoes de liquidante da BANDERN CREDITO IMOBILIARIO S.A., em liqui- dacao extrajudicial e com sede em Natal (RN);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=451"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000451
 

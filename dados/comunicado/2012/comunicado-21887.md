@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21887"
+id: "bcb:comunicado:21887"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21887"
 titulo: "COMUNICADO N. 021887"
-data_publicacao: "2012-01-11"
+data: "2012-01-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de agência de turismo cuja autorização para operar no mercado de câmbio perderá a validade em 23 de janeiro de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21887"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-01-11"
 ementa: "Divulga nome de agência de turismo cuja autorização para operar no mercado de câmbio perderá a validade em 23 de janeiro de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21887"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021887
 

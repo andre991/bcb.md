@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-229"
+id: "bcb:resolucao-bcb:229"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "229"
 titulo: "Resolução BCB N° 229"
-data_publicacao: "2022-05-12"
+data: "2022-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos para o cálculo da parcela dos ativos ponderados pelo risco (RWA) referente às exposições ao risco de crédito sujeitas ao cálculo do requerimento de capital mediante abordagem padronizada (RWACPAD), de que tratam a Resolução CMN nº 4.958, de 21 de outubro de 2021, e a Resolução BCB nº 200, de 11 de março de 2022"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=229"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-05-12"
 ementa: "Estabelece os procedimentos para o cálculo da parcela dos ativos ponderados pelo risco (RWA) referente às exposições ao risco de crédito sujeitas ao cálculo do requerimento de capital mediante abordagem padronizada (RWACPAD), de que tratam a Resolução CMN nº 4.958, de 21 de outubro de 2021, e a Resolução BCB nº 200, de 11 de março de 2022"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=229"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 229
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21317"
+id: "bcb:comunicado:21317"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21317"
 titulo: "COMUNICADO N. 021317"
-data_publicacao: "2011-07-29"
+data: "2011-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a inclusão de pasta temporária no Manual de Crédito Rural (MCR) com normas sobre o Funcafé vigentes a partir de 1º de setembro de 2011 (MCR 9) - Resolução nº 3.995, de 2011."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21317"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-07-29"
 ementa: "Comunica a inclusão de pasta temporária no Manual de Crédito Rural (MCR) com normas sobre o Funcafé vigentes a partir de 1º de setembro de 2011 (MCR 9) - Resolução nº 3.995, de 2011."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21317"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021317
 

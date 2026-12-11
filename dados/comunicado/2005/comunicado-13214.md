@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13214"
+id: "bcb:comunicado:13214"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13214"
 titulo: "COMUNICADO N. 013214"
-data_publicacao: "2005-04-11"
+data: "2005-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito Rural de Faxinal do Soturno - Sicredi Faxinal do Soturno"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13214"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-04-11"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito Rural de Faxinal do Soturno - Sicredi Faxinal do Soturno"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13214"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013214
 

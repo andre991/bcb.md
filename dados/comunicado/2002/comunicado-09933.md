@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9933"
+id: "bcb:comunicado:9933"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9933"
 titulo: "COMUNICADO N. 009933"
-data_publicacao: "2002-08-22"
+data: "2002-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA RESULTADO DO LEILÃO DE VENDA CONJUGADO COM LEILÃO DE COM- PRA DE MOEDA ESTRANGEIRA NO MERCADO INTERBANCÁRIO DE CÂMBIO"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9933"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-22"
 ementa: "DIVULGA RESULTADO DO LEILÃO DE VENDA CONJUGADO COM LEILÃO DE COM- PRA DE MOEDA ESTRANGEIRA NO MERCADO INTERBANCÁRIO DE CÂMBIO"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9933"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009933
 

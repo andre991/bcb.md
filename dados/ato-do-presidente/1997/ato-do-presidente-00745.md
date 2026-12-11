@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-745"
+id: "bcb:ato-do-presidente:745"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "745"
 titulo: "ATO-PRESI N. 000745"
-data_publicacao: "1997-09-24"
+data: "1997-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, pelo prazo de 06 (seis) meses, o regime de intervencao, decretado pelo Ato PRESI n. 654 de 26.03.97, publicado no Diario Ofi- cial da Uniao de 27.03.97, na FUNDACAO BAMERINDUS DE ASSISTENCIA SO- CIAL (CGC n. 75.058.990/0001-18), com sede em Curitiba (PR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=745"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-24"
 ementa: "prorrogar, pelo prazo de 06 (seis) meses, o regime de intervencao, decretado pelo Ato PRESI n. 654 de 26.03.97, publicado no Diario Ofi- cial da Uniao de 27.03.97, na FUNDACAO BAMERINDUS DE ASSISTENCIA SO- CIAL (CGC n. 75.058.990/0001-18), com sede em Curitiba (PR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=745"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000745
 

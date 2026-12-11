@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-251"
+id: "bcb:ato-de-diretor:251"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "251"
 titulo: "ATO-DE-DIRETOR N. 000251"
-data_publicacao: "2003-06-13"
+data: "2003-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "I - nomear, para proceder a INQUÉRITO na empresa BELA VISTA ADMINISTRADORA DE CONSÓRCIOS LTDA. - Em liquidação extrajudicial - (CNPJ 90.862.921/0001-56), com sede em Santa Rosa (RS), COMISSÃO composta por Adão Chaves da Silva (matrícula 0.088.160 0), na função de Presidente, Luis Fernando Trasel (matrícula 6.365.475-X), na função de Relator, e José Francisco Pitthan (matrícula 5.187.078-9), como Secretário, todos funcionários do Banco Central do Brasil;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=251"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-06-13"
 ementa: "I - nomear, para proceder a INQUÉRITO na empresa BELA VISTA ADMINISTRADORA DE CONSÓRCIOS LTDA. - Em liquidação extrajudicial - (CNPJ 90.862.921/0001-56), com sede em Santa Rosa (RS), COMISSÃO composta por Adão Chaves da Silva (matrícula 0.088.160 0), na função de Presidente, Luis Fernando Trasel (matrícula 6.365.475-X), na função de Relator, e José Francisco Pitthan (matrícula 5.187.078-9), como Secretário, todos funcionários do Banco Central do Brasil;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=251"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000251
 

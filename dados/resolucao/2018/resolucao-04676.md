@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4676"
+id: "bcb:resolucao:4676"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4676"
 titulo: "Resolução N° 4.676"
-data_publicacao: "2018-07-31"
+data: "2018-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE), do Sistema Financeiro da Habitação (SFH) e do Sistema de Financiamento Imobiliário (SFI), as condições gerais e os critérios para contratação de financiamento imobiliário pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil e disciplina o direcionamento dos recursos captados em depósitos de poupança."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4676"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-07-31"
 ementa: "Dispõe sobre os integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE), do Sistema Financeiro da Habitação (SFH) e do Sistema de Financiamento Imobiliário (SFI), as condições gerais e os critérios para contratação de financiamento imobiliário pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil e disciplina o direcionamento dos recursos captados em depósitos de poupança."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4676"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.676
 

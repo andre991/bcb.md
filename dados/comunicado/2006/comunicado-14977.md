@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14977"
+id: "bcb:comunicado:14977"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14977"
 titulo: "COMUNICADO N. 014977"
-data_publicacao: "2006-10-18"
+data: "2006-10-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o lançamento de moedas de prata em comemoração ao centenário do vôo do 14 Bis."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14977"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-10-18"
 ementa: "Divulga o lançamento de moedas de prata em comemoração ao centenário do vôo do 14 Bis."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14977"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014977
 

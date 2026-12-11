@@ -1,15 +1,20 @@
 ---
-id: "circular-801"
+id: "bcb:circular:801"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "801"
 titulo: "Circular Nº 801"
-data_publicacao: "1983-07-20"
+data: "1983-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DA SAFRA CAFEEIRA 1983/1984 - DIRETRIZES E PROGRAMAS - FIXACAO DOS PRECOS OFICIAIS DE GARANTIA E ESQUEMAS FINANCEIROS - CIRCULAR 801, DE 20/07/83. VER VOTO CMN 439/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=801"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-07-20"
 ementa: "PLANO DA SAFRA CAFEEIRA 1983/1984 - DIRETRIZES E PROGRAMAS - FIXACAO DOS PRECOS OFICIAIS DE GARANTIA E ESQUEMAS FINANCEIROS - CIRCULAR 801, DE 20/07/83. VER VOTO CMN 439/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=801"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 801
 

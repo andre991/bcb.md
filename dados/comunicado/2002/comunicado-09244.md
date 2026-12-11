@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9244"
+id: "bcb:comunicado:9244"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9244"
 titulo: "COMUNICADO N. 009244"
-data_publicacao: "2002-02-07"
+data: "2002-02-07"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alteracao na forma do envio das informacoes para lancamentos de recolhi- mento de tributos ao Tesouro Nacional."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9244"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-02-07"
 ementa: "Comunica alteracao na forma do envio das informacoes para lancamentos de recolhi- mento de tributos ao Tesouro Nacional."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9244"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009244
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19032"
+id: "bcb:comunicado:19032"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19032"
 titulo: "COMUNICADO N. 019032"
-data_publicacao: "2009-10-30"
+data: "2009-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Daycoval S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19032"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-10-30"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Daycoval S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19032"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019032
 

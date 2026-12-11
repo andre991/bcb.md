@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6471"
+id: "bcb:comunicado:6471"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6471"
 titulo: "COMUNICADO N. 006471"
-data_publicacao: "1998-11-17"
+data: "1998-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento do inquerito procedido na APLICAP S.A. CORRETORA DE VALORES MOBILIARIOS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6471"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-11-17"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento do inquerito procedido na APLICAP S.A. CORRETORA DE VALORES MOBILIARIOS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6471"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006471
 

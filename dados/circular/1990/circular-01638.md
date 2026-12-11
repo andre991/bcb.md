@@ -1,15 +1,20 @@
 ---
-id: "circular-1638"
+id: "bcb:circular:1638"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1638"
 titulo: "Circular Nº 1.638"
-data_publicacao: "1990-03-29"
+data: "1990-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - CONTINGENCIAMENTO DO CREDITO - EXCLUSAO DO COMPUTO DAS OPERACOES CONTINGENCIADAS PELA RESOLUCAO 1566, DE 16/01/89 - DAS OPERACOES DE FINANCIAMENTO DE FOLHA DE PAGAMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1638"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-29"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - CONTINGENCIAMENTO DO CREDITO - EXCLUSAO DO COMPUTO DAS OPERACOES CONTINGENCIADAS PELA RESOLUCAO 1566, DE 16/01/89 - DAS OPERACOES DE FINANCIAMENTO DE FOLHA DE PAGAMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1638"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.638
 

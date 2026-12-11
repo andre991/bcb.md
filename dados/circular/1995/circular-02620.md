@@ -1,15 +1,20 @@
 ---
-id: "circular-2620"
+id: "bcb:circular:2620"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2620"
 titulo: "Circular Nº 2.620"
-data_publicacao: "1995-09-27"
+data: "1995-09-27"
 orgao: "Banco Central do Brasil"
+resumo: "Define prazo para manutenção de documentos à disposição do Banco Central, relativos aos recolhimentos compulsórios/encaixes obrigatórios e aos depósitos obrigatórios de fundos de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2620"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-27"
 ementa: "Define prazo para manutenção de documentos à disposição do Banco Central, relativos aos recolhimentos compulsórios/encaixes obrigatórios e aos depósitos obrigatórios de fundos de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2620"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.620
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3348"
+id: "bcb:carta-circular:3348"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3348"
 titulo: "Carta Circular Nº 3.348"
-data_publicacao: "2008-10-31"
+data: "2008-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a remessa das informações relativas às operações de consórcio de que tratam a Circular nº 3.394 e a Carta Circular nº 3.335, de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3348"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-10-31"
 ementa: "Esclarece sobre a remessa das informações relativas às operações de consórcio de que tratam a Circular nº 3.394 e a Carta Circular nº 3.335, de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3348"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.348
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12180"
+id: "bcb:comunicado:12180"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12180"
 titulo: "COMUNICADO N. 012180"
-data_publicacao: "2004-05-25"
+data: "2004-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica o início da fase de produção assistida do Sistema de Informações de Crédito - SCR e esclarece quanto à transição do sistema Central de Risco de Crédito para o SCR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12180"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-05-25"
 ementa: "Comunica o início da fase de produção assistida do Sistema de Informações de Crédito - SCR e esclarece quanto à transição do sistema Central de Risco de Crédito para o SCR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12180"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012180
 

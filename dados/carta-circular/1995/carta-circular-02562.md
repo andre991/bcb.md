@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2562"
+id: "bcb:carta-circular:2562"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2562"
 titulo: "Carta Circular Nº 2.562"
-data_publicacao: "1995-07-18"
+data: "1995-07-18"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da classificação contábil de ações adquiridas de empresas privatizadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2562"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-07-18"
 ementa: "Esclarece acerca da classificação contábil de ações adquiridas de empresas privatizadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2562"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.562
 

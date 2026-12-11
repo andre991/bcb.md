@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30950"
+id: "bcb:comunicado:30950"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30950"
 titulo: "Comunicado N° 30.950"
-data_publicacao: "2017-07-06"
+data: "2017-07-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito, Poupança e Investimento Sul Riograndense Sicredi União Metropolitana RS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30950"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-07-06"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito, Poupança e Investimento Sul Riograndense Sicredi União Metropolitana RS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30950"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.950
 

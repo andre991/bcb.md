@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13216"
+id: "bcb:comunicado:13216"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13216"
 titulo: "COMUNICADO N. 013216"
-data_publicacao: "2005-04-12"
+data: "2005-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a indisponibilidade das transações de consulta da Central de Risco de Crédito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13216"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-04-12"
 ementa: "Comunica a indisponibilidade das transações de consulta da Central de Risco de Crédito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13216"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013216
 

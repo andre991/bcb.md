@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17638"
+id: "bcb:comunicado:17638"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17638"
 titulo: "COMUNICADO N. 017638"
-data_publicacao: "2008-11-05"
+data: "2008-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa eleita para cargo de órgão estatutário de instituição financeira."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17638"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-11-05"
 ementa: "Divulga nome aprovado de pessoa eleita para cargo de órgão estatutário de instituição financeira."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17638"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017638
 

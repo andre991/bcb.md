@@ -1,15 +1,20 @@
 ---
-id: "circular-743"
+id: "bcb:circular:743"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "743"
 titulo: "Circular Nº 743"
-data_publicacao: "1982-11-10"
+data: "1982-11-10"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a revogação das Circulares BCB ns. 178/1972, 179/1972, 240/1974, 309/1976, 344/1977, 438/1979, 500/1980, 579/1980, 633/1981, 691/1982."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=743"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-11-10"
 ementa: "Comunica a revogação das Circulares BCB ns. 178/1972, 179/1972, 240/1974, 309/1976, 344/1977, 438/1979, 500/1980, 579/1980, 633/1981, 691/1982."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=743"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 743
 

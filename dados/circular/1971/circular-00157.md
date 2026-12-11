@@ -1,15 +1,20 @@
 ---
-id: "circular-157"
+id: "bcb:circular:157"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "157"
 titulo: "Circular Nº 157"
-data_publicacao: "1971-03-30"
+data: "1971-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "COMERCIALIZACAO DE BOVINOS - PRORROGA POR 360 DIAS O PAGAMENTO DE NPR OU DUPLICATAS RURAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=157"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-03-30"
 ementa: "COMERCIALIZACAO DE BOVINOS - PRORROGA POR 360 DIAS O PAGAMENTO DE NPR OU DUPLICATAS RURAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=157"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 157
 

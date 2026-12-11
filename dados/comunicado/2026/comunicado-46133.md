@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46133"
+id: "bcb:comunicado:46133"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46133"
 titulo: "Comunicado N° 46.133"
-data_publicacao: "2026-10-16"
+data: "2026-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de banco múltiplo, conforme consta do pedido de autorização para funcionamento de 28 de abril de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46133"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-10-16"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de banco múltiplo, conforme consta do pedido de autorização para funcionamento de 28 de abril de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46133"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.133
 

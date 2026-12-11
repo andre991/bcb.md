@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2158"
+id: "bcb:carta-circular:2158"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2158"
 titulo: "Carta Circular Nº 2.158"
-data_publicacao: "1991-04-04"
+data: "1991-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "SOLICITA INFORMACOES A RESPEITO DE CERTIFICADOS DE DEPOSITO BANCARIO COLOCADOS A PARTIR DE 01/03/91, INCLUSIVE, E QUE RETORNARAM A CARTEIRA DA INSTITUICAO FINANCEIRA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2158"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-04"
 ementa: "SOLICITA INFORMACOES A RESPEITO DE CERTIFICADOS DE DEPOSITO BANCARIO COLOCADOS A PARTIR DE 01/03/91, INCLUSIVE, E QUE RETORNARAM A CARTEIRA DA INSTITUICAO FINANCEIRA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2158"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.158
 

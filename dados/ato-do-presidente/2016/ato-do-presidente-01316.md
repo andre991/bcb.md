@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1316"
+id: "bcb:ato-do-presidente:1316"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1316"
 titulo: "Ato do Presidente N° 1.316"
-data_publicacao: "2016-01-06"
+data: "2016-01-06"
 orgao: "Banco Central do Brasil"
+resumo: "Declara cessada a liquidação extrajudicial da Cooperativa de Economia e Crédito Mútuo dos Comerciários de Iguatama Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1316"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-01-06"
 ementa: "Declara cessada a liquidação extrajudicial da Cooperativa de Economia e Crédito Mútuo dos Comerciários de Iguatama Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1316"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.316
 

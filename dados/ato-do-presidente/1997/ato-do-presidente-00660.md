@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-660"
+id: "bcb:ato-do-presidente:660"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "660"
 titulo: "ATO-PRESI N. 000660"
-data_publicacao: "1997-04-03"
+data: "1997-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 17.06.91, publicado no Diario Oficial da Uniao de 18.06.91, a COOPERATIVA DE CREDITO DOS PLANTADO- RES DE CANA DE PERNAMBUCO LTDA. (CGC n. 10.853.810/0001-44), com sede em Recife (PE);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=660"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-04-03"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 17.06.91, publicado no Diario Oficial da Uniao de 18.06.91, a COOPERATIVA DE CREDITO DOS PLANTADO- RES DE CANA DE PERNAMBUCO LTDA. (CGC n. 10.853.810/0001-44), com sede em Recife (PE);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=660"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000660
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-942"
+id: "bcb:ato-do-presidente:942"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "942"
 titulo: "ATO-PRESI N. 000942"
-data_publicacao: "2001-10-05"
+data: "2001-10-05"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 860, de 02.06.99, publicado no Diário Oficial da União de 04.06.99, a FROTA DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA. (CNPJ 17.330.689/0001-15), com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=942"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-10-05"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 860, de 02.06.99, publicado no Diário Oficial da União de 04.06.99, a FROTA DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA. (CNPJ 17.330.689/0001-15), com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=942"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000942
 

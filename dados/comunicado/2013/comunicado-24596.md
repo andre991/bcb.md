@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24596"
+id: "bcb:comunicado:24596"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24596"
 titulo: "Comunicado Nº 24.596"
-data_publicacao: "2013-10-02"
+data: "2013-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no ING Bank N.V."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24596"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-10-02"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no ING Bank N.V."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24596"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.596
 

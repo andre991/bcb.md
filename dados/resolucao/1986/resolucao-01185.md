@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1185"
+id: "bcb:resolucao:1185"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1185"
 titulo: "Resolução Nº 1.185"
-data_publicacao: "1986-09-04"
+data: "1986-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "ENTIDADES ABERTAS DE PREVIDENCIA PRIVADA - PROPOSTA DE ALTERACAO E CONSOLIDACAO DAS NORMAS EM VIGOR - REVOGACAO DAS RESOLUCOES 460, DE 23/02/78, 687, DE 18/03/81, 707, DE 27/10/81, 963, DE 12/09/84, E DO ITEM IV DA RESOLUCAO 472, DE 25/04/78."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1185"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-09-04"
 ementa: "ENTIDADES ABERTAS DE PREVIDENCIA PRIVADA - PROPOSTA DE ALTERACAO E CONSOLIDACAO DAS NORMAS EM VIGOR - REVOGACAO DAS RESOLUCOES 460, DE 23/02/78, 687, DE 18/03/81, 707, DE 27/10/81, 963, DE 12/09/84, E DO ITEM IV DA RESOLUCAO 472, DE 25/04/78."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1185"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.185
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5248"
+id: "bcb:resolucao-cmn:5248"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5248"
 titulo: "Resolução CMN N° 5.248"
-data_publicacao: "2025-09-19"
+data: "2025-09-19"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 5.242, de 22 de agosto de 2025, que estabelece as condições, os encargos financeiros, os prazos e as demais normas regulamentadoras das linhas de financiamento de que trata o art. 5º-A da Lei nº 9.818, de 23 de agosto de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5248"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-09-19"
 ementa: "Altera a Resolução CMN nº 5.242, de 22 de agosto de 2025, que estabelece as condições, os encargos financeiros, os prazos e as demais normas regulamentadoras das linhas de financiamento de que trata o art. 5º-A da Lei nº 9.818, de 23 de agosto de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5248"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.248
 

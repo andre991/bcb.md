@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-243"
+id: "bcb:ato-do-presidente:243"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "243"
 titulo: "ATO-PRESI N. 000243"
-data_publicacao: "1995-03-16"
+data: "1995-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da DINIZ ADMINISTRADORA DE CONSORCIOS LTDA. (CGC n. 24.906.679/0001-40), com sede em Brasilia (DF);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=243"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-16"
 ementa: "I - decretar a liquidacao extrajudicial da DINIZ ADMINISTRADORA DE CONSORCIOS LTDA. (CGC n. 24.906.679/0001-40), com sede em Brasilia (DF);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=243"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000243
 

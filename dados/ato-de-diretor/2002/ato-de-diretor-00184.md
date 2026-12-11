@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-184"
+id: "bcb:ato-de-diretor:184"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "184"
 titulo: "ATO-DE-DIRETOR N. 000184"
-data_publicacao: "2002-01-15"
+data: "2002-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusão do inquérito procedido na empresa CONVERT ADMINISTRADORA NACIONAL DE BENS S/C LTDA. - Em liquidação extrajudicial - (CNPJ 61.303.897/0001- 17), com sede em São Paulo (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=184"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-15"
 ementa: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusão do inquérito procedido na empresa CONVERT ADMINISTRADORA NACIONAL DE BENS S/C LTDA. - Em liquidação extrajudicial - (CNPJ 61.303.897/0001- 17), com sede em São Paulo (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=184"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000184
 

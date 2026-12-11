@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35781"
+id: "bcb:comunicado:35781"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35781"
 titulo: "Comunicado N° 35.781"
-data_publicacao: "2020-06-05"
+data: "2020-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica atualização na versão 5.00 do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35781"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-05"
 ementa: "Comunica atualização na versão 5.00 do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35781"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.781
 

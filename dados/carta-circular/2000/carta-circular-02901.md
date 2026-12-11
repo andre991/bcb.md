@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2901"
+id: "bcb:carta-circular:2901"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2901"
 titulo: "Carta Circular Nº 2.901"
-data_publicacao: "2000-03-16"
+data: "2000-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "RDE - Registro Declaratorio Eletronico - Modulo ROF - Registro de Operacoes Financeiras - Esclarece sobre refinanciamento de operacoes de importação financiada, renegociação de arrendamento mercantil (leasing) e renegociacao, financiamento e prorrogacao de operacoes de arrendamento simples, aluguel e afretamento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2901"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-03-16"
 ementa: "RDE - Registro Declaratorio Eletronico - Modulo ROF - Registro de Operacoes Financeiras - Esclarece sobre refinanciamento de operacoes de importação financiada, renegociação de arrendamento mercantil (leasing) e renegociacao, financiamento e prorrogacao de operacoes de arrendamento simples, aluguel e afretamento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2901"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.901
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1582"
+id: "bcb:circular:1582"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1582"
 titulo: "Circular Nº 1.582"
-data_publicacao: "1990-02-15"
+data: "1990-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "AQUISICAO COMPULSORIA DE LETRAS HIPOTECARIAS DA - CAIXA ECONOMICA FEDERAL (CEF). ALTERACAO NOS DEMONSTRATIVOS DAS POSICOES MENSAIS DO ENCAIXE OBRIGATORIO SOBRE DEPOSITOS DE POUPANCA LIVRE E EXCESSO DE CAPTACAO. MAPAS 2 E 3."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1582"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-02-15"
 ementa: "AQUISICAO COMPULSORIA DE LETRAS HIPOTECARIAS DA - CAIXA ECONOMICA FEDERAL (CEF). ALTERACAO NOS DEMONSTRATIVOS DAS POSICOES MENSAIS DO ENCAIXE OBRIGATORIO SOBRE DEPOSITOS DE POUPANCA LIVRE E EXCESSO DE CAPTACAO. MAPAS 2 E 3."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1582"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.582
 

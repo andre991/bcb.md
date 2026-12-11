@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33494"
+id: "bcb:comunicado:33494"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33494"
 titulo: "Comunicado N° 33.494"
-data_publicacao: "2019-05-02"
+data: "2019-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Mirae Asset Wealth Management (Brazil) Corretora de Câmbio, Títulos e Valores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33494"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-05-02"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Mirae Asset Wealth Management (Brazil) Corretora de Câmbio, Títulos e Valores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33494"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.494
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5774"
+id: "bcb:comunicado:5774"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5774"
 titulo: "COMUNICADO N. 005774"
-data_publicacao: "1997-08-28"
+data: "1997-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financei- ras e Bolsas de Valores comunicacao sobre Intervencao decretada na Fun- dacao PRODUBAN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5774"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-08-28"
 ementa: "Transmite as Instituicoes Financei- ras e Bolsas de Valores comunicacao sobre Intervencao decretada na Fun- dacao PRODUBAN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5774"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005774
 

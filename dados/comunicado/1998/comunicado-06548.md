@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6548"
+id: "bcb:comunicado:6548"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6548"
 titulo: "COMUNICADO N. 006548"
-data_publicacao: "1998-12-31"
+data: "1998-12-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa de Juros de Longo Prazo _ TJLP a vigorar no periodo de 01.01.99 a 31.03.99, inclusive."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6548"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-12-31"
 ementa: "Divulga a Taxa de Juros de Longo Prazo _ TJLP a vigorar no periodo de 01.01.99 a 31.03.99, inclusive."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6548"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006548
 

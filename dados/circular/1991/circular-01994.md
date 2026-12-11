@@ -1,15 +1,20 @@
 ---
-id: "circular-1994"
+id: "bcb:circular:1994"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1994"
 titulo: "Circular Nº 1.994"
-data_publicacao: "1991-07-25"
+data: "1991-07-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a padronização dos \"bloquetos de cobrança\" - modelos \"a\", \"b\" e \"c\" e estabelece novos procedimentos operacionais para o serviço de compensação de cheques e outros papéis."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1994"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-25"
 ementa: "Altera a padronização dos \"bloquetos de cobrança\" - modelos \"a\", \"b\" e \"c\" e estabelece novos procedimentos operacionais para o serviço de compensação de cheques e outros papéis."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1994"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.994
 

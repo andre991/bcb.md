@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45658"
+id: "bcb:comunicado:45658"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45658"
 titulo: "Comunicado N° 45.658"
-data_publicacao: "2026-07-30"
+data: "2026-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar a autorização para funcionamento da A55 Sociedade de Crédito Direto S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45658"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-30"
 ementa: "Divulga intenção de cancelar a autorização para funcionamento da A55 Sociedade de Crédito Direto S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45658"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.658
 

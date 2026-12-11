@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20701"
+id: "bcb:comunicado:20701"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20701"
 titulo: "COMUNICADO N. 020701"
-data_publicacao: "2011-03-09"
+data: "2011-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a participar do grupo de controle societário da Prosper S.A. Corretora de Valores e Câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20701"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-09"
 ementa: "Divulga Declaração de Propósito de pretendentes a participar do grupo de controle societário da Prosper S.A. Corretora de Valores e Câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20701"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020701
 

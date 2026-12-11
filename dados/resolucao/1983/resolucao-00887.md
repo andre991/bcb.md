@@ -1,15 +1,20 @@
 ---
-id: "resolucao-887"
+id: "bcb:resolucao:887"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "887"
 titulo: "Resolução Nº 887"
-data_publicacao: "1983-12-27"
+data: "1983-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUICAO DO IMPOSTO DE EXPORTACAO, EM SUBSTITUICAO A QUOTA DE CONTRIBUICAO CAMBIAL - FIXACAO DE ALIQUOTAS INCIDENTES NA EXPORTACAO DE CACAU EM AMENDOA E SEUS DERIVADOS - REVOGACAO DAS RESOLUCOES 223, DE 30/05/72 E 316, DE 09/01/75."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=887"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-12-27"
 ementa: "INSTITUICAO DO IMPOSTO DE EXPORTACAO, EM SUBSTITUICAO A QUOTA DE CONTRIBUICAO CAMBIAL - FIXACAO DE ALIQUOTAS INCIDENTES NA EXPORTACAO DE CACAU EM AMENDOA E SEUS DERIVADOS - REVOGACAO DAS RESOLUCOES 223, DE 30/05/72 E 316, DE 09/01/75."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=887"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 887
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16535"
+id: "bcb:comunicado:16535"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16535"
 titulo: "COMUNICADO N. 016535"
-data_publicacao: "2008-02-20"
+data: "2008-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Deutsche Bank S.A. - Banco Alemão"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16535"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-02-20"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Deutsche Bank S.A. - Banco Alemão"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16535"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016535
 

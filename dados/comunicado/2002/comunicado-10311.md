@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10311"
+id: "bcb:comunicado:10311"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10311"
 titulo: "COMUNICADO N. 010311"
-data_publicacao: "2002-10-23"
+data: "2002-10-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa SELIC, a partir de 24 de outubro de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10311"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-23"
 ementa: "Divulga a meta para a Taxa SELIC, a partir de 24 de outubro de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10311"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010311
 

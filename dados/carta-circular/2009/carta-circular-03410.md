@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3410"
+id: "bcb:carta-circular:3410"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3410"
 titulo: "Carta Circular Nº 3.410"
-data_publicacao: "2009-08-13"
+data: "2009-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da divulgação, em notas explicativas, de informações sobre partes relacionadas das administradoras de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3410"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-08-13"
 ementa: "Esclarece acerca da divulgação, em notas explicativas, de informações sobre partes relacionadas das administradoras de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3410"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.410
 

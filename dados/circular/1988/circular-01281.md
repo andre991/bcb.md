@@ -1,15 +1,20 @@
 ---
-id: "circular-1281"
+id: "bcb:circular:1281"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1281"
 titulo: "Circular Nº 1.281"
-data_publicacao: "1988-01-19"
+data: "1988-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica que as instituições não integrantes do Sistema Financeiro da Habitação (SFH) podem realizar operações de financiamento de capital de giro com lastro em títulos resultantes de comercialização de imóveis habitacionais, mediante desconto ou garantia."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1281"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-01-19"
 ementa: "Comunica que as instituições não integrantes do Sistema Financeiro da Habitação (SFH) podem realizar operações de financiamento de capital de giro com lastro em títulos resultantes de comercialização de imóveis habitacionais, mediante desconto ou garantia."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1281"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.281
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2406"
+id: "bcb:resolucao:2406"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2406"
 titulo: "Resolução Nº 2.406"
-data_publicacao: "1997-06-25"
+data: "1997-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a constituição e o funcionamento de fundos de investimento em empresas emergentes - capital estrangeiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2406"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-25"
 ementa: "Dispõe sobre a constituição e o funcionamento de fundos de investimento em empresas emergentes - capital estrangeiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2406"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.406
 

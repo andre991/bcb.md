@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-700"
+id: "bcb:instrucao-normativa-bcb:700"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "700"
 titulo: "Instrução Normativa BCB N° 700"
-data_publicacao: "2026-01-13"
+data: "2026-01-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 33, de 29 de outubro de 2020, que estabelece os procedimentos para a remessa das informações de que trata a Circular nº 3.979, de 30 de janeiro de 2020, e altera as Instruções de Preenchimento e o leiaute do documento de código 5050 – Demonstrativo de Risco Operacional – DRO, de que trata a Instrução Normativa BCB nº 33, de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=700"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-01-13"
 ementa: "Altera a Instrução Normativa BCB nº 33, de 29 de outubro de 2020, que estabelece os procedimentos para a remessa das informações de que trata a Circular nº 3.979, de 30 de janeiro de 2020, e altera as Instruções de Preenchimento e o leiaute do documento de código 5050 – Demonstrativo de Risco Operacional – DRO, de que trata a Instrução Normativa BCB nº 33, de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=700"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 700
 

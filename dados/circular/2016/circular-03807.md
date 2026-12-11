@@ -1,15 +1,20 @@
 ---
-id: "circular-3807"
+id: "bcb:circular:3807"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3807"
 titulo: "Circular N° 3.807"
-data_publicacao: "2016-08-04"
+data: "2016-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.680, de 4 de novembro de 2013, que dispõe sobre a conta de pagamento utilizada pelas instituições de pagamento para registro de transações de pagamento de usuários finais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3807"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-08-04"
 ementa: "Altera a Circular nº 3.680, de 4 de novembro de 2013, que dispõe sobre a conta de pagamento utilizada pelas instituições de pagamento para registro de transações de pagamento de usuários finais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3807"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.807
 

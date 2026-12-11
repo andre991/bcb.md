@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2854"
+id: "bcb:carta-circular:2854"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2854"
 titulo: "Carta Circular Nº 2.854"
-data_publicacao: "1999-05-31"
+data: "1999-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteracoes no Regulamento do Mercado de Cambio de Taxas Flutuantes, decorrentes da edicao da Circular n. 2.891, de 26 de maio de 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2854"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-05-31"
 ementa: "Divulga alteracoes no Regulamento do Mercado de Cambio de Taxas Flutuantes, decorrentes da edicao da Circular n. 2.891, de 26 de maio de 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2854"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.854
 

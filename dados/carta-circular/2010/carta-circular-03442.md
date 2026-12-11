@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3442"
+id: "bcb:carta-circular:3442"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3442"
 titulo: "Carta Circular Nº 3.442"
-data_publicacao: "2010-04-14"
+data: "2010-04-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos a serem observados para a operação de participante em regime de contingência no Sistema de Transferência de Reservas (STR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3442"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-14"
 ementa: "Divulga procedimentos a serem observados para a operação de participante em regime de contingência no Sistema de Transferência de Reservas (STR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3442"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.442
 

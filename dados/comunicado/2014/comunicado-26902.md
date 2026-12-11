@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26902"
+id: "bcb:comunicado:26902"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26902"
 titulo: "Comunicado Nº 26.902"
-data_publicacao: "2014-12-11"
+data: "2014-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Santinvest S.A. Crédito, Financiamento e Investimentos e na Santinvest S.A. Distribuidora de Títulos e Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26902"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-11"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Santinvest S.A. Crédito, Financiamento e Investimentos e na Santinvest S.A. Distribuidora de Títulos e Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26902"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.902
 

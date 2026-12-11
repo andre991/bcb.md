@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41558"
+id: "bcb:comunicado:41558"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41558"
 titulo: "Comunicado N° 41.558"
-data_publicacao: "2024-04-29"
+data: "2024-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de pessoas com interesse em assumir a condição de controladores de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 22 de março de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41558"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-04-29"
 ementa: "Divulga nomes de pessoas com interesse em assumir a condição de controladores de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 22 de março de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41558"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.558
 

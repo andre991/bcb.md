@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36570"
+id: "bcb:comunicado:36570"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36570"
 titulo: "Comunicado N° 36.570"
-data_publicacao: "2020-12-28"
+data: "2020-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Testa Brasil Administradora de Consórcio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36570"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-28"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Testa Brasil Administradora de Consórcio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36570"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.570
 

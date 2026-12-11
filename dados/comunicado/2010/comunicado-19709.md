@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19709"
+id: "bcb:comunicado:19709"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19709"
 titulo: "COMUNICADO N. 019709"
-data_publicacao: "2010-05-13"
+data: "2010-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito dos Empresários de Arapongas - Sicoob Arapongas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19709"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-13"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito dos Empresários de Arapongas - Sicoob Arapongas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19709"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019709
 

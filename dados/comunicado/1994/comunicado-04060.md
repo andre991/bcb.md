@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4060"
+id: "bcb:comunicado:4060"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4060"
 titulo: "COMUNICADO N. 004060"
-data_publicacao: "1994-07-21"
+data: "1994-07-21"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4060"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-21"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4060"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004060
 

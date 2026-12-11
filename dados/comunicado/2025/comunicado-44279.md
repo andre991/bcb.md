@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44279"
+id: "bcb:comunicado:44279"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44279"
 titulo: "Comunicado N° 44.279"
-data_publicacao: "2025-11-25"
+data: "2025-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44279"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-11-25"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44279"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.279
 

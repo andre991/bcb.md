@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4408"
+id: "bcb:comunicado:4408"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4408"
 titulo: "COMUNICADO N. 004408"
-data_publicacao: "1995-01-20"
+data: "1995-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Sistema Especial de Liquidacao e de Cus- todia (SELIC). Criacao de tipos de cus- todia no Subsistema de Movimentacao Es- pecial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4408"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-20"
 ementa: "Sistema Especial de Liquidacao e de Cus- todia (SELIC). Criacao de tipos de cus- todia no Subsistema de Movimentacao Es- pecial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4408"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004408
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29393"
+id: "bcb:comunicado:29393"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29393"
 titulo: "Comunicado N° 29.393"
-data_publicacao: "2016-04-20"
+data: "2016-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Sul América Investimentos Distribuidora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29393"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-04-20"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Sul América Investimentos Distribuidora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29393"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.393
 

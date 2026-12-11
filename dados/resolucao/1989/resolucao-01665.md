@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1665"
+id: "bcb:resolucao:1665"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1665"
 titulo: "Resolução Nº 1.665"
-data_publicacao: "1989-11-29"
+data: "1989-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE QUE OS BANCOS COMERCIAIS, CAIXAS ECONOMICAS E BANCOS MULTIPLOS ESTAO CREDENCIADOS A CELEBRAR CONVENIOS DE PRESTACAO DE SERVICOS COM ENTIDADES PUBLICAS E PRIVADAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1665"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-11-29"
 ementa: "DISPOE QUE OS BANCOS COMERCIAIS, CAIXAS ECONOMICAS E BANCOS MULTIPLOS ESTAO CREDENCIADOS A CELEBRAR CONVENIOS DE PRESTACAO DE SERVICOS COM ENTIDADES PUBLICAS E PRIVADAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1665"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.665
 

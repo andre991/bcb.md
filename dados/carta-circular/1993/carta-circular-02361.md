@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2361"
+id: "bcb:carta-circular:2361"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2361"
 titulo: "Carta Circular Nº 2.361"
-data_publicacao: "1993-04-28"
+data: "1993-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "INTRODUZ ALTERACOES NA SISTEMATICA DE APRESENTACAO E ACONDICIONAMENTO DE CEDULAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2361"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-04-28"
 ementa: "INTRODUZ ALTERACOES NA SISTEMATICA DE APRESENTACAO E ACONDICIONAMENTO DE CEDULAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2361"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.361
 

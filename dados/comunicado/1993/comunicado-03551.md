@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3551"
+id: "bcb:comunicado:3551"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3551"
 titulo: "COMUNICADO N. 003551"
-data_publicacao: "1993-10-18"
+data: "1993-10-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o fator de remuneracao das con- tas \"Depositos Especiais Remunerados- DER\"."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3551"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-10-18"
 ementa: "Divulga o fator de remuneracao das con- tas \"Depositos Especiais Remunerados- DER\"."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3551"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003551
 

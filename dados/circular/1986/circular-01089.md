@@ -1,15 +1,20 @@
 ---
-id: "circular-1089"
+id: "bcb:circular:1089"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1089"
 titulo: "Circular Nº 1.089"
-data_publicacao: "1986-11-13"
+data: "1986-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO BRASILEIRO DE FINANCIAMENTO - FASE III - PROPOE A FIXACAO EM US$50 MILHOES PARA O LIMITE MENSAL PARA REEMPRESTIMOS AO SETOR PRIVADO, PARA ATENDER A PROGRAMACAO MONETARIA DE NOVEMBRO E DEZEMBRO DE 1986."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1089"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-11-13"
 ementa: "PLANO BRASILEIRO DE FINANCIAMENTO - FASE III - PROPOE A FIXACAO EM US$50 MILHOES PARA O LIMITE MENSAL PARA REEMPRESTIMOS AO SETOR PRIVADO, PARA ATENDER A PROGRAMACAO MONETARIA DE NOVEMBRO E DEZEMBRO DE 1986."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1089"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.089
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42663"
+id: "bcb:comunicado:42663"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42663"
 titulo: "Comunicado N° 42.663"
-data_publicacao: "2025-01-07"
+data: "2025-01-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Banco Múltiplo, conforme consta do pedido de autorização para funcionamento de 17 de janeiro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42663"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-01-07"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Banco Múltiplo, conforme consta do pedido de autorização para funcionamento de 17 de janeiro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42663"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.663
 

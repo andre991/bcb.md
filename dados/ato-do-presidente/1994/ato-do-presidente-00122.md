@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-122"
+id: "bcb:ato-do-presidente:122"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "122"
 titulo: "ATO-PRESI N. 000122"
-data_publicacao: "1994-11-14"
+data: "1994-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da ADOLPHO OLIVEIRA & ASSOCIADOS DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A. (CGC n. 62.179.106), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=122"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-14"
 ementa: "I - decretar a liquidacao extrajudicial da ADOLPHO OLIVEIRA & ASSOCIADOS DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A. (CGC n. 62.179.106), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=122"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000122
 

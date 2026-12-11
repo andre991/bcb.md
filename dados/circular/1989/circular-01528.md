@@ -1,15 +1,20 @@
 ---
-id: "circular-1528"
+id: "bcb:circular:1528"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1528"
 titulo: "Circular Nº 1.528"
-data_publicacao: "1989-08-24"
+data: "1989-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece normas para abertura, manutenção e encerramento de contas de depósitos à vista."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1528"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-08-24"
 ementa: "Estabelece normas para abertura, manutenção e encerramento de contas de depósitos à vista."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1528"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.528
 

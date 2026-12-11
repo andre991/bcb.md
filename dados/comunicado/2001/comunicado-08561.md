@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8561"
+id: "bcb:comunicado:8561"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8561"
 titulo: "COMUNICADO N. 008561"
-data_publicacao: "2001-06-20"
+data: "2001-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Seculus Credito Financiamento e Investimento S/A, em constituicao"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8561"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-20"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Seculus Credito Financiamento e Investimento S/A, em constituicao"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8561"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008561
 

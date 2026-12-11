@@ -1,15 +1,20 @@
 ---
-id: "resolucao-406"
+id: "bcb:resolucao:406"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "406"
 titulo: "Resolução Nº 406"
-data_publicacao: "1976-12-23"
+data: "1976-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES CORRETORAS E FIRMAS INDIVIDUAIS MEMBROS DAS BOLSAS DE VALORES DO RIO DE JANEIRO E DE SAO PAULO E DAS BOLSAS DE VALORES DE MINAS ESPIRITO SANTO BRASILIA E DO RIO GRANDE DO SUL - ELEVACAO DOS LIMITES MINIMOS DE CAPITAL REALIZADO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=406"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-12-23"
 ementa: "SOCIEDADES CORRETORAS E FIRMAS INDIVIDUAIS MEMBROS DAS BOLSAS DE VALORES DO RIO DE JANEIRO E DE SAO PAULO E DAS BOLSAS DE VALORES DE MINAS ESPIRITO SANTO BRASILIA E DO RIO GRANDE DO SUL - ELEVACAO DOS LIMITES MINIMOS DE CAPITAL REALIZADO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=406"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 406
 

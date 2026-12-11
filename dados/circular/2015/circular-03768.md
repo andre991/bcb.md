@@ -1,15 +1,20 @@
 ---
-id: "circular-3768"
+id: "bcb:circular:3768"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3768"
 titulo: "Circular N° 3.768"
-data_publicacao: "2015-10-29"
+data: "2015-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece a metodologia de apuração da parcela Adicional de Importância Sistêmica de Capital Principal (ACPSistêmico), de que trata a Resolução nº 4.193, de 1º de março de 2013."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3768"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-29"
 ementa: "Estabelece a metodologia de apuração da parcela Adicional de Importância Sistêmica de Capital Principal (ACPSistêmico), de que trata a Resolução nº 4.193, de 1º de março de 2013."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3768"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.768
 

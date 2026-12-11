@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-176"
+id: "bcb:resolucao-bcb:176"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "176"
 titulo: "Resolução BCB N° 176"
-data_publicacao: "2021-12-22"
+data: "2021-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento anexo à Resolução BCB nº 1, de 12 de agosto de 2020, que disciplina o funcionamento do arranjo de pagamentos Pix, para ajustar dispositivos sobre penalidades."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=176"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-22"
 ementa: "Altera o Regulamento anexo à Resolução BCB nº 1, de 12 de agosto de 2020, que disciplina o funcionamento do arranjo de pagamentos Pix, para ajustar dispositivos sobre penalidades."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=176"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 176
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-426"
+id: "bcb:resolucao:426"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "426"
 titulo: "Resolução Nº 426"
-data_publicacao: "1977-05-02"
+data: "1977-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "QUOTA DE CONTRIBUICAO \"AD VALOREM\" INCIDENTE SOBRE OS PRECOS FOB DE EXPORTACAO DE SOJA EM GRAO, OLEO, FARELO E TORTA DE SOJA DE QUE TRATA A RESOLUCAO 421 - ELEVACAO DE 7% PARA 12% A PARTIR DE 03/05/77 - SUBSIDIOS INDUSTRIAIS E PRODUTORAS - ALTERACAO DAS CONDICOES - MINUTA DE COMUNICADO GECAM."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=426"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-05-02"
 ementa: "QUOTA DE CONTRIBUICAO \"AD VALOREM\" INCIDENTE SOBRE OS PRECOS FOB DE EXPORTACAO DE SOJA EM GRAO, OLEO, FARELO E TORTA DE SOJA DE QUE TRATA A RESOLUCAO 421 - ELEVACAO DE 7% PARA 12% A PARTIR DE 03/05/77 - SUBSIDIOS INDUSTRIAIS E PRODUTORAS - ALTERACAO DAS CONDICOES - MINUTA DE COMUNICADO GECAM."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=426"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 426
 

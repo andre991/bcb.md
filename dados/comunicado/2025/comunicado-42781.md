@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42781"
+id: "bcb:comunicado:42781"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42781"
 titulo: "Comunicado N° 42.781"
-data_publicacao: "2025-02-03"
+data: "2025-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 31 de janeiro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42781"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-02-03"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 31 de janeiro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42781"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.781
 

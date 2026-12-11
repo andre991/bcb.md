@@ -1,15 +1,20 @@
 ---
-id: "circular-2586"
+id: "bcb:circular:2586"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2586"
 titulo: "Circular Nº 2.586"
-data_publicacao: "1995-06-30"
+data: "1995-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Institui recolhimento compulsório/encaixe obrigatório sobre os depósitos a prazo de reaplicação automática de que trata a Resolução nº 2.172, de 30.06.95."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2586"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-30"
 ementa: "Institui recolhimento compulsório/encaixe obrigatório sobre os depósitos a prazo de reaplicação automática de que trata a Resolução nº 2.172, de 30.06.95."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2586"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.586
 

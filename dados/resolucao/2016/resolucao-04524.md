@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4524"
+id: "bcb:resolucao:4524"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4524"
 titulo: "Resolução N° 4.524"
-data_publicacao: "2016-09-29"
+data: "2016-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre procedimentos contábeis relativos ao reconhecimento dos efeitos das variações cambiais resultantes da conversão de transações em moeda estrangeira e de demonstrações financeiras de investidas no exterior e às operações de hedge de variação cambial de investimentos no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4524"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-09-29"
 ementa: "Dispõe sobre procedimentos contábeis relativos ao reconhecimento dos efeitos das variações cambiais resultantes da conversão de transações em moeda estrangeira e de demonstrações financeiras de investidas no exterior e às operações de hedge de variação cambial de investimentos no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4524"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.524
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22529"
+id: "bcb:comunicado:22529"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22529"
 titulo: "Comunicado Nº 22.529"
-data_publicacao: "2012-05-23"
+data: "2012-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Mensagens e de Arquivos da RSFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22529"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-23"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Mensagens e de Arquivos da RSFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22529"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.529
 

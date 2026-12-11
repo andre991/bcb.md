@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9038"
+id: "bcb:comunicado:9038"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9038"
 titulo: "COMUNICADO N. 009038"
-data_publicacao: "2001-11-22"
+data: "2001-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "Informa o funcionamento, em regime de plantao, das mesas de operacoes do De- partamento de Operacoes das Reservas In- ternacionais - DEPIN, no feriado distri- TAL DE 30.11.2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9038"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-11-22"
 ementa: "Informa o funcionamento, em regime de plantao, das mesas de operacoes do De- partamento de Operacoes das Reservas In- ternacionais - DEPIN, no feriado distri- TAL DE 30.11.2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9038"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009038
 

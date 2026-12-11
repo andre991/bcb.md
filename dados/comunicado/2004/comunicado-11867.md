@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11867"
+id: "bcb:comunicado:11867"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11867"
 titulo: "COMUNICADO N. 011867"
-data_publicacao: "2004-02-06"
+data: "2004-02-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Consórcio Nacional Honda Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11867"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-02-06"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Consórcio Nacional Honda Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11867"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011867
 

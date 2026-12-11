@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1052"
+id: "bcb:ato-do-presidente:1052"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1052"
 titulo: "ATO-PRESI N. 001052"
-data_publicacao: "2004-02-19"
+data: "2004-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial do CONSÓRCIO NACIONAL AUTOREDE LTDA. (CNPJ 61.418.893/0001-84), situado em São Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1052"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-02-19"
 ementa: "I - decretar a liquidação extrajudicial do CONSÓRCIO NACIONAL AUTOREDE LTDA. (CNPJ 61.418.893/0001-84), situado em São Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1052"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001052
 

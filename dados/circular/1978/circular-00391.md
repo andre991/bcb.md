@@ -1,15 +1,20 @@
 ---
-id: "circular-391"
+id: "bcb:circular:391"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "391"
 titulo: "Circular Nº 391"
-data_publicacao: "1978-08-24"
+data: "1978-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas sobre a concessão de financiamentos de custeio agrícola."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=391"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-08-24"
 ementa: "Baixa normas sobre a concessão de financiamentos de custeio agrícola."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=391"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 391
 

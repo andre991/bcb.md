@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1026"
+id: "bcb:ato-do-presidente:1026"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1026"
 titulo: "ATO-PRESI N. 001026"
-data_publicacao: "2003-05-22"
+data: "2003-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da empresa SOUTHECCA CONSÓRCIOS S/C LTDA. (CNPJ 60.111.275/0001-24), com sede em Sorocaba (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1026"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-05-22"
 ementa: "I - decretar a liquidação extrajudicial da empresa SOUTHECCA CONSÓRCIOS S/C LTDA. (CNPJ 60.111.275/0001-24), com sede em Sorocaba (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1026"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001026
 

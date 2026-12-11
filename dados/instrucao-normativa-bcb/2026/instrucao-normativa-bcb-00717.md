@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-717"
+id: "bcb:instrucao-normativa-bcb:717"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "717"
 titulo: "Instrução Normativa BCB N° 717"
-data_publicacao: "2026-03-24"
+data: "2026-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos para o registro de transferências de valores realizadas por instituições financeiras brasileiras destinadas ao crédito de contas de organismos internacionais mantidas no Banco Central do Brasil (BCB)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=717"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-24"
 ementa: "Dispõe sobre os procedimentos para o registro de transferências de valores realizadas por instituições financeiras brasileiras destinadas ao crédito de contas de organismos internacionais mantidas no Banco Central do Brasil (BCB)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=717"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 717
 

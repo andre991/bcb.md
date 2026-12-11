@@ -1,15 +1,20 @@
 ---
-id: "resolucao-553"
+id: "bcb:resolucao:553"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "553"
 titulo: "Resolução Nº 553"
-data_publicacao: "1979-06-21"
+data: "1979-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "INGRESSO DE EMPRESTIMOS EXTERNOS EM MOEDA - MEDIDAS DE CONTROLE DE SUA EXPANSAO - ALTERACAO DA RESOLUCAO 532, DE 18/04/79."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=553"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-06-21"
 ementa: "INGRESSO DE EMPRESTIMOS EXTERNOS EM MOEDA - MEDIDAS DE CONTROLE DE SUA EXPANSAO - ALTERACAO DA RESOLUCAO 532, DE 18/04/79."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=553"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 553
 

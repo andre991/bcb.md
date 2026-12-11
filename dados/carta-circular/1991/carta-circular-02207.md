@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2207"
+id: "bcb:carta-circular:2207"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2207"
 titulo: "Carta Circular Nº 2.207"
-data_publicacao: "1991-08-26"
+data: "1991-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a remessa de informações cadastrais ao Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2207"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-26"
 ementa: "Dispõe sobre a remessa de informações cadastrais ao Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2207"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.207
 

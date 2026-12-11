@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11794"
+id: "bcb:comunicado:11794"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11794"
 titulo: "COMUNICADO N. 011794"
-data_publicacao: "2004-01-19"
+data: "2004-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores o arquivamento do inquérito realizado no Consórcio Nacional Sigae Ltda. - Em liquidação extrajudicial e o levantamento do gravame de indisponibilidade sobre os bens dos controladores/ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11794"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-01-19"
 ementa: "Comunica às instituições financeiras e bolsas de valores o arquivamento do inquérito realizado no Consórcio Nacional Sigae Ltda. - Em liquidação extrajudicial e o levantamento do gravame de indisponibilidade sobre os bens dos controladores/ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11794"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011794
 

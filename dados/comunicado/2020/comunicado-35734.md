@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35734"
+id: "bcb:comunicado:35734"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35734"
 titulo: "Comunicado N° 35.734"
-data_publicacao: "2020-05-28"
+data: "2020-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de operações compromissadas em moeda estrangeira pelo Banco Central do Brasil, mediante a venda, à vista, de títulos soberanos por instituição financeira para o Banco Central do Brasil, com simultânea assunção, pela vendedora, de compromisso de recompra de títulos com as mesmas características em data futura."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35734"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-28"
 ementa: "Divulga a realização de operações compromissadas em moeda estrangeira pelo Banco Central do Brasil, mediante a venda, à vista, de títulos soberanos por instituição financeira para o Banco Central do Brasil, com simultânea assunção, pela vendedora, de compromisso de recompra de títulos com as mesmas características em data futura."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35734"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.734
 

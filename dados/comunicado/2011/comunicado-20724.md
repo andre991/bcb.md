@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20724"
+id: "bcb:comunicado:20724"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20724"
 titulo: "COMUNICADO N. 020724"
-data_publicacao: "2011-03-14"
+data: "2011-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Honda S.A., Honda Leasing S.A. - Arrendamento Mercantil e na Administradora de Consórcio Nacional Honda Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20724"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-14"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Honda S.A., Honda Leasing S.A. - Arrendamento Mercantil e na Administradora de Consórcio Nacional Honda Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20724"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020724
 

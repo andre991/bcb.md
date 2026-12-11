@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2135"
+id: "bcb:comunicado:2135"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2135"
 titulo: "COMUNICADO N. 002135"
-data_publicacao: "1990-07-05"
+data: "1990-07-05"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2135"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-05"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2135"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002135
 

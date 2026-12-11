@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5752"
+id: "bcb:comunicado:5752"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5752"
 titulo: "COMUNICADO N. 005752"
-data_publicacao: "1997-08-13"
+data: "1997-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financei- ras e Bolsas de Valores revogacao do ato de decretacao da liquidacao extrajudicial da MAXI-DIVISA S.A. DTVM."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5752"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-08-13"
 ementa: "Comunica as Instituicoes Financei- ras e Bolsas de Valores revogacao do ato de decretacao da liquidacao extrajudicial da MAXI-DIVISA S.A. DTVM."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5752"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005752
 

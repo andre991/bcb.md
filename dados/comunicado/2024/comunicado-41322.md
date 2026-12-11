@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41322"
+id: "bcb:comunicado:41322"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41322"
 titulo: "Comunicado N° 41.322"
-data_publicacao: "2024-03-05"
+data: "2024-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o valor da Unidade Padrão de Capital (UPC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41322"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-03-05"
 ementa: "Divulga o valor da Unidade Padrão de Capital (UPC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41322"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.322
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8138"
+id: "bcb:comunicado:8138"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8138"
 titulo: "COMUNICADO N. 008138"
-data_publicacao: "2001-01-12"
+data: "2001-01-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 11 de janeiro de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8138"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-01-12"
 ementa: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 11 de janeiro de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8138"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008138
 

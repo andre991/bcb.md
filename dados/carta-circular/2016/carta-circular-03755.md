@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3755"
+id: "bcb:carta-circular:3755"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3755"
 titulo: "Carta Circular N° 3.755"
-data_publicacao: "2016-02-22"
+data: "2016-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga instruções para o registro de operações de crédito contratadas ao amparo do art. 9º-Y da Resolução nº 2.827, de 30 de março de 2001, no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3755"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-02-22"
 ementa: "Divulga instruções para o registro de operações de crédito contratadas ao amparo do art. 9º-Y da Resolução nº 2.827, de 30 de março de 2001, no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3755"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.755
 

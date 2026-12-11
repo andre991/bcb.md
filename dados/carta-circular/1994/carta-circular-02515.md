@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2515"
+id: "bcb:carta-circular:2515"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2515"
 titulo: "Carta Circular Nº 2.515"
-data_publicacao: "1994-12-09"
+data: "1994-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga demonstrativos do saldo exigivel de que trata a Circular n. 2.511, de 02.12.94, e presta outros esclarecimentos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2515"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-09"
 ementa: "Divulga demonstrativos do saldo exigivel de que trata a Circular n. 2.511, de 02.12.94, e presta outros esclarecimentos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2515"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.515
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-20514"
+id: "bcb:comunicado:20514"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20514"
 titulo: "COMUNICADO N. 020514"
-data_publicacao: "2011-01-19"
+data: "2011-01-19"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20514"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-01-19"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20514"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020514
 

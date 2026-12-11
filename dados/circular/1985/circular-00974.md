@@ -1,15 +1,20 @@
 ---
-id: "circular-974"
+id: "bcb:circular:974"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "974"
 titulo: "Circular Nº 974"
-data_publicacao: "1985-12-12"
+data: "1985-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITOS EM LIQUIDACAO - ALTERACOES NA SISTEMATICA DE CLASSIFICACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=974"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-12-12"
 ementa: "CREDITOS EM LIQUIDACAO - ALTERACOES NA SISTEMATICA DE CLASSIFICACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=974"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 974
 

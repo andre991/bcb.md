@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-414"
+id: "bcb:ato-do-presidente:414"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "414"
 titulo: "ATO-PRESI N. 000414"
-data_publicacao: "1995-11-27"
+data: "1995-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. NELSON RODRIGUES DE OLI- VEIRA das funcoes de liquidante da BANDERN CREDITO IMOBILIARIO S.A., em liquidacao extrajudicial e com sede em Natal (RN);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=414"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-11-27"
 ementa: "I - dispensar o Sr. NELSON RODRIGUES DE OLI- VEIRA das funcoes de liquidante da BANDERN CREDITO IMOBILIARIO S.A., em liquidacao extrajudicial e com sede em Natal (RN);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=414"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000414
 

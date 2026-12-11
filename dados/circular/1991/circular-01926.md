@@ -1,15 +1,20 @@
 ---
-id: "circular-1926"
+id: "bcb:circular:1926"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1926"
 titulo: "Circular Nº 1.926"
-data_publicacao: "1991-04-01"
+data: "1991-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A RELAÇÃO DAS INSTITUIÇÕES FINANCEIRAS INTEGRANTES DA AMOSTRA CONSTITUÍDA PARA FINS DE CÁLCULO DA TR E ESTABELECE A FORMA DE PRESTAÇÃO DAS INFORMAÇÕES AO BANCO CENTRAL, NOS TERMOS DA RESOLUÇÃO Nº 1.805/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1926"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-01"
 ementa: "DIVULGA A RELAÇÃO DAS INSTITUIÇÕES FINANCEIRAS INTEGRANTES DA AMOSTRA CONSTITUÍDA PARA FINS DE CÁLCULO DA TR E ESTABELECE A FORMA DE PRESTAÇÃO DAS INFORMAÇÕES AO BANCO CENTRAL, NOS TERMOS DA RESOLUÇÃO Nº 1.805/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1926"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.926
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36454"
+id: "bcb:comunicado:36454"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36454"
 titulo: "Comunicado N° 36.454"
-data_publicacao: "2020-11-30"
+data: "2020-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a2\" vigentes em dezembro de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36454"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-30"
 ementa: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a2\" vigentes em dezembro de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36454"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.454
 

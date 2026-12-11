@@ -1,15 +1,20 @@
 ---
-id: "circular-49"
+id: "bcb:circular:49"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "49"
 titulo: "Circular Nº 49"
-data_publicacao: "1966-08-16"
+data: "1966-08-16"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES FINANCEIRAS PELAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - ACEITE DE TITULOS CAMBIARIOS - IMPLEMENTACAO DO DISPOSTO NA RESOLUCAO 32, DE 30/07/66 - REVOGACAO DAS CIRCULARES 27, DE 25/03/66, 40, DE 31/05/66, DO CONSELHO MONETARIO NACIONAL E 80 E 83 DA SUMOC."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=49"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-08-16"
 ementa: "OPERACOES FINANCEIRAS PELAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - ACEITE DE TITULOS CAMBIARIOS - IMPLEMENTACAO DO DISPOSTO NA RESOLUCAO 32, DE 30/07/66 - REVOGACAO DAS CIRCULARES 27, DE 25/03/66, 40, DE 31/05/66, DO CONSELHO MONETARIO NACIONAL E 80 E 83 DA SUMOC."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=49"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 49
 

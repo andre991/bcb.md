@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18022"
+id: "bcb:comunicado:18022"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18022"
 titulo: "COMUNICADO N. 018022"
-data_publicacao: "2009-02-02"
+data: "2009-02-02"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18022"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-02"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18022"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018022
 

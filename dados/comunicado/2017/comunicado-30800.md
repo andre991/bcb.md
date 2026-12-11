@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30800"
+id: "bcb:comunicado:30800"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30800"
 titulo: "Comunicado N° 30.800"
-data_publicacao: "2017-05-29"
+data: "2017-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários o levantamento do gravame de indisponibilidade sobre os bens de ex-administradores da TOV Corretora de Câmbio, Títulos e Valores Mobiliários Ltda. - em liquidação extrajudicial, a seguir descritos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30800"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-05-29"
 ementa: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários o levantamento do gravame de indisponibilidade sobre os bens de ex-administradores da TOV Corretora de Câmbio, Títulos e Valores Mobiliários Ltda. - em liquidação extrajudicial, a seguir descritos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30800"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.800
 

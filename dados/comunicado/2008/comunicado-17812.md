@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17812"
+id: "bcb:comunicado:17812"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17812"
 titulo: "COMUNICADO N. 017812"
-data_publicacao: "2008-12-16"
+data: "2008-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a integrar o grupo de controle societário da Domus Companhia de Crédito Imobiliário"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17812"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-16"
 ementa: "Divulga Declaração de Propósito de pretendente a integrar o grupo de controle societário da Domus Companhia de Crédito Imobiliário"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17812"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017812
 

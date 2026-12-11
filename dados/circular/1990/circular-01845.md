@@ -1,15 +1,20 @@
 ---
-id: "circular-1845"
+id: "bcb:circular:1845"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1845"
 titulo: "Circular Nº 1.845"
-data_publicacao: "1990-11-14"
+data: "1990-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "DEFINE CRITÉRIO DE LIBERAÇÃO DE CRÉDITO RURAL CONCEDIDO SOB ENCARGOS FINANCEIROS LIVREMENTE AJUSTADOS ENTRE FINANCIADO E FINANCIADOR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1845"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-14"
 ementa: "DEFINE CRITÉRIO DE LIBERAÇÃO DE CRÉDITO RURAL CONCEDIDO SOB ENCARGOS FINANCEIROS LIVREMENTE AJUSTADOS ENTRE FINANCIADO E FINANCIADOR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1845"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.845
 

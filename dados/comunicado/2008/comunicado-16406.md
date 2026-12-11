@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16406"
+id: "bcb:comunicado:16406"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16406"
 titulo: "COMUNICADO N. 016406"
-data_publicacao: "2008-01-03"
+data: "2008-01-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 01 e 02 de janeiro de 2008."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16406"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-01-03"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 01 e 02 de janeiro de 2008."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16406"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016406
 

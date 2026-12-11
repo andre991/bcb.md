@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38712"
+id: "bcb:comunicado:38712"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38712"
 titulo: "Comunicado N° 38.712"
-data_publicacao: "2022-05-31"
+data: "2022-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 28, 29 e 30 de maio de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38712"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-05-31"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 28, 29 e 30 de maio de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38712"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.712
 

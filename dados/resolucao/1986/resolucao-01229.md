@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1229"
+id: "bcb:resolucao:1229"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1229"
 titulo: "Resolução Nº 1.229"
-data_publicacao: "1986-12-05"
+data: "1986-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGUROS E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - ESTABELECEU EM 25% A ALIQUOTA INCIDENTE NA LIQUIDACAO DAS OPERACOES DE CAMBIO EM PAGAMENTO DAS IMPORTACOES DE PETROLEO BRUTO E SEUS DERIVADOS, EFETUADOS NA FORMA DO DECRETO 53337, DE 23/12/63, PELA PETROLEO BRASILEIRO S/A (PETROBRAS)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1229"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-12-05"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGUROS E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - ESTABELECEU EM 25% A ALIQUOTA INCIDENTE NA LIQUIDACAO DAS OPERACOES DE CAMBIO EM PAGAMENTO DAS IMPORTACOES DE PETROLEO BRUTO E SEUS DERIVADOS, EFETUADOS NA FORMA DO DECRETO 53337, DE 23/12/63, PELA PETROLEO BRASILEIRO S/A (PETROBRAS)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1229"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.229
 

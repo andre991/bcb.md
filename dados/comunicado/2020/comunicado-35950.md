@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35950"
+id: "bcb:comunicado:35950"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35950"
 titulo: "Comunicado N° 35.950"
-data_publicacao: "2020-07-21"
+data: "2020-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35950"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-07-21"
 ementa: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35950"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.950
 

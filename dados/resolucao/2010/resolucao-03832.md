@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3832"
+id: "bcb:resolucao:3832"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3832"
 titulo: "Resolução Nº 3.832"
-data_publicacao: "2010-01-28"
+data: "2010-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento anexo à Resolução nº 3.040, de 28 de novembro de 2002, que dispõe sobre os requisitos e procedimentos para a constituição, a autorização para funcionamento, a transferência de controle societário e a reorganização societária, bem como para o cancelamento da autorização para funcionamento das instituições que especifica, e a Resolução nº 3.442, de 28 de fevereiro de 2007, que dispõe sobre a constituição e o funcionamento de cooperativas de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3832"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-01-28"
 ementa: "Altera o Regulamento anexo à Resolução nº 3.040, de 28 de novembro de 2002, que dispõe sobre os requisitos e procedimentos para a constituição, a autorização para funcionamento, a transferência de controle societário e a reorganização societária, bem como para o cancelamento da autorização para funcionamento das instituições que especifica, e a Resolução nº 3.442, de 28 de fevereiro de 2007, que dispõe sobre a constituição e o funcionamento de cooperativas de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3832"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.832
 

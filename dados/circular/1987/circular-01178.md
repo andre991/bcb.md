@@ -1,15 +1,20 @@
 ---
-id: "circular-1178"
+id: "bcb:circular:1178"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1178"
 titulo: "Circular Nº 1.178"
-data_publicacao: "1987-06-04"
+data: "1987-06-04"
 orgao: "Banco Central do Brasil"
+resumo: "SFH - SISTEMA FINANCEIRO DA HABITACAO - PRAZO MAXIMO DE FINANCIAMENTO - NIVEL DE COMPROMETIMENTO MAXIMO DA RENDA FAMILIAR BRUTA - RECURSOS DO FGTS - NORMAS SOBRE OS FINANCIAMENTOS E REFINANCIAMENTOS HABITACIONAIS DO SISTEMA FINANCEIRO DA HABITACAO (SFH) COM LASTRO EM RECURSOS DO FGTS E OUTROS FUNDOS DESTINADOS A PRODUCAO DE MORADIAS PARA BAIXA RENDA - ALTERACAO DA CIRCULAR 1161, DE 24/04/1987. ."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1178"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-06-04"
 ementa: "SFH - SISTEMA FINANCEIRO DA HABITACAO - PRAZO MAXIMO DE FINANCIAMENTO - NIVEL DE COMPROMETIMENTO MAXIMO DA RENDA FAMILIAR BRUTA - RECURSOS DO FGTS - NORMAS SOBRE OS FINANCIAMENTOS E REFINANCIAMENTOS HABITACIONAIS DO SISTEMA FINANCEIRO DA HABITACAO (SFH) COM LASTRO EM RECURSOS DO FGTS E OUTROS FUNDOS DESTINADOS A PRODUCAO DE MORADIAS PARA BAIXA RENDA - ALTERACAO DA CIRCULAR 1161, DE 24/04/1987. ."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1178"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.178
 

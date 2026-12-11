@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-455"
+id: "bcb:instrucao-normativa-bcb:455"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "455"
 titulo: "Instrução Normativa BCB N° 455"
-data_publicacao: "2024-02-29"
+data: "2024-02-29"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos para a prestação de informações relativas ao direcionamento dos recursos captados em depósitos de poupança e para a contratação de financiamento imobiliário, de que trata a Resolução CMN nº 4.676, de 31 de julho de 2018."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=455"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-02-29"
 ementa: "Estabelece os procedimentos para a prestação de informações relativas ao direcionamento dos recursos captados em depósitos de poupança e para a contratação de financiamento imobiliário, de que trata a Resolução CMN nº 4.676, de 31 de julho de 2018."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=455"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 455
 

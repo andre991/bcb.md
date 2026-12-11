@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20598"
+id: "bcb:comunicado:20598"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20598"
 titulo: "COMUNICADO N. 020598"
-data_publicacao: "2011-02-11"
+data: "2011-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão do Centro-Sul Goiano Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20598"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-11"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão do Centro-Sul Goiano Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20598"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020598
 

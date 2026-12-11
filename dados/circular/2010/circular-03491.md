@@ -1,15 +1,20 @@
 ---
-id: "circular-3491"
+id: "bcb:circular:3491"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3491"
 titulo: "Circular Nº 3.491"
-data_publicacao: "2010-03-24"
+data: "2010-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3491"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-24"
 ementa: "Altera o Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3491"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.491
 

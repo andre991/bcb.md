@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4081"
+id: "bcb:comunicado:4081"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4081"
 titulo: "COMUNICADO N. 004081"
-data_publicacao: "1994-08-03"
+data: "1994-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA O INDICE DE REMUNERACAO MEDIA DE QUE TRATA A RESOLUCAO N. 2.075, DE 26.05.94, RELATIVO AO DIA 03.08.94."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4081"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-03"
 ementa: "DIVULGA O INDICE DE REMUNERACAO MEDIA DE QUE TRATA A RESOLUCAO N. 2.075, DE 26.05.94, RELATIVO AO DIA 03.08.94."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4081"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004081
 

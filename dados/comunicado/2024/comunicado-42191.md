@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42191"
+id: "bcb:comunicado:42191"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42191"
 titulo: "Comunicado N° 42.191"
-data_publicacao: "2024-09-26"
+data: "2024-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42191"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-26"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42191"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.191
 

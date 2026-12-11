@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38389"
+id: "bcb:comunicado:38389"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38389"
 titulo: "Comunicado N° 38.389"
-data_publicacao: "2022-03-03"
+data: "2022-03-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 26, 27 e 28 de fevereiro e 1 e 2 de março de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38389"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-03"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 26, 27 e 28 de fevereiro e 1 e 2 de março de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38389"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.389
 

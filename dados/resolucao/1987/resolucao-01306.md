@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1306"
+id: "bcb:resolucao:1306"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1306"
 titulo: "Resolução Nº 1.306"
-data_publicacao: "1987-04-10"
+data: "1987-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "MEDIDAS ESPECIAIS DE APOIO AOS PRODUTORES DAS REGIOES CENTRO-OESTE, SUDESTE E SUL DO PAIS, PREJUDICADOS POR PROBLEMAS DE COMERCIALIZACAO DA SAFRA 1986 E 1987 - PROPOE EM CARATER EXCEPCIONAL, SEJAM RECOMPOSTAS AS DIVIDAS DOS PRODUTORES BENEFICIADOS PELAS CIRCULARES 973, DE 02/12/85, 980, DE 20/12/85 E 985, DE 08/01/86 E AS ORIUNDAS DOS DEMAIS CREDITOS CONCEDIDOS ATE 28/02/86 - CONDICOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1306"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-04-10"
 ementa: "MEDIDAS ESPECIAIS DE APOIO AOS PRODUTORES DAS REGIOES CENTRO-OESTE, SUDESTE E SUL DO PAIS, PREJUDICADOS POR PROBLEMAS DE COMERCIALIZACAO DA SAFRA 1986 E 1987 - PROPOE EM CARATER EXCEPCIONAL, SEJAM RECOMPOSTAS AS DIVIDAS DOS PRODUTORES BENEFICIADOS PELAS CIRCULARES 973, DE 02/12/85, 980, DE 20/12/85 E 985, DE 08/01/86 E AS ORIUNDAS DOS DEMAIS CREDITOS CONCEDIDOS ATE 28/02/86 - CONDICOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1306"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.306
 

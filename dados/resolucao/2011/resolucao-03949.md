@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3949"
+id: "bcb:resolucao:3949"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3949"
 titulo: "Resolução Nº 3.949"
-data_publicacao: "2011-02-11"
+data: "2011-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha emergencial de crédito de custeio para financiamento das unidades familiares de produção enquadradas no Pronaf, autoriza a contratação de operação de investimento ao amparo do Pronaf Mais Alimentos e dispensa o pagamento dos juros para efeito da renegociação de que trata a Seção 5 do Capítulo 10 do Manual de Crédito Rural (MCR), em favor dos agricultores familiares atingidos pelo excesso de chuvas no estado do Rio de Janeiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3949"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-11"
 ementa: "Institui linha emergencial de crédito de custeio para financiamento das unidades familiares de produção enquadradas no Pronaf, autoriza a contratação de operação de investimento ao amparo do Pronaf Mais Alimentos e dispensa o pagamento dos juros para efeito da renegociação de que trata a Seção 5 do Capítulo 10 do Manual de Crédito Rural (MCR), em favor dos agricultores familiares atingidos pelo excesso de chuvas no estado do Rio de Janeiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3949"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.949
 

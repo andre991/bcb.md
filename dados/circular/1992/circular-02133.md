@@ -1,15 +1,20 @@
 ---
-id: "circular-2133"
+id: "bcb:circular:2133"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2133"
 titulo: "Circular Nº 2.133"
-data_publicacao: "1992-02-12"
+data: "1992-02-12"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PROCEDIMENTOS ADICIONAIS, TENDO EM VISTA O DISPOSTO NA CIRCULAR Nº 2.104, DE 18.12.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2133"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-02-12"
 ementa: "ESTABELECE PROCEDIMENTOS ADICIONAIS, TENDO EM VISTA O DISPOSTO NA CIRCULAR Nº 2.104, DE 18.12.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2133"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.133
 

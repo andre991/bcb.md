@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-55"
+id: "bcb:ato-do-presidente:55"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "55"
 titulo: "ATO-PRESI N. 000055"
-data_publicacao: "1994-07-28"
+data: "1994-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. VANDERLEI LOPES CORREA das funcoes de liquidante da PANORAMA ADMINISTRACAO DE CONSORCIO LTDA - Em Liqui- dacao Extrajudicial, com sede na cidade de Monte Santo (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=55"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-28"
 ementa: "I - dispensar o Sr. VANDERLEI LOPES CORREA das funcoes de liquidante da PANORAMA ADMINISTRACAO DE CONSORCIO LTDA - Em Liqui- dacao Extrajudicial, com sede na cidade de Monte Santo (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=55"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000055
 

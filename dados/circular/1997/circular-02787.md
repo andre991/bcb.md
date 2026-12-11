@@ -1,15 +1,20 @@
 ---
-id: "circular-2787"
+id: "bcb:circular:2787"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2787"
 titulo: "Circular Nº 2.787"
-data_publicacao: "1997-11-27"
+data: "1997-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece novos limites para a posição de câmbio vendida no Mercado de Câmbio de Taxas Livres e mantém as demais disposições em vigor."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2787"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-27"
 ementa: "Estabelece novos limites para a posição de câmbio vendida no Mercado de Câmbio de Taxas Livres e mantém as demais disposições em vigor."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2787"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.787
 

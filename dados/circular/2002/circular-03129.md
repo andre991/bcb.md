@@ -1,15 +1,20 @@
 ---
-id: "circular-3129"
+id: "bcb:circular:3129"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3129"
 titulo: "Circular Nº 3.129"
-data_publicacao: "2002-06-27"
+data: "2002-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera critérios para registro e e avaliação contábil de títulos e valores mobiliários e instrumentos financeiros derivativos, permitindo que aqueles classificados na categoria títulos mantidos até o vencimento possam ser objeto de hedge para fins de registro e avaliação contábil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3129"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-27"
 ementa: "Altera critérios para registro e e avaliação contábil de títulos e valores mobiliários e instrumentos financeiros derivativos, permitindo que aqueles classificados na categoria títulos mantidos até o vencimento possam ser objeto de hedge para fins de registro e avaliação contábil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3129"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.129
 

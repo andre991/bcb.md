@@ -1,15 +1,20 @@
 ---
-id: "resolucao-891"
+id: "bcb:resolucao:891"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "891"
 titulo: "Resolução Nº 891"
-data_publicacao: "1983-12-28"
+data: "1983-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - ALTERACAO DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO PARA PAGAMENTO DE IMPORTACAO DE PETROLEO BRUTO, DESDE QUE EFETUADAS PELA PETROBRAS. PETROLEO BRASILEIRO S/A."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=891"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-12-28"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - ALTERACAO DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO PARA PAGAMENTO DE IMPORTACAO DE PETROLEO BRUTO, DESDE QUE EFETUADAS PELA PETROBRAS. PETROLEO BRASILEIRO S/A."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=891"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 891
 

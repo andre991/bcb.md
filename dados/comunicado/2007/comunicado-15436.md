@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15436"
+id: "bcb:comunicado:15436"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15436"
 titulo: "COMUNICADO N. 015436"
-data_publicacao: "2007-03-12"
+data: "2007-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Cooperativa Crédito de Livre Admissão de Associados Itaquiense - SICREDI Itaqui"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15436"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-03-12"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Cooperativa Crédito de Livre Admissão de Associados Itaquiense - SICREDI Itaqui"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15436"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015436
 

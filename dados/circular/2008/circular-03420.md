@@ -1,15 +1,20 @@
 ---
-id: "circular-3420"
+id: "bcb:circular:3420"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3420"
 titulo: "Circular Nº 3.420"
-data_publicacao: "2008-11-13"
+data: "2008-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI) cria código de grupo de natureza de operação de câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3420"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-11-13"
 ementa: "Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI) cria código de grupo de natureza de operação de câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3420"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.420
 

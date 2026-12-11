@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37320"
+id: "bcb:comunicado:37320"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37320"
 titulo: "Comunicado N° 37.320"
-data_publicacao: "2021-06-25"
+data: "2021-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica publicação de nova versão do Manual de Segurança do SFN e divulga procedimentos e prazos para a implantação da nova versão do protocolo de segurança das mensagens e dos arquivos do Catálogo de Serviços do SFN que trafegam na Rede do Sistema Financeiro Nacional (RSFN)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37320"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-25"
 ementa: "Comunica publicação de nova versão do Manual de Segurança do SFN e divulga procedimentos e prazos para a implantação da nova versão do protocolo de segurança das mensagens e dos arquivos do Catálogo de Serviços do SFN que trafegam na Rede do Sistema Financeiro Nacional (RSFN)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37320"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.320
 

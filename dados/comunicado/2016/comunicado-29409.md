@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29409"
+id: "bcb:comunicado:29409"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29409"
 titulo: "Comunicado N° 29.409"
-data_publicacao: "2016-04-26"
+data: "2016-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Redecard S.A."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29409"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-04-26"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Redecard S.A."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29409"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.409
 

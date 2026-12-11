@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2098"
+id: "bcb:carta-circular:2098"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2098"
 titulo: "Carta Circular Nº 2.098"
-data_publicacao: "1990-06-28"
+data: "1990-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga modelo para demonstrativo de controle do cumprimento da exigibilidade de aplicações em crédito rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2098"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-06-28"
 ementa: "Divulga modelo para demonstrativo de controle do cumprimento da exigibilidade de aplicações em crédito rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2098"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.098
 

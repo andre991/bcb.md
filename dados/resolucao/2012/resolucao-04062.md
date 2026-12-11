@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4062"
+id: "bcb:resolucao:4062"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4062"
 titulo: "Resolução Nº 4.062"
-data_publicacao: "2012-03-29"
+data: "2012-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 2.723, de 31 de maio de 2000, que estabelece normas, condições e procedimentos para a instalação de dependências, no exterior, e para a participação societária direta ou indireta, no País e no exterior, por parte de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4062"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-29"
 ementa: "Altera a Resolução nº 2.723, de 31 de maio de 2000, que estabelece normas, condições e procedimentos para a instalação de dependências, no exterior, e para a participação societária direta ou indireta, no País e no exterior, por parte de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4062"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.062
 

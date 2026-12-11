@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2902"
+id: "bcb:resolucao:2902"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2902"
 titulo: "Resolução Nº 2.902"
-data_publicacao: "2001-11-21"
+data: "2001-11-21"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre alterações nas condições aplicáveis às operações renegociadas ao amparo das Resoluções 2.238, de 1996, 2.471, de 1998, 2.666, de 1999, e 2.681, de 1999, em função do disposto na Medida Provisória 9, de 31 de outubro de 2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2902"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-11-21"
 ementa: "Dispõe sobre alterações nas condições aplicáveis às operações renegociadas ao amparo das Resoluções 2.238, de 1996, 2.471, de 1998, 2.666, de 1999, e 2.681, de 1999, em função do disposto na Medida Provisória 9, de 31 de outubro de 2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2902"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.902
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18613"
+id: "bcb:comunicado:18613"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18613"
 titulo: "COMUNICADO N. 018613"
-data_publicacao: "2009-06-22"
+data: "2009-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica publicação de nova versão do Catálogo de Mensagens e de Arquivos da RSFN e do Dicionário de Domínios."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18613"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-22"
 ementa: "Comunica publicação de nova versão do Catálogo de Mensagens e de Arquivos da RSFN e do Dicionário de Domínios."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18613"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018613
 

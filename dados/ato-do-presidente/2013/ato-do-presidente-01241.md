@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1241"
+id: "bcb:ato-do-presidente:1241"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1241"
 titulo: "Ato do Presidente Nº 1.241"
-data_publicacao: "2013-01-17"
+data: "2013-01-17"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta a liquidação extrajudicial da Terra Cia de Crédito Imobiliário."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1241"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-17"
 ementa: "Decreta a liquidação extrajudicial da Terra Cia de Crédito Imobiliário."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1241"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente Nº 1.241
 

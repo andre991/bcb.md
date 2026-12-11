@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3328"
+id: "bcb:carta-circular:3328"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3328"
 titulo: "Carta Circular Nº 3.328"
-data_publicacao: "2008-07-07"
+data: "2008-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "Cria títulos e subtítulos contábeis no Cosif para o registro contábil de Letras de Crédito do Agronegócio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3328"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-07"
 ementa: "Cria títulos e subtítulos contábeis no Cosif para o registro contábil de Letras de Crédito do Agronegócio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3328"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.328
 

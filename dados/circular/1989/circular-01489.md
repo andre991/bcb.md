@@ -1,15 +1,20 @@
 ---
-id: "circular-1489"
+id: "bcb:circular:1489"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1489"
 titulo: "Circular Nº 1.489"
-data_publicacao: "1989-05-31"
+data: "1989-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa data para os bancos comerciais transferirem os recursos financeiros recolhidos a favor do FGTS à CEF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1489"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-05-31"
 ementa: "Fixa data para os bancos comerciais transferirem os recursos financeiros recolhidos a favor do FGTS à CEF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1489"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.489
 

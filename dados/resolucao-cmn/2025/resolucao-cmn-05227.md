@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5227"
+id: "bcb:resolucao-cmn:5227"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5227"
 titulo: "Resolução CMN N° 5.227"
-data_publicacao: "2025-06-26"
+data: "2025-06-26"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta regras aplicáveis aos direcionamentos para crédito rural e ao Programa de Garantia da Atividade Agropecuária, estabelecidas no âmbito do Plano Agrícola e Pecuário 2025-2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5227"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-26"
 ementa: "Ajusta regras aplicáveis aos direcionamentos para crédito rural e ao Programa de Garantia da Atividade Agropecuária, estabelecidas no âmbito do Plano Agrícola e Pecuário 2025-2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5227"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.227
 

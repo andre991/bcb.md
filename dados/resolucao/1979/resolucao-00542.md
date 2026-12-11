@@ -1,15 +1,20 @@
 ---
-id: "resolucao-542"
+id: "bcb:resolucao:542"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "542"
 titulo: "Resolução Nº 542"
-data_publicacao: "1979-05-23"
+data: "1979-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "MINIPRODUTORES E PEQUENOS PRODUTORES RURAIS - PERMITE A ASSISTENCIA TECNICA GRUPAL NOS CREDITOS A PEQUENOS E MINIPRODUTORES, DE MODO QUE AS PROPOSTAS E ORCAMENTOS INDIVIDUAIS POSSAM SER SUBSTITUIDOS POR LISTAGENS CONFECCIONADAS PELOS TECNICOS E ASSINADAS PELOS PRODUTORES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=542"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-05-23"
 ementa: "MINIPRODUTORES E PEQUENOS PRODUTORES RURAIS - PERMITE A ASSISTENCIA TECNICA GRUPAL NOS CREDITOS A PEQUENOS E MINIPRODUTORES, DE MODO QUE AS PROPOSTAS E ORCAMENTOS INDIVIDUAIS POSSAM SER SUBSTITUIDOS POR LISTAGENS CONFECCIONADAS PELOS TECNICOS E ASSINADAS PELOS PRODUTORES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=542"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 542
 

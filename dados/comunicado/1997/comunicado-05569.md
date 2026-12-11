@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5569"
+id: "bcb:comunicado:5569"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5569"
 titulo: "COMUNICADO N. 005569"
-data_publicacao: "1997-03-21"
+data: "1997-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Finan- ceiras e Bolsas de Valores solici- tacao de autoridade judiciaria."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5569"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-03-21"
 ementa: "Transmite as Instituicoes Finan- ceiras e Bolsas de Valores solici- tacao de autoridade judiciaria."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5569"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005569
 

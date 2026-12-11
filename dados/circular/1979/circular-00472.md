@@ -1,15 +1,20 @@
 ---
-id: "circular-472"
+id: "bcb:circular:472"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "472"
 titulo: "Circular Nº 472"
-data_publicacao: "1979-11-07"
+data: "1979-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "RECURSOS DA RESOLUCAO 69, DE 17/08/67 - RESOLUCAO 556, DE 12/07/79 - CARTA-CIRCULAR 355, DE 15/09/77 - ALTERACAO DA SISTEMATICA - EXIGIBILIDADE DE 2% ESTABELECIDA NA RESOLUCAO 556, DE 12/07/79, PODERA SER APLICADA EM CREDITOS DE INVESTIMENTO, CUSTEIO OU COMERCIALIZACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=472"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-11-07"
 ementa: "RECURSOS DA RESOLUCAO 69, DE 17/08/67 - RESOLUCAO 556, DE 12/07/79 - CARTA-CIRCULAR 355, DE 15/09/77 - ALTERACAO DA SISTEMATICA - EXIGIBILIDADE DE 2% ESTABELECIDA NA RESOLUCAO 556, DE 12/07/79, PODERA SER APLICADA EM CREDITOS DE INVESTIMENTO, CUSTEIO OU COMERCIALIZACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=472"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 472
 

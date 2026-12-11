@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2250"
+id: "bcb:resolucao:2250"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2250"
 titulo: "Resolução Nº 2.250"
-data_publicacao: "1996-02-28"
+data: "1996-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a prorrogação de financiamentos de custeio de lavouras de feijão prejudicadas por eventos adversos no Estado de Santa Catarina - safra 1995/96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2250"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-28"
 ementa: "Dispõe sobre a prorrogação de financiamentos de custeio de lavouras de feijão prejudicadas por eventos adversos no Estado de Santa Catarina - safra 1995/96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2250"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.250
 

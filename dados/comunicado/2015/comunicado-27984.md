@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27984"
+id: "bcb:comunicado:27984"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27984"
 titulo: "Comunicado Nº 27.984"
-data_publicacao: "2015-06-08"
+data: "2015-06-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da SAX S.A. Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27984"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-06-08"
 ementa: "Divulga Declaração de Propósito de responsabilidade da SAX S.A. Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27984"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.984
 

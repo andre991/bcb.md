@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40001"
+id: "bcb:comunicado:40001"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40001"
 titulo: "Comunicado N° 40.001"
-data_publicacao: "2023-04-04"
+data: "2023-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 1, 2 e 3 de abril de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40001"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-04-04"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 1, 2 e 3 de abril de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40001"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.001
 

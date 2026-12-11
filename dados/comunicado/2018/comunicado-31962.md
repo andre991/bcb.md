@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31962"
+id: "bcb:comunicado:31962"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31962"
 titulo: "Comunicado N° 31.962"
-data_publicacao: "2018-05-03"
+data: "2018-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão do Estado do Rio de Janeiro - Sicoob Fluminense."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31962"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-03"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão do Estado do Rio de Janeiro - Sicoob Fluminense."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31962"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.962
 

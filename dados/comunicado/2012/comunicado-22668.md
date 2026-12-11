@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22668"
+id: "bcb:comunicado:22668"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22668"
 titulo: "Comunicado Nº 22.668"
-data_publicacao: "2012-06-28"
+data: "2012-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da UNICRED FORTALEZA - Cooperativa de Economia e Crédito Mútuo dos Profissionais da Saúde e de Pequenos Empresários, Microempresários ou Microempreendedores das Regiões Centro e Leste do Ceará Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22668"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-28"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da UNICRED FORTALEZA - Cooperativa de Economia e Crédito Mútuo dos Profissionais da Saúde e de Pequenos Empresários, Microempresários ou Microempreendedores das Regiões Centro e Leste do Ceará Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22668"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.668
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20900"
+id: "bcb:comunicado:20900"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20900"
 titulo: "COMUNICADO N. 020900"
-data_publicacao: "2011-04-13"
+data: "2011-04-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados Botucaraí - SICREDI Botucaraí RS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20900"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-13"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados Botucaraí - SICREDI Botucaraí RS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20900"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020900
 

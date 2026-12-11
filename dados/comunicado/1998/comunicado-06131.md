@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6131"
+id: "bcb:comunicado:6131"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6131"
 titulo: "COMUNICADO N. 006131"
-data_publicacao: "1998-04-23"
+data: "1998-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento do inquerito da HOT DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. e o levantamento da indisponibilida- de de bens do controlador e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6131"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-04-23"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento do inquerito da HOT DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. e o levantamento da indisponibilida- de de bens do controlador e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6131"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006131
 

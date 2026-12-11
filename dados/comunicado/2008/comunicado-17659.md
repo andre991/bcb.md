@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17659"
+id: "bcb:comunicado:17659"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17659"
 titulo: "COMUNICADO N. 017659"
-data_publicacao: "2008-11-11"
+data: "2008-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 08, 09 e 10 de novembro de 2008."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17659"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-11-11"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 08, 09 e 10 de novembro de 2008."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17659"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017659
 

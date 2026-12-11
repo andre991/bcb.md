@@ -1,15 +1,20 @@
 ---
-id: "circular-1596"
+id: "bcb:circular:1596"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1596"
 titulo: "Circular Nº 1.596"
-data_publicacao: "1990-03-14"
+data: "1990-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento do Mercado de Câmbio de Taxas Flutuantes - Atualização 9."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1596"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-14"
 ementa: "Altera o Regulamento do Mercado de Câmbio de Taxas Flutuantes - Atualização 9."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1596"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.596
 

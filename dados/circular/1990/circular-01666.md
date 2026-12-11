@@ -1,15 +1,20 @@
 ---
-id: "circular-1666"
+id: "bcb:circular:1666"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1666"
 titulo: "Circular Nº 1.666"
-data_publicacao: "1990-04-12"
+data: "1990-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - MEDIDA PROVISORIA 168, DE 15/03/90 - NORMAS COMPLEMENTARES - RESGATE DE OPERACOES COMPROMISSADAS - CONVERSAO EM CRUZEIROS DOS SALDOS DAS APLICACOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1666"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-12"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - MEDIDA PROVISORIA 168, DE 15/03/90 - NORMAS COMPLEMENTARES - RESGATE DE OPERACOES COMPROMISSADAS - CONVERSAO EM CRUZEIROS DOS SALDOS DAS APLICACOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1666"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.666
 

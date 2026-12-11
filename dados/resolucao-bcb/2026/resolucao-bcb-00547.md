@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-547"
+id: "bcb:resolucao-bcb:547"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "547"
 titulo: "Resolução BCB N° 547"
-data_publicacao: "2026-01-30"
+data: "2026-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 498, de 5 de setembro de 2025, que disciplina, no âmbito do Sistema Financeiro Nacional e do Sistema de Pagamentos Brasileiro, os requisitos, os procedimentos e as condições para o credenciamento de Provedor de Serviços de Tecnologia da Informação – PSTI e dá outras providências."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=547"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-01-30"
 ementa: "Altera a Resolução BCB nº 498, de 5 de setembro de 2025, que disciplina, no âmbito do Sistema Financeiro Nacional e do Sistema de Pagamentos Brasileiro, os requisitos, os procedimentos e as condições para o credenciamento de Provedor de Serviços de Tecnologia da Informação – PSTI e dá outras providências."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=547"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 547
 

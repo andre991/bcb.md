@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-242"
+id: "bcb:instrucao-normativa-bcb:242"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "242"
 titulo: "Instrução Normativa BCB N° 242"
-data_publicacao: "2022-03-14"
+data: "2022-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga normativos do recolhimento compulsório."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=242"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-14"
 ementa: "Revoga normativos do recolhimento compulsório."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=242"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 242
 

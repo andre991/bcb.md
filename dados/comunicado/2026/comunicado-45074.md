@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45074"
+id: "bcb:comunicado:45074"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45074"
 titulo: "Comunicado N° 45.074"
-data_publicacao: "2026-04-15"
+data: "2026-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar a autorização para funcionamento da Cobansa Companhia Hipotecária."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45074"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-15"
 ementa: "Divulga intenção de cancelar a autorização para funcionamento da Cobansa Companhia Hipotecária."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45074"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.074
 

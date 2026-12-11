@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3134"
+id: "bcb:carta-circular:3134"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3134"
 titulo: "Carta Circular Nº 3.134"
-data_publicacao: "2004-04-27"
+data: "2004-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos e padrões técnicos para uso de assinatura digital em contratos de câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3134"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-04-27"
 ementa: "Divulga os procedimentos e padrões técnicos para uso de assinatura digital em contratos de câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3134"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.134
 

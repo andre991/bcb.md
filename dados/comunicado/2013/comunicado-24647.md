@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24647"
+id: "bcb:comunicado:24647"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24647"
 titulo: "Comunicado Nº 24.647"
-data_publicacao: "2013-10-11"
+data: "2013-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão do Centro Oeste de Minas Ltda. - Sicoob Credicarmominas"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24647"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-10-11"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão do Centro Oeste de Minas Ltda. - Sicoob Credicarmominas"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24647"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.647
 

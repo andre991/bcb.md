@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15207"
+id: "bcb:comunicado:15207"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15207"
 titulo: "COMUNICADO N. 015207"
-data_publicacao: "2007-01-04"
+data: "2007-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural Vale do Mucuri - Sicoob Credivale, em transformação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15207"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-01-04"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural Vale do Mucuri - Sicoob Credivale, em transformação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15207"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015207
 

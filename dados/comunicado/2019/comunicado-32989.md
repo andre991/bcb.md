@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32989"
+id: "bcb:comunicado:32989"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32989"
 titulo: "Comunicado N° 32.989"
-data_publicacao: "2019-01-08"
+data: "2019-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 5, 6 e 7 de janeiro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32989"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-01-08"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 5, 6 e 7 de janeiro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32989"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.989
 

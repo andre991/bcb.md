@@ -1,15 +1,20 @@
 ---
-id: "circular-398"
+id: "bcb:circular:398"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "398"
 titulo: "Circular Nº 398"
-data_publicacao: "1978-10-19"
+data: "1978-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "BANCO CENTRAL - SERVICOS DE ADMINISTRACAO - MANUAL DE NORMAS E INSTRUCOES - INCLUSAO DO TITULO - 26 - \"INVESTIDORES INSTITUCIONAIS\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=398"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-10-19"
 ementa: "BANCO CENTRAL - SERVICOS DE ADMINISTRACAO - MANUAL DE NORMAS E INSTRUCOES - INCLUSAO DO TITULO - 26 - \"INVESTIDORES INSTITUCIONAIS\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=398"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 398
 

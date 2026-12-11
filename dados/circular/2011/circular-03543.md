@@ -1,15 +1,20 @@
 ---
-id: "circular-3543"
+id: "bcb:circular:3543"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3543"
 titulo: "Circular Nº 3.543"
-data_publicacao: "2011-06-24"
+data: "2011-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece período de entrega da declaração de Capitais Brasileiros no Exterior (CBE) referente às datas-base de 31 de março de 2011, de 30 de junho de 2011 e de 30 de setembro de 2011."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3543"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-24"
 ementa: "Estabelece período de entrega da declaração de Capitais Brasileiros no Exterior (CBE) referente às datas-base de 31 de março de 2011, de 30 de junho de 2011 e de 30 de setembro de 2011."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3543"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.543
 

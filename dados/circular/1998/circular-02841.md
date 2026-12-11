@@ -1,15 +1,20 @@
 ---
-id: "circular-2841"
+id: "bcb:circular:2841"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2841"
 titulo: "Circular Nº 2.841"
-data_publicacao: "1998-09-23"
+data: "1998-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o termo do período de vigência da redução temporária do valor-base para a concessão de assistência financeira aos bancos múltiplos com carteira comercial, bancos comerciais e caixas econômicas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2841"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-09-23"
 ementa: "Prorroga o termo do período de vigência da redução temporária do valor-base para a concessão de assistência financeira aos bancos múltiplos com carteira comercial, bancos comerciais e caixas econômicas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2841"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.841
 

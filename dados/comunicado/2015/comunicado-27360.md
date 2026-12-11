@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27360"
+id: "bcb:comunicado:27360"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27360"
 titulo: "Comunicado Nº 27.360"
-data_publicacao: "2015-03-04"
+data: "2015-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração na Cooperativa de Crédito Rural de Rolim de Moura Ltda., em transformação para Cooperativa de Crédito de Livre Admissão do Sudoeste Rondoniense Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27360"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-04"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração na Cooperativa de Crédito Rural de Rolim de Moura Ltda., em transformação para Cooperativa de Crédito de Livre Admissão do Sudoeste Rondoniense Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27360"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.360
 

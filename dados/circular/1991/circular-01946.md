@@ -1,15 +1,20 @@
 ---
-id: "circular-1946"
+id: "bcb:circular:1946"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1946"
 titulo: "Circular Nº 1.946"
-data_publicacao: "1991-04-24"
+data: "1991-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDOS MUTUOS DE RENDA FIXA - DIVERSIFICACAO DAS APLICACOES - ESTABELECIMENTO DE NOVOS REQUISITOS - APLICACAO EM QUOTAS DE FUNDOS DE APLICACAO FINANCEIRA (FUNDAO) - PERMISSAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1946"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-24"
 ementa: "FUNDOS MUTUOS DE RENDA FIXA - DIVERSIFICACAO DAS APLICACOES - ESTABELECIMENTO DE NOVOS REQUISITOS - APLICACAO EM QUOTAS DE FUNDOS DE APLICACAO FINANCEIRA (FUNDAO) - PERMISSAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1946"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.946
 

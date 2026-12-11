@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4903"
+id: "bcb:resolucao-cmn:4903"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4903"
 titulo: "Resolução CMN N° 4.903"
-data_publicacao: "2021-04-29"
+data: "2021-04-29"
 orgao: "Conselho Monetário Nacional"
+resumo: "Revoga Resoluções do Conselho Monetário Nacional atualmente codificadas no Manual de Crédito Rural (MCR), para atendimento à revisão e à consolidação dos atos normativos inferiores a decreto de que trata o Decreto nº 10.139, de 28 de novembro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4903"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-04-29"
 ementa: "Revoga Resoluções do Conselho Monetário Nacional atualmente codificadas no Manual de Crédito Rural (MCR), para atendimento à revisão e à consolidação dos atos normativos inferiores a decreto de que trata o Decreto nº 10.139, de 28 de novembro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4903"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.903
 

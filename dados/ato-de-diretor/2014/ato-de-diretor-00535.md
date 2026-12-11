@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-535"
+id: "bcb:ato-de-diretor:535"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "535"
 titulo: "Ato de Diretor Nº 535"
-data_publicacao: "2014-12-08"
+data: "2014-12-08"
 orgao: "Banco Central do Brasil"
+resumo: "Banco Mais S.A. - em Liquidação Extrajudicial - Arquivamento dos autos do inquérito administrativo instaurado em decorrência da decretação do regime de liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=535"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-08"
 ementa: "Banco Mais S.A. - em Liquidação Extrajudicial - Arquivamento dos autos do inquérito administrativo instaurado em decorrência da decretação do regime de liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=535"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor Nº 535
 

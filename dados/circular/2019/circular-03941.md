@@ -1,15 +1,20 @@
 ---
-id: "circular-3941"
+id: "bcb:circular:3941"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3941"
 titulo: "Circular N° 3.941"
-data_publicacao: "2019-04-23"
+data: "2019-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o fornecimento, pelas instituições autorizadas a funcionar pelo Banco Central do Brasil, do Mapa de Composição de Capital."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3941"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-23"
 ementa: "Dispõe sobre o fornecimento, pelas instituições autorizadas a funcionar pelo Banco Central do Brasil, do Mapa de Composição de Capital."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3941"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.941
 

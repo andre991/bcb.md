@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-986"
+id: "bcb:ato-do-presidente:986"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "986"
 titulo: "ATO-PRESI N. 000986"
-data_publicacao: "2002-09-09"
+data: "2002-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "I - DISPENSAR JOSÉ LUIZ UBIDA DAS FUNCÕES DE LIQUIDANTE DAS EMPRESAS MARVEL ADMINISTRAÇÃO DE CONSÓRCIOS S/C LTDA. (CNPJ 57.738.270/0001-11), CONSÓRCIO NACIONAL LITORAL S/C LTDA. (CNPJ 54.351.366/0001-34), AMBAS COM SEDE EM SANTOS (SP), EMPRESA BRASILEIRA DE CONSÓRCIOS S/C LTDA. (CNPJ 55.212.443/0001-38) E RSM ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. (CNPJ 61.061.032/0001-91), COM SEDE EM SÃO PAULO E SÃO CAETANO DO SUL (SP), RESPECTIVAMENTE, TODAS EM LIQUIDACÃO EXTRAJUDICIAL;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=986"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-09"
 ementa: "I - DISPENSAR JOSÉ LUIZ UBIDA DAS FUNCÕES DE LIQUIDANTE DAS EMPRESAS MARVEL ADMINISTRAÇÃO DE CONSÓRCIOS S/C LTDA. (CNPJ 57.738.270/0001-11), CONSÓRCIO NACIONAL LITORAL S/C LTDA. (CNPJ 54.351.366/0001-34), AMBAS COM SEDE EM SANTOS (SP), EMPRESA BRASILEIRA DE CONSÓRCIOS S/C LTDA. (CNPJ 55.212.443/0001-38) E RSM ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. (CNPJ 61.061.032/0001-91), COM SEDE EM SÃO PAULO E SÃO CAETANO DO SUL (SP), RESPECTIVAMENTE, TODAS EM LIQUIDACÃO EXTRAJUDICIAL;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=986"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000986
 

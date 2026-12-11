@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-conjunta-4"
+id: "bcb:instrucao-normativa-conjunta:4"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa Conjunta"
 numero: "4"
 titulo: "Instrução Normativa Conjunta N° 4"
-data_publicacao: "2026-09-18"
+data: "2026-09-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 2.2 do Manual de Fluxos do Processo de Efetivação do Pix, que compõe o Regulamento do Pix."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20Conjunta&numero=4"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-09-18"
 ementa: "Divulga a versão 2.2 do Manual de Fluxos do Processo de Efetivação do Pix, que compõe o Regulamento do Pix."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20Conjunta&numero=4"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa Conjunta N° 4
 

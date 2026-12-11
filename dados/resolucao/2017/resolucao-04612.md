@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4612"
+id: "bcb:resolucao:4612"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4612"
 titulo: "Resolução N° 4.612"
-data_publicacao: "2017-11-30"
+data: "2017-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os Anexos I e II à Resolução nº 4.284, de 5 de novembro de 2013, que dispõem, respectivamente, sobre o Estatuto e o Regulamento do Fundo Garantidor do Cooperativismo de Crédito (FGCoop)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4612"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-11-30"
 ementa: "Altera os Anexos I e II à Resolução nº 4.284, de 5 de novembro de 2013, que dispõem, respectivamente, sobre o Estatuto e o Regulamento do Fundo Garantidor do Cooperativismo de Crédito (FGCoop)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4612"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.612
 

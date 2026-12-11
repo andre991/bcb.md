@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3479"
+id: "bcb:resolucao:3479"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3479"
 titulo: "Resolução Nº 3.479"
-data_publicacao: "2007-07-31"
+data: "2007-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Estende às operações de custeio da safra 2003/2004 a medida contida no art. 2º da Resolução nº 3.460, de 2007, e posterga por um mês as datas estabelecidas no referido artigo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3479"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-07-31"
 ementa: "Estende às operações de custeio da safra 2003/2004 a medida contida no art. 2º da Resolução nº 3.460, de 2007, e posterga por um mês as datas estabelecidas no referido artigo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3479"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.479
 

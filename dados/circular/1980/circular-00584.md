@@ -1,15 +1,20 @@
 ---
-id: "circular-584"
+id: "bcb:circular:584"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "584"
 titulo: "Circular Nº 584"
-data_publicacao: "1980-12-03"
+data: "1980-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "IMPORTACAO COM COBERTURA CAMBIAL ESPECIFICADAS NA RESOLUCAO 638, DE 24/09/80, REALIZADAS POR PESSOAS FISICAS OU JURIDICAS PARA USO PROPRIO OU REVENDA - NORMAS COMPLEMENTARES A CIRCULAR 574, DE 22/10/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=584"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-12-03"
 ementa: "IMPORTACAO COM COBERTURA CAMBIAL ESPECIFICADAS NA RESOLUCAO 638, DE 24/09/80, REALIZADAS POR PESSOAS FISICAS OU JURIDICAS PARA USO PROPRIO OU REVENDA - NORMAS COMPLEMENTARES A CIRCULAR 574, DE 22/10/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=584"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 584
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29186"
+id: "bcb:comunicado:29186"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29186"
 titulo: "Comunicado N° 29.186"
-data_publicacao: "2016-03-07"
+data: "2016-03-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito e Investimento de Livre Admissão Progresso Sicredi Progresso PR/SP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29186"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-03-07"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito e Investimento de Livre Admissão Progresso Sicredi Progresso PR/SP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29186"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.186
 

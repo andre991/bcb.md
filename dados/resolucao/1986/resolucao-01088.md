@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1088"
+id: "bcb:resolucao:1088"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1088"
 titulo: "Resolução Nº 1.088"
-data_publicacao: "1986-01-30"
+data: "1986-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES COMPROMISSADAS - PROPOE A REFORMULACAO E CONSOLIDACAO DAS NORMAS DAS OPERACOES COMPROMISSADAS DE QUE TRATA A RESOLUCAO 366, DE 09/04/76. REVOGACAO DAS RESOLUCOES 366, DE 09/04/76, 423, DE 19/04/77, 693, DE 17/06/81, 740, DE 16/06/81, 766, DE 06/10/82, 936, DE 01/08/84 E 962, DE 12/09/84, DAS CIRCULARES 352, DE 04/07/77, 470, DE 07/11/79, E 738, DE 06/10/82, DO ITEM 14 DA CIRCULAR 495, DE 15/01/80, E DAS CARTAS-CIRCULARES 202, DE 27/12/76, 432, DE 25/04/80, 1117, DE 30/10/84 E 1118, DE 03/10/84."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1088"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-01-30"
 ementa: "OPERACOES COMPROMISSADAS - PROPOE A REFORMULACAO E CONSOLIDACAO DAS NORMAS DAS OPERACOES COMPROMISSADAS DE QUE TRATA A RESOLUCAO 366, DE 09/04/76. REVOGACAO DAS RESOLUCOES 366, DE 09/04/76, 423, DE 19/04/77, 693, DE 17/06/81, 740, DE 16/06/81, 766, DE 06/10/82, 936, DE 01/08/84 E 962, DE 12/09/84, DAS CIRCULARES 352, DE 04/07/77, 470, DE 07/11/79, E 738, DE 06/10/82, DO ITEM 14 DA CIRCULAR 495, DE 15/01/80, E DAS CARTAS-CIRCULARES 202, DE 27/12/76, 432, DE 25/04/80, 1117, DE 30/10/84 E 1118, DE 03/10/84."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1088"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.088
 

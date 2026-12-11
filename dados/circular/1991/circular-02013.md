@@ -1,15 +1,20 @@
 ---
-id: "circular-2013"
+id: "bcb:circular:2013"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2013"
 titulo: "Circular Nº 2.013"
-data_publicacao: "1991-08-12"
+data: "1991-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE CONDIÇÕES PARA AUTORIZAÇÃO E REGISTRO CONCERNENTES A CONVERSÕES NO ÂMBITO DO PROGRAMA NACIONAL DE DESESTATIZAÇÃO. - RESOLUÇÃO Nº 1.810, DE 27.03.91"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2013"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-12"
 ementa: "ESTABELECE CONDIÇÕES PARA AUTORIZAÇÃO E REGISTRO CONCERNENTES A CONVERSÕES NO ÂMBITO DO PROGRAMA NACIONAL DE DESESTATIZAÇÃO. - RESOLUÇÃO Nº 1.810, DE 27.03.91"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2013"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.013
 

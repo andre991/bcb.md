@@ -1,15 +1,20 @@
 ---
-id: "circular-2358"
+id: "bcb:circular:2358"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2358"
 titulo: "Circular Nº 2.358"
-data_publicacao: "1993-08-18"
+data: "1993-08-18"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta as disposições da Resolução nº 2.008, de 28.07.93, que disciplina as operações de crédito realizadas com o setor público."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2358"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-08-18"
 ementa: "Regulamenta as disposições da Resolução nº 2.008, de 28.07.93, que disciplina as operações de crédito realizadas com o setor público."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2358"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.358
 

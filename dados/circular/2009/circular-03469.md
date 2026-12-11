@@ -1,15 +1,20 @@
 ---
-id: "circular-3469"
+id: "bcb:circular:3469"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3469"
 titulo: "Circular Nº 3.469"
-data_publicacao: "2009-09-29"
+data: "2009-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 11 do Regulamento Anexo à Circular nº 3.057, de 31 de agosto de 2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3469"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-09-29"
 ementa: "Altera o art. 11 do Regulamento Anexo à Circular nº 3.057, de 31 de agosto de 2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3469"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.469
 

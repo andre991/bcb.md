@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35256"
+id: "bcb:comunicado:35256"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35256"
 titulo: "Comunicado N° 35.256"
-data_publicacao: "2020-03-03"
+data: "2020-03-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Bonsucesso Holding Financeira S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35256"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-03"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Bonsucesso Holding Financeira S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35256"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.256
 

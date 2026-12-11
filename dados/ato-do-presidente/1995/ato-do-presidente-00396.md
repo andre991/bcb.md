@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-396"
+id: "bcb:ato-do-presidente:396"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "396"
 titulo: "ATO-PRESI N. 000396"
-data_publicacao: "1995-10-26"
+data: "1995-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da EXPANSAO ADMINISTRADORA DE INVESTIMENTOS S/C LTDA. (CGC n. 62.454.590/0001-80), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=396"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-10-26"
 ementa: "I - decretar a liquidacao extrajudicial da EXPANSAO ADMINISTRADORA DE INVESTIMENTOS S/C LTDA. (CGC n. 62.454.590/0001-80), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=396"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000396
 

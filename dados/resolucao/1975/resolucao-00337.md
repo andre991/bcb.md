@@ -1,15 +1,20 @@
 ---
-id: "resolucao-337"
+id: "bcb:resolucao:337"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "337"
 titulo: "Resolução Nº 337"
-data_publicacao: "1975-08-13"
+data: "1975-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga normas referentes ao FGTS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=337"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-08-13"
 ementa: "Revoga normas referentes ao FGTS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=337"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 337
 

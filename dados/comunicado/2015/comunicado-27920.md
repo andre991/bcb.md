@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27920"
+id: "bcb:comunicado:27920"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27920"
 titulo: "Comunicado Nº 27.920"
-data_publicacao: "2015-05-22"
+data: "2015-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica instruções para a remessa do documento de código 3026 - Dados Individualizados Complementares de Risco de Crédito, do Sistema de Informações de Crédito (SCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27920"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-22"
 ementa: "Comunica instruções para a remessa do documento de código 3026 - Dados Individualizados Complementares de Risco de Crédito, do Sistema de Informações de Crédito (SCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27920"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.920
 

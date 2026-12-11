@@ -1,15 +1,20 @@
 ---
-id: "circular-2984"
+id: "bcb:circular:2984"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2984"
 titulo: "Circular Nº 2.984"
-data_publicacao: "2000-06-15"
+data: "2000-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece a obrigatoriedade de elaboração e remessa do documento Consolidado Econômico-Financeiro - CONEF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2984"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-15"
 ementa: "Estabelece a obrigatoriedade de elaboração e remessa do documento Consolidado Econômico-Financeiro - CONEF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2984"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.984
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3141"
+id: "bcb:circular:3141"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3141"
 titulo: "Circular Nº 3.141"
-data_publicacao: "2002-08-01"
+data: "2002-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a data de início da exigência do depósito prévio para a participação nas sessões diárias da Centralizadora da Compensação de Cheques e Outros Papéis Compe, de que trata a Circular 3.103, de 28 de março de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3141"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-01"
 ementa: "Altera a data de início da exigência do depósito prévio para a participação nas sessões diárias da Centralizadora da Compensação de Cheques e Outros Papéis Compe, de que trata a Circular 3.103, de 28 de março de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3141"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.141
 

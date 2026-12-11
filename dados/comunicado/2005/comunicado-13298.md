@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13298"
+id: "bcb:comunicado:13298"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13298"
 titulo: "COMUNICADO N. 013298"
-data_publicacao: "2005-05-03"
+data: "2005-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Agência de Fomento do Amapá S/A - AFAP"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13298"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-05-03"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Agência de Fomento do Amapá S/A - AFAP"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13298"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013298
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-596"
+id: "bcb:ato-do-presidente:596"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "596"
 titulo: "ATO-PRESI N. 000596"
-data_publicacao: "1996-12-19"
+data: "1996-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do BANCO BANORTE S.A. (CGC n. 10.781.532/0001-67), com sede em Recife (PE), ora sob regime de intervencao, determinado pelo Ato PRESI N. 531, de 24.05.96, publicado no Diario Oficial da Uniao de 28.05.96, e prorrogado pelo Ato PRESI N. 591, de 20.11.96, publicado no Diario Oficial da Uniao de 21.11.96;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=596"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-19"
 ementa: "I - decretar a liquidacao extrajudicial do BANCO BANORTE S.A. (CGC n. 10.781.532/0001-67), com sede em Recife (PE), ora sob regime de intervencao, determinado pelo Ato PRESI N. 531, de 24.05.96, publicado no Diario Oficial da Uniao de 28.05.96, e prorrogado pelo Ato PRESI N. 591, de 20.11.96, publicado no Diario Oficial da Uniao de 21.11.96;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=596"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000596
 

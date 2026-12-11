@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27744"
+id: "bcb:comunicado:27744"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27744"
 titulo: "Comunicado Nº 27.744"
-data_publicacao: "2015-04-28"
+data: "2015-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Associados de Carlos Barbosa - Sicredi Serrana RS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27744"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-28"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Associados de Carlos Barbosa - Sicredi Serrana RS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27744"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.744
 

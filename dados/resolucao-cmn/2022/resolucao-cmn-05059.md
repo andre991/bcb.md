@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5059"
+id: "bcb:resolucao-cmn:5059"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5059"
 titulo: "Resolução CMN N° 5.059"
-data_publicacao: "2022-12-16"
+data: "2022-12-16"
 orgao: "Conselho Monetário Nacional"
+resumo: "Define limite global anual para contratação de operações de crédito com os órgãos e entidades do setor público em 2023 e 2024, a ser observado pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5059"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-12-16"
 ementa: "Define limite global anual para contratação de operações de crédito com os órgãos e entidades do setor público em 2023 e 2024, a ser observado pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5059"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.059
 

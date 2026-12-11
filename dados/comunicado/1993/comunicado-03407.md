@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3407"
+id: "bcb:comunicado:3407"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3407"
 titulo: "COMUNICADO N. 003407"
-data_publicacao: "1993-07-13"
+data: "1993-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA REFERENCIAL - TR RELATI- VA AO DIA 09 DE JULHO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3407"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-13"
 ementa: "DIVULGA A TAXA REFERENCIAL - TR RELATI- VA AO DIA 09 DE JULHO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3407"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003407
 

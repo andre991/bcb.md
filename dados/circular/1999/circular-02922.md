@@ -1,15 +1,20 @@
 ---
-id: "circular-2922"
+id: "bcb:circular:2922"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2922"
 titulo: "Circular Nº 2.922"
-data_publicacao: "1999-08-24"
+data: "1999-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o registro declaratório eletrônico dos investimentos externos em contratos futuros de produtos agropecuários, de que trata a Resolução nº 2.622, de 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2922"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-08-24"
 ementa: "Institui o registro declaratório eletrônico dos investimentos externos em contratos futuros de produtos agropecuários, de que trata a Resolução nº 2.622, de 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2922"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.922
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3022"
+id: "bcb:carta-circular:3022"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3022"
 titulo: "Carta Circular Nº 3.022"
-data_publicacao: "2002-05-31"
+data: "2002-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo, mencionado na Carta-Circular 3.011, de 19 de abril de 2002, de acesso ao Sistema Especial de Liquidação e de Custódia (Selic) por outras redes que não a Rede do Sistema Financeiro Nacional (RSFN)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3022"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-31"
 ementa: "Prorroga o prazo, mencionado na Carta-Circular 3.011, de 19 de abril de 2002, de acesso ao Sistema Especial de Liquidação e de Custódia (Selic) por outras redes que não a Rede do Sistema Financeiro Nacional (RSFN)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3022"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.022
 

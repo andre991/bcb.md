@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-137"
+id: "bcb:ato-de-diretor:137"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "137"
 titulo: "ATO-DE-DIRETOR N. 000137"
-data_publicacao: "1999-11-16"
+data: "1999-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO na empresa CONAUTO ADMINISTRADORA DE CONSORCIOS S/C LTDA. (CNPJ n. 58.720.228/0001-36), em liquidacao extrajudicial, com sede em Sao Paulo (SP), COMISSAO composta por LUIZ ANTONIO TRIGO CISNE DO ESPIRITO SANTO (matricula n. 6.394.488-X), na funcao de Presidente, VANDERLEI ZANGROSSI (matricula n. 9.456.316-0) e ARTHUR COX VILLELA (matricula n. 1.362.840-2), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=137"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-16"
 ementa: "nomear, para proceder a INQUERITO na empresa CONAUTO ADMINISTRADORA DE CONSORCIOS S/C LTDA. (CNPJ n. 58.720.228/0001-36), em liquidacao extrajudicial, com sede em Sao Paulo (SP), COMISSAO composta por LUIZ ANTONIO TRIGO CISNE DO ESPIRITO SANTO (matricula n. 6.394.488-X), na funcao de Presidente, VANDERLEI ZANGROSSI (matricula n. 9.456.316-0) e ARTHUR COX VILLELA (matricula n. 1.362.840-2), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=137"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000137
 

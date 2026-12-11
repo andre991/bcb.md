@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-371"
+id: "bcb:ato-do-presidente:371"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "371"
 titulo: "ATO-PRESI N. 000371"
-data_publicacao: "1995-09-01"
+data: "1995-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. VANDERLEI LOPES CORREA das funcoes de liquidante do CONSORCIO MERCANTIL S/C LTDA. - Em Li- quidacao Extrajudicial, com sede na cidade de Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=371"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-01"
 ementa: "I - dispensar o Sr. VANDERLEI LOPES CORREA das funcoes de liquidante do CONSORCIO MERCANTIL S/C LTDA. - Em Li- quidacao Extrajudicial, com sede na cidade de Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=371"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000371
 

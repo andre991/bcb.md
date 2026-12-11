@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3813"
+id: "bcb:resolucao:3813"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3813"
 titulo: "Resolução Nº 3.813"
-data_publicacao: "2009-11-26"
+data: "2009-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "Condiciona o crédito rural para expansão da produção e industrialização da cana-de-açúcar ao Zoneamento Agroecológico e veda o financiamento da expansão do plantio nos Biomas Amazônia e Pantanal e Bacia do Alto Paraguai, entre outras áreas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3813"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-11-26"
 ementa: "Condiciona o crédito rural para expansão da produção e industrialização da cana-de-açúcar ao Zoneamento Agroecológico e veda o financiamento da expansão do plantio nos Biomas Amazônia e Pantanal e Bacia do Alto Paraguai, entre outras áreas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3813"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.813
 

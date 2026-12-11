@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2997"
+id: "bcb:comunicado:2997"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2997"
 titulo: "COMUNICADO N. 002997"
-data_publicacao: "1992-09-04"
+data: "1992-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O DESIMPEDIMENTO PARA PRESTAR SERVICOS PARA O PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA-PROAGRO, NA FOR- MA DO MCR 1-6-12."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2997"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-04"
 ementa: "COMUNICA O DESIMPEDIMENTO PARA PRESTAR SERVICOS PARA O PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA-PROAGRO, NA FOR- MA DO MCR 1-6-12."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2997"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002997
 

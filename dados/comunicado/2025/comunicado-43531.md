@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43531"
+id: "bcb:comunicado:43531"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43531"
 titulo: "Comunicado N° 43.531"
-data_publicacao: "2025-07-18"
+data: "2025-07-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 17 de julho de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43531"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-18"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 17 de julho de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43531"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.531
 

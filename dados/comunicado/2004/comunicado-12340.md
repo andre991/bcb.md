@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12340"
+id: "bcb:comunicado:12340"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12340"
 titulo: "COMUNICADO N. 012340"
-data_publicacao: "2004-07-13"
+data: "2004-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Realforte S.A. Corretora de Câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12340"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-07-13"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Realforte S.A. Corretora de Câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12340"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012340
 

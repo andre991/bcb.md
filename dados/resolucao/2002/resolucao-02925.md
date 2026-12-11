@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2925"
+id: "bcb:resolucao:2925"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2925"
 titulo: "Resolução Nº 2.925"
-data_publicacao: "2002-01-17"
+data: "2002-01-17"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre ônus dos rebates e bônus concedidos em operações do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), formalizadas ao amparo de recursos dos Fundos Constitucionais de Financiamento Regional."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2925"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-17"
 ementa: "Dispõe sobre ônus dos rebates e bônus concedidos em operações do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), formalizadas ao amparo de recursos dos Fundos Constitucionais de Financiamento Regional."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2925"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.925
 

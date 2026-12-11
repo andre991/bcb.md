@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1938"
+id: "bcb:resolucao:1938"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1938"
 titulo: "Resolução Nº 1.938"
-data_publicacao: "1992-06-30"
+data: "1992-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "ESTENDE ÀS PARCELAS DE JUROS DO SETOR PÚBLICO VENCÍVEIS NO PERÍODO DE 01.07.92 A 30.09.92 AS DISPOSIÇÕES DO ITEM II DO ART. 1º DA RESOLUÇÃO Nº 1.838, DE 26.06.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1938"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-06-30"
 ementa: "ESTENDE ÀS PARCELAS DE JUROS DO SETOR PÚBLICO VENCÍVEIS NO PERÍODO DE 01.07.92 A 30.09.92 AS DISPOSIÇÕES DO ITEM II DO ART. 1º DA RESOLUÇÃO Nº 1.838, DE 26.06.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1938"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.938
 

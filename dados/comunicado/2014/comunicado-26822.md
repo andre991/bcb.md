@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26822"
+id: "bcb:comunicado:26822"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26822"
 titulo: "Comunicado Nº 26.822"
-data_publicacao: "2014-11-27"
+data: "2014-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para administrar grupos de consórcios da Somaco Sociedade Monvep Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26822"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-11-27"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para administrar grupos de consórcios da Somaco Sociedade Monvep Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26822"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.822
 

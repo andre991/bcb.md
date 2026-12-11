@@ -1,15 +1,20 @@
 ---
-id: "circular-2630"
+id: "bcb:circular:2630"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2630"
 titulo: "Circular Nº 2.630"
-data_publicacao: "1995-11-01"
+data: "1995-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Faculta às instituições financeiras a criação de estruturas especiais de atendimento ao público e esclarece sobre o alcance da Circular nº 1.230, de 22.09.87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2630"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-11-01"
 ementa: "Faculta às instituições financeiras a criação de estruturas especiais de atendimento ao público e esclarece sobre o alcance da Circular nº 1.230, de 22.09.87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2630"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.630
 

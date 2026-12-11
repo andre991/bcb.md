@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1244"
+id: "bcb:resolucao:1244"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1244"
 titulo: "Resolução Nº 1.244"
-data_publicacao: "1987-01-06"
+data: "1987-01-06"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DA SAFRA CAFEEIRA 1986/1987 - FIXACAO DE VALORES BASICOS DE CUSTEIO PARA LAVOURAS DE CAFE, DE ACORDO COM AS FAIXAS DE PRODUTIVIDADE - ESTABELECE LIMITES DE FINANCIAMENTO DE CUSTEIO PARA MINIPRODUTORES, PEQUENOS PRODUTORES E COOPERATIVAS DO GRUPO I 100% - MEDIOS PRODUTORES 60% E GRANDES PRODUTORES E COOPERATIVAS DO GRUPO II 40%. SUBSTITUI O VOTO CMN 331/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1244"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-01-06"
 ementa: "PLANO DA SAFRA CAFEEIRA 1986/1987 - FIXACAO DE VALORES BASICOS DE CUSTEIO PARA LAVOURAS DE CAFE, DE ACORDO COM AS FAIXAS DE PRODUTIVIDADE - ESTABELECE LIMITES DE FINANCIAMENTO DE CUSTEIO PARA MINIPRODUTORES, PEQUENOS PRODUTORES E COOPERATIVAS DO GRUPO I 100% - MEDIOS PRODUTORES 60% E GRANDES PRODUTORES E COOPERATIVAS DO GRUPO II 40%. SUBSTITUI O VOTO CMN 331/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1244"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.244
 

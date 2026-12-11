@@ -1,15 +1,20 @@
 ---
-id: "circular-1605"
+id: "bcb:circular:1605"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1605"
 titulo: "Circular Nº 1.605"
-data_publicacao: "1990-03-19"
+data: "1990-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - PROPOE SEJAM BAIXADOS NORMATIVOS INSTITUINDO NO BANCO CENTRAL DO BRASIL LINHA ESPECIAL DE CREDITO A INSTITUICOES FINANCEIRAS COM CARTEIRA COMERCIAL DESTINADA A SUPRIR RECURSOS PARA O FINANCIAMENTO DAS FOLHAS DE PAGAMENTO DE EMPRESAS QUE DISPONHAM DE SALDOS EM CRUZADOS NOVOS EM INSTITUICOES FINANCEIRAS, JA TRANSFERIDOS AO BANCO CENTRAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1605"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-19"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - PROPOE SEJAM BAIXADOS NORMATIVOS INSTITUINDO NO BANCO CENTRAL DO BRASIL LINHA ESPECIAL DE CREDITO A INSTITUICOES FINANCEIRAS COM CARTEIRA COMERCIAL DESTINADA A SUPRIR RECURSOS PARA O FINANCIAMENTO DAS FOLHAS DE PAGAMENTO DE EMPRESAS QUE DISPONHAM DE SALDOS EM CRUZADOS NOVOS EM INSTITUICOES FINANCEIRAS, JA TRANSFERIDOS AO BANCO CENTRAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1605"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.605
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28046"
+id: "bcb:comunicado:28046"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28046"
 titulo: "Comunicado Nº 28.046"
-data_publicacao: "2015-06-19"
+data: "2015-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da na SG Equipment Finance S.A. Arrendamento Mercantil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28046"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-06-19"
 ementa: "Divulga Declaração de Propósito de responsabilidade da na SG Equipment Finance S.A. Arrendamento Mercantil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28046"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.046
 

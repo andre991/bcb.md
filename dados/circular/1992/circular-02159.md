@@ -1,15 +1,20 @@
 ---
-id: "circular-2159"
+id: "bcb:circular:2159"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2159"
 titulo: "Circular Nº 2.159"
-data_publicacao: "1992-04-23"
+data: "1992-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "REVOGA CRITÉRIO DE LIBERAÇÃO DE CRÉDITO RURAL CONCEDIDO SOB ENCARGOS FINANCEIROS LIVREMENTE AJUSTADOS ENTRE FINANCIADO E FINANCIADOR (MCR 6-8-4-D)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2159"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-04-23"
 ementa: "REVOGA CRITÉRIO DE LIBERAÇÃO DE CRÉDITO RURAL CONCEDIDO SOB ENCARGOS FINANCEIROS LIVREMENTE AJUSTADOS ENTRE FINANCIADO E FINANCIADOR (MCR 6-8-4-D)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2159"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.159
 

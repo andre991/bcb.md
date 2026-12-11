@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3937"
+id: "bcb:resolucao:3937"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3937"
 titulo: "Resolução Nº 3.937"
-data_publicacao: "2010-12-16"
+data: "2010-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os arts. 9º-Q e 9º-R da Resolução nº 2.827, de 30 de março de 2001, com vista a prorrogar os prazos estabelecidos nas linhas de crédito para construção e reforma de estádios da COPA 2014 e empreendimentos de Mobilidade Urbana."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3937"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-16"
 ementa: "Altera os arts. 9º-Q e 9º-R da Resolução nº 2.827, de 30 de março de 2001, com vista a prorrogar os prazos estabelecidos nas linhas de crédito para construção e reforma de estádios da COPA 2014 e empreendimentos de Mobilidade Urbana."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3937"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.937
 

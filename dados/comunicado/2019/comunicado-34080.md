@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34080"
+id: "bcb:comunicado:34080"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34080"
 titulo: "Comunicado N° 34.080"
-data_publicacao: "2019-08-27"
+data: "2019-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/10/2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34080"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-27"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/10/2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34080"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.080
 

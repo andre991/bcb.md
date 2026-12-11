@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3438"
+id: "bcb:comunicado:3438"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3438"
 titulo: "COMUNICADO N. 003438"
-data_publicacao: "1993-08-03"
+data: "1993-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA REFERENCIAL - TR RELATI- VA AO DIA 30 DE JULHO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3438"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-08-03"
 ementa: "DIVULGA A TAXA REFERENCIAL - TR RELATI- VA AO DIA 30 DE JULHO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3438"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003438
 

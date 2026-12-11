@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6268"
+id: "bcb:comunicado:6268"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6268"
 titulo: "COMUNICADO N. 006268"
-data_publicacao: "1998-07-14"
+data: "1998-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 11, 12 e 13 de julho de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6268"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-07-14"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 11, 12 e 13 de julho de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6268"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006268
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3543"
+id: "bcb:resolucao:3543"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3543"
 titulo: "Resolução Nº 3.543"
-data_publicacao: "2008-02-28"
+data: "2008-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as aplicações dos recursos garantidores das provisões técnicas de sociedade seguradora e ressegurador local em moeda estrangeira, sobre as aplicações das reservas técnicas de seguradora de crédito à exportação e sobre as aplicações dos recursos exigidos no País para a garantia das obrigações de ressegurador admitido."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3543"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-02-28"
 ementa: "Dispõe sobre as aplicações dos recursos garantidores das provisões técnicas de sociedade seguradora e ressegurador local em moeda estrangeira, sobre as aplicações das reservas técnicas de seguradora de crédito à exportação e sobre as aplicações dos recursos exigidos no País para a garantia das obrigações de ressegurador admitido."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3543"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.543
 

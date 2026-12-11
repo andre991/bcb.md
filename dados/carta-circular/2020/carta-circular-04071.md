@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4071"
+id: "bcb:carta-circular:4071"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4071"
 titulo: "Carta Circular N° 4.071"
-data_publicacao: "2020-07-21"
+data: "2020-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Cria e altera rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional para registro de créditos tributários e para controle de operações contratadas no âmbito do Programa de Capital de Giro para Preservação de Empresas (CGPE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4071"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-07-21"
 ementa: "Cria e altera rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional para registro de créditos tributários e para controle de operações contratadas no âmbito do Programa de Capital de Giro para Preservação de Empresas (CGPE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4071"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.071
 

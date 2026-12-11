@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3381"
+id: "bcb:carta-circular:3381"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3381"
 titulo: "CARTA-CIRCULAR N. 003381"
-data_publicacao: "2009-02-18"
+data: "2009-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "Define tipos de custódias no Sistema Especial de Liquidação e de Custódia (Selic) para títulos públicos federais vinculados em garantia suplementar a empréstimo em moeda estrangeira. Resoluções 3.622, de 9/10/2008, e 3.672, de 17/12/2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3381"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-18"
 ementa: "Define tipos de custódias no Sistema Especial de Liquidação e de Custódia (Selic) para títulos públicos federais vinculados em garantia suplementar a empréstimo em moeda estrangeira. Resoluções 3.622, de 9/10/2008, e 3.672, de 17/12/2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3381"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # CARTA-CIRCULAR N. 003381
 

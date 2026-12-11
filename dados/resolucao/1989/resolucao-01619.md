@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1619"
+id: "bcb:resolucao:1619"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1619"
 titulo: "Resolução Nº 1.619"
-data_publicacao: "1989-07-20"
+data: "1989-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "FIXACAO SEMESTRAL DE ENCARGOS FINANCEIROS - MANTEM EM 12% AA E CORRECAO COM BASE NO INDICE DE PRECO AO CONSUMIDOR (IPC), NO SEGUNDO SEMESTRE DE 1989, OS ENCARGOS PARA AS OPERACOES DE CREDITO RURAL E AGROINDUSTRIAL FORMALIZADAS COM RECURSOS DO ORCAMENTO DAS OPERACOES OFICIAIS DE CREDITO, ESTABELECIDO NA RESOLUCAO 1577, DE 02/02/89."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1619"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-07-20"
 ementa: "FIXACAO SEMESTRAL DE ENCARGOS FINANCEIROS - MANTEM EM 12% AA E CORRECAO COM BASE NO INDICE DE PRECO AO CONSUMIDOR (IPC), NO SEGUNDO SEMESTRE DE 1989, OS ENCARGOS PARA AS OPERACOES DE CREDITO RURAL E AGROINDUSTRIAL FORMALIZADAS COM RECURSOS DO ORCAMENTO DAS OPERACOES OFICIAIS DE CREDITO, ESTABELECIDO NA RESOLUCAO 1577, DE 02/02/89."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1619"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.619
 

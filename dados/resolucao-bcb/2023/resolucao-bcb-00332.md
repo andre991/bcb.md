@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-332"
+id: "bcb:resolucao-bcb:332"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "332"
 titulo: "Resolução BCB N° 332"
-data_publicacao: "2023-06-29"
+data: "2023-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 265, de 25 de novembro de 2022, que dispõe sobre a estrutura de gerenciamento de riscos, a estrutura de gerenciamento de capital e a política de divulgação de informações de conglomerado prudencial classificado como Tipo 3 enquadrado no Segmento 2 (S2), Segmento 3 (S3) ou Segmento 4 (S4), e a Resolução BCB nº 201, de 11 de março de 2022, que dispõe sobre a metodologia facultativa simplificada para apuração do requerimento mínimo de Patrimônio de Referência Simplificado (PRS5) para os conglomerados prudenciais classificados como do Tipo 3, sobre os requisitos para opção por essa metodologia e sobre a estrutura simplificada de gerenciamento contínuo de riscos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=332"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-06-29"
 ementa: "Altera a Resolução BCB nº 265, de 25 de novembro de 2022, que dispõe sobre a estrutura de gerenciamento de riscos, a estrutura de gerenciamento de capital e a política de divulgação de informações de conglomerado prudencial classificado como Tipo 3 enquadrado no Segmento 2 (S2), Segmento 3 (S3) ou Segmento 4 (S4), e a Resolução BCB nº 201, de 11 de março de 2022, que dispõe sobre a metodologia facultativa simplificada para apuração do requerimento mínimo de Patrimônio de Referência Simplificado (PRS5) para os conglomerados prudenciais classificados como do Tipo 3, sobre os requisitos para opção por essa metodologia e sobre a estrutura simplificada de gerenciamento contínuo de riscos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=332"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 332
 

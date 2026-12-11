@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1754"
+id: "bcb:resolucao:1754"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1754"
 titulo: "Resolução Nº 1.754"
-data_publicacao: "1990-10-05"
+data: "1990-10-05"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE CRITÉRIOS E PROCEDIMENTOS PARA A CAPITALIZAÇÃO DAS AGÊNCIAS DE BANCOS BRASILEIROS NO EXTERIOR PROJETO IV."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1754"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-10-05"
 ementa: "ESTABELECE CRITÉRIOS E PROCEDIMENTOS PARA A CAPITALIZAÇÃO DAS AGÊNCIAS DE BANCOS BRASILEIROS NO EXTERIOR PROJETO IV."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1754"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.754
 

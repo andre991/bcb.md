@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2549"
+id: "bcb:resolucao:2549"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2549"
 titulo: "Resolução Nº 2.549"
-data_publicacao: "1998-09-24"
+data: "1998-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "Extingue a tabela de corretagem para operações com valores mobiliários em bolsa de valores instituída pela Resolução nº 1.656, de 26.10.89."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2549"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-09-24"
 ementa: "Extingue a tabela de corretagem para operações com valores mobiliários em bolsa de valores instituída pela Resolução nº 1.656, de 26.10.89."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2549"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.549
 

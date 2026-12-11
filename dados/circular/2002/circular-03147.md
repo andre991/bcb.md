@@ -1,15 +1,20 @@
 ---
-id: "circular-3147"
+id: "bcb:circular:3147"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3147"
 titulo: "Circular Nº 3.147"
-data_publicacao: "2002-09-05"
+data: "2002-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o fator \"F\" aplicável ao ativo ponderado pelo risco (Apr), utilizado no cálculo do Patrimônio Líquido Exigido (PLE), de que trata o Regulamento Anexo IV da Resolução 2.099, de 1994, e alterações posteriores, para bancos cooperativos e cooperativas de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3147"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-05"
 ementa: "Altera o fator \"F\" aplicável ao ativo ponderado pelo risco (Apr), utilizado no cálculo do Patrimônio Líquido Exigido (PLE), de que trata o Regulamento Anexo IV da Resolução 2.099, de 1994, e alterações posteriores, para bancos cooperativos e cooperativas de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3147"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.147
 

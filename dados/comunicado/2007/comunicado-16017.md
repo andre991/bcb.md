@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16017"
+id: "bcb:comunicado:16017"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16017"
 titulo: "COMUNICADO N. 016017"
-data_publicacao: "2007-08-23"
+data: "2007-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os percentuais máximos aceitá- veis, objeto dos artigos 17 e 18 do Re- gulamento da Custódia de Numerário."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16017"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-08-23"
 ementa: "Divulga os percentuais máximos aceitá- veis, objeto dos artigos 17 e 18 do Re- gulamento da Custódia de Numerário."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16017"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016017
 

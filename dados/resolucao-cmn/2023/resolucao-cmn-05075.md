@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5075"
+id: "bcb:resolucao-cmn:5075"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5075"
 titulo: "Resolução CMN N° 5.075"
-data_publicacao: "2023-05-18"
+data: "2023-05-18"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta o item 25 da Seção 1 (Disposições Gerais) do Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf) do Manual de Crédito Rural (MCR), que dispõe sobre as regras de renegociação de operações de crédito rural no âmbito do Pronaf."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5075"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-05-18"
 ementa: "Ajusta o item 25 da Seção 1 (Disposições Gerais) do Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf) do Manual de Crédito Rural (MCR), que dispõe sobre as regras de renegociação de operações de crédito rural no âmbito do Pronaf."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5075"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.075
 

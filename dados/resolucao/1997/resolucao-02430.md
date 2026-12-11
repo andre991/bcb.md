@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2430"
+id: "bcb:resolucao:2430"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2430"
 titulo: "Resolução Nº 2.430"
-data_publicacao: "1997-10-02"
+data: "1997-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a concessão de prazo para operações destinadas ao financiamento de integralização de cotas-partes de cooperativas, de que tratam as Resoluções nºs 2.185, de 26.07.95, e 2.270, de 12.04.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2430"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-10-02"
 ementa: "Dispõe sobre a concessão de prazo para operações destinadas ao financiamento de integralização de cotas-partes de cooperativas, de que tratam as Resoluções nºs 2.185, de 26.07.95, e 2.270, de 12.04.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2430"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.430
 

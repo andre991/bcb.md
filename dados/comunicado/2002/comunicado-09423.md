@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9423"
+id: "bcb:comunicado:9423"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9423"
 titulo: "COMUNICADO N. 009423"
-data_publicacao: "2002-04-22"
+data: "2002-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a metodologia de cálculo dos valores devidos pelos partici- pantes do Sistema Especial de Li- quidação e de Custódia (Selic) re- lativamente à custódia de títulos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9423"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-22"
 ementa: "Divulga a metodologia de cálculo dos valores devidos pelos partici- pantes do Sistema Especial de Li- quidação e de Custódia (Selic) re- lativamente à custódia de títulos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9423"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009423
 

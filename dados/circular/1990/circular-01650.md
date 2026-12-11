@@ -1,15 +1,20 @@
 ---
-id: "circular-1650"
+id: "bcb:circular:1650"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1650"
 titulo: "Circular Nº 1.650"
-data_publicacao: "1990-04-04"
+data: "1990-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - MEDIDA PROVISORIA 168, DE 15/03/90 - DEPOSITOS A VISTA DE ASSOCIADOS DE COOPERATIVAS DE CREDITO - REVOGACAO DO ARTIGO 4 DA CIRCULAR 1626/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1650"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-04"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - MEDIDA PROVISORIA 168, DE 15/03/90 - DEPOSITOS A VISTA DE ASSOCIADOS DE COOPERATIVAS DE CREDITO - REVOGACAO DO ARTIGO 4 DA CIRCULAR 1626/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1650"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.650
 

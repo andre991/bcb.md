@@ -1,15 +1,20 @@
 ---
-id: "circular-2529"
+id: "bcb:circular:2529"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2529"
 titulo: "Circular Nº 2.529"
-data_publicacao: "1994-12-28"
+data: "1994-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a modalidade de depósito de poupança instituída pela Circular nº 2.345/93 e sobre os documentos instituídos pela Circular nº 2.346/93 para fins de transferência de recursos à alíquota zero do IPMF e revoga normativos que tratam do referido imposto."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2529"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-28"
 ementa: "Dispõe sobre a modalidade de depósito de poupança instituída pela Circular nº 2.345/93 e sobre os documentos instituídos pela Circular nº 2.346/93 para fins de transferência de recursos à alíquota zero do IPMF e revoga normativos que tratam do referido imposto."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2529"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.529
 

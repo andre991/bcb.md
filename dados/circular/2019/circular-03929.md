@@ -1,15 +1,20 @@
 ---
-id: "circular-3929"
+id: "bcb:circular:3929"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3929"
 titulo: "Circular N° 3.929"
-data_publicacao: "2019-02-13"
+data: "2019-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida as normas relativas à apuração da base de cálculo e ao recolhimento das contribuições das instituições associadas ao Fundo Garantidor de Créditos (FGC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3929"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-02-13"
 ementa: "Altera e consolida as normas relativas à apuração da base de cálculo e ao recolhimento das contribuições das instituições associadas ao Fundo Garantidor de Créditos (FGC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3929"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.929
 

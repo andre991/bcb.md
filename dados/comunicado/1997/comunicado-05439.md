@@ -1,14 +1,18 @@
 ---
-id: "comunicado-5439"
+id: "bcb:comunicado:5439"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5439"
 titulo: "COMUNICADO N. 005439"
-data_publicacao: "1997-01-03"
+data: "1997-01-03"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5439"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-03"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5439"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005439
 

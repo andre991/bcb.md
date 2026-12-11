@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4823"
+id: "bcb:comunicado:4823"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4823"
 titulo: "COMUNICADO N. 004823"
-data_publicacao: "1995-10-09"
+data: "1995-10-09"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo de remessa de informa- coes relativas a recolhimentos compul- sorios dos periodos de calculo de 02.10 a 06.10.95, de 23.10 a 27.10.95 e de 06.11 a 10.11.95."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4823"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-10-09"
 ementa: "Prorroga o prazo de remessa de informa- coes relativas a recolhimentos compul- sorios dos periodos de calculo de 02.10 a 06.10.95, de 23.10 a 27.10.95 e de 06.11 a 10.11.95."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4823"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004823
 

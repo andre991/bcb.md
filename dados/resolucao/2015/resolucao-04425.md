@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4425"
+id: "bcb:resolucao:4425"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4425"
 titulo: "Resolução Nº 4.425"
-data_publicacao: "2015-06-25"
+data: "2015-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 2.283, de 5 de junho de 1996, para permitir a dedução, na apuração do limite de aplicação de recursos no Ativo Permanente, dos elementos patrimoniais deduzidos do Patrimônio de Referência (PR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4425"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-06-25"
 ementa: "Altera a Resolução nº 2.283, de 5 de junho de 1996, para permitir a dedução, na apuração do limite de aplicação de recursos no Ativo Permanente, dos elementos patrimoniais deduzidos do Patrimônio de Referência (PR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4425"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.425
 

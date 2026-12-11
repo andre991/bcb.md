@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42889"
+id: "bcb:comunicado:42889"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42889"
 titulo: "Comunicado N° 42.889"
-data_publicacao: "2025-02-27"
+data: "2025-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar a autorização para funcionamento da Solidez – Corretora de Câmbio, Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42889"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-02-27"
 ementa: "Divulga intenção de cancelar a autorização para funcionamento da Solidez – Corretora de Câmbio, Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42889"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.889
 

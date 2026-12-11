@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4232"
+id: "bcb:comunicado:4232"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4232"
 titulo: "COMUNICADO N. 004232"
-data_publicacao: "1994-10-17"
+data: "1994-10-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial - TR relativa ao dia 14 de outubro de 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4232"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-17"
 ementa: "Divulga a taxa referencial - TR relativa ao dia 14 de outubro de 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4232"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004232
 

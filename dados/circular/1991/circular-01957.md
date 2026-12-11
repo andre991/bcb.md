@@ -1,15 +1,20 @@
 ---
-id: "circular-1957"
+id: "bcb:circular:1957"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1957"
 titulo: "Circular Nº 1.957"
-data_publicacao: "1991-05-13"
+data: "1991-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE AS NORMAS DE AUDITORIA INDEPENDENTE DAS DEMONSTRAÇÕES CONTÁBEIS"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1957"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-13"
 ementa: "DISPÕE SOBRE AS NORMAS DE AUDITORIA INDEPENDENTE DAS DEMONSTRAÇÕES CONTÁBEIS"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1957"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.957
 

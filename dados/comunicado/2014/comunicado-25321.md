@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25321"
+id: "bcb:comunicado:25321"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25321"
 titulo: "Comunicado Nº 25.321"
-data_publicacao: "2014-02-21"
+data: "2014-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão Três Fronteiras SICOOB Três Fronteiras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25321"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-02-21"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão Três Fronteiras SICOOB Três Fronteiras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25321"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.321
 

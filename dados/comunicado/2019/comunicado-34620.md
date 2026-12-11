@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34620"
+id: "bcb:comunicado:34620"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34620"
 titulo: "Comunicado N° 34.620"
-data_publicacao: "2019-11-06"
+data: "2019-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) Cooperativa de Crédito, Poupança e Investimento da Região Altos da Serra - Sicredi Altos da Serra RS/SC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34620"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-06"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) Cooperativa de Crédito, Poupança e Investimento da Região Altos da Serra - Sicredi Altos da Serra RS/SC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34620"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.620
 

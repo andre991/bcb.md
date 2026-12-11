@@ -1,15 +1,20 @@
 ---
-id: "circular-3983"
+id: "bcb:circular:3983"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3983"
 titulo: "Circular N° 3.983"
-data_publicacao: "2020-02-06"
+data: "2020-02-06"
 orgao: "Banco Central do Brasil"
+resumo: "Extingue o Catálogo de Documentos (Cadoc), de que trata a Circular nº 1.481, de 11 de maio de 1989."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3983"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-02-06"
 ementa: "Extingue o Catálogo de Documentos (Cadoc), de que trata a Circular nº 1.481, de 11 de maio de 1989."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3983"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.983
 

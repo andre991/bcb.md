@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2498"
+id: "bcb:carta-circular:2498"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2498"
 titulo: "Carta Circular Nº 2.498"
-data_publicacao: "1994-09-23"
+data: "1994-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "Documento n. 24 do Manual de Credito Rural (MCR) e suas instrucoes de preenchimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2498"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-23"
 ementa: "Documento n. 24 do Manual de Credito Rural (MCR) e suas instrucoes de preenchimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2498"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.498
 

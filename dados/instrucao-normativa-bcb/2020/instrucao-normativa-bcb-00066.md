@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-66"
+id: "bcb:instrucao-normativa-bcb:66"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "66"
 titulo: "Instrução Normativa BCB N° 66"
-data_publicacao: "2020-12-28"
+data: "2020-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Cria rubrica contábil e inclui atributos a rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=66"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-28"
 ementa: "Cria rubrica contábil e inclui atributos a rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=66"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 66
 

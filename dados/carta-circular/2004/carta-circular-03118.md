@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3118"
+id: "bcb:carta-circular:3118"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3118"
 titulo: "Carta Circular Nº 3.118"
-data_publicacao: "2004-02-17"
+data: "2004-02-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga instruções complementares relativas a remessa de informações relacionadas com a contratação de Correspondentes no País."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3118"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-02-17"
 ementa: "Divulga instruções complementares relativas a remessa de informações relacionadas com a contratação de Correspondentes no País."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3118"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.118
 

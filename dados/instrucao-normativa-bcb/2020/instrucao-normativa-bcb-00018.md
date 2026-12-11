@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-18"
+id: "bcb:instrucao-normativa-bcb:18"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "18"
 titulo: "Instrução Normativa BCB N° 18"
-data_publicacao: "2020-09-23"
+data: "2020-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dá nova redação à Carta Circular nº 3.990, de 10 de dezembro de 2019, que altera o Manual de Utilização do Sistema de Controle de Remessa de Documentos (CRD), de que trata a Carta Circular nº 3.644, de 28 de março de 2014, para contemplar o novo procedimento de tratamento de qualidade das informações prestadas pelas Entidades Supervisionadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=18"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-09-23"
 ementa: "Dá nova redação à Carta Circular nº 3.990, de 10 de dezembro de 2019, que altera o Manual de Utilização do Sistema de Controle de Remessa de Documentos (CRD), de que trata a Carta Circular nº 3.644, de 28 de março de 2014, para contemplar o novo procedimento de tratamento de qualidade das informações prestadas pelas Entidades Supervisionadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=18"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 18
 

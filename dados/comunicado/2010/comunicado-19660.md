@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19660"
+id: "bcb:comunicado:19660"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19660"
 titulo: "COMUNICADO N. 019660"
-data_publicacao: "2010-05-03"
+data: "2010-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa Central de Crédito de Minas Gerais Ltda. - SICOOB CENTRAL CREDIMINAS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19660"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-03"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa Central de Crédito de Minas Gerais Ltda. - SICOOB CENTRAL CREDIMINAS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19660"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019660
 

@@ -1,15 +1,20 @@
 ---
-id: "portaria-conjunta-16"
+id: "bcb:portaria-conjunta:16"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Portaria Conjunta"
 numero: "16"
 titulo: "Portaria Conjunta N° 16"
-data_publicacao: "2025-09-22"
+data: "2025-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para o processo de Prestação de Contas do Banco Central do Brasil (BCB) referente ao exercício de 2025, para julgamento pelo Tribunal de Contas da União (TCU), incluindo a elaboração do Relatório Integrado do Banco Central (RIG) e do Annual Report (AR) referentes ao exercício de 2025 e a atualização do Portal de Transparência e Prestação de Contas do Banco Central."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Portaria%20Conjunta&numero=16"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-09-22"
 ementa: "Estabelece procedimentos para o processo de Prestação de Contas do Banco Central do Brasil (BCB) referente ao exercício de 2025, para julgamento pelo Tribunal de Contas da União (TCU), incluindo a elaboração do Relatório Integrado do Banco Central (RIG) e do Annual Report (AR) referentes ao exercício de 2025 e a atualização do Portal de Transparência e Prestação de Contas do Banco Central."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Portaria%20Conjunta&numero=16"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Portaria Conjunta N° 16
 

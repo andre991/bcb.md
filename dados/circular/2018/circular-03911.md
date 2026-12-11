@@ -1,15 +1,20 @@
 ---
-id: "circular-3911"
+id: "bcb:circular:3911"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3911"
 titulo: "Circular N° 3.911"
-data_publicacao: "2018-08-31"
+data: "2018-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.846, de 13 de setembro de 2017, que estabelece procedimentos e parâmetros relativos ao Processo Interno de Avaliação da Adequação de Capital (Icaap)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3911"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-08-31"
 ementa: "Altera a Circular nº 3.846, de 13 de setembro de 2017, que estabelece procedimentos e parâmetros relativos ao Processo Interno de Avaliação da Adequação de Capital (Icaap)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3911"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.911
 

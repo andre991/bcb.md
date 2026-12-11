@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4773"
+id: "bcb:resolucao:4773"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4773"
 titulo: "Resolução N° 4.773"
-data_publicacao: "2019-12-19"
+data: "2019-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Retira a fixação de percentual de encaixe obrigatório sobre recursos captados em depósitos de poupança do Manual de Crédito Rural e da Resolução nº 4.676, de 31 de julho de 2018."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4773"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-19"
 ementa: "Retira a fixação de percentual de encaixe obrigatório sobre recursos captados em depósitos de poupança do Manual de Crédito Rural e da Resolução nº 4.676, de 31 de julho de 2018."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4773"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.773
 

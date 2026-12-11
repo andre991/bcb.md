@@ -1,15 +1,20 @@
 ---
-id: "circular-2310"
+id: "bcb:circular:2310"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2310"
 titulo: "Circular Nº 2.310"
-data_publicacao: "1993-05-21"
+data: "1993-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE A ATUALIZAÇÃO DA EXPRESSÃO MONETÁRIA DA UNIDADE PADRÃO DE FINANCIAMENTO (UPF) E DOS RECURSOS REFERIDOS NO ART. 33 DO REGULAMENTO ANEXO À RESOLUÇÃO Nº 1.980, DE 30.04.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2310"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-05-21"
 ementa: "DISPÕE SOBRE A ATUALIZAÇÃO DA EXPRESSÃO MONETÁRIA DA UNIDADE PADRÃO DE FINANCIAMENTO (UPF) E DOS RECURSOS REFERIDOS NO ART. 33 DO REGULAMENTO ANEXO À RESOLUÇÃO Nº 1.980, DE 30.04.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2310"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.310
 

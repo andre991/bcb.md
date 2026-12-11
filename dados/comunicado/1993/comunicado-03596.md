@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3596"
+id: "bcb:comunicado:3596"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3596"
 titulo: "COMUNICADO N. 003596"
-data_publicacao: "1993-11-19"
+data: "1993-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa o valor da Unidade Padrao de Fi- nanciamento (UPF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3596"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-11-19"
 ementa: "Fixa o valor da Unidade Padrao de Fi- nanciamento (UPF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3596"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003596
 

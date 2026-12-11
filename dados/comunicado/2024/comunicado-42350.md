@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42350"
+id: "bcb:comunicado:42350"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42350"
 titulo: "Comunicado N° 42.350"
-data_publicacao: "2024-10-31"
+data: "2024-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Sociedade de Crédito Direto, conforme consta do pedido de alteração de controle de 13 de junho de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42350"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-10-31"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Sociedade de Crédito Direto, conforme consta do pedido de alteração de controle de 13 de junho de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42350"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.350
 

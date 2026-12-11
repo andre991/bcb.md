@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13877"
+id: "bcb:comunicado:13877"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13877"
 titulo: "COMUNICADO N. 013877"
-data_publicacao: "2005-11-18"
+data: "2005-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Designa substituto de Liquidante, por motivo de afastamento temporário do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13877"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-11-18"
 ementa: "Designa substituto de Liquidante, por motivo de afastamento temporário do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13877"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013877
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-289"
+id: "bcb:circular:289"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "289"
 titulo: "Circular Nº 289"
-data_publicacao: "1976-02-18"
+data: "1976-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "CIRCULAR BCB 266, DE 05/08/75, QUE REGULAMENTA A RESOLUCAO CMN 335, DE 05/08/75 - MODIFICACAO DO ITEM I DA CIRCULAR 266, DE 05/08/75, QUE TRATA DO BENEFICIO PECUNIARIO AOS TOMADORES DE FINANCIAMENTOS EXTERNOS PARA IMPORTACAO E DE EMPRESTIMOS EM MOEDA, ESTENDENDO ESTE BENEFICIO TAMBEM AOS REGISTROS E AUTORIZACOES DESTE BANCO CENTRAL, EFETUADOS SOB PREFIXOS 131/, 231/, 331/, 111/, 211/ E 311/."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=289"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-02-18"
 ementa: "CIRCULAR BCB 266, DE 05/08/75, QUE REGULAMENTA A RESOLUCAO CMN 335, DE 05/08/75 - MODIFICACAO DO ITEM I DA CIRCULAR 266, DE 05/08/75, QUE TRATA DO BENEFICIO PECUNIARIO AOS TOMADORES DE FINANCIAMENTOS EXTERNOS PARA IMPORTACAO E DE EMPRESTIMOS EM MOEDA, ESTENDENDO ESTE BENEFICIO TAMBEM AOS REGISTROS E AUTORIZACOES DESTE BANCO CENTRAL, EFETUADOS SOB PREFIXOS 131/, 231/, 331/, 111/, 211/ E 311/."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=289"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 289
 

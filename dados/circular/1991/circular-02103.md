@@ -1,15 +1,20 @@
 ---
-id: "circular-2103"
+id: "bcb:circular:2103"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2103"
 titulo: "Circular Nº 2.103"
-data_publicacao: "1991-12-13"
+data: "1991-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga prazo do débito de valores devidos ao fundo para promoção do uso adequado do cheque – FUNCHEQUE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2103"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-13"
 ementa: "Prorroga prazo do débito de valores devidos ao fundo para promoção do uso adequado do cheque – FUNCHEQUE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2103"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.103
 

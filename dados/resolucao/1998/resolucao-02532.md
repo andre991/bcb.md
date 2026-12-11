@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2532"
+id: "bcb:resolucao:2532"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2532"
 titulo: "Resolução Nº 2.532"
-data_publicacao: "1998-08-14"
+data: "1998-08-14"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre seguro de crédito a exportação contratado no País e permite a abertura e a movimentação de conta em moeda estrangeira para as empresas autorizadas a operar no referido ramo de seguro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2532"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-14"
 ementa: "Dispõe sobre seguro de crédito a exportação contratado no País e permite a abertura e a movimentação de conta em moeda estrangeira para as empresas autorizadas a operar no referido ramo de seguro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2532"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.532
 

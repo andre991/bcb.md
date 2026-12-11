@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1318"
+id: "bcb:resolucao:1318"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1318"
 titulo: "Resolução Nº 1.318"
-data_publicacao: "1987-04-29"
+data: "1987-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES CONTRATADAS AO ABRIGO DA RESOLUCAO 1131, DE 15/05/86 - ADENDO AO VOTO CMN 163/87 - ALTERACAO DA ALINEA \"B\" DO ITEM II DA RESOLUCAO 1311, QUE TRATA DOS FATORES DE ATUALIZACAO MONETARIA NAS OPERACOES DE INVESTIMENTO, FORMALIZADAS AO AMPARO DA REFERIDA RESOLUCAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1318"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-04-29"
 ementa: "OPERACOES CONTRATADAS AO ABRIGO DA RESOLUCAO 1131, DE 15/05/86 - ADENDO AO VOTO CMN 163/87 - ALTERACAO DA ALINEA \"B\" DO ITEM II DA RESOLUCAO 1311, QUE TRATA DOS FATORES DE ATUALIZACAO MONETARIA NAS OPERACOES DE INVESTIMENTO, FORMALIZADAS AO AMPARO DA REFERIDA RESOLUCAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1318"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.318
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-587"
+id: "bcb:resolucao:587"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "587"
 titulo: "Resolução Nº 587"
-data_publicacao: "1979-12-07"
+data: "1979-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "FINANCIAMENTOS E EMPRESTIMOS EXTERNOS - REDUCAO DO IMPOSTO DE RENDA DEVIDO SOBRE A REMESSA DE ENCARGOS FINANCEIROS. ALTERACAO DA RESOLUCAO 559, DE 26/07/79 E DA RESOLUCAO 335, DE 05/08/75."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=587"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-12-07"
 ementa: "FINANCIAMENTOS E EMPRESTIMOS EXTERNOS - REDUCAO DO IMPOSTO DE RENDA DEVIDO SOBRE A REMESSA DE ENCARGOS FINANCEIROS. ALTERACAO DA RESOLUCAO 559, DE 26/07/79 E DA RESOLUCAO 335, DE 05/08/75."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=587"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 587
 

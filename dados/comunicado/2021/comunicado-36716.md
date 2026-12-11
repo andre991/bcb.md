@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36716"
+id: "bcb:comunicado:36716"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36716"
 titulo: "Comunicado N° 36.716"
-data_publicacao: "2021-02-02"
+data: "2021-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga informações complementares acerca dos subcenários de utilização das mensagens de afastamento de sigilo bancário do Catálogo 5.00 do CCS (mensagens CCS0011 e CCS0012), para contemplar o envio das informações solicitadas por meio do Sistema de Transferência de Arquivos (STA). Inclusão da hashtag #saldoPis."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36716"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-02-02"
 ementa: "Divulga informações complementares acerca dos subcenários de utilização das mensagens de afastamento de sigilo bancário do Catálogo 5.00 do CCS (mensagens CCS0011 e CCS0012), para contemplar o envio das informações solicitadas por meio do Sistema de Transferência de Arquivos (STA). Inclusão da hashtag #saldoPis."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36716"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.716
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37080"
+id: "bcb:comunicado:37080"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37080"
 titulo: "Comunicado N° 37.080"
-data_publicacao: "2021-04-30"
+data: "2021-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica os procedimentos para implantação nos ambientes de homologação e de produção dos serviços relacionados ao Sistema de Pagamentos Instantâneos (SPI), referentes à versão 5.02 do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37080"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-04-30"
 ementa: "Comunica os procedimentos para implantação nos ambientes de homologação e de produção dos serviços relacionados ao Sistema de Pagamentos Instantâneos (SPI), referentes à versão 5.02 do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37080"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.080
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3546"
+id: "bcb:resolucao:3546"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3546"
 titulo: "Resolução Nº 3.546"
-data_publicacao: "2008-02-29"
+data: "2008-02-29"
 orgao: "Banco Central do Brasil"
+resumo: "Remaneja recursos do Programa de Modernização da Agricultura e Conservação dos Recursos Naturais (Moderagro) para o Programa de Desenvolvimento Cooperativo para Agregação de Valor à Produção Agropecuária (Prodecoop)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3546"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-02-29"
 ementa: "Remaneja recursos do Programa de Modernização da Agricultura e Conservação dos Recursos Naturais (Moderagro) para o Programa de Desenvolvimento Cooperativo para Agregação de Valor à Produção Agropecuária (Prodecoop)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3546"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.546
 

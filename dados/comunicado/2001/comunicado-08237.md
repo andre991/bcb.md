@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8237"
+id: "bcb:comunicado:8237"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8237"
 titulo: "COMUNICADO N. 008237"
-data_publicacao: "2001-03-01"
+data: "2001-03-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na filial do Dresdner Bank Lateinamerika Aktiengesellschaft."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8237"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-01"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na filial do Dresdner Bank Lateinamerika Aktiengesellschaft."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8237"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008237
 

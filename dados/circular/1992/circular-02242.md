@@ -1,15 +1,20 @@
 ---
-id: "circular-2242"
+id: "bcb:circular:2242"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2242"
 titulo: "Circular Nº 2.242"
-data_publicacao: "1992-10-07"
+data: "1992-10-07"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PROCEDIMENTOS E CONDIÇÕES APLICÁVEIS ÀS TRANSFERÊNCIAS INTERNACIONAIS DE RECURSOS EM MOEDA NACIONAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2242"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-10-07"
 ementa: "ESTABELECE PROCEDIMENTOS E CONDIÇÕES APLICÁVEIS ÀS TRANSFERÊNCIAS INTERNACIONAIS DE RECURSOS EM MOEDA NACIONAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2242"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.242
 

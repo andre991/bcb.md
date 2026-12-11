@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28716"
+id: "bcb:comunicado:28716"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28716"
 titulo: "Comunicado N° 28.716"
-data_publicacao: "2015-11-12"
+data: "2015-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Solidez Corretora de Câmbio, Títulos e Valores Mobiliários LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28716"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-11-12"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Solidez Corretora de Câmbio, Títulos e Valores Mobiliários LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28716"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.716
 

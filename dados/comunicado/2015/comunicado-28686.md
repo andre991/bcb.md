@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28686"
+id: "bcb:comunicado:28686"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28686"
 titulo: "Comunicado N° 28.686"
-data_publicacao: "2015-11-04"
+data: "2015-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos aos dias 31 de outubro e 01, 02 e 03 de novembro de 2015."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28686"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-11-04"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos aos dias 31 de outubro e 01, 02 e 03 de novembro de 2015."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28686"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.686
 

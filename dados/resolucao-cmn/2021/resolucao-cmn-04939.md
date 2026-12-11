@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4939"
+id: "bcb:resolucao-cmn:4939"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4939"
 titulo: "Resolução CMN N° 4.939"
-data_publicacao: "2021-08-26"
+data: "2021-08-26"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta normas da Seção 2 (Beneficiários) do Capítulo 1 (Disposições Preliminares), da Tabela 2 da Seção 6 (Programa Nacional de Fortalecimento da Agricultura Familiar - Pronaf) do Capítulo 7 (Encargos Financeiros e Limites de Crédito), e da Seção 7 (Programa para Redução da Emissão de Gases de Efeito Estufa na Agricultura - Programa ABC) do Capítulo 11 (Programas com Recursos do BNDES), do Manual de Crédito Rural (MCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4939"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-08-26"
 ementa: "Ajusta normas da Seção 2 (Beneficiários) do Capítulo 1 (Disposições Preliminares), da Tabela 2 da Seção 6 (Programa Nacional de Fortalecimento da Agricultura Familiar - Pronaf) do Capítulo 7 (Encargos Financeiros e Limites de Crédito), e da Seção 7 (Programa para Redução da Emissão de Gases de Efeito Estufa na Agricultura - Programa ABC) do Capítulo 11 (Programas com Recursos do BNDES), do Manual de Crédito Rural (MCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4939"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.939
 

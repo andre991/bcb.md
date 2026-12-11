@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18914"
+id: "bcb:comunicado:18914"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18914"
 titulo: "COMUNICADO N. 018914"
-data_publicacao: "2009-09-22"
+data: "2009-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Espírito Santo Serviços Financeiros Distribuidora de Títulos e Valores Mobiliários S.A. e de pretendente a cargo na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18914"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-09-22"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Espírito Santo Serviços Financeiros Distribuidora de Títulos e Valores Mobiliários S.A. e de pretendente a cargo na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18914"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018914
 

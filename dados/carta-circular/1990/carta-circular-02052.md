@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2052"
+id: "bcb:carta-circular:2052"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2052"
 titulo: "Carta Circular Nº 2.052"
-data_publicacao: "1990-02-22"
+data: "1990-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a aglutinação de título contábil, para efeito da estatística bancaria e atualiza o plano contábil das instituições do Sistema Financeiro Nacional (COSIF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2052"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-02-22"
 ementa: "Altera a aglutinação de título contábil, para efeito da estatística bancaria e atualiza o plano contábil das instituições do Sistema Financeiro Nacional (COSIF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2052"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.052
 

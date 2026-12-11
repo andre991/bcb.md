@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2209"
+id: "bcb:resolucao:2209"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2209"
 titulo: "Resolução Nº 2.209"
-data_publicacao: "1995-11-08"
+data: "1995-11-08"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os critérios de gerenciamento do Programa de Recuperação da Lavoura Cacaueira Baiana e o prazo para formalização de financiamentos no ano de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2209"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-11-08"
 ementa: "Altera os critérios de gerenciamento do Programa de Recuperação da Lavoura Cacaueira Baiana e o prazo para formalização de financiamentos no ano de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2209"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.209
 

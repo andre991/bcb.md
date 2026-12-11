@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2121"
+id: "bcb:comunicado:2121"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2121"
 titulo: "COMUNICADO N. 002121"
-data_publicacao: "1990-06-19"
+data: "1990-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "INDICADORES MACROECONOMICOS - IN- FORMACOES AO MERCADO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2121"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-06-19"
 ementa: "INDICADORES MACROECONOMICOS - IN- FORMACOES AO MERCADO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2121"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002121
 

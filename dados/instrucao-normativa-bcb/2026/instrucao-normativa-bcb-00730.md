@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-730"
+id: "bcb:instrucao-normativa-bcb:730"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "730"
 titulo: "Instrução Normativa BCB N° 730"
-data_publicacao: "2026-04-30"
+data: "2026-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 685, de 5 de dezembro de 2025, que estabelece os procedimentos para a remessa, ao Banco Central do Brasil, das informações quantitativas relativas ao Processo Interno de Avaliação da Adequação de Capital (Icaap), ao Processo Interno Simplificado de Avaliação da Adequação de Capital (IcaapSimp) e aos testes de estresse com cenários fornecidos pelo Banco Central do Brasil, de que trata a Resolução BCB nº 527, de 3 de dezembro de 2025 e altera as Instruções de preenchimento do documento de código 2090 - Informações relativas ao Icaap, IcaapSimp e aos testes de estresse com cenários fornecidos pelo Banco Central do Brasil (TEBU), de que trata a Instrução Normativa BCB nº 685, de 5 de dezembro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=730"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-30"
 ementa: "Altera a Instrução Normativa BCB nº 685, de 5 de dezembro de 2025, que estabelece os procedimentos para a remessa, ao Banco Central do Brasil, das informações quantitativas relativas ao Processo Interno de Avaliação da Adequação de Capital (Icaap), ao Processo Interno Simplificado de Avaliação da Adequação de Capital (IcaapSimp) e aos testes de estresse com cenários fornecidos pelo Banco Central do Brasil, de que trata a Resolução BCB nº 527, de 3 de dezembro de 2025 e altera as Instruções de preenchimento do documento de código 2090 - Informações relativas ao Icaap, IcaapSimp e aos testes de estresse com cenários fornecidos pelo Banco Central do Brasil (TEBU), de que trata a Instrução Normativa BCB nº 685, de 5 de dezembro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=730"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 730
 

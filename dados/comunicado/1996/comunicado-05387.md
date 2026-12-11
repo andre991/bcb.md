@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5387"
+id: "bcb:comunicado:5387"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5387"
 titulo: "COMUNICADO N. 005387"
-data_publicacao: "1996-11-27"
+data: "1996-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica, as Instituicoes Financei- ras e Bolsas de Valores, arquivamen- to do Inquerito da ADVANCE - VIG. E TRANSP. DE VALORES S.A. e levanta- mento do gravame de indisponiblidade de bens de ex-administrador."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5387"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-11-27"
 ementa: "Comunica, as Instituicoes Financei- ras e Bolsas de Valores, arquivamen- to do Inquerito da ADVANCE - VIG. E TRANSP. DE VALORES S.A. e levanta- mento do gravame de indisponiblidade de bens de ex-administrador."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5387"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005387
 

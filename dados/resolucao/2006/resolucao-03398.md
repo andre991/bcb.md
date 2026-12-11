@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3398"
+id: "bcb:resolucao:3398"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3398"
 titulo: "Resolução Nº 3.398"
-data_publicacao: "2006-08-29"
+data: "2006-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre procedimentos aplicáveis aos casos de descumprimento de padrões mínimos de capital e de limites operacionais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3398"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-08-29"
 ementa: "Dispõe sobre procedimentos aplicáveis aos casos de descumprimento de padrões mínimos de capital e de limites operacionais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3398"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.398
 

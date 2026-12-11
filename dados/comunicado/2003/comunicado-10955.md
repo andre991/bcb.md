@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10955"
+id: "bcb:comunicado:10955"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10955"
 titulo: "COMUNICADO N. 010955"
-data_publicacao: "2003-04-23"
+data: "2003-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa SELIC, a partir de 24 de abril de 2003."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10955"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-04-23"
 ementa: "Divulga a meta para a Taxa SELIC, a partir de 24 de abril de 2003."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10955"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010955
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1934"
+id: "bcb:circular:1934"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1934"
 titulo: "Circular Nº 1.934"
-data_publicacao: "1991-04-11"
+data: "1991-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA E ATUALIZA AS NORMAS DO CAPÍTULO 6 DO MANUAL DE CRÉDITO RURAL - MCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1934"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-11"
 ementa: "ALTERA E ATUALIZA AS NORMAS DO CAPÍTULO 6 DO MANUAL DE CRÉDITO RURAL - MCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1934"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.934
 

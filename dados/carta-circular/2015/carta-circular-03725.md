@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3725"
+id: "bcb:carta-circular:3725"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3725"
 titulo: "Carta Circular N° 3.725"
-data_publicacao: "2015-09-15"
+data: "2015-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "Cria rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) para registro de contas de depósitos encerradas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3725"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-09-15"
 ementa: "Cria rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) para registro de contas de depósitos encerradas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3725"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.725
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14634"
+id: "bcb:comunicado:14634"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14634"
 titulo: "COMUNICADO N. 014634"
-data_publicacao: "2006-06-26"
+data: "2006-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes aos cargos de direção na Cooperativa de Crédito de Livre Admissão de Associados de Espumoso - Sicredi Espumoso RS"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14634"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-06-26"
 ementa: "Divulga Declaração de Propósito de pretendentes aos cargos de direção na Cooperativa de Crédito de Livre Admissão de Associados de Espumoso - Sicredi Espumoso RS"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14634"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014634
 

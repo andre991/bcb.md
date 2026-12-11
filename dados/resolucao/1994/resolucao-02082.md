@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2082"
+id: "bcb:resolucao:2082"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2082"
 titulo: "Resolução Nº 2.082"
-data_publicacao: "1994-06-30"
+data: "1994-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os limites de emissão e a forma de lastreamento da nova unidade do Sistema Monetário Brasileiro - Real."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2082"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-30"
 ementa: "Dispõe sobre os limites de emissão e a forma de lastreamento da nova unidade do Sistema Monetário Brasileiro - Real."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2082"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.082
 

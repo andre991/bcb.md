@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20944"
+id: "bcb:comunicado:20944"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20944"
 titulo: "COMUNICADO N. 020944"
-data_publicacao: "2011-04-25"
+data: "2011-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural Terceiro Planalto - SICREDI Terceiro Planalto, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20944"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-25"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural Terceiro Planalto - SICREDI Terceiro Planalto, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20944"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020944
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42569"
+id: "bcb:comunicado:42569"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42569"
 titulo: "Comunicado N° 42.569"
-data_publicacao: "2024-12-17"
+data: "2024-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito (CPI) criada pelos Requerimento (RQS) nº 680, de 2024, destinada a investigar, no prazo de 130 (cento e trinta) dias, a crescente influência dos jogos virtuais de apostas online no orçamento das famílias brasileiras, além da possível associação com organizações criminosas envolvidas em práticas de lavagem de dinheiro, bem como o uso de influenciadores digitais na promoção e divulgação dessas atividades. (CPI das BETS)"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42569"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-17"
 ementa: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito (CPI) criada pelos Requerimento (RQS) nº 680, de 2024, destinada a investigar, no prazo de 130 (cento e trinta) dias, a crescente influência dos jogos virtuais de apostas online no orçamento das famílias brasileiras, além da possível associação com organizações criminosas envolvidas em práticas de lavagem de dinheiro, bem como o uso de influenciadores digitais na promoção e divulgação dessas atividades. (CPI das BETS)"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42569"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.569
 

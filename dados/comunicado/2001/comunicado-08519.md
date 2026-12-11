@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8519"
+id: "bcb:comunicado:8519"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8519"
 titulo: "COMUNICADO N. 008519"
-data_publicacao: "2001-06-07"
+data: "2001-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Companhia Real de Valores Distribuidora de Titulos e Valores Mobiliarios"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8519"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-07"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Companhia Real de Valores Distribuidora de Titulos e Valores Mobiliarios"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8519"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008519
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-622"
+id: "bcb:ato-de-diretor:622"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "622"
 titulo: "Ato de Diretor N° 622"
-data_publicacao: "2017-11-28"
+data: "2017-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa e nomeia liquidante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=622"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-11-28"
 ementa: "Dispensa e nomeia liquidante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=622"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 622
 

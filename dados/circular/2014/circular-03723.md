@@ -1,15 +1,20 @@
 ---
-id: "circular-3723"
+id: "bcb:circular:3723"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3723"
 titulo: "Circular Nº 3.723"
-data_publicacao: "2014-10-15"
+data: "2014-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.569, de 22 de dezembro de 2011, que redefine e consolida as regras do recolhimento compulsório sobre recursos a prazo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3723"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-10-15"
 ementa: "Altera a Circular nº 3.569, de 22 de dezembro de 2011, que redefine e consolida as regras do recolhimento compulsório sobre recursos a prazo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3723"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.723
 

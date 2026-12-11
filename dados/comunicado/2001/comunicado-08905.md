@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8905"
+id: "bcb:comunicado:8905"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8905"
 titulo: "COMUNICADO N. 008905"
-data_publicacao: "2001-10-02"
+data: "2001-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 29 e 30 de setembro e 01 de outubro de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8905"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-10-02"
 ementa: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 29 e 30 de setembro e 01 de outubro de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8905"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008905
 

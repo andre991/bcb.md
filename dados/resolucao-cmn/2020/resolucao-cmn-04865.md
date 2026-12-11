@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4865"
+id: "bcb:resolucao-cmn:4865"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4865"
 titulo: "Resolução CMN N° 4.865"
-data_publicacao: "2020-10-26"
+data: "2020-10-26"
 orgao: "Conselho Monetário Nacional"
+resumo: "Estabelece as diretrizes para funcionamento do Ambiente Controlado de Testes para Inovações Financeiras e de Pagamento (Sandbox Regulatório) e as condições para o fornecimento de produtos e serviços no contexto desse ambiente no âmbito do Sistema Financeiro Nacional."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4865"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-26"
 ementa: "Estabelece as diretrizes para funcionamento do Ambiente Controlado de Testes para Inovações Financeiras e de Pagamento (Sandbox Regulatório) e as condições para o fornecimento de produtos e serviços no contexto desse ambiente no âmbito do Sistema Financeiro Nacional."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4865"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.865
 

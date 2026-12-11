@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3811"
+id: "bcb:comunicado:3811"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3811"
 titulo: "COMUNICADO N. 003811"
-data_publicacao: "1994-04-04"
+data: "1994-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 29 DE MARCO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3811"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-04-04"
 ementa: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 29 DE MARCO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3811"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003811
 

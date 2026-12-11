@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20656"
+id: "bcb:comunicado:20656"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20656"
 titulo: "COMUNICADO N. 020656"
-data_publicacao: "2011-02-25"
+data: "2011-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Anápolis e Região Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20656"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-25"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Anápolis e Região Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20656"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020656
 

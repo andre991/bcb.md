@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-471"
+id: "bcb:instrucao-normativa-bcb:471"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "471"
 titulo: "Instrução Normativa BCB N° 471"
-data_publicacao: "2024-05-22"
+data: "2024-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos para inscrição e os critérios a serem observados na classificação dos interessados inscritos no Cadastro de Responsáveis por Regimes de Resolução (Caresp) para formação de lista a ser encaminhada à autoridade competente."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=471"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-05-22"
 ementa: "Estabelece os procedimentos para inscrição e os critérios a serem observados na classificação dos interessados inscritos no Cadastro de Responsáveis por Regimes de Resolução (Caresp) para formação de lista a ser encaminhada à autoridade competente."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=471"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 471
 

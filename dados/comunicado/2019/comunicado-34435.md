@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34435"
+id: "bcb:comunicado:34435"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34435"
 titulo: "Comunicado N° 34.435"
-data_publicacao: "2019-10-15"
+data: "2019-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica atualização na versão 4.14 do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34435"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-15"
 ementa: "Comunica atualização na versão 4.14 do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34435"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.435
 

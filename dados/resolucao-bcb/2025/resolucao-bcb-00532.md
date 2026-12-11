@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-532"
+id: "bcb:resolucao-bcb:532"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "532"
 titulo: "Resolução BCB N° 532"
-data_publicacao: "2025-12-11"
+data: "2025-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece o processo de rotulação de documentos digitais e de e-mails no âmbito do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=532"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-11"
 ementa: "Estabelece o processo de rotulação de documentos digitais e de e-mails no âmbito do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=532"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 532
 

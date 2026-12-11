@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6565"
+id: "bcb:comunicado:6565"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6565"
 titulo: "COMUNICADO N. 006565"
-data_publicacao: "1999-01-18"
+data: "1999-01-18"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE SOBRE O REGIME CAMBIAL."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6565"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-01-18"
 ementa: "DISPOE SOBRE O REGIME CAMBIAL."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6565"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006565
 

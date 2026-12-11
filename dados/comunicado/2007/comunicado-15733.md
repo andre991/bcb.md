@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15733"
+id: "bcb:comunicado:15733"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15733"
 titulo: "COMUNICADO N. 015733"
-data_publicacao: "2007-05-28"
+data: "2007-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15733"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-05-28"
 ementa: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15733"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015733
 

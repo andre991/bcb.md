@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3108"
+id: "bcb:carta-circular:3108"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3108"
 titulo: "Carta Circular Nº 3.108"
-data_publicacao: "2003-11-28"
+data: "2003-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga dispositivos do Capítulo 7 do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3108"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-11-28"
 ementa: "Revoga dispositivos do Capítulo 7 do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3108"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.108
 

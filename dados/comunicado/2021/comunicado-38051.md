@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38051"
+id: "bcb:comunicado:38051"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38051"
 titulo: "Comunicado N° 38.051"
-data_publicacao: "2021-12-13"
+data: "2021-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38051"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-13"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38051"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.051
 

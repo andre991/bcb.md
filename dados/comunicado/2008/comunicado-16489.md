@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16489"
+id: "bcb:comunicado:16489"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16489"
 titulo: "COMUNICADO N. 016489"
-data_publicacao: "2008-02-01"
+data: "2008-02-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 31 de janeiro de 2008."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16489"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-02-01"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 31 de janeiro de 2008."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16489"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016489
 

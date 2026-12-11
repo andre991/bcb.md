@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-485"
+id: "bcb:instrucao-normativa-bcb:485"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "485"
 titulo: "Instrução Normativa BCB N° 485"
-data_publicacao: "2024-07-04"
+data: "2024-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a categorização das instituições participantes do Open Finance e as faixas de patrimônio líquido que devem ser utilizadas no cálculo da contribuição para o custeio da Estrutura de Governança do Open Finance."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=485"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-07-04"
 ementa: "Divulga a categorização das instituições participantes do Open Finance e as faixas de patrimônio líquido que devem ser utilizadas no cálculo da contribuição para o custeio da Estrutura de Governança do Open Finance."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=485"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 485
 

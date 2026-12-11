@@ -1,15 +1,20 @@
 ---
-id: "circular-1885"
+id: "bcb:circular:1885"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1885"
 titulo: "Circular Nº 1.885"
-data_publicacao: "1991-01-24"
+data: "1991-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "POSSIBILIDADE DE ABSORCAO DO SALDO DE PREJUIZOS ACUMULADOS PELOS ACIONISTAS OU SOCIOS COTISTAS, INCLUSIVE COM A UTILIZACAO DE RECURSOS EXTERNOS ORIGINARIOS DE OPERACOES FINANCEIRAS DE MEDIO E LONGO PRAZOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1885"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-01-24"
 ementa: "POSSIBILIDADE DE ABSORCAO DO SALDO DE PREJUIZOS ACUMULADOS PELOS ACIONISTAS OU SOCIOS COTISTAS, INCLUSIVE COM A UTILIZACAO DE RECURSOS EXTERNOS ORIGINARIOS DE OPERACOES FINANCEIRAS DE MEDIO E LONGO PRAZOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1885"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.885
 

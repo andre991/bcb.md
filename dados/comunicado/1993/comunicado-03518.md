@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3518"
+id: "bcb:comunicado:3518"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3518"
 titulo: "COMUNICADO N. 003518"
-data_publicacao: "1993-09-20"
+data: "1993-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece a respeito da Circular n. 2.362, de 15.09.93."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3518"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-09-20"
 ementa: "Esclarece a respeito da Circular n. 2.362, de 15.09.93."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3518"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003518
 

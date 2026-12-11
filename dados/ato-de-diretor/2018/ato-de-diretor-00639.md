@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-639"
+id: "bcb:ato-de-diretor:639"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "639"
 titulo: "Ato de Diretor N° 639"
-data_publicacao: "2018-08-15"
+data: "2018-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta o encerramento da liquidação extrajudicial da União Empreendimentos e Administração S/C Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=639"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-08-15"
 ementa: "Decreta o encerramento da liquidação extrajudicial da União Empreendimentos e Administração S/C Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=639"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 639
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-747"
+id: "bcb:resolucao:747"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "747"
 titulo: "Resolução Nº 747"
-data_publicacao: "1982-07-15"
+data: "1982-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS DE DESENVOLVIMENTO E CARTEIRAS DE DESENVOLVIMENTO DOS BANCOS ESTADUAIS - LIMITE PARA O CRESCIMENTO DAS APLICACOES - CONTAGEM DAS DEFICIENCIAS NAS OPERACOES SOB CONTROLE DOS BANCOS COMERCIAIS - CAPITAL DE GIRO DE MICRO, PEQUENAS E MEDIAS EMPRESAS - EVENTUAIS DEFICIENCIAS APRESENTADAS NAS APLICACOES SERAO CONSIDERADAS COMO REDUTORES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=747"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-07-15"
 ementa: "BANCOS DE DESENVOLVIMENTO E CARTEIRAS DE DESENVOLVIMENTO DOS BANCOS ESTADUAIS - LIMITE PARA O CRESCIMENTO DAS APLICACOES - CONTAGEM DAS DEFICIENCIAS NAS OPERACOES SOB CONTROLE DOS BANCOS COMERCIAIS - CAPITAL DE GIRO DE MICRO, PEQUENAS E MEDIAS EMPRESAS - EVENTUAIS DEFICIENCIAS APRESENTADAS NAS APLICACOES SERAO CONSIDERADAS COMO REDUTORES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=747"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 747
 

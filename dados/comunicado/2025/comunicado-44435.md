@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44435"
+id: "bcb:comunicado:44435"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44435"
 titulo: "Comunicado N° 44.435"
-data_publicacao: "2025-12-23"
+data: "2025-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga pedido de cancelamento da autorização para funcionamento da Senso Corretora de Câmbio e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44435"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-23"
 ementa: "Divulga pedido de cancelamento da autorização para funcionamento da Senso Corretora de Câmbio e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44435"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.435
 

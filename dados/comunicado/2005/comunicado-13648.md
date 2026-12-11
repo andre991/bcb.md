@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13648"
+id: "bcb:comunicado:13648"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13648"
 titulo: "COMUNICADO N. 013648"
-data_publicacao: "2005-08-23"
+data: "2005-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 20, 21 e 22 de agosto de 2005."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13648"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-08-23"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 20, 21 e 22 de agosto de 2005."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13648"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013648
 

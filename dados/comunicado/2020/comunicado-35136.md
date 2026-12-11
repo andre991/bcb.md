@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35136"
+id: "bcb:comunicado:35136"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35136"
 titulo: "Comunicado N° 35.136"
-data_publicacao: "2020-02-06"
+data: "2020-02-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão da Região Sudeste de Minas Gerais Ltda. Sicoob Credisucesso."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35136"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-02-06"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão da Região Sudeste de Minas Gerais Ltda. Sicoob Credisucesso."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35136"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.136
 

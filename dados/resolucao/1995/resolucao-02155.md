@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2155"
+id: "bcb:resolucao:2155"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2155"
 titulo: "Resolução Nº 2.155"
-data_publicacao: "1995-04-27"
+data: "1995-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Capítulo IV do Regulamento anexo à Resolução nº 1.631, de 24.08.89, com a redação dada pela Resolução nº 1.682, de 31.01.90, e pela Circular nº 1.590, de 09.03.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2155"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-04-27"
 ementa: "Altera o Capítulo IV do Regulamento anexo à Resolução nº 1.631, de 24.08.89, com a redação dada pela Resolução nº 1.682, de 31.01.90, e pela Circular nº 1.590, de 09.03.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2155"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.155
 

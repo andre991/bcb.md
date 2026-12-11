@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-515"
+id: "bcb:instrucao-normativa-bcb:515"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "515"
 titulo: "Instrução Normativa BCB N° 515"
-data_publicacao: "2024-08-30"
+data: "2024-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 2.0 do Manual de Fluxos do Processo de Efetivação do Pix, que compõe o Regulamento do Pix."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=515"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-08-30"
 ementa: "Divulga a versão 2.0 do Manual de Fluxos do Processo de Efetivação do Pix, que compõe o Regulamento do Pix."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=515"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 515
 

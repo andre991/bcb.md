@@ -1,15 +1,20 @@
 ---
-id: "circular-3602"
+id: "bcb:circular:3602"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3602"
 titulo: "Circular Nº 3.602"
-data_publicacao: "2012-06-25"
+data: "2012-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o Censo Anual de Capitais Estrangeiros no País."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3602"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-25"
 ementa: "Institui o Censo Anual de Capitais Estrangeiros no País."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3602"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.602
 

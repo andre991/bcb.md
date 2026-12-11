@@ -1,15 +1,20 @@
 ---
-id: "circular-4014"
+id: "bcb:circular:4014"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "4014"
 titulo: "Circular N° 4.014"
-data_publicacao: "2020-04-30"
+data: "2020-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a data de entrada em vigor de dispositivos da Circular nº 3.952, de 27 de junho de 2019, que dispõe sobre o registro de recebíveis decorrentes de transações no âmbito de arranjo de pagamento baseado em conta pós-paga e de depósito à vista integrante do Sistema de Pagamentos Brasileiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4014"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-30"
 ementa: "Altera a data de entrada em vigor de dispositivos da Circular nº 3.952, de 27 de junho de 2019, que dispõe sobre o registro de recebíveis decorrentes de transações no âmbito de arranjo de pagamento baseado em conta pós-paga e de depósito à vista integrante do Sistema de Pagamentos Brasileiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4014"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 4.014
 

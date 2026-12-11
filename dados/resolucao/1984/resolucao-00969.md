@@ -1,15 +1,20 @@
 ---
-id: "resolucao-969"
+id: "bcb:resolucao:969"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "969"
 titulo: "Resolução Nº 969"
-data_publicacao: "1984-11-07"
+data: "1984-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "BANCO COMERCIAIS - EMPRESTIMOS DE LIQUIDEZ - VINCULACAO CONTRATUAL DE OPERACOES ATIVAS COMO GARANTIA - ADOCAO DE SISTEMATICA DE GARANTIA SUPLEMENTAR DOS EMPRESTIMOS DE LIQUIDEZ, POR MEIO DE CLAUSULA QUE SERIA INSERIDA NO PROPRIO CONTRATO DE CREDITO ROTATIVO PARA TAIS EMPRESTIMOS, EM VIRTUDE DO VULTUOSO ENDIVIDAMENTO DOS BANCOS OFICIAIS ESTADUAIS JUNTO AO BANCO CENTRAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=969"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-11-07"
 ementa: "BANCO COMERCIAIS - EMPRESTIMOS DE LIQUIDEZ - VINCULACAO CONTRATUAL DE OPERACOES ATIVAS COMO GARANTIA - ADOCAO DE SISTEMATICA DE GARANTIA SUPLEMENTAR DOS EMPRESTIMOS DE LIQUIDEZ, POR MEIO DE CLAUSULA QUE SERIA INSERIDA NO PROPRIO CONTRATO DE CREDITO ROTATIVO PARA TAIS EMPRESTIMOS, EM VIRTUDE DO VULTUOSO ENDIVIDAMENTO DOS BANCOS OFICIAIS ESTADUAIS JUNTO AO BANCO CENTRAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=969"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 969
 

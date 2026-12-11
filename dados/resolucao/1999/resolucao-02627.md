@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2627"
+id: "bcb:resolucao:2627"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2627"
 titulo: "Resolução Nº 2.627"
-data_publicacao: "1999-08-02"
+data: "1999-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a constituição e o funcionamento de sociedades de crédito ao microempreendedor."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2627"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-08-02"
 ementa: "Dispõe sobre a constituição e o funcionamento de sociedades de crédito ao microempreendedor."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2627"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.627
 

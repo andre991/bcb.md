@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7686"
+id: "bcb:comunicado:7686"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7686"
 titulo: "COMUNICADO N. 007686"
-data_publicacao: "2000-07-12"
+data: "2000-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 11 de julho de 2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7686"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-07-12"
 ementa: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 11 de julho de 2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7686"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007686
 

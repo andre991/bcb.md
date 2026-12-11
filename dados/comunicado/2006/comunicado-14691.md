@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14691"
+id: "bcb:comunicado:14691"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14691"
 titulo: "COMUNICADO N. 014691"
-data_publicacao: "2006-07-18"
+data: "2006-07-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas nomeadas para cargos de administração em administradora de consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14691"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-07-18"
 ementa: "Divulga nomes aprovados de pessoas nomeadas para cargos de administração em administradora de consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14691"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014691
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8261"
+id: "bcb:comunicado:8261"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8261"
 titulo: "COMUNICADO N. 008261"
-data_publicacao: "2001-03-09"
+data: "2001-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao no Banco1.net S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8261"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-09"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao no Banco1.net S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8261"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008261
 

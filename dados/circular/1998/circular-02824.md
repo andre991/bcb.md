@@ -1,15 +1,20 @@
 ---
-id: "circular-2824"
+id: "bcb:circular:2824"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2824"
 titulo: "Circular Nº 2.824"
-data_publicacao: "1998-06-18"
+data: "1998-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera procedimentos para reavaliação de imóveis de uso próprio por parte de instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e administradoras de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2824"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-06-18"
 ementa: "Altera procedimentos para reavaliação de imóveis de uso próprio por parte de instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e administradoras de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2824"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.824
 

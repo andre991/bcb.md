@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9620"
+id: "bcb:comunicado:9620"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9620"
 titulo: "COMUNICADO N. 009620"
-data_publicacao: "2002-06-14"
+data: "2002-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para acolhimento de propostas para venda de Letras Financeiras do Tesouro(LFT) com ven- cimentos em 2003, conjugada com com- pra de LFT da carteira do Banco Cen- tral do Brasil, com vencimento em 2002, a cotação preestabelecida."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9620"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-14"
 ementa: "Divulga condições para acolhimento de propostas para venda de Letras Financeiras do Tesouro(LFT) com ven- cimentos em 2003, conjugada com com- pra de LFT da carteira do Banco Cen- tral do Brasil, com vencimento em 2002, a cotação preestabelecida."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9620"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009620
 

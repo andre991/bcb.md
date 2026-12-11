@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39630"
+id: "bcb:comunicado:39630"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39630"
 titulo: "Comunicado N° 39.630"
-data_publicacao: "2023-01-04"
+data: "2023-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 3 de janeiro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39630"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-01-04"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 3 de janeiro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39630"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.630
 

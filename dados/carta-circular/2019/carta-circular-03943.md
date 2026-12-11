@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3943"
+id: "bcb:carta-circular:3943"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3943"
 titulo: "Carta Circular N° 3.943"
-data_publicacao: "2019-04-05"
+data: "2019-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga esclarecimentos relativos aos mecanismos de governança de que trata o art. 3º do Regulamento anexo à Circular nº 3.682, de 4 de novembro de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3943"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-05"
 ementa: "Divulga esclarecimentos relativos aos mecanismos de governança de que trata o art. 3º do Regulamento anexo à Circular nº 3.682, de 4 de novembro de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3943"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.943
 

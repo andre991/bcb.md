@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29291"
+id: "bcb:comunicado:29291"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29291"
 titulo: "Comunicado N° 29.291"
-data_publicacao: "2016-03-31"
+data: "2016-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o percentual e o limite máximo de taxa de juros para utilização em contratos de financiamento prefixados celebrados no âmbito do Sistema Financeiro da Habitação (SFH), de que trata a Resolução 3.409, de 2006, ambos relativos ao mês de abril de 2016."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29291"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-03-31"
 ementa: "Divulga o percentual e o limite máximo de taxa de juros para utilização em contratos de financiamento prefixados celebrados no âmbito do Sistema Financeiro da Habitação (SFH), de que trata a Resolução 3.409, de 2006, ambos relativos ao mês de abril de 2016."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29291"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.291
 

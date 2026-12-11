@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14074"
+id: "bcb:comunicado:14074"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14074"
 titulo: "COMUNICADO N. 014074"
-data_publicacao: "2006-01-16"
+data: "2006-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Unicred Crateús - Cooperativa de Economia e Crédito Mútuo dos Médicos e Demais Profissionais da Saúde da Região de Crateús Ltda. em transformação para cooperativa de crédito de pequenos empresários, microempresários e microempreendedores"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14074"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-01-16"
 ementa: "Divulga Declaração de Propósito dos administradores da Unicred Crateús - Cooperativa de Economia e Crédito Mútuo dos Médicos e Demais Profissionais da Saúde da Região de Crateús Ltda. em transformação para cooperativa de crédito de pequenos empresários, microempresários e microempreendedores"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14074"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014074
 

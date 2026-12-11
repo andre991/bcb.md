@@ -1,15 +1,20 @@
 ---
-id: "circular-2930"
+id: "bcb:circular:2930"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2930"
 titulo: "Circular Nº 2.930"
-data_publicacao: "1999-09-30"
+data: "1999-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA NACIONAL DE DESBUROCRATIZAÇÃO - Programa Permanente de Racionalização de Fluxos de Informações - PRFI - Extingue e dispensa a remessa ao Banco Central do Brasil de documentos constantes do Catálogo de Documentos - CADOC."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2930"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-09-30"
 ementa: "PROGRAMA NACIONAL DE DESBUROCRATIZAÇÃO - Programa Permanente de Racionalização de Fluxos de Informações - PRFI - Extingue e dispensa a remessa ao Banco Central do Brasil de documentos constantes do Catálogo de Documentos - CADOC."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2930"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.930
 

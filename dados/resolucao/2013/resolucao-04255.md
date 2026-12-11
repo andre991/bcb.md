@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4255"
+id: "bcb:resolucao:4255"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4255"
 titulo: "Resolução Nº 4.255"
-data_publicacao: "2013-07-16"
+data: "2013-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece alíquotas de adicional do Programa de Garantia da Atividade Agropecuária (Proagro), de que trata o Capítulo 16 do Manual de Crédito Rural (MCR), específicas para enquadramento de empreendimentos localizados em municípios pertencentes ao semiárido da área de atuação da Superintendência do Desenvolvimento do Nordeste (Sudene)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4255"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-07-16"
 ementa: "Estabelece alíquotas de adicional do Programa de Garantia da Atividade Agropecuária (Proagro), de que trata o Capítulo 16 do Manual de Crédito Rural (MCR), específicas para enquadramento de empreendimentos localizados em municípios pertencentes ao semiárido da área de atuação da Superintendência do Desenvolvimento do Nordeste (Sudene)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4255"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.255
 

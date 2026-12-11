@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-284"
+id: "bcb:ato-do-presidente:284"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "284"
 titulo: "ATO-PRESI N. 000284"
-data_publicacao: "1995-05-26"
+data: "1995-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO na RONDONIA CREDITO IMOBILIARIO S.A., com sede em Porto Velho (RO), ora sob regime de administracao especial temporaria, a comissao composta por MARIZETE DA CUNHA LOPES (matricula n. 6.999.400-5), na funcao de Presidente, WALDEMAR JOSE MARINHO DIAS (matricula n. 9.602.200-0) e ARILDO DA SILVA OLIVEIRA (matricula n. 1.201.860-0), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=284"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-26"
 ementa: "nomear, para proceder a INQUERITO na RONDONIA CREDITO IMOBILIARIO S.A., com sede em Porto Velho (RO), ora sob regime de administracao especial temporaria, a comissao composta por MARIZETE DA CUNHA LOPES (matricula n. 6.999.400-5), na funcao de Presidente, WALDEMAR JOSE MARINHO DIAS (matricula n. 9.602.200-0) e ARILDO DA SILVA OLIVEIRA (matricula n. 1.201.860-0), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=284"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000284
 

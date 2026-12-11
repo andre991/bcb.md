@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3996"
+id: "bcb:resolucao:3996"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3996"
 titulo: "Resolução Nº 3.996"
-data_publicacao: "2011-07-28"
+data: "2011-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "Define fatores de ponderação para fins de cumprimento da exigibilidade e das subexigibilidades com base nos depósitos à vista (MCR 6-2), altera os percentuais de subexigibilidades e da faculdade de aplicação com recursos do MCR 6-2 e introduz outros ajustes no MCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3996"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-07-28"
 ementa: "Define fatores de ponderação para fins de cumprimento da exigibilidade e das subexigibilidades com base nos depósitos à vista (MCR 6-2), altera os percentuais de subexigibilidades e da faculdade de aplicação com recursos do MCR 6-2 e introduz outros ajustes no MCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3996"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.996
 

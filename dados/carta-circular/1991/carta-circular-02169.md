@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2169"
+id: "bcb:carta-circular:2169"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2169"
 titulo: "Carta Circular Nº 2.169"
-data_publicacao: "1991-05-17"
+data: "1991-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a possibilidade de acolhimento de depósitos de entidades sindicais, federações e confederações representativas de categorias profissionais e econômicas em face das disposições do artigo 8º, inciso I, da Constituição Federal."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2169"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-17"
 ementa: "Esclarece sobre a possibilidade de acolhimento de depósitos de entidades sindicais, federações e confederações representativas de categorias profissionais e econômicas em face das disposições do artigo 8º, inciso I, da Constituição Federal."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2169"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.169
 

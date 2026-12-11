@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23138"
+id: "bcb:comunicado:23138"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23138"
 titulo: "Comunicado Nº 23.138"
-data_publicacao: "2012-11-19"
+data: "2012-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores, a exclusão de Eugenio Pereira Leite Teixeira (CPF 829.001.597-68) do rol dos ex-administradores da Quantia Distribuidora de Títulos e Valores Mobiliários Ltda. - Em liquidação extrajudicial (CNPJ 68.726.611/0001-55)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23138"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-11-19"
 ementa: "Comunica às instituições financeiras e bolsas de valores, a exclusão de Eugenio Pereira Leite Teixeira (CPF 829.001.597-68) do rol dos ex-administradores da Quantia Distribuidora de Títulos e Valores Mobiliários Ltda. - Em liquidação extrajudicial (CNPJ 68.726.611/0001-55)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23138"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.138
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1522"
+id: "bcb:circular:1522"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1522"
 titulo: "Circular Nº 1.522"
-data_publicacao: "1989-08-10"
+data: "1989-08-10"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o cálculo da correção monetária, componente de sanções pecuniárias ainda não recolhidas, para operações de crédito rural e agroindustrial formalizadas até 11/8/89 e posteriores a esta data."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1522"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-08-10"
 ementa: "Dispõe sobre o cálculo da correção monetária, componente de sanções pecuniárias ainda não recolhidas, para operações de crédito rural e agroindustrial formalizadas até 11/8/89 e posteriores a esta data."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1522"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.522
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2474"
+id: "bcb:resolucao:2474"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2474"
 titulo: "Resolução Nº 2.474"
-data_publicacao: "1998-03-26"
+data: "1998-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre limites de diversificação de risco por cliente."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2474"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-03-26"
 ementa: "Dispõe sobre limites de diversificação de risco por cliente."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2474"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.474
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2396"
+id: "bcb:resolucao:2396"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2396"
 titulo: "Resolução Nº 2.396"
-data_publicacao: "1997-06-25"
+data: "1997-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Institui dependência de instituição financeira bancária denominada Posto Avançado de Atendimento (PAA)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2396"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-25"
 ementa: "Institui dependência de instituição financeira bancária denominada Posto Avançado de Atendimento (PAA)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2396"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.396
 

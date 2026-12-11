@@ -1,15 +1,20 @@
 ---
-id: "circular-1817"
+id: "bcb:circular:1817"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1817"
 titulo: "Circular Nº 1.817"
-data_publicacao: "1990-09-19"
+data: "1990-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "ASSISTENCIA FINANCEIRA DO BANCO CENTRAL AS INSTITUICOES FINANCEIRAS - REGULAMENTO ANEXO A RESOLUCAO 1598, DE 29/03/89 - ALTERACAO DOS CUSTOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1817"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-19"
 ementa: "ASSISTENCIA FINANCEIRA DO BANCO CENTRAL AS INSTITUICOES FINANCEIRAS - REGULAMENTO ANEXO A RESOLUCAO 1598, DE 29/03/89 - ALTERACAO DOS CUSTOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1817"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.817
 

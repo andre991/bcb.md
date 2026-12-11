@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2215"
+id: "bcb:resolucao:2215"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2215"
 titulo: "Resolução Nº 2.215"
-data_publicacao: "1995-11-29"
+data: "1995-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Sistema de Registro de Operações de Crédito com o Setor Público estabelece critérios e prorroga o prazo para o início de cobrança de multas pecuniárias estabelecido na Circular nº 2.584, de 28.06.95"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2215"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-11-29"
 ementa: "Sistema de Registro de Operações de Crédito com o Setor Público estabelece critérios e prorroga o prazo para o início de cobrança de multas pecuniárias estabelecido na Circular nº 2.584, de 28.06.95"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2215"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.215
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2704"
+id: "bcb:circular:2704"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2704"
 titulo: "Circular Nº 2.704"
-data_publicacao: "1996-07-03"
+data: "1996-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a alíquota de recolhimento compulsório/encaixe obrigatório de que trata a Circular nº 2.563, de 27.04.95."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2704"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-07-03"
 ementa: "Altera a alíquota de recolhimento compulsório/encaixe obrigatório de que trata a Circular nº 2.563, de 27.04.95."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2704"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.704
 

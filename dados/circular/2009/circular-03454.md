@@ -1,15 +1,20 @@
 ---
-id: "circular-3454"
+id: "bcb:circular:3454"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3454"
 titulo: "Circular Nº 3.454"
-data_publicacao: "2009-05-18"
+data: "2009-05-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3454"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-05-18"
 ementa: "Altera o Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3454"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.454
 

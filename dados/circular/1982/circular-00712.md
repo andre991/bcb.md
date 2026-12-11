@@ -1,15 +1,20 @@
 ---
-id: "circular-712"
+id: "bcb:circular:712"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "712"
 titulo: "Circular Nº 712"
-data_publicacao: "1982-07-14"
+data: "1982-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a negociação, no exterior, de cambiais resultantes de operações de que trata a Resolução nº 509/1979, a qual autoriza a aplicação de recursos do FINEX na equalização de taxas de financiamentos a exportação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=712"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-07-14"
 ementa: "Dispõe sobre a negociação, no exterior, de cambiais resultantes de operações de que trata a Resolução nº 509/1979, a qual autoriza a aplicação de recursos do FINEX na equalização de taxas de financiamentos a exportação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=712"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 712
 

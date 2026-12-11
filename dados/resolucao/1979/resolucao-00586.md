@@ -1,15 +1,20 @@
 ---
-id: "resolucao-586"
+id: "bcb:resolucao:586"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "586"
 titulo: "Resolução Nº 586"
-data_publicacao: "1979-12-07"
+data: "1979-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "REVOGACAO DAS RESOLUCOES 532 E 553, DE 18/04/79, E 21/06/79, RESPECTIVAMENTE, (RETENCAO DO CONTRAVALOR, EM CRUZEIROS, DE EMPRESTIMOS EXTERNOS) - A LIBERACAO DOS DEPOSITOS CONSTITUIDOS NA FORMA DO ITEM I DA RESOLUCAO 532, SERA EFETUADA DE ACORDO COM O PREVISTO NOS ITENS II E III DA RESOLUCAO 236, DE 17/10/72 - AUTORIZA AO SETOR PRIVADO O RECURSO DE CAPTACAO DE EMPRESTIMOS EXTERNOS, COM VISTAS AO ATENDIMENTO DE SUAS NECESSIDADES DE CAIXA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=586"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-12-07"
 ementa: "REVOGACAO DAS RESOLUCOES 532 E 553, DE 18/04/79, E 21/06/79, RESPECTIVAMENTE, (RETENCAO DO CONTRAVALOR, EM CRUZEIROS, DE EMPRESTIMOS EXTERNOS) - A LIBERACAO DOS DEPOSITOS CONSTITUIDOS NA FORMA DO ITEM I DA RESOLUCAO 532, SERA EFETUADA DE ACORDO COM O PREVISTO NOS ITENS II E III DA RESOLUCAO 236, DE 17/10/72 - AUTORIZA AO SETOR PRIVADO O RECURSO DE CAPTACAO DE EMPRESTIMOS EXTERNOS, COM VISTAS AO ATENDIMENTO DE SUAS NECESSIDADES DE CAIXA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=586"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 586
 

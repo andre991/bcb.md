@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3032"
+id: "bcb:carta-circular:3032"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3032"
 titulo: "Carta Circular Nº 3.032"
-data_publicacao: "2002-08-06"
+data: "2002-08-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida disposições sobre o fornecimento de dados no âmbito do Zoneamento Agrícola e do Programa de Garantia da Atividade Agropecuária (Proagro), de conformidade com o disposto nas Resoluções 2.403, de 1997, e 2.495, de 1998."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3032"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-06"
 ementa: "Altera e consolida disposições sobre o fornecimento de dados no âmbito do Zoneamento Agrícola e do Programa de Garantia da Atividade Agropecuária (Proagro), de conformidade com o disposto nas Resoluções 2.403, de 1997, e 2.495, de 1998."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3032"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.032
 

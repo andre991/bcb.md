@@ -1,15 +1,20 @@
 ---
-id: "resolucao-261"
+id: "bcb:resolucao:261"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "261"
 titulo: "Resolução Nº 261"
-data_publicacao: "1973-07-19"
+data: "1973-07-19"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA DE ENDIVIDAMENTO EXTERNO - PRAZO MINIMO DE AMORTIZACAO DE EMPRESTIMOS EXTERNOS PARA FINS DE RESTITUICAO, REDUCAO OU ISENCAO DO IMPOSTO DE RENDA, NA FORMA PREVISTA NO DECRETO-LEI 1215 - MINUTA DE AVISO FIRCE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=261"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-07-19"
 ementa: "POLITICA DE ENDIVIDAMENTO EXTERNO - PRAZO MINIMO DE AMORTIZACAO DE EMPRESTIMOS EXTERNOS PARA FINS DE RESTITUICAO, REDUCAO OU ISENCAO DO IMPOSTO DE RENDA, NA FORMA PREVISTA NO DECRETO-LEI 1215 - MINUTA DE AVISO FIRCE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=261"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 261
 

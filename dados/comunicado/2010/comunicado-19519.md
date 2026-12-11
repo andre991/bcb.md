@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19519"
+id: "bcb:comunicado:19519"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19519"
 titulo: "COMUNICADO N. 019519"
-data_publicacao: "2010-04-01"
+data: "2010-04-01"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19519"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-01"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19519"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019519
 

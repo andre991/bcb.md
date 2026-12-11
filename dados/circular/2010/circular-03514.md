@@ -1,15 +1,20 @@
 ---
-id: "circular-3514"
+id: "bcb:circular:3514"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3514"
 titulo: "Circular Nº 3.514"
-data_publicacao: "2010-12-03"
+data: "2010-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.144, de 14 de agosto de 2002, que trata da exigibilidade adicional sobre depósitos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3514"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-03"
 ementa: "Altera a Circular nº 3.144, de 14 de agosto de 2002, que trata da exigibilidade adicional sobre depósitos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3514"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.514
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-513"
+id: "bcb:circular:513"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "513"
 titulo: "Circular Nº 513"
-data_publicacao: "1980-03-17"
+data: "1980-03-17"
 orgao: "Banco Central do Brasil"
+resumo: "CAMINHOES - CRITERIOS PARA AQUISICAO ATRAVES DO CREDITO RURAL - CONDICOES DE CONCESSAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=513"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-03-17"
 ementa: "CAMINHOES - CRITERIOS PARA AQUISICAO ATRAVES DO CREDITO RURAL - CONDICOES DE CONCESSAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=513"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 513
 

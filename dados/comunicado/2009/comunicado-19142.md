@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19142"
+id: "bcb:comunicado:19142"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19142"
 titulo: "COMUNICADO N. 019142"
-data_publicacao: "2009-12-03"
+data: "2009-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa a cancelamento da autorização para administrar grupos de consórcios da Anasa Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19142"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-03"
 ementa: "Divulga Declaração de Propósito relativa a cancelamento da autorização para administrar grupos de consórcios da Anasa Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19142"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019142
 

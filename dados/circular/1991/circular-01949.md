@@ -1,15 +1,20 @@
 ---
-id: "circular-1949"
+id: "bcb:circular:1949"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1949"
 titulo: "Circular Nº 1.949"
-data_publicacao: "1991-04-24"
+data: "1991-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE A CORRECAO MONETARIA PATRIMONIAL MENSAL COM BASE NO INDICE NACIONAL DE PRECOS AO CONSUMIDOR E ALTERA PRAZOS DE ENTREGA DOS DOCUMENTOS DE QUE TRATA A CIRCULAR 1490, DE 01/06/89."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1949"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-24"
 ementa: "ESTABELECE A CORRECAO MONETARIA PATRIMONIAL MENSAL COM BASE NO INDICE NACIONAL DE PRECOS AO CONSUMIDOR E ALTERA PRAZOS DE ENTREGA DOS DOCUMENTOS DE QUE TRATA A CIRCULAR 1490, DE 01/06/89."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1949"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.949
 

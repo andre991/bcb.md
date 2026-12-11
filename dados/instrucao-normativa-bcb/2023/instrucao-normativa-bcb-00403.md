@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-403"
+id: "bcb:instrucao-normativa-bcb:403"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "403"
 titulo: "Instrução Normativa BCB N° 403"
-data_publicacao: "2023-07-10"
+data: "2023-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o calendário para os pontos de controle do processo de publicação em produção da versão 3.0.0 da API de Serviços de Iniciação de Pagamentos do Open Finance."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=403"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-07-10"
 ementa: "Divulga o calendário para os pontos de controle do processo de publicação em produção da versão 3.0.0 da API de Serviços de Iniciação de Pagamentos do Open Finance."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=403"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 403
 

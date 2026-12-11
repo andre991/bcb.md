@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3334"
+id: "bcb:resolucao:3334"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3334"
 titulo: "Resolução Nº 3.334"
-data_publicacao: "2005-12-22"
+data: "2005-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece normas a serem observadas pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, bem como altera e revoga disposições regulamentares e normas editadas pelo Banco Central do Brasil, relativas a fundos de investimento, em decorrência da Lei 10.303, de 2001, ou sem função."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3334"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-12-22"
 ementa: "Estabelece normas a serem observadas pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, bem como altera e revoga disposições regulamentares e normas editadas pelo Banco Central do Brasil, relativas a fundos de investimento, em decorrência da Lei 10.303, de 2001, ou sem função."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3334"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.334
 

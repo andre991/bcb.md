@@ -1,15 +1,20 @@
 ---
-id: "circular-3311"
+id: "bcb:circular:3311"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3311"
 titulo: "Circular Nº 3.311"
-data_publicacao: "2006-02-02"
+data: "2006-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos a serem observados pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, relativamente a instrução dos processos de eleição ou nomeação para exercício de cargos em órgãos estatutários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3311"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-02-02"
 ementa: "Estabelece procedimentos a serem observados pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, relativamente a instrução dos processos de eleição ou nomeação para exercício de cargos em órgãos estatutários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3311"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.311
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3858"
+id: "bcb:resolucao:3858"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3858"
 titulo: "Resolução Nº 3.858"
-data_publicacao: "2010-05-27"
+data: "2010-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Promove ajustes nas normas do Programa de Estímulo à Produção Agropecuária Sustentável (PRODUSA), com a alteração da Seção 8 do Capítulo 13 do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3858"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-27"
 ementa: "Promove ajustes nas normas do Programa de Estímulo à Produção Agropecuária Sustentável (PRODUSA), com a alteração da Seção 8 do Capítulo 13 do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3858"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.858
 

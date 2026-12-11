@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26389"
+id: "bcb:comunicado:26389"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26389"
 titulo: "Comunicado Nº 26.389"
-data_publicacao: "2014-09-02"
+data: "2014-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o valor da Unidade Padrão de Capital (UPC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26389"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-09-02"
 ementa: "Divulga o valor da Unidade Padrão de Capital (UPC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26389"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.389
 

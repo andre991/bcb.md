@@ -1,15 +1,20 @@
 ---
-id: "circular-1824"
+id: "bcb:circular:1824"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1824"
 titulo: "Circular Nº 1.824"
-data_publicacao: "1990-09-27"
+data: "1990-09-27"
 orgao: "Banco Central do Brasil"
+resumo: "DOCUMENTO DE SAQUE BANCARIO (DSB) - RESTRINGE A UTILIZACAO DO DOCUMENTO AS INSTITUICOES FINANCEIRAS PARTICIPANTES DO SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS, E, EXCLUSIVAMENTE, PARA SAQUES DESTINADOS A SUPRIMENTOS DE NUMERARIO AS SUAS AGENCIAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1824"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-27"
 ementa: "DOCUMENTO DE SAQUE BANCARIO (DSB) - RESTRINGE A UTILIZACAO DO DOCUMENTO AS INSTITUICOES FINANCEIRAS PARTICIPANTES DO SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS, E, EXCLUSIVAMENTE, PARA SAQUES DESTINADOS A SUPRIMENTOS DE NUMERARIO AS SUAS AGENCIAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1824"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.824
 

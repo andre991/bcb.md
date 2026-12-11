@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4962"
+id: "bcb:comunicado:4962"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4962"
 titulo: "COMUNICADO N. 004962"
-data_publicacao: "1996-01-12"
+data: "1996-01-12"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para remessa de infor- macoes relativas aos recolhimentos com- pulsorios cuja data-limite para envio ao Banco Central era 11.01.96."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4962"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-12"
 ementa: "Prorroga o prazo para remessa de infor- macoes relativas aos recolhimentos com- pulsorios cuja data-limite para envio ao Banco Central era 11.01.96."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4962"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004962
 

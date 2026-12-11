@@ -1,15 +1,20 @@
 ---
-id: "circular-368"
+id: "bcb:circular:368"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "368"
 titulo: "Circular Nº 368"
-data_publicacao: "1978-03-02"
+data: "1978-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - LAVOURA DE TRIGO - EXTENSAO DOS BENEFICIO DE QUE TRATA A CIRCULAR 360, DE 19/12/77, AOS TRITICULTORES DO PARANA, SANTA CATARINA, SAO PAULO E MATO GROSSO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=368"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-03-02"
 ementa: "CREDITO RURAL - LAVOURA DE TRIGO - EXTENSAO DOS BENEFICIO DE QUE TRATA A CIRCULAR 360, DE 19/12/77, AOS TRITICULTORES DO PARANA, SANTA CATARINA, SAO PAULO E MATO GROSSO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=368"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 368
 

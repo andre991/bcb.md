@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16021"
+id: "bcb:comunicado:16021"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16021"
 titulo: "COMUNICADO N. 016021"
-data_publicacao: "2007-08-23"
+data: "2007-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de alteração do objeto social da Rótula S/A - Sociedade de Crédito ao Microempreendedor para sociedade de crédito, financiamento e investimentos"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16021"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-08-23"
 ementa: "Divulga Declaração de Propósito de alteração do objeto social da Rótula S/A - Sociedade de Crédito ao Microempreendedor para sociedade de crédito, financiamento e investimentos"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16021"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016021
 

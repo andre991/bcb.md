@@ -1,15 +1,20 @@
 ---
-id: "circular-2078"
+id: "bcb:circular:2078"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2078"
 titulo: "Circular Nº 2.078"
-data_publicacao: "1991-11-07"
+data: "1991-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUI RECOLHIMENTO COMPULSORIO - ENCAIXE OBRIGATORIO SOBRE COLOCACAO DE CEDULAS PIGNORATICIAS DE DEBENTURES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2078"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-07"
 ementa: "INSTITUI RECOLHIMENTO COMPULSORIO - ENCAIXE OBRIGATORIO SOBRE COLOCACAO DE CEDULAS PIGNORATICIAS DE DEBENTURES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2078"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.078
 

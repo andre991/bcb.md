@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16870"
+id: "bcb:comunicado:16870"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16870"
 titulo: "COMUNICADO N. 016870"
-data_publicacao: "2008-05-08"
+data: "2008-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Itaú Holding Financeira S.A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16870"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-08"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Itaú Holding Financeira S.A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16870"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016870
 

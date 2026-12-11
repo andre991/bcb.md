@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-893"
+id: "bcb:ato-do-presidente:893"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "893"
 titulo: "ATO-PRESI N. 000893"
-data_publicacao: "2000-06-15"
+data: "2000-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudicial a que foi submetida, pelo Ato Presi n. 859, de 02.06.99, publicado no Diario Oficial da Uniao de 04.06.99, a CAMPANHOLI DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. _ Em Liquidacao Extrajudicial (CNPJ n. 82.668.781/0001-51), com sede em Curitiba (PR);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=893"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-15"
 ementa: "I - declarar cessada a liquidacao extrajudicial a que foi submetida, pelo Ato Presi n. 859, de 02.06.99, publicado no Diario Oficial da Uniao de 04.06.99, a CAMPANHOLI DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. _ Em Liquidacao Extrajudicial (CNPJ n. 82.668.781/0001-51), com sede em Curitiba (PR);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=893"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000893
 

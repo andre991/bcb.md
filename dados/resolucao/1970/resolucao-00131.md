@@ -1,15 +1,20 @@
 ---
-id: "resolucao-131"
+id: "bcb:resolucao:131"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "131"
 titulo: "Resolução Nº 131"
-data_publicacao: "1970-01-28"
+data: "1970-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "CONSTITUICAO DE FUNDOS MUTUOS DE INVESTIMENTO - DEPENDENCIA DA AUTORIZACAO PREVIA DO BANCO CENTRAL - VEDACAO DA CONSTITUICAO DE NOVOS FUNDOS ATE QUE SEJAM BAIXADAS PELO BANCO CENTRAL AS INSTRUCOES SOBRE SUA CONSTITUICAO E NORMAS QUE DISCIPLINARAO SEU FUNCIONAMENTO. VER VOTO BCB SNR/70, DE 25/02/70."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=131"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-01-28"
 ementa: "CONSTITUICAO DE FUNDOS MUTUOS DE INVESTIMENTO - DEPENDENCIA DA AUTORIZACAO PREVIA DO BANCO CENTRAL - VEDACAO DA CONSTITUICAO DE NOVOS FUNDOS ATE QUE SEJAM BAIXADAS PELO BANCO CENTRAL AS INSTRUCOES SOBRE SUA CONSTITUICAO E NORMAS QUE DISCIPLINARAO SEU FUNCIONAMENTO. VER VOTO BCB SNR/70, DE 25/02/70."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=131"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 131
 

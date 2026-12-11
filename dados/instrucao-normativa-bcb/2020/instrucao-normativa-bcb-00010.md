@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-10"
+id: "bcb:instrucao-normativa-bcb:10"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "10"
 titulo: "Instrução Normativa BCB N° 10"
-data_publicacao: "2020-08-24"
+data: "2020-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Leiaute e as Instruções de preenchimento do documento de código 2061 - Demonstrativo de Limites Operacionais (DLO), de que trata a Carta Circular nº 3.663, de 27 de junho de 2014, tendo em vista as medidas adotadas para o combate dos efeitos da pandemia de Coronavírus na economia."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=10"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-24"
 ementa: "Altera o Leiaute e as Instruções de preenchimento do documento de código 2061 - Demonstrativo de Limites Operacionais (DLO), de que trata a Carta Circular nº 3.663, de 27 de junho de 2014, tendo em vista as medidas adotadas para o combate dos efeitos da pandemia de Coronavírus na economia."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=10"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 10
 

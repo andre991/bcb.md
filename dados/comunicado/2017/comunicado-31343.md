@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31343"
+id: "bcb:comunicado:31343"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31343"
 titulo: "Comunicado N° 31.343"
-data_publicacao: "2017-11-01"
+data: "2017-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece o procedimento de registro no Sistema de Operações do Crédito Rural e do Proagro (Sicor) das operações de desconto de Duplicata Rural (DR) e de Nota Promissória Rural (NPR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31343"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-11-01"
 ementa: "Esclarece o procedimento de registro no Sistema de Operações do Crédito Rural e do Proagro (Sicor) das operações de desconto de Duplicata Rural (DR) e de Nota Promissória Rural (NPR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31343"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.343
 

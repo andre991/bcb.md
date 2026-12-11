@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8599"
+id: "bcb:comunicado:8599"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8599"
 titulo: "COMUNICADO N. 008599"
-data_publicacao: "2001-07-03"
+data: "2001-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 30 de junho e 01 e 02 de julho de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8599"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-03"
 ementa: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 30 de junho e 01 e 02 de julho de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8599"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008599
 

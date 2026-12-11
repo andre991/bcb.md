@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2159"
+id: "bcb:resolucao:2159"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2159"
 titulo: "Resolução Nº 2.159"
-data_publicacao: "1995-05-05"
+data: "1995-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições para o financiamento de lavouras da safra de inverno 1995 (trigo, triticale, cevada cervejeira e canola)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2159"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-05"
 ementa: "Estabelece condições para o financiamento de lavouras da safra de inverno 1995 (trigo, triticale, cevada cervejeira e canola)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2159"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.159
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5777"
+id: "bcb:comunicado:5777"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5777"
 titulo: "COMUNICADO N. 005777"
-data_publicacao: "1997-08-29"
+data: "1997-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa de Juros de Longo Prazo - TJLP a vigorar no periodo de 01.09.97 a 30.11.97, inclusive."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5777"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-08-29"
 ementa: "Divulga a Taxa de Juros de Longo Prazo - TJLP a vigorar no periodo de 01.09.97 a 30.11.97, inclusive."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5777"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005777
 

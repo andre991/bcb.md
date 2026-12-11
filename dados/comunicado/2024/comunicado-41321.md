@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41321"
+id: "bcb:comunicado:41321"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41321"
 titulo: "Comunicado N° 41.321"
-data_publicacao: "2024-03-05"
+data: "2024-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da realização de operações e da prestação de serviços por parte das sociedades de crédito direto e das sociedades de empréstimo entre pessoas, nos termos da Resolução CMN nº 5.050, de 25 de novembro de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41321"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-03-05"
 ementa: "Esclarece acerca da realização de operações e da prestação de serviços por parte das sociedades de crédito direto e das sociedades de empréstimo entre pessoas, nos termos da Resolução CMN nº 5.050, de 25 de novembro de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41321"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.321
 

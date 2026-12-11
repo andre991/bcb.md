@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12275"
+id: "bcb:comunicado:12275"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12275"
 titulo: "COMUNICADO N. 012275"
-data_publicacao: "2004-06-21"
+data: "2004-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nova regra de codificação dos cupons dos títulos no Sistema Espe- cial de Liquidação e de Custódia (Selic)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12275"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-06-21"
 ementa: "Divulga nova regra de codificação dos cupons dos títulos no Sistema Espe- cial de Liquidação e de Custódia (Selic)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12275"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012275
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4076"
+id: "bcb:carta-circular:4076"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4076"
 titulo: "Carta Circular N° 4.076"
-data_publicacao: "2020-07-29"
+data: "2020-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Documento 6 (Demonstrativo das Exigibilidades e das Aplicações de Crédito Rural) do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4076"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-07-29"
 ementa: "Altera o Documento 6 (Demonstrativo das Exigibilidades e das Aplicações de Crédito Rural) do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4076"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.076
 

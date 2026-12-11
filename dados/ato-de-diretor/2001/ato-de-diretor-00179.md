@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-179"
+id: "bcb:ato-de-diretor:179"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "179"
 titulo: "ATO-DE-DIRETOR N. 000179"
-data_publicacao: "2001-11-13"
+data: "2001-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusão dos inquéritos procedidos nas empresas BANCO SANTOS NEVES S.A. (CNPJ 28.157.204/0001-50) e CORRETORA DE CÂMBIO E VALORES MOBILIÁRIOS CESAR SANTOS NEVES S.A. (CNPJ 36.348.324/0001-62), ambas em liquidação extrajudicial, com sede em Vitória (ES)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=179"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-11-13"
 ementa: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusão dos inquéritos procedidos nas empresas BANCO SANTOS NEVES S.A. (CNPJ 28.157.204/0001-50) e CORRETORA DE CÂMBIO E VALORES MOBILIÁRIOS CESAR SANTOS NEVES S.A. (CNPJ 36.348.324/0001-62), ambas em liquidação extrajudicial, com sede em Vitória (ES)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=179"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000179
 

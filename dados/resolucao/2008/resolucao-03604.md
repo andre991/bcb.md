@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3604"
+id: "bcb:resolucao:3604"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3604"
 titulo: "Resolução Nº 3.604"
-data_publicacao: "2008-08-29"
+data: "2008-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre procedimentos aplicáveis na elaboração e publicação da Demonstração dos Fluxos de Caixa (DFC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3604"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-08-29"
 ementa: "Dispõe sobre procedimentos aplicáveis na elaboração e publicação da Demonstração dos Fluxos de Caixa (DFC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3604"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.604
 

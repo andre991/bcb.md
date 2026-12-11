@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-220"
+id: "bcb:ato-do-presidente:220"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "220"
 titulo: "ATO-PRESI N. 000220"
-data_publicacao: "1995-02-20"
+data: "1995-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO na PRODUBAN - DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A., com sede em Maceio (AL), ora sob regime de administracao especial temporaria, a comissao composta pelo Sr. JOAO ALVES SOARES (matricula n. 4.729.710-7), na funcao de Presidente, e pelos Srs. JOSE JEDILSON DE GOES COSTA (matricula n. 5.577.138-6) e JOAQUIM PINHEIRO BEZERRA DE MENEZES (matricula n. 5.027.580-1), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=220"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-02-20"
 ementa: "nomear, para proceder a INQUERITO na PRODUBAN - DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A., com sede em Maceio (AL), ora sob regime de administracao especial temporaria, a comissao composta pelo Sr. JOAO ALVES SOARES (matricula n. 4.729.710-7), na funcao de Presidente, e pelos Srs. JOSE JEDILSON DE GOES COSTA (matricula n. 5.577.138-6) e JOAQUIM PINHEIRO BEZERRA DE MENEZES (matricula n. 5.027.580-1), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=220"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000220
 

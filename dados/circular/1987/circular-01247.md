@@ -1,15 +1,20 @@
 ---
-id: "circular-1247"
+id: "bcb:circular:1247"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1247"
 titulo: "Circular Nº 1.247"
-data_publicacao: "1987-10-29"
+data: "1987-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES DE CREDITO COM PESSOAS FISICAS - ALTERACAO DO PERCENTUAL DE CRESCIMENTO MENSAL PREVISTO NO ITEM 1, DA CIRCULAR 1229, DE 21/09/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1247"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-10-29"
 ementa: "OPERACOES DE CREDITO COM PESSOAS FISICAS - ALTERACAO DO PERCENTUAL DE CRESCIMENTO MENSAL PREVISTO NO ITEM 1, DA CIRCULAR 1229, DE 21/09/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1247"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.247
 

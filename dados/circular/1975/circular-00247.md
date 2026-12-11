@@ -1,15 +1,20 @@
 ---
-id: "circular-247"
+id: "bcb:circular:247"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "247"
 titulo: "Circular Nº 247"
-data_publicacao: "1975-01-30"
+data: "1975-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "BENEFICIO FISCAL - CUSTODIA DE TITULOS PREVISTA NO ARTIGO SEXTO, PARAGRAFO PRIMEIRO DO DECRETO-LEI 1351, DE 24/10/74. CIRCULAR CONTEMPLANDO AS SOCIEDADES DE CREDITO IMOBILIARIO E OUTRAS INSTITUICOES FINANCEIRAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=247"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-01-30"
 ementa: "BENEFICIO FISCAL - CUSTODIA DE TITULOS PREVISTA NO ARTIGO SEXTO, PARAGRAFO PRIMEIRO DO DECRETO-LEI 1351, DE 24/10/74. CIRCULAR CONTEMPLANDO AS SOCIEDADES DE CREDITO IMOBILIARIO E OUTRAS INSTITUICOES FINANCEIRAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=247"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 247
 

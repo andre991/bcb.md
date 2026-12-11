@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1476"
+id: "bcb:carta-circular:1476"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1476"
 titulo: "Carta Circular Nº 1.476"
-data_publicacao: "1986-09-19"
+data: "1986-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE QUE AS CAIXAS ECONOMICAS PODERAO, EXCEPCIONALMENTE, NO EXERCICIO DE 1986, CONSIDERAR COMO DE CURSO NORMAL OS CREDITOS ORIUNDOS DE FINANCIAMENTOS A MUTUARIOS FINAIS, QUE CONTEM COM PRESTACOES ATRASADAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1476"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-09-19"
 ementa: "DISPOE QUE AS CAIXAS ECONOMICAS PODERAO, EXCEPCIONALMENTE, NO EXERCICIO DE 1986, CONSIDERAR COMO DE CURSO NORMAL OS CREDITOS ORIUNDOS DE FINANCIAMENTOS A MUTUARIOS FINAIS, QUE CONTEM COM PRESTACOES ATRASADAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1476"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.476
 

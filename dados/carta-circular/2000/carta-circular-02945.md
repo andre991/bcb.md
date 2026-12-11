@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2945"
+id: "bcb:carta-circular:2945"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2945"
 titulo: "Carta Circular Nº 2.945"
-data_publicacao: "2000-12-01"
+data: "2000-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "Dispoe sobre o fornecimento de dados no ambito do zoneamento agricola, de conformidade com o disposto na Resolucao n. 2.403, de 1997."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2945"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-01"
 ementa: "Dispoe sobre o fornecimento de dados no ambito do zoneamento agricola, de conformidade com o disposto na Resolucao n. 2.403, de 1997."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2945"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.945
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38784"
+id: "bcb:comunicado:38784"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38784"
 titulo: "Comunicado N° 38.784"
-data_publicacao: "2022-06-20"
+data: "2022-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/08/2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38784"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-06-20"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/08/2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38784"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.784
 

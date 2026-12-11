@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35588"
+id: "bcb:comunicado:35588"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35588"
 titulo: "Comunicado N° 35.588"
-data_publicacao: "2020-04-27"
+data: "2020-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Fundo Garantidor do Cooperativismo de Crédito (FGCoop)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35588"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-27"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Fundo Garantidor do Cooperativismo de Crédito (FGCoop)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35588"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.588
 

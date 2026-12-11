@@ -1,15 +1,20 @@
 ---
-id: "circular-290"
+id: "bcb:circular:290"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "290"
 titulo: "Circular Nº 290"
-data_publicacao: "1976-02-24"
+data: "1976-02-24"
 orgao: "Banco Central do Brasil"
+resumo: "Cria medidas financeiras emergenciais e prioritárias, tendo em vista os efeitos da prolongada estiagem ocorrida nas regiões de Irecê (BA) e Norte de Minas Gerais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=290"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-02-24"
 ementa: "Cria medidas financeiras emergenciais e prioritárias, tendo em vista os efeitos da prolongada estiagem ocorrida nas regiões de Irecê (BA) e Norte de Minas Gerais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=290"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 290
 

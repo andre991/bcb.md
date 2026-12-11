@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-87"
+id: "bcb:resolucao-bcb:87"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "87"
 titulo: "Resolução BCB N° 87"
-data_publicacao: "2021-04-20"
+data: "2021-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a consolidação das Seções 6 (Contabilização e Controle) do Capítulo 3 (Operações) e 5 (Cálculo e Cobrança de Custo Financeiro por Deficiência no Cumprimento das Exigibilidades) do Capítulo 6 (Recursos) do Manual de Crédito Rural (MCR) e sobre a revogação das Circulares do Banco Central do Brasil atualmente codificadas no MCR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=87"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-04-20"
 ementa: "Dispõe sobre a consolidação das Seções 6 (Contabilização e Controle) do Capítulo 3 (Operações) e 5 (Cálculo e Cobrança de Custo Financeiro por Deficiência no Cumprimento das Exigibilidades) do Capítulo 6 (Recursos) do Manual de Crédito Rural (MCR) e sobre a revogação das Circulares do Banco Central do Brasil atualmente codificadas no MCR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=87"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 87
 

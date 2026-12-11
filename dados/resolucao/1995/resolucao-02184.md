@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2184"
+id: "bcb:resolucao:2184"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2184"
 titulo: "Resolução Nº 2.184"
-data_publicacao: "1995-07-24"
+data: "1995-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre redução do limite de risco e outros ajustes no regulamento do PROAGRO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2184"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-07-24"
 ementa: "Dispõe sobre redução do limite de risco e outros ajustes no regulamento do PROAGRO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2184"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.184
 

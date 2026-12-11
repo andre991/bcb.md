@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29339"
+id: "bcb:comunicado:29339"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29339"
 titulo: "Comunicado N° 29.339"
-data_publicacao: "2016-04-11"
+data: "2016-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29339"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-04-11"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29339"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.339
 

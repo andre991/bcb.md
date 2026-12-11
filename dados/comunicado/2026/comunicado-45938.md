@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45938"
+id: "bcb:comunicado:45938"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45938"
 titulo: "Comunicado N° 45.938"
-data_publicacao: "2026-09-15"
+data: "2026-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45938"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-09-15"
 ementa: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45938"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.938
 

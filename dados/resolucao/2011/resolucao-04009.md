@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4009"
+id: "bcb:resolucao:4009"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4009"
 titulo: "Resolução Nº 4.009"
-data_publicacao: "2011-09-14"
+data: "2011-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.759, de 9 de julho de 2009, para estender o prazo de contratação das operações, alocar os limites passíveis de subvenção econômica pela União em financiamentos concedidos pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES) e pela Financiadora de Estudos e Projetos (Finep), ampliar a relação de beneficiários dessas operações, entre outras alterações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4009"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-14"
 ementa: "Altera a Resolução nº 3.759, de 9 de julho de 2009, para estender o prazo de contratação das operações, alocar os limites passíveis de subvenção econômica pela União em financiamentos concedidos pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES) e pela Financiadora de Estudos e Projetos (Finep), ampliar a relação de beneficiários dessas operações, entre outras alterações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4009"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.009
 

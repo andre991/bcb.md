@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19567"
+id: "bcb:comunicado:19567"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19567"
 titulo: "COMUNICADO N. 019567"
-data_publicacao: "2010-04-12"
+data: "2010-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Empresários de Ribeirão Preto e Região."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19567"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-12"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Empresários de Ribeirão Preto e Região."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19567"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019567
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1668"
+id: "bcb:circular:1668"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1668"
 titulo: "Circular Nº 1.668"
-data_publicacao: "1990-04-16"
+data: "1990-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - MEDIDA PROVISORIA 168, DE 15/03/90 E 172, DE 17/03/90. REGULAMENTACAO, CONVERSAO E AJUSTES DA POSICAO DO ENCAIXE OBRIGATORIO SOBRE DEPOSITOS DE POUPANCA MANTIDO NO BANCO CENTRAL. VER V0TO 372/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1668"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-16"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - MEDIDA PROVISORIA 168, DE 15/03/90 E 172, DE 17/03/90. REGULAMENTACAO, CONVERSAO E AJUSTES DA POSICAO DO ENCAIXE OBRIGATORIO SOBRE DEPOSITOS DE POUPANCA MANTIDO NO BANCO CENTRAL. VER V0TO 372/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1668"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.668
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-131"
+id: "bcb:ato-do-presidente:131"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "131"
 titulo: "ATO-PRESI N. 000131"
-data_publicacao: "1994-11-21"
+data: "1994-11-21"
 orgao: "Banco Central do Brasil"
+resumo: "dispensar o Sr. RAFAEL RIBEIRO ALVES das funcoes de liquidante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=131"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-21"
 ementa: "dispensar o Sr. RAFAEL RIBEIRO ALVES das funcoes de liquidante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=131"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000131
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1068"
+id: "bcb:ato-do-presidente:1068"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1068"
 titulo: "ATO-PRESI N. 001068"
-data_publicacao: "2004-06-03"
+data: "2004-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial do CONSÓRCIO UNIVOLKS LTDA. (CNPJ 04.623.641/0001-53), com sede em Manaus (AM);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1068"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-06-03"
 ementa: "I - decretar a liquidação extrajudicial do CONSÓRCIO UNIVOLKS LTDA. (CNPJ 04.623.641/0001-53), com sede em Manaus (AM);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1068"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001068
 

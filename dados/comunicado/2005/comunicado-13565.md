@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13565"
+id: "bcb:comunicado:13565"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13565"
 titulo: "COMUNICADO N. 013565"
-data_publicacao: "2005-07-27"
+data: "2005-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 26 de julho de 2005."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13565"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-07-27"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 26 de julho de 2005."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13565"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013565
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41467"
+id: "bcb:comunicado:41467"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41467"
 titulo: "Comunicado N° 41.467"
-data_publicacao: "2024-04-08"
+data: "2024-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 5 de abril de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41467"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-04-08"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 5 de abril de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41467"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.467
 

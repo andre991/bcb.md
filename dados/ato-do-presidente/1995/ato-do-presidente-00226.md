@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-226"
+id: "bcb:ato-do-presidente:226"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "226"
 titulo: "ATO-PRESI N. 000226"
-data_publicacao: "1995-03-01"
+data: "1995-03-01"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do BANCO SAO JORGE S.A. (CGC n. 60.663.655/0001-71), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=226"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-01"
 ementa: "I - decretar a liquidacao extrajudicial do BANCO SAO JORGE S.A. (CGC n. 60.663.655/0001-71), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=226"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000226
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17987"
+id: "bcb:comunicado:17987"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17987"
 titulo: "COMUNICADO N. 017987"
-data_publicacao: "2009-01-28"
+data: "2009-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Caixa Geral Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17987"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-01-28"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Caixa Geral Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17987"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017987
 

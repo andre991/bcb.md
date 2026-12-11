@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12605"
+id: "bcb:comunicado:12605"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12605"
 titulo: "COMUNICADO N. 012605"
-data_publicacao: "2004-10-21"
+data: "2004-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito dos Empresários de Coronel Vivida - Sicoob Coronel Vivida"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12605"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-10-21"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito dos Empresários de Coronel Vivida - Sicoob Coronel Vivida"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12605"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012605
 

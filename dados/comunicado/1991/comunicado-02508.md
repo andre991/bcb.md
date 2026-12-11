@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2508"
+id: "bcb:comunicado:2508"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2508"
 titulo: "COMUNICADO N. 002508"
-data_publicacao: "1991-08-14"
+data: "1991-08-14"
 orgao: "Banco Central do Brasil"
+resumo: "PRESTA ESCLARECIMENTOS ACERCA DOS PEDI- DOS DE CONVERSOES DE CRUZADOS NOVOS PA- RA CRUZEIROS POR DETERMINACAO JUDICIAL, DE QUE TRATAM AS CIRCULARES NRS. 1.868, DE 19.12.90, 1951, DE 08.05.91 E 1965, DE 28.05.91, FACE AAS CONVERSOES DEFI- NIDAS PELAS CIRCULARES NRS. 2.001 E 2.002, DE 06.08.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2508"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-14"
 ementa: "PRESTA ESCLARECIMENTOS ACERCA DOS PEDI- DOS DE CONVERSOES DE CRUZADOS NOVOS PA- RA CRUZEIROS POR DETERMINACAO JUDICIAL, DE QUE TRATAM AS CIRCULARES NRS. 1.868, DE 19.12.90, 1951, DE 08.05.91 E 1965, DE 28.05.91, FACE AAS CONVERSOES DEFI- NIDAS PELAS CIRCULARES NRS. 2.001 E 2.002, DE 06.08.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2508"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002508
 

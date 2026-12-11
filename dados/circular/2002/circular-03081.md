@@ -1,15 +1,20 @@
 ---
-id: "circular-3081"
+id: "bcb:circular:3081"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3081"
 titulo: "Circular Nº 3.081"
-data_publicacao: "2002-01-17"
+data: "2002-01-17"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA NACIONAL DE DESBUROCRATIZAÇÃO - Revogação de circulares e cartas-circulares sem função por decurso de prazo ou por regulamentação superveniente."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3081"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-17"
 ementa: "PROGRAMA NACIONAL DE DESBUROCRATIZAÇÃO - Revogação de circulares e cartas-circulares sem função por decurso de prazo ou por regulamentação superveniente."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3081"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.081
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1741"
+id: "bcb:circular:1741"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1741"
 titulo: "Circular Nº 1.741"
-data_publicacao: "1990-05-29"
+data: "1990-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "PROPOE A INSTITUICAO DE LINHA ESPECIAL DE LIQUIDEZ NO BANCO CENTRAL, DESTINADA AOS BANCOS COMERCIAIS, AS CAIXAS ECONOMICAS E AS INSTITUICOES FINANCEIRAS COM CARTEIRA COMERCIAL PARA ATENDER A DEMANDA POR RECURSOS DESTINADOS A COBRIR EVENTUAIS NECESSIDADES DE LIQUIDEZ DO MERCADO (COBERTURA DE POSICOES DEVEDORAS)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1741"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-29"
 ementa: "PROPOE A INSTITUICAO DE LINHA ESPECIAL DE LIQUIDEZ NO BANCO CENTRAL, DESTINADA AOS BANCOS COMERCIAIS, AS CAIXAS ECONOMICAS E AS INSTITUICOES FINANCEIRAS COM CARTEIRA COMERCIAL PARA ATENDER A DEMANDA POR RECURSOS DESTINADOS A COBRIR EVENTUAIS NECESSIDADES DE LIQUIDEZ DO MERCADO (COBERTURA DE POSICOES DEVEDORAS)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1741"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.741
 

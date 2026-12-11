@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24008"
+id: "bcb:comunicado:24008"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24008"
 titulo: "Comunicado Nº 24.008"
-data_publicacao: "2013-05-29"
+data: "2013-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente s a cargos de direção na Sicoob Credimontes - Cooperativa de Economia e Crédito Mútuo dos Comerciantes de Confecções de Montes Claros Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24008"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-29"
 ementa: "Divulga Declaração de Propósito de pretendente s a cargos de direção na Sicoob Credimontes - Cooperativa de Economia e Crédito Mútuo dos Comerciantes de Confecções de Montes Claros Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24008"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.008
 

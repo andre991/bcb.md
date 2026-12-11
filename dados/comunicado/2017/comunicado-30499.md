@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30499"
+id: "bcb:comunicado:30499"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30499"
 titulo: "Comunicado N° 30.499"
-data_publicacao: "2017-03-09"
+data: "2017-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o valor do Adicional Contracíclico de Capital Principal relativo ao Brasil (ACCPBrasil)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30499"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-03-09"
 ementa: "Divulga o valor do Adicional Contracíclico de Capital Principal relativo ao Brasil (ACCPBrasil)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30499"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.499
 

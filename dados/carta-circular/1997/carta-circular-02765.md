@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2765"
+id: "bcb:carta-circular:2765"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2765"
 titulo: "Carta Circular Nº 2.765"
-data_publicacao: "1997-09-29"
+data: "1997-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga informacoes relativas a zoneamento agricola para as lavouras de arroz, feijao, milho e soja no Distrito Federal e outras informacoes suplementares."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2765"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-29"
 ementa: "Divulga informacoes relativas a zoneamento agricola para as lavouras de arroz, feijao, milho e soja no Distrito Federal e outras informacoes suplementares."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2765"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.765
 

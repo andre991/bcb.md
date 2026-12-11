@@ -1,15 +1,20 @@
 ---
-id: "resolucao-408"
+id: "bcb:resolucao:408"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "408"
 titulo: "Resolução Nº 408"
-data_publicacao: "1976-12-23"
+data: "1976-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES CORRETORAS E SOCIEDADES DISTRIBUIDORAS DE TITULOS E VALORES MOBILIARIOS - ALTERACAO DE REQUISITOS PARA HABILITACAO NAS \"OPERACOES A PRECOS FIXOS\" - ARTIGOS 8 E 10 DO REGULAMENTO ANEXO A RESOLUCAO 366, DE 09/04/76. FIXACAO DO CAPITAL INTEGRALIZADO. CALCULO DOS LIMITES OPERACIONAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=408"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-12-23"
 ementa: "SOCIEDADES CORRETORAS E SOCIEDADES DISTRIBUIDORAS DE TITULOS E VALORES MOBILIARIOS - ALTERACAO DE REQUISITOS PARA HABILITACAO NAS \"OPERACOES A PRECOS FIXOS\" - ARTIGOS 8 E 10 DO REGULAMENTO ANEXO A RESOLUCAO 366, DE 09/04/76. FIXACAO DO CAPITAL INTEGRALIZADO. CALCULO DOS LIMITES OPERACIONAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=408"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 408
 

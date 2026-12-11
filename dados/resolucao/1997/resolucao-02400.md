@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2400"
+id: "bcb:resolucao:2400"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2400"
 titulo: "Resolução Nº 2.400"
-data_publicacao: "1997-06-25"
+data: "1997-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a regulamentação sobre a utilização de recursos orçamentários das Operações Oficiais de Crédito, destinados ao financiamento da formação de estoques de produtos agropecuários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2400"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-25"
 ementa: "Altera a regulamentação sobre a utilização de recursos orçamentários das Operações Oficiais de Crédito, destinados ao financiamento da formação de estoques de produtos agropecuários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2400"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.400
 

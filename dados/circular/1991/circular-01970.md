@@ -1,15 +1,20 @@
 ---
-id: "circular-1970"
+id: "bcb:circular:1970"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1970"
 titulo: "Circular Nº 1.970"
-data_publicacao: "1991-06-13"
+data: "1991-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "RESERVAS BANCARIAS - FIXACAO DO SALDO MINIMO EM 80% DAS EXIGIBILIDADES COMPULSORIAS SOBRE RECURSOS A VISTA APURADAS PARA CADA PERIODO DE MOVIMENTACAO, COM A FINALIDADE DE MELHORAR O FLUXO DE RECURSOS DO SISTEMA BANCARIO E DIMINUIR OS REFLEXOS DE ALTAS SAZONAIS NAS TAXAS DE JUROS DO MERCADO FINANCEIRO - REVOGACAO DO ARTIGO 4 DA CIRCULAR 1888, DE 01/02/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1970"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-13"
 ementa: "RESERVAS BANCARIAS - FIXACAO DO SALDO MINIMO EM 80% DAS EXIGIBILIDADES COMPULSORIAS SOBRE RECURSOS A VISTA APURADAS PARA CADA PERIODO DE MOVIMENTACAO, COM A FINALIDADE DE MELHORAR O FLUXO DE RECURSOS DO SISTEMA BANCARIO E DIMINUIR OS REFLEXOS DE ALTAS SAZONAIS NAS TAXAS DE JUROS DO MERCADO FINANCEIRO - REVOGACAO DO ARTIGO 4 DA CIRCULAR 1888, DE 01/02/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1970"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.970
 

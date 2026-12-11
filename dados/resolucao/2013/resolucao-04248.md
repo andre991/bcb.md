@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4248"
+id: "bcb:resolucao:4248"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4248"
 titulo: "Resolução Nº 4.248"
-data_publicacao: "2013-07-16"
+data: "2013-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta as normas do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), de que trata o Capítulo 10 do Manual de Crédito Rural (MCR) para o Plano Safra Semiárido 2013/2014."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4248"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-07-16"
 ementa: "Ajusta as normas do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), de que trata o Capítulo 10 do Manual de Crédito Rural (MCR) para o Plano Safra Semiárido 2013/2014."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4248"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.248
 

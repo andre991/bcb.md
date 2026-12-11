@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25663"
+id: "bcb:comunicado:25663"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25663"
 titulo: "Comunicado Nº 25.663"
-data_publicacao: "2014-04-16"
+data: "2014-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito Mútuo dos Profissionais da Área da Saúde da Grande São Paulo - Sicredi Grande São Paulo SP"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25663"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-16"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito Mútuo dos Profissionais da Área da Saúde da Grande São Paulo - Sicredi Grande São Paulo SP"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25663"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.663
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3735"
+id: "bcb:carta-circular:3735"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3735"
 titulo: "Carta Circular N° 3.735"
-data_publicacao: "2015-11-17"
+data: "2015-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "Dá nova redação ao art. 3º da Carta Circular nº 3.732, de 16 de outubro de 2015, que altera o Leiaute e as Instruções de Preenchimento do documento 3040 - Dados de Risco de Crédito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3735"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-11-17"
 ementa: "Dá nova redação ao art. 3º da Carta Circular nº 3.732, de 16 de outubro de 2015, que altera o Leiaute e as Instruções de Preenchimento do documento 3040 - Dados de Risco de Crédito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3735"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.735
 

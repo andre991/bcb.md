@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-341"
+id: "bcb:ato-do-presidente:341"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "341"
 titulo: "ATO-PRESI N. 000341"
-data_publicacao: "1995-08-01"
+data: "1995-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. DALTON GONCALVES FERREIRA das funcoes de liquidante da CAIXA ECONOMICA DO ESTADO DE MINAS GERAIS, sob regime de liquidacao extrajudicial e com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=341"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-01"
 ementa: "I - dispensar o Sr. DALTON GONCALVES FERREIRA das funcoes de liquidante da CAIXA ECONOMICA DO ESTADO DE MINAS GERAIS, sob regime de liquidacao extrajudicial e com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=341"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000341
 

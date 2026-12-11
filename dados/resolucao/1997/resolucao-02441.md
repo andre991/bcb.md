@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2441"
+id: "bcb:resolucao:2441"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2441"
 titulo: "Resolução Nº 2.441"
-data_publicacao: "1997-11-12"
+data: "1997-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a concessão de crédito aos fabricantes de insumos que integrem o processo produtivo, o de montagem e o de embalagem de mercadorias destinadas à exportação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2441"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-12"
 ementa: "Dispõe sobre a concessão de crédito aos fabricantes de insumos que integrem o processo produtivo, o de montagem e o de embalagem de mercadorias destinadas à exportação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2441"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.441
 

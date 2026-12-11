@@ -1,15 +1,20 @@
 ---
-id: "resolucao-418"
+id: "bcb:resolucao:418"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "418"
 titulo: "Resolução Nº 418"
-data_publicacao: "1977-01-26"
+data: "1977-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES A PRECOS FIXOS (RESOLUCAO 355, DE 09/04/76) -TITULOS DE RESPONSABILIDADE DE ESTADOS E MUNICIPIOS -AUMENTO DO PRAZO PARA AS OPERACOES ATE 31/01/80 - O CALCULO DAS REDUCOES SEMI FEITO COM BASE NO VALOR NOMINALCORRIGIDO DAS OPERACOES A PRECOS FIXOS COM TITULOS DE RESPONSABILIDADE DOS ESTADOS E MUNICIPIOS EXISTENTES EM 31/01/76."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=418"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-01-26"
 ementa: "OPERACOES A PRECOS FIXOS (RESOLUCAO 355, DE 09/04/76) -TITULOS DE RESPONSABILIDADE DE ESTADOS E MUNICIPIOS -AUMENTO DO PRAZO PARA AS OPERACOES ATE 31/01/80 - O CALCULO DAS REDUCOES SEMI FEITO COM BASE NO VALOR NOMINALCORRIGIDO DAS OPERACOES A PRECOS FIXOS COM TITULOS DE RESPONSABILIDADE DOS ESTADOS E MUNICIPIOS EXISTENTES EM 31/01/76."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=418"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 418
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-21795"
+id: "bcb:comunicado:21795"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21795"
 titulo: "COMUNICADO N. 021795"
-data_publicacao: "2011-12-16"
+data: "2011-12-16"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21795"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-16"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21795"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021795
 

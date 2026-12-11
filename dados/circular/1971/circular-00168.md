@@ -1,15 +1,20 @@
 ---
-id: "circular-168"
+id: "bcb:circular:168"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "168"
 titulo: "Circular Nº 168"
-data_publicacao: "1971-12-15"
+data: "1971-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "PADRONIZACAO DAS CODIFICACOES DAS AGENCIAS BANCARIAS - TESE DO VIII CNB - CONGRESSO NACIONAL DE BANCOS - CONCLUSOES DO GRUPO DE TRABALHO, DO QUAL PARTICIPARAM REPRESENTANTES DO BANCO CENTRAL, DO BANCO DO BRASIL S/A, DA FEDERACAO BRASILEIRA DAS ASSOCIACOES DE BANCOS, DA FEDERACAO NACIONAL DE BANCOS E DO SERVICO FEDERAL DE PROCESSAMENTO DE DADOS COM A ADOCAO DO NUMERO DE ORDEM DO CADASTRO GERAL DE CONTRIBUINTES (CGC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=168"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-12-15"
 ementa: "PADRONIZACAO DAS CODIFICACOES DAS AGENCIAS BANCARIAS - TESE DO VIII CNB - CONGRESSO NACIONAL DE BANCOS - CONCLUSOES DO GRUPO DE TRABALHO, DO QUAL PARTICIPARAM REPRESENTANTES DO BANCO CENTRAL, DO BANCO DO BRASIL S/A, DA FEDERACAO BRASILEIRA DAS ASSOCIACOES DE BANCOS, DA FEDERACAO NACIONAL DE BANCOS E DO SERVICO FEDERAL DE PROCESSAMENTO DE DADOS COM A ADOCAO DO NUMERO DE ORDEM DO CADASTRO GERAL DE CONTRIBUINTES (CGC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=168"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 168
 

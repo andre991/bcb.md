@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22638"
+id: "bcb:comunicado:22638"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22638"
 titulo: "Comunicado Nº 22.638"
-data_publicacao: "2012-06-20"
+data: "2012-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Central das Cooperativas de Crédito do Estado do Pará - SICOOB CENTRAL AMAZÔNIA"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22638"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-20"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Central das Cooperativas de Crédito do Estado do Pará - SICOOB CENTRAL AMAZÔNIA"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22638"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.638
 

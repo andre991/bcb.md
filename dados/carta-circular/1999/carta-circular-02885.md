@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2885"
+id: "bcb:carta-circular:2885"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2885"
 titulo: "Carta Circular Nº 2.885"
-data_publicacao: "1999-12-08"
+data: "1999-12-08"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre os procedimentos relativos a instrucao de processos e a remessa de informacoes relacionadas com a contratacao de correspondentes no Pais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2885"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-08"
 ementa: "Esclarece sobre os procedimentos relativos a instrucao de processos e a remessa de informacoes relacionadas com a contratacao de correspondentes no Pais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2885"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.885
 

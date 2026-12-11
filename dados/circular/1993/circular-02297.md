@@ -1,15 +1,20 @@
 ---
-id: "circular-2297"
+id: "bcb:circular:2297"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2297"
 titulo: "Circular Nº 2.297"
-data_publicacao: "1993-04-12"
+data: "1993-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "PRORROGA O PRAZO PARA A ELIMINAÇÃO DE EXCESSOS SOBRE OS LIMITES DE ENDIVIDAMENTO E DE DIVERSIFICAÇÃO DE RISCO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2297"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-04-12"
 ementa: "PRORROGA O PRAZO PARA A ELIMINAÇÃO DE EXCESSOS SOBRE OS LIMITES DE ENDIVIDAMENTO E DE DIVERSIFICAÇÃO DE RISCO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2297"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.297
 

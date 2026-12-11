@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42561"
+id: "bcb:comunicado:42561"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42561"
 titulo: "Comunicado N° 42.561"
-data_publicacao: "2024-12-17"
+data: "2024-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 14, 15 e 16 de dezembro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42561"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-17"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 14, 15 e 16 de dezembro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42561"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.561
 

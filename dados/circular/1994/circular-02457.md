@@ -1,15 +1,20 @@
 ---
-id: "circular-2457"
+id: "bcb:circular:2457"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2457"
 titulo: "Circular Nº 2.457"
-data_publicacao: "1994-07-28"
+data: "1994-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "ADMITE QUE A EXIGIBILIDADE DE RECOLHIMENTO COMPULSÓRIO/ENCAIXE OBRIGATÓRIO SOBRE DEPÓSITOS JUDICIAIS SEJA CUMPRIDA MEDIANTE VINCULAÇÃO DE TÍTULOS PÚBLICOS ESTADUAIS NA CENTRAL DE CUSTÓDIA E DE LIQUIDAÇÃO FINANCEIRA DE TÍTULOS (CETIP)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2457"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-28"
 ementa: "ADMITE QUE A EXIGIBILIDADE DE RECOLHIMENTO COMPULSÓRIO/ENCAIXE OBRIGATÓRIO SOBRE DEPÓSITOS JUDICIAIS SEJA CUMPRIDA MEDIANTE VINCULAÇÃO DE TÍTULOS PÚBLICOS ESTADUAIS NA CENTRAL DE CUSTÓDIA E DE LIQUIDAÇÃO FINANCEIRA DE TÍTULOS (CETIP)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2457"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.457
 

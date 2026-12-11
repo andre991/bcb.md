@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-856"
+id: "bcb:ato-do-presidente:856"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "856"
 titulo: "ATO-PRESI N. 000856"
-data_publicacao: "1999-05-10"
+data: "1999-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "I _ decretar, por extensao, a liquidacao extrajudicial da GIROBANK ADMINISTRADORA DE CONSORCIOS LTDA. (CGC n. 66.650.425/0001- 54), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=856"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-05-10"
 ementa: "I _ decretar, por extensao, a liquidacao extrajudicial da GIROBANK ADMINISTRADORA DE CONSORCIOS LTDA. (CGC n. 66.650.425/0001- 54), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=856"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000856
 

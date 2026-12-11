@@ -1,15 +1,20 @@
 ---
-id: "circular-2196"
+id: "bcb:circular:2196"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2196"
 titulo: "Circular Nº 2.196"
-data_publicacao: "1992-06-30"
+data: "1992-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta a constituição e o funcionamento de grupos de consórcio referenciados em veículos automotores."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2196"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-06-30"
 ementa: "Regulamenta a constituição e o funcionamento de grupos de consórcio referenciados em veículos automotores."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2196"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.196
 

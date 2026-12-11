@@ -1,15 +1,20 @@
 ---
-id: "circular-3051"
+id: "bcb:circular:3051"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3051"
 titulo: "Circular Nº 3.051"
-data_publicacao: "2001-08-02"
+data: "2001-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre remessa de demonstrações financeiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3051"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-02"
 ementa: "Dispõe sobre remessa de demonstrações financeiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3051"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.051
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41556"
+id: "bcb:comunicado:41556"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41556"
 titulo: "Comunicado N° 41.556"
-data_publicacao: "2024-04-29"
+data: "2024-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Instituição de Pagamento, conforme consta do pedido de alteração de controle de 8 de agosto de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41556"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-04-29"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Instituição de Pagamento, conforme consta do pedido de alteração de controle de 8 de agosto de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41556"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.556
 

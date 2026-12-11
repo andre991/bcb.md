@@ -1,15 +1,20 @@
 ---
-id: "resolucao-14"
+id: "bcb:resolucao:14"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "14"
 titulo: "Resolução Nº 14"
-data_publicacao: "1965-12-29"
+data: "1965-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "BANCO NACIONAL DE HABITACAO - ARRECADACAO DAS CONTRIBUICOES MEDIANTE CONVENIOS COM A REDE BANCARIA - COMPLEMENTACAO A ATUACAO DO BANCO DO BRASIL PELOS BANCOS NACIONAIS E CAIXA ECONOMICA FEDERAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=14"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1965-12-29"
 ementa: "BANCO NACIONAL DE HABITACAO - ARRECADACAO DAS CONTRIBUICOES MEDIANTE CONVENIOS COM A REDE BANCARIA - COMPLEMENTACAO A ATUACAO DO BANCO DO BRASIL PELOS BANCOS NACIONAIS E CAIXA ECONOMICA FEDERAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=14"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 14
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-791"
+id: "bcb:ato-do-presidente:791"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "791"
 titulo: "ATO-PRESI N. 000791"
-data_publicacao: "1998-03-26"
+data: "1998-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do BANCO BAMERINDUS DO BRASIL S.A. (CGC n. 76.543.115/0001-94), com sede em Curitiba (PR), ora sob regime de intervencao, determinado pelo Ato PRESI N. 651, de 26.03.97, publicado no D.O.U. de 27.03.97 e prorro- gado pelo Ato PRESI N. 742, de 24.09.97, publicado no D.O.U. de 25.09.97;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=791"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-03-26"
 ementa: "I - decretar a liquidacao extrajudicial do BANCO BAMERINDUS DO BRASIL S.A. (CGC n. 76.543.115/0001-94), com sede em Curitiba (PR), ora sob regime de intervencao, determinado pelo Ato PRESI N. 651, de 26.03.97, publicado no D.O.U. de 27.03.97 e prorro- gado pelo Ato PRESI N. 742, de 24.09.97, publicado no D.O.U. de 25.09.97;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=791"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000791
 

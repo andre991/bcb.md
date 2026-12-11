@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14597"
+id: "bcb:comunicado:14597"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14597"
 titulo: "COMUNICADO N. 014597"
-data_publicacao: "2006-06-14"
+data: "2006-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 10, 11 e 12 de junho de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14597"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-06-14"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 10, 11 e 12 de junho de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14597"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014597
 

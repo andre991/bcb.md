@@ -1,15 +1,20 @@
 ---
-id: "resolucao-593"
+id: "bcb:resolucao:593"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "593"
 titulo: "Resolução Nº 593"
-data_publicacao: "1979-12-19"
+data: "1979-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES A PRECOS FIXOS - DILACAO DO PRAZO PARA ADAPTACAO AOS NOVOS LIMITES DE DESTAQUE DE CAPITAL E DE CAPITALIZACAO, COM VISTAS A HABILITACAO A SUA PRATICA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=593"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-12-19"
 ementa: "OPERACOES A PRECOS FIXOS - DILACAO DO PRAZO PARA ADAPTACAO AOS NOVOS LIMITES DE DESTAQUE DE CAPITAL E DE CAPITALIZACAO, COM VISTAS A HABILITACAO A SUA PRATICA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=593"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 593
 

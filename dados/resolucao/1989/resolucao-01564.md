@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1564"
+id: "bcb:resolucao:1564"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1564"
 titulo: "Resolução Nº 1.564"
-data_publicacao: "1989-01-16"
+data: "1989-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "RECURSOS EXTERNOS - DEPOSITOS NO BANCO CENTRAL, EM MOEDA ESTRANGEIRA, PELO VALOR DAS VENDAS DE CAMBIO EFETUADAS PELA REDE BANCARIA. ALTERACOES NO SISBACEN CAMBIO. DEFINICAO DE PARAMETROS. TRANSFERENCIAS, PARA O EXTERIOR, EM MOEDA ESTRANGEIRA, SERAO REALIZADAS NA FORMA E CONDICOES INDICADAS PELO BANCO CENTRAL. REVOGACAO DA RESOLUCAO 1208, DE 30/10/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1564"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-01-16"
 ementa: "RECURSOS EXTERNOS - DEPOSITOS NO BANCO CENTRAL, EM MOEDA ESTRANGEIRA, PELO VALOR DAS VENDAS DE CAMBIO EFETUADAS PELA REDE BANCARIA. ALTERACOES NO SISBACEN CAMBIO. DEFINICAO DE PARAMETROS. TRANSFERENCIAS, PARA O EXTERIOR, EM MOEDA ESTRANGEIRA, SERAO REALIZADAS NA FORMA E CONDICOES INDICADAS PELO BANCO CENTRAL. REVOGACAO DA RESOLUCAO 1208, DE 30/10/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1564"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.564
 

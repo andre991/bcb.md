@@ -1,14 +1,18 @@
 ---
-id: "comunicado-21200"
+id: "bcb:comunicado:21200"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21200"
 titulo: "COMUNICADO N. 021200"
-data_publicacao: "2011-06-24"
+data: "2011-06-24"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21200"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-24"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21200"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021200
 

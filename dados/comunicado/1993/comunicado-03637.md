@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3637"
+id: "bcb:comunicado:3637"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3637"
 titulo: "COMUNICADO N. 003637"
-data_publicacao: "1993-12-17"
+data: "1993-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas de instituicoes financeiras para compra de Bonus do Banco Central - B B C."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3637"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-17"
 ementa: "Divulga condicoes para acolhimento de propostas de instituicoes financeiras para compra de Bonus do Banco Central - B B C."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3637"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003637
 

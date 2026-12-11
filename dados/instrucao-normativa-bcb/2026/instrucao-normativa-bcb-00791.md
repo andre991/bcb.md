@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-791"
+id: "bcb:instrucao-normativa-bcb:791"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "791"
 titulo: "Instrução Normativa BCB N° 791"
-data_publicacao: "2026-12-01"
+data: "2026-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre procedimento a ser observado por cooperativa de crédito previamente ao início de sua atuação no Programa de Garantia da Atividade Agropecuária (Proagro), relativo à utilização de Conta de Liquidação ou conta Reservas Bancárias de outra instituição financeira."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=791"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-12-01"
 ementa: "Dispõe sobre procedimento a ser observado por cooperativa de crédito previamente ao início de sua atuação no Programa de Garantia da Atividade Agropecuária (Proagro), relativo à utilização de Conta de Liquidação ou conta Reservas Bancárias de outra instituição financeira."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=791"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 791
 

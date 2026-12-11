@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25716"
+id: "bcb:comunicado:25716"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25716"
 titulo: "Comunicado Nº 25.716"
-data_publicacao: "2014-04-28"
+data: "2014-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Define os procedimentos a serem observados nos dias de jogos do Brasil na primeira fase da Copa do Mundo de 2014 relativamente à apuração da taxa de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25716"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-28"
 ementa: "Define os procedimentos a serem observados nos dias de jogos do Brasil na primeira fase da Copa do Mundo de 2014 relativamente à apuração da taxa de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25716"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.716
 

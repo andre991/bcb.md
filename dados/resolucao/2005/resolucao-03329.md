@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3329"
+id: "bcb:resolucao:3329"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3329"
 titulo: "Resolução Nº 3.329"
-data_publicacao: "2005-11-25"
+data: "2005-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre linha de crédito destinada ao financiamento das despesas de custeio de café da safra 2005/2006, ao amparo de recursos do Funcafé."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3329"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-11-25"
 ementa: "Dispõe sobre linha de crédito destinada ao financiamento das despesas de custeio de café da safra 2005/2006, ao amparo de recursos do Funcafé."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3329"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.329
 

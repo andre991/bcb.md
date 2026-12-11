@@ -1,15 +1,20 @@
 ---
-id: "resolucao-569"
+id: "bcb:resolucao:569"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "569"
 titulo: "Resolução Nº 569"
-data_publicacao: "1979-09-20"
+data: "1979-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - REDUCAO DA ALIQUOTA INCIDENTE SOBRE MATERIAS TEXTEIS E SUAS OBRAS, OBRAS DE COURO, BORRACHA, PLASTICO E OUTRAS, EXPORTADAS PARA OS ESTADOS UNIDOS DA AMERICA - ALTERACAO DA RESOLUCAO 496, DE 06/11/78 E REVOGACAO DA RESOLUCAO 554, DE 27/06/79."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=569"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-09-20"
 ementa: "IMPOSTO DE EXPORTACAO - REDUCAO DA ALIQUOTA INCIDENTE SOBRE MATERIAS TEXTEIS E SUAS OBRAS, OBRAS DE COURO, BORRACHA, PLASTICO E OUTRAS, EXPORTADAS PARA OS ESTADOS UNIDOS DA AMERICA - ALTERACAO DA RESOLUCAO 496, DE 06/11/78 E REVOGACAO DA RESOLUCAO 554, DE 27/06/79."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=569"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 569
 

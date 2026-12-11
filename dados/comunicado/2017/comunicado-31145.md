@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31145"
+id: "bcb:comunicado:31145"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31145"
 titulo: "Comunicado N° 31.145"
-data_publicacao: "2017-08-31"
+data: "2017-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 30 de agosto de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31145"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-08-31"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 30 de agosto de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31145"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.145
 

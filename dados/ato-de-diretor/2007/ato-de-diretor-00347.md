@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-347"
+id: "bcb:ato-de-diretor:347"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "347"
 titulo: "ATO-DE-DIRETOR N. 000347"
-data_publicacao: "2007-07-04"
+data: "2007-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a pedido, OSMAR BRASIL DE ALMEIDA, carteira de identidade 2221898 - IFP/RJ e CPF 011.459.676-04, da função de liquidante da empresa COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES PÚBLICOS MILITARES E DEFESA CIVIL DO ESTADO DO RIO DE JANEIRO - CREDIBOM (CNPJ 03.626.764/0001-85), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=347"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-07-04"
 ementa: "I - dispensar, a pedido, OSMAR BRASIL DE ALMEIDA, carteira de identidade 2221898 - IFP/RJ e CPF 011.459.676-04, da função de liquidante da empresa COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES PÚBLICOS MILITARES E DEFESA CIVIL DO ESTADO DO RIO DE JANEIRO - CREDIBOM (CNPJ 03.626.764/0001-85), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=347"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000347
 

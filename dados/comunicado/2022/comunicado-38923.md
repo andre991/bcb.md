@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38923"
+id: "bcb:comunicado:38923"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38923"
 titulo: "Comunicado N° 38.923"
-data_publicacao: "2022-07-26"
+data: "2022-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o lançamento das moedas comemorativas de prata e de cuproníquel, alusivas ao Bicentenário da Independência do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38923"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-07-26"
 ementa: "Divulga o lançamento das moedas comemorativas de prata e de cuproníquel, alusivas ao Bicentenário da Independência do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38923"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.923
 

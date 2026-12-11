@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36773"
+id: "bcb:comunicado:36773"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36773"
 titulo: "Comunicado N° 36.773"
-data_publicacao: "2021-02-22"
+data: "2021-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 19 de fevereiro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36773"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-02-22"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 19 de fevereiro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36773"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.773
 

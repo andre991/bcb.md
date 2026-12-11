@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30724"
+id: "bcb:comunicado:30724"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30724"
 titulo: "Comunicado N° 30.724"
-data_publicacao: "2017-05-10"
+data: "2017-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do BANESTES S.A. Banco do Estado do Espírito Santo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30724"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-05-10"
 ementa: "Divulga Declaração de Propósito de responsabilidade do BANESTES S.A. Banco do Estado do Espírito Santo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30724"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.724
 

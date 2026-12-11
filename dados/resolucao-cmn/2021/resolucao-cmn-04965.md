@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4965"
+id: "bcb:resolucao-cmn:4965"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4965"
 titulo: "Resolução CMN N° 4.965"
-data_publicacao: "2021-11-25"
+data: "2021-11-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Define os recursos para os financiamentos ao amparo do Fundo de Defesa da Economia Cafeeira (Funcafé)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4965"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-11-25"
 ementa: "Define os recursos para os financiamentos ao amparo do Fundo de Defesa da Economia Cafeeira (Funcafé)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4965"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.965
 

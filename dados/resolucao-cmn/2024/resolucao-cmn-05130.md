@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5130"
+id: "bcb:resolucao-cmn:5130"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5130"
 titulo: "Resolução CMN N° 5.130"
-data_publicacao: "2024-04-25"
+data: "2024-04-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre os financiamentos ao amparo da Linha de Mobilização de Capital Privado Externo e Proteção Cambial – Linha Eco Invest Brasil –, no âmbito do Fundo Nacional sobre Mudança do Clima (FNMC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5130"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-04-25"
 ementa: "Dispõe sobre os financiamentos ao amparo da Linha de Mobilização de Capital Privado Externo e Proteção Cambial – Linha Eco Invest Brasil –, no âmbito do Fundo Nacional sobre Mudança do Clima (FNMC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5130"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.130
 

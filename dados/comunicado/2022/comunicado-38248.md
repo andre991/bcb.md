@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38248"
+id: "bcb:comunicado:38248"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38248"
 titulo: "Comunicado N° 38.248"
-data_publicacao: "2022-01-26"
+data: "2022-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Define os procedimentos a serem observados relativamente às operações de câmbio e respectivos registros e à apuração da taxa de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX) nos dias com horário diferenciado de funcionamento no ano de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38248"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-01-26"
 ementa: "Define os procedimentos a serem observados relativamente às operações de câmbio e respectivos registros e à apuração da taxa de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX) nos dias com horário diferenciado de funcionamento no ano de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38248"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.248
 

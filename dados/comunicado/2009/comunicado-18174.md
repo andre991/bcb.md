@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18174"
+id: "bcb:comunicado:18174"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18174"
 titulo: "COMUNICADO N. 018174"
-data_publicacao: "2009-03-13"
+data: "2009-03-13"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18174"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-13"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18174"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018174
 

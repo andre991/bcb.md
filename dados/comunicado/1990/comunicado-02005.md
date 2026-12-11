@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2005"
+id: "bcb:comunicado:2005"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2005"
 titulo: "COMUNICADO N. 002005"
-data_publicacao: "1990-01-19"
+data: "1990-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O BLOQUEIO DAS CONTAS CORREN- TES, DO DESCONTO DE TITULOS CONSTITUTI- VOS DE DIVIDAS ATIVAS E DOS INVESTIMEN- TOS MOBILIARIOS, PELA FALENCIA DA FIRMA MECANICA IRMAOS FIRMINO LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2005"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-01-19"
 ementa: "COMUNICA O BLOQUEIO DAS CONTAS CORREN- TES, DO DESCONTO DE TITULOS CONSTITUTI- VOS DE DIVIDAS ATIVAS E DOS INVESTIMEN- TOS MOBILIARIOS, PELA FALENCIA DA FIRMA MECANICA IRMAOS FIRMINO LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2005"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002005
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1410"
+id: "bcb:resolucao:1410"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1410"
 titulo: "Resolução Nº 1.410"
-data_publicacao: "1987-10-29"
+data: "1987-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "BAIXA NORMAS SOBRE RECEBIMENTO DE DEPOSITOS A PRAZO FIXO PELAS SOCIEDADES DE ARRENDAMENTO MERCANTIL, E DA OUTRAS PROVIDENCIAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1410"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-10-29"
 ementa: "BAIXA NORMAS SOBRE RECEBIMENTO DE DEPOSITOS A PRAZO FIXO PELAS SOCIEDADES DE ARRENDAMENTO MERCANTIL, E DA OUTRAS PROVIDENCIAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1410"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.410
 

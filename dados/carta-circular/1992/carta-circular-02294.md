@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2294"
+id: "bcb:carta-circular:2294"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2294"
 titulo: "Carta Circular Nº 2.294"
-data_publicacao: "1992-06-30"
+data: "1992-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a obrigatoriedade de reconhecer aumentos salariais futuros previstos na constituição da provisão mensal para ferias, 13º salário, licenças-prêmio e demais encargos conhecidos ou calculáveis e sobre a transferência de provisões."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2294"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-06-30"
 ementa: "Esclarece sobre a obrigatoriedade de reconhecer aumentos salariais futuros previstos na constituição da provisão mensal para ferias, 13º salário, licenças-prêmio e demais encargos conhecidos ou calculáveis e sobre a transferência de provisões."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2294"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.294
 

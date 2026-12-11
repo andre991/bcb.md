@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14189"
+id: "bcb:comunicado:14189"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14189"
 titulo: "COMUNICADO N. 014189"
-data_publicacao: "2006-02-16"
+data: "2006-02-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural Celeiro - SICREDI CELEIRO, em transformação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14189"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-02-16"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural Celeiro - SICREDI CELEIRO, em transformação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14189"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014189
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-811"
+id: "bcb:circular:811"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "811"
 titulo: "Circular Nº 811"
-data_publicacao: "1983-08-31"
+data: "1983-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "REFORMULA E APRIMORA PLANOS CONTABEIS DA AREA DO MERCADO DE CAPITAIS - (COBIN), (CODAM), (CODIC), (CODIS) E (COMIM)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=811"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-08-31"
 ementa: "REFORMULA E APRIMORA PLANOS CONTABEIS DA AREA DO MERCADO DE CAPITAIS - (COBIN), (CODAM), (CODIC), (CODIS) E (COMIM)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=811"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 811
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43573"
+id: "bcb:comunicado:43573"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43573"
 titulo: "Comunicado N° 43.573"
-data_publicacao: "2025-07-28"
+data: "2025-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43573"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-28"
 ementa: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43573"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.573
 

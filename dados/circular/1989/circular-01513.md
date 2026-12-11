@@ -1,15 +1,20 @@
 ---
-id: "circular-1513"
+id: "bcb:circular:1513"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1513"
 titulo: "Circular Nº 1.513"
-data_publicacao: "1989-07-18"
+data: "1989-07-18"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida, no Capítulo 6 do MCR, os Capítulos 18, 24 e 37, e revoga o Capítulo 15 (Créditos para Florestamento ou Reflorestamento), sem prejuízo da concessão de empréstimos da espécie, com observância das normas de Crédito Rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1513"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-07-18"
 ementa: "Consolida, no Capítulo 6 do MCR, os Capítulos 18, 24 e 37, e revoga o Capítulo 15 (Créditos para Florestamento ou Reflorestamento), sem prejuízo da concessão de empréstimos da espécie, com observância das normas de Crédito Rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1513"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.513
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3126"
+id: "bcb:carta-circular:3126"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3126"
 titulo: "Carta Circular Nº 3.126"
-data_publicacao: "2004-03-19"
+data: "2004-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a disponibilização de consulta às informações de clientes da própria instituição no SFN no âmbito do Sistema de Informações de Crédito do Banco Central - SCR e veda a utilização dessas informações para fins de avaliação de risco de crédito de tomadores ou proponentes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3126"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-03-19"
 ementa: "Divulga a disponibilização de consulta às informações de clientes da própria instituição no SFN no âmbito do Sistema de Informações de Crédito do Banco Central - SCR e veda a utilização dessas informações para fins de avaliação de risco de crédito de tomadores ou proponentes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3126"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.126
 

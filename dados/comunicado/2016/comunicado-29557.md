@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29557"
+id: "bcb:comunicado:29557"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29557"
 titulo: "Comunicado N° 29.557"
-data_publicacao: "2016-06-02"
+data: "2016-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da TRADIÇÃO S.A. CRÉDITO IMOBILIÁRIO"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29557"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-06-02"
 ementa: "Divulga Declaração de Propósito de responsabilidade da TRADIÇÃO S.A. CRÉDITO IMOBILIÁRIO"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29557"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.557
 

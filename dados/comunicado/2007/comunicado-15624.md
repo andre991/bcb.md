@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15624"
+id: "bcb:comunicado:15624"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15624"
 titulo: "COMUNICADO N. 015624"
-data_publicacao: "2007-04-25"
+data: "2007-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural Nova Petrópolis - SICREDI Pioneira, em transformação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15624"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-04-25"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural Nova Petrópolis - SICREDI Pioneira, em transformação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15624"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015624
 

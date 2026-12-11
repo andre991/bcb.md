@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31969"
+id: "bcb:comunicado:31969"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31969"
 titulo: "Comunicado N° 31.969"
-data_publicacao: "2018-05-04"
+data: "2018-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a decretação da liquidação extrajudicial do Banco Neon S.A., a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores daquela instituição."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31969"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-04"
 ementa: "Comunica a decretação da liquidação extrajudicial do Banco Neon S.A., a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores daquela instituição."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31969"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.969
 

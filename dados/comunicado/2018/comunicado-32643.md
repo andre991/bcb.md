@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32643"
+id: "bcb:comunicado:32643"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32643"
 titulo: "Comunicado N° 32.643"
-data_publicacao: "2018-10-05"
+data: "2018-10-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Intesa Sanpaolo S.A Banco Múltiplo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32643"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-10-05"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Intesa Sanpaolo S.A Banco Múltiplo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32643"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.643
 

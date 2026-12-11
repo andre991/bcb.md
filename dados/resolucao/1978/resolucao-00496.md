@@ -1,15 +1,20 @@
 ---
-id: "resolucao-496"
+id: "bcb:resolucao:496"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "496"
 titulo: "Resolução Nº 496"
-data_publicacao: "1978-11-06"
+data: "1978-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - PROPOE COM BASE NO PARAGRAFO SEGUNDO DO ARTIGO PRIMEIRO DO DECRETO-LEI 1578, DE 11/10/77, DETERMINE A COBRANCA DO IMPOSTO DE EXPORTACAO SOBRE AS MATERIAS TEXTEIS E SUAS OBRAS, OBRAS DE COURO, BORRACHA, PLASTICO E OUTRAS RELACIONADAS PELA CARTEIRA DE COMERCIO EXTERIOR DO BANCO DO BRASIL (CACEX), COM BASE NOS ENTENDIMENTOS BILATERAIS MANTIDOS COM OS ESTADOS UNIDOS DA AMERICA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=496"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-11-06"
 ementa: "IMPOSTO DE EXPORTACAO - PROPOE COM BASE NO PARAGRAFO SEGUNDO DO ARTIGO PRIMEIRO DO DECRETO-LEI 1578, DE 11/10/77, DETERMINE A COBRANCA DO IMPOSTO DE EXPORTACAO SOBRE AS MATERIAS TEXTEIS E SUAS OBRAS, OBRAS DE COURO, BORRACHA, PLASTICO E OUTRAS RELACIONADAS PELA CARTEIRA DE COMERCIO EXTERIOR DO BANCO DO BRASIL (CACEX), COM BASE NOS ENTENDIMENTOS BILATERAIS MANTIDOS COM OS ESTADOS UNIDOS DA AMERICA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=496"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 496
 

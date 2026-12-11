@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5052"
+id: "bcb:resolucao-cmn:5052"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5052"
 titulo: "Resolução CMN N° 5.052"
-data_publicacao: "2022-11-25"
+data: "2022-11-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre o funcionamento das associações de poupança e empréstimo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5052"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-25"
 ementa: "Dispõe sobre o funcionamento das associações de poupança e empréstimo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5052"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.052
 

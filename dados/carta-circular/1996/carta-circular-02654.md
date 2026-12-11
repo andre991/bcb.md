@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2654"
+id: "bcb:carta-circular:2654"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2654"
 titulo: "Carta Circular Nº 2.654"
-data_publicacao: "1996-06-07"
+data: "1996-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos e condicoes para a venda, no Pais, de transporte internacional de passageiros e de bagagem desacompanhada."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2654"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-07"
 ementa: "Estabelece procedimentos e condicoes para a venda, no Pais, de transporte internacional de passageiros e de bagagem desacompanhada."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2654"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.654
 

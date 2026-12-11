@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1078"
+id: "bcb:resolucao:1078"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1078"
 titulo: "Resolução Nº 1.078"
-data_publicacao: "1986-01-13"
+data: "1986-01-13"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS - REDUCAO DA ALIQUOTA A ZERO NAS IMPORTACOES DE COBRE EM BRUTO, AMPARADAS EM GUIAS DE IMPORTACAO E ADITIVOS EMITIDAS PELA CACEX ATE 31/12/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1078"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-01-13"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS - REDUCAO DA ALIQUOTA A ZERO NAS IMPORTACOES DE COBRE EM BRUTO, AMPARADAS EM GUIAS DE IMPORTACAO E ADITIVOS EMITIDAS PELA CACEX ATE 31/12/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1078"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.078
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3804"
+id: "bcb:circular:3804"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3804"
 titulo: "Circular N° 3.804"
-data_publicacao: "2016-07-13"
+data: "2016-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos e condições complementares para a abertura, a manutenção e o encerramento de contas de depósitos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3804"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-07-13"
 ementa: "Estabelece procedimentos e condições complementares para a abertura, a manutenção e o encerramento de contas de depósitos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3804"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.804
 

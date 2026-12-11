@@ -1,15 +1,20 @@
 ---
-id: "resolucao-964"
+id: "bcb:resolucao:964"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "964"
 titulo: "Resolução Nº 964"
-data_publicacao: "1984-09-12"
+data: "1984-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "ENTIDADES FECHADAS DE PREVIDENCIA PRIVADA - APLICACAO DE RESERVAS TECNICAS - LIMITES DE APLICACAO EM LTN, ORTN, TITULOS DA DIVIDA PUBLICA, ACOES, DEBENTURES, QUOTAS, DEPOSITOS A PRAZO FIXO E EMPRESTIMOS - PRAZOS MAXIMOS - ALTERACAO DA RESOLUCAO 794, DE 11/01/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=964"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-09-12"
 ementa: "ENTIDADES FECHADAS DE PREVIDENCIA PRIVADA - APLICACAO DE RESERVAS TECNICAS - LIMITES DE APLICACAO EM LTN, ORTN, TITULOS DA DIVIDA PUBLICA, ACOES, DEBENTURES, QUOTAS, DEPOSITOS A PRAZO FIXO E EMPRESTIMOS - PRAZOS MAXIMOS - ALTERACAO DA RESOLUCAO 794, DE 11/01/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=964"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 964
 

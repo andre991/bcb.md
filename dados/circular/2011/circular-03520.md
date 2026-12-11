@@ -1,15 +1,20 @@
 ---
-id: "circular-3520"
+id: "bcb:circular:3520"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3520"
 titulo: "Circular Nº 3.520"
-data_publicacao: "2011-01-06"
+data: "2011-01-06"
 orgao: "Banco Central do Brasil"
+resumo: "Institui recolhimento compulsório e encaixe obrigatório sobre posição vendida de câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3520"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-01-06"
 ementa: "Institui recolhimento compulsório e encaixe obrigatório sobre posição vendida de câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3520"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.520
 

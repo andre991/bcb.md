@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1794"
+id: "bcb:resolucao:1794"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1794"
 titulo: "Resolução Nº 1.794"
-data_publicacao: "1991-02-27"
+data: "1991-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA A RESOLUÇÃO Nº 1.656, DE 26.10.89, QUE DISCIPLINA A CONSTITUIÇÃO, A ORGANIZAÇÃO E O FUNCIONAMENTO DAS BOLSAS DE VALORES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1794"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-27"
 ementa: "ALTERA A RESOLUÇÃO Nº 1.656, DE 26.10.89, QUE DISCIPLINA A CONSTITUIÇÃO, A ORGANIZAÇÃO E O FUNCIONAMENTO DAS BOLSAS DE VALORES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1794"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.794
 

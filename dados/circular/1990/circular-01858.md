@@ -1,15 +1,20 @@
 ---
-id: "circular-1858"
+id: "bcb:circular:1858"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1858"
 titulo: "Circular Nº 1.858"
-data_publicacao: "1990-12-13"
+data: "1990-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE CRITÉRIOS PARA AS CONVERSÕES DE CRUZADOS NOVOS E A REALIZAÇÃO DOS DEPÓSITOS PREVISTAS NA MEDIDA PROVISÓRIA Nº 278, DE 12.12.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1858"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-13"
 ementa: "ESTABELECE CRITÉRIOS PARA AS CONVERSÕES DE CRUZADOS NOVOS E A REALIZAÇÃO DOS DEPÓSITOS PREVISTAS NA MEDIDA PROVISÓRIA Nº 278, DE 12.12.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1858"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.858
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3080"
+id: "bcb:carta-circular:3080"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3080"
 titulo: "Carta Circular Nº 3.080"
-data_publicacao: "2003-01-17"
+data: "2003-01-17"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos a serem observados nas sessões de troca e de devolução da Centralizadora da Compensação de Cheques e Outros Papéis - Compe, no caso de feriado."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3080"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-01-17"
 ementa: "Estabelece procedimentos a serem observados nas sessões de troca e de devolução da Centralizadora da Compensação de Cheques e Outros Papéis - Compe, no caso de feriado."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3080"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.080
 

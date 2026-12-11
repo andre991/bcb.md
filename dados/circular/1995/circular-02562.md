@@ -1,15 +1,20 @@
 ---
-id: "circular-2562"
+id: "bcb:circular:2562"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2562"
 titulo: "Circular Nº 2.562"
-data_publicacao: "1995-04-24"
+data: "1995-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dá nova redação aos arts. 3º e 4º da Circular nº 2.447, de 13.07.94, e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2562"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-04-24"
 ementa: "Dá nova redação aos arts. 3º e 4º da Circular nº 2.447, de 13.07.94, e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2562"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.562
 

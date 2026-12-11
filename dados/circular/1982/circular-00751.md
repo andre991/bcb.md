@@ -1,15 +1,20 @@
 ---
-id: "circular-751"
+id: "bcb:circular:751"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "751"
 titulo: "Circular Nº 751"
-data_publicacao: "1982-12-30"
+data: "1982-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica normas sobre os custos a que as operações de redesconto estão sujeitas, tendo em vista a Resolução nº 775/1982."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=751"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-12-30"
 ementa: "Comunica normas sobre os custos a que as operações de redesconto estão sujeitas, tendo em vista a Resolução nº 775/1982."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=751"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 751
 

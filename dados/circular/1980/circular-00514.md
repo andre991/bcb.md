@@ -1,15 +1,20 @@
 ---
-id: "circular-514"
+id: "bcb:circular:514"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "514"
 titulo: "Circular Nº 514"
-data_publicacao: "1980-03-17"
+data: "1980-03-17"
 orgao: "Banco Central do Brasil"
+resumo: "AVICULTURA DE CORTE - CREDITOS DE CUSTEIO - ALTERACAO PARA ATE 1 ANO, DO PRAZO DOS FINANCIAMENTOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=514"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-03-17"
 ementa: "AVICULTURA DE CORTE - CREDITOS DE CUSTEIO - ALTERACAO PARA ATE 1 ANO, DO PRAZO DOS FINANCIAMENTOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=514"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 514
 

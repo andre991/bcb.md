@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11508"
+id: "bcb:comunicado:11508"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11508"
 titulo: "COMUNICADO N. 011508"
-data_publicacao: "2003-10-14"
+data: "2003-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas nomeadas para cargos de administração em administradora de consórcio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11508"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-10-14"
 ementa: "Divulga nomes aprovados de pessoas nomeadas para cargos de administração em administradora de consórcio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11508"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011508
 

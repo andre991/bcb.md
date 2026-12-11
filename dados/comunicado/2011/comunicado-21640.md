@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21640"
+id: "bcb:comunicado:21640"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21640"
 titulo: "COMUNICADO N. 021640"
-data_publicacao: "2011-10-31"
+data: "2011-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica o endereço eletrônico para consulta aos parâmetros utilizados no cálculo do sVaRtpadrão - PJUR[1], estabelecido pela Circular n º 3.498, de 28 de junho de 2010."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21640"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-10-31"
 ementa: "Comunica o endereço eletrônico para consulta aos parâmetros utilizados no cálculo do sVaRtpadrão - PJUR[1], estabelecido pela Circular n º 3.498, de 28 de junho de 2010."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21640"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021640
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3375"
+id: "bcb:circular:3375"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3375"
 titulo: "Circular Nº 3.375"
-data_publicacao: "2008-01-31"
+data: "2008-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Institui recolhimento compulsório e encaixe obrigatório sobre recursos de depósitos interfinanceiros de sociedades de arrendamento mercantil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3375"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-01-31"
 ementa: "Institui recolhimento compulsório e encaixe obrigatório sobre recursos de depósitos interfinanceiros de sociedades de arrendamento mercantil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3375"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.375
 

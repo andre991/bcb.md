@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-385"
+id: "bcb:resolucao-bcb:385"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "385"
 titulo: "Resolução BCB N° 385"
-data_publicacao: "2024-06-05"
+data: "2024-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina a criação, o funcionamento, a avaliação e a extinção de colegiados corporativos no Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=385"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-06-05"
 ementa: "Disciplina a criação, o funcionamento, a avaliação e a extinção de colegiados corporativos no Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=385"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 385
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-985"
+id: "bcb:circular:985"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "985"
 titulo: "Circular Nº 985"
-data_publicacao: "1986-01-08"
+data: "1986-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE APOIO AOS PRODUTORES PREJUDICADOS PELA ESTIAGEM QUE AFETA DRASTICAMENTE AS LAVOURAS DE VERAO NA REGIAO CENTRO-SUL DO PAIS, SAO PAULO, PARANA, SANTA CATARINA, RIO GRANDE DO SUL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=985"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-01-08"
 ementa: "PROGRAMA DE APOIO AOS PRODUTORES PREJUDICADOS PELA ESTIAGEM QUE AFETA DRASTICAMENTE AS LAVOURAS DE VERAO NA REGIAO CENTRO-SUL DO PAIS, SAO PAULO, PARANA, SANTA CATARINA, RIO GRANDE DO SUL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=985"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 985
 

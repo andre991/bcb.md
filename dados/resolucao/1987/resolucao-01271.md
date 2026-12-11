@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1271"
+id: "bcb:resolucao:1271"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1271"
 titulo: "Resolução Nº 1.271"
-data_publicacao: "1987-03-16"
+data: "1987-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ESTABELECE OS VALORES BASICOS DE CUSTEIO (VBC), PARA AS LAVOURAS DE AVEIA, CENTEIO E CEVADA, SAFRA 1987, PARA A REGIAO CENTRO-SUL E O CRONOGRAMA DE LIBERACOES. PERMITE O FINANCIAMENTO INTEGRAL DAS DESPESAS DE ASSISTENCIA TECNICA, COMO PARCELA ADICIONAL AO VBC, INDEPENDENTE DO PORTE DO PRODUTOR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1271"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-16"
 ementa: "CREDITO RURAL - ESTABELECE OS VALORES BASICOS DE CUSTEIO (VBC), PARA AS LAVOURAS DE AVEIA, CENTEIO E CEVADA, SAFRA 1987, PARA A REGIAO CENTRO-SUL E O CRONOGRAMA DE LIBERACOES. PERMITE O FINANCIAMENTO INTEGRAL DAS DESPESAS DE ASSISTENCIA TECNICA, COMO PARCELA ADICIONAL AO VBC, INDEPENDENTE DO PORTE DO PRODUTOR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1271"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.271
 

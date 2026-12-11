@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4201"
+id: "bcb:comunicado:4201"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4201"
 titulo: "COMUNICADO N. 004201"
-data_publicacao: "1994-09-28"
+data: "1994-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 27 DE SETEMBRO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4201"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-28"
 ementa: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 27 DE SETEMBRO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4201"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004201
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9020"
+id: "bcb:comunicado:9020"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9020"
 titulo: "COMUNICADO N. 009020"
-data_publicacao: "2001-11-14"
+data: "2001-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Portoseg S/A _ Credito, Financiamento e Investimento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9020"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-11-14"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Portoseg S/A _ Credito, Financiamento e Investimento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9020"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009020
 

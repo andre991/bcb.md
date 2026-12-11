@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3177"
+id: "bcb:resolucao:3177"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3177"
 titulo: "Resolução Nº 3.177"
-data_publicacao: "2004-03-08"
+data: "2004-03-08"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a fração prevista no art. 2º, inciso II, e no art. 3º, inciso II, da Resolução 3.005, de 2002, a remuneração dos recursos captados em depósitos de poupança recolhidos ao Banco Central do Brasil, bem como limita a aquisição de letras de crédito imobiliário e letras hipotecárias pelas instituições integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3177"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-03-08"
 ementa: "Altera a fração prevista no art. 2º, inciso II, e no art. 3º, inciso II, da Resolução 3.005, de 2002, a remuneração dos recursos captados em depósitos de poupança recolhidos ao Banco Central do Brasil, bem como limita a aquisição de letras de crédito imobiliário e letras hipotecárias pelas instituições integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3177"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.177
 

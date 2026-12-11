@@ -1,15 +1,20 @@
 ---
-id: "circular-1509"
+id: "bcb:circular:1509"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1509"
 titulo: "Circular Nº 1.509"
-data_publicacao: "1989-07-11"
+data: "1989-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe que, para fins de cálculo do direcionamento de aplicações obrigatórias em financiamento habitacional, deverão ser utilizados os documentos demonstrativos, ora instituídos, para preenchimento e remessa ao Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1509"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-07-11"
 ementa: "Dispõe que, para fins de cálculo do direcionamento de aplicações obrigatórias em financiamento habitacional, deverão ser utilizados os documentos demonstrativos, ora instituídos, para preenchimento e remessa ao Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1509"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.509
 

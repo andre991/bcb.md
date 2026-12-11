@@ -1,15 +1,20 @@
 ---
-id: "resolucao-35"
+id: "bcb:resolucao:35"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "35"
 titulo: "Resolução Nº 35"
-data_publicacao: "1966-09-17"
+data: "1966-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "MERCADO DE CAMBIO - DISPENSA DA CONTRATACAO PREVIA DE CAMBIO PARA IMPORTACAO - CRIACAO DA GUIA DE IMPORTACAO EMITIDA PELA CACEX PARA EFEITO DE VISTO CONSULAR E DESEMBARACO ADUANEIRO - ABOLICAO DO CERTIFICADO DE COBERTURA CAMBIAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=35"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-09-17"
 ementa: "MERCADO DE CAMBIO - DISPENSA DA CONTRATACAO PREVIA DE CAMBIO PARA IMPORTACAO - CRIACAO DA GUIA DE IMPORTACAO EMITIDA PELA CACEX PARA EFEITO DE VISTO CONSULAR E DESEMBARACO ADUANEIRO - ABOLICAO DO CERTIFICADO DE COBERTURA CAMBIAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=35"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 35
 

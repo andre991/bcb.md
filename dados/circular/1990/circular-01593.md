@@ -1,15 +1,20 @@
 ---
-id: "circular-1593"
+id: "bcb:circular:1593"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1593"
 titulo: "Circular Nº 1.593"
-data_publicacao: "1990-03-09"
+data: "1990-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA FINANCEIRO DA HABITACAO (SFH) - FGDLI - FUNDO DE GARANTIA DE DEPOSITOS E LETRAS IMOBILIARIAS - ESCLARECIMENTOS - DISCRIMINACAO DAS RUBRICAS DO COSIF QUE FORMAM A BASE DE CALCULO DA CONTRIBUICAO TRIMESTRAL DOS AGENTES FINANCEIROS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1593"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-09"
 ementa: "SISTEMA FINANCEIRO DA HABITACAO (SFH) - FGDLI - FUNDO DE GARANTIA DE DEPOSITOS E LETRAS IMOBILIARIAS - ESCLARECIMENTOS - DISCRIMINACAO DAS RUBRICAS DO COSIF QUE FORMAM A BASE DE CALCULO DA CONTRIBUICAO TRIMESTRAL DOS AGENTES FINANCEIROS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1593"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.593
 

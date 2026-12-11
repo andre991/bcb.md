@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-592"
+id: "bcb:resolucao-bcb:592"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "592"
 titulo: "Resolução BCB N° 592"
-data_publicacao: "2026-09-30"
+data: "2026-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 111, de 6 de julho de 2021, a Resolução BCB nº 313, de 26 de abril de 2023, a Resolução BCB nº 470, de 30 de abril de 2025, a Circular nº 3.876, de 31 de janeiro de 2018, e a Circular nº 3.641, de 4 de março de 2013."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=592"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-09-30"
 ementa: "Altera a Resolução BCB nº 111, de 6 de julho de 2021, a Resolução BCB nº 313, de 26 de abril de 2023, a Resolução BCB nº 470, de 30 de abril de 2025, a Circular nº 3.876, de 31 de janeiro de 2018, e a Circular nº 3.641, de 4 de março de 2013."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=592"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 592
 

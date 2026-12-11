@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9268"
+id: "bcb:comunicado:9268"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9268"
 titulo: "COMUNICADO N. 009268"
-data_publicacao: "2002-02-19"
+data: "2002-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "REVOGA OS COMUNICADOS NS. 6.440, 6.749, 7.321, 7.356, 7.616 E 7.938"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9268"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-02-19"
 ementa: "REVOGA OS COMUNICADOS NS. 6.440, 6.749, 7.321, 7.356, 7.616 E 7.938"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9268"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009268
 

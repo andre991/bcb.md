@@ -1,15 +1,20 @@
 ---
-id: "circular-529"
+id: "bcb:circular:529"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "529"
 titulo: "Circular Nº 529"
-data_publicacao: "1980-05-05"
+data: "1980-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA ESPECIAL DE LIQUIDACAO E DE CUSTODIA DE LETRAS DO TESOURO NACIONAL - SELIC - ALTERACAO DO REGULAMENTO - MINUTA DE CIRCULAR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=529"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-05-05"
 ementa: "SISTEMA ESPECIAL DE LIQUIDACAO E DE CUSTODIA DE LETRAS DO TESOURO NACIONAL - SELIC - ALTERACAO DO REGULAMENTO - MINUTA DE CIRCULAR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=529"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 529
 

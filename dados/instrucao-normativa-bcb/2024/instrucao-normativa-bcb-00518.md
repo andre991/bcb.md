@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-518"
+id: "bcb:instrucao-normativa-bcb:518"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "518"
 titulo: "Instrução Normativa BCB N° 518"
-data_publicacao: "2024-09-03"
+data: "2024-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB n° 492, de 24 de julho de 2024 e ajusta fórmulas do MCR - Documento 4 (Súmula de Julgamento e de Revisão do Pedido de Cobertura), do Manual de Crédito Rural (MCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=518"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-03"
 ementa: "Altera a Instrução Normativa BCB n° 492, de 24 de julho de 2024 e ajusta fórmulas do MCR - Documento 4 (Súmula de Julgamento e de Revisão do Pedido de Cobertura), do Manual de Crédito Rural (MCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=518"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 518
 

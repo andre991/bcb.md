@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-309"
+id: "bcb:ato-de-diretor:309"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "309"
 titulo: "ATO-DE-DIRETOR N. 000309"
-data_publicacao: "2005-08-17"
+data: "2005-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 30 (trinta) dias, o prazo para conclusão do inquérito procedido na CASA DO RÁDIO ADMINISTRADORA DE CONSÓRCIOS LTDA., em liquidação extrajudicial (CNPJ 25.692.740/0001-67), com sede em Belo Horizonte (MG)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=309"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-08-17"
 ementa: "prorrogar, por 30 (trinta) dias, o prazo para conclusão do inquérito procedido na CASA DO RÁDIO ADMINISTRADORA DE CONSÓRCIOS LTDA., em liquidação extrajudicial (CNPJ 25.692.740/0001-67), com sede em Belo Horizonte (MG)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=309"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000309
 

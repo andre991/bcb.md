@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-630"
+id: "bcb:instrucao-normativa-bcb:630"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "630"
 titulo: "Instrução Normativa BCB N° 630"
-data_publicacao: "2025-06-05"
+data: "2025-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 2.8.2 do Manual de Padrões para Iniciação do Pix, que compõe o Regulamento do Pix."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=630"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-05"
 ementa: "Divulga a versão 2.8.2 do Manual de Padrões para Iniciação do Pix, que compõe o Regulamento do Pix."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=630"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 630
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2835"
+id: "bcb:carta-circular:2835"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2835"
 titulo: "Carta Circular Nº 2.835"
-data_publicacao: "1999-02-05"
+data: "1999-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da vedacao a realizacao de operacoes compromissadas com lastro em titulos de emissao ou aceite proprio e a respeito dos prazos minimos regulamentares para compra ou recompra de titulos objeto de colocacao definitiva."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2835"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-02-05"
 ementa: "Esclarece acerca da vedacao a realizacao de operacoes compromissadas com lastro em titulos de emissao ou aceite proprio e a respeito dos prazos minimos regulamentares para compra ou recompra de titulos objeto de colocacao definitiva."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2835"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.835
 

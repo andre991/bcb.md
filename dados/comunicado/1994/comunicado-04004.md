@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4004"
+id: "bcb:comunicado:4004"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4004"
 titulo: "COMUNICADO N. 004004"
-data_publicacao: "1994-06-29"
+data: "1994-06-29"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4004"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-29"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4004"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004004
 

@@ -1,14 +1,18 @@
 ---
-id: "ato-normativo-conjunto-16"
+id: "bcb:ato-normativo-conjunto:16"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato Normativo Conjunto"
 numero: "16"
 titulo: "ATO NORMATIVO CONJUNTO 000016"
-data_publicacao: "2008-08-06"
+data: "2008-08-06"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20Normativo%20Conjunto&numero=16"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-08-06"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20Normativo%20Conjunto&numero=16"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO NORMATIVO CONJUNTO 000016
 

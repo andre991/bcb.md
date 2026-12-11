@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32341"
+id: "bcb:comunicado:32341"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32341"
 titulo: "Comunicado N° 32.341"
-data_publicacao: "2018-07-20"
+data: "2018-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco KEB Hana do Brasil S"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32341"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-07-20"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco KEB Hana do Brasil S"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32341"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.341
 

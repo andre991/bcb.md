@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44184"
+id: "bcb:comunicado:44184"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44184"
 titulo: "Comunicado N° 44.184"
-data_publicacao: "2025-11-10"
+data: "2025-11-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de instituição de pagamento, conforme consta do pedido de autorização para funcionamento de 1º de abril de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44184"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-11-10"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de instituição de pagamento, conforme consta do pedido de autorização para funcionamento de 1º de abril de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44184"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.184
 

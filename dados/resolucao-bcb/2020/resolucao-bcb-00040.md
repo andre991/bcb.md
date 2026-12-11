@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-40"
+id: "bcb:resolucao-bcb:40"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "40"
 titulo: "Resolução BCB N° 40"
-data_publicacao: "2020-11-13"
+data: "2020-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivos do Regulamento anexo à Circular nº 4.027, de 12 de junho de 2020, que regulamenta o funcionamento do Sistema de Pagamentos Instantâneos (SPI) e da Conta Pagamentos Instantâneos (Conta PI) no Banco Central do Brasil, em razão das alterações introduzidas no Regulamento do arranjo de pagamentos Pix, anexo à Resolução BCB nº 1, de 12 de agosto de 2020."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=40"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-13"
 ementa: "Altera dispositivos do Regulamento anexo à Circular nº 4.027, de 12 de junho de 2020, que regulamenta o funcionamento do Sistema de Pagamentos Instantâneos (SPI) e da Conta Pagamentos Instantâneos (Conta PI) no Banco Central do Brasil, em razão das alterações introduzidas no Regulamento do arranjo de pagamentos Pix, anexo à Resolução BCB nº 1, de 12 de agosto de 2020."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=40"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 40
 

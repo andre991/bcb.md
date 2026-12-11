@@ -1,15 +1,20 @@
 ---
-id: "circular-2731"
+id: "bcb:circular:2731"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2731"
 titulo: "Circular Nº 2.731"
-data_publicacao: "1996-12-13"
+data: "1996-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Institui e regulamenta o registro declaratório eletrônico de operações financeiras, módulo Registro de Operação Financeira - ROF, de que trata a Resolução nº 2.337, de 28.11.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2731"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-13"
 ementa: "Institui e regulamenta o registro declaratório eletrônico de operações financeiras, módulo Registro de Operação Financeira - ROF, de que trata a Resolução nº 2.337, de 28.11.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2731"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.731
 

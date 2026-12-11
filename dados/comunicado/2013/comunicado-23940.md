@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23940"
+id: "bcb:comunicado:23940"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23940"
 titulo: "Comunicado Nº 23.940"
-data_publicacao: "2013-05-14"
+data: "2013-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Crédit Agricole Brasil S.A. - Distribuidora de Títulos e Valores Mobiliários"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23940"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-14"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Crédit Agricole Brasil S.A. - Distribuidora de Títulos e Valores Mobiliários"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23940"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.940
 

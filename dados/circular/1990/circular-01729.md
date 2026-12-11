@@ -1,15 +1,20 @@
 ---
-id: "circular-1729"
+id: "bcb:circular:1729"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1729"
 titulo: "Circular Nº 1.729"
-data_publicacao: "1990-05-15"
+data: "1990-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE CRITÉRIOS DE TRATAMENTO PARA TÍTULOS PÚBLICOS ESTADUAIS E MUNICIPAIS OBJETIVANDO TRANSFERÊNCIAS DE TITULARIDADE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1729"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-15"
 ementa: "ESTABELECE CRITÉRIOS DE TRATAMENTO PARA TÍTULOS PÚBLICOS ESTADUAIS E MUNICIPAIS OBJETIVANDO TRANSFERÊNCIAS DE TITULARIDADE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1729"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.729
 

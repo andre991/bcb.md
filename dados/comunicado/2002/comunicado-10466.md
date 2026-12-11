@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10466"
+id: "bcb:comunicado:10466"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10466"
 titulo: "COMUNICADO N. 010466"
-data_publicacao: "2002-11-29"
+data: "2002-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a atuacao do Banco Central do Brasil no Mercado de Cambio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10466"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-11-29"
 ementa: "Divulga a atuacao do Banco Central do Brasil no Mercado de Cambio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10466"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010466
 

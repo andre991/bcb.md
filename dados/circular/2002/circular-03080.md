@@ -1,15 +1,20 @@
 ---
-id: "circular-3080"
+id: "bcb:circular:3080"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3080"
 titulo: "Circular Nº 3.080"
-data_publicacao: "2002-01-17"
+data: "2002-01-17"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o exercício de atividades referidas no art. 1º da Resolução 2.838, de 2001, por empregados de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3080"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-17"
 ementa: "Dispõe sobre o exercício de atividades referidas no art. 1º da Resolução 2.838, de 2001, por empregados de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3080"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.080
 

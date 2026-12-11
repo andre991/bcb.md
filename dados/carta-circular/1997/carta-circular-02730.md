@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2730"
+id: "bcb:carta-circular:2730"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2730"
 titulo: "Carta Circular Nº 2.730"
-data_publicacao: "1997-04-16"
+data: "1997-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga limite de amortizacao antecipada vinculada ao alongamento de dividas, de que tratam a Lei n. 9.138, de 29.11.95, e as Resolucoes n.s 2.238, de 31.01.96, e 2.373, de 03.04.97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2730"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-04-16"
 ementa: "Divulga limite de amortizacao antecipada vinculada ao alongamento de dividas, de que tratam a Lei n. 9.138, de 29.11.95, e as Resolucoes n.s 2.238, de 31.01.96, e 2.373, de 03.04.97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2730"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.730
 

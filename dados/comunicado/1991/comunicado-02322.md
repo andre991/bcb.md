@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2322"
+id: "bcb:comunicado:2322"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2322"
 titulo: "COMUNICADO N. 002322"
-data_publicacao: "1991-02-22"
+data: "1991-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA MINUTAS DE NORMATIVOS RELATIVOS A INTRODUCAO DE ALTERACOES NA REGULA- MENTACAO DO IOF, DOS FUNDOS MUTUOS DE RENDA FIXA E DOS FUNDOS DE APLICACAO FINANCEIRA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2322"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-22"
 ementa: "DIVULGA MINUTAS DE NORMATIVOS RELATIVOS A INTRODUCAO DE ALTERACOES NA REGULA- MENTACAO DO IOF, DOS FUNDOS MUTUOS DE RENDA FIXA E DOS FUNDOS DE APLICACAO FINANCEIRA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2322"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002322
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36393"
+id: "bcb:comunicado:36393"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36393"
 titulo: "Comunicado N° 36.393"
-data_publicacao: "2020-11-16"
+data: "2020-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Sociedade de Empréstimo entre Pessoas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36393"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-16"
 ementa: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Sociedade de Empréstimo entre Pessoas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36393"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.393
 

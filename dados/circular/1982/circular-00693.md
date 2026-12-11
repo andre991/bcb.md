@@ -1,15 +1,20 @@
 ---
-id: "circular-693"
+id: "bcb:circular:693"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "693"
 titulo: "Circular Nº 693"
-data_publicacao: "1982-04-29"
+data: "1982-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o cumprimento, pelos produtores rurais do Nordeste, dos compromissos referentes a custeio, investimento e composições de dívidas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=693"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-04-29"
 ementa: "Dispõe sobre o cumprimento, pelos produtores rurais do Nordeste, dos compromissos referentes a custeio, investimento e composições de dívidas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=693"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 693
 

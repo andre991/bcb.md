@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-728"
+id: "bcb:instrucao-normativa-bcb:728"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "728"
 titulo: "Instrução Normativa BCB N° 728"
-data_publicacao: "2026-04-27"
+data: "2026-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 198, de 9 de dezembro de 2021, que dispõe sobre os procedimentos necessários para habilitar o agente de saque a disponibilizar os produtos Pix Saque e Pix Troco, e a Instrução Normativa BCB nº 199, de 9 de dezembro de 2021, que estabelece os procedimentos operacionais para a cobrança e para a efetuação do ressarcimento de custos operacionais referente a cada Pix com finalidade de saque ou de troco, para aprimorar dispositivos relacionados ao facilitador de serviço de saque; e revoga a Instrução Normativa BCB nº 200, de 9 de dezembro de 2021, que estabelece os procedimentos operacionais para a cobrança e para a efetuação do ressarcimento de custos operacionais referente a cada Pix com finalidade de saque ou de troco liquidado fora do Sistema de Pagamentos Instantâneos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=728"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-27"
 ementa: "Altera a Instrução Normativa BCB nº 198, de 9 de dezembro de 2021, que dispõe sobre os procedimentos necessários para habilitar o agente de saque a disponibilizar os produtos Pix Saque e Pix Troco, e a Instrução Normativa BCB nº 199, de 9 de dezembro de 2021, que estabelece os procedimentos operacionais para a cobrança e para a efetuação do ressarcimento de custos operacionais referente a cada Pix com finalidade de saque ou de troco, para aprimorar dispositivos relacionados ao facilitador de serviço de saque; e revoga a Instrução Normativa BCB nº 200, de 9 de dezembro de 2021, que estabelece os procedimentos operacionais para a cobrança e para a efetuação do ressarcimento de custos operacionais referente a cada Pix com finalidade de saque ou de troco liquidado fora do Sistema de Pagamentos Instantâneos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=728"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 728
 

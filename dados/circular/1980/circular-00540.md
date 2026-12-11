@@ -1,15 +1,20 @@
 ---
-id: "circular-540"
+id: "bcb:circular:540"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "540"
 titulo: "Circular Nº 540"
-data_publicacao: "1980-05-29"
+data: "1980-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE ASSISTENCIA FINANCEIRA ESPECIAL A AGROPECUARISTAS PREJUDICADOS POR ESTIAGEM NO NORDESTE - CIRCULAR 536, DE 22/05/80 - FINANCIAMENTOS EM AREAS DE 100 HA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=540"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-05-29"
 ementa: "PROGRAMA DE ASSISTENCIA FINANCEIRA ESPECIAL A AGROPECUARISTAS PREJUDICADOS POR ESTIAGEM NO NORDESTE - CIRCULAR 536, DE 22/05/80 - FINANCIAMENTOS EM AREAS DE 100 HA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=540"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 540
 

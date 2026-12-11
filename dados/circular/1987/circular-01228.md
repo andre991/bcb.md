@@ -1,15 +1,20 @@
 ---
-id: "circular-1228"
+id: "bcb:circular:1228"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1228"
 titulo: "Circular Nº 1.228"
-data_publicacao: "1987-09-17"
+data: "1987-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "LINHAS DE CREDITO EM MOEDAS ESTRANGEIRAS - FINANCIAMENTO A EXPORTACAO - PROPOE SEJA FIXADO TETO DE MAIS US$500 MILHOES PARA FINANCIAMENTO DOS REPASSES, DOS BANCOS AUTORIZADOS A OPERAR EM CAMBIO - CRITERIOS PARA UTILIZACAO DO MONTANTE - FLEXIBILIZACAO DOS CRITERIOS DO VOTO BCB 183, DE 01/04/87, DE MODO A EVITAR-SE A CONCENTRACAO DE RISCO - DA PREFERENCIA A BANCOS COM CONTROLE DE CAPITAL NACIONAL E MANTEM O PISO DE US$3 MILHOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1228"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-09-17"
 ementa: "LINHAS DE CREDITO EM MOEDAS ESTRANGEIRAS - FINANCIAMENTO A EXPORTACAO - PROPOE SEJA FIXADO TETO DE MAIS US$500 MILHOES PARA FINANCIAMENTO DOS REPASSES, DOS BANCOS AUTORIZADOS A OPERAR EM CAMBIO - CRITERIOS PARA UTILIZACAO DO MONTANTE - FLEXIBILIZACAO DOS CRITERIOS DO VOTO BCB 183, DE 01/04/87, DE MODO A EVITAR-SE A CONCENTRACAO DE RISCO - DA PREFERENCIA A BANCOS COM CONTROLE DE CAPITAL NACIONAL E MANTEM O PISO DE US$3 MILHOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1228"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.228
 

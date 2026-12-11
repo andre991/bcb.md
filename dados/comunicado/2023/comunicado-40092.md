@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40092"
+id: "bcb:comunicado:40092"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40092"
 titulo: "Comunicado N° 40.092"
-data_publicacao: "2023-04-26"
+data: "2023-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica atualização na versão 5.06 do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40092"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-04-26"
 ementa: "Comunica atualização na versão 5.06 do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40092"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.092
 

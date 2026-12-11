@@ -1,15 +1,20 @@
 ---
-id: "resolucao-105"
+id: "bcb:resolucao:105"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "105"
 titulo: "Resolução Nº 105"
-data_publicacao: "1968-12-10"
+data: "1968-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS COMERCIAIS - RECEBIMENTO DE DEPOSITOS A PRAZO FIXO, COM CLAUSULA DE CORRECAO MONETARIA, DE PESSOAS FISICAS E PESSOAS JURIDICAS - CERTIFICADOS DE DEPOSITOS NOMINATIVOS NAO PODERAO SER EMITIDOS EM FAVOR DE INSTITUICOES FINANCEIRAS, SOCIEDADES DISTRIBUIDORAS, SOCIEDADES CORRETORAS E CORRETORES AUTONOMOS - REVOGACAO DA RESOLUCAO 31."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=105"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1968-12-10"
 ementa: "BANCOS COMERCIAIS - RECEBIMENTO DE DEPOSITOS A PRAZO FIXO, COM CLAUSULA DE CORRECAO MONETARIA, DE PESSOAS FISICAS E PESSOAS JURIDICAS - CERTIFICADOS DE DEPOSITOS NOMINATIVOS NAO PODERAO SER EMITIDOS EM FAVOR DE INSTITUICOES FINANCEIRAS, SOCIEDADES DISTRIBUIDORAS, SOCIEDADES CORRETORAS E CORRETORES AUTONOMOS - REVOGACAO DA RESOLUCAO 31."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=105"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 105
 

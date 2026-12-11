@@ -1,15 +1,20 @@
 ---
-id: "circular-496"
+id: "bcb:circular:496"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "496"
 titulo: "Circular Nº 496"
-data_publicacao: "1980-01-22"
+data: "1980-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "ASSISTENCIA FINANCEIRA ESPECIAL A AGROPECUARISTAS PREJUDICADOS PELA ESTIAGEM NA REGIAO NORDESTE - CIRCULAR 433, DE 23/05/79."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=496"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-01-22"
 ementa: "ASSISTENCIA FINANCEIRA ESPECIAL A AGROPECUARISTAS PREJUDICADOS PELA ESTIAGEM NA REGIAO NORDESTE - CIRCULAR 433, DE 23/05/79."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=496"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 496
 

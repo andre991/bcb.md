@@ -1,15 +1,20 @@
 ---
-id: "circular-1606"
+id: "bcb:circular:1606"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1606"
 titulo: "Circular Nº 1.606"
-data_publicacao: "1990-03-19"
+data: "1990-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - CADERNETA DE POUPANCA - DEPOSITOS NA II QUINZENA DE MARCO - DE 19 A 28/03/90 - ATUALIZACAO MONETARIA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1606"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-19"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - CADERNETA DE POUPANCA - DEPOSITOS NA II QUINZENA DE MARCO - DE 19 A 28/03/90 - ATUALIZACAO MONETARIA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1606"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.606
 

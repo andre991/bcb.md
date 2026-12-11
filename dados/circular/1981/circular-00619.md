@@ -1,15 +1,20 @@
 ---
-id: "circular-619"
+id: "bcb:circular:619"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "619"
 titulo: "Circular Nº 619"
-data_publicacao: "1981-03-30"
+data: "1981-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "PROAGRO - FIXA VALOR MAXIMO DE COBERTURA EM 15000 MVR POR CLIENTE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=619"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-03-30"
 ementa: "PROAGRO - FIXA VALOR MAXIMO DE COBERTURA EM 15000 MVR POR CLIENTE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=619"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 619
 

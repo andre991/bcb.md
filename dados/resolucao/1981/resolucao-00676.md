@@ -1,15 +1,20 @@
 ---
-id: "resolucao-676"
+id: "bcb:resolucao:676"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "676"
 titulo: "Resolução Nº 676"
-data_publicacao: "1981-01-22"
+data: "1981-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "BANCO DE DESENVOLVIMENTO - CAPTACAO DE DEPOSITOS A PRAZO FIXO COM OU SEM EMISSAO DE CERTIFICADO DE DEPOSITO DE QUE TRATA A RESOLUCAO 566, DE 20/09/79. ELEVACAO DO PRAZO MINIMO PARA RECEBIMENTO PARA 360 DIAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=676"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-01-22"
 ementa: "BANCO DE DESENVOLVIMENTO - CAPTACAO DE DEPOSITOS A PRAZO FIXO COM OU SEM EMISSAO DE CERTIFICADO DE DEPOSITO DE QUE TRATA A RESOLUCAO 566, DE 20/09/79. ELEVACAO DO PRAZO MINIMO PARA RECEBIMENTO PARA 360 DIAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=676"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 676
 

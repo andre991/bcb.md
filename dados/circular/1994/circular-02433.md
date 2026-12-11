@@ -1,15 +1,20 @@
 ---
-id: "circular-2433"
+id: "bcb:circular:2433"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2433"
 titulo: "Circular Nº 2.433"
-data_publicacao: "1994-06-29"
+data: "1994-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera normas e procedimentos a serem observados por ocasião da troca de cruzeiros reais por reais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2433"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-29"
 ementa: "Altera normas e procedimentos a serem observados por ocasião da troca de cruzeiros reais por reais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2433"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.433
 

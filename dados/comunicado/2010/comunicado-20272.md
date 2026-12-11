@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20272"
+id: "bcb:comunicado:20272"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20272"
 titulo: "COMUNICADO N. 020272"
-data_publicacao: "2010-11-03"
+data: "2010-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Profissionais da Saúde das Regiões de Americana e Piracicaba - Unicred Bandeirante, em transformação para cooperativa de crédito de pequenos empresários, microempresários e microempreendedores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20272"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-03"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Profissionais da Saúde das Regiões de Americana e Piracicaba - Unicred Bandeirante, em transformação para cooperativa de crédito de pequenos empresários, microempresários e microempreendedores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20272"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020272
 

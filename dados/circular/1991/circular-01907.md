@@ -1,15 +1,20 @@
 ---
-id: "circular-1907"
+id: "bcb:circular:1907"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1907"
 titulo: "Circular Nº 1.907"
-data_publicacao: "1991-02-27"
+data: "1991-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - RESULTADO DA DEFLACAO NAS OPERACOES ATIVAS E PASSIVAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1907"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-27"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - RESULTADO DA DEFLACAO NAS OPERACOES ATIVAS E PASSIVAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1907"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.907
 

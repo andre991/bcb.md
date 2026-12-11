@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-258"
+id: "bcb:ato-de-diretor:258"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "258"
 titulo: "ATO-DE-DIRETOR N. 000258"
-data_publicacao: "2003-09-02"
+data: "2003-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "I - nomear, para proceder a INQUÉRITO na empresa REGIONAL CORRETORA, ADMINISTRAÇÃO E CONSÓRCIOS S/C LTDA. - Em liquidação extrajudicial - (CNPJ 50.422.625/0001-10), com sede em Ribeirão Preto (SP), COMISSÃO composta por Raimundo Nonato Almeida Filho (matrícula 8.393.928-8), na função de Presidente, Ronaldo Sérgio Gonçalves (matrícula 8.770.092-1), na função de Relator, e Aluízio Mairton da Cunha Castro (matrícula 0.583.978-5), como Secretário, todos funcionários do Banco Central do Brasil;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=258"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-09-02"
 ementa: "I - nomear, para proceder a INQUÉRITO na empresa REGIONAL CORRETORA, ADMINISTRAÇÃO E CONSÓRCIOS S/C LTDA. - Em liquidação extrajudicial - (CNPJ 50.422.625/0001-10), com sede em Ribeirão Preto (SP), COMISSÃO composta por Raimundo Nonato Almeida Filho (matrícula 8.393.928-8), na função de Presidente, Ronaldo Sérgio Gonçalves (matrícula 8.770.092-1), na função de Relator, e Aluízio Mairton da Cunha Castro (matrícula 0.583.978-5), como Secretário, todos funcionários do Banco Central do Brasil;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=258"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000258
 

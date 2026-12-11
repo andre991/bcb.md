@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28406"
+id: "bcb:comunicado:28406"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28406"
 titulo: "Comunicado N° 28.406"
-data_publicacao: "2015-09-04"
+data: "2015-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga novo endereço IP de acesso a Web Services do Sistema de Transferência de Arquivos (STA)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28406"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-09-04"
 ementa: "Divulga novo endereço IP de acesso a Web Services do Sistema de Transferência de Arquivos (STA)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28406"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.406
 

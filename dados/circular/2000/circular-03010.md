@@ -1,15 +1,20 @@
 ---
-id: "circular-3010"
+id: "bcb:circular:3010"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3010"
 titulo: "Circular Nº 3.010"
-data_publicacao: "2000-10-17"
+data: "2000-10-17"
 orgao: "Banco Central do Brasil"
+resumo: "Introduz alteração nos objetivos e funcionamento do Comitê de Política Monetária (COPOM), divulga seu novo Regulamento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3010"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-10-17"
 ementa: "Introduz alteração nos objetivos e funcionamento do Comitê de Política Monetária (COPOM), divulga seu novo Regulamento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3010"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.010
 

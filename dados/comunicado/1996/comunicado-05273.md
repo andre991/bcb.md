@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5273"
+id: "bcb:comunicado:5273"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5273"
 titulo: "COMUNICADO N. 005273"
-data_publicacao: "1996-08-30"
+data: "1996-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Finan- ceiras e Bolsas de Valores, comu- nicacao de autoridade judiciaria sobre levantamento de indisponibi- lidade de bens de ex-administrador do BANCO GNPP S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5273"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-08-30"
 ementa: "Transmite as Instituicoes Finan- ceiras e Bolsas de Valores, comu- nicacao de autoridade judiciaria sobre levantamento de indisponibi- lidade de bens de ex-administrador do BANCO GNPP S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5273"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005273
 

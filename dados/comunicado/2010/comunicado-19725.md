@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19725"
+id: "bcb:comunicado:19725"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19725"
 titulo: "COMUNICADO N. 019725"
-data_publicacao: "2010-05-17"
+data: "2010-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Agência de Fomento do Rio Grande do Norte S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19725"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-17"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Agência de Fomento do Rio Grande do Norte S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19725"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019725
 

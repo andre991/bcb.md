@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21796"
+id: "bcb:comunicado:21796"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21796"
 titulo: "COMUNICADO N. 021796"
-data_publicacao: "2011-12-16"
+data: "2011-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica publicação de nova versão do Catálogo de Mensagens e de Arquivos da RSFN e do Dicionário de Domínios."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21796"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-16"
 ementa: "Comunica publicação de nova versão do Catálogo de Mensagens e de Arquivos da RSFN e do Dicionário de Domínios."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21796"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021796
 

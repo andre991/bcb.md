@@ -1,15 +1,20 @@
 ---
-id: "circular-612"
+id: "bcb:circular:612"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "612"
 titulo: "Circular Nº 612"
-data_publicacao: "1981-02-26"
+data: "1981-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE EXPANSAO DE AREAS AGRICOLAS (PROEXPAN) - ALTERACOES NO REGULAMENTO - NORMAS PARA IMPLANTACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=612"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-02-26"
 ementa: "PROGRAMA DE EXPANSAO DE AREAS AGRICOLAS (PROEXPAN) - ALTERACOES NO REGULAMENTO - NORMAS PARA IMPLANTACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=612"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 612
 

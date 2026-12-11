@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1083"
+id: "bcb:ato-do-presidente:1083"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1083"
 titulo: "ATO-PRESI N. 001083"
-data_publicacao: "2004-11-12"
+data: "2004-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar, por extensão, intervenção na SANTOS CORRETORA DE CÂMBIO E VALORES S.A. (CNPJ 61.658.811/0001-79), com sede em São Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1083"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-11-12"
 ementa: "I - decretar, por extensão, intervenção na SANTOS CORRETORA DE CÂMBIO E VALORES S.A. (CNPJ 61.658.811/0001-79), com sede em São Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1083"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001083
 

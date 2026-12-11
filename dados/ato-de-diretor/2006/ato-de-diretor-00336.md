@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-336"
+id: "bcb:ato-de-diretor:336"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "336"
 titulo: "ATO-DE-DIRETOR N. 000336"
-data_publicacao: "2006-10-31"
+data: "2006-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a pedido, a partir de 6.11.2006, JORGE KAWASSAKI, carteira de identidade 8.795.531 - SSP/SP e CPF 389.828.208-25, das funções de liquidante da COOPERATIVA DE CRÉDITO POPULAR DE OLÍMPIA LTDA. - Em liquidação extrajudicial - (CNPJ 53.224.630/0001-06), com sede em Olímpia (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=336"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-10-31"
 ementa: "I - dispensar, a pedido, a partir de 6.11.2006, JORGE KAWASSAKI, carteira de identidade 8.795.531 - SSP/SP e CPF 389.828.208-25, das funções de liquidante da COOPERATIVA DE CRÉDITO POPULAR DE OLÍMPIA LTDA. - Em liquidação extrajudicial - (CNPJ 53.224.630/0001-06), com sede em Olímpia (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=336"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000336
 

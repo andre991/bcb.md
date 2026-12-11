@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1699"
+id: "bcb:resolucao:1699"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1699"
 titulo: "Resolução Nº 1.699"
-data_publicacao: "1990-04-04"
+data: "1990-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS VALORES BÁSICOS DE CUSTEIO (VBC) PARA AS LAVOURAS DE AVEIA, CENTEIO, CEVADA, TRIGO E TRITICALE, SAFRA DE INVERNO DE 1990."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1699"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-04"
 ementa: "DIVULGA OS VALORES BÁSICOS DE CUSTEIO (VBC) PARA AS LAVOURAS DE AVEIA, CENTEIO, CEVADA, TRIGO E TRITICALE, SAFRA DE INVERNO DE 1990."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1699"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.699
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-800"
+id: "bcb:resolucao:800"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "800"
 titulo: "Resolução Nº 800"
-data_publicacao: "1983-02-22"
+data: "1983-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO SOBRE DIVERSOS PRODUTOS - MODIFICA A RELACAO ANEXA A RESOLUCAO 799, DE 18/02/83 - EXPORTACOES REALIZADAS AO AMPARO DE GUIAS DE EXPORTACAO EMITIDAS OU DOCUMENTOS EQUIVALENTES FORMALIZADOS PELA CACEX A PARTIR DE 23/02/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=800"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-02-22"
 ementa: "IMPOSTO DE EXPORTACAO SOBRE DIVERSOS PRODUTOS - MODIFICA A RELACAO ANEXA A RESOLUCAO 799, DE 18/02/83 - EXPORTACOES REALIZADAS AO AMPARO DE GUIAS DE EXPORTACAO EMITIDAS OU DOCUMENTOS EQUIVALENTES FORMALIZADOS PELA CACEX A PARTIR DE 23/02/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=800"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 800
 

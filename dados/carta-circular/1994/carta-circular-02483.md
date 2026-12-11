@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2483"
+id: "bcb:carta-circular:2483"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2483"
 titulo: "Carta Circular Nº 2.483"
-data_publicacao: "1994-08-04"
+data: "1994-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece relativamente a atualizacao das operacoes que especifica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2483"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-04"
 ementa: "Esclarece relativamente a atualizacao das operacoes que especifica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2483"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.483
 

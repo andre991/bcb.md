@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39837"
+id: "bcb:comunicado:39837"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39837"
 titulo: "Comunicado N° 39.837"
-data_publicacao: "2023-02-24"
+data: "2023-02-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 03/04/2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39837"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-02-24"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 03/04/2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39837"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.837
 

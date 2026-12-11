@@ -1,14 +1,18 @@
 ---
-id: "comunicado-17962"
+id: "bcb:comunicado:17962"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17962"
 titulo: "COMUNICADO N. 017962"
-data_publicacao: "2009-01-26"
+data: "2009-01-26"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17962"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-01-26"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17962"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017962
 

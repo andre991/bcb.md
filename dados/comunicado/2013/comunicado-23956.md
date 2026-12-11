@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23956"
+id: "bcb:comunicado:23956"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23956"
 titulo: "Comunicado Nº 23.956"
-data_publicacao: "2013-05-16"
+data: "2013-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à aquisição de controle societário e de pretendentes a cargos de administração no Intesa Sanpaolo Brasil S.A. - Banco Múltiplo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23956"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-16"
 ementa: "Divulga Declaração de Propósito relativa à aquisição de controle societário e de pretendentes a cargos de administração no Intesa Sanpaolo Brasil S.A. - Banco Múltiplo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23956"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.956
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18651"
+id: "bcb:comunicado:18651"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18651"
 titulo: "COMUNICADO N. 018651"
-data_publicacao: "2009-07-01"
+data: "2009-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa nomeada para cargo de administração em Administradora de Consórcio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18651"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-01"
 ementa: "Divulga nome aprovado de pessoa nomeada para cargo de administração em Administradora de Consórcio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18651"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018651
 

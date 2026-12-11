@@ -1,15 +1,20 @@
 ---
-id: "circular-614"
+id: "bcb:circular:614"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "614"
 titulo: "Circular Nº 614"
-data_publicacao: "1981-03-18"
+data: "1981-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA NACIONAL DE APROVEITAMENTO RACIONAL DE VARZEAS IRRIGAVEIS - PROVARZEAS - REGULAMENTACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=614"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-03-18"
 ementa: "PROGRAMA NACIONAL DE APROVEITAMENTO RACIONAL DE VARZEAS IRRIGAVEIS - PROVARZEAS - REGULAMENTACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=614"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 614
 

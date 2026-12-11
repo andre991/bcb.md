@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40929"
+id: "bcb:comunicado:40929"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40929"
 titulo: "Comunicado N° 40.929"
-data_publicacao: "2023-11-21"
+data: "2023-11-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 18 de abril de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40929"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-11-21"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 18 de abril de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40929"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.929
 

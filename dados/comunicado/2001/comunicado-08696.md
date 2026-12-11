@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8696"
+id: "bcb:comunicado:8696"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8696"
 titulo: "COMUNICADO N. 008696"
-data_publicacao: "2001-07-31"
+data: "2001-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 28, 29 e 30 de julho de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8696"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-31"
 ementa: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 28, 29 e 30 de julho de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8696"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008696
 

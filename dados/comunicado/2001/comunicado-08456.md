@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8456"
+id: "bcb:comunicado:8456"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8456"
 titulo: "COMUNICADO N. 008456"
-data_publicacao: "2001-05-21"
+data: "2001-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 18 de maio de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8456"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-05-21"
 ementa: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 18 de maio de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8456"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008456
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43041"
+id: "bcb:comunicado:43041"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43041"
 titulo: "Comunicado N° 43.041"
-data_publicacao: "2025-04-07"
+data: "2025-04-07"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica manutenção programada do sistema de mensageria do Banco Central do Brasil, em ambiente de Produção."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43041"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-04-07"
 ementa: "Comunica manutenção programada do sistema de mensageria do Banco Central do Brasil, em ambiente de Produção."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43041"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.041
 

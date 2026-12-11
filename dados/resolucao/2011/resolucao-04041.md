@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4041"
+id: "bcb:resolucao:4041"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4041"
 titulo: "Resolução Nº 4.041"
-data_publicacao: "2011-12-15"
+data: "2011-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a renegociação das parcelas com vencimento em 2011 das operações de investimento rural contratadas por orizicultores e suinocultores, com recursos administrados pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES), no âmbito do Programa de Sustentação de Investimentos (PSI)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4041"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-15"
 ementa: "Autoriza a renegociação das parcelas com vencimento em 2011 das operações de investimento rural contratadas por orizicultores e suinocultores, com recursos administrados pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES), no âmbito do Programa de Sustentação de Investimentos (PSI)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4041"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.041
 

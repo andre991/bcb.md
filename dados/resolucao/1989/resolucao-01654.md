@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1654"
+id: "bcb:resolucao:1654"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1654"
 titulo: "Resolução Nº 1.654"
-data_publicacao: "1989-10-26"
+data: "1989-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Delega competência ao BCB e à CVM para disciplinarem o funcionamento da carteira própria de valores mobiliários das instituições financeiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1654"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-10-26"
 ementa: "Delega competência ao BCB e à CVM para disciplinarem o funcionamento da carteira própria de valores mobiliários das instituições financeiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1654"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.654
 

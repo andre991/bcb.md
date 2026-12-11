@@ -1,15 +1,20 @@
 ---
-id: "circular-3496"
+id: "bcb:circular:3496"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3496"
 titulo: "Circular Nº 3.496"
-data_publicacao: "2010-06-04"
+data: "2010-06-04"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece período de entrega da declaração de Capitais Brasileiros no Exterior (CBE) referente à database de 31 de dezembro de 2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3496"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-04"
 ementa: "Estabelece período de entrega da declaração de Capitais Brasileiros no Exterior (CBE) referente à database de 31 de dezembro de 2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3496"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.496
 

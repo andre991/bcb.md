@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-685"
+id: "bcb:ato-do-presidente:685"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "685"
 titulo: "ATO-PRESI N. 000685"
-data_publicacao: "1997-05-26"
+data: "1997-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da CONVICTA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 31.591.225/0001-93), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=685"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-26"
 ementa: "I - decretar a liquidacao extrajudicial da CONVICTA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 31.591.225/0001-93), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=685"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000685
 

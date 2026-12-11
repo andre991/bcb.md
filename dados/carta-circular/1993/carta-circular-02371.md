@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2371"
+id: "bcb:carta-circular:2371"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2371"
 titulo: "Carta Circular Nº 2.371"
-data_publicacao: "1993-06-11"
+data: "1993-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE AS INFORMACOES PERTINENTES A RENTABILIDADE DOS FUNDOS MUTUOS DE INVESTIMENTO QUE ESPECIFICA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2371"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-06-11"
 ementa: "ESCLARECE SOBRE AS INFORMACOES PERTINENTES A RENTABILIDADE DOS FUNDOS MUTUOS DE INVESTIMENTO QUE ESPECIFICA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2371"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.371
 

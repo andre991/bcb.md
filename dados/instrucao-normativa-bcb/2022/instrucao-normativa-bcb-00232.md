@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-232"
+id: "bcb:instrucao-normativa-bcb:232"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "232"
 titulo: "Instrução Normativa BCB N° 232"
-data_publicacao: "2022-01-25"
+data: "2022-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos para a seleção das instituições credenciadas a operar como dealers com o Departamento de Operações do Mercado Aberto (Demab)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=232"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-01-25"
 ementa: "Estabelece os procedimentos para a seleção das instituições credenciadas a operar como dealers com o Departamento de Operações do Mercado Aberto (Demab)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=232"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 232
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-135"
+id: "bcb:circular:135"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "135"
 titulo: "Circular Nº 135"
-data_publicacao: "1970-04-30"
+data: "1970-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "CONCEITUA \"INDUSTRIAS BASICAS\" PARA EFEITO DO REGISTRO, NO BCB, DE QUE TRATA O DL 403/68, ART/9, AL/B, E RES CMN 113/69, ITEM/II, AL/C."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=135"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-04-30"
 ementa: "CONCEITUA \"INDUSTRIAS BASICAS\" PARA EFEITO DO REGISTRO, NO BCB, DE QUE TRATA O DL 403/68, ART/9, AL/B, E RES CMN 113/69, ITEM/II, AL/C."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=135"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 135
 

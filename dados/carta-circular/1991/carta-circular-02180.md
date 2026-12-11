@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2180"
+id: "bcb:carta-circular:2180"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2180"
 titulo: "Carta Circular Nº 2.180"
-data_publicacao: "1991-06-14"
+data: "1991-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTA A CIRCULAR N. 1.971, DE 13.06.91, QUE TRATA DA NEGOCIACAO DE CAMBIO DE EXPORTACAO NA MODALIDADE DE PAGAMENTO ANTECIPADO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2180"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-14"
 ementa: "REGULAMENTA A CIRCULAR N. 1.971, DE 13.06.91, QUE TRATA DA NEGOCIACAO DE CAMBIO DE EXPORTACAO NA MODALIDADE DE PAGAMENTO ANTECIPADO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2180"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.180
 

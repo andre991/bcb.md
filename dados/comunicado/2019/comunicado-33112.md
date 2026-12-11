@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33112"
+id: "bcb:comunicado:33112"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33112"
 titulo: "Comunicado N° 33.112"
-data_publicacao: "2019-02-05"
+data: "2019-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Administradora de Consórcios Maia Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33112"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-02-05"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Administradora de Consórcios Maia Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33112"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.112
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10130"
+id: "bcb:comunicado:10130"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10130"
 titulo: "COMUNICADO N. 010130"
-data_publicacao: "2002-09-24"
+data: "2002-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A REALIZACãO DE LEILãO DE VENDA DE MOEDA ESTRANGEIRA NO MERCADO INTERBANCáRIO DE CâMBIO, VINCULADO à CONCESSãO DE ADIANTAMENTOS SOBRE CONTRATOS DE CâMBIO DE EXPORTACãO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10130"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-24"
 ementa: "DIVULGA A REALIZACãO DE LEILãO DE VENDA DE MOEDA ESTRANGEIRA NO MERCADO INTERBANCáRIO DE CâMBIO, VINCULADO à CONCESSãO DE ADIANTAMENTOS SOBRE CONTRATOS DE CâMBIO DE EXPORTACãO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10130"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010130
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26570"
+id: "bcb:comunicado:26570"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26570"
 titulo: "Comunicado Nº 26.570"
-data_publicacao: "2014-10-09"
+data: "2014-10-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Rural de Cacoal Ltda., em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26570"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-10-09"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Rural de Cacoal Ltda., em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26570"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.570
 

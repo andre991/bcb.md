@@ -1,15 +1,20 @@
 ---
-id: "circular-2087"
+id: "bcb:circular:2087"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2087"
 titulo: "Circular Nº 2.087"
-data_publicacao: "1991-11-14"
+data: "1991-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE NORMAS COMPLEMENTARES AO CONTINGENCIAMENTO DE CRÉDITO DETERMINADO PELAS RESOLUÇÕES NºS 1.715 E 1.718, AMBAS DE 29.05.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2087"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-14"
 ementa: "ESTABELECE NORMAS COMPLEMENTARES AO CONTINGENCIAMENTO DE CRÉDITO DETERMINADO PELAS RESOLUÇÕES NºS 1.715 E 1.718, AMBAS DE 29.05.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2087"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.087
 

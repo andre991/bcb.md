@@ -1,15 +1,20 @@
 ---
-id: "circular-626"
+id: "bcb:circular:626"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "626"
 titulo: "Circular Nº 626"
-data_publicacao: "1981-04-03"
+data: "1981-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "ASSISTENCIA FINANCEIRA ESPECIAL AOS AGROPECUARISTAS PREJUDICADOS POR ESTIAGENS NA REGIAO NORDESTE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=626"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-04-03"
 ementa: "ASSISTENCIA FINANCEIRA ESPECIAL AOS AGROPECUARISTAS PREJUDICADOS POR ESTIAGENS NA REGIAO NORDESTE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=626"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 626
 

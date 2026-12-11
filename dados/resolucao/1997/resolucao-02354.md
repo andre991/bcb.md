@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2354"
+id: "bcb:resolucao:2354"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2354"
 titulo: "Resolução Nº 2.354"
-data_publicacao: "1997-01-23"
+data: "1997-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre ajustes nas normas relativas a operações de Empréstimo do Governo Federal (EGF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2354"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-23"
 ementa: "Dispõe sobre ajustes nas normas relativas a operações de Empréstimo do Governo Federal (EGF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2354"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.354
 

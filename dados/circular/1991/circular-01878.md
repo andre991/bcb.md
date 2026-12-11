@@ -1,15 +1,20 @@
 ---
-id: "circular-1878"
+id: "bcb:circular:1878"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1878"
 titulo: "Circular Nº 1.878"
-data_publicacao: "1991-01-09"
+data: "1991-01-09"
 orgao: "Banco Central do Brasil"
+resumo: "CONTINGENCIAMENTO DO CREDITO AO SETOR PUBLICO - RESOLUCAO 1718, DE 29/05/90 - OPERACOES DE ANTECIPACAO DE RECEITA ORCAMENTARIA - INSTITUICAO DE DEMONSTRATIVO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1878"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-01-09"
 ementa: "CONTINGENCIAMENTO DO CREDITO AO SETOR PUBLICO - RESOLUCAO 1718, DE 29/05/90 - OPERACOES DE ANTECIPACAO DE RECEITA ORCAMENTARIA - INSTITUICAO DE DEMONSTRATIVO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1878"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.878
 

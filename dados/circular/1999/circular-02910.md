@@ -1,15 +1,20 @@
 ---
-id: "circular-2910"
+id: "bcb:circular:2910"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2910"
 titulo: "Circular Nº 2.910"
-data_publicacao: "1999-07-14"
+data: "1999-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine o recolhimento compulsório sobre os recursos inscritos nos subgrupos/títulos contábeis do Plano Contábil das Instituições do Sistema Financeiro Nacional (COSIF) que especifica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2910"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-07-14"
 ementa: "Redefine o recolhimento compulsório sobre os recursos inscritos nos subgrupos/títulos contábeis do Plano Contábil das Instituições do Sistema Financeiro Nacional (COSIF) que especifica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2910"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.910
 

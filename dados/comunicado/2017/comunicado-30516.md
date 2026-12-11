@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30516"
+id: "bcb:comunicado:30516"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30516"
 titulo: "Comunicado N° 30.516"
-data_publicacao: "2017-03-14"
+data: "2017-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os sistemas em funcionamento no âmbito do Sistema de Pagamentos Brasileiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30516"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-03-14"
 ementa: "Divulga os sistemas em funcionamento no âmbito do Sistema de Pagamentos Brasileiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30516"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.516
 

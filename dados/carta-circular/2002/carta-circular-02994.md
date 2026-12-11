@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2994"
+id: "bcb:carta-circular:2994"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2994"
 titulo: "Carta Circular Nº 2.994"
-data_publicacao: "2002-01-15"
+data: "2002-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da contabilização de aumento de capital com utilização de créditos a acionistas, relacionados ao pagamento de juros sobre o capital próprio ou ao pagamento de dividendos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2994"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-15"
 ementa: "Esclarece acerca da contabilização de aumento de capital com utilização de créditos a acionistas, relacionados ao pagamento de juros sobre o capital próprio ou ao pagamento de dividendos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2994"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.994
 

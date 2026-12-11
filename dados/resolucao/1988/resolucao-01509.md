@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1509"
+id: "bcb:resolucao:1509"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1509"
 titulo: "Resolução Nº 1.509"
-data_publicacao: "1988-08-16"
+data: "1988-08-16"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA NACIONAL DE PRODUCAO E ABASTECIMENTO DE BATATA - PERIODO 1987 A 1990 - PROPOE A ADOCAO DOS CRONOGRAMAS DE LIBERACAO DE CREDITO DE CUSTEIO PARA BATATA CONSUMO, E DE APLICACAO DE VBC PARA BATATA-SEMENTE, JA APROVADOS PELO CONSELHO DO CREDITO RURAL E INDUSTRIAL. EM REUNIAO DO DIA 14/07/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1509"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-08-16"
 ementa: "PROGRAMA NACIONAL DE PRODUCAO E ABASTECIMENTO DE BATATA - PERIODO 1987 A 1990 - PROPOE A ADOCAO DOS CRONOGRAMAS DE LIBERACAO DE CREDITO DE CUSTEIO PARA BATATA CONSUMO, E DE APLICACAO DE VBC PARA BATATA-SEMENTE, JA APROVADOS PELO CONSELHO DO CREDITO RURAL E INDUSTRIAL. EM REUNIAO DO DIA 14/07/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1509"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.509
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4928"
+id: "bcb:resolucao-cmn:4928"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4928"
 titulo: "Resolução CMN N° 4.928"
-data_publicacao: "2021-06-24"
+data: "2021-06-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta os fatores de ponderação incidentes sobre as operações de custeio ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) lastreadas em recursos à vista, de que trata a Seção 2 (Obrigatórios) do Capítulo 6 (Recursos) do Manual de Crédito Rural (MCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4928"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-24"
 ementa: "Ajusta os fatores de ponderação incidentes sobre as operações de custeio ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) lastreadas em recursos à vista, de que trata a Seção 2 (Obrigatórios) do Capítulo 6 (Recursos) do Manual de Crédito Rural (MCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4928"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.928
 

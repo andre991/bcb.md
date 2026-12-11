@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9141"
+id: "bcb:comunicado:9141"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9141"
 titulo: "COMUNICADO N. 009141"
-data_publicacao: "2002-01-03"
+data: "2002-01-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pre- tendente a cargo de direcao na LOPEZ LEON BROKERS BRASIL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9141"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-03"
 ementa: "Divulga Declaracao de Proposito de pre- tendente a cargo de direcao na LOPEZ LEON BROKERS BRASIL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9141"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009141
 

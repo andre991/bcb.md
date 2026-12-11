@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1018"
+id: "bcb:ato-do-presidente:1018"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1018"
 titulo: "ATO-PRESI N. 001018"
-data_publicacao: "2003-03-05"
+data: "2003-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a pedido, SÉRGIO SALGADO PINHA JÚNIOR das funções de liquidante das empresas BANCO INTERUNION S.A. (CNPJ 33.861.907/0001-02) e INTERUNION S.A. CORRETORA DE TÍTULOS, VALORES E CÂMBIO (CNPJ 29.621.281/0001-81), ambas em liquidação extrajudicial, com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1018"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-03-05"
 ementa: "I - dispensar, a pedido, SÉRGIO SALGADO PINHA JÚNIOR das funções de liquidante das empresas BANCO INTERUNION S.A. (CNPJ 33.861.907/0001-02) e INTERUNION S.A. CORRETORA DE TÍTULOS, VALORES E CÂMBIO (CNPJ 29.621.281/0001-81), ambas em liquidação extrajudicial, com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1018"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001018
 

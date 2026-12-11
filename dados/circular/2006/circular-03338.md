@@ -1,15 +1,20 @@
 ---
-id: "circular-3338"
+id: "bcb:circular:3338"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3338"
 titulo: "Circular Nº 3.338"
-data_publicacao: "2006-12-21"
+data: "2006-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições adicionais para o funcionamento e a operacionalização das contas de registro e controle referidas no art. 1º da Resolução 3.402 e na Resolução 3.424, ambas de 2006."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3338"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-12-21"
 ementa: "Estabelece condições adicionais para o funcionamento e a operacionalização das contas de registro e controle referidas no art. 1º da Resolução 3.402 e na Resolução 3.424, ambas de 2006."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3338"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.338
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27823"
+id: "bcb:comunicado:27823"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27823"
 titulo: "Comunicado Nº 27.823"
-data_publicacao: "2015-05-08"
+data: "2015-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Fundo Garantidor de Crédito - FGC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27823"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-08"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Fundo Garantidor de Crédito - FGC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27823"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.823
 

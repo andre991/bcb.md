@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9232"
+id: "bcb:comunicado:9232"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9232"
 titulo: "COMUNICADO N. 009232"
-data_publicacao: "2002-02-01"
+data: "2002-02-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realizacao de operacao junto as instituicoes credenciadas a operar com o DEMAB."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9232"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-02-01"
 ementa: "Divulga a realizacao de operacao junto as instituicoes credenciadas a operar com o DEMAB."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9232"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009232
 

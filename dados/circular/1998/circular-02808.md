@@ -1,15 +1,20 @@
 ---
-id: "circular-2808"
+id: "bcb:circular:2808"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2808"
 titulo: "Circular Nº 2.808"
-data_publicacao: "1998-03-04"
+data: "1998-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o resgate de quotas de fundos de investimento financeiro especialmente constituídos para os fins da Resolução nº 2.460, de 19.12.97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2808"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-03-04"
 ementa: "Dispõe sobre o resgate de quotas de fundos de investimento financeiro especialmente constituídos para os fins da Resolução nº 2.460, de 19.12.97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2808"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.808
 

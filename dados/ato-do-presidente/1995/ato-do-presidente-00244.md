@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-244"
+id: "bcb:ato-do-presidente:244"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "244"
 titulo: "ATO-PRESI N. 000244"
-data_publicacao: "1995-03-16"
+data: "1995-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da TRANS- AMERICANA CONSORCIO NACIONAL LTDA. (CGC n. 03.636.586/0001-73), com sede em Brasilia (DF);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=244"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-16"
 ementa: "I - decretar a liquidacao extrajudicial da TRANS- AMERICANA CONSORCIO NACIONAL LTDA. (CGC n. 03.636.586/0001-73), com sede em Brasilia (DF);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=244"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000244
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1472"
+id: "bcb:circular:1472"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1472"
 titulo: "Circular Nº 1.472"
-data_publicacao: "1989-04-12"
+data: "1989-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe que as instituições financeiras ligadas a área de mercado de capitais e impossibilitadas de adaptar, até a data prevista, o capital realizado e patrimônio líquido aos limites operacionais de que tratam as Resoluções ns. 1.339/1987 e 1.409/1987 devem solicitar ao BCB prazo adicional, na forma que específica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1472"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-04-12"
 ementa: "Dispõe que as instituições financeiras ligadas a área de mercado de capitais e impossibilitadas de adaptar, até a data prevista, o capital realizado e patrimônio líquido aos limites operacionais de que tratam as Resoluções ns. 1.339/1987 e 1.409/1987 devem solicitar ao BCB prazo adicional, na forma que específica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1472"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.472
 

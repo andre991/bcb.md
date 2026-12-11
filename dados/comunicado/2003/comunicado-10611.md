@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10611"
+id: "bcb:comunicado:10611"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10611"
 titulo: "COMUNICADO N. 010611"
-data_publicacao: "2003-01-09"
+data: "2003-01-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Société Générale S.A. Corretora de Câmbio, títulos e Valores Mobiliários"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10611"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-01-09"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Société Générale S.A. Corretora de Câmbio, títulos e Valores Mobiliários"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10611"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010611
 

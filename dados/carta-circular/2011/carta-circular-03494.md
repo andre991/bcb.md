@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3494"
+id: "bcb:carta-circular:3494"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3494"
 titulo: "Carta Circular Nº 3.494"
-data_publicacao: "2011-03-25"
+data: "2011-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca do cronograma de redução do limite para captação dos depósitos a prazo com garantia especial do Fundo Garantidor de Créditos (FGC), de que trata a Resolução nº 3.931, de 3 de dezembro de 2010."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3494"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-25"
 ementa: "Esclarece acerca do cronograma de redução do limite para captação dos depósitos a prazo com garantia especial do Fundo Garantidor de Créditos (FGC), de que trata a Resolução nº 3.931, de 3 de dezembro de 2010."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3494"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.494
 

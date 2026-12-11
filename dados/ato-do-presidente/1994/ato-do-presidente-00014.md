@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-14"
+id: "bcb:ato-do-presidente:14"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "14"
 titulo: "ATO-PRESI N. 000014"
-data_publicacao: "1994-03-25"
+data: "1994-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da ADMINISTRA- DORA DE CONSORCIOS NORDESTE S/C LTDA., CGC n. 08.391.377/0001-20, com sede em Natal (RN);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=14"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-25"
 ementa: "I - decretar a liquidacao extrajudicial da ADMINISTRA- DORA DE CONSORCIOS NORDESTE S/C LTDA., CGC n. 08.391.377/0001-20, com sede em Natal (RN);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=14"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000014
 

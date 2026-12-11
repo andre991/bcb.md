@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5253"
+id: "bcb:comunicado:5253"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5253"
 titulo: "COMUNICADO N. 005253"
-data_publicacao: "1996-08-16"
+data: "1996-08-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 15 de agosto de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5253"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-08-16"
 ementa: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 15 de agosto de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5253"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005253
 

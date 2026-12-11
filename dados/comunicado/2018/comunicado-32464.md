@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32464"
+id: "bcb:comunicado:32464"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32464"
 titulo: "Comunicado N° 32.464"
-data_publicacao: "2018-08-24"
+data: "2018-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da RB Capital Investimentos Distribuidora de Títulos e Valores Mobiliários Limitada."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32464"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-08-24"
 ementa: "Divulga Declaração de Propósito de responsabilidade da RB Capital Investimentos Distribuidora de Títulos e Valores Mobiliários Limitada."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32464"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.464
 

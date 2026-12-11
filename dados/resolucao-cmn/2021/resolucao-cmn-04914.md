@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4914"
+id: "bcb:resolucao-cmn:4914"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4914"
 titulo: "Resolução CMN N° 4.914"
-data_publicacao: "2021-06-22"
+data: "2021-06-22"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta normas a serem aplicadas às operações de crédito rural contratadas no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) e do Fundo de Terras e da Reforma Agrária Mais."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4914"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-22"
 ementa: "Ajusta normas a serem aplicadas às operações de crédito rural contratadas no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) e do Fundo de Terras e da Reforma Agrária Mais."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4914"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.914
 

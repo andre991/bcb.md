@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1271"
+id: "bcb:ato-do-presidente:1271"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1271"
 titulo: "Ato do Presidente Nº 1.271"
-data_publicacao: "2014-06-05"
+data: "2014-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta a liquidação extrajudicial da Vila Velha Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1271"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-06-05"
 ementa: "Decreta a liquidação extrajudicial da Vila Velha Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1271"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente Nº 1.271
 

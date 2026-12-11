@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20617"
+id: "bcb:comunicado:20617"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20617"
 titulo: "COMUNICADO N. 020617"
-data_publicacao: "2011-02-18"
+data: "2011-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Bancom Sociedade Corretora de Câmbio S.A., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores/ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20617"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-18"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Bancom Sociedade Corretora de Câmbio S.A., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores/ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20617"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020617
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-134"
+id: "bcb:ato-do-presidente:134"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "134"
 titulo: "ATO-PRESI N. 000134"
-data_publicacao: "1994-11-21"
+data: "1994-11-21"
 orgao: "Banco Central do Brasil"
+resumo: "dispensar o Sr. DORCELIO RENATO BRITO DE MORAES das funcoes de liquidante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=134"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-21"
 ementa: "dispensar o Sr. DORCELIO RENATO BRITO DE MORAES das funcoes de liquidante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=134"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000134
 

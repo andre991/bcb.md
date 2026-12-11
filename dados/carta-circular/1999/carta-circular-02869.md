@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2869"
+id: "bcb:carta-circular:2869"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2869"
 titulo: "Carta Circular Nº 2.869"
-data_publicacao: "1999-08-24"
+data: "1999-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento sobre Contratos de Cambio e Classificacao de Operacoes divulgado pela Circular n. 2.231, de 25 de setembro de 1992."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2869"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-08-24"
 ementa: "Altera o Regulamento sobre Contratos de Cambio e Classificacao de Operacoes divulgado pela Circular n. 2.231, de 25 de setembro de 1992."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2869"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.869
 

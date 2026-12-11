@@ -1,15 +1,20 @@
 ---
-id: "circular-214"
+id: "bcb:circular:214"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "214"
 titulo: "Circular Nº 214"
-data_publicacao: "1973-08-23"
+data: "1973-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga, para 31/12/73, o prazo previsto para entrada em vigor das disposições regulamentadas na Circular nº 201/73."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=214"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-08-23"
 ementa: "Prorroga, para 31/12/73, o prazo previsto para entrada em vigor das disposições regulamentadas na Circular nº 201/73."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=214"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 214
 

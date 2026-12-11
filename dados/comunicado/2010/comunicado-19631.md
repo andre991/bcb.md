@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19631"
+id: "bcb:comunicado:19631"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19631"
 titulo: "COMUNICADO N. 019631"
-data_publicacao: "2010-04-26"
+data: "2010-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Empresários de Lençóis Paulista - Sicoob Cred-Acilpa."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19631"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-26"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Empresários de Lençóis Paulista - Sicoob Cred-Acilpa."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19631"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019631
 

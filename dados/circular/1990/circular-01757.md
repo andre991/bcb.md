@@ -1,15 +1,20 @@
 ---
-id: "circular-1757"
+id: "bcb:circular:1757"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1757"
 titulo: "Circular Nº 1.757"
-data_publicacao: "1990-06-12"
+data: "1990-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - CONVERSCOES DE CRUZADOS NOVOS PARA CRUZEIROS - ALTERACAO DO PRAZO PARA REGISTRO NO SISBACEN."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1757"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-06-12"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - CONVERSCOES DE CRUZADOS NOVOS PARA CRUZEIROS - ALTERACAO DO PRAZO PARA REGISTRO NO SISBACEN."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1757"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.757
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6438"
+id: "bcb:comunicado:6438"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6438"
 titulo: "COMUNICADO N. 006438"
-data_publicacao: "1998-10-28"
+data: "1998-10-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Calendario das Reunioes Ordinarias do Comite de Politica Monetaria (COPOM) para o ano de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6438"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-10-28"
 ementa: "Divulga o Calendario das Reunioes Ordinarias do Comite de Politica Monetaria (COPOM) para o ano de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6438"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006438
 

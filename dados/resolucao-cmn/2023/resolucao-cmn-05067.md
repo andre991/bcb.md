@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5067"
+id: "bcb:resolucao-cmn:5067"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5067"
 titulo: "Resolução CMN N° 5.067"
-data_publicacao: "2023-04-20"
+data: "2023-04-20"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 4.910, de 27 de maio de 2021, que dispõe sobre a prestação de serviços de auditoria independente para as instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5067"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-04-20"
 ementa: "Altera a Resolução CMN nº 4.910, de 27 de maio de 2021, que dispõe sobre a prestação de serviços de auditoria independente para as instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5067"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.067
 

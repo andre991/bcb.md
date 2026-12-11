@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14401"
+id: "bcb:comunicado:14401"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14401"
 titulo: "COMUNICADO N. 014401"
-data_publicacao: "2006-04-19"
+data: "2006-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes aos cargos de direção no Banco Gmac S.A. e Consórcio Nacional General Motors Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14401"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-04-19"
 ementa: "Divulga Declaração de Propósito de pretendentes aos cargos de direção no Banco Gmac S.A. e Consórcio Nacional General Motors Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14401"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014401
 

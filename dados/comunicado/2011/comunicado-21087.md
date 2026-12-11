@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21087"
+id: "bcb:comunicado:21087"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21087"
 titulo: "COMUNICADO N. 021087"
-data_publicacao: "2011-05-24"
+data: "2011-05-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituição financeira sediada no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21087"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-05-24"
 ementa: "Divulga nome de representante de instituição financeira sediada no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21087"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021087
 

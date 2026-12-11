@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22058"
+id: "bcb:comunicado:22058"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22058"
 titulo: "Comunicado Nº 22.058"
-data_publicacao: "2012-02-28"
+data: "2012-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Mútuo dos Profissionais de Saúde de Goiânia e Região Ltda., em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22058"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-28"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Mútuo dos Profissionais de Saúde de Goiânia e Região Ltda., em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22058"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.058
 

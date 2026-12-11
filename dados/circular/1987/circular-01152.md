@@ -1,15 +1,20 @@
 ---
-id: "circular-1152"
+id: "bcb:circular:1152"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1152"
 titulo: "Circular Nº 1.152"
-data_publicacao: "1987-03-26"
+data: "1987-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "MANUAL DE CREDITO RURAL (MCR 18) - CUMPRIMENTO DAS EXIGIBILIDADES RELATIVAS A MARCO / 87 - PRORROGACAO DO PRAZO PARA 29/05/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1152"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-26"
 ementa: "MANUAL DE CREDITO RURAL (MCR 18) - CUMPRIMENTO DAS EXIGIBILIDADES RELATIVAS A MARCO / 87 - PRORROGACAO DO PRAZO PARA 29/05/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1152"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.152
 

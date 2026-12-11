@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3163"
+id: "bcb:carta-circular:3163"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3163"
 titulo: "Carta Circular Nº 3.163"
-data_publicacao: "2005-02-17"
+data: "2005-02-17"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a celebração de contratos de abertura de contas de depósitos, de realização de operações financeiras e de prestação de serviços com pessoas analfabetas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3163"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-02-17"
 ementa: "Esclarece sobre a celebração de contratos de abertura de contas de depósitos, de realização de operações financeiras e de prestação de serviços com pessoas analfabetas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3163"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.163
 

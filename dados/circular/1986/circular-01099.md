@@ -1,15 +1,20 @@
 ---
-id: "circular-1099"
+id: "bcb:circular:1099"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1099"
 titulo: "Circular Nº 1.099"
-data_publicacao: "1986-12-17"
+data: "1986-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO BRASILEIRO DE FINANCIAMENTO - FASE III - PROPOE A FIXACAO EM US$50 MILHOES PARA O LIMITE MENSAL PARA REEMPRESTIMOS AO SETOR PRIVADO, PARA ATENDER A PROGRAMACAO MONETARIA DE NOVEMBRO E DEZEMBRO DE 1986."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1099"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-12-17"
 ementa: "PLANO BRASILEIRO DE FINANCIAMENTO - FASE III - PROPOE A FIXACAO EM US$50 MILHOES PARA O LIMITE MENSAL PARA REEMPRESTIMOS AO SETOR PRIVADO, PARA ATENDER A PROGRAMACAO MONETARIA DE NOVEMBRO E DEZEMBRO DE 1986."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1099"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.099
 

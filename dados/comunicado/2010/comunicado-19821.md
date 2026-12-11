@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19821"
+id: "bcb:comunicado:19821"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19821"
 titulo: "COMUNICADO N. 019821"
-data_publicacao: "2010-06-16"
+data: "2010-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Comerciantes de Confecções do Norte do Paraná - Sicoob Norte do Paraná, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19821"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-16"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Comerciantes de Confecções do Norte do Paraná - Sicoob Norte do Paraná, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19821"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019821
 

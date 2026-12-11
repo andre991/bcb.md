@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22206"
+id: "bcb:comunicado:22206"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22206"
 titulo: "Comunicado Nº 22.206"
-data_publicacao: "2012-03-28"
+data: "2012-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão do Sudoeste do Paraná - SICOOB SUDOESTE"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22206"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-28"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão do Sudoeste do Paraná - SICOOB SUDOESTE"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22206"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.206
 

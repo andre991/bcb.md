@@ -1,15 +1,20 @@
 ---
-id: "circular-2068"
+id: "bcb:circular:2068"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2068"
 titulo: "Circular Nº 2.068"
-data_publicacao: "1991-10-24"
+data: "1991-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "ADMINISTRACAO DO MEIO CIRCULANTE - CANCELAMENTO DA AUTORIZACAO CONTIDA NA CIRCULAR 2040, 17/10/91, QUE AUTORIZOU, EM CARATER TRANSITORIO, A REDE BANCARIA A RECOLHER NUMERARIO EM ESPECIE A CONTA DE RESERVAS BANCARIAS, MEDIANTE A CONSTITUICAO DE CUSTODIA NAS DEPENDENCIAS DOS BANCOS MULTIPLOS COM CARTEIRA COMERCIAL, BANCOS COMERCIAIS E CAIXAS ECONOMICAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2068"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-24"
 ementa: "ADMINISTRACAO DO MEIO CIRCULANTE - CANCELAMENTO DA AUTORIZACAO CONTIDA NA CIRCULAR 2040, 17/10/91, QUE AUTORIZOU, EM CARATER TRANSITORIO, A REDE BANCARIA A RECOLHER NUMERARIO EM ESPECIE A CONTA DE RESERVAS BANCARIAS, MEDIANTE A CONSTITUICAO DE CUSTODIA NAS DEPENDENCIAS DOS BANCOS MULTIPLOS COM CARTEIRA COMERCIAL, BANCOS COMERCIAIS E CAIXAS ECONOMICAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2068"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.068
 

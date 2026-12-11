@@ -1,15 +1,20 @@
 ---
-id: "resolucao-392"
+id: "bcb:resolucao:392"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "392"
 titulo: "Resolução Nº 392"
-data_publicacao: "1976-11-01"
+data: "1976-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "CANCELAMENTOS, PRORROGACOES E/OU ALTERACOES DE CONTRATOS DE CAMBIO - ISENCAO DO PAGAMENTO DE CORRETAGEM - DA NOVA REDACAO AO ITEM III DA RESOLUCAO 158, DE 10/09/70 - NOVOS VALORES EM DOLARES PARA A INCIDENCIA DE PERCENTUAL DE CORRETAGEM PELA INTERMEDIACAO EM OPERACOES DE CAMBIO - MANUAL DE PROCEDIMENTOS E UTILIZACAO DE CONTRATOS DE CAMBIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=392"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-11-01"
 ementa: "CANCELAMENTOS, PRORROGACOES E/OU ALTERACOES DE CONTRATOS DE CAMBIO - ISENCAO DO PAGAMENTO DE CORRETAGEM - DA NOVA REDACAO AO ITEM III DA RESOLUCAO 158, DE 10/09/70 - NOVOS VALORES EM DOLARES PARA A INCIDENCIA DE PERCENTUAL DE CORRETAGEM PELA INTERMEDIACAO EM OPERACOES DE CAMBIO - MANUAL DE PROCEDIMENTOS E UTILIZACAO DE CONTRATOS DE CAMBIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=392"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 392
 

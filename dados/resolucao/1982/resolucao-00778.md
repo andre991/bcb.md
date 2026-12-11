@@ -1,15 +1,20 @@
 ---
-id: "resolucao-778"
+id: "bcb:resolucao:778"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "778"
 titulo: "Resolução Nº 778"
-data_publicacao: "1982-12-16"
+data: "1982-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa condições para aplicação do fundo de participação PIS/PASEP ."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=778"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-12-16"
 ementa: "Fixa condições para aplicação do fundo de participação PIS/PASEP ."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=778"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 778
 

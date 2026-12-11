@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2718"
+id: "bcb:carta-circular:2718"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2718"
 titulo: "Carta Circular Nº 2.718"
-data_publicacao: "1997-01-27"
+data: "1997-01-27"
 orgao: "Banco Central do Brasil"
+resumo: "Institui codigos de \"Fonte de Recursos\" para registro no RECOR de operacoes de credito rural contratadas ao amparo do art. 1., inciso II, da Resolucao n. 2.353, de 23.01.97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2718"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-27"
 ementa: "Institui codigos de \"Fonte de Recursos\" para registro no RECOR de operacoes de credito rural contratadas ao amparo do art. 1., inciso II, da Resolucao n. 2.353, de 23.01.97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2718"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.718
 

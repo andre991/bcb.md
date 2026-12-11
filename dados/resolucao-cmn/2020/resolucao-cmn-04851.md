@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4851"
+id: "bcb:resolucao-cmn:4851"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4851"
 titulo: "Resolução CMN N° 4.851"
-data_publicacao: "2020-08-27"
+data: "2020-08-27"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera disposições da Resolução nº 4.192, de 1º de março de 2013, e da Resolução nº 4.279, de 31 de outubro de 2013, e revoga a Resolução nº 4.679 e a Resolução nº 4.680, ambas de 31 de julho de 2018, que dispõem sobre a metodologia para apuração do Patrimônio de Referência (PR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4851"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-27"
 ementa: "Altera disposições da Resolução nº 4.192, de 1º de março de 2013, e da Resolução nº 4.279, de 31 de outubro de 2013, e revoga a Resolução nº 4.679 e a Resolução nº 4.680, ambas de 31 de julho de 2018, que dispõem sobre a metodologia para apuração do Patrimônio de Referência (PR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4851"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.851
 

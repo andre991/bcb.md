@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4522"
+id: "bcb:resolucao:4522"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4522"
 titulo: "Resolução N° 4.522"
-data_publicacao: "2016-09-29"
+data: "2016-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a renegociação de operações de crédito rural de custeio e de investimento destinadas à cultura do café, contratadas por produtores rurais que tiveram prejuízos em decorrência da estiagem e seca em municípios do estado do Espírito Santo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4522"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-09-29"
 ementa: "Autoriza a renegociação de operações de crédito rural de custeio e de investimento destinadas à cultura do café, contratadas por produtores rurais que tiveram prejuízos em decorrência da estiagem e seca em municípios do estado do Espírito Santo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4522"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.522
 

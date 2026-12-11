@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9106"
+id: "bcb:comunicado:9106"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9106"
 titulo: "COMUNICADO N. 009106"
-data_publicacao: "2001-12-17"
+data: "2001-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 14 de dezembro de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9106"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-12-17"
 ementa: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 14 de dezembro de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9106"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009106
 

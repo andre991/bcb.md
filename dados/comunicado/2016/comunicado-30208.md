@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30208"
+id: "bcb:comunicado:30208"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30208"
 titulo: "Comunicado N° 30.208"
-data_publicacao: "2016-12-05"
+data: "2016-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a cessação da liquidação extrajudicial da Lojicred Corretora de Câmbio e Títulos S/A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30208"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-12-05"
 ementa: "Comunica a cessação da liquidação extrajudicial da Lojicred Corretora de Câmbio e Títulos S/A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30208"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.208
 

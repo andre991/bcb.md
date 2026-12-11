@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5318"
+id: "bcb:resolucao-cmn:5318"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5318"
 titulo: "Resolução CMN N° 5.318"
-data_publicacao: "2026-06-25"
+data: "2026-06-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 5.060, de 16 de fevereiro de 2023, que dispõe sobre a organização e o funcionamento dos bancos comerciais e dos bancos múltiplos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5318"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-25"
 ementa: "Altera a Resolução CMN nº 5.060, de 16 de fevereiro de 2023, que dispõe sobre a organização e o funcionamento dos bancos comerciais e dos bancos múltiplos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5318"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.318
 

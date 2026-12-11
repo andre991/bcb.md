@@ -1,15 +1,20 @@
 ---
-id: "resolucao-689"
+id: "bcb:resolucao:689"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "689"
 titulo: "Resolução Nº 689"
-data_publicacao: "1981-04-29"
+data: "1981-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "EMPRESAS COMERCIAIS EXPORTADORAS - DECRETO-LEI 1248, DE DE 29/11/72 - ELEVACAO DO CAPITAL MINIMO EXIGIDO PARA CONSTITUICAO E REGISTRO - REVOGACAO DAS RESOLUCOES 249, DE 15/03/73, 438, DE 20/07/77 E 486, DE 19/07/78."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=689"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-04-29"
 ementa: "EMPRESAS COMERCIAIS EXPORTADORAS - DECRETO-LEI 1248, DE DE 29/11/72 - ELEVACAO DO CAPITAL MINIMO EXIGIDO PARA CONSTITUICAO E REGISTRO - REVOGACAO DAS RESOLUCOES 249, DE 15/03/73, 438, DE 20/07/77 E 486, DE 19/07/78."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=689"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 689
 

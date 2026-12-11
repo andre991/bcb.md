@@ -1,14 +1,18 @@
 ---
-id: "decisao-conjunta-12"
+id: "bcb:decisao-conjunta:12"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Decisão Conjunta"
 numero: "12"
 titulo: "DECISAO-CONJUNTA N. 000012"
-data_publicacao: "2002-09-20"
+data: "2002-09-20"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Decis%C3%A3o%20Conjunta&numero=12"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-20"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Decis%C3%A3o%20Conjunta&numero=12"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # DECISAO-CONJUNTA N. 000012
 

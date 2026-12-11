@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-342"
+id: "bcb:resolucao-bcb:342"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "342"
 titulo: "Resolução BCB N° 342"
-data_publicacao: "2023-09-26"
+data: "2023-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento anexo à Resolução BCB nº 1, de 12 de agosto de 2020, que disciplina o funcionamento do arranjo de pagamentos Pix, para dispor sobre a comunicação aos titulares da ocorrência de incidente de segurança com dados pessoais, e altera os Anexos I e II à Resolução BCB nº 177, de 22 de dezembro de 2021 (Manual de Penalidades do Pix), para dispor sobre o descumprimento de requisitos técnicos de segurança do Pix e sobre os critérios para aplicação de penalidades."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=342"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-09-26"
 ementa: "Altera o Regulamento anexo à Resolução BCB nº 1, de 12 de agosto de 2020, que disciplina o funcionamento do arranjo de pagamentos Pix, para dispor sobre a comunicação aos titulares da ocorrência de incidente de segurança com dados pessoais, e altera os Anexos I e II à Resolução BCB nº 177, de 22 de dezembro de 2021 (Manual de Penalidades do Pix), para dispor sobre o descumprimento de requisitos técnicos de segurança do Pix e sobre os critérios para aplicação de penalidades."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=342"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 342
 

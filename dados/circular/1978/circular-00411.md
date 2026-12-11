@@ -1,15 +1,20 @@
 ---
-id: "circular-411"
+id: "bcb:circular:411"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "411"
 titulo: "Circular Nº 411"
-data_publicacao: "1978-12-27"
+data: "1978-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITOS DE CUSTEIO SINGULAR A PEQUENOS PRODUTORES RURAIS DO NORTE E NORDESTE, DESDE QUE: A) O ASSESSORAMENTO TECNICO DA INSTITUICAO FINANCEIRA CONSIDERE O ORCAMENTO APROPRIADO A ATIVIDADE EXPLORADA E, B) FIQUE ASSEGURADO O PREPARO ADEQUADO DA TERRA E O USO DE SEMENTES DE BOA QUALIDADE - ENQUADRAMENTO NO PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=411"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-12-27"
 ementa: "CREDITOS DE CUSTEIO SINGULAR A PEQUENOS PRODUTORES RURAIS DO NORTE E NORDESTE, DESDE QUE: A) O ASSESSORAMENTO TECNICO DA INSTITUICAO FINANCEIRA CONSIDERE O ORCAMENTO APROPRIADO A ATIVIDADE EXPLORADA E, B) FIQUE ASSEGURADO O PREPARO ADEQUADO DA TERRA E O USO DE SEMENTES DE BOA QUALIDADE - ENQUADRAMENTO NO PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=411"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 411
 

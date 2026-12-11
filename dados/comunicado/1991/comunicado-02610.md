@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2610"
+id: "bcb:comunicado:2610"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2610"
 titulo: "COMUNICADO N. 002610"
-data_publicacao: "1991-12-02"
+data: "1991-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "LANCAMENTO EM CIRCULACAO E CARACTERIS- TICAS DA CEDULA DE CINQUENTA MIL CRU- ZEIROS"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2610"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-02"
 ementa: "LANCAMENTO EM CIRCULACAO E CARACTERIS- TICAS DA CEDULA DE CINQUENTA MIL CRU- ZEIROS"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2610"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002610
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37723"
+id: "bcb:comunicado:37723"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37723"
 titulo: "Comunicado N° 37.723"
-data_publicacao: "2021-09-28"
+data: "2021-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 25, 26 e 27 de setembro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37723"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-28"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 25, 26 e 27 de setembro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37723"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.723
 

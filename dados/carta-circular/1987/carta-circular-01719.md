@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1719"
+id: "bcb:carta-circular:1719"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1719"
 titulo: "Carta Circular Nº 1.719"
-data_publicacao: "1987-09-11"
+data: "1987-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE SOBRE OS CRITERIOS A SEREM OBEDECIDOS NOS CALCULOS DE REMUNERACAO E DOS CUSTOS DOS DEPOSITOS SOBRE RECOLHIMENTO COMPULSORIO E ENCAIXE OBRIGATORIO DAS INSTITUICOES FINANCEIRAS, NA CONTA RESERVAS BANCARIAS DO BCB."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1719"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-09-11"
 ementa: "DISPOE SOBRE OS CRITERIOS A SEREM OBEDECIDOS NOS CALCULOS DE REMUNERACAO E DOS CUSTOS DOS DEPOSITOS SOBRE RECOLHIMENTO COMPULSORIO E ENCAIXE OBRIGATORIO DAS INSTITUICOES FINANCEIRAS, NA CONTA RESERVAS BANCARIAS DO BCB."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1719"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.719
 

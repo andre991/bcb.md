@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6859"
+id: "bcb:comunicado:6859"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6859"
 titulo: "COMUNICADO N. 006859"
-data_publicacao: "1999-07-20"
+data: "1999-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica o impedimento para prestar servicos para o Programa de Garantia da Atividade Agropecuaria-PROAGRO, na forma do MCR 7-9-13."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6859"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-07-20"
 ementa: "Comunica o impedimento para prestar servicos para o Programa de Garantia da Atividade Agropecuaria-PROAGRO, na forma do MCR 7-9-13."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6859"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006859
 

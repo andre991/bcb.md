@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34065"
+id: "bcb:comunicado:34065"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34065"
 titulo: "Comunicado N° 34.065"
-data_publicacao: "2019-08-26"
+data: "2019-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco BNP Paribas Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34065"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-26"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco BNP Paribas Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34065"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.065
 

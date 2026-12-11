@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39420"
+id: "bcb:comunicado:39420"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39420"
 titulo: "Comunicado N° 39.420"
-data_publicacao: "2022-11-16"
+data: "2022-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/12/2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39420"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-16"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/12/2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39420"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.420
 

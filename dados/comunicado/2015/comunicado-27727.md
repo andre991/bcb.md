@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27727"
+id: "bcb:comunicado:27727"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27727"
 titulo: "Comunicado Nº 27.727"
-data_publicacao: "2015-04-27"
+data: "2015-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Banrisul S.A. Corretora de Valores Mobiliários e Câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27727"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-27"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Banrisul S.A. Corretora de Valores Mobiliários e Câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27727"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.727
 

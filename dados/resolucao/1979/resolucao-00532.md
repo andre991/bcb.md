@@ -1,15 +1,20 @@
 ---
-id: "resolucao-532"
+id: "bcb:resolucao:532"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "532"
 titulo: "Resolução Nº 532"
-data_publicacao: "1979-04-18"
+data: "1979-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "INGRESSOS DE EMPRESTIMOS EXTERNOS EM MOEDA DESTINADO AO SETOR PRIVADO - MEDIDAS DE CONTROLE DE SUA EXPANSAO - PROPOE RESTABELECER, AO NIVEL DE 50% PARA AS OPERACOES CUJO INGRESSO SE EFETIVE A PARTIR DE 19/04/79, O DEPOSITO INSTITUIDO PELA RESOLUCAO 236, DE 19/10/72, SEM PREJUIZO DO DISPOSTO NAS RESOLUCOES 479, DE 20/06/78 E 497, DE 22/11/78, PARA OS 50% RESTANTES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=532"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-04-18"
 ementa: "INGRESSOS DE EMPRESTIMOS EXTERNOS EM MOEDA DESTINADO AO SETOR PRIVADO - MEDIDAS DE CONTROLE DE SUA EXPANSAO - PROPOE RESTABELECER, AO NIVEL DE 50% PARA AS OPERACOES CUJO INGRESSO SE EFETIVE A PARTIR DE 19/04/79, O DEPOSITO INSTITUIDO PELA RESOLUCAO 236, DE 19/10/72, SEM PREJUIZO DO DISPOSTO NAS RESOLUCOES 479, DE 20/06/78 E 497, DE 22/11/78, PARA OS 50% RESTANTES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=532"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 532
 

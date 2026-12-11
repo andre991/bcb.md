@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28580"
+id: "bcb:comunicado:28580"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28580"
 titulo: "Comunicado N° 28.580"
-data_publicacao: "2015-10-06"
+data: "2015-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Vipal S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28580"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-06"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Vipal S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28580"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.580
 

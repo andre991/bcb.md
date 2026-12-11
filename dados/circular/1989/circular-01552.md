@@ -1,15 +1,20 @@
 ---
-id: "circular-1552"
+id: "bcb:circular:1552"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1552"
 titulo: "Circular Nº 1.552"
-data_publicacao: "1989-12-07"
+data: "1989-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa requisitos para os bancos comerciais, bancos múltiplos e caixas econômicas utilizarem os recursos da rubrica \"caixa\" na composição das exigibilidades de recolhimento compulsório e encaixe obrigatório."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1552"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-12-07"
 ementa: "Fixa requisitos para os bancos comerciais, bancos múltiplos e caixas econômicas utilizarem os recursos da rubrica \"caixa\" na composição das exigibilidades de recolhimento compulsório e encaixe obrigatório."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1552"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.552
 

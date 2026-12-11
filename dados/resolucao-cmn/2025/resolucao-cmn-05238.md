@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5238"
+id: "bcb:resolucao-cmn:5238"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5238"
 titulo: "Resolução CMN N° 5.238"
-data_publicacao: "2025-08-01"
+data: "2025-08-01"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 4.222, de 23 de maio de 2013, que dispõe sobre as contribuições a serem pagas pelas instituições associadas, as condições para dispor da garantia especial, os tipos de instituições associadas e o estatuto e o regulamento do Fundo Garantidor de Créditos – FGC, para estabelecer novas regras relativas à contribuição adicional e às condições em que as instituições associadas ao FGC devem manter montante alocado em títulos públicos federais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5238"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-08-01"
 ementa: "Altera a Resolução nº 4.222, de 23 de maio de 2013, que dispõe sobre as contribuições a serem pagas pelas instituições associadas, as condições para dispor da garantia especial, os tipos de instituições associadas e o estatuto e o regulamento do Fundo Garantidor de Créditos – FGC, para estabelecer novas regras relativas à contribuição adicional e às condições em que as instituições associadas ao FGC devem manter montante alocado em títulos públicos federais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5238"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.238
 

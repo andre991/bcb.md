@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41759"
+id: "bcb:comunicado:41759"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41759"
 titulo: "Comunicado N° 41.759"
-data_publicacao: "2024-06-19"
+data: "2024-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito (CPI) criada pelos Requerimento (RQS) nº 158, de 2024, destinada a apurar, no prazo de 180 (cento e oitenta) dias, fatos relacionados às denúncias e suspeitas de manipulação de resultados no futebol brasileiro, envolvendo jogadores, dirigentes e empresas de apostas. (CPI da Manipulação de Jogos e Apostas Esportivas)"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41759"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-06-19"
 ementa: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito (CPI) criada pelos Requerimento (RQS) nº 158, de 2024, destinada a apurar, no prazo de 180 (cento e oitenta) dias, fatos relacionados às denúncias e suspeitas de manipulação de resultados no futebol brasileiro, envolvendo jogadores, dirigentes e empresas de apostas. (CPI da Manipulação de Jogos e Apostas Esportivas)"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41759"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.759
 

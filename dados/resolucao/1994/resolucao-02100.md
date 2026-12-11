@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2100"
+id: "bcb:resolucao:2100"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2100"
 titulo: "Resolução Nº 2.100"
-data_publicacao: "1994-08-24"
+data: "1994-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Valores Básicos de Custeio (VBC) para produtos da safra de verão 1994/1995 e dispõe sobre medidas complementares decorrentes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2100"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-24"
 ementa: "Divulga Valores Básicos de Custeio (VBC) para produtos da safra de verão 1994/1995 e dispõe sobre medidas complementares decorrentes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2100"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.100
 

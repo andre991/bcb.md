@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27417"
+id: "bcb:comunicado:27417"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27417"
 titulo: "Comunicado Nº 27.417"
-data_publicacao: "2015-03-11"
+data: "2015-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração na Cooperativa de Economia e Crédito Mútuo dos Lojistas, do Vestuário e Confecções de Barra do Garças, Sicoob Araguaia, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27417"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-11"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração na Cooperativa de Economia e Crédito Mútuo dos Lojistas, do Vestuário e Confecções de Barra do Garças, Sicoob Araguaia, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27417"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.417
 

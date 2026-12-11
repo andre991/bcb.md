@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1001"
+id: "bcb:ato-do-presidente:1001"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1001"
 titulo: "ATO-PRESI N. 001001"
-data_publicacao: "2002-12-30"
+data: "2002-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 846, de 23.03.1999, publicado no Diário Oficial da União de 24.03.1999, a BANQUEIROZ DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA. (CNPJ 62.350.855/0001-08), com sede em São Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1001"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-30"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 846, de 23.03.1999, publicado no Diário Oficial da União de 24.03.1999, a BANQUEIROZ DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA. (CNPJ 62.350.855/0001-08), com sede em São Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1001"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001001
 

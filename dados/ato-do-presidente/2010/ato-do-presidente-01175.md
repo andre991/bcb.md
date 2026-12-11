@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1175"
+id: "bcb:ato-do-presidente:1175"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1175"
 titulo: "ATO-PRESI N. 001175"
-data_publicacao: "2010-09-03"
+data: "2010-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que a CORRETORA DE CÂMBIO E VALORES MOBILIÁRIOS CÉSAR SANTOS NEVES S.A. (CNPJ 36.348.324/0001-62), com sede em Vitória (ES), foi submetida pelo Ato Presi nº 933, de 1º de agosto de 2001, publicado no Diário Oficial da União de 8 de agosto de 2001;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1175"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-09-03"
 ementa: "I - declarar cessada a liquidação extrajudicial a que a CORRETORA DE CÂMBIO E VALORES MOBILIÁRIOS CÉSAR SANTOS NEVES S.A. (CNPJ 36.348.324/0001-62), com sede em Vitória (ES), foi submetida pelo Ato Presi nº 933, de 1º de agosto de 2001, publicado no Diário Oficial da União de 8 de agosto de 2001;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1175"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001175
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3113"
+id: "bcb:resolucao:3113"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3113"
 titulo: "Resolução Nº 3.113"
-data_publicacao: "2003-07-31"
+data: "2003-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 4º da Resolução 3.104, de 2003, que dispõe sobre a abertura de contas especiais de depósitos à vista, e estabelece normas relativamente à abertura de contas de depósitos de poupança."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3113"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-07-31"
 ementa: "Altera o art. 4º da Resolução 3.104, de 2003, que dispõe sobre a abertura de contas especiais de depósitos à vista, e estabelece normas relativamente à abertura de contas de depósitos de poupança."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3113"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.113
 

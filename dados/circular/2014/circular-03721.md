@@ -1,15 +1,20 @@
 ---
-id: "circular-3721"
+id: "bcb:circular:3721"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3721"
 titulo: "Circular Nº 3.721"
-data_publicacao: "2014-09-25"
+data: "2014-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a obrigação de utilização, por instituições financeiras e instituições de pagamento, de arquivos padronizados de agenda de recebíveis."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3721"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-09-25"
 ementa: "Dispõe sobre a obrigação de utilização, por instituições financeiras e instituições de pagamento, de arquivos padronizados de agenda de recebíveis."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3721"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.721
 

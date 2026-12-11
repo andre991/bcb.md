@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2328"
+id: "bcb:resolucao:2328"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2328"
 titulo: "Resolução Nº 2.328"
-data_publicacao: "1996-10-30"
+data: "1996-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Atribui competência ao Banco Central do Brasil para decidir sobre a não aplicação das multas de que trata a Resolução nº 2.194, de 31.08.95, e sobre os pedidos de reconsideração resultantes de sua aplicação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2328"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-10-30"
 ementa: "Atribui competência ao Banco Central do Brasil para decidir sobre a não aplicação das multas de que trata a Resolução nº 2.194, de 31.08.95, e sobre os pedidos de reconsideração resultantes de sua aplicação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2328"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.328
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1572"
+id: "bcb:resolucao:1572"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1572"
 titulo: "Resolução Nº 1.572"
-data_publicacao: "1989-01-18"
+data: "1989-01-18"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE ESTABILIZACAO ECONOMICA - MEDIDAS COMPLEMENTARES - COMISSAO DE PERMANENCIA - OPERACOES COM TAXAS PREFIXADAS - DEFLATOR - CRITERIOS PARA AJUSTAMENTO DO QUE PRESCREVE A RESOLUCAO 1129, DE 15/06/86, EM FUNCAO DAS DIRETRIZES TRACADAS PELA MEDIDA PROVISORIA 32, DE 15/01/89."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1572"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-01-18"
 ementa: "PROGRAMA DE ESTABILIZACAO ECONOMICA - MEDIDAS COMPLEMENTARES - COMISSAO DE PERMANENCIA - OPERACOES COM TAXAS PREFIXADAS - DEFLATOR - CRITERIOS PARA AJUSTAMENTO DO QUE PRESCREVE A RESOLUCAO 1129, DE 15/06/86, EM FUNCAO DAS DIRETRIZES TRACADAS PELA MEDIDA PROVISORIA 32, DE 15/01/89."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1572"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.572
 

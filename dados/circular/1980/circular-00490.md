@@ -1,15 +1,20 @@
 ---
-id: "circular-490"
+id: "bcb:circular:490"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "490"
 titulo: "Circular Nº 490"
-data_publicacao: "1980-01-02"
+data: "1980-01-02"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA NACIONAL DO ALCOOL (PROALCOOL) - OPERACOES INDUSTRIAIS NOVO REGULAMENTO PARA AS OPERACOES INDUSTRIAIS, COM DEFINICOES DAS NOVAS FONTES DE RECURSOS QUE DEVERAO SER APORTADOS AO PROGRAMA. REVOGACAO DO REGULAMENTO ANEXO A RESOLUCAO 364, DE 30/03/76. REGISTRO DO PRONUNCIAMENTO DO CONSELHEIRO PROFESSOR OCTAVIO GOUVEA DE BULHOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=490"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-01-02"
 ementa: "PROGRAMA NACIONAL DO ALCOOL (PROALCOOL) - OPERACOES INDUSTRIAIS NOVO REGULAMENTO PARA AS OPERACOES INDUSTRIAIS, COM DEFINICOES DAS NOVAS FONTES DE RECURSOS QUE DEVERAO SER APORTADOS AO PROGRAMA. REVOGACAO DO REGULAMENTO ANEXO A RESOLUCAO 364, DE 30/03/76. REGISTRO DO PRONUNCIAMENTO DO CONSELHEIRO PROFESSOR OCTAVIO GOUVEA DE BULHOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=490"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 490
 

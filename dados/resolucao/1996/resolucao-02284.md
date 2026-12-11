@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2284"
+id: "bcb:resolucao:2284"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2284"
 titulo: "Resolução Nº 2.284"
-data_publicacao: "1996-06-05"
+data: "1996-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre bens imóveis de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2284"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-05"
 ementa: "Dispõe sobre bens imóveis de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2284"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.284
 

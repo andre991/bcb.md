@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-186"
+id: "bcb:instrucao-normativa-bcb:186"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "186"
 titulo: "Instrução Normativa BCB N° 186"
-data_publicacao: "2021-11-23"
+data: "2021-11-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB Nº 163, de 1º de outubro de 2021, que divulga procedimentos a serem observados para a adesão, contratação e pagamento de operações de empréstimo por meio da Linha Temporária Especial de Liquidez para aquisição de Letra Financeira com garantia em ativos financeiros ou valores mobiliários (LTEL-LFG), de que trata a Resolução BCB nº 144, de 24 de setembro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=186"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-11-23"
 ementa: "Altera a Instrução Normativa BCB Nº 163, de 1º de outubro de 2021, que divulga procedimentos a serem observados para a adesão, contratação e pagamento de operações de empréstimo por meio da Linha Temporária Especial de Liquidez para aquisição de Letra Financeira com garantia em ativos financeiros ou valores mobiliários (LTEL-LFG), de que trata a Resolução BCB nº 144, de 24 de setembro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=186"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 186
 

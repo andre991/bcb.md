@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4962"
+id: "bcb:resolucao-cmn:4962"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4962"
 titulo: "Resolução CMN N° 4.962"
-data_publicacao: "2021-10-21"
+data: "2021-10-21"
 orgao: "Conselho Monetário Nacional"
+resumo: "Revoga atos normativos já revogados tacitamente, cujos efeitos tenham se exaurido no tempo ou vigentes, cuja necessidade ou cujo significado não pode ser identificado."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4962"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-21"
 ementa: "Revoga atos normativos já revogados tacitamente, cujos efeitos tenham se exaurido no tempo ou vigentes, cuja necessidade ou cujo significado não pode ser identificado."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4962"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.962
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2651"
+id: "bcb:carta-circular:2651"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2651"
 titulo: "Carta Circular Nº 2.651"
-data_publicacao: "1996-05-31"
+data: "1996-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Sistema de Registro de operacoes de Credito com o Setor publico CADIP Estabelece nova sistematica para registro de informacoes sobre operacoes da modalidade 01 - Adiantamento a depositantes, Exceto Cambio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2651"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-05-31"
 ementa: "Sistema de Registro de operacoes de Credito com o Setor publico CADIP Estabelece nova sistematica para registro de informacoes sobre operacoes da modalidade 01 - Adiantamento a depositantes, Exceto Cambio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2651"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.651
 

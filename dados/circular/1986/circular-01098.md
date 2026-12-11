@@ -1,15 +1,20 @@
 ---
-id: "circular-1098"
+id: "bcb:circular:1098"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1098"
 titulo: "Circular Nº 1.098"
-data_publicacao: "1986-12-16"
+data: "1986-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "RESOLUCAO 1220, DE 24/11/86 - ENCAIXE OBRIGATORIO SOBRE DEPOSITOS DE POUPANCA. EXIGIBILIDADE DE 20% E RECOLHIMENTO MENSAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1098"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-12-16"
 ementa: "RESOLUCAO 1220, DE 24/11/86 - ENCAIXE OBRIGATORIO SOBRE DEPOSITOS DE POUPANCA. EXIGIBILIDADE DE 20% E RECOLHIMENTO MENSAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1098"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.098
 

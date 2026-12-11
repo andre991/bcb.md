@@ -1,15 +1,20 @@
 ---
-id: "circular-3320"
+id: "bcb:circular:3320"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3320"
 titulo: "Circular Nº 3.320"
-data_publicacao: "2006-04-05"
+data: "2006-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os prazos para realização de comprovação de perdas ocorridas em empreendimentos amparados pelo \"Proagro Mais\" Safra 2005/2006."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3320"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-04-05"
 ementa: "Altera os prazos para realização de comprovação de perdas ocorridas em empreendimentos amparados pelo \"Proagro Mais\" Safra 2005/2006."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3320"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.320
 

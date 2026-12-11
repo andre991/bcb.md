@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22229"
+id: "bcb:comunicado:22229"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22229"
 titulo: "Comunicado Nº 22.229"
-data_publicacao: "2012-04-02"
+data: "2012-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a incidência da indisponibilidade sobre os bens de ex-administrador da REGATA ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. - Em liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22229"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-02"
 ementa: "Comunica às instituições financeiras e bolsas de valores a incidência da indisponibilidade sobre os bens de ex-administrador da REGATA ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. - Em liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22229"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.229
 

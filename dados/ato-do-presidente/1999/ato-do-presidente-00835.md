@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-835"
+id: "bcb:ato-do-presidente:835"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "835"
 titulo: "ATO-PRESI N. 000835"
-data_publicacao: "1999-01-20"
+data: "1999-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "I - DECRETAR A INTERVENCAO NA PONTUAL LEASING S.A. ARRENDA- MENTO MERCANTIL (CGC N. 68.271.295/0001-74), COM SEDE EM BARUERI (SP), E"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=835"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-01-20"
 ementa: "I - DECRETAR A INTERVENCAO NA PONTUAL LEASING S.A. ARRENDA- MENTO MERCANTIL (CGC N. 68.271.295/0001-74), COM SEDE EM BARUERI (SP), E"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=835"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000835
 

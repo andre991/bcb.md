@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18439"
+id: "bcb:comunicado:18439"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18439"
 titulo: "COMUNICADO N. 018439"
-data_publicacao: "2009-05-11"
+data: "2009-05-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Grazziotin Financiadora S.A. - Crédito, Financiamento e Investimentos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18439"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-05-11"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Grazziotin Financiadora S.A. - Crédito, Financiamento e Investimentos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18439"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018439
 

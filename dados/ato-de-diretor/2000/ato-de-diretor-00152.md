@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-152"
+id: "bcb:ato-de-diretor:152"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "152"
 titulo: "ATO-DE-DIRETOR N. 000152"
-data_publicacao: "2000-12-22"
+data: "2000-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o INQUERITO a que procedeu na empresa LAVRA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A. - Em Liquidacao Extrajudicial - (CNPJ 61780391/0001-07), com sede em Sao Paulo (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=152"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-22"
 ementa: "arquivar o INQUERITO a que procedeu na empresa LAVRA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A. - Em Liquidacao Extrajudicial - (CNPJ 61780391/0001-07), com sede em Sao Paulo (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=152"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000152
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2536"
+id: "bcb:carta-circular:2536"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2536"
 titulo: "Carta Circular Nº 2.536"
-data_publicacao: "1995-04-20"
+data: "1995-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da diversificacao dos ativos integrantes das carteiras dos fundos de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2536"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-04-20"
 ementa: "Esclarece acerca da diversificacao dos ativos integrantes das carteiras dos fundos de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2536"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.536
 

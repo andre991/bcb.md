@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-511"
+id: "bcb:resolucao-bcb:511"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "511"
 titulo: "Resolução BCB N° 511"
-data_publicacao: "2025-10-08"
+data: "2025-10-08"
 orgao: "Banco Central do Brasil"
+resumo: "Institui a Política de Prevenção e Enfrentamento ao Assédio Moral, ao Assédio Sexual e a Todas as Formas de Discriminação e constitui Comitê de Enfrentamento ao Assédio e à Discriminação no âmbito do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=511"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-08"
 ementa: "Institui a Política de Prevenção e Enfrentamento ao Assédio Moral, ao Assédio Sexual e a Todas as Formas de Discriminação e constitui Comitê de Enfrentamento ao Assédio e à Discriminação no âmbito do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=511"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 511
 

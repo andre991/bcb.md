@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44813"
+id: "bcb:comunicado:44813"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44813"
 titulo: "Comunicado N° 44.813"
-data_publicacao: "2026-03-04"
+data: "2026-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a adaptação dos documentos de remessa de informações especificados pelo Banco Central do Brasil, visando atender ao disposto na Instrução Normativa RFB nº 2.229, de 15 de outubro de 2024, que estabelece o formato alfanumérico para o número identificador do Cadastro Nacional da Pessoa Jurídica."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44813"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-04"
 ementa: "Comunica a adaptação dos documentos de remessa de informações especificados pelo Banco Central do Brasil, visando atender ao disposto na Instrução Normativa RFB nº 2.229, de 15 de outubro de 2024, que estabelece o formato alfanumérico para o número identificador do Cadastro Nacional da Pessoa Jurídica."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44813"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.813
 

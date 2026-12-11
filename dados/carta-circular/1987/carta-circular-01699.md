@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1699"
+id: "bcb:carta-circular:1699"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1699"
 titulo: "Carta Circular Nº 1.699"
-data_publicacao: "1987-08-17"
+data: "1987-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE SOBRE A CONTRIBUICAO DAS INSTITUICOES FINANCEIRAS PARA O FINSOCIAL, COMUNICANDO QUE AS RECEITAS OPERACIONAIS E NAO OPERACIONAIS ESTAO DEFINIDAS NOS RESPECTIVOS PLANOS CONTABEIS, INSTITUIDOS PELO BCB."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1699"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-08-17"
 ementa: "DISPOE SOBRE A CONTRIBUICAO DAS INSTITUICOES FINANCEIRAS PARA O FINSOCIAL, COMUNICANDO QUE AS RECEITAS OPERACIONAIS E NAO OPERACIONAIS ESTAO DEFINIDAS NOS RESPECTIVOS PLANOS CONTABEIS, INSTITUIDOS PELO BCB."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1699"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.699
 

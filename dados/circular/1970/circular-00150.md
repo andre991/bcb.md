@@ -1,15 +1,20 @@
 ---
-id: "circular-150"
+id: "bcb:circular:150"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "150"
 titulo: "Circular Nº 150"
-data_publicacao: "1970-12-24"
+data: "1970-12-24"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas tendo em vista a simplificação de rotinas e a consequente redução dos custos dos serviços bancários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=150"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-12-24"
 ementa: "Baixa normas tendo em vista a simplificação de rotinas e a consequente redução dos custos dos serviços bancários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=150"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 150
 

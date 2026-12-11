@@ -1,15 +1,20 @@
 ---
-id: "circular-7"
+id: "bcb:circular:7"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "7"
 titulo: "Circular Nº 7"
-data_publicacao: "1965-08-19"
+data: "1965-08-19"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas relativas à arrecadação de receitas federais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=7"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1965-08-19"
 ementa: "Baixa normas relativas à arrecadação de receitas federais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=7"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 7
 

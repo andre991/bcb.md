@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4690"
+id: "bcb:comunicado:4690"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4690"
 titulo: "COMUNICADO N. 004690"
-data_publicacao: "1995-07-21"
+data: "1995-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a suspensao do impedimento pa- ra a pratica de operacoes de credito rural e agroindustrial, na forma do MCR 1-6-12 e MCA 1-4-12."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4690"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-07-21"
 ementa: "Comunica a suspensao do impedimento pa- ra a pratica de operacoes de credito rural e agroindustrial, na forma do MCR 1-6-12 e MCA 1-4-12."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4690"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004690
 

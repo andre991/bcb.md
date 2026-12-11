@@ -1,15 +1,20 @@
 ---
-id: "circular-2396"
+id: "bcb:circular:2396"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2396"
 titulo: "Circular Nº 2.396"
-data_publicacao: "1993-12-29"
+data: "1993-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Restabelece as normas que tratam do IPMF e dá nova redação ao art. 10, item II, da Circular nº 2.346, de 26.07.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2396"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-29"
 ementa: "Restabelece as normas que tratam do IPMF e dá nova redação ao art. 10, item II, da Circular nº 2.346, de 26.07.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2396"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.396
 

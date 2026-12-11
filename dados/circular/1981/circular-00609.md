@@ -1,15 +1,20 @@
 ---
-id: "circular-609"
+id: "bcb:circular:609"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "609"
 titulo: "Circular Nº 609"
-data_publicacao: "1981-02-20"
+data: "1981-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "AUTORIZA, EM CARATER EXCEPCIONAL E TRANSITORIO, O DESCONTO DE NOTAS PROMISSORIAS RURAIS RESULTANTES DA VENDA DE BOIS EM PE PARA ABATE AO ABRIGO DAS OBRIGATORIAS, A TAXA DE JUROS DE 35% AO ANO NAS AREAS DA SUDAM OU SUDENE E DE 45% AO ANO NAS DEMAIS REGIOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=609"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-02-20"
 ementa: "AUTORIZA, EM CARATER EXCEPCIONAL E TRANSITORIO, O DESCONTO DE NOTAS PROMISSORIAS RURAIS RESULTANTES DA VENDA DE BOIS EM PE PARA ABATE AO ABRIGO DAS OBRIGATORIAS, A TAXA DE JUROS DE 35% AO ANO NAS AREAS DA SUDAM OU SUDENE E DE 45% AO ANO NAS DEMAIS REGIOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=609"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 609
 

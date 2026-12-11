@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2293"
+id: "bcb:comunicado:2293"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2293"
 titulo: "COMUNICADO N. 002293"
-data_publicacao: "1991-02-01"
+data: "1991-02-01"
 orgao: "Banco Central do Brasil"
+resumo: "CANCELA O COMUNICADO N. 2.288, QUE DI- VULGA OS INDICES DE ATUALIZACAO DOS SALDOS DAS CONTAS DE POUPANCA E O VRF PARA O MES DE FEVEREIRO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2293"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-01"
 ementa: "CANCELA O COMUNICADO N. 2.288, QUE DI- VULGA OS INDICES DE ATUALIZACAO DOS SALDOS DAS CONTAS DE POUPANCA E O VRF PARA O MES DE FEVEREIRO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2293"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002293
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1763"
+id: "bcb:resolucao:1763"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1763"
 titulo: "Resolução Nº 1.763"
-data_publicacao: "1990-10-31"
+data: "1990-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTACAO DECRETO Nº 99.179, DE 15.03.90 DEFINE CONDIÇÕES E REQUISITOS PARA O EXERCÍCIO DE CARGOS DE ÓRGÃOS ESTATUTÁRIOS NAS INSTITUIÇÕES FINANCEIRAS E DEMAIS INSTITUIÇÕES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL DO BRASIL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1763"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-10-31"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTACAO DECRETO Nº 99.179, DE 15.03.90 DEFINE CONDIÇÕES E REQUISITOS PARA O EXERCÍCIO DE CARGOS DE ÓRGÃOS ESTATUTÁRIOS NAS INSTITUIÇÕES FINANCEIRAS E DEMAIS INSTITUIÇÕES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL DO BRASIL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1763"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.763
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2653"
+id: "bcb:resolucao:2653"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2653"
 titulo: "Resolução Nº 2.653"
-data_publicacao: "1999-09-23"
+data: "1999-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida e redefine regras para o contingenciamento do crédito ao setor público."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2653"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-09-23"
 ementa: "Consolida e redefine regras para o contingenciamento do crédito ao setor público."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2653"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.653
 

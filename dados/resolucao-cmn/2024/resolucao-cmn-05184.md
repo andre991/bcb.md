@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5184"
+id: "bcb:resolucao-cmn:5184"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5184"
 titulo: "Resolução CMN N° 5.184"
-data_publicacao: "2024-11-21"
+data: "2024-11-21"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 4.222, de 23 de maio de 2013, e os seus Anexos I e II, que tratam, respectivamente, do Estatuto e do Regulamento do Fundo Garantidor de Créditos – FGC, para incluir, no rol dos instrumentos financeiros objeto da garantia ordinária, a Letra de Crédito do Desenvolvimento – LCD e introduzir aperfeiçoamentos na governança do FGC e na proteção aos depositantes."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5184"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-11-21"
 ementa: "Altera a Resolução nº 4.222, de 23 de maio de 2013, e os seus Anexos I e II, que tratam, respectivamente, do Estatuto e do Regulamento do Fundo Garantidor de Créditos – FGC, para incluir, no rol dos instrumentos financeiros objeto da garantia ordinária, a Letra de Crédito do Desenvolvimento – LCD e introduzir aperfeiçoamentos na governança do FGC e na proteção aos depositantes."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5184"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.184
 

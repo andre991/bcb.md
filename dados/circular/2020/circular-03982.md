@@ -1,15 +1,20 @@
 ---
-id: "circular-3982"
+id: "bcb:circular:3982"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3982"
 titulo: "Circular N° 3.982"
-data_publicacao: "2020-02-06"
+data: "2020-02-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.691, de 16 de dezembro de 2013, para alterar o prazo para pagamento antecipado de importação de máquinas e equipamentos com longo ciclo de produção ou de fabricação sob encomenda."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3982"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-02-06"
 ementa: "Altera a Circular nº 3.691, de 16 de dezembro de 2013, para alterar o prazo para pagamento antecipado de importação de máquinas e equipamentos com longo ciclo de produção ou de fabricação sob encomenda."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3982"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.982
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3438"
+id: "bcb:circular:3438"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3438"
 titulo: "Circular Nº 3.438"
-data_publicacao: "2009-03-02"
+data: "2009-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta a conta Reservas Bancárias e a Conta de Liquidação no Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3438"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-02"
 ementa: "Regulamenta a conta Reservas Bancárias e a Conta de Liquidação no Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3438"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.438
 

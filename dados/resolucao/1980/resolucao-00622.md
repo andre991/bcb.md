@@ -1,15 +1,20 @@
 ---
-id: "resolucao-622"
+id: "bcb:resolucao:622"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "622"
 titulo: "Resolução Nº 622"
-data_publicacao: "1980-06-11"
+data: "1980-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO (PRODUEX) - ALTERACAO DOS CUSTOS - MNI 16-13-7 E 18-8-5 - ALTERACAO DOS ITENS VIII E IX DA RESOLUCAO 602, DE 05/03/80. A CONTRATACAO DAS OPERACOES FICARA SUJEITA A CUSTO TOTAL, AO ANO, IRREAJUSTAVEL NO PRAZO DA OPERACAO E EXIGIVEL NO ATO DA UTILIZACAO DOS RECURSOS, NAO SUPERIOR A SOMA DE JUROS E CORRECAO MONETARIA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=622"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-06-11"
 ementa: "PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO (PRODUEX) - ALTERACAO DOS CUSTOS - MNI 16-13-7 E 18-8-5 - ALTERACAO DOS ITENS VIII E IX DA RESOLUCAO 602, DE 05/03/80. A CONTRATACAO DAS OPERACOES FICARA SUJEITA A CUSTO TOTAL, AO ANO, IRREAJUSTAVEL NO PRAZO DA OPERACAO E EXIGIVEL NO ATO DA UTILIZACAO DOS RECURSOS, NAO SUPERIOR A SOMA DE JUROS E CORRECAO MONETARIA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=622"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 622
 

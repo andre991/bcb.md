@@ -1,15 +1,20 @@
 ---
-id: "circular-75"
+id: "bcb:circular:75"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "75"
 titulo: "Circular Nº 75"
-data_publicacao: "1967-02-10"
+data: "1967-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "INCLUSAO DA ALIENACAO FIDUCIARIA ENTRE AS GARANTIAS ADMITIDAS PARA AS OPERACOES DE CREDITO RURAL, NOS TERMOS DO ARTIGO 30, DO DECRETO 58380, DE 10/03/66."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=75"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-02-10"
 ementa: "INCLUSAO DA ALIENACAO FIDUCIARIA ENTRE AS GARANTIAS ADMITIDAS PARA AS OPERACOES DE CREDITO RURAL, NOS TERMOS DO ARTIGO 30, DO DECRETO 58380, DE 10/03/66."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=75"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 75
 

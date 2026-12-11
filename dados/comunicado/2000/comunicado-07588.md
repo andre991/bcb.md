@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7588"
+id: "bcb:comunicado:7588"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7588"
 titulo: "COMUNICADO N. 007588"
-data_publicacao: "2000-05-31"
+data: "2000-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Define os codigos a serem utilizados no SELIC relativamente as Notas do Tesouro Nacional Serie D (NTN-D) e as Notas do Tesouro Nacional Serie F (NTN-F) que podem ter os respectivos cupons de juros negociados separadamente do principal."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7588"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-05-31"
 ementa: "Define os codigos a serem utilizados no SELIC relativamente as Notas do Tesouro Nacional Serie D (NTN-D) e as Notas do Tesouro Nacional Serie F (NTN-F) que podem ter os respectivos cupons de juros negociados separadamente do principal."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7588"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007588
 

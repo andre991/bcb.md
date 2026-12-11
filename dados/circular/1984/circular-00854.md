@@ -1,15 +1,20 @@
 ---
-id: "circular-854"
+id: "bcb:circular:854"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "854"
 titulo: "Circular Nº 854"
-data_publicacao: "1984-04-06"
+data: "1984-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o crescimento acumulado do saldo das operações das instituições financeiras e sociedades de arrendamento mercantil, classificáveis nas contas discriminadas no anexo da Resolução nº 831/1983 em relação ao mês de abril/1984."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=854"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-04-06"
 ementa: "Dispõe sobre o crescimento acumulado do saldo das operações das instituições financeiras e sociedades de arrendamento mercantil, classificáveis nas contas discriminadas no anexo da Resolução nº 831/1983 em relação ao mês de abril/1984."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=854"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 854
 

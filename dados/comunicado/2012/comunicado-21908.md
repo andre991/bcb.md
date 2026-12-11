@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21908"
+id: "bcb:comunicado:21908"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21908"
 titulo: "Comunicado Nº 21.908"
-data_publicacao: "2012-01-18"
+data: "2012-01-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 19 de janeiro de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21908"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-01-18"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 19 de janeiro de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21908"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 21.908
 

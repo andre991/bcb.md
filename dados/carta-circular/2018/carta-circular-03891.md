@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3891"
+id: "bcb:carta-circular:3891"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3891"
 titulo: "Carta Circular N° 3.891"
-data_publicacao: "2018-07-03"
+data: "2018-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relação das instituições financeiras pertencentes ao \"Grupo A\" e ao \"Grupo B\", para fins do recolhimento compulsório sobre recursos à vista."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3891"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-07-03"
 ementa: "Divulga relação das instituições financeiras pertencentes ao \"Grupo A\" e ao \"Grupo B\", para fins do recolhimento compulsório sobre recursos à vista."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3891"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.891
 

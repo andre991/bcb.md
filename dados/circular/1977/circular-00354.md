@@ -1,15 +1,20 @@
 ---
-id: "circular-354"
+id: "bcb:circular:354"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "354"
 titulo: "Circular Nº 354"
-data_publicacao: "1977-09-14"
+data: "1977-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTO RESTITUIVEL SOBRE IMPORTACOES - ESTABELECE PRAZO MINIMO PARA AS OPERACOES DE CREDITO EXTERNO DESTINADAS AS IMPORTACOES - DEFINE ORGAOS DO GOVERNO FEDERAL AOS QUAIS COMPETE A APROVACAO DAS OPERACOES, EM CADA CASO, NAS RESPECTIVAS AREAS DE ATUACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=354"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-09-14"
 ementa: "RECOLHIMENTO RESTITUIVEL SOBRE IMPORTACOES - ESTABELECE PRAZO MINIMO PARA AS OPERACOES DE CREDITO EXTERNO DESTINADAS AS IMPORTACOES - DEFINE ORGAOS DO GOVERNO FEDERAL AOS QUAIS COMPETE A APROVACAO DAS OPERACOES, EM CADA CASO, NAS RESPECTIVAS AREAS DE ATUACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=354"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 354
 

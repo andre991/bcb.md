@@ -1,15 +1,20 @@
 ---
-id: "circular-3153"
+id: "bcb:circular:3153"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3153"
 titulo: "Circular Nº 3.153"
-data_publicacao: "2002-09-25"
+data: "2002-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e acrescenta dispositivos ao regulamento anexo à Circular 3.105, de 5 de abril de 2002, que trata das operações de Redesconto do Banco Central."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3153"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-25"
 ementa: "Altera e acrescenta dispositivos ao regulamento anexo à Circular 3.105, de 5 de abril de 2002, que trata das operações de Redesconto do Banco Central."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3153"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.153
 

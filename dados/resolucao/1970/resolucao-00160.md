@@ -1,15 +1,20 @@
 ---
-id: "resolucao-160"
+id: "bcb:resolucao:160"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "160"
 titulo: "Resolução Nº 160"
-data_publicacao: "1970-09-10"
+data: "1970-09-10"
 orgao: "Banco Central do Brasil"
+resumo: "RECURSOS ARRECADADOS POR ESTABELECIMENTOS BANCARIOS, EM NOME DO INSTITUTO NACIONAL DA PREVIDENCIA SOCIAL (INPS) E DO FUNDO DE GARANTIA DO TEMPO DE SERVICO (FGTS). PRAZOS PARA TRANSFERENCIAS AO BANCO DO BRASIL S/A."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=160"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-09-10"
 ementa: "RECURSOS ARRECADADOS POR ESTABELECIMENTOS BANCARIOS, EM NOME DO INSTITUTO NACIONAL DA PREVIDENCIA SOCIAL (INPS) E DO FUNDO DE GARANTIA DO TEMPO DE SERVICO (FGTS). PRAZOS PARA TRANSFERENCIAS AO BANCO DO BRASIL S/A."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=160"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 160
 

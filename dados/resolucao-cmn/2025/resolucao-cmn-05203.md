@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5203"
+id: "bcb:resolucao-cmn:5203"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5203"
 titulo: "Resolução CMN N° 5.203"
-data_publicacao: "2025-03-27"
+data: "2025-03-27"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta normas na Seção 1 (Disposições Gerais) do Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf) do Manual de Crédito Rural – MCR para permitir o financiamento da comissão pecuniária exigida para a contratação da garantia do Fundo Garantidor para Investimentos – FGI, na modalidade Programa Emergencial de Acesso a Crédito – Peac, e do Fundo de Aval às Micro e Pequenas Empresas – Fampe, em operações de crédito rural contratadas ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf por cooperativas de produção agropecuária da agricultura familiar enquadradas no MCR 10-6-3."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5203"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-03-27"
 ementa: "Ajusta normas na Seção 1 (Disposições Gerais) do Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf) do Manual de Crédito Rural – MCR para permitir o financiamento da comissão pecuniária exigida para a contratação da garantia do Fundo Garantidor para Investimentos – FGI, na modalidade Programa Emergencial de Acesso a Crédito – Peac, e do Fundo de Aval às Micro e Pequenas Empresas – Fampe, em operações de crédito rural contratadas ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf por cooperativas de produção agropecuária da agricultura familiar enquadradas no MCR 10-6-3."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5203"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.203
 

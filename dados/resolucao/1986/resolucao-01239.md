@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1239"
+id: "bcb:resolucao:1239"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1239"
 titulo: "Resolução Nº 1.239"
-data_publicacao: "1986-12-30"
+data: "1986-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO PARA OS PERCENTUAIS EM VIGOR NA DATA DE 31/12/86, DAS ALIQUOTAS INCIDENTES SOBRE AS OPERACOES DE CAMBIO LIQUIDADAS A PARTIR DE 01/07/87, VINCULADAS A IMPORTACOES DE BENS E SERVICOS, EXCETUADAS AS REFERENTES A IMPORTACAO DE PETROLEO BRUTO E SEUS DERIVADOS, DE QUE TRATA A RESOLUCAO 1238, DE 30/12/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1239"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-12-30"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO PARA OS PERCENTUAIS EM VIGOR NA DATA DE 31/12/86, DAS ALIQUOTAS INCIDENTES SOBRE AS OPERACOES DE CAMBIO LIQUIDADAS A PARTIR DE 01/07/87, VINCULADAS A IMPORTACOES DE BENS E SERVICOS, EXCETUADAS AS REFERENTES A IMPORTACAO DE PETROLEO BRUTO E SEUS DERIVADOS, DE QUE TRATA A RESOLUCAO 1238, DE 30/12/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1239"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.239
 

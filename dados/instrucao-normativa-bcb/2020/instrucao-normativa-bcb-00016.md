@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-16"
+id: "bcb:instrucao-normativa-bcb:16"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "16"
 titulo: "Instrução Normativa BCB N° 16"
-data_publicacao: "2020-09-18"
+data: "2020-09-18"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a integralização e a manutenção de capital pelas instituições de pagamento não sujeitas à autorização de funcionamento ou em processo de autorização de funcionamento pelo Banco Central do Brasil, como requisito necessário para participar do Pix."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=16"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-09-18"
 ementa: "Dispõe sobre a integralização e a manutenção de capital pelas instituições de pagamento não sujeitas à autorização de funcionamento ou em processo de autorização de funcionamento pelo Banco Central do Brasil, como requisito necessário para participar do Pix."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=16"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 16
 

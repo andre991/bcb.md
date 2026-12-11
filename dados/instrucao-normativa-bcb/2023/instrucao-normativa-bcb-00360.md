@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-360"
+id: "bcb:instrucao-normativa-bcb:360"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "360"
 titulo: "Instrução Normativa BCB N° 360"
-data_publicacao: "2023-03-08"
+data: "2023-03-08"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 355, de 17 de fevereiro de 2023, que estabelece os procedimentos para a remessa de informações diárias ao Banco Central do Brasil referentes aos depósitos de poupança, de que trata o art. 2º, inciso II, da Resolução BCB nº 208, de 22 de março de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=360"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-03-08"
 ementa: "Altera a Instrução Normativa BCB nº 355, de 17 de fevereiro de 2023, que estabelece os procedimentos para a remessa de informações diárias ao Banco Central do Brasil referentes aos depósitos de poupança, de que trata o art. 2º, inciso II, da Resolução BCB nº 208, de 22 de março de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=360"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 360
 

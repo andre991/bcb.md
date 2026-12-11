@@ -1,15 +1,20 @@
 ---
-id: "circular-2942"
+id: "bcb:circular:2942"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2942"
 titulo: "Circular Nº 2.942"
-data_publicacao: "1999-10-20"
+data: "1999-10-20"
 orgao: "Banco Central do Brasil"
+resumo: "Restabelece a possibilidade de concessão de autorização para administrar grupos de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2942"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-20"
 ementa: "Restabelece a possibilidade de concessão de autorização para administrar grupos de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2942"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.942
 

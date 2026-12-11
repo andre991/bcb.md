@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4325"
+id: "bcb:resolucao:4325"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4325"
 titulo: "Resolução Nº 4.325"
-data_publicacao: "2014-04-25"
+data: "2014-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta as normas para financiamentos ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4325"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-25"
 ementa: "Ajusta as normas para financiamentos ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4325"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.325
 

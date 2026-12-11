@@ -1,15 +1,20 @@
 ---
-id: "circular-3830"
+id: "bcb:circular:3830"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3830"
 titulo: "Circular N° 3.830"
-data_publicacao: "2017-03-29"
+data: "2017-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.624, de 6 de fevereiro de 2013, que estabelece períodos de entrega da declaração de Capitais Brasileiros no Exterior (CBE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3830"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-03-29"
 ementa: "Altera a Circular nº 3.624, de 6 de fevereiro de 2013, que estabelece períodos de entrega da declaração de Capitais Brasileiros no Exterior (CBE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3830"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.830
 

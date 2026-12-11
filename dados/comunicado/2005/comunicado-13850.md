@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13850"
+id: "bcb:comunicado:13850"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13850"
 titulo: "COMUNICADO N. 013850"
-data_publicacao: "2005-11-10"
+data: "2005-11-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas nomeadas para cargos de administração de Administradoras de Consórcio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13850"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-11-10"
 ementa: "Divulga nomes aprovados de pessoas nomeadas para cargos de administração de Administradoras de Consórcio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13850"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013850
 

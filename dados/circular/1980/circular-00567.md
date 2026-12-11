@@ -1,15 +1,20 @@
 ---
-id: "circular-567"
+id: "bcb:circular:567"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "567"
 titulo: "Circular Nº 567"
-data_publicacao: "1980-09-04"
+data: "1980-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "Enumera municípios do estado da Bahia que foram incluídos entre os amparados pelas medidas especiais divulgadas pela Circular nº 536/1980."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=567"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-09-04"
 ementa: "Enumera municípios do estado da Bahia que foram incluídos entre os amparados pelas medidas especiais divulgadas pela Circular nº 536/1980."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=567"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 567
 

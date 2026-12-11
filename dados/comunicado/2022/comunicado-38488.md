@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38488"
+id: "bcb:comunicado:38488"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38488"
 titulo: "Comunicado N° 38.488"
-data_publicacao: "2022-03-28"
+data: "2022-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições de pagamento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38488"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-28"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições de pagamento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38488"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.488
 

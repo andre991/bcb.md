@@ -1,15 +1,20 @@
 ---
-id: "circular-3012"
+id: "bcb:circular:3012"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3012"
 titulo: "Circular Nº 3.012"
-data_publicacao: "2000-11-06"
+data: "2000-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a identificação e o registro de operações de depósitos em cheque e de liquidação de cheques depositados em outra instituição financeira."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3012"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-11-06"
 ementa: "Dispõe sobre a identificação e o registro de operações de depósitos em cheque e de liquidação de cheques depositados em outra instituição financeira."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3012"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.012
 

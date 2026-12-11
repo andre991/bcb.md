@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1321"
+id: "bcb:ato-do-presidente:1321"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1321"
 titulo: "Ato do Presidente N° 1.321"
-data_publicacao: "2016-05-05"
+data: "2016-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta a liquidação extrajudicial da Estratégia Investimentos S.A. - Corretora de Valores e Câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1321"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-05-05"
 ementa: "Decreta a liquidação extrajudicial da Estratégia Investimentos S.A. - Corretora de Valores e Câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1321"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.321
 

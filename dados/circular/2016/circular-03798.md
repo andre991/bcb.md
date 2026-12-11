@@ -1,15 +1,20 @@
 ---
-id: "circular-3798"
+id: "bcb:circular:3798"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3798"
 titulo: "Circular N° 3.798"
-data_publicacao: "2016-06-20"
+data: "2016-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece prazos de entrega ao Banco Central do Brasil de cédulas e moedas metálicas nacionais tidas como falsas ou de legitimidade duvidosa retidas pelas instituições financeiras e prevê outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3798"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-06-20"
 ementa: "Estabelece prazos de entrega ao Banco Central do Brasil de cédulas e moedas metálicas nacionais tidas como falsas ou de legitimidade duvidosa retidas pelas instituições financeiras e prevê outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3798"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.798
 

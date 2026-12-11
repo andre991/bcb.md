@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3331"
+id: "bcb:carta-circular:3331"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3331"
 titulo: "Carta Circular Nº 3.331"
-data_publicacao: "2008-07-23"
+data: "2008-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a remessa das informações diárias de que trata a Circular nº 3.399, de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3331"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-23"
 ementa: "Estabelece procedimentos para a remessa das informações diárias de que trata a Circular nº 3.399, de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3331"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.331
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25619"
+id: "bcb:comunicado:25619"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25619"
 titulo: "Comunicado Nº 25.619"
-data_publicacao: "2014-04-10"
+data: "2014-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Confederação Nacional das Cooperativas Centrais Unicreds - Unicred do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25619"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-10"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Confederação Nacional das Cooperativas Centrais Unicreds - Unicred do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25619"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.619
 

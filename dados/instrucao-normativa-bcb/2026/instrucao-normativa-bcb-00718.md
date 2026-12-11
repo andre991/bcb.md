@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-718"
+id: "bcb:instrucao-normativa-bcb:718"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "718"
 titulo: "Instrução Normativa BCB N° 718"
-data_publicacao: "2026-04-01"
+data: "2026-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos, documentos, prazos e informações necessários à instrução de pedidos relacionados ao credenciamento e ao descredenciamento de Provedor de Serviços de Tecnologia da Informação – PSTI e à prestação de informações ao Banco Central do Brasil pelo PSTI."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=718"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-01"
 ementa: "Divulga procedimentos, documentos, prazos e informações necessários à instrução de pedidos relacionados ao credenciamento e ao descredenciamento de Provedor de Serviços de Tecnologia da Informação – PSTI e à prestação de informações ao Banco Central do Brasil pelo PSTI."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=718"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 718
 

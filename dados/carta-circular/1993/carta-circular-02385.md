@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2385"
+id: "bcb:carta-circular:2385"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2385"
 titulo: "Carta Circular Nº 2.385"
-data_publicacao: "1993-07-21"
+data: "1993-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA ALTERACAO NO VALOR LIMITE DOS CHEQUES TROCADOS NAS SESSOES ESPECIFICAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2385"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-21"
 ementa: "DIVULGA ALTERACAO NO VALOR LIMITE DOS CHEQUES TROCADOS NAS SESSOES ESPECIFICAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2385"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.385
 

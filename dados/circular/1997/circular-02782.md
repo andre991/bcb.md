@@ -1,15 +1,20 @@
 ---
-id: "circular-2782"
+id: "bcb:circular:2782"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2782"
 titulo: "Circular Nº 2.782"
-data_publicacao: "1997-11-12"
+data: "1997-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta o disposto na Resolução nº 2.441, de 12.11.97, que dispõe sobre a concessão de adiantamentos aos fabricantes de insumos que integrem o processo produtivo, o de montagem e o de embalagem de mercadorias destinadas a exportação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2782"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-12"
 ementa: "Regulamenta o disposto na Resolução nº 2.441, de 12.11.97, que dispõe sobre a concessão de adiantamentos aos fabricantes de insumos que integrem o processo produtivo, o de montagem e o de embalagem de mercadorias destinadas a exportação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2782"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.782
 

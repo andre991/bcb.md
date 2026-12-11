@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1836"
+id: "bcb:resolucao:1836"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1836"
 titulo: "Resolução Nº 1.836"
-data_publicacao: "1991-06-26"
+data: "1991-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA AS ALÍQUOTAS DO IMPOSTO DE EXPORTAÇÃO PARA O SUCO DE LARANJA CONCENTRADO, SUCO DE LARANJA NÃO CONCENTRADO E SUCO DE TANGERINA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1836"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-26"
 ementa: "ALTERA AS ALÍQUOTAS DO IMPOSTO DE EXPORTAÇÃO PARA O SUCO DE LARANJA CONCENTRADO, SUCO DE LARANJA NÃO CONCENTRADO E SUCO DE TANGERINA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1836"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.836
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3307"
+id: "bcb:circular:3307"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3307"
 titulo: "Circular Nº 3.307"
-data_publicacao: "2005-12-30"
+data: "2005-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Seção 1 do Capítulo 5 do Título 1 do Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI), que trata da posição de câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3307"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-12-30"
 ementa: "Altera a Seção 1 do Capítulo 5 do Título 1 do Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI), que trata da posição de câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3307"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.307
 

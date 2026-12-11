@@ -1,15 +1,20 @@
 ---
-id: "circular-563"
+id: "bcb:circular:563"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "563"
 titulo: "Circular Nº 563"
-data_publicacao: "1980-08-18"
+data: "1980-08-18"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas sobre a obrigatoriedade de medição das lavouras, nos casos de pedidos de cobertura do Proagro, nas operações que menciona."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=563"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-08-18"
 ementa: "Baixa normas sobre a obrigatoriedade de medição das lavouras, nos casos de pedidos de cobertura do Proagro, nas operações que menciona."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=563"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 563
 

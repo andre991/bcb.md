@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4259"
+id: "bcb:comunicado:4259"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4259"
 titulo: "COMUNICADO N. 004259"
-data_publicacao: "1994-11-01"
+data: "1994-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais - TR relativas aos dias 29, 30 e 31 de outubro de 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4259"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-01"
 ementa: "Divulga as taxas referenciais - TR relativas aos dias 29, 30 e 31 de outubro de 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4259"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004259
 

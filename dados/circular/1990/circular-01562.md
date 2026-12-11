@@ -1,15 +1,20 @@
 ---
-id: "circular-1562"
+id: "bcb:circular:1562"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1562"
 titulo: "Circular Nº 1.562"
-data_publicacao: "1990-01-04"
+data: "1990-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES COMPROMISSADAS - LIMITES OPERACIONAIS - ALTERACAO DOS CRITERIOS DE APURACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1562"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-01-04"
 ementa: "OPERACOES COMPROMISSADAS - LIMITES OPERACIONAIS - ALTERACAO DOS CRITERIOS DE APURACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1562"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.562
 

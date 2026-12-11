@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27690"
+id: "bcb:comunicado:27690"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27690"
 titulo: "Comunicado Nº 27.690"
-data_publicacao: "2015-04-22"
+data: "2015-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito Livre Admissão de Associados Pioneira da Serra Gaúcha - Sicredi Pioneira RS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27690"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-22"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito Livre Admissão de Associados Pioneira da Serra Gaúcha - Sicredi Pioneira RS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27690"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.690
 

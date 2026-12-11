@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26949"
+id: "bcb:comunicado:26949"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26949"
 titulo: "Comunicado Nº 26.949"
-data_publicacao: "2014-12-17"
+data: "2014-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a decretação da liquidação extrajudicial da Fluxo Corretora de Câmbio S.A., a nomeação do respectivo liquidante e a indisponibilidade dos bens dos controladores e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26949"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-17"
 ementa: "Comunica a decretação da liquidação extrajudicial da Fluxo Corretora de Câmbio S.A., a nomeação do respectivo liquidante e a indisponibilidade dos bens dos controladores e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26949"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.949
 

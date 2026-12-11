@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1665"
+id: "bcb:carta-circular:1665"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1665"
 titulo: "Carta Circular Nº 1.665"
-data_publicacao: "1987-07-07"
+data: "1987-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUI NORMAS E ESCLARECIMENTOS COMPLEMENTARES, RELATIVOS AOS ASSUNTOS DELIBERADOS EM ASSEMBLEIA GERAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1665"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-07-07"
 ementa: "INSTITUI NORMAS E ESCLARECIMENTOS COMPLEMENTARES, RELATIVOS AOS ASSUNTOS DELIBERADOS EM ASSEMBLEIA GERAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1665"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.665
 

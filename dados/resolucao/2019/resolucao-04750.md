@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4750"
+id: "bcb:resolucao:4750"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4750"
 titulo: "Resolução N° 4.750"
-data_publicacao: "2019-08-29"
+data: "2019-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 1.655, de 26 de outubro de 1989, e a Resolução nº 1.120, de 4 de abril de 1986, para incluir a atividade de empréstimo de títulos e valores mobiliários no objeto social das sociedades corretoras de títulos e valores mobiliários e das sociedades distribuidoras de títulos e valores mobiliários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4750"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-29"
 ementa: "Altera a Resolução nº 1.655, de 26 de outubro de 1989, e a Resolução nº 1.120, de 4 de abril de 1986, para incluir a atividade de empréstimo de títulos e valores mobiliários no objeto social das sociedades corretoras de títulos e valores mobiliários e das sociedades distribuidoras de títulos e valores mobiliários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4750"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.750
 

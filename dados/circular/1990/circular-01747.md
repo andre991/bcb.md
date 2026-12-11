@@ -1,15 +1,20 @@
 ---
-id: "circular-1747"
+id: "bcb:circular:1747"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1747"
 titulo: "Circular Nº 1.747"
-data_publicacao: "1990-06-05"
+data: "1990-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDOS DE APLICACOES DE CURTO PRAZO - APLICACOES EM LETRAS DO TESOURO NACIONAL - POSSIBILIDADE DE COMPUTO NO LIMITE MINIMO DE QUE TRATA A ALINEA \"A\" DO ITEM 1 DA CIRCULAR 1411, DE 29/12/88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1747"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-06-05"
 ementa: "FUNDOS DE APLICACOES DE CURTO PRAZO - APLICACOES EM LETRAS DO TESOURO NACIONAL - POSSIBILIDADE DE COMPUTO NO LIMITE MINIMO DE QUE TRATA A ALINEA \"A\" DO ITEM 1 DA CIRCULAR 1411, DE 29/12/88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1747"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.747
 

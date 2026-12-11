@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21130"
+id: "bcb:comunicado:21130"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21130"
 titulo: "COMUNICADO N. 021130"
-data_publicacao: "2011-06-01"
+data: "2011-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Central das Cooperativas de Crédito Mútuo do Rio Grande do Sul - CECRERS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21130"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-01"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Central das Cooperativas de Crédito Mútuo do Rio Grande do Sul - CECRERS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21130"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021130
 

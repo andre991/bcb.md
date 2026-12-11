@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4727"
+id: "bcb:resolucao:4727"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4727"
 titulo: "Resolução N° 4.727"
-data_publicacao: "2019-06-27"
+data: "2019-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Define as Taxas de Juros do Crédito Rural (TCR) a serem aplicadas às operações contratadas a partir de 1º de julho de 2019."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4727"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-06-27"
 ementa: "Define as Taxas de Juros do Crédito Rural (TCR) a serem aplicadas às operações contratadas a partir de 1º de julho de 2019."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4727"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.727
 

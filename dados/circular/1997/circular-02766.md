@@ -1,15 +1,20 @@
 ---
-id: "circular-2766"
+id: "bcb:circular:2766"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2766"
 titulo: "Circular Nº 2.766"
-data_publicacao: "1997-07-03"
+data: "1997-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a constituição e o funcionamento de grupos de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2766"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-07-03"
 ementa: "Dispõe sobre a constituição e o funcionamento de grupos de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2766"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.766
 

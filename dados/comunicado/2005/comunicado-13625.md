@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13625"
+id: "bcb:comunicado:13625"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13625"
 titulo: "COMUNICADO N. 013625"
-data_publicacao: "2005-08-16"
+data: "2005-08-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa nomeada para cargo de administração de Administradora de Consórcio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13625"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-08-16"
 ementa: "Divulga nome aprovado de pessoa nomeada para cargo de administração de Administradora de Consórcio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13625"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013625
 

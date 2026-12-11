@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-552"
+id: "bcb:ato-do-presidente:552"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "552"
 titulo: "ATO-PRESI N. 000552"
-data_publicacao: "1996-07-10"
+data: "1996-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, pelo prazo de 06 (seis) meses, o regime de intervencao, decretado por Ato PRESI N. 462, de 11.01.96, publicado no Diario Ofi- cial da Uniao de 12.01.96, na ARATU EMPREENDIMENTOS E CORRETAGEM DE SEGUROS LTDA. (CGC n. 13.515.846/0001-06), com sede em Salvador (BA)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=552"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-07-10"
 ementa: "prorrogar, pelo prazo de 06 (seis) meses, o regime de intervencao, decretado por Ato PRESI N. 462, de 11.01.96, publicado no Diario Ofi- cial da Uniao de 12.01.96, na ARATU EMPREENDIMENTOS E CORRETAGEM DE SEGUROS LTDA. (CGC n. 13.515.846/0001-06), com sede em Salvador (BA)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=552"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000552
 

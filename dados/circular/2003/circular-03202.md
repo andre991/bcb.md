@@ -1,15 +1,20 @@
 ---
-id: "circular-3202"
+id: "bcb:circular:3202"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3202"
 titulo: "Circular Nº 3.202"
-data_publicacao: "2003-08-29"
+data: "2003-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios para a aplicação e o registro contábil de recursos coletados dos subscritores de cotas de grupos de consórcio em formação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3202"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-08-29"
 ementa: "Estabelece critérios para a aplicação e o registro contábil de recursos coletados dos subscritores de cotas de grupos de consórcio em formação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3202"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.202
 

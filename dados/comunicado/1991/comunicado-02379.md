@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2379"
+id: "bcb:comunicado:2379"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2379"
 titulo: "COMUNICADO N. 002379"
-data_publicacao: "1991-04-30"
+data: "1991-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE QUANTO A TRANSFERENCIA, AO BANCO CENTRAL DO BRASIL, DE ATRIBUICOES RELATIVAS AS OPERACOES DE CONSORCIO E DEFINE AREAS DE JURISDICAO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2379"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-30"
 ementa: "ESCLARECE QUANTO A TRANSFERENCIA, AO BANCO CENTRAL DO BRASIL, DE ATRIBUICOES RELATIVAS AS OPERACOES DE CONSORCIO E DEFINE AREAS DE JURISDICAO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2379"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002379
 

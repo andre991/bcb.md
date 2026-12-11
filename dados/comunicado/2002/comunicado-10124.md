@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10124"
+id: "bcb:comunicado:10124"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10124"
 titulo: "COMUNICADO N. 010124"
-data_publicacao: "2002-09-20"
+data: "2002-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alterações no Manual de Contingência, de que trata a Carta- Circular 3.040, de 30 de agosto de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10124"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-20"
 ementa: "Comunica alterações no Manual de Contingência, de que trata a Carta- Circular 3.040, de 30 de agosto de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10124"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010124
 

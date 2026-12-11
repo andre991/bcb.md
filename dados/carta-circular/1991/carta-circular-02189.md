@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2189"
+id: "bcb:carta-circular:2189"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2189"
 titulo: "Carta Circular Nº 2.189"
-data_publicacao: "1991-07-24"
+data: "1991-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE A CONSTITUICAO DE PROVISAO PARA DESVALORIZACAO DE TITULOS DE RENDA FIXA PARA OS FUNDOS DE INVESTIMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2189"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-24"
 ementa: "ESCLARECE SOBRE A CONSTITUICAO DE PROVISAO PARA DESVALORIZACAO DE TITULOS DE RENDA FIXA PARA OS FUNDOS DE INVESTIMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2189"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.189
 

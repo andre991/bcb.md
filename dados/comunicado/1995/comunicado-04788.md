@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4788"
+id: "bcb:comunicado:4788"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4788"
 titulo: "COMUNICADO N. 004788"
-data_publicacao: "1995-09-26"
+data: "1995-09-26"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4788"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-26"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4788"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004788
 

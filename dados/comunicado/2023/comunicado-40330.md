@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40330"
+id: "bcb:comunicado:40330"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40330"
 titulo: "Comunicado N° 40.330"
-data_publicacao: "2023-06-26"
+data: "2023-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Calendário das Reuniões Ordinárias do Comitê de Política Monetária (Copom) para o ano de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40330"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-06-26"
 ementa: "Divulga o Calendário das Reuniões Ordinárias do Comitê de Política Monetária (Copom) para o ano de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40330"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.330
 

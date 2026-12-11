@@ -1,14 +1,18 @@
 ---
-id: "comunicado-20588"
+id: "bcb:comunicado:20588"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20588"
 titulo: "COMUNICADO N. 020588"
-data_publicacao: "2011-02-10"
+data: "2011-02-10"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20588"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-10"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20588"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020588
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-242"
+id: "bcb:carta-circular:242"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "242"
 titulo: "Carta Circular Nº 242"
-data_publicacao: "1977-11-18"
+data: "1977-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE SOBRE O PLANO DE REVIGORAMENTO DE CAFEZAIS - 1977/1978, AUTORIZANDO A CONCESSAO DE CREDITOS PARA AQUISICAO DE FERTILIZANTES NECESSARIOS A CAFEZAIS EM FORMACAO COM RECURSOS DO \"PLANO DE RENOVACAO\" NA REGIAO QUE ESPECIFICA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=242"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-11-18"
 ementa: "DISPOE SOBRE O PLANO DE REVIGORAMENTO DE CAFEZAIS - 1977/1978, AUTORIZANDO A CONCESSAO DE CREDITOS PARA AQUISICAO DE FERTILIZANTES NECESSARIOS A CAFEZAIS EM FORMACAO COM RECURSOS DO \"PLANO DE RENOVACAO\" NA REGIAO QUE ESPECIFICA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=242"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 242
 

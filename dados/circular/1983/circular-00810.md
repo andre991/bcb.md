@@ -1,15 +1,20 @@
 ---
-id: "circular-810"
+id: "bcb:circular:810"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "810"
 titulo: "Circular Nº 810"
-data_publicacao: "1983-08-15"
+data: "1983-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUICOES FINANCEIRAS E DEMAIS INSTITUICOES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL DO BRASIL - CORRECAO MONETARIA DE AUMENTO DE CAPITAL EM ESPECIE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=810"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-08-15"
 ementa: "INSTITUICOES FINANCEIRAS E DEMAIS INSTITUICOES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL DO BRASIL - CORRECAO MONETARIA DE AUMENTO DE CAPITAL EM ESPECIE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=810"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 810
 

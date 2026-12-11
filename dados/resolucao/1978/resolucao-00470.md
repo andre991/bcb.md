@@ -1,15 +1,20 @@
 ---
-id: "resolucao-470"
+id: "bcb:resolucao:470"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "470"
 titulo: "Resolução Nº 470"
-data_publicacao: "1978-04-25"
+data: "1978-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDOS FISCAIS DE INVESTIMENTO - DECRETO-LEI 157, DE 10/02/67. PROJETO ELABORADO POR FUNCIONARIO DO BANCO CENTRAL E DA COMISSAO DE VALORES MOBILIARIOS, JA LEVADO A APRECIACAO DA COMEC ALTERACOES NA REGULAMENTACAO. SUGESTOES DO CONSELHEIRO JOSE CARLOS MORAES ABREU."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=470"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-04-25"
 ementa: "FUNDOS FISCAIS DE INVESTIMENTO - DECRETO-LEI 157, DE 10/02/67. PROJETO ELABORADO POR FUNCIONARIO DO BANCO CENTRAL E DA COMISSAO DE VALORES MOBILIARIOS, JA LEVADO A APRECIACAO DA COMEC ALTERACOES NA REGULAMENTACAO. SUGESTOES DO CONSELHEIRO JOSE CARLOS MORAES ABREU."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=470"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 470
 

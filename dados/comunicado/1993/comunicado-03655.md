@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3655"
+id: "bcb:comunicado:3655"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3655"
 titulo: "COMUNICADO N. 003655"
-data_publicacao: "1993-12-29"
+data: "1993-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 25, 26 E 27 DE DEZEMBRO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3655"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-29"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 25, 26 E 27 DE DEZEMBRO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3655"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003655
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2849"
+id: "bcb:resolucao:2849"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2849"
 titulo: "Resolução Nº 2.849"
-data_publicacao: "2001-06-29"
+data: "2001-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de prazo adicional para pagamento de financiamentos amparados por recursos do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2849"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-29"
 ementa: "Dispõe sobre concessão de prazo adicional para pagamento de financiamentos amparados por recursos do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2849"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.849
 

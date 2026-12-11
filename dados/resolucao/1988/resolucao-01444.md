@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1444"
+id: "bcb:resolucao:1444"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1444"
 titulo: "Resolução Nº 1.444"
-data_publicacao: "1988-01-05"
+data: "1988-01-05"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA FINANCEIRO DA HABITACAO (SFH) - FINANCIAMENTOS HABITACIONAIS. FUNDO DE APOIO A PRODUCAO DE HABITACOES PARA A POPULACAO DE BAIXA RENDA (FAHBRE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1444"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-01-05"
 ementa: "SISTEMA FINANCEIRO DA HABITACAO (SFH) - FINANCIAMENTOS HABITACIONAIS. FUNDO DE APOIO A PRODUCAO DE HABITACOES PARA A POPULACAO DE BAIXA RENDA (FAHBRE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1444"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.444
 

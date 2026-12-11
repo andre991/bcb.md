@@ -1,15 +1,20 @@
 ---
-id: "resolucao-862"
+id: "bcb:resolucao:862"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "862"
 titulo: "Resolução Nº 862"
-data_publicacao: "1983-11-03"
+data: "1983-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - REDUCAO PARA ZERO DA ALIQUOTA DO IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS TITULOS E VALORES MOBILIARIOS (IOF), INCIDENTE NA LIQUIDACAO DAS OPERACOES DE CAMBIO DE IMPORTACOES DE SORGO DESTINADAS A REGULARIZAR A OFERTA NACIONAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=862"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-11-03"
 ementa: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - REDUCAO PARA ZERO DA ALIQUOTA DO IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS TITULOS E VALORES MOBILIARIOS (IOF), INCIDENTE NA LIQUIDACAO DAS OPERACOES DE CAMBIO DE IMPORTACOES DE SORGO DESTINADAS A REGULARIZAR A OFERTA NACIONAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=862"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 862
 

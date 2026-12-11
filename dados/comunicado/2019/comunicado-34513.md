@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34513"
+id: "bcb:comunicado:34513"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34513"
 titulo: "Comunicado N° 34.513"
-data_publicacao: "2019-10-24"
+data: "2019-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34513"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-24"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34513"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.513
 

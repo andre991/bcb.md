@@ -1,15 +1,20 @@
 ---
-id: "circular-3128"
+id: "bcb:circular:3128"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3128"
 titulo: "Circular Nº 3.128"
-data_publicacao: "2002-06-24"
+data: "2002-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine as regras do encaixe obrigatório sobre recursos de depósitos de poupança."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3128"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-24"
 ementa: "Redefine as regras do encaixe obrigatório sobre recursos de depósitos de poupança."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3128"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.128
 

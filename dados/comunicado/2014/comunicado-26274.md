@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26274"
+id: "bcb:comunicado:26274"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26274"
 titulo: "Comunicado Nº 26.274"
-data_publicacao: "2014-08-08"
+data: "2014-08-08"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários o levantamento da indisponibilidade de bens de ex-administrador da RURAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. (CNPJ nº 17.360.777/0001-60)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26274"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-08-08"
 ementa: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários o levantamento da indisponibilidade de bens de ex-administrador da RURAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. (CNPJ nº 17.360.777/0001-60)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26274"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.274
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-741"
+id: "bcb:resolucao:741"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "741"
 titulo: "Resolução Nº 741"
-data_publicacao: "1982-06-16"
+data: "1982-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS EM MOEDAS ESTRANGEIRA - RESOLUCOES 532, DE 23/06/77 E 588, DE 07/12/79 - ALTERACOES NA REGULAMENTACAO QUANTO AOS DEPOSITOS CONSTITUIDOS POR TOMADORES DE EMPRESTIMOS EXTERNOS SOB A LEI 4131, DE DE 03/09/62."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=741"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-06-16"
 ementa: "DEPOSITOS EM MOEDAS ESTRANGEIRA - RESOLUCOES 532, DE 23/06/77 E 588, DE 07/12/79 - ALTERACOES NA REGULAMENTACAO QUANTO AOS DEPOSITOS CONSTITUIDOS POR TOMADORES DE EMPRESTIMOS EXTERNOS SOB A LEI 4131, DE DE 03/09/62."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=741"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 741
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5171"
+id: "bcb:resolucao-cmn:5171"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5171"
 titulo: "Resolução CMN N° 5.171"
-data_publicacao: "2024-08-29"
+data: "2024-08-29"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a metodologia de cálculo e a forma de aplicação da taxa legal, de que trata o art. 406 da Lei nº 10.406, de 10 de janeiro de 2002 – Código Civil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5171"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-08-29"
 ementa: "Dispõe sobre a metodologia de cálculo e a forma de aplicação da taxa legal, de que trata o art. 406 da Lei nº 10.406, de 10 de janeiro de 2002 – Código Civil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5171"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.171
 

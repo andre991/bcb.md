@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4359"
+id: "bcb:comunicado:4359"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4359"
 titulo: "COMUNICADO N. 004359"
-data_publicacao: "1994-12-26"
+data: "1994-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a retificacao de nomes e/ou CPFs de mutuarios impedidos para a pra- tica de credito rural e agroindustrial"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4359"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-26"
 ementa: "Comunica a retificacao de nomes e/ou CPFs de mutuarios impedidos para a pra- tica de credito rural e agroindustrial"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4359"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004359
 

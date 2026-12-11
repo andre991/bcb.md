@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24773"
+id: "bcb:comunicado:24773"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24773"
 titulo: "Comunicado Nº 24.773"
-data_publicacao: "2013-11-04"
+data: "2013-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24773"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-11-04"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24773"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.773
 

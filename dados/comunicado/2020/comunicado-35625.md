@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35625"
+id: "bcb:comunicado:35625"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35625"
 titulo: "Comunicado N° 35.625"
-data_publicacao: "2020-05-04"
+data: "2020-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Resultado das operações compromissadas - Comunicado 35.599"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35625"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-04"
 ementa: "Resultado das operações compromissadas - Comunicado 35.599"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35625"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.625
 

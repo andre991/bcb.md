@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9599"
+id: "bcb:comunicado:9599"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9599"
 titulo: "COMUNICADO N. 009599"
-data_publicacao: "2002-06-11"
+data: "2002-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Bilbao Vizcaya Argentaria Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9599"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-11"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Bilbao Vizcaya Argentaria Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9599"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009599
 

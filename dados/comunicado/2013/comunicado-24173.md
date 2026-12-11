@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24173"
+id: "bcb:comunicado:24173"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24173"
 titulo: "Comunicado Nº 24.173"
-data_publicacao: "2013-07-09"
+data: "2013-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 06, 07 e 08 de julho de 2013."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24173"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-07-09"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 06, 07 e 08 de julho de 2013."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24173"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.173
 

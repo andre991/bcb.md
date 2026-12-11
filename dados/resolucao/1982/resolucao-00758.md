@@ -1,15 +1,20 @@
 ---
-id: "resolucao-758"
+id: "bcb:resolucao:758"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "758"
 titulo: "Resolução Nº 758"
-data_publicacao: "1982-08-12"
+data: "1982-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUZ PARA ZERO A ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO FECHADAS PARA PAGAMENTO DE IMPORTACAO DE MAQUINAS E EQUIPAMENTOS E MATERIAIS SEM SIMILAR NACIONAL DESTINADOS A EMISSORAS DE RADIO E TELEVISAO QUANDO PARA USO PROPRIO DO IMPORTADOR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=758"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-08-12"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUZ PARA ZERO A ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO FECHADAS PARA PAGAMENTO DE IMPORTACAO DE MAQUINAS E EQUIPAMENTOS E MATERIAIS SEM SIMILAR NACIONAL DESTINADOS A EMISSORAS DE RADIO E TELEVISAO QUANDO PARA USO PROPRIO DO IMPORTADOR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=758"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 758
 

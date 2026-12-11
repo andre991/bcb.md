@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28568"
+id: "bcb:comunicado:28568"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28568"
 titulo: "Comunicado N° 28.568"
-data_publicacao: "2015-10-02"
+data: "2015-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Global Exchange do Brasil Sociedade Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28568"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-02"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Global Exchange do Brasil Sociedade Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28568"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.568
 

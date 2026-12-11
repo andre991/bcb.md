@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3605"
+id: "bcb:resolucao:3605"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3605"
 titulo: "Resolução Nº 3.605"
-data_publicacao: "2008-08-29"
+data: "2008-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos relativos ao registro contábil das reservas de capital e reservas de lucros, bem como de lucros ou prejuízos acumulados, por parte de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3605"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-08-29"
 ementa: "Estabelece procedimentos relativos ao registro contábil das reservas de capital e reservas de lucros, bem como de lucros ou prejuízos acumulados, por parte de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3605"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.605
 

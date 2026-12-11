@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1618"
+id: "bcb:resolucao:1618"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1618"
 titulo: "Resolução Nº 1.618"
-data_publicacao: "1989-07-26"
+data: "1989-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "ARROZ IRRIGADO - DETERMINA QUE AS INSTITUICOES FINANCEIRAS CONCEDAM PRAZO DE ESPERA DE ATE 10/08/89, PARA LIQUIDACAO DOS FINANCIAMENTOS DA LAVOURA DE ARROZ IRRIGADO, VENCIDOS OU VINCENDOS, SEM PREJUIZO DE SUBSEQUENTE PRORROGACAO EM CADA CASO, SE NECESSARIO, NA FORMA DO MCR 2-7-9."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1618"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-07-26"
 ementa: "ARROZ IRRIGADO - DETERMINA QUE AS INSTITUICOES FINANCEIRAS CONCEDAM PRAZO DE ESPERA DE ATE 10/08/89, PARA LIQUIDACAO DOS FINANCIAMENTOS DA LAVOURA DE ARROZ IRRIGADO, VENCIDOS OU VINCENDOS, SEM PREJUIZO DE SUBSEQUENTE PRORROGACAO EM CADA CASO, SE NECESSARIO, NA FORMA DO MCR 2-7-9."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1618"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.618
 

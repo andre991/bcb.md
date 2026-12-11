@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1909"
+id: "bcb:resolucao:1909"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1909"
 titulo: "Resolução Nº 1.909"
-data_publicacao: "1992-02-26"
+data: "1992-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "INCLUI AS OPERAÇÕES DE MERCADO INTERBANCÁRIO DE CÂMBIO NO LIMITE ADICIONAL DE ENDIVIDAMENTO PREVISTO NO ITEM II DA RESOLUÇÃO Nº 1.556, DE 22.12.88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1909"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-02-26"
 ementa: "INCLUI AS OPERAÇÕES DE MERCADO INTERBANCÁRIO DE CÂMBIO NO LIMITE ADICIONAL DE ENDIVIDAMENTO PREVISTO NO ITEM II DA RESOLUÇÃO Nº 1.556, DE 22.12.88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1909"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.909
 

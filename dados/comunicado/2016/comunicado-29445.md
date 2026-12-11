@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29445"
+id: "bcb:comunicado:29445"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29445"
 titulo: "Comunicado N° 29.445"
-data_publicacao: "2016-05-03"
+data: "2016-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos aos dias 30 de abril e 01 e 02 de maio de 2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29445"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-05-03"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos aos dias 30 de abril e 01 e 02 de maio de 2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29445"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.445
 

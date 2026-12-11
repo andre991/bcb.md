@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2086"
+id: "bcb:comunicado:2086"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2086"
 titulo: "COMUNICADO N. 002086"
-data_publicacao: "1990-04-25"
+data: "1990-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "DEFINE AS OPERACOES OBJETO DE DEPOSI- TO NO BANCO CENTRAL SOB O REGIME INS- TITUIDO PELA RESOLUCAO N. 1.564, DE 16.01.89, NOS TERMOS DAS CIRCULARES N. 1.422, DE 16.01.89, E N. 1.686, DE 20.04.90."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2086"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-25"
 ementa: "DEFINE AS OPERACOES OBJETO DE DEPOSI- TO NO BANCO CENTRAL SOB O REGIME INS- TITUIDO PELA RESOLUCAO N. 1.564, DE 16.01.89, NOS TERMOS DAS CIRCULARES N. 1.422, DE 16.01.89, E N. 1.686, DE 20.04.90."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2086"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002086
 

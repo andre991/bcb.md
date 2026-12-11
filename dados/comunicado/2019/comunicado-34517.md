@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34517"
+id: "bcb:comunicado:34517"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34517"
 titulo: "Comunicado N° 34.517"
-data_publicacao: "2019-10-24"
+data: "2019-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda conjugado com leilão de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic, para fins de rolagem do vencimento de 4/11/2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34517"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-24"
 ementa: "Divulga a realização de leilão de venda conjugado com leilão de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic, para fins de rolagem do vencimento de 4/11/2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34517"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.517
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3937"
+id: "bcb:circular:3937"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3937"
 titulo: "Circular N° 3.937"
-data_publicacao: "2019-04-04"
+data: "2019-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos para registro contábil de remuneração do capital pelas administradoras de consórcio e instituições de pagamento e altera documento do Plano Contábil das Instituições do Sistema Financeiro Nacional."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3937"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-04"
 ementa: "Dispõe sobre os procedimentos para registro contábil de remuneração do capital pelas administradoras de consórcio e instituições de pagamento e altera documento do Plano Contábil das Instituições do Sistema Financeiro Nacional."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3937"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.937
 

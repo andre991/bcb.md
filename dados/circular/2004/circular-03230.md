@@ -1,15 +1,20 @@
 ---
-id: "circular-3230"
+id: "bcb:circular:3230"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3230"
 titulo: "Circular Nº 3.230"
-data_publicacao: "2004-03-25"
+data: "2004-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentosrelativos à remessa de regimentos internos de cooperativas centrais de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3230"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-03-25"
 ementa: "Estabelece procedimentosrelativos à remessa de regimentos internos de cooperativas centrais de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3230"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.230
 

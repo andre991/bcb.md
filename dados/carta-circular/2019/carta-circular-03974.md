@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3974"
+id: "bcb:carta-circular:3974"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3974"
 titulo: "Carta Circular N° 3.974"
-data_publicacao: "2019-09-11"
+data: "2019-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Leiaute e as Instruções de Preenchimento do Documento 3050 - Estatísticas Agregadas de Crédito e Arrendamento Mercantil, de que tratam a Circular nº 3.870, de 19 de dezembro de 2017, e a Carta Circular nº 3.869, de 19 de março de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3974"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-09-11"
 ementa: "Altera o Leiaute e as Instruções de Preenchimento do Documento 3050 - Estatísticas Agregadas de Crédito e Arrendamento Mercantil, de que tratam a Circular nº 3.870, de 19 de dezembro de 2017, e a Carta Circular nº 3.869, de 19 de março de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3974"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.974
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35467"
+id: "bcb:comunicado:35467"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35467"
 titulo: "Comunicado N° 35.467"
-data_publicacao: "2020-04-03"
+data: "2020-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35467"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-03"
 ementa: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35467"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.467
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-606"
+id: "bcb:circular:606"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "606"
 titulo: "Circular Nº 606"
-data_publicacao: "1981-02-12"
+data: "1981-02-12"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas complementares necessárias à execução do programa de financiamento de produtos exportáveis."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=606"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-02-12"
 ementa: "Baixa normas complementares necessárias à execução do programa de financiamento de produtos exportáveis."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=606"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 606
 

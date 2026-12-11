@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41020"
+id: "bcb:comunicado:41020"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41020"
 titulo: "Comunicado N° 41.020"
-data_publicacao: "2023-12-13"
+data: "2023-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 14 de dezembro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41020"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-12-13"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 14 de dezembro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41020"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.020
 

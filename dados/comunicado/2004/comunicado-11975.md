@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11975"
+id: "bcb:comunicado:11975"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11975"
 titulo: "COMUNICADO N. 011975"
-data_publicacao: "2004-03-17"
+data: "2004-03-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa SELIC, a partir de 18 de março de 2004."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11975"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-03-17"
 ementa: "Divulga a meta para a Taxa SELIC, a partir de 18 de março de 2004."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11975"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011975
 

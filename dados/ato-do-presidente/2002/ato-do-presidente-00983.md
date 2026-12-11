@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-983"
+id: "bcb:ato-do-presidente:983"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "983"
 titulo: "ATO-PRESI N. 000983"
-data_publicacao: "2002-08-01"
+data: "2002-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da ASSOREDE ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. (CNPJ 55.757.587/0001 70), com sede em Araçatuba (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=983"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-01"
 ementa: "I - decretar a liquidação extrajudicial da ASSOREDE ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. (CNPJ 55.757.587/0001 70), com sede em Araçatuba (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=983"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000983
 

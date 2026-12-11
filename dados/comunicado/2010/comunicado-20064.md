@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20064"
+id: "bcb:comunicado:20064"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20064"
 titulo: "COMUNICADO N. 020064"
-data_publicacao: "2010-08-24"
+data: "2010-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Comerciantes de Confecções do Norte do Paraná - Sicoob Norte do Paraná, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20064"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-24"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Comerciantes de Confecções do Norte do Paraná - Sicoob Norte do Paraná, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20064"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020064
 

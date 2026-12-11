@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2309"
+id: "bcb:carta-circular:2309"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2309"
 titulo: "Carta Circular Nº 2.309"
-data_publicacao: "1992-08-28"
+data: "1992-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA E DIVULGA O DEMONSTRATIVO DE CONTROLE DO CUMPRIMENTO DA EXIGIBILIDADE DE APLICACOES EM CREDITO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2309"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-08-28"
 ementa: "ALTERA E DIVULGA O DEMONSTRATIVO DE CONTROLE DO CUMPRIMENTO DA EXIGIBILIDADE DE APLICACOES EM CREDITO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2309"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.309
 

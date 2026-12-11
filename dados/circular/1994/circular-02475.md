@@ -1,15 +1,20 @@
 ---
-id: "circular-2475"
+id: "bcb:circular:2475"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2475"
 titulo: "Circular Nº 2.475"
-data_publicacao: "1994-09-01"
+data: "1994-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine regras acerca do recolhimento do encaixe obrigatório sobre os recursos captados pelas entidades integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2475"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-01"
 ementa: "Redefine regras acerca do recolhimento do encaixe obrigatório sobre os recursos captados pelas entidades integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2475"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.475
 

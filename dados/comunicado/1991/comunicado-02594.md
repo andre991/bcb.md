@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2594"
+id: "bcb:comunicado:2594"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2594"
 titulo: "COMUNICADO N. 002594"
-data_publicacao: "1991-11-12"
+data: "1991-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA A SE- REM APLICADOS NO PERIODO DE 14 A 28 DE NOVEMBRO DE 1991 E NOS DIAS 01 E 02 DE DEZEMBRO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2594"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-12"
 ementa: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA A SE- REM APLICADOS NO PERIODO DE 14 A 28 DE NOVEMBRO DE 1991 E NOS DIAS 01 E 02 DE DEZEMBRO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2594"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002594
 

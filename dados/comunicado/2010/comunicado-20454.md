@@ -1,14 +1,18 @@
 ---
-id: "comunicado-20454"
+id: "bcb:comunicado:20454"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20454"
 titulo: "COMUNICADO N. 020454"
-data_publicacao: "2010-12-30"
+data: "2010-12-30"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20454"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-30"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20454"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020454
 

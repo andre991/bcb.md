@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2785"
+id: "bcb:resolucao:2785"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2785"
 titulo: "Resolução Nº 2.785"
-data_publicacao: "2000-10-18"
+data: "2000-10-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivos dos Regulamentos anexos às Resoluções nºs 454, de 1977, e 1.657, de 1989, que disciplinam os procedimentos a serem observados na instauração de Inquérito Administrativo e de Processo Administrativo pela Comissão de Valores Mobiliários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2785"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-10-18"
 ementa: "Altera dispositivos dos Regulamentos anexos às Resoluções nºs 454, de 1977, e 1.657, de 1989, que disciplinam os procedimentos a serem observados na instauração de Inquérito Administrativo e de Processo Administrativo pela Comissão de Valores Mobiliários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2785"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.785
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-335"
+id: "bcb:resolucao:335"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "335"
 titulo: "Resolução Nº 335"
-data_publicacao: "1975-08-05"
+data: "1975-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas referentes a um benefício pecuniário concedido, na forma que indica, aos tomadores de financiamentos externos para importação e de empréstimos em moeda estrangeira."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=335"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-08-05"
 ementa: "Baixa normas referentes a um benefício pecuniário concedido, na forma que indica, aos tomadores de financiamentos externos para importação e de empréstimos em moeda estrangeira."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=335"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 335
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2651"
+id: "bcb:resolucao:2651"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2651"
 titulo: "Resolução Nº 2.651"
-data_publicacao: "1999-09-23"
+data: "1999-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a aquisição de ações de empresas vinculadas a fundo com finalidade previdenciária de Estados, Distrito Federal ou Municípios por instituição financeira federal."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2651"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-09-23"
 ementa: "Dispõe sobre a aquisição de ações de empresas vinculadas a fundo com finalidade previdenciária de Estados, Distrito Federal ou Municípios por instituição financeira federal."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2651"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.651
 

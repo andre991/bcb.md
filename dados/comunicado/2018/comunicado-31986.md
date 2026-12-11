@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31986"
+id: "bcb:comunicado:31986"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31986"
 titulo: "Comunicado N° 31.986"
-data_publicacao: "2018-05-07"
+data: "2018-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da BOCOM BBM Corretora de Câmbio e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31986"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-07"
 ementa: "Divulga Declaração de Propósito de responsabilidade da BOCOM BBM Corretora de Câmbio e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31986"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.986
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-108"
+id: "bcb:ato-de-diretor:108"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "108"
 titulo: "ATO-DE-DIRETOR N. 000108"
-data_publicacao: "1998-11-10"
+data: "1998-11-10"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o INQUERITO a que procedeu na empresa BMD LEASING S.A. ARRENDAMENTO MERCANTIL (CGC n. 46.521.357/0001-16), em liquidacao extrajudicial, com sede em Sao Caetano do Sul (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=108"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-11-10"
 ementa: "arquivar o INQUERITO a que procedeu na empresa BMD LEASING S.A. ARRENDAMENTO MERCANTIL (CGC n. 46.521.357/0001-16), em liquidacao extrajudicial, com sede em Sao Caetano do Sul (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=108"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000108
 

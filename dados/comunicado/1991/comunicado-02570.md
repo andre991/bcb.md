@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2570"
+id: "bcb:comunicado:2570"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2570"
 titulo: "COMUNICADO N. 002570"
-data_publicacao: "1991-10-31"
+data: "1991-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS FATORES DIARIOS DE REMUNERA- CAO DOS SALDOS EM CRUZADOS NOVOS PARA OS DIAS 02, 03, 04 E 05 DE NOVEMBRO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2570"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-31"
 ementa: "DIVULGA OS FATORES DIARIOS DE REMUNERA- CAO DOS SALDOS EM CRUZADOS NOVOS PARA OS DIAS 02, 03, 04 E 05 DE NOVEMBRO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2570"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002570
 

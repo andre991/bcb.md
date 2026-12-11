@@ -1,15 +1,20 @@
 ---
-id: "circular-3932"
+id: "bcb:circular:3932"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3932"
 titulo: "Circular N° 3.932"
-data_publicacao: "2019-02-14"
+data: "2019-02-14"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivos do Regulamento do Sistema de Informações Banco Central (Sisbacen), anexo à Circular nº 3.913, de 5 de setembro de 2018, para atribuir ao Departamento de Tecnologia da Informação a responsabilidade pela alteração e divulgação de tabela contendo os serviços e os valores do Sisbacen."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3932"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-02-14"
 ementa: "Altera dispositivos do Regulamento do Sistema de Informações Banco Central (Sisbacen), anexo à Circular nº 3.913, de 5 de setembro de 2018, para atribuir ao Departamento de Tecnologia da Informação a responsabilidade pela alteração e divulgação de tabela contendo os serviços e os valores do Sisbacen."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3932"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.932
 

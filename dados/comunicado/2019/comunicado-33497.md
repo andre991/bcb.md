@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33497"
+id: "bcb:comunicado:33497"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33497"
 titulo: "Comunicado N° 33.497"
-data_publicacao: "2019-05-02"
+data: "2019-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33497"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-05-02"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33497"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.497
 

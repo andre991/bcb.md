@@ -1,15 +1,20 @@
 ---
-id: "circular-2111"
+id: "bcb:circular:2111"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2111"
 titulo: "Circular Nº 2.111"
-data_publicacao: "1991-12-30"
+data: "1991-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE SOBRE A REMESSA DE INFORMACOES RELATIVAS A QUITACAO DE CONTRATOS DE FINANCIAMENTO HABITACIONAL COM COBERTURA DO FUNDO DE COMPENSACAO DE VARIACOES SALARIAIS (FCVS) AO BANCO CENTRAL - PROPOE A INSTITUICAO DOS MAPAS DEMONSTRATIVOS SFH - CONTRATOS COM COBERTURA FCVS E SFH - FCVS - CENSO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2111"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-30"
 ementa: "DISPOE SOBRE A REMESSA DE INFORMACOES RELATIVAS A QUITACAO DE CONTRATOS DE FINANCIAMENTO HABITACIONAL COM COBERTURA DO FUNDO DE COMPENSACAO DE VARIACOES SALARIAIS (FCVS) AO BANCO CENTRAL - PROPOE A INSTITUICAO DOS MAPAS DEMONSTRATIVOS SFH - CONTRATOS COM COBERTURA FCVS E SFH - FCVS - CENSO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2111"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.111
 

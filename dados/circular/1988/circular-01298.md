@@ -1,15 +1,20 @@
 ---
-id: "circular-1298"
+id: "bcb:circular:1298"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1298"
 titulo: "Circular Nº 1.298"
-data_publicacao: "1988-03-08"
+data: "1988-03-08"
 orgao: "Banco Central do Brasil"
+resumo: "DEMONSTRATIVOS - DISPENSA DE REMESSA AO BANCO CENTRAL. PROPOE A REVOGACAO DOS NORMATIVOS QUE INSTITUCIONALIZARAM OS DEMONSTRATIVOS CADOC, CIRCULAR 1100, DE 22/12/86, E CARTAS-CIRCULARES 208 E 209, AMBAS DE 19/01/77, E 1626 DE 14/05/87, COM A CONSEQUENTE DISPENSA DA REMESSA DOS MESMOS A ESTE ORGAO, A PARTIR DA POSICAO DE NOVEMBRO DE 1987, INCLUSIVE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1298"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-03-08"
 ementa: "DEMONSTRATIVOS - DISPENSA DE REMESSA AO BANCO CENTRAL. PROPOE A REVOGACAO DOS NORMATIVOS QUE INSTITUCIONALIZARAM OS DEMONSTRATIVOS CADOC, CIRCULAR 1100, DE 22/12/86, E CARTAS-CIRCULARES 208 E 209, AMBAS DE 19/01/77, E 1626 DE 14/05/87, COM A CONSEQUENTE DISPENSA DA REMESSA DOS MESMOS A ESTE ORGAO, A PARTIR DA POSICAO DE NOVEMBRO DE 1987, INCLUSIVE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1298"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.298
 

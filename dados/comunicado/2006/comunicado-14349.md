@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14349"
+id: "bcb:comunicado:14349"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14349"
 titulo: "COMUNICADO N. 014349"
-data_publicacao: "2006-04-04"
+data: "2006-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Sucesso S/A Crédito, Financiamento e Investimento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14349"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-04-04"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Sucesso S/A Crédito, Financiamento e Investimento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14349"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014349
 

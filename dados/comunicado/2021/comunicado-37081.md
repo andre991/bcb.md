@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37081"
+id: "bcb:comunicado:37081"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37081"
 titulo: "Comunicado N° 37.081"
-data_publicacao: "2021-04-30"
+data: "2021-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Fator de Inflação Implícita (FII) aplicável às operações de crédito rural com recursos controlados para o período de 1º de julho de 2021 a 30 de junho de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37081"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-04-30"
 ementa: "Divulga o Fator de Inflação Implícita (FII) aplicável às operações de crédito rural com recursos controlados para o período de 1º de julho de 2021 a 30 de junho de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37081"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.081
 

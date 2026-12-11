@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1276"
+id: "bcb:ato-do-presidente:1276"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1276"
 titulo: "Ato do Presidente Nº 1.276"
-data_publicacao: "2014-07-29"
+data: "2014-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Declara cessada a liquidação extrajudicial da Vega S.A. Corretora de Câmbio e Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1276"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-07-29"
 ementa: "Declara cessada a liquidação extrajudicial da Vega S.A. Corretora de Câmbio e Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1276"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente Nº 1.276
 

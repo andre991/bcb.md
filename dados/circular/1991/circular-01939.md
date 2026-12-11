@@ -1,15 +1,20 @@
 ---
-id: "circular-1939"
+id: "bcb:circular:1939"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1939"
 titulo: "Circular Nº 1.939"
-data_publicacao: "1991-04-17"
+data: "1991-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta as disposições da Lei nº 8.004, de 14.03.90, que trata das transferências de financiamento e quitações de saldo devedor no âmbito do Sistema Financeiro da Habitação (SFH), da Lei nº 8.088, de 31.10.90, que autoriza a utilização de cruzados novos nos pagamentos da espécie, e da Lei nº 8.100, de 05.12.90, que disciplina a cobertura do Fundo de Compensação de Variações Salariais (FCVS)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1939"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-17"
 ementa: "Regulamenta as disposições da Lei nº 8.004, de 14.03.90, que trata das transferências de financiamento e quitações de saldo devedor no âmbito do Sistema Financeiro da Habitação (SFH), da Lei nº 8.088, de 31.10.90, que autoriza a utilização de cruzados novos nos pagamentos da espécie, e da Lei nº 8.100, de 05.12.90, que disciplina a cobertura do Fundo de Compensação de Variações Salariais (FCVS)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1939"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.939
 

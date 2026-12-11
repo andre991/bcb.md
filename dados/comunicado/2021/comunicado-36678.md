@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36678"
+id: "bcb:comunicado:36678"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36678"
 titulo: "Comunicado N° 36.678"
-data_publicacao: "2021-01-25"
+data: "2021-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36678"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-01-25"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36678"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.678
 

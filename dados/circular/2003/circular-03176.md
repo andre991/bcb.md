@@ -1,15 +1,20 @@
 ---
-id: "circular-3176"
+id: "bcb:circular:3176"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3176"
 titulo: "Circular Nº 3.176"
-data_publicacao: "2003-02-05"
+data: "2003-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos para o cancelamento da autorização para funcionamento das instituições que especifica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3176"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-02-05"
 ementa: "Dispõe sobre os procedimentos para o cancelamento da autorização para funcionamento das instituições que especifica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3176"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.176
 

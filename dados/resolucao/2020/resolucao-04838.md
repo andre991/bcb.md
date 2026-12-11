@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4838"
+id: "bcb:resolucao:4838"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4838"
 titulo: "Resolução N° 4.838"
-data_publicacao: "2020-07-21"
+data: "2020-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre operações de crédito contratadas no âmbito do Programa de Capital de Giro para Preservação de Empresas pelas instituições que especifica."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4838"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-07-21"
 ementa: "Dispõe sobre operações de crédito contratadas no âmbito do Programa de Capital de Giro para Preservação de Empresas pelas instituições que especifica."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4838"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.838
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4022"
+id: "bcb:resolucao:4022"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4022"
 titulo: "Resolução Nº 4.022"
-data_publicacao: "2011-10-13"
+data: "2011-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.759, de 9 de julho de 2009, para redistribuir recursos e estabelecer condições para a concessão de financiamentos passíveis de subvenção econômica pela União ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES), destinados a capital de giro e investimento de sociedades empresariais, empresários individuais e pessoas físicas ou jurídicas caracterizadas como produtores rurais, localizados em Municípios atingidos por desastres naturais que tiverem a situação de emergência ou estado de calamidade pública reconhecidos pelo Poder Executivo federal, nos termos da Lei n° 12.340, de 1° de dezembro de 2010."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4022"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-10-13"
 ementa: "Altera a Resolução nº 3.759, de 9 de julho de 2009, para redistribuir recursos e estabelecer condições para a concessão de financiamentos passíveis de subvenção econômica pela União ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES), destinados a capital de giro e investimento de sociedades empresariais, empresários individuais e pessoas físicas ou jurídicas caracterizadas como produtores rurais, localizados em Municípios atingidos por desastres naturais que tiverem a situação de emergência ou estado de calamidade pública reconhecidos pelo Poder Executivo federal, nos termos da Lei n° 12.340, de 1° de dezembro de 2010."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4022"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.022
 

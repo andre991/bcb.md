@@ -1,15 +1,20 @@
 ---
-id: "circular-1242"
+id: "bcb:circular:1242"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1242"
 titulo: "Circular Nº 1.242"
-data_publicacao: "1987-10-22"
+data: "1987-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "MCR 12-2 - CREDITO A COOPERATIVAS PARA FORNECIMENTO A COOPERADOS CLASSIFICADOS COMO MINI E PEQUENOS PRODUTORES - SIMPLIFICACAO DA SISTEMATICA VIGENTE PARA COMPUTO DESSAS OPERACOES PARA CUMPRIMENTO DE EXIGIBILIDADE - MCR 18-2-11 A 18-2-12."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1242"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-10-22"
 ementa: "MCR 12-2 - CREDITO A COOPERATIVAS PARA FORNECIMENTO A COOPERADOS CLASSIFICADOS COMO MINI E PEQUENOS PRODUTORES - SIMPLIFICACAO DA SISTEMATICA VIGENTE PARA COMPUTO DESSAS OPERACOES PARA CUMPRIMENTO DE EXIGIBILIDADE - MCR 18-2-11 A 18-2-12."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1242"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.242
 

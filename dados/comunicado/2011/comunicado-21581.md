@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21581"
+id: "bcb:comunicado:21581"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21581"
 titulo: "COMUNICADO N. 021581"
-data_publicacao: "2011-10-14"
+data: "2011-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar autorização para administrar grupo de consórcio, concedida à empresa Consórcio Nacional OK Planalto S/C Ltda., em consonância com o disposto nos incisos I e II e no § 1º do artigo 19 da Circular nº 3.433, de 3 de fevereiro de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21581"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-10-14"
 ementa: "Divulga intenção de cancelar autorização para administrar grupo de consórcio, concedida à empresa Consórcio Nacional OK Planalto S/C Ltda., em consonância com o disposto nos incisos I e II e no § 1º do artigo 19 da Circular nº 3.433, de 3 de fevereiro de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21581"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021581
 

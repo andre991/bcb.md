@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8559"
+id: "bcb:comunicado:8559"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8559"
 titulo: "COMUNICADO N. 008559"
-data_publicacao: "2001-06-20"
+data: "2001-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica mensagens para teste no Sistema de Pagamentos Brasileiro no período de 25 a 29.06.2001"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8559"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-20"
 ementa: "Comunica mensagens para teste no Sistema de Pagamentos Brasileiro no período de 25 a 29.06.2001"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8559"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008559
 

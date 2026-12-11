@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16078"
+id: "bcb:comunicado:16078"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16078"
 titulo: "COMUNICADO N. 016078"
-data_publicacao: "2007-09-10"
+data: "2007-09-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Companhia de Arrendamento Mercantil Renault do Brasil e na Companhia de Crédito, Financiamento e Investimento Renault do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16078"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-09-10"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Companhia de Arrendamento Mercantil Renault do Brasil e na Companhia de Crédito, Financiamento e Investimento Renault do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16078"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016078
 

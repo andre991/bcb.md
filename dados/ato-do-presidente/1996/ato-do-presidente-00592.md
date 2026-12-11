@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-592"
+id: "bcb:ato-do-presidente:592"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "592"
 titulo: "ATO-PRESI N. 000592"
-data_publicacao: "1996-11-20"
+data: "1996-11-20"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, pelo prazo de 06 (seis) meses, o regime de intervencao decretado pelo Ato PRESI N. 532, de 24.05.96, publicado no Diario Oficial da Uniao de 28.05.96, na BANORTE LEASING - ARRENDAMENTO MER- CANTIL S.A. (CGC n. 34.260.158/0001-12), com sede em Barueri (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=592"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-11-20"
 ementa: "prorrogar, pelo prazo de 06 (seis) meses, o regime de intervencao decretado pelo Ato PRESI N. 532, de 24.05.96, publicado no Diario Oficial da Uniao de 28.05.96, na BANORTE LEASING - ARRENDAMENTO MER- CANTIL S.A. (CGC n. 34.260.158/0001-12), com sede em Barueri (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=592"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000592
 

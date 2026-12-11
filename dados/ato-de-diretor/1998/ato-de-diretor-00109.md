@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-109"
+id: "bcb:ato-de-diretor:109"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "109"
 titulo: "ATO-DE-DIRETOR N. 000109"
-data_publicacao: "1998-11-10"
+data: "1998-11-10"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o INQUERITO a que procedeu na empresa BMD S.A. CREDITO, FINANCIAMENTO E INVESTIMENTOS (CGC n. 60.863.230/0001-06), em liquidacao extrajudicial, com sede em Sao Paulo (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=109"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-11-10"
 ementa: "arquivar o INQUERITO a que procedeu na empresa BMD S.A. CREDITO, FINANCIAMENTO E INVESTIMENTOS (CGC n. 60.863.230/0001-06), em liquidacao extrajudicial, com sede em Sao Paulo (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=109"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000109
 

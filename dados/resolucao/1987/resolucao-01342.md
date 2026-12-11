@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1342"
+id: "bcb:resolucao:1342"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1342"
 titulo: "Resolução Nº 1.342"
-data_publicacao: "1987-06-15"
+data: "1987-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "DECRETO-LEI 2335, DE 12/06/87 - FATORES DE DEFLACAO - DIVULGA A TABELA DE FATORES DE CONVERSAO A SEREM UTILIZADOS NA FORMA DO ARTIGO 13 DO DECRETO-LEI 2335, DE 12/06/87, NO PERIODO DE 16/06 A A 15/07/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1342"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-06-15"
 ementa: "DECRETO-LEI 2335, DE 12/06/87 - FATORES DE DEFLACAO - DIVULGA A TABELA DE FATORES DE CONVERSAO A SEREM UTILIZADOS NA FORMA DO ARTIGO 13 DO DECRETO-LEI 2335, DE 12/06/87, NO PERIODO DE 16/06 A A 15/07/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1342"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.342
 

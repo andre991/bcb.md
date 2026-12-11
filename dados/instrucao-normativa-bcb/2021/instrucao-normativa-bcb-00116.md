@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-116"
+id: "bcb:instrucao-normativa-bcb:116"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "116"
 titulo: "Instrução Normativa BCB N° 116"
-data_publicacao: "2021-06-23"
+data: "2021-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os títulos e subtítulos do Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif), utilizados como base de cálculo das contribuições ordinárias, especiais e adicionais das instituições associadas ao Fundo Garantidor de Crédito (FGC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=116"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-23"
 ementa: "Divulga os títulos e subtítulos do Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif), utilizados como base de cálculo das contribuições ordinárias, especiais e adicionais das instituições associadas ao Fundo Garantidor de Crédito (FGC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=116"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 116
 

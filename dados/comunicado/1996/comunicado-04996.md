@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4996"
+id: "bcb:comunicado:4996"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4996"
 titulo: "COMUNICADO N. 004996"
-data_publicacao: "1996-02-07"
+data: "1996-02-07"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores,decretacao da inter- vencao na empresa ECONOMICO S.A. EM- PREENDIMENTOS, nomeacao do respectivo interventor e incidencia de indisponi- bilidade sobre os bens dos ex-adminis- tradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4996"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-07"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores,decretacao da inter- vencao na empresa ECONOMICO S.A. EM- PREENDIMENTOS, nomeacao do respectivo interventor e incidencia de indisponi- bilidade sobre os bens dos ex-adminis- tradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4996"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004996
 

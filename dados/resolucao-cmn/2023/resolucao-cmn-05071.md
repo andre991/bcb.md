@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5071"
+id: "bcb:resolucao-cmn:5071"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5071"
 titulo: "Resolução CMN N° 5.071"
-data_publicacao: "2023-04-26"
+data: "2023-04-26"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre o cheque, as consequências de seu uso indevido e as condições para seu fornecimento ao cliente pelas instituições financeiras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5071"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-04-26"
 ementa: "Dispõe sobre o cheque, as consequências de seu uso indevido e as condições para seu fornecimento ao cliente pelas instituições financeiras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5071"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.071
 

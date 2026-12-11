@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-436"
+id: "bcb:ato-de-diretor:436"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "436"
 titulo: "ATO-DE-DIRETOR N. 000436"
-data_publicacao: "2011-11-10"
+data: "2011-11-10"
 orgao: "Banco Central do Brasil"
+resumo: "Fica prorrogado por 60 (sessenta) dias, a contar de 16.11.2011, o prazo para conclusão do inquérito instaurado na empresa TEVECAR ADMINISTRAÇÃO LTDA. - em Liquidação Extrajudicial (CNPJ: 44.495.851/0001-28), com sede em Bariri (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=436"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-11-10"
 ementa: "Fica prorrogado por 60 (sessenta) dias, a contar de 16.11.2011, o prazo para conclusão do inquérito instaurado na empresa TEVECAR ADMINISTRAÇÃO LTDA. - em Liquidação Extrajudicial (CNPJ: 44.495.851/0001-28), com sede em Bariri (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=436"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000436
 

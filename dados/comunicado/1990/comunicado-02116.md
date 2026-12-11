@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2116"
+id: "bcb:comunicado:2116"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2116"
 titulo: "COMUNICADO N. 002116"
-data_publicacao: "1990-06-06"
+data: "1990-06-06"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O EXTRAVIO DE CERTIFICADOS"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2116"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-06-06"
 ementa: "COMUNICA O EXTRAVIO DE CERTIFICADOS"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2116"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002116
 

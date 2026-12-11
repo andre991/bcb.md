@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19994"
+id: "bcb:comunicado:19994"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19994"
 titulo: "COMUNICADO N. 019994"
-data_publicacao: "2010-08-04"
+data: "2010-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituição financeira sediada no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19994"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-04"
 ementa: "Divulga nome de representante de instituição financeira sediada no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19994"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019994
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-17"
+id: "bcb:resolucao:17"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "17"
 titulo: "Resolução Nº 17"
-data_publicacao: "1966-02-17"
+data: "1966-02-17"
 orgao: "Banco Central do Brasil"
+resumo: "ISENCAO DE QUOTA DE CONTRIBUICAO DE 20% INCIDENTE SOBRE CAMBIAIS RESULTANTES DA EXPORTACAO DE CARNE BOVINA ORIGINARIA DO ESTADO DO RIO GRANDE DO SUL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=17"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-02-17"
 ementa: "ISENCAO DE QUOTA DE CONTRIBUICAO DE 20% INCIDENTE SOBRE CAMBIAIS RESULTANTES DA EXPORTACAO DE CARNE BOVINA ORIGINARIA DO ESTADO DO RIO GRANDE DO SUL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=17"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 17
 

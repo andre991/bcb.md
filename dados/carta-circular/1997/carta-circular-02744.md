@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2744"
+id: "bcb:carta-circular:2744"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2744"
 titulo: "Carta Circular Nº 2.744"
-data_publicacao: "1997-06-23"
+data: "1997-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece a respeito da utilizacao de Carta de Anuencia como documento comprobatorio da relacao contratual entre o proprietario da terra e o beneficiario do credito, de que trata o art. 4. da Resolucao n. 2.200, de 21.09.95."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2744"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-23"
 ementa: "Esclarece a respeito da utilizacao de Carta de Anuencia como documento comprobatorio da relacao contratual entre o proprietario da terra e o beneficiario do credito, de que trata o art. 4. da Resolucao n. 2.200, de 21.09.95."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2744"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.744
 

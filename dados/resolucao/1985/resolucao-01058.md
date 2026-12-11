@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1058"
+id: "bcb:resolucao:1058"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1058"
 titulo: "Resolução Nº 1.058"
-data_publicacao: "1985-10-30"
+data: "1985-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece que os bancos comerciais poderão atuar, a título de prestação de serviços, na distribuição pública de valores mobiliários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1058"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-10-30"
 ementa: "Estabelece que os bancos comerciais poderão atuar, a título de prestação de serviços, na distribuição pública de valores mobiliários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1058"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.058
 

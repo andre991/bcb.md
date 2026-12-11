@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1132"
+id: "bcb:ato-do-presidente:1132"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1132"
 titulo: "ATO-PRESI N. 001132"
-data_publicacao: "2007-08-16"
+data: "2007-08-16"
 orgao: "Banco Central do Brasil"
+resumo: "I) declarar cessada a liquidação extrajudicial a que foi submetida pelo Ato PRESI 1.097, de 09.06.2005, publicado no Diário Oficial da União de 10.06.2005, a GARANTIA ADMINISTRADORA DE CONSÓRCIO S/C LTDA. (CNPJ 40.201.931/0001-72), com sede em Criciúma (SC);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1132"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-08-16"
 ementa: "I) declarar cessada a liquidação extrajudicial a que foi submetida pelo Ato PRESI 1.097, de 09.06.2005, publicado no Diário Oficial da União de 10.06.2005, a GARANTIA ADMINISTRADORA DE CONSÓRCIO S/C LTDA. (CNPJ 40.201.931/0001-72), com sede em Criciúma (SC);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1132"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001132
 

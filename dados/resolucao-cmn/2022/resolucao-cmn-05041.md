@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5041"
+id: "bcb:resolucao-cmn:5041"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5041"
 titulo: "Resolução CMN N° 5.041"
-data_publicacao: "2022-10-20"
+data: "2022-10-20"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 4.995, de 24 de março de 2022, que revisa e consolida as normas que dispõem sobre o limite máximo para o montante das operações de crédito com órgãos e entidades do setor público e o limite global anual de crédito aos órgãos e entidades do setor público, a serem observados pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5041"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-10-20"
 ementa: "Altera a Resolução CMN nº 4.995, de 24 de março de 2022, que revisa e consolida as normas que dispõem sobre o limite máximo para o montante das operações de crédito com órgãos e entidades do setor público e o limite global anual de crédito aos órgãos e entidades do setor público, a serem observados pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5041"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.041
 

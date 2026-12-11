@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32601"
+id: "bcb:comunicado:32601"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32601"
 titulo: "Comunicado N° 32.601"
-data_publicacao: "2018-09-28"
+data: "2018-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Crédit Agricole Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32601"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-09-28"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Crédit Agricole Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32601"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.601
 

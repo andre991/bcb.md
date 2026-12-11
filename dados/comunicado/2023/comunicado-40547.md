@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40547"
+id: "bcb:comunicado:40547"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40547"
 titulo: "Comunicado N° 40.547"
-data_publicacao: "2023-08-17"
+data: "2023-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em assumir a condição de controlador de administradora de consórcio, conforme consta do pedido de transferência de controle de 10 de agosto de 2023 (PE 249543)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40547"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-08-17"
 ementa: "Divulga nome de pessoa com interesse em assumir a condição de controlador de administradora de consórcio, conforme consta do pedido de transferência de controle de 10 de agosto de 2023 (PE 249543)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40547"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.547
 

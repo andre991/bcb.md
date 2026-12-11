@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37749"
+id: "bcb:comunicado:37749"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37749"
 titulo: "Comunicado N° 37.749"
-data_publicacao: "2021-10-01"
+data: "2021-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em integrar o grupo de controle de Sociedade de Crédito Direto"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37749"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-01"
 ementa: "Divulga nome de pessoa com interesse em integrar o grupo de controle de Sociedade de Crédito Direto"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37749"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.749
 

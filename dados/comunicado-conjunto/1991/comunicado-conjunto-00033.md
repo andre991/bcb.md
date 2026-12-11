@@ -1,14 +1,18 @@
 ---
-id: "comunicado-conjunto-33"
+id: "bcb:comunicado-conjunto:33"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado Conjunto"
 numero: "33"
 titulo: "COMUNICADO-CONJUNTO N. 000033"
-data_publicacao: "1991-04-25"
+data: "1991-04-25"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado%20Conjunto&numero=33"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-25"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado%20Conjunto&numero=33"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO-CONJUNTO N. 000033
 

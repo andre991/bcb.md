@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3487"
+id: "bcb:carta-circular:3487"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3487"
 titulo: "Carta Circular Nº 3.487"
-data_publicacao: "2011-02-15"
+data: "2011-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para comprovação de perdas no âmbito do Programa de Garantia da Atividade Agropecuária(Proagro), relativamente a empreendimentos implantados em municípios do Estado do Rio de Janeiro atingidos por chuvas excessivas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3487"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-15"
 ementa: "Estabelece procedimentos para comprovação de perdas no âmbito do Programa de Garantia da Atividade Agropecuária(Proagro), relativamente a empreendimentos implantados em municípios do Estado do Rio de Janeiro atingidos por chuvas excessivas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3487"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.487
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3820"
+id: "bcb:carta-circular:3820"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3820"
 titulo: "Carta Circular N° 3.820"
-data_publicacao: "2017-05-17"
+data: "2017-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Especifica as mensagens a que se refere a Circular nº 3.832, de 11 de maio de 2017."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3820"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-05-17"
 ementa: "Especifica as mensagens a que se refere a Circular nº 3.832, de 11 de maio de 2017."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3820"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.820
 

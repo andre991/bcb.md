@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1201"
+id: "bcb:ato-do-presidente:1201"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1201"
 titulo: "ATO-PRESI N. 001201"
-data_publicacao: "2011-09-15"
+data: "2011-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "Art. 1º Fica decretada a intervenção na Oboé Crédito, Financiamento e Investimento S.A., CNPJ 01.432.688/0001-41, com sede na cidade de Fortaleza (CE)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1201"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-15"
 ementa: "Art. 1º Fica decretada a intervenção na Oboé Crédito, Financiamento e Investimento S.A., CNPJ 01.432.688/0001-41, com sede na cidade de Fortaleza (CE)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1201"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001201
 

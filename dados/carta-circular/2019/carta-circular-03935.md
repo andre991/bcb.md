@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3935"
+id: "bcb:carta-circular:3935"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3935"
 titulo: "Carta Circular N° 3.935"
-data_publicacao: "2019-02-25"
+data: "2019-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Cria e exclui rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional para registro de remuneração do capital."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3935"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-02-25"
 ementa: "Cria e exclui rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional para registro de remuneração do capital."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3935"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.935
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13041"
+id: "bcb:comunicado:13041"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13041"
 titulo: "COMUNICADO N. 013041"
-data_publicacao: "2005-02-28"
+data: "2005-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito dos Empresários de Telêmaco Borba - Sicoob Centro Leste"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13041"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-02-28"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito dos Empresários de Telêmaco Borba - Sicoob Centro Leste"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13041"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013041
 

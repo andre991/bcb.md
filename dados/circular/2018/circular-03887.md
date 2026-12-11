@@ -1,15 +1,20 @@
 ---
-id: "circular-3887"
+id: "bcb:circular:3887"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3887"
 titulo: "Circular N° 3.887"
-data_publicacao: "2018-03-26"
+data: "2018-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece limites máximos para a tarifa de intercâmbio nos arranjos de pagamento domésticos, de compra e de conta de depósito à vista."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3887"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-26"
 ementa: "Estabelece limites máximos para a tarifa de intercâmbio nos arranjos de pagamento domésticos, de compra e de conta de depósito à vista."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3887"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.887
 

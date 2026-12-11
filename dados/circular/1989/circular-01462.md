@@ -1,15 +1,20 @@
 ---
-id: "circular-1462"
+id: "bcb:circular:1462"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1462"
 titulo: "Circular Nº 1.462"
-data_publicacao: "1989-03-17"
+data: "1989-03-17"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios para que as empresas exportadoras de pedras preciosas e artefatos de ouro possam adquirir, junto ao BCB, ouro em valor equivalente ao montante da moeda estrangeira regular e efetivamente ingressada no País, em pagamento dessas importações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1462"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-03-17"
 ementa: "Estabelece critérios para que as empresas exportadoras de pedras preciosas e artefatos de ouro possam adquirir, junto ao BCB, ouro em valor equivalente ao montante da moeda estrangeira regular e efetivamente ingressada no País, em pagamento dessas importações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1462"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.462
 

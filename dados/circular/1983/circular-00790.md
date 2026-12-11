@@ -1,15 +1,20 @@
 ---
-id: "circular-790"
+id: "bcb:circular:790"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "790"
 titulo: "Circular Nº 790"
-data_publicacao: "1983-06-28"
+data: "1983-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL E AGROINDUSTRIAL - MODIFICA ENCARGOS FINANCEIROS DAS NORMAS COMPLEMENTARES A RESOLUCAO 827, DE 09/06/823. VER VOTO CMN 188/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=790"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-06-28"
 ementa: "CREDITO RURAL E AGROINDUSTRIAL - MODIFICA ENCARGOS FINANCEIROS DAS NORMAS COMPLEMENTARES A RESOLUCAO 827, DE 09/06/823. VER VOTO CMN 188/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=790"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 790
 

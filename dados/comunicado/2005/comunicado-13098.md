@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13098"
+id: "bcb:comunicado:13098"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13098"
 titulo: "COMUNICADO N. 013098"
-data_publicacao: "2005-03-10"
+data: "2005-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de transferência de controle societário da Lira S/A Corretora de CÂmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13098"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-10"
 ementa: "Divulga Declaração de Propósito de transferência de controle societário da Lira S/A Corretora de CÂmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13098"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013098
 

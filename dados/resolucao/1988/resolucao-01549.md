@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1549"
+id: "bcb:resolucao:1549"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1549"
 titulo: "Resolução Nº 1.549"
-data_publicacao: "1988-12-22"
+data: "1988-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "EXPORTACAO - PROPOE AMPLIACAO PARA ATE 90 DIAS CORRIDOS DO PRAZO PARA CONTRATACAO DE CAMBIO ESTABELECIDO PELA RESOLUCAO 667, DE 17/12/80 (HOJE FIXADO EM 10 DIAS UTEIS APOS O EMBARQUE DA MERCADORIA) - REVOGACAO DA RESOLUCAO 667, DE 17/12/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1549"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-12-22"
 ementa: "EXPORTACAO - PROPOE AMPLIACAO PARA ATE 90 DIAS CORRIDOS DO PRAZO PARA CONTRATACAO DE CAMBIO ESTABELECIDO PELA RESOLUCAO 667, DE 17/12/80 (HOJE FIXADO EM 10 DIAS UTEIS APOS O EMBARQUE DA MERCADORIA) - REVOGACAO DA RESOLUCAO 667, DE 17/12/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1549"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.549
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32608"
+id: "bcb:comunicado:32608"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32608"
 titulo: "Comunicado N° 32.608"
-data_publicacao: "2018-09-28"
+data: "2018-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica atualização na versão 4.12 do Catálogo de Serviços do SFN e na Relação de Códigos de Erros."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32608"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-09-28"
 ementa: "Comunica atualização na versão 4.12 do Catálogo de Serviços do SFN e na Relação de Códigos de Erros."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32608"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.608
 

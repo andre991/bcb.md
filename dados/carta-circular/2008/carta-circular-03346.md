@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3346"
+id: "bcb:carta-circular:3346"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3346"
 titulo: "Carta Circular Nº 3.346"
-data_publicacao: "2008-10-21"
+data: "2008-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos necessários à atualização e à conformidade dos dados registrados no Sistema de Informações sobre Entidades de Interesse do Banco Central (Unicad), de que trata a Circular 3.165, de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3346"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-10-21"
 ementa: "Divulga procedimentos necessários à atualização e à conformidade dos dados registrados no Sistema de Informações sobre Entidades de Interesse do Banco Central (Unicad), de que trata a Circular 3.165, de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3346"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.346
 

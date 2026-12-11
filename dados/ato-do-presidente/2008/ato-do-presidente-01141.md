@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1141"
+id: "bcb:ato-do-presidente:1141"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1141"
 titulo: "ATO-PRESI N. 001141"
-data_publicacao: "2008-03-25"
+data: "2008-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "I) declarar cessada a liquidação extrajudicial a que a COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES PÚBLICOS MILITARES E DEFESA CIVIL DO ESTADO DO RIO DE JANEIRO - CREDIBOM (CNPJ 03.626.764/0001-85), com sede no Rio de Janeiro (RJ), foi submetida pelo Ato PRESI 1.088, de 14 de janeiro de 2005, publicado no Diário Oficial da União de 17 de janeiro de 2005;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1141"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-03-25"
 ementa: "I) declarar cessada a liquidação extrajudicial a que a COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES PÚBLICOS MILITARES E DEFESA CIVIL DO ESTADO DO RIO DE JANEIRO - CREDIBOM (CNPJ 03.626.764/0001-85), com sede no Rio de Janeiro (RJ), foi submetida pelo Ato PRESI 1.088, de 14 de janeiro de 2005, publicado no Diário Oficial da União de 17 de janeiro de 2005;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1141"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001141
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35683"
+id: "bcb:comunicado:35683"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35683"
 titulo: "Comunicado N° 35.683"
-data_publicacao: "2020-05-15"
+data: "2020-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições participantes do Sistema de Atendimento ao Poder Judiciário (Bacen Jud) o desenvolvimento e cronograma de homologação do Sistema de Busca de Ativos do Poder Judiciário (SISBAJUD)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35683"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-15"
 ementa: "Comunica às instituições participantes do Sistema de Atendimento ao Poder Judiciário (Bacen Jud) o desenvolvimento e cronograma de homologação do Sistema de Busca de Ativos do Poder Judiciário (SISBAJUD)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35683"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.683
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12705"
+id: "bcb:comunicado:12705"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12705"
 titulo: "COMUNICADO N. 012705"
-data_publicacao: "2004-11-29"
+data: "2004-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores, a exclusão de Jorge Lauriama Nicolai Sant'anna (CPF 091.910.328-65) do rol dos ex-administradores do Banco Santos S.A. - sob intervenção - (CNPJ 58.257.619/0001-66)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12705"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-11-29"
 ementa: "Comunica às instituições financeiras e bolsas de valores, a exclusão de Jorge Lauriama Nicolai Sant'anna (CPF 091.910.328-65) do rol dos ex-administradores do Banco Santos S.A. - sob intervenção - (CNPJ 58.257.619/0001-66)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12705"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012705
 

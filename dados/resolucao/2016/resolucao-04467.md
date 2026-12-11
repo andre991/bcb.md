@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4467"
+id: "bcb:resolucao:4467"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4467"
 titulo: "Resolução N° 4.467"
-data_publicacao: "2016-02-25"
+data: "2016-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta as normas de Financiamento para Garantia de Preços ao Produtor (FGPP) constantes no MCR 4-1 e de Financiamento para Aquisição de Café (FAC) no âmbito do Funcafé, de que trata o MCR 9-4."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4467"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-02-25"
 ementa: "Ajusta as normas de Financiamento para Garantia de Preços ao Produtor (FGPP) constantes no MCR 4-1 e de Financiamento para Aquisição de Café (FAC) no âmbito do Funcafé, de que trata o MCR 9-4."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4467"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.467
 

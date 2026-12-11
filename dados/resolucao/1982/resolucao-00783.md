@@ -1,15 +1,20 @@
 ---
-id: "resolucao-783"
+id: "bcb:resolucao:783"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "783"
 titulo: "Resolução Nº 783"
-data_publicacao: "1982-12-16"
+data: "1982-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL E CREDITO AGROINDUSTRIAL - DIRETRIZES PARA O ANO DE 1983 - FIXACAO DE JUROS E LIMITES DE ADIANTAMENTOS - INCORPORACAO, PELOS JUROS, DE PERCENTUAIS DA VARIACAO ESTIMADA DO INPC - INDICE NACIONAL DE PRECOS AO CONSUMIDOR DURANTE O SEMESTRE CIVIL SUBSEQUENTE, ACRESCIDOS DE 5 (CINCO) PONTOS PERCENTUAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=783"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-12-16"
 ementa: "CREDITO RURAL E CREDITO AGROINDUSTRIAL - DIRETRIZES PARA O ANO DE 1983 - FIXACAO DE JUROS E LIMITES DE ADIANTAMENTOS - INCORPORACAO, PELOS JUROS, DE PERCENTUAIS DA VARIACAO ESTIMADA DO INPC - INDICE NACIONAL DE PRECOS AO CONSUMIDOR DURANTE O SEMESTRE CIVIL SUBSEQUENTE, ACRESCIDOS DE 5 (CINCO) PONTOS PERCENTUAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=783"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 783
 

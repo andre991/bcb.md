@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8887"
+id: "bcb:comunicado:8887"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8887"
 titulo: "COMUNICADO N. 008887"
-data_publicacao: "2001-09-25"
+data: "2001-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 22, 23 e 24 de setembro de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8887"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-09-25"
 ementa: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 22, 23 e 24 de setembro de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8887"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008887
 

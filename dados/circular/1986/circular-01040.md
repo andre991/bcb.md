@@ -1,15 +1,20 @@
 ---
-id: "circular-1040"
+id: "bcb:circular:1040"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1040"
 titulo: "Circular Nº 1.040"
-data_publicacao: "1986-06-19"
+data: "1986-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "PLANOS CONTABEIS DA AREA DE MERCADO DE CAPITAIS - IMPLANTACAO OBRIGATORIA A PARTIR DE 01/07/86, DOS PLANOS CAMTABEIS DAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO (COFIN), DOS BANCOS DE INVESTIMENTO (COBIN), DAS SOCIEDADES CORRETORAS (CODIC) E DAS SOCIEDADES DISTRIBUIDORAS (CODIS). PRORROGACAO DE VIGENCIA PARA 02/01/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1040"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-06-19"
 ementa: "PLANOS CONTABEIS DA AREA DE MERCADO DE CAPITAIS - IMPLANTACAO OBRIGATORIA A PARTIR DE 01/07/86, DOS PLANOS CAMTABEIS DAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO (COFIN), DOS BANCOS DE INVESTIMENTO (COBIN), DAS SOCIEDADES CORRETORAS (CODIC) E DAS SOCIEDADES DISTRIBUIDORAS (CODIS). PRORROGACAO DE VIGENCIA PARA 02/01/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1040"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.040
 

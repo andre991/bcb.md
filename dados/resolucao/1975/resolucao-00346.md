@@ -1,15 +1,20 @@
 ---
-id: "resolucao-346"
+id: "bcb:resolucao:346"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "346"
 titulo: "Resolução Nº 346"
-data_publicacao: "1975-11-13"
+data: "1975-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas referentes à concessão de empréstimos por antecipação da receita orçamentária a estados, municípios e respectivas entidades autárquicas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=346"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-11-13"
 ementa: "Baixa normas referentes à concessão de empréstimos por antecipação da receita orçamentária a estados, municípios e respectivas entidades autárquicas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=346"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 346
 

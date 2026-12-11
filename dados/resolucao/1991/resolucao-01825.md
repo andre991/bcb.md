@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1825"
+id: "bcb:resolucao:1825"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1825"
 titulo: "Resolução Nº 1.825"
-data_publicacao: "1991-05-28"
+data: "1991-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições para a emissão das cédulas pignoratícias de debêntures de que trata o art. 72 da Lei nº 6.404, de 15.12.76."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1825"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-28"
 ementa: "Estabelece condições para a emissão das cédulas pignoratícias de debêntures de que trata o art. 72 da Lei nº 6.404, de 15.12.76."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1825"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.825
 

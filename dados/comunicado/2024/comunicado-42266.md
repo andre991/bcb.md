@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42266"
+id: "bcb:comunicado:42266"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42266"
 titulo: "Comunicado N° 42.266"
-data_publicacao: "2024-10-11"
+data: "2024-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários decisão judicial de levantamento de indisponibilidade de bens."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42266"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-10-11"
 ementa: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários decisão judicial de levantamento de indisponibilidade de bens."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42266"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.266
 

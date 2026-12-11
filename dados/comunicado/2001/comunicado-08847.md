@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8847"
+id: "bcb:comunicado:8847"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8847"
 titulo: "COMUNICADO N. 008847"
-data_publicacao: "2001-09-14"
+data: "2001-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica mensagens para teste no Sistema de Pagamentos Brasileiro no período de 17/09 a 21/09/2001"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8847"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-09-14"
 ementa: "Comunica mensagens para teste no Sistema de Pagamentos Brasileiro no período de 17/09 a 21/09/2001"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8847"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008847
 

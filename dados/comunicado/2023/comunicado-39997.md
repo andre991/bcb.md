@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39997"
+id: "bcb:comunicado:39997"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39997"
 titulo: "Comunicado N° 39.997"
-data_publicacao: "2023-04-03"
+data: "2023-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a liberação de consulta ao Sistema de Informações de Crédito (SCR) pelas câmaras de custódia, pelos prestadores de serviços de compensação e de liquidação, pelas entidades registradoras ou depositantes e pelos prestadores de garantia em operações de crédito por meio de envio de arquivo específico."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39997"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-04-03"
 ementa: "Comunica a liberação de consulta ao Sistema de Informações de Crédito (SCR) pelas câmaras de custódia, pelos prestadores de serviços de compensação e de liquidação, pelas entidades registradoras ou depositantes e pelos prestadores de garantia em operações de crédito por meio de envio de arquivo específico."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39997"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.997
 

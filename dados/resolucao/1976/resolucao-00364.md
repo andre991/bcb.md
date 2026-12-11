@@ -1,15 +1,20 @@
 ---
-id: "resolucao-364"
+id: "bcb:resolucao:364"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "364"
 titulo: "Resolução Nº 364"
-data_publicacao: "1976-03-30"
+data: "1976-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA NACIONAL DO ALCOOL (PROALCOOL) - REGULAMENTO DOS FINANCIAMENTOS DA OPERACOES INDUSTRIAIS. ESTE VOTO SUBSTITUIU O CMN 427/75."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=364"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-03-30"
 ementa: "PROGRAMA NACIONAL DO ALCOOL (PROALCOOL) - REGULAMENTO DOS FINANCIAMENTOS DA OPERACOES INDUSTRIAIS. ESTE VOTO SUBSTITUIU O CMN 427/75."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=364"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 364
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1564"
+id: "bcb:circular:1564"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1564"
 titulo: "Circular Nº 1.564"
-data_publicacao: "1990-01-10"
+data: "1990-01-10"
 orgao: "Banco Central do Brasil"
+resumo: "RESOLUÇÃO Nº 1.564/89 LUCROS, DIVIDENDOS, BONIFICAÇÕES E RETORNO DE CAPITAL - CRITÉRIOS PARA LIBERAÇÃO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1564"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-01-10"
 ementa: "RESOLUÇÃO Nº 1.564/89 LUCROS, DIVIDENDOS, BONIFICAÇÕES E RETORNO DE CAPITAL - CRITÉRIOS PARA LIBERAÇÃO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1564"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.564
 

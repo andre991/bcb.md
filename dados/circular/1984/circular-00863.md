@@ -1,15 +1,20 @@
 ---
-id: "circular-863"
+id: "bcb:circular:863"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "863"
 titulo: "Circular Nº 863"
-data_publicacao: "1984-06-13"
+data: "1984-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica que o Banco Central do Brasil, com base em autorização concedida pelo Conselho Monetário Nacional, delegou competência ao Banco Nacional da Habitação para decidir sobre os pedidos de prorrogação do prazo para venda de imóveis não de uso das Sociedades de Crédito Imobiliário."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=863"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-06-13"
 ementa: "Comunica que o Banco Central do Brasil, com base em autorização concedida pelo Conselho Monetário Nacional, delegou competência ao Banco Nacional da Habitação para decidir sobre os pedidos de prorrogação do prazo para venda de imóveis não de uso das Sociedades de Crédito Imobiliário."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=863"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 863
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31587"
+id: "bcb:comunicado:31587"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31587"
 titulo: "Comunicado N° 31.587"
-data_publicacao: "2018-01-19"
+data: "2018-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "Informa sobre a prorrogação da obrigatoriedade de preenchimento do número do recibo de inscrição no Cadastro Ambiental Rural (CAR) no Sistema de Operações do Crédito Rural e do Proagro (Sicor)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31587"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-01-19"
 ementa: "Informa sobre a prorrogação da obrigatoriedade de preenchimento do número do recibo de inscrição no Cadastro Ambiental Rural (CAR) no Sistema de Operações do Crédito Rural e do Proagro (Sicor)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31587"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.587
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19081"
+id: "bcb:comunicado:19081"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19081"
 titulo: "COMUNICADO N. 019081"
-data_publicacao: "2009-11-19"
+data: "2009-11-19"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19081"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-11-19"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19081"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019081
 

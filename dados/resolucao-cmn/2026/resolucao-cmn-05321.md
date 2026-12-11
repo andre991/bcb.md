@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5321"
+id: "bcb:resolucao-cmn:5321"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5321"
 titulo: "Resolução CMN N° 5.321"
-data_publicacao: "2026-06-30"
+data: "2026-06-30"
 orgao: "Conselho Monetário Nacional"
+resumo: "Define condições especiais para o financiamento de capital de giro destinado a cooperativas agropecuárias no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf e do Programa de Capitalização de Cooperativas Agropecuárias – Procap-Agro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5321"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-30"
 ementa: "Define condições especiais para o financiamento de capital de giro destinado a cooperativas agropecuárias no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf e do Programa de Capitalização de Cooperativas Agropecuárias – Procap-Agro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5321"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.321
 

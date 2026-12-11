@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1073"
+id: "bcb:resolucao:1073"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1073"
 titulo: "Resolução Nº 1.073"
-data_publicacao: "1985-12-19"
+data: "1985-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "IOF - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE NALIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE ACUMULADORES ELETRICOS (SUCATA, SOB A FORMA DE BATERIAS IMPRESTAVEIS)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1073"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-12-19"
 ementa: "IOF - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE NALIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE ACUMULADORES ELETRICOS (SUCATA, SOB A FORMA DE BATERIAS IMPRESTAVEIS)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1073"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.073
 

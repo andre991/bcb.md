@@ -1,15 +1,20 @@
 ---
-id: "resolucao-447"
+id: "bcb:resolucao:447"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "447"
 titulo: "Resolução Nº 447"
-data_publicacao: "1977-10-19"
+data: "1977-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDO DE INVESTIMENTOS DA AMAZONIA (FINAM), FUNDO DE INEVSTIMENTOS DO NORDESTE (FINOR), FUNDO DE INVESTIMENTOS SETORIAIS (FISET) - PERMISSAO AOS BANCOS OPERADORES PARA COLOCAR EM LEILAO OS TITULOS INTEGRANTES DAS CARTEIRAS DOS FUNDOS, INDEPENDENTEMENTE DA DATA DE SUA SUBSCRICAO. ALTERACAO DA RESOLUCAO 381, DE 24/06/76."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=447"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-10-19"
 ementa: "FUNDO DE INVESTIMENTOS DA AMAZONIA (FINAM), FUNDO DE INEVSTIMENTOS DO NORDESTE (FINOR), FUNDO DE INVESTIMENTOS SETORIAIS (FISET) - PERMISSAO AOS BANCOS OPERADORES PARA COLOCAR EM LEILAO OS TITULOS INTEGRANTES DAS CARTEIRAS DOS FUNDOS, INDEPENDENTEMENTE DA DATA DE SUA SUBSCRICAO. ALTERACAO DA RESOLUCAO 381, DE 24/06/76."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=447"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 447
 

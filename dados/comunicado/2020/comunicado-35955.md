@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35955"
+id: "bcb:comunicado:35955"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35955"
 titulo: "Comunicado N° 35.955"
-data_publicacao: "2020-07-22"
+data: "2020-07-22"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a publicação de novas versões de especificações dos Dados Abertos do Sistema Financeiro Nacional."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35955"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-07-22"
 ementa: "Comunica a publicação de novas versões de especificações dos Dados Abertos do Sistema Financeiro Nacional."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35955"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.955
 

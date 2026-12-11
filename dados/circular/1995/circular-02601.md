@@ -1,15 +1,20 @@
 ---
-id: "circular-2601"
+id: "bcb:circular:2601"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2601"
 titulo: "Circular Nº 2.601"
-data_publicacao: "1995-08-09"
+data: "1995-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece normas contábeis para os fundos de investimento financeiro e fundos de aplicação em quotas de fundos de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2601"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-09"
 ementa: "Estabelece normas contábeis para os fundos de investimento financeiro e fundos de aplicação em quotas de fundos de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2601"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.601
 

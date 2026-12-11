@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3185"
+id: "bcb:carta-circular:3185"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3185"
 titulo: "Carta Circular Nº 3.185"
-data_publicacao: "2005-04-22"
+data: "2005-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a remessa da Declaração de Conformidade relativa a serviços tarifados e respectivos valores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3185"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-04-22"
 ementa: "Esclarece sobre a remessa da Declaração de Conformidade relativa a serviços tarifados e respectivos valores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3185"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.185
 

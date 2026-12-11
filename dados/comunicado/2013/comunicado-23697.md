@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23697"
+id: "bcb:comunicado:23697"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23697"
 titulo: "Comunicado Nº 23.697"
-data_publicacao: "2013-04-03"
+data: "2013-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 12 de abril de 2013, a autorização para operar no mercado de câmbio detida pela Casa Brasil Viagens Turismo e Câmbio Ltda. perderá a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23697"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-03"
 ementa: "Divulga que, em 12 de abril de 2013, a autorização para operar no mercado de câmbio detida pela Casa Brasil Viagens Turismo e Câmbio Ltda. perderá a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23697"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.697
 

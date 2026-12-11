@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24196"
+id: "bcb:comunicado:24196"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24196"
 titulo: "Comunicado Nº 24.196"
-data_publicacao: "2013-07-15"
+data: "2013-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a estrutura administrativa do Departamento de Regulação Prudencial e Cambial (Dereg)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24196"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-07-15"
 ementa: "Divulga a estrutura administrativa do Departamento de Regulação Prudencial e Cambial (Dereg)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24196"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.196
 

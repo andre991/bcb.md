@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3573"
+id: "bcb:carta-circular:3573"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3573"
 titulo: "Carta Circular Nº 3.573"
-data_publicacao: "2012-11-16"
+data: "2012-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da remessa das informações referentes às parcelas de risco de mercado do Patrimônio de Referência Exigido (PRE), por parte das instituições autorizadas a utilizar modelos internos, nos termos da Circular nº 3.478, de 24 de dezembro de 2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3573"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-11-16"
 ementa: "Esclarece acerca da remessa das informações referentes às parcelas de risco de mercado do Patrimônio de Referência Exigido (PRE), por parte das instituições autorizadas a utilizar modelos internos, nos termos da Circular nº 3.478, de 24 de dezembro de 2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3573"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.573
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18254"
+id: "bcb:comunicado:18254"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18254"
 titulo: "COMUNICADO N. 018254"
-data_publicacao: "2009-03-30"
+data: "2009-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito dos Pequenos Empresários, Microempresários e Microempreendedores da Grande Cuiabá - SICREDI Empreendedores MT."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18254"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-30"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito dos Pequenos Empresários, Microempresários e Microempreendedores da Grande Cuiabá - SICREDI Empreendedores MT."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18254"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018254
 

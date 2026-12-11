@@ -1,15 +1,20 @@
 ---
-id: "resolucao-567"
+id: "bcb:resolucao:567"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "567"
 titulo: "Resolução Nº 567"
-data_publicacao: "1979-09-20"
+data: "1979-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - REFORMULACAO DAS CONDICOES DE FINANCIAMENTO AO CONSUMIDOR - REVISAO DOS PRAZOS - REVOGACAO DAS RESOLUCOES 383, 510, 522 E 538, DATADAS DE 21/07/76, 24/01/79, 14/03/79 E 16/05/79, RESPECTIVAMENTE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=567"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-09-20"
 ementa: "SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - REFORMULACAO DAS CONDICOES DE FINANCIAMENTO AO CONSUMIDOR - REVISAO DOS PRAZOS - REVOGACAO DAS RESOLUCOES 383, 510, 522 E 538, DATADAS DE 21/07/76, 24/01/79, 14/03/79 E 16/05/79, RESPECTIVAMENTE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=567"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 567
 

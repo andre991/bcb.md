@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32422"
+id: "bcb:comunicado:32422"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32422"
 titulo: "Comunicado N° 32.422"
-data_publicacao: "2018-08-14"
+data: "2018-08-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 11, 12 e 13 de agosto de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32422"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-08-14"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 11, 12 e 13 de agosto de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32422"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.422
 

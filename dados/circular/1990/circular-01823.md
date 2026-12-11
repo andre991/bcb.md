@@ -1,15 +1,20 @@
 ---
-id: "circular-1823"
+id: "bcb:circular:1823"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1823"
 titulo: "Circular Nº 1.823"
-data_publicacao: "1990-09-27"
+data: "1990-09-27"
 orgao: "Banco Central do Brasil"
+resumo: "LINHA ESPECIAL DE LIQUIDEZ INSTITUIDA PELA RESOLUCAO 1717, DE 29/05/90, DESTINADA AOS BANCOS COMERCIAIS, CAIXAS ECONOMICAS E INSTITUICOES DETENTORAS DE CARTEIRA COMERCIAL - ALTERACAO NOS CUSTOS FINANCEIROS DESSAS OPERACOES - PERIODO MOVEL A QUE SE REFERE O ARTIGO SEGUNDO DA CIRCULAR 1818, DE 19/09/90, CONTANDO-SE O NUMERO DE UTILIZACOES VERIFICADAS NOS VINTE DIAS UTEIS PRECEDENTES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1823"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-27"
 ementa: "LINHA ESPECIAL DE LIQUIDEZ INSTITUIDA PELA RESOLUCAO 1717, DE 29/05/90, DESTINADA AOS BANCOS COMERCIAIS, CAIXAS ECONOMICAS E INSTITUICOES DETENTORAS DE CARTEIRA COMERCIAL - ALTERACAO NOS CUSTOS FINANCEIROS DESSAS OPERACOES - PERIODO MOVEL A QUE SE REFERE O ARTIGO SEGUNDO DA CIRCULAR 1818, DE 19/09/90, CONTANDO-SE O NUMERO DE UTILIZACOES VERIFICADAS NOS VINTE DIAS UTEIS PRECEDENTES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1823"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.823
 

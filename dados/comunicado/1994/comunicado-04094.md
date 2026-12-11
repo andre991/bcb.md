@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4094"
+id: "bcb:comunicado:4094"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4094"
 titulo: "COMUNICADO N. 004094"
-data_publicacao: "1994-08-09"
+data: "1994-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RELATIVAS AOS DIAS, 06, 07 E 08 DE AGOSTO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4094"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-09"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RELATIVAS AOS DIAS, 06, 07 E 08 DE AGOSTO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4094"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004094
 

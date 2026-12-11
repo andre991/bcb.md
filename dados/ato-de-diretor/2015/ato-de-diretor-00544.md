@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-544"
+id: "bcb:ato-de-diretor:544"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "544"
 titulo: "Ato de Diretor Nº 544"
-data_publicacao: "2015-03-26"
+data: "2015-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Arquivamento dos autos do inquérito instaurado em decorrência da decretação do regime de Administração Especial Temporária - RAET."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=544"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-26"
 ementa: "Arquivamento dos autos do inquérito instaurado em decorrência da decretação do regime de Administração Especial Temporária - RAET."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=544"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor Nº 544
 

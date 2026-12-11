@@ -1,15 +1,20 @@
 ---
-id: "circular-2461"
+id: "bcb:circular:2461"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2461"
 titulo: "Circular Nº 2.461"
-data_publicacao: "1994-08-10"
+data: "1994-08-10"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o registro contábil de imóveis que não se destinem à manutenção da atividade das administradoras de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2461"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-10"
 ementa: "Dispõe sobre o registro contábil de imóveis que não se destinem à manutenção da atividade das administradoras de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2461"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.461
 

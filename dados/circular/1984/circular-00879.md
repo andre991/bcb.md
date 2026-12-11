@@ -1,15 +1,20 @@
 ---
-id: "circular-879"
+id: "bcb:circular:879"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "879"
 titulo: "Circular Nº 879"
-data_publicacao: "1984-08-29"
+data: "1984-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "MCR 18 - RECURSOS OBRIGATORIOS - EXIGIBILIDADE EM 31/07/84 - RECOLHIMENTO ATE 30/09/84 DAS DEFICIENCIAS APRESENTADAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=879"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-08-29"
 ementa: "MCR 18 - RECURSOS OBRIGATORIOS - EXIGIBILIDADE EM 31/07/84 - RECOLHIMENTO ATE 30/09/84 DAS DEFICIENCIAS APRESENTADAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=879"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 879
 

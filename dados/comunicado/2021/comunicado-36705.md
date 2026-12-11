@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36705"
+id: "bcb:comunicado:36705"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36705"
 titulo: "Comunicado N° 36.705"
-data_publicacao: "2021-01-29"
+data: "2021-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Define os procedimentos a serem observados relativamente às operações de câmbio e respectivos registros e à apuração da taxa de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX) nos dias com horário diferenciado de funcionamento no ano de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36705"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-01-29"
 ementa: "Define os procedimentos a serem observados relativamente às operações de câmbio e respectivos registros e à apuração da taxa de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX) nos dias com horário diferenciado de funcionamento no ano de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36705"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.705
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2764"
+id: "bcb:carta-circular:2764"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2764"
 titulo: "Carta Circular Nº 2.764"
-data_publicacao: "1997-09-17"
+data: "1997-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relacao de municipios dos Estados de Goias, Mato Grosso, Mato Grosso do Sul, Minas Gerais e Tocantins, para os efeitos do zoneamento agricola das lavouras de arroz e feijao, de que trata a Resolucao n. 2.403, de 25.06.97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2764"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-17"
 ementa: "Divulga relacao de municipios dos Estados de Goias, Mato Grosso, Mato Grosso do Sul, Minas Gerais e Tocantins, para os efeitos do zoneamento agricola das lavouras de arroz e feijao, de que trata a Resolucao n. 2.403, de 25.06.97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2764"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.764
 

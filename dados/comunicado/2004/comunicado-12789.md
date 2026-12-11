@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12789"
+id: "bcb:comunicado:12789"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12789"
 titulo: "COMUNICADO N. 012789"
-data_publicacao: "2004-12-21"
+data: "2004-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga autorização à Câmara de Registro, Compensação e Liquida- ção de Ativos da Bolsa de Merca- doria e Futuros."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12789"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-21"
 ementa: "Divulga autorização à Câmara de Registro, Compensação e Liquida- ção de Ativos da Bolsa de Merca- doria e Futuros."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12789"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012789
 

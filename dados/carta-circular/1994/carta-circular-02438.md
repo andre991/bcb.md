@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2438"
+id: "bcb:carta-circular:2438"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2438"
 titulo: "Carta Circular Nº 2.438"
-data_publicacao: "1994-02-11"
+data: "1994-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condicoes e procedimentos para a entrega de moeda estrangeira em especie ao Banco Central em liquidacao de operacoes de cambio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2438"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-02-11"
 ementa: "Estabelece condicoes e procedimentos para a entrega de moeda estrangeira em especie ao Banco Central em liquidacao de operacoes de cambio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2438"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.438
 

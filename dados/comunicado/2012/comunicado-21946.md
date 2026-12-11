@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21946"
+id: "bcb:comunicado:21946"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21946"
 titulo: "Comunicado Nº 21.946"
-data_publicacao: "2012-02-01"
+data: "2012-02-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 31 de janeiro de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21946"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-01"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 31 de janeiro de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21946"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 21.946
 

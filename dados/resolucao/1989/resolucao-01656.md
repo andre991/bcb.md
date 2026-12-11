@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1656"
+id: "bcb:resolucao:1656"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1656"
 titulo: "Resolução Nº 1.656"
-data_publicacao: "1989-10-26"
+data: "1989-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "MERCADO DE VALORES MOBILIARIOS - BOLSAS DE VALORES - CONSTITUICAO, ORGANIZACAO E FUNCIONAMENTO - APERFEICOAMENTO E CONSOLIDACAO DAS NORMAS EM VIGOR - EXCLUSAO DAS ATIVIDADES DE COMPENSACAO E LIQUIDACAO DO OBJETO SOCIAL DAS BOLSAS DE VALORES - EXTINCAO DE SUA CAPACIDADE DE CONCEDER CREDITO OPERACIONAL AS CORRETORAS FALIDAS. VER VOTO CMN 266/89-A."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1656"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-10-26"
 ementa: "MERCADO DE VALORES MOBILIARIOS - BOLSAS DE VALORES - CONSTITUICAO, ORGANIZACAO E FUNCIONAMENTO - APERFEICOAMENTO E CONSOLIDACAO DAS NORMAS EM VIGOR - EXCLUSAO DAS ATIVIDADES DE COMPENSACAO E LIQUIDACAO DO OBJETO SOCIAL DAS BOLSAS DE VALORES - EXTINCAO DE SUA CAPACIDADE DE CONCEDER CREDITO OPERACIONAL AS CORRETORAS FALIDAS. VER VOTO CMN 266/89-A."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1656"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.656
 

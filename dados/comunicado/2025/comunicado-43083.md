@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43083"
+id: "bcb:comunicado:43083"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43083"
 titulo: "Comunicado N° 43.083"
-data_publicacao: "2025-04-17"
+data: "2025-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de pessoas com interesse em assumir a condição de controladores de Instituição de Pagamento, conforme consta do pedido de autorização para funcionamento de 31 de dezembro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43083"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-04-17"
 ementa: "Divulga nomes de pessoas com interesse em assumir a condição de controladores de Instituição de Pagamento, conforme consta do pedido de autorização para funcionamento de 31 de dezembro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43083"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.083
 

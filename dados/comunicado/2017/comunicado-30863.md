@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30863"
+id: "bcb:comunicado:30863"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30863"
 titulo: "Comunicado N° 30.863"
-data_publicacao: "2017-06-13"
+data: "2017-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30863"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-06-13"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30863"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.863
 

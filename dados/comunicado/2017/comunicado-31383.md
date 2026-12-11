@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31383"
+id: "bcb:comunicado:31383"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31383"
 titulo: "Comunicado N° 31.383"
-data_publicacao: "2017-11-17"
+data: "2017-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 15 e 16 de novembro de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31383"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-11-17"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 15 e 16 de novembro de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31383"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.383
 

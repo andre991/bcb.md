@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42587"
+id: "bcb:comunicado:42587"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42587"
 titulo: "Comunicado N° 42.587"
-data_publicacao: "2024-12-19"
+data: "2024-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controlador de sociedade de crédito direto, conforme consta do pedido de alteração de controle de 9 de agosto de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42587"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-19"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controlador de sociedade de crédito direto, conforme consta do pedido de alteração de controle de 9 de agosto de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42587"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.587
 

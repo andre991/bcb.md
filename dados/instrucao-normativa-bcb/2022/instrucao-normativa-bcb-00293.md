@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-293"
+id: "bcb:instrucao-normativa-bcb:293"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "293"
 titulo: "Instrução Normativa BCB N° 293"
-data_publicacao: "2022-08-02"
+data: "2022-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 5.4 do Manual Operacional do Diretório de Identificadores de Contas Transacionais, que compõe o Regulamento do Pix."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=293"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-08-02"
 ementa: "Divulga a versão 5.4 do Manual Operacional do Diretório de Identificadores de Contas Transacionais, que compõe o Regulamento do Pix."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=293"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 293
 

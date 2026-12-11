@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33773"
+id: "bcb:comunicado:33773"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33773"
 titulo: "Comunicado N° 33.773"
-data_publicacao: "2019-06-25"
+data: "2019-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda conjugado com leilão de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33773"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-06-25"
 ementa: "Divulga a realização de leilão de venda conjugado com leilão de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33773"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.773
 

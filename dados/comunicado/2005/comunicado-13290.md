@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13290"
+id: "bcb:comunicado:13290"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13290"
 titulo: "COMUNICADO N. 013290"
-data_publicacao: "2005-05-02"
+data: "2005-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no São Bernardo Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13290"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-05-02"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no São Bernardo Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13290"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013290
 

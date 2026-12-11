@@ -1,15 +1,20 @@
 ---
-id: "resolucao-258"
+id: "bcb:resolucao:258"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "258"
 titulo: "Resolução Nº 258"
-data_publicacao: "1973-05-17"
+data: "1973-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "ADMINISTRACAO DO MEIO CIRCULANTE - CEDULAS DE CR$5000 E CR$10.000 CRUZEIROS (CINCO E DEZ MIL CRUZEIROS) DO ANTIGO PADRAO MONETARIO - FIXACAO DE PRAZO PARA RECOLHIMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=258"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-05-17"
 ementa: "ADMINISTRACAO DO MEIO CIRCULANTE - CEDULAS DE CR$5000 E CR$10.000 CRUZEIROS (CINCO E DEZ MIL CRUZEIROS) DO ANTIGO PADRAO MONETARIO - FIXACAO DE PRAZO PARA RECOLHIMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=258"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 258
 

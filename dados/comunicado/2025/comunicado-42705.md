@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42705"
+id: "bcb:comunicado:42705"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42705"
 titulo: "Comunicado N° 42.705"
-data_publicacao: "2025-01-15"
+data: "2025-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42705"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-01-15"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42705"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.705
 

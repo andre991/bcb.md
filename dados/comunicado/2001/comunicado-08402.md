@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8402"
+id: "bcb:comunicado:8402"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8402"
 titulo: "COMUNICADO N. 008402"
-data_publicacao: "2001-04-30"
+data: "2001-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas para cargos de orgaos estatutarios de instituicoes financeiras e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8402"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-04-30"
 ementa: "Divulga nomes aprovados de pessoas eleitas para cargos de orgaos estatutarios de instituicoes financeiras e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8402"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008402
 

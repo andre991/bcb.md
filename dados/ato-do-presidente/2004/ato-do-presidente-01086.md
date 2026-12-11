@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1086"
+id: "bcb:ato-do-presidente:1086"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1086"
 titulo: "ATO-PRESI N. 001086"
-data_publicacao: "2004-12-22"
+data: "2004-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 1.040, de 04.09.2003, publicado no Diário Oficial da União de 05.09.2003, a CONAB CONSÓRCIO NACIONAL DE BENS LTDA (CNPJ 35.004.522/0001-46), com sede em Fortaleza (CE);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1086"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-22"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 1.040, de 04.09.2003, publicado no Diário Oficial da União de 05.09.2003, a CONAB CONSÓRCIO NACIONAL DE BENS LTDA (CNPJ 35.004.522/0001-46), com sede em Fortaleza (CE);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1086"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001086
 

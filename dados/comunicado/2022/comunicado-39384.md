@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39384"
+id: "bcb:comunicado:39384"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39384"
 titulo: "Comunicado N° 39.384"
-data_publicacao: "2022-11-07"
+data: "2022-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o calendário das reuniões ordinárias do Comitê de Estabilidade Financeira (Comef) para o ano de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39384"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-07"
 ementa: "Divulga o calendário das reuniões ordinárias do Comitê de Estabilidade Financeira (Comef) para o ano de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39384"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.384
 

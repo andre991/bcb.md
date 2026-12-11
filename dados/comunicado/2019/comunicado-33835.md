@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33835"
+id: "bcb:comunicado:33835"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33835"
 titulo: "Comunicado N° 33.835"
-data_publicacao: "2019-07-09"
+data: "2019-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 6, 7 e 8 de julho de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33835"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-07-09"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 6, 7 e 8 de julho de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33835"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.835
 

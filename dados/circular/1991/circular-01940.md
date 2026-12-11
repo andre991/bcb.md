@@ -1,15 +1,20 @@
 ---
-id: "circular-1940"
+id: "bcb:circular:1940"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1940"
 titulo: "Circular Nº 1.940"
-data_publicacao: "1991-04-17"
+data: "1991-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA FINANCEIRO DA HABITACAO - REAJUSTE DAS PRESTACOES - OS CRITERIOS ESTABELECIDOS PELA LEI 8177, DE 01/03/91 PREVALECERAO PARA AS PRESTACOES VINCENDAS A PARTIR DE 1991."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1940"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-17"
 ementa: "SISTEMA FINANCEIRO DA HABITACAO - REAJUSTE DAS PRESTACOES - OS CRITERIOS ESTABELECIDOS PELA LEI 8177, DE 01/03/91 PREVALECERAO PARA AS PRESTACOES VINCENDAS A PARTIR DE 1991."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1940"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.940
 

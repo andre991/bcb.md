@@ -1,15 +1,20 @@
 ---
-id: "circular-906"
+id: "bcb:circular:906"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "906"
 titulo: "Circular Nº 906"
-data_publicacao: "1984-12-21"
+data: "1984-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "CARTEIRA DE CAMBIO - NORMAS CONTABEIS (COCAM) - ATUALIZACAO DAS NORMAS DE CAMBIO, INCORPORANDO ALTERACOES DECORRENTES DA ATUALIZACAO DO COBAN."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=906"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-12-21"
 ementa: "CARTEIRA DE CAMBIO - NORMAS CONTABEIS (COCAM) - ATUALIZACAO DAS NORMAS DE CAMBIO, INCORPORANDO ALTERACOES DECORRENTES DA ATUALIZACAO DO COBAN."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=906"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 906
 

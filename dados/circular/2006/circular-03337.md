@@ -1,15 +1,20 @@
 ---
-id: "circular-3337"
+id: "bcb:circular:3337"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3337"
 titulo: "Circular Nº 3.337"
-data_publicacao: "2006-12-21"
+data: "2006-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera tarifas do Sistema de Transferência de Reservas (STR), de que trata o anexo II do regulamento anexo à Circular 3.100, de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3337"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-12-21"
 ementa: "Altera tarifas do Sistema de Transferência de Reservas (STR), de que trata o anexo II do regulamento anexo à Circular 3.100, de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3337"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.337
 

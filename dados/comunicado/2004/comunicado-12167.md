@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12167"
+id: "bcb:comunicado:12167"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12167"
 titulo: "COMUNICADO N. 012167"
-data_publicacao: "2004-05-18"
+data: "2004-05-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 15, 16 e 17 de maio de 2004."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12167"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-05-18"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 15, 16 e 17 de maio de 2004."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12167"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012167
 

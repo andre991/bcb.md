@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-579"
+id: "bcb:instrucao-normativa-bcb:579"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "579"
 titulo: "Instrução Normativa BCB N° 579"
-data_publicacao: "2024-12-27"
+data: "2024-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 318, de 4 de novembro de 2022, que define os subgrupos contábeis do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif) para utilização pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=579"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-27"
 ementa: "Altera a Instrução Normativa BCB nº 318, de 4 de novembro de 2022, que define os subgrupos contábeis do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif) para utilização pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=579"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 579
 

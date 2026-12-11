@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2366"
+id: "bcb:comunicado:2366"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2366"
 titulo: "COMUNICADO N. 002366"
-data_publicacao: "1991-04-16"
+data: "1991-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA INCLUSAO DE OPCOES NA TRANSACAO PTAX880 DO SISBACEN, DE QUE TRATA A CIRCULAR N. 1.932, DE 10.04.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2366"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-16"
 ementa: "DIVULGA INCLUSAO DE OPCOES NA TRANSACAO PTAX880 DO SISBACEN, DE QUE TRATA A CIRCULAR N. 1.932, DE 10.04.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2366"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002366
 

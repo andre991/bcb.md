@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4917"
+id: "bcb:resolucao-cmn:4917"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4917"
 titulo: "Resolução CMN N° 4.917"
-data_publicacao: "2021-06-22"
+data: "2021-06-22"
 orgao: "Conselho Monetário Nacional"
+resumo: "Admite o cumprimento da exigibilidade de crédito rural dos Recursos Obrigatórios (MCR 6-2), pelas instituições financeiras, com operações de investimento, contratadas de 1º de julho de 2021 a 30 de junho de 2022, nas mesmas condições vigentes para os beneficiários do Programa para Redução da Emissão de Gases de Efeito Estufa na Agricultura (Programa ABC), de que trata o MCR 11-7, e do Programa para Construção e Ampliação de Armazéns (PCA), de que trata o MCR 11-9."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4917"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-22"
 ementa: "Admite o cumprimento da exigibilidade de crédito rural dos Recursos Obrigatórios (MCR 6-2), pelas instituições financeiras, com operações de investimento, contratadas de 1º de julho de 2021 a 30 de junho de 2022, nas mesmas condições vigentes para os beneficiários do Programa para Redução da Emissão de Gases de Efeito Estufa na Agricultura (Programa ABC), de que trata o MCR 11-7, e do Programa para Construção e Ampliação de Armazéns (PCA), de que trata o MCR 11-9."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4917"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.917
 

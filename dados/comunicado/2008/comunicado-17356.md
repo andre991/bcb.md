@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17356"
+id: "bcb:comunicado:17356"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17356"
 titulo: "COMUNICADO N. 017356"
-data_publicacao: "2008-09-04"
+data: "2008-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco de Desenvolvimento de Minas Gerais S.A. - BDMG"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17356"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-09-04"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco de Desenvolvimento de Minas Gerais S.A. - BDMG"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17356"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017356
 

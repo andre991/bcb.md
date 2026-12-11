@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9551"
+id: "bcb:comunicado:9551"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9551"
 titulo: "COMUNICADO N. 009551"
-data_publicacao: "2002-05-23"
+data: "2002-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa nomeada para cargo de administracao de Adminis- tradora de Consorcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9551"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-23"
 ementa: "Divulga nome aprovado de pessoa nomeada para cargo de administracao de Adminis- tradora de Consorcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9551"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009551
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35512"
+id: "bcb:comunicado:35512"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35512"
 titulo: "Comunicado N° 35.512"
-data_publicacao: "2020-04-14"
+data: "2020-04-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Haitong Banco de Investimento do Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35512"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-14"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Haitong Banco de Investimento do Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35512"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.512
 

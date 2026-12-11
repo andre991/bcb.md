@@ -1,15 +1,20 @@
 ---
-id: "circular-1883"
+id: "bcb:circular:1883"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1883"
 titulo: "Circular Nº 1.883"
-data_publicacao: "1991-01-21"
+data: "1991-01-21"
 orgao: "Banco Central do Brasil"
+resumo: "SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS - DELEGACIA REGIONAL DO TRABALHO (DRT) - PROIBE O TRANSPORTE DE DOCUMENTOS DE UM SISTEMA INTEGRADO REGIONAL DE COMPENSACAO (SIRC) PARA A TROCA EM OUTRO SISTEMA, NOS DIAS EM QUE OCORRER FERIADO MUNICIPAL NA PRACA CENTRALIZADORA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1883"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-01-21"
 ementa: "SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS - DELEGACIA REGIONAL DO TRABALHO (DRT) - PROIBE O TRANSPORTE DE DOCUMENTOS DE UM SISTEMA INTEGRADO REGIONAL DE COMPENSACAO (SIRC) PARA A TROCA EM OUTRO SISTEMA, NOS DIAS EM QUE OCORRER FERIADO MUNICIPAL NA PRACA CENTRALIZADORA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1883"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.883
 

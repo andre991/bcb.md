@@ -1,15 +1,20 @@
 ---
-id: "circular-458"
+id: "bcb:circular:458"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "458"
 titulo: "Circular Nº 458"
-data_publicacao: "1979-09-10"
+data: "1979-09-10"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS COMERCIAIS - REDUCAO DAS TAXAS COBRADAS NAS OPERACOES ATIVAS DE CREDITO, DE QUE TRATA A RESOLUCAO 560, DE 30/08/79 - REGULAMENTACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=458"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-09-10"
 ementa: "BANCOS COMERCIAIS - REDUCAO DAS TAXAS COBRADAS NAS OPERACOES ATIVAS DE CREDITO, DE QUE TRATA A RESOLUCAO 560, DE 30/08/79 - REGULAMENTACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=458"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 458
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21765"
+id: "bcb:comunicado:21765"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21765"
 titulo: "COMUNICADO N. 021765"
-data_publicacao: "2011-12-07"
+data: "2011-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão de Paraíso do Tocantins e Região Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21765"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-07"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão de Paraíso do Tocantins e Região Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21765"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021765
 

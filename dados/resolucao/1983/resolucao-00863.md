@@ -1,15 +1,20 @@
 ---
-id: "resolucao-863"
+id: "bcb:resolucao:863"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "863"
 titulo: "Resolução Nº 863"
-data_publicacao: "1983-11-09"
+data: "1983-11-09"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - INCIDENCIA SOBRE CERTOS TIPOS DE TESOURAS EXCLUSIVAMENTE NAS EXPORTACOES PARA OS ESTADOS UNIDOS DA AMERICA - EXCLUSAO DA RELACAO CONSTANTE DO ANEXO A RESOLUCAO 819, DE 27/04/83 - INCLUSAO NO ANEXO \"B\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=863"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-11-09"
 ementa: "IMPOSTO DE EXPORTACAO - INCIDENCIA SOBRE CERTOS TIPOS DE TESOURAS EXCLUSIVAMENTE NAS EXPORTACOES PARA OS ESTADOS UNIDOS DA AMERICA - EXCLUSAO DA RELACAO CONSTANTE DO ANEXO A RESOLUCAO 819, DE 27/04/83 - INCLUSAO NO ANEXO \"B\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=863"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 863
 

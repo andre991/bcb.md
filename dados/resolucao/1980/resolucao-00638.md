@@ -1,15 +1,20 @@
 ---
-id: "resolucao-638"
+id: "bcb:resolucao:638"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "638"
 titulo: "Resolução Nº 638"
-data_publicacao: "1980-09-24"
+data: "1980-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "IMPORTACOES COM COBERTURA CAMBIAL - CONDICOES MINIMAS DE PAGAMENTO NO EXTERIOR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=638"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-09-24"
 ementa: "IMPORTACOES COM COBERTURA CAMBIAL - CONDICOES MINIMAS DE PAGAMENTO NO EXTERIOR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=638"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 638
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1264"
+id: "bcb:ato-do-presidente:1264"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1264"
 titulo: "Ato do Presidente Nº 1.264"
-data_publicacao: "2013-12-11"
+data: "2013-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "Restabelece a liquidação extrajudicial da Oboé Crédito, Financiamento e Investimento S.A., da Oboé Distribuidora de Títulos e Valores Mobiliários S.A., da Oboé Tecnologia e Serviços Financeiros S.A. e da Cia. de Investimento Oboé."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1264"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-11"
 ementa: "Restabelece a liquidação extrajudicial da Oboé Crédito, Financiamento e Investimento S.A., da Oboé Distribuidora de Títulos e Valores Mobiliários S.A., da Oboé Tecnologia e Serviços Financeiros S.A. e da Cia. de Investimento Oboé."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1264"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente Nº 1.264
 

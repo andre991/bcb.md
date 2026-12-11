@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5222"
+id: "bcb:resolucao-cmn:5222"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5222"
 titulo: "Resolução CMN N° 5.222"
-data_publicacao: "2025-05-30"
+data: "2025-05-30"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 4.557, de 23 de fevereiro de 2017, que dispõe sobre a estrutura de gerenciamento de riscos, a estrutura de gerenciamento de capital e a política de divulgação de informações, e a Resolução nº 4.401, de 27 de fevereiro de 2015, que dispõe sobre os limites mínimos do indicador Liquidez de Curto Prazo – LCR e as condições para sua observância."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5222"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-05-30"
 ementa: "Altera a Resolução nº 4.557, de 23 de fevereiro de 2017, que dispõe sobre a estrutura de gerenciamento de riscos, a estrutura de gerenciamento de capital e a política de divulgação de informações, e a Resolução nº 4.401, de 27 de fevereiro de 2015, que dispõe sobre os limites mínimos do indicador Liquidez de Curto Prazo – LCR e as condições para sua observância."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5222"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.222
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4299"
+id: "bcb:resolucao:4299"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4299"
 titulo: "Resolução Nº 4.299"
-data_publicacao: "2013-12-30"
+data: "2013-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a concessão de rebate para liquidação das operações de crédito rural contratadas ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) e do Programa de Geração de Emprego e Renda Rural Familiar (Proger Rural Familiar)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4299"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-30"
 ementa: "Autoriza a concessão de rebate para liquidação das operações de crédito rural contratadas ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) e do Programa de Geração de Emprego e Renda Rural Familiar (Proger Rural Familiar)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4299"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.299
 

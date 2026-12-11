@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6019"
+id: "bcb:comunicado:6019"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6019"
 titulo: "COMUNICADO N. 006019"
-data_publicacao: "1998-02-02"
+data: "1998-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas para compra de Bonus do Banco Central do Brasil (BBC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6019"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-02-02"
 ementa: "Divulga condicoes para acolhimento de propostas para compra de Bonus do Banco Central do Brasil (BBC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6019"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006019
 

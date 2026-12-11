@@ -1,15 +1,20 @@
 ---
-id: "circular-1853"
+id: "bcb:circular:1853"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1853"
 titulo: "Circular Nº 1.853"
-data_publicacao: "1990-11-29"
+data: "1990-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "CONSOLIDA REGULAMENTOS DO PROFIR E PROVÁRZEAS NO CAPÍTULO 8 DO MCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1853"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-29"
 ementa: "CONSOLIDA REGULAMENTOS DO PROFIR E PROVÁRZEAS NO CAPÍTULO 8 DO MCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1853"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.853
 

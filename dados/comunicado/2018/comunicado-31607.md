@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31607"
+id: "bcb:comunicado:31607"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31607"
 titulo: "Comunicado N° 31.607"
-data_publicacao: "2018-01-26"
+data: "2018-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito, Poupança e Investimento Sicredi Pioneira RS Sicredi Pioneira RS"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31607"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-01-26"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito, Poupança e Investimento Sicredi Pioneira RS Sicredi Pioneira RS"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31607"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.607
 

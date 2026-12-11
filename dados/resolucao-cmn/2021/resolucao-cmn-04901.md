@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4901"
+id: "bcb:resolucao-cmn:4901"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4901"
 titulo: "Resolução CMN N° 4.901"
-data_publicacao: "2021-03-25"
+data: "2021-03-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a consolidação dos dispositivos atualmente inseridos no Capítulo 6 do Manual de Crédito Rural (MCR), acerca dos recursos do crédito rural."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4901"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-03-25"
 ementa: "Dispõe sobre a consolidação dos dispositivos atualmente inseridos no Capítulo 6 do Manual de Crédito Rural (MCR), acerca dos recursos do crédito rural."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4901"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.901
 

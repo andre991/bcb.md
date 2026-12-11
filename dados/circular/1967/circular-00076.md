@@ -1,15 +1,20 @@
 ---
-id: "circular-76"
+id: "bcb:circular:76"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "76"
 titulo: "Circular Nº 76"
-data_publicacao: "1967-02-22"
+data: "1967-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "NORMAS COMPLEMENTARES AS RESOLUCOES 38, DE 15/10/66, E 39, DE 20/10/66 - CONSTITUICAO DE SOCIEDADES CORRETORAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=76"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-02-22"
 ementa: "NORMAS COMPLEMENTARES AS RESOLUCOES 38, DE 15/10/66, E 39, DE 20/10/66 - CONSTITUICAO DE SOCIEDADES CORRETORAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=76"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 76
 

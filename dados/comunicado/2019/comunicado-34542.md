@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34542"
+id: "bcb:comunicado:34542"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34542"
 titulo: "Comunicado N° 34.542"
-data_publicacao: "2019-10-29"
+data: "2019-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Eutbem Administradora de Consórcio S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34542"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-29"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Eutbem Administradora de Consórcio S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34542"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.542
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-678"
+id: "bcb:circular:678"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "678"
 titulo: "Circular Nº 678"
-data_publicacao: "1982-02-12"
+data: "1982-02-12"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica que o regulamento do Programa de Financiamento para Aquisição de Equipamentos de Irrigação (PROFIR) foi incluído no Capítulo 25 do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=678"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-02-12"
 ementa: "Comunica que o regulamento do Programa de Financiamento para Aquisição de Equipamentos de Irrigação (PROFIR) foi incluído no Capítulo 25 do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=678"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 678
 

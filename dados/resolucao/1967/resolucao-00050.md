@@ -1,15 +1,20 @@
 ---
-id: "resolucao-50"
+id: "bcb:resolucao:50"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "50"
 titulo: "Resolução Nº 50"
-data_publicacao: "1967-03-14"
+data: "1967-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas sobre o encerramento de contas de livre movimentação em estabelecimentos de crédito que não o Banco do Brasil e Caixas Econômicas Federais e abertas em nome do Sesi, Sesc, Senai e Senac."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=50"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-03-14"
 ementa: "Baixa normas sobre o encerramento de contas de livre movimentação em estabelecimentos de crédito que não o Banco do Brasil e Caixas Econômicas Federais e abertas em nome do Sesi, Sesc, Senai e Senac."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=50"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 50
 

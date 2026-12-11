@@ -1,15 +1,20 @@
 ---
-id: "circular-2002"
+id: "bcb:circular:2002"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2002"
 titulo: "Circular Nº 2.002"
-data_publicacao: "1991-08-06"
+data: "1991-08-06"
 orgao: "Banco Central do Brasil"
+resumo: "Define critérios para a conversão dos saldos em cruzados novos recolhidos no Banco Central."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2002"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-06"
 ementa: "Define critérios para a conversão dos saldos em cruzados novos recolhidos no Banco Central."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2002"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.002
 

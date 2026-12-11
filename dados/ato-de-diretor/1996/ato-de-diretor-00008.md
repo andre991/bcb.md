@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-8"
+id: "bcb:ato-de-diretor:8"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "8"
 titulo: "ATO-DE-DIRETOR N. 000008"
-data_publicacao: "1996-11-19"
+data: "1996-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar a Sra. ANA LUISA ULLMANN DICK da funcao de Presidente da Comissao nomeada para proceder a INQUERITO na empresa ADMINISTRADORA DE CONSORCIOS CAXIENSE LTDA.(CGC n. 89.567.929/0001-00), em liquidacao extrajudicial;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=8"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-11-19"
 ementa: "I - dispensar a Sra. ANA LUISA ULLMANN DICK da funcao de Presidente da Comissao nomeada para proceder a INQUERITO na empresa ADMINISTRADORA DE CONSORCIOS CAXIENSE LTDA.(CGC n. 89.567.929/0001-00), em liquidacao extrajudicial;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=8"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000008
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12848"
+id: "bcb:comunicado:12848"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12848"
 titulo: "COMUNICADO N. 012848"
-data_publicacao: "2005-01-05"
+data: "2005-01-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na J. Alves Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12848"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-01-05"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na J. Alves Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12848"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012848
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2071"
+id: "bcb:circular:2071"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2071"
 titulo: "Circular Nº 2.071"
-data_publicacao: "1991-10-31"
+data: "1991-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE A OBRIGATORIEDADE DE REMESSA MENSAL AO BANCO CENTRAL, A PARTIR DA DATA-BASE 31/10/91, PELAS ADMINISTRADORAS DE CONSORCIO DE BENS MOVEIS, DE DADOS RELATIVOS AS OPERACOES DE CONSORCIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2071"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-31"
 ementa: "ESTABELECE A OBRIGATORIEDADE DE REMESSA MENSAL AO BANCO CENTRAL, A PARTIR DA DATA-BASE 31/10/91, PELAS ADMINISTRADORAS DE CONSORCIO DE BENS MOVEIS, DE DADOS RELATIVOS AS OPERACOES DE CONSORCIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2071"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.071
 

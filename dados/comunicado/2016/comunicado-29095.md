@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29095"
+id: "bcb:comunicado:29095"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29095"
 titulo: "Comunicado N° 29.095"
-data_publicacao: "2016-02-11"
+data: "2016-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica procedimentos e prazos para a versão 4.08, ordinária, do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29095"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-02-11"
 ementa: "Comunica procedimentos e prazos para a versão 4.08, ordinária, do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29095"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.095
 

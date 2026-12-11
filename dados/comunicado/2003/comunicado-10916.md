@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10916"
+id: "bcb:comunicado:10916"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10916"
 titulo: "COMUNICADO N. 010916"
-data_publicacao: "2003-04-08"
+data: "2003-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Globex Administração de Consórios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10916"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-04-08"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Globex Administração de Consórios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10916"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010916
 

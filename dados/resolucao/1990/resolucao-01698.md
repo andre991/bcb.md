@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1698"
+id: "bcb:resolucao:1698"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1698"
 titulo: "Resolução Nº 1.698"
-data_publicacao: "1990-04-03"
+data: "1990-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUI LINHA ESPECIAL DE CRÉDITO DESTINADA A SUPRIR A CAIXA ECONÔMICA FEDERAL DOS RECURSOS LIBERADOS POR CONTA DO FUNDO DE GARANTIA POR TEMPO DE SERVIÇO PARA FINANCIAMENTOS HABITACIONAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1698"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-03"
 ementa: "INSTITUI LINHA ESPECIAL DE CRÉDITO DESTINADA A SUPRIR A CAIXA ECONÔMICA FEDERAL DOS RECURSOS LIBERADOS POR CONTA DO FUNDO DE GARANTIA POR TEMPO DE SERVIÇO PARA FINANCIAMENTOS HABITACIONAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1698"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.698
 

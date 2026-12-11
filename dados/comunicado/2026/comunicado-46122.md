@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46122"
+id: "bcb:comunicado:46122"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46122"
 titulo: "Comunicado N° 46.122"
-data_publicacao: "2026-10-14"
+data: "2026-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de banco múltiplo, conforme consta do pedido de autorização para funcionamento de 25 de setembro de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46122"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-10-14"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de banco múltiplo, conforme consta do pedido de autorização para funcionamento de 25 de setembro de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46122"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.122
 

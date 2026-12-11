@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3537"
+id: "bcb:resolucao:3537"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3537"
 titulo: "Resolução Nº 3.537"
-data_publicacao: "2008-01-31"
+data: "2008-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a concessão de prazo adicional, até 31 de março de 2008, para que os mutuários efetuem o pagamento, mantidos os benefícios pactuados para adimplência, das prestações com vencimento no período de 1º de janeiro a 30 de março de 2008, relativas às operações que compõem o endividamento rural especificadas nesta resolução, e dá outras providências."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3537"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-01-31"
 ementa: "Autoriza a concessão de prazo adicional, até 31 de março de 2008, para que os mutuários efetuem o pagamento, mantidos os benefícios pactuados para adimplência, das prestações com vencimento no período de 1º de janeiro a 30 de março de 2008, relativas às operações que compõem o endividamento rural especificadas nesta resolução, e dá outras providências."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3537"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.537
 

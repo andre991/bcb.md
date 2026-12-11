@@ -1,15 +1,20 @@
 ---
-id: "circular-1725"
+id: "bcb:circular:1725"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1725"
 titulo: "Circular Nº 1.725"
-data_publicacao: "1990-05-10"
+data: "1990-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "LIBERAÇÃO DOS DEPÓSITOS DE LUCROS, DIVIDENDOS, BONIFICAÇÕES E RETORNOS DE INVESTIMENTOS, EFETUADOS AO AMPARO DA RESOLUÇÃO Nº 1.564, DE 16.01.89"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1725"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-10"
 ementa: "LIBERAÇÃO DOS DEPÓSITOS DE LUCROS, DIVIDENDOS, BONIFICAÇÕES E RETORNOS DE INVESTIMENTOS, EFETUADOS AO AMPARO DA RESOLUÇÃO Nº 1.564, DE 16.01.89"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1725"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.725
 

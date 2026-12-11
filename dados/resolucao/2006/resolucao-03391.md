@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3391"
+id: "bcb:resolucao:3391"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3391"
 titulo: "Resolução Nº 3.391"
-data_publicacao: "2006-08-09"
+data: "2006-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prazos e vencimentos dos Empréstimos do Governo Federal (EGF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3391"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-08-09"
 ementa: "Dispõe sobre prazos e vencimentos dos Empréstimos do Governo Federal (EGF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3391"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.391
 

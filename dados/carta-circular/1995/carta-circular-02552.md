@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2552"
+id: "bcb:carta-circular:2552"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2552"
 titulo: "Carta Circular Nº 2.552"
-data_publicacao: "1995-06-02"
+data: "1995-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o encerramento, a partir de 31.05.95, do convenio bilateral referente ao Acordo de Comercio e Pagamentos Brasil/Polonia."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2552"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-02"
 ementa: "Divulga o encerramento, a partir de 31.05.95, do convenio bilateral referente ao Acordo de Comercio e Pagamentos Brasil/Polonia."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2552"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.552
 

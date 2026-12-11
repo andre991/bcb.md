@@ -1,15 +1,20 @@
 ---
-id: "circular-2588"
+id: "bcb:circular:2588"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2588"
 titulo: "Circular Nº 2.588"
-data_publicacao: "1995-07-05"
+data: "1995-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a remuneração de operações realizadas no âmbito do mercado financeiro contratadas com base na Taxa Básica Financeira - TBF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2588"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-07-05"
 ementa: "Dispõe sobre a remuneração de operações realizadas no âmbito do mercado financeiro contratadas com base na Taxa Básica Financeira - TBF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2588"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.588
 

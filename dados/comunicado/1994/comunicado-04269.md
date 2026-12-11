@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4269"
+id: "bcb:comunicado:4269"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4269"
 titulo: "COMUNICADO N. 004269"
-data_publicacao: "1994-11-09"
+data: "1994-11-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial - TR relativa ao dia 08 de novembro de 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4269"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-09"
 ementa: "Divulga a taxa referencial - TR relativa ao dia 08 de novembro de 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4269"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004269
 

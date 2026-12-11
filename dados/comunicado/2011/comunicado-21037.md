@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21037"
+id: "bcb:comunicado:21037"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21037"
 titulo: "COMUNICADO N. 021037"
-data_publicacao: "2011-05-11"
+data: "2011-05-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Unaí e Noroeste de Minas Ltda. - SICOOB NOROESTE DE MINAS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21037"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-05-11"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Unaí e Noroeste de Minas Ltda. - SICOOB NOROESTE DE MINAS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21037"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021037
 

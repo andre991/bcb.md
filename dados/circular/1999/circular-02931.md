@@ -1,15 +1,20 @@
 ---
-id: "circular-2931"
+id: "bcb:circular:2931"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2931"
 titulo: "Circular Nº 2.931"
-data_publicacao: "1999-09-30"
+data: "1999-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o anexo à Circular nº 2.892, de 1999, que estabelece diretrizes com vistas à implementação de plano destinado a assegurar a continuidade operacional e a integridade das informações das instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e administradoras de consórcios, ante eventuais situações emergenciais que possam afetar os sistemas eletrônicos de informação automatizados na passagem para o ano 2000."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2931"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-09-30"
 ementa: "Altera o anexo à Circular nº 2.892, de 1999, que estabelece diretrizes com vistas à implementação de plano destinado a assegurar a continuidade operacional e a integridade das informações das instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e administradoras de consórcios, ante eventuais situações emergenciais que possam afetar os sistemas eletrônicos de informação automatizados na passagem para o ano 2000."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2931"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.931
 

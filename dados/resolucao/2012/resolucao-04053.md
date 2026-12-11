@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4053"
+id: "bcb:resolucao:4053"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4053"
 titulo: "Resolução Nº 4.053"
-data_publicacao: "2012-02-09"
+data: "2012-02-09"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o fator de ponderação previsto no Capítulo 6, Seção 4, item 18, do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4053"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-09"
 ementa: "Altera o fator de ponderação previsto no Capítulo 6, Seção 4, item 18, do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4053"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.053
 

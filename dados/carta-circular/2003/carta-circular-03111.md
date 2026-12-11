@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3111"
+id: "bcb:carta-circular:3111"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3111"
 titulo: "Carta Circular Nº 3.111"
-data_publicacao: "2003-12-11"
+data: "2003-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos a serem observados na Centralizadora da Compensação de Cheques e Outros Papéis - Compe"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3111"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-12-11"
 ementa: "Estabelece procedimentos a serem observados na Centralizadora da Compensação de Cheques e Outros Papéis - Compe"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3111"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.111
 

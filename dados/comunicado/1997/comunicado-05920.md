@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5920"
+id: "bcb:comunicado:5920"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5920"
 titulo: "COMUNICADO N. 005920"
-data_publicacao: "1997-11-25"
+data: "1997-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 22, 23 e 24 de novembro de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5920"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-25"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 22, 23 e 24 de novembro de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5920"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005920
 

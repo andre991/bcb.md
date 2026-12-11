@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4416"
+id: "bcb:resolucao:4416"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4416"
 titulo: "Resolução Nº 4.416"
-data_publicacao: "2015-06-22"
+data: "2015-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta as normas a serem aplicadas às operações contratadas no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), a partir de 1º de julho de 2015."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4416"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-06-22"
 ementa: "Ajusta as normas a serem aplicadas às operações contratadas no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), a partir de 1º de julho de 2015."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4416"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.416
 

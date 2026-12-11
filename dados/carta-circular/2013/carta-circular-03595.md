@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3595"
+id: "bcb:carta-circular:3595"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3595"
 titulo: "Carta Circular Nº 3.595"
-data_publicacao: "2013-04-24"
+data: "2013-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Instruções de Preenchimento dos documentos de código 2041 e 2051 – Demonstrativo de Limites Operacionais (DLO), de que tratam a Circular nº 3.398, de 23 de julho de 2008 e Carta Circular nº 3.471, de 11 de novembro de 2010."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3595"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-24"
 ementa: "Altera as Instruções de Preenchimento dos documentos de código 2041 e 2051 – Demonstrativo de Limites Operacionais (DLO), de que tratam a Circular nº 3.398, de 23 de julho de 2008 e Carta Circular nº 3.471, de 11 de novembro de 2010."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3595"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.595
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-984"
+id: "bcb:resolucao:984"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "984"
 titulo: "Resolução Nº 984"
-data_publicacao: "1984-12-13"
+data: "1984-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "CAMBIO MANUAL - VENDAS DE CAMBIO PARA ATENDER A GASTOS PESSOAIS DE VIAJANTES AO EXTERIOR - ALTERACAO DO ITEM III DA RESOLUCAO 84, DE 03/01/68 - REVOGACAO DA RESOLUCAO 854, DE 14/09/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=984"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-12-13"
 ementa: "CAMBIO MANUAL - VENDAS DE CAMBIO PARA ATENDER A GASTOS PESSOAIS DE VIAJANTES AO EXTERIOR - ALTERACAO DO ITEM III DA RESOLUCAO 84, DE 03/01/68 - REVOGACAO DA RESOLUCAO 854, DE 14/09/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=984"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 984
 

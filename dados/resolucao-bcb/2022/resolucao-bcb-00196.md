@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-196"
+id: "bcb:resolucao-bcb:196"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "196"
 titulo: "Resolução BCB N° 196"
-data_publicacao: "2022-03-09"
+data: "2022-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida e estabelece novas condições para o cadastramento de operações no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=196"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-09"
 ementa: "Consolida e estabelece novas condições para o cadastramento de operações no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=196"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 196
 

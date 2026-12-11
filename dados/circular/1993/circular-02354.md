@@ -1,15 +1,20 @@
 ---
-id: "circular-2354"
+id: "bcb:circular:2354"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2354"
 titulo: "Circular Nº 2.354"
-data_publicacao: "1993-08-04"
+data: "1993-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "MULTA POR ATRASO NA REMESSA DE INFORMAÇÕES DIÁRIAS SOBRE DEPÓSITOS DE POUPANÇA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2354"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-08-04"
 ementa: "MULTA POR ATRASO NA REMESSA DE INFORMAÇÕES DIÁRIAS SOBRE DEPÓSITOS DE POUPANÇA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2354"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.354
 

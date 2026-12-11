@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20172"
+id: "bcb:comunicado:20172"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20172"
 titulo: "COMUNICADO N. 020172"
-data_publicacao: "2010-09-28"
+data: "2010-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a disponibilização do aplicativo de validação do documento de código 3040, de que trata a Carta-Circular nº 3.451, de 2010, e dos manuais correspondentes para transferência de arquivos ao Sistema de Informações de Crédito (SCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20172"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-09-28"
 ementa: "Comunica a disponibilização do aplicativo de validação do documento de código 3040, de que trata a Carta-Circular nº 3.451, de 2010, e dos manuais correspondentes para transferência de arquivos ao Sistema de Informações de Crédito (SCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20172"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020172
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1762"
+id: "bcb:circular:1762"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1762"
 titulo: "Circular Nº 1.762"
-data_publicacao: "1990-06-20"
+data: "1990-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERACAO DOS CUSTOS DAS OPERACOES DE EMPRESTIMOS DE LIQUIDEZ - RESOLUCAO 1598, 29/03/89."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1762"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-06-20"
 ementa: "ALTERACAO DOS CUSTOS DAS OPERACOES DE EMPRESTIMOS DE LIQUIDEZ - RESOLUCAO 1598, 29/03/89."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1762"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.762
 

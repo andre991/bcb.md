@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29459"
+id: "bcb:comunicado:29459"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29459"
 titulo: "Comunicado N° 29.459"
-data_publicacao: "2016-05-06"
+data: "2016-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Esmeraldas e Região Ltda. Sicoob Crediesmeraldas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29459"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-05-06"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Esmeraldas e Região Ltda. Sicoob Crediesmeraldas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29459"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.459
 

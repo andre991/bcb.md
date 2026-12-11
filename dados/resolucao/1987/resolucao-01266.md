@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1266"
+id: "bcb:resolucao:1266"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1266"
 titulo: "Resolução Nº 1.266"
-data_publicacao: "1987-02-27"
+data: "1987-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA AGRICOLA - TAXA DE JUROS PARA AS OPERACOES DE CREDITO RURAL E AGROINDUSTRIAL, INDEPENDENTE DO PORTE DO PRODUTOR, PEQUENO PRODUTOR, MEDIO PRODUTOR E GRANDES PRODUTORES DE CAFE, CANA-DE-ACUCAR, CACAU E SERINGA NAS REGIOES DA SUDAM, SUDENE, VALE DO JEQUITINHONHA, ESPIRITO SANTO E NORTE GOIANO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1266"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-02-27"
 ementa: "POLITICA AGRICOLA - TAXA DE JUROS PARA AS OPERACOES DE CREDITO RURAL E AGROINDUSTRIAL, INDEPENDENTE DO PORTE DO PRODUTOR, PEQUENO PRODUTOR, MEDIO PRODUTOR E GRANDES PRODUTORES DE CAFE, CANA-DE-ACUCAR, CACAU E SERINGA NAS REGIOES DA SUDAM, SUDENE, VALE DO JEQUITINHONHA, ESPIRITO SANTO E NORTE GOIANO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1266"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.266
 

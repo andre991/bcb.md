@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5518"
+id: "bcb:comunicado:5518"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5518"
 titulo: "COMUNICADO N. 005518"
-data_publicacao: "1997-02-21"
+data: "1997-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial da PERFIL CCTVM LTDA., a nomeacao do respecti- vo liquidante e a incidencia de in- disponibilidade sobre os bens dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5518"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-21"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial da PERFIL CCTVM LTDA., a nomeacao do respecti- vo liquidante e a incidencia de in- disponibilidade sobre os bens dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5518"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005518
 

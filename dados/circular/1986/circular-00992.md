@@ -1,15 +1,20 @@
 ---
-id: "circular-992"
+id: "bcb:circular:992"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "992"
 titulo: "Circular Nº 992"
-data_publicacao: "1986-01-17"
+data: "1986-01-17"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO) - CRITERIOS DE COBRANCA DE ADICIONAIS PROGRESSIVOS, NAS OPERACOES DE CREDITO RURAL, CARACTERIZADAS COM OU SEM INTERVENIENCIA TECNICA - TABELAS DE ADICIONAL PROGRESSIVO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=992"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-01-17"
 ementa: "PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO) - CRITERIOS DE COBRANCA DE ADICIONAIS PROGRESSIVOS, NAS OPERACOES DE CREDITO RURAL, CARACTERIZADAS COM OU SEM INTERVENIENCIA TECNICA - TABELAS DE ADICIONAL PROGRESSIVO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=992"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 992
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4150"
+id: "bcb:resolucao:4150"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4150"
 titulo: "Resolução Nº 4.150"
-data_publicacao: "2012-10-30"
+data: "2012-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os requisitos e as características mínimas do fundo garantidor de créditos das cooperativas singulares de crédito e dos bancos cooperativos integrantes do Sistema Nacional de Crédito Cooperativo (SNCC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4150"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-10-30"
 ementa: "Estabelece os requisitos e as características mínimas do fundo garantidor de créditos das cooperativas singulares de crédito e dos bancos cooperativos integrantes do Sistema Nacional de Crédito Cooperativo (SNCC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4150"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.150
 

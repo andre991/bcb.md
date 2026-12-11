@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22411"
+id: "bcb:comunicado:22411"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22411"
 titulo: "Comunicado Nº 22.411"
-data_publicacao: "2012-05-04"
+data: "2012-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Central das Cooperativas de Economia e Crédito do Estado de Minas Gerais Ltda. - SICOOB CENTRAL CECREMGE."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22411"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-04"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Central das Cooperativas de Economia e Crédito do Estado de Minas Gerais Ltda. - SICOOB CENTRAL CECREMGE."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22411"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.411
 

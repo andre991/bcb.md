@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11801"
+id: "bcb:comunicado:11801"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11801"
 titulo: "COMUNICADO N. 011801"
-data_publicacao: "2004-01-20"
+data: "2004-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operação de compra de títulos com com- promisso de revenda ao Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11801"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-01-20"
 ementa: "Divulga condições para a realização de operação de compra de títulos com com- promisso de revenda ao Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11801"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011801
 

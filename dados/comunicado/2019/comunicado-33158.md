@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33158"
+id: "bcb:comunicado:33158"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33158"
 titulo: "Comunicado N° 33.158"
-data_publicacao: "2019-02-14"
+data: "2019-02-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Mundinvest S.A. CCVM"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33158"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-02-14"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Mundinvest S.A. CCVM"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33158"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.158
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2801"
+id: "bcb:resolucao:2801"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2801"
 titulo: "Resolução Nº 2.801"
-data_publicacao: "2000-12-07"
+data: "2000-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre certificados representativos de contratos mercantis de compra e venda a termo de mercadorias e de serviços."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2801"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-07"
 ementa: "Dispõe sobre certificados representativos de contratos mercantis de compra e venda a termo de mercadorias e de serviços."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2801"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.801
 

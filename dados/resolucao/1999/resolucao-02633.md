@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2633"
+id: "bcb:resolucao:2633"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2633"
 titulo: "Resolução Nº 2.633"
-data_publicacao: "1999-08-17"
+data: "1999-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha de crédito para financiamento à pré-comercialização de café, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2633"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-08-17"
 ementa: "Institui linha de crédito para financiamento à pré-comercialização de café, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2633"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.633
 

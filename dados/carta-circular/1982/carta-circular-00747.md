@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-747"
+id: "bcb:carta-circular:747"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "747"
 titulo: "Carta Circular Nº 747"
-data_publicacao: "1982-04-22"
+data: "1982-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o MCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=747"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-04-22"
 ementa: "Altera o MCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=747"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 747
 

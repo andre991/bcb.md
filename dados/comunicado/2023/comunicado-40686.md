@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40686"
+id: "bcb:comunicado:40686"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40686"
 titulo: "Comunicado N° 40.686"
-data_publicacao: "2023-09-19"
+data: "2023-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 16, 17 e 18 de setembro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40686"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-09-19"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 16, 17 e 18 de setembro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40686"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.686
 

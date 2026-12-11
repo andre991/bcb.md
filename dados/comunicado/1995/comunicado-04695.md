@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4695"
+id: "bcb:comunicado:4695"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4695"
 titulo: "COMUNICADO N. 004695"
-data_publicacao: "1995-07-26"
+data: "1995-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o fator de remuneracao das contas \"Depositos Especiais Remune- rados - DER\"."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4695"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-07-26"
 ementa: "Divulga o fator de remuneracao das contas \"Depositos Especiais Remune- rados - DER\"."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4695"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004695
 

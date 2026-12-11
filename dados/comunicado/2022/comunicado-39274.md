@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39274"
+id: "bcb:comunicado:39274"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39274"
 titulo: "Comunicado N° 39.274"
-data_publicacao: "2022-10-14"
+data: "2022-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em exercer o controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39274"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-10-14"
 ementa: "Divulga nome de pessoa com interesse em exercer o controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39274"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.274
 

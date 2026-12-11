@@ -1,15 +1,20 @@
 ---
-id: "resolucao-888"
+id: "bcb:resolucao:888"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "888"
 titulo: "Resolução Nº 888"
-data_publicacao: "1983-12-27"
+data: "1983-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ALTERACAO DOS ENCARGOS FINANCEIROS COM CORRECAO MONETARIA PLENA DOS EGF'S - EMPRESTIMOS DO GOVERNO FEDERAL - REVOGACAO DO ITEM VIII DA RESOLUCAO 827, DE 09/06/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=888"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-12-27"
 ementa: "CREDITO RURAL - ALTERACAO DOS ENCARGOS FINANCEIROS COM CORRECAO MONETARIA PLENA DOS EGF'S - EMPRESTIMOS DO GOVERNO FEDERAL - REVOGACAO DO ITEM VIII DA RESOLUCAO 827, DE 09/06/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=888"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 888
 

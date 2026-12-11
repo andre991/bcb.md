@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4011"
+id: "bcb:comunicado:4011"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4011"
 titulo: "COMUNICADO N. 004011"
-data_publicacao: "1994-06-30"
+data: "1994-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Lancamento em circulacao das cedulas e moedas do padrao REAL"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4011"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-30"
 ementa: "Lancamento em circulacao das cedulas e moedas do padrao REAL"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4011"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004011
 

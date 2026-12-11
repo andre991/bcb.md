@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2846"
+id: "bcb:resolucao:2846"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2846"
 titulo: "Resolução Nº 2.846"
-data_publicacao: "2001-06-29"
+data: "2001-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de prazos no âmbito do Programa de Revitalização de Cooperativas de Produção Agropecuária - RECOOP."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2846"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-29"
 ementa: "Dispõe sobre concessão de prazos no âmbito do Programa de Revitalização de Cooperativas de Produção Agropecuária - RECOOP."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2846"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.846
 

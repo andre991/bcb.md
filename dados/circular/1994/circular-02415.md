@@ -1,15 +1,20 @@
 ---
-id: "circular-2415"
+id: "bcb:circular:2415"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2415"
 titulo: "Circular Nº 2.415"
-data_publicacao: "1994-03-23"
+data: "1994-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a remessa das demonstrações contábeis dos fundos de investimento em \"commodities\" e dos fundos de renda fixa - capital estrangeiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2415"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-23"
 ementa: "Dispõe sobre a remessa das demonstrações contábeis dos fundos de investimento em \"commodities\" e dos fundos de renda fixa - capital estrangeiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2415"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.415
 

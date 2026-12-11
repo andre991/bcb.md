@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31410"
+id: "bcb:comunicado:31410"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31410"
 titulo: "Comunicado N° 31.410"
-data_publicacao: "2017-11-29"
+data: "2017-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31410"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-11-29"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31410"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.410
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20871"
+id: "bcb:comunicado:20871"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20871"
 titulo: "COMUNICADO N. 020871"
-data_publicacao: "2011-04-07"
+data: "2011-04-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão Sul-Litorânea do Espírito Santo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20871"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-07"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão Sul-Litorânea do Espírito Santo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20871"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020871
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-99"
+id: "bcb:resolucao-bcb:99"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "99"
 titulo: "Resolução BCB N° 99"
-data_publicacao: "2021-06-02"
+data: "2021-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.590, de 26 de abril de 2012, que dispõe sobre a análise de atos de concentração no Sistema Financeiro Nacional pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=99"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-02"
 ementa: "Altera a Circular nº 3.590, de 26 de abril de 2012, que dispõe sobre a análise de atos de concentração no Sistema Financeiro Nacional pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=99"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 99
 

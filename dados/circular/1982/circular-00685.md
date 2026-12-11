@@ -1,15 +1,20 @@
 ---
-id: "circular-685"
+id: "bcb:circular:685"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "685"
 titulo: "Circular Nº 685"
-data_publicacao: "1982-03-30"
+data: "1982-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Complementa a Resolução nº 728/1982, baixando normas sobre a abertura de dependências no exterior, de bancos comerciais nacionais autorizados a operar em câmbio, bem como sua participação e a de bancos de investimento no capital de entidades estrangeiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=685"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-03-30"
 ementa: "Complementa a Resolução nº 728/1982, baixando normas sobre a abertura de dependências no exterior, de bancos comerciais nacionais autorizados a operar em câmbio, bem como sua participação e a de bancos de investimento no capital de entidades estrangeiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=685"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 685
 

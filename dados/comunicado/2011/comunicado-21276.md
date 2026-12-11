@@ -1,14 +1,18 @@
 ---
-id: "comunicado-21276"
+id: "bcb:comunicado:21276"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21276"
 titulo: "COMUNICADO N. 021276"
-data_publicacao: "2011-07-18"
+data: "2011-07-18"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21276"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-07-18"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21276"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021276
 

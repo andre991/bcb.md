@@ -1,15 +1,20 @@
 ---
-id: "circular-3773"
+id: "bcb:circular:3773"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3773"
 titulo: "Circular N° 3.773"
-data_publicacao: "2015-12-01"
+data: "2015-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento anexo à Circular nº 3.057, de 31 de agosto de 2001, que disciplina o funcionamento dos sistemas operados pelas câmaras e pelos prestadores de serviços de compensação e de liquidação integrantes do sistema de pagamentos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3773"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-01"
 ementa: "Altera o Regulamento anexo à Circular nº 3.057, de 31 de agosto de 2001, que disciplina o funcionamento dos sistemas operados pelas câmaras e pelos prestadores de serviços de compensação e de liquidação integrantes do sistema de pagamentos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3773"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.773
 

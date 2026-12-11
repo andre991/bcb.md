@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7827"
+id: "bcb:comunicado:7827"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7827"
 titulo: "COMUNICADO N. 007827"
-data_publicacao: "2000-09-05"
+data: "2000-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Agilis Distribuidora de Titulos e Valores Mobiliarios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7827"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-09-05"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Agilis Distribuidora de Titulos e Valores Mobiliarios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7827"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007827
 

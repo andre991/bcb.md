@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-351"
+id: "bcb:instrucao-normativa-bcb:351"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "351"
 titulo: "Instrução Normativa BCB N° 351"
-data_publicacao: "2023-02-15"
+data: "2023-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 290, de 29 de julho de 2022, que estabelece os procedimentos necessários para os testes formais de homologação no Diretório de Identificadores de Contas Transacionais (DICT), para a validação de QR Codes, para a validação da prestação de serviço de iniciação de transação de pagamento e para os testes de homologação para publicação de informações relativas ao serviço de saque, no âmbito do Pix, para ajustar dispositivos relativos aos testes formais de homologação no DICT e os formulários de produtos e serviços ofertados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=351"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-02-15"
 ementa: "Altera a Instrução Normativa BCB nº 290, de 29 de julho de 2022, que estabelece os procedimentos necessários para os testes formais de homologação no Diretório de Identificadores de Contas Transacionais (DICT), para a validação de QR Codes, para a validação da prestação de serviço de iniciação de transação de pagamento e para os testes de homologação para publicação de informações relativas ao serviço de saque, no âmbito do Pix, para ajustar dispositivos relativos aos testes formais de homologação no DICT e os formulários de produtos e serviços ofertados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=351"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 351
 

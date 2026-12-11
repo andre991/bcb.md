@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16924"
+id: "bcb:comunicado:16924"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16924"
 titulo: "COMUNICADO N. 016924"
-data_publicacao: "2008-05-20"
+data: "2008-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração Cooperativa de Crédito dos Pequenos Empresários, Microempresários e Microempreendedores do Norte de Minas Ltda. - Sicoob Credinosso"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16924"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-20"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração Cooperativa de Crédito dos Pequenos Empresários, Microempresários e Microempreendedores do Norte de Minas Ltda. - Sicoob Credinosso"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16924"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016924
 

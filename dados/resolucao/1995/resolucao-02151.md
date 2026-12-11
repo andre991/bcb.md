@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2151"
+id: "bcb:resolucao:2151"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2151"
 titulo: "Resolução Nº 2.151"
-data_publicacao: "1995-03-29"
+data: "1995-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre captação de recursos externos para financiamento de custeio, investimento e comercialização de produtos agropecuários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2151"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-29"
 ementa: "Dispõe sobre captação de recursos externos para financiamento de custeio, investimento e comercialização de produtos agropecuários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2151"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.151
 

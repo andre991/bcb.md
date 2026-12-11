@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-952"
+id: "bcb:ato-do-presidente:952"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "952"
 titulo: "ATO-PRESI N. 000952"
-data_publicacao: "2002-02-06"
+data: "2002-02-06"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar NATALÍCIO PEGORINI das funções de liquidante das empresas BANCO ECONÔMICO S.A. (CNPJ 15.124.464/0001- 87), com sede em Salvador (BA), e ECONÔMICO S.A. ARRENDAMENTO MERCANTIL - ECONLEASING (CNPJ 15.102.080/0001-63), com sede em São Paulo (SP), ambas em liquidação extrajudicial;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=952"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-02-06"
 ementa: "I - dispensar NATALÍCIO PEGORINI das funções de liquidante das empresas BANCO ECONÔMICO S.A. (CNPJ 15.124.464/0001- 87), com sede em Salvador (BA), e ECONÔMICO S.A. ARRENDAMENTO MERCANTIL - ECONLEASING (CNPJ 15.102.080/0001-63), com sede em São Paulo (SP), ambas em liquidação extrajudicial;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=952"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000952
 

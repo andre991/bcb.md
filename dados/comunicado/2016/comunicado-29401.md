@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29401"
+id: "bcb:comunicado:29401"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29401"
 titulo: "Comunicado N° 29.401"
-data_publicacao: "2016-04-22"
+data: "2016-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco de Investimentos Credit Suisse (Brasil) S.A. e do Banco Credit Suisse (Brasil) S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29401"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-04-22"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco de Investimentos Credit Suisse (Brasil) S.A. e do Banco Credit Suisse (Brasil) S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29401"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.401
 

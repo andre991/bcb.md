@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2182"
+id: "bcb:carta-circular:2182"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2182"
 titulo: "Carta Circular Nº 2.182"
-data_publicacao: "1991-06-24"
+data: "1991-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Cria títulos contábeis, no Cosif, em face do disposto na Resolução nº 1.825 e na Circular nº 1.967, ambas de 28.05.91"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2182"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-24"
 ementa: "Cria títulos contábeis, no Cosif, em face do disposto na Resolução nº 1.825 e na Circular nº 1.967, ambas de 28.05.91"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2182"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.182
 

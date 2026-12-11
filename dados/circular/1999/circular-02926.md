@@ -1,15 +1,20 @@
 ---
-id: "circular-2926"
+id: "bcb:circular:2926"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2926"
 titulo: "Circular Nº 2.926"
-data_publicacao: "1999-09-08"
+data: "1999-09-08"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento sobre Contratos de Câmbio e Classificação de Operações do Mercado de Câmbio de Taxas Livres e o Regulamento do Mercado de Câmbio de Taxas Flutuantes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2926"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-09-08"
 ementa: "Altera o Regulamento sobre Contratos de Câmbio e Classificação de Operações do Mercado de Câmbio de Taxas Livres e o Regulamento do Mercado de Câmbio de Taxas Flutuantes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2926"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.926
 

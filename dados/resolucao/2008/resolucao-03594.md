@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3594"
+id: "bcb:resolucao:3594"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3594"
 titulo: "Resolução Nº 3.594"
-data_publicacao: "2008-07-31"
+data: "2008-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Promove ajustes nas normas dos Créditos de Custeio e do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3594"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-31"
 ementa: "Promove ajustes nas normas dos Créditos de Custeio e do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3594"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.594
 

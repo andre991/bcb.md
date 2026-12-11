@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1124"
+id: "bcb:ato-do-presidente:1124"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1124"
 titulo: "ATO-PRESI N. 001124"
-data_publicacao: "2007-02-06"
+data: "2007-02-06"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetido pelo Ato PRESI 605, de 30.12.96, publicado no Diário Oficial da União de 31.12.96, o BANCO INTERUNION S.A. (CNPJ 33.861.907/0001-02), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1124"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-02-06"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetido pelo Ato PRESI 605, de 30.12.96, publicado no Diário Oficial da União de 31.12.96, o BANCO INTERUNION S.A. (CNPJ 33.861.907/0001-02), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1124"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001124
 

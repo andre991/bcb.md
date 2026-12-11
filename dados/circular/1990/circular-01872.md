@@ -1,15 +1,20 @@
 ---
-id: "circular-1872"
+id: "bcb:circular:1872"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1872"
 titulo: "Circular Nº 1.872"
-data_publicacao: "1990-12-27"
+data: "1990-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PROCEDIMENTOS CONTABEIS PARA O BALANCO PATRIMONIAL DE 31/12/90 - ESTABELECE CLASSIFICACAO CONTABIL DOS TITULOS E VALORES MOBILIARIOS COM AVAL OU FIANCA DA UNIAO, OBJETOS DE REPACTUACAO E CRIA SUBTITULOS NO COSIF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1872"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-27"
 ementa: "ESTABELECE PROCEDIMENTOS CONTABEIS PARA O BALANCO PATRIMONIAL DE 31/12/90 - ESTABELECE CLASSIFICACAO CONTABIL DOS TITULOS E VALORES MOBILIARIOS COM AVAL OU FIANCA DA UNIAO, OBJETOS DE REPACTUACAO E CRIA SUBTITULOS NO COSIF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1872"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.872
 

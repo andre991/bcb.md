@@ -1,15 +1,20 @@
 ---
-id: "circular-3907"
+id: "bcb:circular:3907"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3907"
 titulo: "Circular N° 3.907"
-data_publicacao: "2018-08-03"
+data: "2018-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o Sistema de Pagamentos em Moeda Local (SML) entre o Banco Central do Brasil (BCB) e o Banco Central do Paraguai (BCP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3907"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-08-03"
 ementa: "Dispõe sobre o Sistema de Pagamentos em Moeda Local (SML) entre o Banco Central do Brasil (BCB) e o Banco Central do Paraguai (BCP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3907"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.907
 

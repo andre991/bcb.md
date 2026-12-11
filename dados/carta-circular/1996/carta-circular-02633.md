@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2633"
+id: "bcb:carta-circular:2633"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2633"
 titulo: "Carta Circular Nº 2.633"
-data_publicacao: "1996-03-08"
+data: "1996-03-08"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece a respeito do ajuste nas quantidades equivalentes de produto, de que trata o inciso IV do art. 1. da Resolucao n. 2.241, de 05.02.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2633"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-03-08"
 ementa: "Esclarece a respeito do ajuste nas quantidades equivalentes de produto, de que trata o inciso IV do art. 1. da Resolucao n. 2.241, de 05.02.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2633"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.633
 

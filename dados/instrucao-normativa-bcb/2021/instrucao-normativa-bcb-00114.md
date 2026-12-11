@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-114"
+id: "bcb:instrucao-normativa-bcb:114"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "114"
 titulo: "Instrução Normativa BCB N° 114"
-data_publicacao: "2021-06-15"
+data: "2021-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos operacionais necessários, quanto à forma e ao prazo, de remessa das informações de que trata o art. 1º da Resolução BCB nº 74, de 23 de fevereiro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=114"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-15"
 ementa: "Estabelece os procedimentos operacionais necessários, quanto à forma e ao prazo, de remessa das informações de que trata o art. 1º da Resolução BCB nº 74, de 23 de fevereiro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=114"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 114
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-451"
+id: "bcb:ato-de-diretor:451"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "451"
 titulo: "Ato-de-Diretor Nº 451"
-data_publicacao: "2012-05-09"
+data: "2012-05-09"
 orgao: "Banco Central do Brasil"
+resumo: "Nomeação de membros da Comissão de Inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=451"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-09"
 ementa: "Nomeação de membros da Comissão de Inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=451"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato-de-Diretor Nº 451
 

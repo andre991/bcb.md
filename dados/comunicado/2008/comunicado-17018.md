@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17018"
+id: "bcb:comunicado:17018"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17018"
 titulo: "COMUNICADO N. 017018"
-data_publicacao: "2008-06-17"
+data: "2008-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 14, 15 e 16 de junho de 2008."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17018"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-06-17"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 14, 15 e 16 de junho de 2008."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17018"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017018
 

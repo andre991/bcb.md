@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16122"
+id: "bcb:comunicado:16122"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16122"
 titulo: "COMUNICADO N. 016122"
-data_publicacao: "2007-09-24"
+data: "2007-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 21 de setembro de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16122"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-09-24"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 21 de setembro de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16122"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016122
 

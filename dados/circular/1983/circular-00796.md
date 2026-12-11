@@ -1,15 +1,20 @@
 ---
-id: "circular-796"
+id: "bcb:circular:796"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "796"
 titulo: "Circular Nº 796"
-data_publicacao: "1983-07-11"
+data: "1983-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - MEDIDAS ESPECIAIS PARA ATENDIMENTO A AGROPECUARISTAS ATINGIDOS POR ENCHENTES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=796"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-07-11"
 ementa: "CREDITO RURAL - MEDIDAS ESPECIAIS PARA ATENDIMENTO A AGROPECUARISTAS ATINGIDOS POR ENCHENTES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=796"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 796
 

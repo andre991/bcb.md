@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8800"
+id: "bcb:comunicado:8800"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8800"
 titulo: "COMUNICADO N. 008800"
-data_publicacao: "2001-08-30"
+data: "2001-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a remessa das informa- coes relativas a Circular n. 2.466, de 18.08.94 e a Carta-Circular n. 2.968, de 26.07.2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8800"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-30"
 ementa: "Esclarece sobre a remessa das informa- coes relativas a Circular n. 2.466, de 18.08.94 e a Carta-Circular n. 2.968, de 26.07.2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8800"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008800
 

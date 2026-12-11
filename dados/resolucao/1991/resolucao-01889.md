@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1889"
+id: "bcb:resolucao:1889"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1889"
 titulo: "Resolução Nº 1.889"
-data_publicacao: "1991-12-18"
+data: "1991-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "ESTENDE ÀS PARCELAS DE JUROS DO SETOR PÚBLICO, VENCÍVEIS NO PERÍODO DE 01.01.92 A 31.03.92, AS DISPOSIÇÕES DO ITEM II DO ART. 1º DA RESOLUÇÃO Nº 1.838, DE 26.06.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1889"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-18"
 ementa: "ESTENDE ÀS PARCELAS DE JUROS DO SETOR PÚBLICO, VENCÍVEIS NO PERÍODO DE 01.01.92 A 31.03.92, AS DISPOSIÇÕES DO ITEM II DO ART. 1º DA RESOLUÇÃO Nº 1.838, DE 26.06.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1889"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.889
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45421"
+id: "bcb:comunicado:45421"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45421"
 titulo: "Comunicado N° 45.421"
-data_publicacao: "2026-06-18"
+data: "2026-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a substituição de certificado digital wildcard dos sistemas disponíveis na Internet."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45421"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-18"
 ementa: "Divulga a substituição de certificado digital wildcard dos sistemas disponíveis na Internet."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45421"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.421
 

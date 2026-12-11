@@ -1,14 +1,18 @@
 ---
-id: "comunicado-5473"
+id: "bcb:comunicado:5473"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5473"
 titulo: "COMUNICADO N. 005473"
-data_publicacao: "1997-01-24"
+data: "1997-01-24"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5473"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-24"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5473"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005473
 

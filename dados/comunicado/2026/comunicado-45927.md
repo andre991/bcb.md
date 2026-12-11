@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45927"
+id: "bcb:comunicado:45927"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45927"
 titulo: "Comunicado N° 45.927"
-data_publicacao: "2026-09-11"
+data: "2026-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a realização de leilão de venda à vista de dólares dos Estados Unidos referenciado à taxa Ptax."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45927"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-09-11"
 ementa: "Comunica a realização de leilão de venda à vista de dólares dos Estados Unidos referenciado à taxa Ptax."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45927"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.927
 

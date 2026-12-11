@@ -1,15 +1,20 @@
 ---
-id: "circular-1072"
+id: "bcb:circular:1072"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1072"
 titulo: "Circular Nº 1.072"
-data_publicacao: "1986-09-25"
+data: "1986-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "LIMITACOES NA UTILIZACAO DE RECURSOS DO EMPRESTIMO DE LIQUIDEZ E OU DAS RESERVAS BANCARIAS - PROPOSTA DE EDICAO DE CIRCULAR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1072"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-09-25"
 ementa: "LIMITACOES NA UTILIZACAO DE RECURSOS DO EMPRESTIMO DE LIQUIDEZ E OU DAS RESERVAS BANCARIAS - PROPOSTA DE EDICAO DE CIRCULAR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1072"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.072
 

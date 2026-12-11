@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2797"
+id: "bcb:carta-circular:2797"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2797"
 titulo: "Carta Circular Nº 2.797"
-data_publicacao: "1998-04-30"
+data: "1998-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as alteracoes decorrentes da edicao da Circular no 2.819, de 29.04.98, e procede a ajustes operacionais nos Regulamentos que constituem os capitulos 6 e 12 da Consolidacao das Normas Cambiais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2797"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-04-30"
 ementa: "Divulga as alteracoes decorrentes da edicao da Circular no 2.819, de 29.04.98, e procede a ajustes operacionais nos Regulamentos que constituem os capitulos 6 e 12 da Consolidacao das Normas Cambiais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2797"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.797
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-786"
+id: "bcb:circular:786"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "786"
 titulo: "Circular Nº 786"
-data_publicacao: "1983-06-13"
+data: "1983-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a incidência de percentuais de recolhimento compulsório, tendo em vista a Resolução nº 833/1983, que dispõe sobre o recolhimento, por bancos comerciais, de desenvolvimento e de investimento, de taxa percentual sobre o crescimento dos depósitos a prazo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=786"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-06-13"
 ementa: "Dispõe sobre a incidência de percentuais de recolhimento compulsório, tendo em vista a Resolução nº 833/1983, que dispõe sobre o recolhimento, por bancos comerciais, de desenvolvimento e de investimento, de taxa percentual sobre o crescimento dos depósitos a prazo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=786"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 786
 

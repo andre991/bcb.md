@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4251"
+id: "bcb:resolucao:4251"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4251"
 titulo: "Resolução Nº 4.251"
-data_publicacao: "2013-07-16"
+data: "2013-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a renegociação das operações de crédito rural de custeio e investimento contratadas, entre 2007 e 2011, por produtores rurais que tiveram prejuízos em decorrência da estiagem na área de atuação da Superintendência do Desenvolvimento do Nordeste (Sudene)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4251"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-07-16"
 ementa: "Autoriza a renegociação das operações de crédito rural de custeio e investimento contratadas, entre 2007 e 2011, por produtores rurais que tiveram prejuízos em decorrência da estiagem na área de atuação da Superintendência do Desenvolvimento do Nordeste (Sudene)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4251"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.251
 

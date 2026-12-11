@@ -1,15 +1,20 @@
 ---
-id: "circular-470"
+id: "bcb:circular:470"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "470"
 titulo: "Circular Nº 470"
-data_publicacao: "1979-11-07"
+data: "1979-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES DE TROCA DE RESERVAS INTERBANCARIAS - COMPENSACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=470"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-11-07"
 ementa: "OPERACOES DE TROCA DE RESERVAS INTERBANCARIAS - COMPENSACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=470"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 470
 

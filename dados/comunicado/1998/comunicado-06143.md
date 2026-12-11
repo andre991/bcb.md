@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6143"
+id: "bcb:comunicado:6143"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6143"
 titulo: "COMUNICADO N. 006143"
-data_publicacao: "1998-04-28"
+data: "1998-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 25, 26 e 27 de abril de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6143"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-04-28"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 25, 26 e 27 de abril de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6143"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006143
 

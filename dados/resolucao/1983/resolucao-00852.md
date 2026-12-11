@@ -1,15 +1,20 @@
 ---
-id: "resolucao-852"
+id: "bcb:resolucao:852"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "852"
 titulo: "Resolução Nº 852"
-data_publicacao: "1983-08-22"
+data: "1983-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "ASSOCIACAO LATINO-AMERICANA DE INTEGRACAO(ALADI). IMPORTACAO DOS PRODUTOS CONSTANTES DAS LISTAS DE ABERTURA DE MERCADOS, OUTORGADAS PELO BRASIL EM FAVOR DA BOLIVIA, DO EQUADOR E DO PARAGUAI. REDUCAO PARA ZERO DA ALIQUOTA DO IOF - IMPOSTO SOBREOPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS INCIDENTES NESTAS OPERACOES DE CAMBIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=852"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-08-22"
 ementa: "ASSOCIACAO LATINO-AMERICANA DE INTEGRACAO(ALADI). IMPORTACAO DOS PRODUTOS CONSTANTES DAS LISTAS DE ABERTURA DE MERCADOS, OUTORGADAS PELO BRASIL EM FAVOR DA BOLIVIA, DO EQUADOR E DO PARAGUAI. REDUCAO PARA ZERO DA ALIQUOTA DO IOF - IMPOSTO SOBREOPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS INCIDENTES NESTAS OPERACOES DE CAMBIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=852"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 852
 

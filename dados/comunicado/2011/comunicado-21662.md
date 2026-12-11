@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21662"
+id: "bcb:comunicado:21662"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21662"
 titulo: "COMUNICADO N. 021662"
-data_publicacao: "2011-11-04"
+data: "2011-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Banrisul S.A. Corretora de Valores Mobiliários e Câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21662"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-11-04"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Banrisul S.A. Corretora de Valores Mobiliários e Câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21662"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021662
 

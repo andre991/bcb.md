@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12110"
+id: "bcb:comunicado:12110"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12110"
 titulo: "COMUNICADO N. 012110"
-data_publicacao: "2004-05-05"
+data: "2004-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Credit Suisse First Boston S.A., no Banco de Investimentos Credit Suisse First Boston S.A., na Credit Suisse First Boston S.A. Corretora de Títulos e Valores Mobiliários e na Credit Suisse First Boston Distribuidora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12110"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-05-05"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Credit Suisse First Boston S.A., no Banco de Investimentos Credit Suisse First Boston S.A., na Credit Suisse First Boston S.A. Corretora de Títulos e Valores Mobiliários e na Credit Suisse First Boston Distribuidora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12110"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012110
 

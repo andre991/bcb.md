@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3103"
+id: "bcb:comunicado:3103"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3103"
 titulo: "COMUNICADO N. 003103"
-data_publicacao: "1992-12-03"
+data: "1992-12-03"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3103"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-12-03"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3103"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003103
 

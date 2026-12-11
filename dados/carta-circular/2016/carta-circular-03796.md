@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3796"
+id: "bcb:carta-circular:3796"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3796"
 titulo: "Carta Circular N° 3.796"
-data_publicacao: "2016-12-19"
+data: "2016-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Cria, altera e exclui títulos e subtítulos contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) para registro e controle das obrigações de instituições em liquidação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3796"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-12-19"
 ementa: "Cria, altera e exclui títulos e subtítulos contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) para registro e controle das obrigações de instituições em liquidação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3796"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.796
 

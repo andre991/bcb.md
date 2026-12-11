@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3878"
+id: "bcb:resolucao:3878"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3878"
 titulo: "Resolução Nº 3.878"
-data_publicacao: "2010-06-22"
+data: "2010-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a redação do art. 9º-H da Resolução nº 2.827, de 30 de março de 2001, com vistas a retirar a exigência de prazo limite para contratação das operações de crédito no âmbito do Programa de Modernização da Administração das Receitas e da Gestão Fiscal, Financeira e Patrimonial das Administrações Estaduais (PMAE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3878"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-22"
 ementa: "Altera a redação do art. 9º-H da Resolução nº 2.827, de 30 de março de 2001, com vistas a retirar a exigência de prazo limite para contratação das operações de crédito no âmbito do Programa de Modernização da Administração das Receitas e da Gestão Fiscal, Financeira e Patrimonial das Administrações Estaduais (PMAE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3878"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.878
 

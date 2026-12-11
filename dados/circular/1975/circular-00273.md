@@ -1,15 +1,20 @@
 ---
-id: "circular-273"
+id: "bcb:circular:273"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "273"
 titulo: "Circular Nº 273"
-data_publicacao: "1975-10-01"
+data: "1975-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS COMERCIAIS - TRANSFERENCIA DE RECURSOS, AO BANCO DO BRASIL S.A., EM DECORRENCIA DA ARRECADACAO DE CONTRIBUICOES DO INSTITUTO NACIONAL DE PREVIDENCIA SOCIAL (INPS). ALTERA O ITEM I DA CIRCULAR 267, DE 13/08/75, DE FORMA A CENTRALIZAR A ARRECADACAO FEITA EM CADA UNIDADE FEDERATIVA NA AGENCIA PRINCIPAL DA RESPECTIVA CAPITAL, QUE SE ENCARREGARA DE TRANSFERIR PARA A PRINCIPAL AGENCIA LOCAL DO BANCO DO BRASIL S.A."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=273"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-10-01"
 ementa: "BANCOS COMERCIAIS - TRANSFERENCIA DE RECURSOS, AO BANCO DO BRASIL S.A., EM DECORRENCIA DA ARRECADACAO DE CONTRIBUICOES DO INSTITUTO NACIONAL DE PREVIDENCIA SOCIAL (INPS). ALTERA O ITEM I DA CIRCULAR 267, DE 13/08/75, DE FORMA A CENTRALIZAR A ARRECADACAO FEITA EM CADA UNIDADE FEDERATIVA NA AGENCIA PRINCIPAL DA RESPECTIVA CAPITAL, QUE SE ENCARREGARA DE TRANSFERIR PARA A PRINCIPAL AGENCIA LOCAL DO BANCO DO BRASIL S.A."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=273"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 273
 

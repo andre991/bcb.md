@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10761"
+id: "bcb:comunicado:10761"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10761"
 titulo: "COMUNICADO N. 010761"
-data_publicacao: "2003-02-24"
+data: "2003-02-24"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publica- ção do Dicionário de Domínios as- sociado ao Catálogo de Mensagens do Sistema de Pagamentos Brasilei- ro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10761"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-02-24"
 ementa: "Comunica a alteração e a publica- ção do Dicionário de Domínios as- sociado ao Catálogo de Mensagens do Sistema de Pagamentos Brasilei- ro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10761"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010761
 

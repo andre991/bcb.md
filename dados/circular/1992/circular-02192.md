@@ -1,15 +1,20 @@
 ---
-id: "circular-2192"
+id: "bcb:circular:2192"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2192"
 titulo: "Circular Nº 2.192"
-data_publicacao: "1992-06-26"
+data: "1992-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para contabilização de impostos e contribuições relativos à reserva de reavaliação e à reserva especial decorrente do art. 2º da Lei nº 8.200/1991."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2192"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-06-26"
 ementa: "Estabelece procedimentos para contabilização de impostos e contribuições relativos à reserva de reavaliação e à reserva especial decorrente do art. 2º da Lei nº 8.200/1991."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2192"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.192
 

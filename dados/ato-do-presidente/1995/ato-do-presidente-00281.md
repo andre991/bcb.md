@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-281"
+id: "bcb:ato-do-presidente:281"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "281"
 titulo: "ATO-PRESI N. 000281"
-data_publicacao: "1995-05-24"
+data: "1995-05-24"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da SRR EM- PREENDIMENTOS LTDA. (CGC n. 25.701.426/0001-01), com sede em Belo Ho- rizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=281"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-24"
 ementa: "I - decretar a liquidacao extrajudicial da SRR EM- PREENDIMENTOS LTDA. (CGC n. 25.701.426/0001-01), com sede em Belo Ho- rizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=281"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000281
 

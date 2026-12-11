@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37465"
+id: "bcb:comunicado:37465"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37465"
 titulo: "Comunicado N° 37.465"
-data_publicacao: "2021-07-29"
+data: "2021-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a prorrogação do mandato das associações e dos grupos de associações eleitos para indicar representantes para o Conselho Deliberativo da estrutura inicial responsável pela governança do Open Banking."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37465"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-07-29"
 ementa: "Comunica a prorrogação do mandato das associações e dos grupos de associações eleitos para indicar representantes para o Conselho Deliberativo da estrutura inicial responsável pela governança do Open Banking."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37465"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.465
 

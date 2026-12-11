@@ -1,15 +1,20 @@
 ---
-id: "circular-2493"
+id: "bcb:circular:2493"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2493"
 titulo: "Circular Nº 2.493"
-data_publicacao: "1994-10-21"
+data: "1994-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento sobre Contratos de Câmbio e Classificação de Operações e o Regulamento de Câmbio de Exportação, instituídos pela Circular nº 2.231, de 25.09.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2493"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-21"
 ementa: "Altera o Regulamento sobre Contratos de Câmbio e Classificação de Operações e o Regulamento de Câmbio de Exportação, instituídos pela Circular nº 2.231, de 25.09.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2493"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.493
 

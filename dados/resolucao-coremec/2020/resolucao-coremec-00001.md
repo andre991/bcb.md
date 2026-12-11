@@ -1,15 +1,20 @@
 ---
-id: "resolucao-coremec-1"
+id: "bcb:resolucao-coremec:1"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução Coremec"
 numero: "1"
 titulo: "Resolução Coremec Nº 1"
-data_publicacao: "2020-12-09"
+data: "2020-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova o Regimento Interno do Comitê de Regulação e Fiscalização dos Mercados Financeiro, de Capitais, de Seguros, de Previdência e Capitalização (Coremec)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Coremec&numero=1"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-09"
 ementa: "Aprova o Regimento Interno do Comitê de Regulação e Fiscalização dos Mercados Financeiro, de Capitais, de Seguros, de Previdência e Capitalização (Coremec)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Coremec&numero=1"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Coremec Nº 1
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3254"
+id: "bcb:resolucao:3254"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3254"
 titulo: "Resolução Nº 3.254"
-data_publicacao: "2004-12-16"
+data: "2004-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre ajustes na taxa de juros aplicadas às operações ao amparo do Programa de Incentivo à Irrigação e à Armazenagem (Moderinfra)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3254"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-16"
 ementa: "Dispõe sobre ajustes na taxa de juros aplicadas às operações ao amparo do Programa de Incentivo à Irrigação e à Armazenagem (Moderinfra)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3254"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.254
 

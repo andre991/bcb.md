@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-138"
+id: "bcb:ato-de-diretor:138"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "138"
 titulo: "ATO-DE-DIRETOR N. 000138"
-data_publicacao: "1999-11-19"
+data: "1999-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o INQUERITO a que procedeu na empresa DISTRIBUIDORA UNITED DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 00.394.116/0001-52), em liquidacao extrajudicial, com sede em Sao Paulo (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=138"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-19"
 ementa: "arquivar o INQUERITO a que procedeu na empresa DISTRIBUIDORA UNITED DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 00.394.116/0001-52), em liquidacao extrajudicial, com sede em Sao Paulo (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=138"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000138
 

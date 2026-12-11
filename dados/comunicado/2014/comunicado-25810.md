@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25810"
+id: "bcb:comunicado:25810"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25810"
 titulo: "Comunicado Nº 25.810"
-data_publicacao: "2014-05-09"
+data: "2014-05-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão das Regiões Norte, Noroeste e Leste Fluminense - Sicoob Cred Rio Norte."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25810"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-05-09"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão das Regiões Norte, Noroeste e Leste Fluminense - Sicoob Cred Rio Norte."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25810"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.810
 

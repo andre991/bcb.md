@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6052"
+id: "bcb:comunicado:6052"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6052"
 titulo: "COMUNICADO N. 006052"
-data_publicacao: "1998-02-27"
+data: "1998-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa de Juros de Longo Prazo - TJLP a vigorar no periodo de 01.03.98 a 31.05.98, inclusive."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6052"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-02-27"
 ementa: "Divulga a Taxa de Juros de Longo Prazo - TJLP a vigorar no periodo de 01.03.98 a 31.05.98, inclusive."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6052"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006052
 

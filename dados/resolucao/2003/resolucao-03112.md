@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3112"
+id: "bcb:resolucao:3112"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3112"
 titulo: "Resolução Nº 3.112"
-data_publicacao: "2003-07-31"
+data: "2003-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o cômputo das quotas de fundos de investimento imobiliário e de fundos de investimento em direitos creditórios, estruturados no âmbito do Programa de Incentivo à Implementação de Projetos de Interesse Social - PIPS, instituído pela Medida Provisória 122, de 2003, no direcionamento de recursos de depósitos de poupança."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3112"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-07-31"
 ementa: "Dispõe sobre o cômputo das quotas de fundos de investimento imobiliário e de fundos de investimento em direitos creditórios, estruturados no âmbito do Programa de Incentivo à Implementação de Projetos de Interesse Social - PIPS, instituído pela Medida Provisória 122, de 2003, no direcionamento de recursos de depósitos de poupança."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3112"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.112
 

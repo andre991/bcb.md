@@ -1,15 +1,20 @@
 ---
-id: "circular-50"
+id: "bcb:circular:50"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "50"
 titulo: "Circular Nº 50"
-data_publicacao: "1966-09-03"
+data: "1966-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS A PRAZO E EMPRESTIMO COM CORRECAO MONETARIA - TABELA DAS TAXAS ANUAIS - NORMAS COMPLEMENTARES A CIRCULAR 48, DE 15/08/66."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=50"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-09-03"
 ementa: "DEPOSITOS A PRAZO E EMPRESTIMO COM CORRECAO MONETARIA - TABELA DAS TAXAS ANUAIS - NORMAS COMPLEMENTARES A CIRCULAR 48, DE 15/08/66."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=50"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 50
 

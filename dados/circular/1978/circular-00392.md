@@ -1,15 +1,20 @@
 ---
-id: "circular-392"
+id: "bcb:circular:392"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "392"
 titulo: "Circular Nº 392"
-data_publicacao: "1978-09-13"
+data: "1978-09-13"
 orgao: "Banco Central do Brasil"
+resumo: "BANCO MAISONNAVE S/A E BANCO RESIDENCIA S/A - INCLUSAO ENTRE BANCOS DO GRUPO DOIS A QUE SE REFERE O MNI 16-11-3-7-B - ARRECADACAO E PAGAMENTOS PARA O SINPAS - SISTEMA NACIONAL DE PREVIDENCIA E ASSISTENCIA SOCIAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=392"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-09-13"
 ementa: "BANCO MAISONNAVE S/A E BANCO RESIDENCIA S/A - INCLUSAO ENTRE BANCOS DO GRUPO DOIS A QUE SE REFERE O MNI 16-11-3-7-B - ARRECADACAO E PAGAMENTOS PARA O SINPAS - SISTEMA NACIONAL DE PREVIDENCIA E ASSISTENCIA SOCIAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=392"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 392
 

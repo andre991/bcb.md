@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6735"
+id: "bcb:comunicado:6735"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6735"
 titulo: "COMUNICADO N. 006735"
-data_publicacao: "1999-05-10"
+data: "1999-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas para compra de Bonus do Banco Central do Brasil (BBC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6735"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-05-10"
 ementa: "Divulga condicoes para acolhimento de propostas para compra de Bonus do Banco Central do Brasil (BBC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6735"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006735
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6586"
+id: "bcb:comunicado:6586"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6586"
 titulo: "COMUNICADO N. 006586"
-data_publicacao: "1999-02-01"
+data: "1999-02-01"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao do liquidante do INSTITUTO MATO GROSSO DE SEGURIDADE SOCIAL _ CENTRUS _ em liquidacao extrajudicial _ referente a ex- administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6586"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-02-01"
 ementa: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao do liquidante do INSTITUTO MATO GROSSO DE SEGURIDADE SOCIAL _ CENTRUS _ em liquidacao extrajudicial _ referente a ex- administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6586"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006586
 

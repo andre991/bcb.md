@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13616"
+id: "bcb:comunicado:13616"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13616"
 titulo: "COMUNICADO N. 013616"
-data_publicacao: "2005-08-11"
+data: "2005-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Cooperativa de Economia e Credito Mútuo dos Empresários de Araxá Ltda. - Credicomercio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13616"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-08-11"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Cooperativa de Economia e Credito Mútuo dos Empresários de Araxá Ltda. - Credicomercio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13616"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013616
 

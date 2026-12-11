@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42344"
+id: "bcb:comunicado:42344"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42344"
 titulo: "Comunicado N° 42.344"
-data_publicacao: "2024-10-31"
+data: "2024-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a5\" vigentes em novembro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42344"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-10-31"
 ementa: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a5\" vigentes em novembro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42344"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.344
 

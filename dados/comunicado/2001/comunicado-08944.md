@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8944"
+id: "bcb:comunicado:8944"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8944"
 titulo: "COMUNICADO N. 008944"
-data_publicacao: "2001-10-15"
+data: "2001-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica disponibilidade do aplicativo PSTAW10, na Inter- net, para remessa do documento Estatisticas Bancarias Inter- nacionais _ EBI."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8944"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-10-15"
 ementa: "Comunica disponibilidade do aplicativo PSTAW10, na Inter- net, para remessa do documento Estatisticas Bancarias Inter- nacionais _ EBI."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8944"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008944
 

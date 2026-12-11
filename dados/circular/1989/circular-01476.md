@@ -1,15 +1,20 @@
 ---
-id: "circular-1476"
+id: "bcb:circular:1476"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1476"
 titulo: "Circular Nº 1.476"
-data_publicacao: "1989-04-20"
+data: "1989-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE ESTABILIZAÇÃO ECONÔMICA - CONTINGENCIAMENTO DO CRÉDITO AO SETOR PRIVADO - ADOÇÃO DE CRITÉRIO PARA ATUALIZAÇÃO DA BASE DE CÁLCULO - MEDIDAS COMPLEMENTARES"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1476"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-04-20"
 ementa: "PROGRAMA DE ESTABILIZAÇÃO ECONÔMICA - CONTINGENCIAMENTO DO CRÉDITO AO SETOR PRIVADO - ADOÇÃO DE CRITÉRIO PARA ATUALIZAÇÃO DA BASE DE CÁLCULO - MEDIDAS COMPLEMENTARES"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1476"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.476
 

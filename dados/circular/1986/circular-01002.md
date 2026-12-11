@@ -1,15 +1,20 @@
 ---
-id: "circular-1002"
+id: "bcb:circular:1002"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1002"
 titulo: "Circular Nº 1.002"
-data_publicacao: "1986-03-03"
+data: "1986-03-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre ajuste trimestral de posição das aplicações obrigatórias do crédito rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1002"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-03-03"
 ementa: "Dispõe sobre ajuste trimestral de posição das aplicações obrigatórias do crédito rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1002"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.002
 

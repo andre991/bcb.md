@@ -1,15 +1,20 @@
 ---
-id: "circular-1731"
+id: "bcb:circular:1731"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1731"
 titulo: "Circular Nº 1.731"
-data_publicacao: "1990-05-17"
+data: "1990-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - CONVERSAO DE CRUZADOS NOVOS PARA CRUZEIROS - DILACAO DO PRAZO PARA COMUNICACAO AO BANCO CENTRAL - SOCIEDADES BENEFICENTES E ENTIDADES DO SERVICO SOCIAL SEM FINS LUCRATIVOS - PORTARIA MEFP 099, DE 03/04/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1731"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-17"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - CONVERSAO DE CRUZADOS NOVOS PARA CRUZEIROS - DILACAO DO PRAZO PARA COMUNICACAO AO BANCO CENTRAL - SOCIEDADES BENEFICENTES E ENTIDADES DO SERVICO SOCIAL SEM FINS LUCRATIVOS - PORTARIA MEFP 099, DE 03/04/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1731"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.731
 

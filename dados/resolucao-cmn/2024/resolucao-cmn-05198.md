@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5198"
+id: "bcb:resolucao-cmn:5198"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5198"
 titulo: "Resolução CMN N° 5.198"
-data_publicacao: "2024-12-19"
+data: "2024-12-19"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta os limites de indenização aplicáveis a empreendimentos enquadrados no Programa de Garantia da Atividade Agropecuária – Proagro e atualiza referências a órgãos do Poder Executivo mencionados no Capítulo 12 (Programa de Garantia da Atividade Agropecuária – Proagro) do Manual de Crédito Rural."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5198"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-19"
 ementa: "Ajusta os limites de indenização aplicáveis a empreendimentos enquadrados no Programa de Garantia da Atividade Agropecuária – Proagro e atualiza referências a órgãos do Poder Executivo mencionados no Capítulo 12 (Programa de Garantia da Atividade Agropecuária – Proagro) do Manual de Crédito Rural."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5198"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.198
 

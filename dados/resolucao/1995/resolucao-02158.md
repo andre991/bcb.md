@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2158"
+id: "bcb:resolucao:2158"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2158"
 titulo: "Resolução Nº 2.158"
-data_publicacao: "1995-05-05"
+data: "1995-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a interrupção da cobrança da comissão de 1,25% em favor da Companhia Nacional de Abastecimento (CONAB), incidente sobre Empréstimos do Governo Federal (EGF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2158"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-05"
 ementa: "Dispõe sobre a interrupção da cobrança da comissão de 1,25% em favor da Companhia Nacional de Abastecimento (CONAB), incidente sobre Empréstimos do Governo Federal (EGF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2158"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.158
 

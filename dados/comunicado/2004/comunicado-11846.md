@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11846"
+id: "bcb:comunicado:11846"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11846"
 titulo: "COMUNICADO N. 011846"
-data_publicacao: "2004-01-30"
+data: "2004-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituição financeira ou assemelhada sediada no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11846"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-01-30"
 ementa: "Divulga nome de representante de instituição financeira ou assemelhada sediada no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11846"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011846
 

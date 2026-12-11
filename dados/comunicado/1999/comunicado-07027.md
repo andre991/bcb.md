@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7027"
+id: "bcb:comunicado:7027"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7027"
 titulo: "COMUNICADO N. 007027"
-data_publicacao: "1999-11-01"
+data: "1999-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao de autoridade judiciaria referente a ex- administradores da Geraes Administradora de Consorcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7027"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-01"
 ementa: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao de autoridade judiciaria referente a ex- administradores da Geraes Administradora de Consorcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7027"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007027
 

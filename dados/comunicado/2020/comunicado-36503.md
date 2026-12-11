@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36503"
+id: "bcb:comunicado:36503"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36503"
 titulo: "Comunicado N° 36.503"
-data_publicacao: "2020-12-10"
+data: "2020-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36503"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-10"
 ementa: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36503"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.503
 

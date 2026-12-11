@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8072"
+id: "bcb:comunicado:8072"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8072"
 titulo: "COMUNICADO N. 008072"
-data_publicacao: "2000-12-12"
+data: "2000-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 09, 10 e 11 de dezembro de 2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8072"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-12"
 ementa: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 09, 10 e 11 de dezembro de 2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8072"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008072
 

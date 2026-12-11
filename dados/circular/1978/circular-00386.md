@@ -1,15 +1,20 @@
 ---
-id: "circular-386"
+id: "bcb:circular:386"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "386"
 titulo: "Circular Nº 386"
-data_publicacao: "1978-07-19"
+data: "1978-07-19"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas de assistência financeira à bovinocultura."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=386"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-07-19"
 ementa: "Baixa normas de assistência financeira à bovinocultura."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=386"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 386
 

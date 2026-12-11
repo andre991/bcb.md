@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-301"
+id: "bcb:resolucao-bcb:301"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "301"
 titulo: "Resolução BCB N° 301"
-data_publicacao: "2023-03-16"
+data: "2023-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga novo regulamento dos grupos de trabalho encarregados de coordenar o acompanhamento do Financial Sector Assessment Program (FSAP)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=301"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-03-16"
 ementa: "Divulga novo regulamento dos grupos de trabalho encarregados de coordenar o acompanhamento do Financial Sector Assessment Program (FSAP)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=301"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 301
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14139"
+id: "bcb:comunicado:14139"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14139"
 titulo: "COMUNICADO N. 014139"
-data_publicacao: "2006-02-03"
+data: "2006-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 02 de fevereiro de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14139"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-02-03"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 02 de fevereiro de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14139"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014139
 

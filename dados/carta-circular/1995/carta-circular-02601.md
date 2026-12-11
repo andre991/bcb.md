@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2601"
+id: "bcb:carta-circular:2601"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2601"
 titulo: "Carta Circular Nº 2.601"
-data_publicacao: "1995-11-29"
+data: "1995-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os percentuais aplicaveis a modalidade de equalizacao no ambito do Programa de Financiamento as Exportacoes - PROEX."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2601"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-11-29"
 ementa: "Estabelece os percentuais aplicaveis a modalidade de equalizacao no ambito do Programa de Financiamento as Exportacoes - PROEX."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2601"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.601
 

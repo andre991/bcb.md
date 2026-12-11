@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5859"
+id: "bcb:comunicado:5859"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5859"
 titulo: "COMUNICADO N. 005859"
-data_publicacao: "1997-10-21"
+data: "1997-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Lancamento da moeda comemorativa do Centenario de Belo Horizonte"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5859"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-10-21"
 ementa: "Lancamento da moeda comemorativa do Centenario de Belo Horizonte"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5859"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005859
 

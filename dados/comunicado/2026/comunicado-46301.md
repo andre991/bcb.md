@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46301"
+id: "bcb:comunicado:46301"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46301"
 titulo: "Comunicado N° 46.301"
-data_publicacao: "2026-11-16"
+data: "2026-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em assumir a condição de controlador de sociedade distribuidora de títulos e valores mobiliários, conforme consta do pedido de alteração de controle de 1º de junho de 2026"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46301"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-11-16"
 ementa: "Divulga nome de pessoa com interesse em assumir a condição de controlador de sociedade distribuidora de títulos e valores mobiliários, conforme consta do pedido de alteração de controle de 1º de junho de 2026"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46301"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.301
 

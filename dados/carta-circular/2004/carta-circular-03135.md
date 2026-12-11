@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3135"
+id: "bcb:carta-circular:3135"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3135"
 titulo: "Carta Circular Nº 3.135"
-data_publicacao: "2004-04-29"
+data: "2004-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da abertura, movimentação e encerramento de contas de depósitos à vista específicas para a campanha eleitoral de 2004."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3135"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-04-29"
 ementa: "Esclarece acerca da abertura, movimentação e encerramento de contas de depósitos à vista específicas para a campanha eleitoral de 2004."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3135"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.135
 

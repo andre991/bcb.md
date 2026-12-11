@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3618"
+id: "bcb:comunicado:3618"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3618"
 titulo: "COMUNICADO N. 003618"
-data_publicacao: "1993-12-03"
+data: "1993-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da remessa da Demons- tracao do Resultado do Trimestre, rela- tiva a data-base de 30.09.93, em moeda de poder aquisitivo constante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3618"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-03"
 ementa: "Esclarece acerca da remessa da Demons- tracao do Resultado do Trimestre, rela- tiva a data-base de 30.09.93, em moeda de poder aquisitivo constante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3618"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003618
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43906"
+id: "bcb:comunicado:43906"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43906"
 titulo: "Comunicado N° 43.906"
-data_publicacao: "2025-09-22"
+data: "2025-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica atualização nas versões 5.10 e 5.11 do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43906"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-09-22"
 ementa: "Comunica atualização nas versões 5.10 e 5.11 do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43906"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.906
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1547"
+id: "bcb:circular:1547"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1547"
 titulo: "Circular Nº 1.547"
-data_publicacao: "1989-11-16"
+data: "1989-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa o regulamento sobre constituição de depósitos, em dólares dos Estados Unidos, por empresas exportadoras, junto aos bancos autorizados a operar em câmbio no Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1547"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-11-16"
 ementa: "Baixa o regulamento sobre constituição de depósitos, em dólares dos Estados Unidos, por empresas exportadoras, junto aos bancos autorizados a operar em câmbio no Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1547"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.547
 

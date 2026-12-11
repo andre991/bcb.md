@@ -1,15 +1,20 @@
 ---
-id: "circular-3561"
+id: "bcb:circular:3561"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3561"
 titulo: "Circular Nº 3.561"
-data_publicacao: "2011-10-26"
+data: "2011-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a autorização para as instituições financeiras participarem das operações de subvenção econômica no âmbito do Programa Minha Casa, Minha Vida (PMCMV), nos termos da Lei nº 11.977, de 7 de julho de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3561"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-10-26"
 ementa: "Dispõe sobre a autorização para as instituições financeiras participarem das operações de subvenção econômica no âmbito do Programa Minha Casa, Minha Vida (PMCMV), nos termos da Lei nº 11.977, de 7 de julho de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3561"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.561
 

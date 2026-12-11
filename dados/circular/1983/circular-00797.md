@@ -1,15 +1,20 @@
 ---
-id: "circular-797"
+id: "bcb:circular:797"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "797"
 titulo: "Circular Nº 797"
-data_publicacao: "1983-07-12"
+data: "1983-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - LIMITACAO PARA AS APLICACOES PRIORITARIAS NA AREA DA SUDENE, PREVISTAS NO MCR 18-2-14."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=797"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-07-12"
 ementa: "CREDITO RURAL - LIMITACAO PARA AS APLICACOES PRIORITARIAS NA AREA DA SUDENE, PREVISTAS NO MCR 18-2-14."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=797"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 797
 

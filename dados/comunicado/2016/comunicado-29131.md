@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29131"
+id: "bcb:comunicado:29131"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29131"
 titulo: "Comunicado N° 29.131"
-data_publicacao: "2016-02-23"
+data: "2016-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeira-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 20, 21 e 22 de fevereiro de 2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29131"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-02-23"
 ementa: "Divulga as Taxas Básicas Financeira-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 20, 21 e 22 de fevereiro de 2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29131"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.131
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4085"
+id: "bcb:comunicado:4085"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4085"
 titulo: "COMUNICADO N. 004085"
-data_publicacao: "1994-08-05"
+data: "1994-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca das informacoes rela- tivas aos recursos dos Depositos de Poupanca (SBPE/RURAL) e aos saques in- tegrais dos Depositos Especiais Remu- nerados (DER), a serem prestadas ao Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4085"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-05"
 ementa: "Esclarece acerca das informacoes rela- tivas aos recursos dos Depositos de Poupanca (SBPE/RURAL) e aos saques in- tegrais dos Depositos Especiais Remu- nerados (DER), a serem prestadas ao Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4085"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004085
 

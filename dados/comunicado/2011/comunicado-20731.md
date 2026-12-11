@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20731"
+id: "bcb:comunicado:20731"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20731"
 titulo: "COMUNICADO N. 020731"
-data_publicacao: "2011-03-15"
+data: "2011-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados do Sul do Estado de Santa Catarina - SICREDI Sul Catarinense SC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20731"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-15"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados do Sul do Estado de Santa Catarina - SICREDI Sul Catarinense SC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20731"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020731
 

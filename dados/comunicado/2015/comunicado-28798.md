@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28798"
+id: "bcb:comunicado:28798"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28798"
 titulo: "Comunicado N° 28.798"
-data_publicacao: "2015-11-30"
+data: "2015-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o percentual e o limite máximo de taxa de juros para utilização em contratos de financiamento prefixados celebrados no âmbito do Sistema Financeiro da Habitação (SFH), de que trata a Resolução 3.409, de 2006, ambos relativos ao mês de dezembro de 2015"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28798"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-11-30"
 ementa: "Divulga o percentual e o limite máximo de taxa de juros para utilização em contratos de financiamento prefixados celebrados no âmbito do Sistema Financeiro da Habitação (SFH), de que trata a Resolução 3.409, de 2006, ambos relativos ao mês de dezembro de 2015"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28798"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.798
 

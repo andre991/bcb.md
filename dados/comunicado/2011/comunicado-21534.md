@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21534"
+id: "bcb:comunicado:21534"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21534"
 titulo: "COMUNICADO N. 021534"
-data_publicacao: "2011-09-28"
+data: "2011-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa a reorganização societária, com mudança do objeto social para CONSENSO EMPREENDIMENTOS LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21534"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-28"
 ementa: "Divulga Declaração de Propósito relativa a reorganização societária, com mudança do objeto social para CONSENSO EMPREENDIMENTOS LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21534"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021534
 

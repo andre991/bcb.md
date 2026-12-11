@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1115"
+id: "bcb:resolucao:1115"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1115"
 titulo: "Resolução Nº 1.115"
-data_publicacao: "1986-03-19"
+data: "1986-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE ESTABILIZACAO ECONOMICA - MERCADO DE CAPITAIS. CORRECAO MONETARIA \"PRO RATA\". TABELA DE CONVERSAO DOS TITULOS, OBRIGACOES E CONTRATOS DE EMPRESTIMOS, FINANCIAMENTOS E ARRENDAMENTO MERCANTIL EXPRESSOS EM CRUZEIROS COM CLAUSULA DE CORRECAO MONETARIA. FIXACAO DE CRITERIOS PARA APLICACAO DO ARTIGO ONZE DO DECRETO-LEI 2284, DE 10/05/86. REVOGACAO DA RESOLUCAO 1101, DE 28/02/86 E DA CARTA-CIRCULAR 1366, 04/03/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1115"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-03-19"
 ementa: "PROGRAMA DE ESTABILIZACAO ECONOMICA - MERCADO DE CAPITAIS. CORRECAO MONETARIA \"PRO RATA\". TABELA DE CONVERSAO DOS TITULOS, OBRIGACOES E CONTRATOS DE EMPRESTIMOS, FINANCIAMENTOS E ARRENDAMENTO MERCANTIL EXPRESSOS EM CRUZEIROS COM CLAUSULA DE CORRECAO MONETARIA. FIXACAO DE CRITERIOS PARA APLICACAO DO ARTIGO ONZE DO DECRETO-LEI 2284, DE 10/05/86. REVOGACAO DA RESOLUCAO 1101, DE 28/02/86 E DA CARTA-CIRCULAR 1366, 04/03/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1115"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.115
 

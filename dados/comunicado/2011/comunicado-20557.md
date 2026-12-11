@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20557"
+id: "bcb:comunicado:20557"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20557"
 titulo: "COMUNICADO N. 020557"
-data_publicacao: "2011-02-01"
+data: "2011-02-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Domus Companhia Hipotecária."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20557"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-01"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Domus Companhia Hipotecária."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20557"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020557
 

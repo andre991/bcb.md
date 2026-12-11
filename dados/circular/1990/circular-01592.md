@@ -1,15 +1,20 @@
 ---
-id: "circular-1592"
+id: "bcb:circular:1592"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1592"
 titulo: "Circular Nº 1.592"
-data_publicacao: "1990-03-09"
+data: "1990-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "AQUISICAO DE TITULOS DE EMISSAO PROPRIA POR BANCOS MULTIPLOS HABILITADOS A REALIZAR OPERACOES COMPROMISSADAS - ARTIGO 9 DO PARAGRAFO UNICO DO REGULAMENTO ANEXO A RESOLUCAO 1524, DE 21/09/88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1592"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-09"
 ementa: "AQUISICAO DE TITULOS DE EMISSAO PROPRIA POR BANCOS MULTIPLOS HABILITADOS A REALIZAR OPERACOES COMPROMISSADAS - ARTIGO 9 DO PARAGRAFO UNICO DO REGULAMENTO ANEXO A RESOLUCAO 1524, DE 21/09/88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1592"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.592
 

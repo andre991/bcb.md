@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2653"
+id: "bcb:carta-circular:2653"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2653"
 titulo: "Carta Circular Nº 2.653"
-data_publicacao: "1996-06-05"
+data: "1996-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Define criterios para fins de constituicao, junto ao Banco Central do Brasil, do deposito previsto no art. 3. da Circular n. 2.686, de 23.05.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2653"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-05"
 ementa: "Define criterios para fins de constituicao, junto ao Banco Central do Brasil, do deposito previsto no art. 3. da Circular n. 2.686, de 23.05.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2653"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.653
 

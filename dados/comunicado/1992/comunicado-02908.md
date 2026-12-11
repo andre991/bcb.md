@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2908"
+id: "bcb:comunicado:2908"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2908"
 titulo: "COMUNICADO N. 002908"
-data_publicacao: "1992-07-03"
+data: "1992-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "LANCAMENTO EM CIRCULACAO DE NOVA CEDULA E MOEDAS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2908"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-07-03"
 ementa: "LANCAMENTO EM CIRCULACAO DE NOVA CEDULA E MOEDAS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2908"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002908
 

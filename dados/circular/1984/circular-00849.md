@@ -1,15 +1,20 @@
 ---
-id: "circular-849"
+id: "bcb:circular:849"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "849"
 titulo: "Circular Nº 849"
-data_publicacao: "1984-03-09"
+data: "1984-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica que ficam mantidos os encargos financeiros previstos no documento 3 do capítulo 5 do MCR, nos casos dos municípios atingidos pela estiagem, destinada à atualização daquele documento, em observância ao item II da Resolução nº 876/1983."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=849"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-03-09"
 ementa: "Comunica que ficam mantidos os encargos financeiros previstos no documento 3 do capítulo 5 do MCR, nos casos dos municípios atingidos pela estiagem, destinada à atualização daquele documento, em observância ao item II da Resolução nº 876/1983."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=849"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 849
 

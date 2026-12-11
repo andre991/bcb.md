@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3770"
+id: "bcb:carta-circular:3770"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3770"
 titulo: "Carta Circular N° 3.770"
-data_publicacao: "2016-06-20"
+data: "2016-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para a retirada de circulação de cédulas e moedas metálicas nacionais tidas como falsas ou de legitimidade duvidosa."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3770"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-06-20"
 ementa: "Divulga procedimentos para a retirada de circulação de cédulas e moedas metálicas nacionais tidas como falsas ou de legitimidade duvidosa."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3770"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.770
 

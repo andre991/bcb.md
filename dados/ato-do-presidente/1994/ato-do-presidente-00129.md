@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-129"
+id: "bcb:ato-do-presidente:129"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "129"
 titulo: "ATO-PRESI N. 000129"
-data_publicacao: "1994-11-21"
+data: "1994-11-21"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do BANCO ATLANTIS S.A. (CGC n. 42.465.872/0001-75), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=129"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-21"
 ementa: "I - decretar a liquidacao extrajudicial do BANCO ATLANTIS S.A. (CGC n. 42.465.872/0001-75), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=129"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000129
 

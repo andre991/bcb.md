@@ -1,15 +1,20 @@
 ---
-id: "resolucao-609"
+id: "bcb:resolucao:609"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "609"
 titulo: "Resolução Nº 609"
-data_publicacao: "1980-04-02"
+data: "1980-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDO DE PARTICIPACAO DO PIS/PASEP - COMISSOES PARA COBERTURA DE DESPESAS DE CUSTEIO DO BANCO DO BRASIL S/A, DA CAIXA ECONOMICA FEDERAL (CEF) E DO BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO, A PARTIR DE 01/07/79."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=609"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-04-02"
 ementa: "FUNDO DE PARTICIPACAO DO PIS/PASEP - COMISSOES PARA COBERTURA DE DESPESAS DE CUSTEIO DO BANCO DO BRASIL S/A, DA CAIXA ECONOMICA FEDERAL (CEF) E DO BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO, A PARTIR DE 01/07/79."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=609"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 609
 

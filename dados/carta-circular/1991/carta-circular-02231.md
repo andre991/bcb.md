@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2231"
+id: "bcb:carta-circular:2231"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2231"
 titulo: "Carta Circular Nº 2.231"
-data_publicacao: "1991-11-12"
+data: "1991-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTACAO. REVOGA O NORMATIVO QUE MENCIONA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2231"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-12"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTACAO. REVOGA O NORMATIVO QUE MENCIONA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2231"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.231
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2551"
+id: "bcb:circular:2551"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2551"
 titulo: "Circular Nº 2.551"
-data_publicacao: "1995-03-22"
+data: "1995-03-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga limites operacionais das entidades integrantes do SFH e SBPE e altera a fórmula de direcionamento da Resolução nº 1.981, de 30.04.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2551"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-22"
 ementa: "Divulga limites operacionais das entidades integrantes do SFH e SBPE e altera a fórmula de direcionamento da Resolução nº 1.981, de 30.04.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2551"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.551
 

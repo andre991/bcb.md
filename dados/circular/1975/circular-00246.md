@@ -1,15 +1,20 @@
 ---
-id: "circular-246"
+id: "bcb:circular:246"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "246"
 titulo: "Circular Nº 246"
-data_publicacao: "1975-01-15"
+data: "1975-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "AUTORIZA O FINANCIAMENTO COM RECURSOS DO CREDITO RURAL PARA IMPORTACAO DE COLHEITADEIRAS AUTOMOTRIZES E FIXA LIMITES DE FINANCIAMENTO A COLHEITADEIRAS AUTOMOTRIZES PRODUZIDAS NO PAIS A MUTUARIOS DA CARTEIRA DE CREDITO AGRICOLA E INDUSTRIAL (CREAI). LIMITA EM 30/06/75 O PRAZO PARA A REALIZACAO DAS OPERACOES DE QUE SE TRATA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=246"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-01-15"
 ementa: "AUTORIZA O FINANCIAMENTO COM RECURSOS DO CREDITO RURAL PARA IMPORTACAO DE COLHEITADEIRAS AUTOMOTRIZES E FIXA LIMITES DE FINANCIAMENTO A COLHEITADEIRAS AUTOMOTRIZES PRODUZIDAS NO PAIS A MUTUARIOS DA CARTEIRA DE CREDITO AGRICOLA E INDUSTRIAL (CREAI). LIMITA EM 30/06/75 O PRAZO PARA A REALIZACAO DAS OPERACOES DE QUE SE TRATA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=246"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 246
 

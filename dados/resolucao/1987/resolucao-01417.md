@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1417"
+id: "bcb:resolucao:1417"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1417"
 titulo: "Resolução Nº 1.417"
-data_publicacao: "1987-11-17"
+data: "1987-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ENCARGOS FINANCEIROS - PROPOE QUE SEJA BAIXADA RESOLUCAO PRORROGANDO PARA 30/11/87 O PRAZO PARA FORMALIZACAO DOS AJUSTES PREVISTOS NAS RESOLUCOES 1352, DE 01/07/87, 1367, DE 30/07/87 E 1383, DE 27/08/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1417"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-11-17"
 ementa: "CREDITO RURAL - ENCARGOS FINANCEIROS - PROPOE QUE SEJA BAIXADA RESOLUCAO PRORROGANDO PARA 30/11/87 O PRAZO PARA FORMALIZACAO DOS AJUSTES PREVISTOS NAS RESOLUCOES 1352, DE 01/07/87, 1367, DE 30/07/87 E 1383, DE 27/08/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1417"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.417
 

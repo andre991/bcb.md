@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3019"
+id: "bcb:resolucao:3019"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3019"
 titulo: "Resolução Nº 3.019"
-data_publicacao: "2002-09-19"
+data: "2002-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "Define a Taxa de Juros de Longo Prazo (TJLP) para o último trimestre de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3019"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-19"
 ementa: "Define a Taxa de Juros de Longo Prazo (TJLP) para o último trimestre de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3019"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.019
 

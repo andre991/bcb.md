@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27180"
+id: "bcb:comunicado:27180"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27180"
 titulo: "Comunicado Nº 27.180"
-data_publicacao: "2015-02-02"
+data: "2015-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Rural de Araguari Ltda., em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27180"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-02-02"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Rural de Araguari Ltda., em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27180"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.180
 

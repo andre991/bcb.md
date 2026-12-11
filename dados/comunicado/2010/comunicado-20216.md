@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20216"
+id: "bcb:comunicado:20216"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20216"
 titulo: "COMUNICADO N. 020216"
-data_publicacao: "2010-10-13"
+data: "2010-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Plantae S/A - Crédito, Financiamento e Investimento e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20216"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-10-13"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Plantae S/A - Crédito, Financiamento e Investimento e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20216"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020216
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2152"
+id: "bcb:carta-circular:2152"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2152"
 titulo: "Carta Circular Nº 2.152"
-data_publicacao: "1991-03-05"
+data: "1991-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE NOVOS PROCEDIMENTOS PARA O SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2152"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-03-05"
 ementa: "ESTABELECE NOVOS PROCEDIMENTOS PARA O SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2152"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.152
 

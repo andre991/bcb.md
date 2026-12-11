@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3482"
+id: "bcb:resolucao:3482"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3482"
 titulo: "Resolução Nº 3.482"
-data_publicacao: "2007-07-31"
+data: "2007-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre ajustes nas normas de crédito rural e no Programa de Modernização da Agricultura e Conservação dos Recursos Naturais (Moderagro)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3482"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-07-31"
 ementa: "Dispõe sobre ajustes nas normas de crédito rural e no Programa de Modernização da Agricultura e Conservação dos Recursos Naturais (Moderagro)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3482"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.482
 

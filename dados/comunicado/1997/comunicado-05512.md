@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5512"
+id: "bcb:comunicado:5512"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5512"
 titulo: "COMUNICADO N. 005512"
-data_publicacao: "1997-02-21"
+data: "1997-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial do BANCO DO PROGRESSO S.A. e da LEASING PROGRES- SO S.A. - ARRENDAMENTO MERCANTIL, nomeacao do respectivo liquidante e incidencia de indisponibilidade so- bre os bens dos controladores e ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5512"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-21"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial do BANCO DO PROGRESSO S.A. e da LEASING PROGRES- SO S.A. - ARRENDAMENTO MERCANTIL, nomeacao do respectivo liquidante e incidencia de indisponibilidade so- bre os bens dos controladores e ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5512"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005512
 

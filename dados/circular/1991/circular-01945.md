@@ -1,15 +1,20 @@
 ---
-id: "circular-1945"
+id: "bcb:circular:1945"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1945"
 titulo: "Circular Nº 1.945"
-data_publicacao: "1991-04-24"
+data: "1991-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "DISPENSA AOS TITULOS DA DIVIDA PUBLICA DE EMISSAO DOS ESTADOS DO RIO DE JANEIRO E RIO GRANDE DO SUL INTEGRANTES DE CARTEIRA DE FUNDOS DE APLICACAO FINANCEIRA (FUNDAO), O TRATAMENTO PREVISTO NA CIRCULAR 1912, DE 06/03/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1945"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-24"
 ementa: "DISPENSA AOS TITULOS DA DIVIDA PUBLICA DE EMISSAO DOS ESTADOS DO RIO DE JANEIRO E RIO GRANDE DO SUL INTEGRANTES DE CARTEIRA DE FUNDOS DE APLICACAO FINANCEIRA (FUNDAO), O TRATAMENTO PREVISTO NA CIRCULAR 1912, DE 06/03/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1945"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.945
 

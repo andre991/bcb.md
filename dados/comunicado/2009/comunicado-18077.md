@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18077"
+id: "bcb:comunicado:18077"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18077"
 titulo: "COMUNICADO N. 018077"
-data_publicacao: "2009-02-16"
+data: "2009-02-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Rural S.A. e na Rural Distribuidora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18077"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-16"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Rural S.A. e na Rural Distribuidora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18077"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018077
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3296"
+id: "bcb:comunicado:3296"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3296"
 titulo: "COMUNICADO N. 003296"
-data_publicacao: "1993-05-03"
+data: "1993-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TRD PARA OS DIAS UTEIS DO MES DE MAIO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3296"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-05-03"
 ementa: "DIVULGA A TRD PARA OS DIAS UTEIS DO MES DE MAIO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3296"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003296
 

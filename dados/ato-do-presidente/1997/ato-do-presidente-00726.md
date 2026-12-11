@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-726"
+id: "bcb:ato-do-presidente:726"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "726"
 titulo: "ATO-PRESI N. 000726"
-data_publicacao: "1997-09-02"
+data: "1997-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. FELIPE DA COSTA CAMELO das funcoes de liquidante das empresas BANCO DO PROGRESSO S.A. (CGC n. 22.531.842/0001-02) e LEASING PROGRESSO S.A. - ARRENDAMENTO MER- CANTIL (CGC n. 42.507.152/0001-25), ambas em liquidacao extrajudi- cial, com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=726"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-02"
 ementa: "I - dispensar o Sr. FELIPE DA COSTA CAMELO das funcoes de liquidante das empresas BANCO DO PROGRESSO S.A. (CGC n. 22.531.842/0001-02) e LEASING PROGRESSO S.A. - ARRENDAMENTO MER- CANTIL (CGC n. 42.507.152/0001-25), ambas em liquidacao extrajudi- cial, com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=726"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000726
 

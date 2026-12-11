@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3720"
+id: "bcb:carta-circular:3720"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3720"
 titulo: "Carta Circular Nº 3.720"
-data_publicacao: "2015-08-24"
+data: "2015-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza o MCR – DOCUMENTO 5-A – Sicor, com alteração dos Campos 22 e 23."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3720"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-08-24"
 ementa: "Atualiza o MCR – DOCUMENTO 5-A – Sicor, com alteração dos Campos 22 e 23."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3720"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.720
 

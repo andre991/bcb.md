@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-241"
+id: "bcb:ato-de-diretor:241"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "241"
 titulo: "ATO-DE-DIRETOR N. 000241"
-data_publicacao: "2003-03-19"
+data: "2003-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "I - nomear, para proceder a INQUÉRITO na empresa ADMINISTRADORA DE CONSÓRCIO ELDORADO LTDA. - Em liquidação extrajudicial - (CNPJ 29.225.166/0001-98), com sede no Rio de Janeiro (RJ), COMISSÃO composta por LUIZ ANTONIO COSTA DE OLIVEIRA (matrícula 6.388.230-2), na função de Presidente, PAULO EURICO PAZ TATSCH (matrícula 8.094.528-7), na função de Relator, e JOSÉ RAFAEL ALBUQUERQUE CUNHA (matrícula 5.798.052-7), como Secretário, todos funcionários do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=241"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-03-19"
 ementa: "I - nomear, para proceder a INQUÉRITO na empresa ADMINISTRADORA DE CONSÓRCIO ELDORADO LTDA. - Em liquidação extrajudicial - (CNPJ 29.225.166/0001-98), com sede no Rio de Janeiro (RJ), COMISSÃO composta por LUIZ ANTONIO COSTA DE OLIVEIRA (matrícula 6.388.230-2), na função de Presidente, PAULO EURICO PAZ TATSCH (matrícula 8.094.528-7), na função de Relator, e JOSÉ RAFAEL ALBUQUERQUE CUNHA (matrícula 5.798.052-7), como Secretário, todos funcionários do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=241"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000241
 

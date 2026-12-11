@@ -1,15 +1,20 @@
 ---
-id: "resolucao-966"
+id: "bcb:resolucao:966"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "966"
 titulo: "Resolução Nº 966"
-data_publicacao: "1984-09-17"
+data: "1984-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDOS MUTUOS DE INVESTIMENTO - ALTERACAO NA SISTEMATICA DE RESGATE - ALTERACAO DO ARTIGO TRINTA DO REGULAMENTO ANEXO A RESOLUCAO 961, DE 12/09/84."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=966"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-09-17"
 ementa: "FUNDOS MUTUOS DE INVESTIMENTO - ALTERACAO NA SISTEMATICA DE RESGATE - ALTERACAO DO ARTIGO TRINTA DO REGULAMENTO ANEXO A RESOLUCAO 961, DE 12/09/84."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=966"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 966
 

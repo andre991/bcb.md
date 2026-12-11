@@ -1,15 +1,20 @@
 ---
-id: "resolucao-96"
+id: "bcb:resolucao:96"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "96"
 titulo: "Resolução Nº 96"
-data_publicacao: "1968-07-31"
+data: "1968-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS COMPULSORIOS - REDUCAO TEMPORARIA DE 10% SOBRE AS BASES EM VIGOR DOS RECOLHIMENTOS A QUE ESTAO SUJEITOS OS ESTABELECIMENTOS BANCARIOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=96"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1968-07-31"
 ementa: "DEPOSITOS COMPULSORIOS - REDUCAO TEMPORARIA DE 10% SOBRE AS BASES EM VIGOR DOS RECOLHIMENTOS A QUE ESTAO SUJEITOS OS ESTABELECIMENTOS BANCARIOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=96"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 96
 

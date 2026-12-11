@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14261"
+id: "bcb:comunicado:14261"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14261"
 titulo: "COMUNICADO N. 014261"
-data_publicacao: "2006-03-10"
+data: "2006-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes na participação do controle societário da Multimarcas Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14261"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-10"
 ementa: "Divulga Declaração de Propósito de pretendentes na participação do controle societário da Multimarcas Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14261"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014261
 

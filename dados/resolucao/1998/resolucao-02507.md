@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2507"
+id: "bcb:resolucao:2507"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2507"
 titulo: "Resolução Nº 2.507"
-data_publicacao: "1998-06-17"
+data: "1998-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "Institui a Linha de Crédito de Investimento para Agregação de Renda à Atividade Rural - AGREGAR, ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2507"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-06-17"
 ementa: "Institui a Linha de Crédito de Investimento para Agregação de Renda à Atividade Rural - AGREGAR, ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2507"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.507
 

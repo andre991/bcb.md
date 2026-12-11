@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39660"
+id: "bcb:comunicado:39660"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39660"
 titulo: "Comunicado N° 39.660"
-data_publicacao: "2023-01-11"
+data: "2023-01-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39660"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-01-11"
 ementa: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39660"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.660
 

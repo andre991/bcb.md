@@ -1,15 +1,20 @@
 ---
-id: "circular-3098"
+id: "bcb:circular:3098"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3098"
 titulo: "Circular Nº 3.098"
-data_publicacao: "2002-03-20"
+data: "2002-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a remessa adicional de informações no âmbito do sistema Central de Risco de Crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3098"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-20"
 ementa: "Dispõe sobre a remessa adicional de informações no âmbito do sistema Central de Risco de Crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3098"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.098
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-167"
+id: "bcb:circular:167"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "167"
 titulo: "Circular Nº 167"
-data_publicacao: "1971-11-04"
+data: "1971-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "EXPORT-IMPORT BANK OF THE UNITED STATES (EXIMBANK) - FACILIDADES PARA O FINANCIAMENTO COOPERATIVO - MODALIDADE DE CREDITO MEDIANTE A INTERMEDIACAO DE UMA INSTITUICAO FINANCEIRA COOPERANTE DO PAIS IMPORTADOR, DESTINADA A PROPORCIONAR AS EMPRESASDE MENOR PORTE, ASSISTENCIA FINANCEIRA PARA A AQUISICAO DE BENS E SERVICOS DE ORIGEM NORTE AMERICANA. VER VOTO BCB 029/73 SESSAO 340."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=167"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-11-04"
 ementa: "EXPORT-IMPORT BANK OF THE UNITED STATES (EXIMBANK) - FACILIDADES PARA O FINANCIAMENTO COOPERATIVO - MODALIDADE DE CREDITO MEDIANTE A INTERMEDIACAO DE UMA INSTITUICAO FINANCEIRA COOPERANTE DO PAIS IMPORTADOR, DESTINADA A PROPORCIONAR AS EMPRESASDE MENOR PORTE, ASSISTENCIA FINANCEIRA PARA A AQUISICAO DE BENS E SERVICOS DE ORIGEM NORTE AMERICANA. VER VOTO BCB 029/73 SESSAO 340."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=167"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 167
 

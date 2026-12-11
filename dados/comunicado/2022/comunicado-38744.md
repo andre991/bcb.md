@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38744"
+id: "bcb:comunicado:38744"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38744"
 titulo: "Comunicado N° 38.744"
-data_publicacao: "2022-06-08"
+data: "2022-06-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38744"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-06-08"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38744"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.744
 

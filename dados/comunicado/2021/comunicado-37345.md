@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37345"
+id: "bcb:comunicado:37345"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37345"
 titulo: "Comunicado N° 37.345"
-data_publicacao: "2021-06-30"
+data: "2021-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37345"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-30"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37345"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.345
 

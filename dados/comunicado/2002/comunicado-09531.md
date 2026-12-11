@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9531"
+id: "bcb:comunicado:9531"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9531"
 titulo: "COMUNICADO N. 009531"
-data_publicacao: "2002-05-17"
+data: "2002-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realizacao de operacao junto as instituicoes credenciadas a operar com o DEMAB."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9531"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-17"
 ementa: "Divulga a realizacao de operacao junto as instituicoes credenciadas a operar com o DEMAB."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9531"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009531
 

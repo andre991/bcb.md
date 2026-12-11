@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9469"
+id: "bcb:comunicado:9469"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9469"
 titulo: "COMUNICADO N. 009469"
-data_publicacao: "2002-05-03"
+data: "2002-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Credit Suisse First Boston Distribuidora de Titulos e Valores Mobiliarios S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9469"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-03"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Credit Suisse First Boston Distribuidora de Titulos e Valores Mobiliarios S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9469"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009469
 

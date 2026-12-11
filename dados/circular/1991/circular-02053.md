@@ -1,15 +1,20 @@
 ---
-id: "circular-2053"
+id: "bcb:circular:2053"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2053"
 titulo: "Circular Nº 2.053"
-data_publicacao: "1991-10-08"
+data: "1991-10-08"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTA O AMPARO DO PROAGRO AO EMPREENDIMENTO AGRÍCOLA NÃO FINANCIADO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2053"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-08"
 ementa: "REGULAMENTA O AMPARO DO PROAGRO AO EMPREENDIMENTO AGRÍCOLA NÃO FINANCIADO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2053"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.053
 

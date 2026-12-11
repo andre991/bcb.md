@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3684"
+id: "bcb:resolucao:3684"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3684"
 titulo: "Resolução Nº 3.684"
-data_publicacao: "2009-02-19"
+data: "2009-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.635, de 13 de novembro de 2008, que dispõe sobre a cobertura de risco de crédito às operações de empréstimo de capital de giro destinadas às empresas de construção civil, prevista na Medida Provisória nº 445, de 6 de novembro de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3684"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-19"
 ementa: "Altera a Resolução nº 3.635, de 13 de novembro de 2008, que dispõe sobre a cobertura de risco de crédito às operações de empréstimo de capital de giro destinadas às empresas de construção civil, prevista na Medida Provisória nº 445, de 6 de novembro de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3684"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.684
 

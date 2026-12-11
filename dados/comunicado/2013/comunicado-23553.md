@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23553"
+id: "bcb:comunicado:23553"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23553"
 titulo: "Comunicado Nº 23.553"
-data_publicacao: "2013-03-05"
+data: "2013-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Rural dos Empreendedores Rurais de Rio Verde e Região - Goiás - Sicredi Verde GO"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23553"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-05"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Rural dos Empreendedores Rurais de Rio Verde e Região - Goiás - Sicredi Verde GO"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23553"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.553
 

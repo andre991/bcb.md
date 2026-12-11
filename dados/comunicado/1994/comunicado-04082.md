@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4082"
+id: "bcb:comunicado:4082"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4082"
 titulo: "COMUNICADO N. 004082"
-data_publicacao: "1994-08-04"
+data: "1994-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "Sistema Especial de Liquidacao e de Custodia (SELIC). Criacao de tipo de custodia no Subsistema de Movimentacao Especial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4082"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-04"
 ementa: "Sistema Especial de Liquidacao e de Custodia (SELIC). Criacao de tipo de custodia no Subsistema de Movimentacao Especial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4082"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004082
 

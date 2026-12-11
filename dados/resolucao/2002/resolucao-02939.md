@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2939"
+id: "bcb:resolucao:2939"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2939"
 titulo: "Resolução Nº 2.939"
-data_publicacao: "2002-03-26"
+data: "2002-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza o Banco Central do Brasil a realizar operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2939"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-26"
 ementa: "Autoriza o Banco Central do Brasil a realizar operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2939"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.939
 

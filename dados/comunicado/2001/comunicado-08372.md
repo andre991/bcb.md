@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8372"
+id: "bcb:comunicado:8372"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8372"
 titulo: "COMUNICADO N. 008372"
-data_publicacao: "2001-04-18"
+data: "2001-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as instituicoes financeiras e bolsas de valores solicitacao da Superin- tendencia de Seguros Privados - SUSEP, re- ferente a indisponibilidade de bens de ex- administradores da Geplan Sociedade de Previdencia Privada - em liquidacao extra- judicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8372"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-04-18"
 ementa: "Transmite as instituicoes financeiras e bolsas de valores solicitacao da Superin- tendencia de Seguros Privados - SUSEP, re- ferente a indisponibilidade de bens de ex- administradores da Geplan Sociedade de Previdencia Privada - em liquidacao extra- judicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8372"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008372
 

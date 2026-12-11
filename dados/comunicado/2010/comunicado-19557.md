@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19557"
+id: "bcb:comunicado:19557"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19557"
 titulo: "COMUNICADO N. 019557"
-data_publicacao: "2010-04-09"
+data: "2010-04-09"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19557"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-09"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19557"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019557
 

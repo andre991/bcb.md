@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20074"
+id: "bcb:comunicado:20074"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20074"
 titulo: "COMUNICADO N. 020074"
-data_publicacao: "2010-08-25"
+data: "2010-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa nomeada para cargo de direção em administradora de consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20074"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-25"
 ementa: "Divulga nome aprovado de pessoa nomeada para cargo de direção em administradora de consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20074"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020074
 

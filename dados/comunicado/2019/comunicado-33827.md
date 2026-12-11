@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33827"
+id: "bcb:comunicado:33827"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33827"
 titulo: "Comunicado N° 33.827"
-data_publicacao: "2019-07-08"
+data: "2019-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Santander S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33827"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-07-08"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Santander S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33827"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.827
 

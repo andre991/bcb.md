@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3760"
+id: "bcb:carta-circular:3760"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3760"
 titulo: "Carta Circular N° 3.760"
-data_publicacao: "2016-03-03"
+data: "2016-03-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga instruções para o registro de operações de crédito contratadas ao amparo do art. 9º-AA da Resolução nº 2.827, de 30 de março de 2001,no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3760"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-03-03"
 ementa: "Divulga instruções para o registro de operações de crédito contratadas ao amparo do art. 9º-AA da Resolução nº 2.827, de 30 de março de 2001,no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3760"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.760
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33213"
+id: "bcb:comunicado:33213"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33213"
 titulo: "Comunicado N° 33.213"
-data_publicacao: "2019-02-27"
+data: "2019-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilão de venda com recompra conjugado termo/termo de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33213"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-02-27"
 ementa: "Divulga o resultado de leilão de venda com recompra conjugado termo/termo de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33213"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.213
 

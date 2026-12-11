@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8183"
+id: "bcb:comunicado:8183"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8183"
 titulo: "COMUNICADO N. 008183"
-data_publicacao: "2001-01-31"
+data: "2001-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financeiras e Bolsas de Valores solicitacao de autoridade judiciaria referente a ex- administrador do Banco do Estado do Piaui S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8183"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-01-31"
 ementa: "Transmite as Instituicoes Financeiras e Bolsas de Valores solicitacao de autoridade judiciaria referente a ex- administrador do Banco do Estado do Piaui S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8183"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008183
 

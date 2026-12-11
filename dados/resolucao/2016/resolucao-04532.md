@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4532"
+id: "bcb:resolucao:4532"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4532"
 titulo: "Resolução N° 4.532"
-data_publicacao: "2016-11-24"
+data: "2016-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a renegociação de operações de crédito rural de custeio e de investimento destinadas à cultura do milho, contratadas por produtores rurais que tiveram prejuízos em decorrência de seca ou estiagem em municípios do Estado de Sergipe e da mesorregião do nordeste da Bahia."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4532"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-11-24"
 ementa: "Autoriza a renegociação de operações de crédito rural de custeio e de investimento destinadas à cultura do milho, contratadas por produtores rurais que tiveram prejuízos em decorrência de seca ou estiagem em municípios do Estado de Sergipe e da mesorregião do nordeste da Bahia."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4532"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.532
 

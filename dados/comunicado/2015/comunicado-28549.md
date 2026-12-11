@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28549"
+id: "bcb:comunicado:28549"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28549"
 titulo: "Comunicado N° 28.549"
-data_publicacao: "2015-09-30"
+data: "2015-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 29 de setembro de 2015."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28549"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-09-30"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 29 de setembro de 2015."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28549"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.549
 

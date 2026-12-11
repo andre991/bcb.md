@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20905"
+id: "bcb:comunicado:20905"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20905"
 titulo: "COMUNICADO N. 020905"
-data_publicacao: "2011-04-13"
+data: "2011-04-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados Norte Mato- Grossense - Sicredi Norte - MT."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20905"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-13"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados Norte Mato- Grossense - Sicredi Norte - MT."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20905"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020905
 

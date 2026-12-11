@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34873"
+id: "bcb:comunicado:34873"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34873"
 titulo: "Comunicado N° 34.873"
-data_publicacao: "2019-12-12"
+data: "2019-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) Agência de Fomento do Estado do Rio de Janeiro S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34873"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-12"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) Agência de Fomento do Estado do Rio de Janeiro S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34873"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.873
 

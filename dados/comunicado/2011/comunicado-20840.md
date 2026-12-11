@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20840"
+id: "bcb:comunicado:20840"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20840"
 titulo: "COMUNICADO N. 020840"
-data_publicacao: "2011-04-01"
+data: "2011-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito dos Empresários de Umuarama Sicoob Arenito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20840"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-01"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito dos Empresários de Umuarama Sicoob Arenito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20840"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020840
 

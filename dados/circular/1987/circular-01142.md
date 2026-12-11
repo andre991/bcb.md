@@ -1,15 +1,20 @@
 ---
-id: "circular-1142"
+id: "bcb:circular:1142"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1142"
 titulo: "Circular Nº 1.142"
-data_publicacao: "1987-03-19"
+data: "1987-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITOS EM LIQUIDACAO - APERFEICOAMENTO DA CIRCULAR 974, DE 12/12/85. PROPOE QUE SEJAM INCLUIDAS ENTRE AS OPERACOES QUE GOZAM CONDICOES SATISFATORIAS DE LIQUIDEZ, AS GARANTIDAS PELO INSTITUTO DA ALIENACAO FIDUCIARIA, DESDE QUE O VALOR, ORIGINALMENTE CONTRATADO, SEJA SUPERIOR A 200 OBRIGACOES REAJUSTAVEIS DO TESOURO NACIONAL (ORTN) / OBRIGACOES DO TESOURO NACIONAL (OTN) E NAO ESTEJAM VENCIDOS HA MAIS DE 450 DIAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1142"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-19"
 ementa: "CREDITOS EM LIQUIDACAO - APERFEICOAMENTO DA CIRCULAR 974, DE 12/12/85. PROPOE QUE SEJAM INCLUIDAS ENTRE AS OPERACOES QUE GOZAM CONDICOES SATISFATORIAS DE LIQUIDEZ, AS GARANTIDAS PELO INSTITUTO DA ALIENACAO FIDUCIARIA, DESDE QUE O VALOR, ORIGINALMENTE CONTRATADO, SEJA SUPERIOR A 200 OBRIGACOES REAJUSTAVEIS DO TESOURO NACIONAL (ORTN) / OBRIGACOES DO TESOURO NACIONAL (OTN) E NAO ESTEJAM VENCIDOS HA MAIS DE 450 DIAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1142"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.142
 

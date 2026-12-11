@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1715"
+id: "bcb:carta-circular:1715"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1715"
 titulo: "Carta Circular Nº 1.715"
-data_publicacao: "1987-09-08"
+data: "1987-09-08"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUI MAPAS A SEREM UTILIZADOS PELAS SOCIEDADE DE CREDITO IMOBILIARIO, ASSOCIACOES DE POUPANCA E EMPRESTIMO E CAIXAS ECONOMICAS SOBRE \"DEMONSTRATIVO DO ENCAIXE OBRIGATORIO\", \"DEMONSTRATIVO DE APURACAO DO EXCESSO DE CAPTACAO\" E \"DEMONSTRATIVO DAS OBRIGATORIEDADES DE APLICACAO\" QUE DEVERAO SER REMETIDOS AO BCB."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1715"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-09-08"
 ementa: "INSTITUI MAPAS A SEREM UTILIZADOS PELAS SOCIEDADE DE CREDITO IMOBILIARIO, ASSOCIACOES DE POUPANCA E EMPRESTIMO E CAIXAS ECONOMICAS SOBRE \"DEMONSTRATIVO DO ENCAIXE OBRIGATORIO\", \"DEMONSTRATIVO DE APURACAO DO EXCESSO DE CAPTACAO\" E \"DEMONSTRATIVO DAS OBRIGATORIEDADES DE APLICACAO\" QUE DEVERAO SER REMETIDOS AO BCB."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1715"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.715
 

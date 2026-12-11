@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23720"
+id: "bcb:comunicado:23720"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23720"
 titulo: "Comunicado Nº 23.720"
-data_publicacao: "2013-04-05"
+data: "2013-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão do Noroeste de Minas Ltda. - SICOOB CREDIPARNOR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23720"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-05"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão do Noroeste de Minas Ltda. - SICOOB CREDIPARNOR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23720"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.720
 

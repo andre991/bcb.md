@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3712"
+id: "bcb:carta-circular:3712"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3712"
 titulo: "Carta Circular Nº 3.712"
-data_publicacao: "2015-06-22"
+data: "2015-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Carta Circular nº 3.701, de 8 de abril de 2015, que estabelece procedimentos a serem observados na remessa de informações relativas a captações de recursos no exterior, de que trata a Circular nº 3.737, de 4 de dezembro de 2014."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3712"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-06-22"
 ementa: "Altera a Carta Circular nº 3.701, de 8 de abril de 2015, que estabelece procedimentos a serem observados na remessa de informações relativas a captações de recursos no exterior, de que trata a Circular nº 3.737, de 4 de dezembro de 2014."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3712"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.712
 

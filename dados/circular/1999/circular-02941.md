@@ -1,15 +1,20 @@
 ---
-id: "circular-2941"
+id: "bcb:circular:2941"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2941"
 titulo: "Circular Nº 2.941"
-data_publicacao: "1999-10-14"
+data: "1999-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "Reduz a alíquota do recolhimento compulsório de que trata o inciso I do art. 2º art. 2º da Circular nº 2.910, de 14 de julho de 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2941"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-14"
 ementa: "Reduz a alíquota do recolhimento compulsório de que trata o inciso I do art. 2º art. 2º da Circular nº 2.910, de 14 de julho de 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2941"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.941
 

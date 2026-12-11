@@ -1,15 +1,20 @@
 ---
-id: "circular-1835"
+id: "bcb:circular:1835"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1835"
 titulo: "Circular Nº 1.835"
-data_publicacao: "1990-10-31"
+data: "1990-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o anexo III-b da Circular nº 1.814, de 12.09.90, que define a base de cálculo para apuração do limite de deficiência em cruzados novos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1835"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-10-31"
 ementa: "Altera o anexo III-b da Circular nº 1.814, de 12.09.90, que define a base de cálculo para apuração do limite de deficiência em cruzados novos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1835"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.835
 

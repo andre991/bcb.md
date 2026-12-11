@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-248"
+id: "bcb:ato-do-presidente:248"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "248"
 titulo: "ATO-PRESI N. 000248"
-data_publicacao: "1995-03-23"
+data: "1995-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO no BANCO DO ESTADO DE RONDONIA S.A. , com sede em Porto Velho (RO), ora sob regime de administracao especial temporaria, a comissao composta por MARIZETE DA CUNHA LOPES (matricula n. 6.999.400-5), na funcao de Presidente, WALDEMAR JOSE MARINHO DIAS (matricula n. 9.602.200-0) e ARILDO DA SILVA OLIVEIRA (matricula n. 1.201.860-0), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=248"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-23"
 ementa: "nomear, para proceder a INQUERITO no BANCO DO ESTADO DE RONDONIA S.A. , com sede em Porto Velho (RO), ora sob regime de administracao especial temporaria, a comissao composta por MARIZETE DA CUNHA LOPES (matricula n. 6.999.400-5), na funcao de Presidente, WALDEMAR JOSE MARINHO DIAS (matricula n. 9.602.200-0) e ARILDO DA SILVA OLIVEIRA (matricula n. 1.201.860-0), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=248"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000248
 

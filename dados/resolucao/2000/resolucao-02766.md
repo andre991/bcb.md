@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2766"
+id: "bcb:resolucao:2766"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2766"
 titulo: "Resolução Nº 2.766"
-data_publicacao: "2000-08-10"
+data: "2000-08-10"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre alterações no Regulamento do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2766"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-08-10"
 ementa: "Dispõe sobre alterações no Regulamento do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2766"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.766
 

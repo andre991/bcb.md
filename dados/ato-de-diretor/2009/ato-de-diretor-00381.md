@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-381"
+id: "bcb:ato-de-diretor:381"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "381"
 titulo: "ATO-DE-DIRETOR N. 000381"
-data_publicacao: "2009-04-30"
+data: "2009-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar JAYME DA SILVA, carteira de identidade 3.490.533 - SSP/SP e CPF 091.658.008-34 das funções de liquidante da BMD S.A. SERVIÇOS TÉCNICOS E ADMINISTRATIVOS - Em liquidação extrajudicial - (CNPJ 48.251.722/0001-45), com sede em São Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=381"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-30"
 ementa: "I - dispensar JAYME DA SILVA, carteira de identidade 3.490.533 - SSP/SP e CPF 091.658.008-34 das funções de liquidante da BMD S.A. SERVIÇOS TÉCNICOS E ADMINISTRATIVOS - Em liquidação extrajudicial - (CNPJ 48.251.722/0001-45), com sede em São Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=381"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000381
 

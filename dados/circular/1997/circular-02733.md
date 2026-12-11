@@ -1,15 +1,20 @@
 ---
-id: "circular-2733"
+id: "bcb:circular:2733"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2733"
 titulo: "Circular Nº 2.733"
-data_publicacao: "1997-01-15"
+data: "1997-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a transferência de recursos de que tratam os arts. 3º e 8º da Lei nº 9.311, de 24.10.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2733"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-15"
 ementa: "Dispõe sobre a transferência de recursos de que tratam os arts. 3º e 8º da Lei nº 9.311, de 24.10.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2733"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.733
 

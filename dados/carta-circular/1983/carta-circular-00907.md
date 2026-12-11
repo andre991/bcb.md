@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-907"
+id: "bcb:carta-circular:907"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "907"
 titulo: "Carta Circular Nº 907"
-data_publicacao: "1983-07-21"
+data: "1983-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "BAIXA NORMAS COMPLEMENTARES A CIRC BCB 773/83, QUE ESTABELECE DIRETRIZES ESPECIAIS COM O OBJETIVO DE ASSEGURAR O ADEQUADO FINANCIAMENTO A FORNECEDORES DE CANA, USINAS E DESTILARIAS DO NORDESTE, EM APOIO A PRODUCAO DE ACUCAR E ALCOOL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=907"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-07-21"
 ementa: "BAIXA NORMAS COMPLEMENTARES A CIRC BCB 773/83, QUE ESTABELECE DIRETRIZES ESPECIAIS COM O OBJETIVO DE ASSEGURAR O ADEQUADO FINANCIAMENTO A FORNECEDORES DE CANA, USINAS E DESTILARIAS DO NORDESTE, EM APOIO A PRODUCAO DE ACUCAR E ALCOOL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=907"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 907
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-715"
+id: "bcb:circular:715"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "715"
 titulo: "Circular Nº 715"
-data_publicacao: "1982-07-19"
+data: "1982-07-19"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta normas sobre o crescimento das aplicações dos Bancos de Desenvolvimento e das Carteiras de Desenvolvimento dos Bancos Oficiais Estaduais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=715"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-07-19"
 ementa: "Regulamenta normas sobre o crescimento das aplicações dos Bancos de Desenvolvimento e das Carteiras de Desenvolvimento dos Bancos Oficiais Estaduais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=715"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 715
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2958"
+id: "bcb:carta-circular:2958"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2958"
 titulo: "Carta Circular Nº 2.958"
-data_publicacao: "2001-02-23"
+data: "2001-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a remessa das informacoes de que trata a Resolucao n° 2.303, de 25.07.1996 - Servicos Tarifados e respectivos valores."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2958"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-02-23"
 ementa: "Esclarece sobre a remessa das informacoes de que trata a Resolucao n° 2.303, de 25.07.1996 - Servicos Tarifados e respectivos valores."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2958"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.958
 

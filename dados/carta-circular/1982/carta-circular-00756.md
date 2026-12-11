@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-756"
+id: "bcb:carta-circular:756"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "756"
 titulo: "Carta Circular Nº 756"
-data_publicacao: "1982-05-25"
+data: "1982-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza o MCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=756"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-05-25"
 ementa: "Atualiza o MCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=756"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 756
 

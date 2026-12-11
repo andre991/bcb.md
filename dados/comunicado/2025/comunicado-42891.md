@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42891"
+id: "bcb:comunicado:42891"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42891"
 titulo: "Comunicado N° 42.891"
-data_publicacao: "2025-02-27"
+data: "2025-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42891"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-02-27"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42891"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.891
 

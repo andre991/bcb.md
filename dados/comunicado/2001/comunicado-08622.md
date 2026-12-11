@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8622"
+id: "bcb:comunicado:8622"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8622"
 titulo: "COMUNICADO N. 008622"
-data_publicacao: "2001-07-10"
+data: "2001-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 07, 08 e 09 de julho de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8622"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-10"
 ementa: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 07, 08 e 09 de julho de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8622"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008622
 

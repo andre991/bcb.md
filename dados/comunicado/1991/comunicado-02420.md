@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2420"
+id: "bcb:comunicado:2420"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2420"
 titulo: "COMUNICADO N. 002420"
-data_publicacao: "1991-06-14"
+data: "1991-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA MARGENS ADICIONAIS ADMISSIVEIS NAS TAXAS DE JUROS DE OPERACOES DE PA- GAMENTO ANTECIPADO DE EXPORTACAO, DE RESPONSABILIDADE DO SETOR PUBLICO, DE QUE TRATA A CARTA-CIRCULAR N. 2.180, DE 14.06.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2420"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-14"
 ementa: "DIVULGA MARGENS ADICIONAIS ADMISSIVEIS NAS TAXAS DE JUROS DE OPERACOES DE PA- GAMENTO ANTECIPADO DE EXPORTACAO, DE RESPONSABILIDADE DO SETOR PUBLICO, DE QUE TRATA A CARTA-CIRCULAR N. 2.180, DE 14.06.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2420"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002420
 

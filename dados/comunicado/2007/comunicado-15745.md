@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15745"
+id: "bcb:comunicado:15745"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15745"
 titulo: "COMUNICADO N. 015745"
-data_publicacao: "2007-05-31"
+data: "2007-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito Mútuo dos Pequenos Empresários, Microempresários,e Microempreendedores do Distrito Federal- Sicoob Credibrasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15745"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-05-31"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito Mútuo dos Pequenos Empresários, Microempresários,e Microempreendedores do Distrito Federal- Sicoob Credibrasil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15745"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015745
 

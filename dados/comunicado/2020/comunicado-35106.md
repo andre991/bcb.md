@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35106"
+id: "bcb:comunicado:35106"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35106"
 titulo: "Comunicado N° 35.106"
-data_publicacao: "2020-01-31"
+data: "2020-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35106"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-01-31"
 ementa: "Divulga a realização de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35106"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.106
 

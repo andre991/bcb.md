@@ -1,14 +1,18 @@
 ---
-id: "comunicado-21295"
+id: "bcb:comunicado:21295"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21295"
 titulo: "COMUNICADO N. 021295"
-data_publicacao: "2011-07-22"
+data: "2011-07-22"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21295"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-07-22"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21295"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021295
 

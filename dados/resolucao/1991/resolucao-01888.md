@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1888"
+id: "bcb:resolucao:1888"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1888"
 titulo: "Resolução Nº 1.888"
-data_publicacao: "1991-12-04"
+data: "1991-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE OS CRÉDITOS DE CUSTEIO PARA A SAFRA CAFEEIRA 1992/1993."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1888"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-04"
 ementa: "DISPÕE SOBRE OS CRÉDITOS DE CUSTEIO PARA A SAFRA CAFEEIRA 1992/1993."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1888"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.888
 

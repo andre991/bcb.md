@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18248"
+id: "bcb:comunicado:18248"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18248"
 titulo: "COMUNICADO N. 018248"
-data_publicacao: "2009-03-30"
+data: "2009-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga resultado de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18248"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-30"
 ementa: "Divulga resultado de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18248"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018248
 

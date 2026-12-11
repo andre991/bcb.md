@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-929"
+id: "bcb:ato-do-presidente:929"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "929"
 titulo: "ATO-PRESI N. 000929"
-data_publicacao: "2001-06-21"
+data: "2001-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudicial a que foi submetido, pelo Ato PRESI 187, de 23.01.95, publicado no Diario Oficial da Uniao de 24.01.95, o BANCO OPEN S.A. (CNPJ 42.466.284/0001-74), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=929"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-21"
 ementa: "I - declarar cessada a liquidacao extrajudicial a que foi submetido, pelo Ato PRESI 187, de 23.01.95, publicado no Diario Oficial da Uniao de 24.01.95, o BANCO OPEN S.A. (CNPJ 42.466.284/0001-74), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=929"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000929
 

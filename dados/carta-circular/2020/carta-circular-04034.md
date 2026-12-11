@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4034"
+id: "bcb:carta-circular:4034"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4034"
 titulo: "Carta Circular N° 4.034"
-data_publicacao: "2020-04-22"
+data: "2020-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera, em função dos impactos da Covid-19 na economia, as datas-limites para a remessa ao Banco Central do Brasil dos documentos 3040 - Dados de Risco de Crédito, 3050 - Estatísticas Agregadas de Crédito e de Arrendamento Mercantil e 5300 - Informações sobre Relacionamentos de Cooperativa."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4034"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-22"
 ementa: "Altera, em função dos impactos da Covid-19 na economia, as datas-limites para a remessa ao Banco Central do Brasil dos documentos 3040 - Dados de Risco de Crédito, 3050 - Estatísticas Agregadas de Crédito e de Arrendamento Mercantil e 5300 - Informações sobre Relacionamentos de Cooperativa."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4034"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.034
 

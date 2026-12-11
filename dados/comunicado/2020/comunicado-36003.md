@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36003"
+id: "bcb:comunicado:36003"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36003"
 titulo: "Comunicado N° 36.003"
-data_publicacao: "2020-08-04"
+data: "2020-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 1, 2 e 3 de agosto de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36003"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-04"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 1, 2 e 3 de agosto de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36003"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.003
 

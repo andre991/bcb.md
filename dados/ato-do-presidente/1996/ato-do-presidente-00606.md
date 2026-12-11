@@ -1,14 +1,18 @@
 ---
-id: "ato-do-presidente-606"
+id: "bcb:ato-do-presidente:606"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "606"
 titulo: "ATO-PRESI N. 000606"
-data_publicacao: "1996-12-30"
+data: "1996-12-30"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=606"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-30"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=606"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000606
 

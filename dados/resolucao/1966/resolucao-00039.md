@@ -1,15 +1,20 @@
 ---
-id: "resolucao-39"
+id: "bcb:resolucao:39"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "39"
 titulo: "Resolução Nº 39"
-data_publicacao: "1966-10-20"
+data: "1966-10-20"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTO QUE DISCIPLINA A ORGANIZACAO, A CONSTITUICAO E O O FUNCIONAMENTO DAS BOLSAS DE VALORES EM TODO O PAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=39"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-10-20"
 ementa: "REGULAMENTO QUE DISCIPLINA A ORGANIZACAO, A CONSTITUICAO E O O FUNCIONAMENTO DAS BOLSAS DE VALORES EM TODO O PAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=39"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 39
 

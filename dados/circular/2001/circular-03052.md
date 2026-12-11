@@ -1,15 +1,20 @@
 ---
-id: "circular-3052"
+id: "bcb:circular:3052"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3052"
 titulo: "Circular Nº 3.052"
-data_publicacao: "2001-08-09"
+data: "2001-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a criação de contas de corretagem e dispõe sobre o registro de operações com intermediação no Sistema Especial de Liquidação e de Custódia (Selic)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3052"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-09"
 ementa: "Autoriza a criação de contas de corretagem e dispõe sobre o registro de operações com intermediação no Sistema Especial de Liquidação e de Custódia (Selic)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3052"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.052
 

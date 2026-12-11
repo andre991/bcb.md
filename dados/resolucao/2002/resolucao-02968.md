@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2968"
+id: "bcb:resolucao:2968"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2968"
 titulo: "Resolução Nº 2.968"
-data_publicacao: "2002-06-24"
+data: "2002-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o direcionamento dos recursos captados em depósitos de poupança pelas entidades integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2968"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-24"
 ementa: "Dispõe sobre o direcionamento dos recursos captados em depósitos de poupança pelas entidades integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2968"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.968
 

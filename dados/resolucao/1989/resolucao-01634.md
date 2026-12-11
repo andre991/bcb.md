@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1634"
+id: "bcb:resolucao:1634"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1634"
 titulo: "Resolução Nº 1.634"
-data_publicacao: "1989-08-24"
+data: "1989-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - EMPRESTIMO DO GOVERNO FEDERAL (EGF) - ESTABELECE QUE, SEM PREJUIZO DO DISPOSTO NO MCR 2-4-5-A, POR OCASIAO DAS AMORTIZACOES DE EMPRESTIMOS DO GOVERNO FEDERAL (EGF), DEVEM SER TAMBEM CALCULADOS E EXIGIDOS OS JUROS REFERENTES AO VALOR AMORTIZADO, CONTADOS DESDE A ULTIMA CAPITALIZACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1634"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-08-24"
 ementa: "CREDITO RURAL - EMPRESTIMO DO GOVERNO FEDERAL (EGF) - ESTABELECE QUE, SEM PREJUIZO DO DISPOSTO NO MCR 2-4-5-A, POR OCASIAO DAS AMORTIZACOES DE EMPRESTIMOS DO GOVERNO FEDERAL (EGF), DEVEM SER TAMBEM CALCULADOS E EXIGIDOS OS JUROS REFERENTES AO VALOR AMORTIZADO, CONTADOS DESDE A ULTIMA CAPITALIZACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1634"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.634
 

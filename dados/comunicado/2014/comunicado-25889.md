@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25889"
+id: "bcb:comunicado:25889"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25889"
 titulo: "Comunicado Nº 25.889"
-data_publicacao: "2014-05-23"
+data: "2014-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores o levantamento da indisponibilidade de bens de ex-administradora da Cooperativa de Economia e Crédito Mútuo dos Trabalhadores Metro-Ferroviários e Aeroviários de Porto Alegre e Região - Em Liquidação Extrajudicial (CNPJ 05.950.221/0001-44)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25889"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-05-23"
 ementa: "Comunica às instituições financeiras e bolsas de valores o levantamento da indisponibilidade de bens de ex-administradora da Cooperativa de Economia e Crédito Mútuo dos Trabalhadores Metro-Ferroviários e Aeroviários de Porto Alegre e Região - Em Liquidação Extrajudicial (CNPJ 05.950.221/0001-44)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25889"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.889
 

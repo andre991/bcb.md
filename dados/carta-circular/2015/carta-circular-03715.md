@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3715"
+id: "bcb:carta-circular:3715"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3715"
 titulo: "Carta Circular Nº 3.715"
-data_publicacao: "2015-07-10"
+data: "2015-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a redação da alínea “b” do item 9 da Seção 1 do Capítulo 16 do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3715"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-07-10"
 ementa: "Altera a redação da alínea “b” do item 9 da Seção 1 do Capítulo 16 do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3715"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.715
 

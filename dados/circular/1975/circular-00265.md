@@ -1,15 +1,20 @@
 ---
-id: "circular-265"
+id: "bcb:circular:265"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "265"
 titulo: "Circular Nº 265"
-data_publicacao: "1975-07-23"
+data: "1975-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "UTILIZACAO DE LETRAS DO TESOURO NACIONAL PARA EFEITO DOS DEPOSITOS COMPULSORIOS, DE QUE TRATA A RESOLUCAO 332, DE 23/07/75."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=265"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-07-23"
 ementa: "UTILIZACAO DE LETRAS DO TESOURO NACIONAL PARA EFEITO DOS DEPOSITOS COMPULSORIOS, DE QUE TRATA A RESOLUCAO 332, DE 23/07/75."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=265"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 265
 

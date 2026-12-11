@@ -1,15 +1,20 @@
 ---
-id: "circular-1969"
+id: "bcb:circular:1969"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1969"
 titulo: "Circular Nº 1.969"
-data_publicacao: "1991-06-07"
+data: "1991-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "EMISSÃO E COLOCAÇÃO EXCLUSIVAMENTE NO EXTERIOR, EM MOEDA ESTRANGEIRA, DE DEBÊNTURES CONVERSÍVEIS EM AÇÕES, POR PARTE DE COMPANHIAS SEDIADAS NO PAÍS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1969"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-07"
 ementa: "EMISSÃO E COLOCAÇÃO EXCLUSIVAMENTE NO EXTERIOR, EM MOEDA ESTRANGEIRA, DE DEBÊNTURES CONVERSÍVEIS EM AÇÕES, POR PARTE DE COMPANHIAS SEDIADAS NO PAÍS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1969"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.969
 

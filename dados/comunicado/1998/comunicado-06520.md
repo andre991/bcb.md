@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6520"
+id: "bcb:comunicado:6520"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6520"
 titulo: "COMUNICADO N. 006520"
-data_publicacao: "1998-12-17"
+data: "1998-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Define codigo a ser utilizado no SELIC, relativamente as Notas do Banco Central do Brasil - Serie A (NBCA)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6520"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-12-17"
 ementa: "Define codigo a ser utilizado no SELIC, relativamente as Notas do Banco Central do Brasil - Serie A (NBCA)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6520"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006520
 

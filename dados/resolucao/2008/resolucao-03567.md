@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3567"
+id: "bcb:resolucao:3567"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3567"
 titulo: "Resolução Nº 3.567"
-data_publicacao: "2008-05-29"
+data: "2008-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a constituição e o funcionamento de sociedades de crédito ao microempreendedor e à empresa de pequeno porte."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3567"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-29"
 ementa: "Dispõe sobre a constituição e o funcionamento de sociedades de crédito ao microempreendedor e à empresa de pequeno porte."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3567"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.567
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7507"
+id: "bcb:comunicado:7507"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7507"
 titulo: "COMUNICADO N. 007507"
-data_publicacao: "2000-05-09"
+data: "2000-05-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de diretor no Banco Regional de Desenvolvimento do Extremo Sul _ BRDE."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7507"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-05-09"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de diretor no Banco Regional de Desenvolvimento do Extremo Sul _ BRDE."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7507"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007507
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1089"
+id: "bcb:ato-do-presidente:1089"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1089"
 titulo: "ATO-PRESI N. 001089"
-data_publicacao: "2005-01-19"
+data: "2005-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 610, de 15.01.1997, publicado no Diário Oficial da União de 17.01.1997, o CONSÓRCIO NACIONAL TAPAJÓS LTDA. (CNPJ 25.459.272/0001-85), com sede em Goiânia (GO);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1089"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-01-19"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 610, de 15.01.1997, publicado no Diário Oficial da União de 17.01.1997, o CONSÓRCIO NACIONAL TAPAJÓS LTDA. (CNPJ 25.459.272/0001-85), com sede em Goiânia (GO);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1089"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001089
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4152"
+id: "bcb:resolucao:4152"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4152"
 titulo: "Resolução Nº 4.152"
-data_publicacao: "2012-10-30"
+data: "2012-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina as operações de microcrédito por parte das instituições que especifica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4152"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-10-30"
 ementa: "Disciplina as operações de microcrédito por parte das instituições que especifica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4152"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.152
 

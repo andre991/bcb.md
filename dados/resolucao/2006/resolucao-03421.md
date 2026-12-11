@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3421"
+id: "bcb:resolucao:3421"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3421"
 titulo: "Resolução Nº 3.421"
-data_publicacao: "2006-11-03"
+data: "2006-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o fator de ponderação incidente sobre o saldo das operações com recursos captados por meio de depósitos de poupança rural (MCR 6-4), para efeito de cumprimento da exigibilidade."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3421"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-11-03"
 ementa: "Dispõe sobre o fator de ponderação incidente sobre o saldo das operações com recursos captados por meio de depósitos de poupança rural (MCR 6-4), para efeito de cumprimento da exigibilidade."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3421"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.421
 

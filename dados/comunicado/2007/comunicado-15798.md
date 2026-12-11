@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15798"
+id: "bcb:comunicado:15798"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15798"
 titulo: "COMUNICADO N. 015798"
-data_publicacao: "2007-06-19"
+data: "2007-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 16, 17 e 18 de junho de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15798"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-06-19"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 16, 17 e 18 de junho de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15798"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015798
 

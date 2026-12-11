@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3521"
+id: "bcb:resolucao:3521"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3521"
 titulo: "Resolução Nº 3.521"
-data_publicacao: "2007-12-20"
+data: "2007-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa fator de ponderação sobre o saldo das operações contratadas no âmbito da linha de crédito especial denominada Financiamento de Recebíveis do Agronegócio (FRA), com recursos captados em depósitos de poupança rural (MCR 6-4), para efeito de cumprimento da exigibilidade."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3521"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-12-20"
 ementa: "Fixa fator de ponderação sobre o saldo das operações contratadas no âmbito da linha de crédito especial denominada Financiamento de Recebíveis do Agronegócio (FRA), com recursos captados em depósitos de poupança rural (MCR 6-4), para efeito de cumprimento da exigibilidade."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3521"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.521
 

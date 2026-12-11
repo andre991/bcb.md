@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14752"
+id: "bcb:comunicado:14752"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14752"
 titulo: "COMUNICADO N. 014752"
-data_publicacao: "2006-08-04"
+data: "2006-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Economia e Crédito Mútuo dos Empresários de Piracicaba - Sicoob Coopcred"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14752"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-08-04"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Economia e Crédito Mútuo dos Empresários de Piracicaba - Sicoob Coopcred"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14752"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014752
 

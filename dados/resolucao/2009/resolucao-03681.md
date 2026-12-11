@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3681"
+id: "bcb:resolucao:3681"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3681"
 titulo: "Resolução Nº 3.681"
-data_publicacao: "2009-01-29"
+data: "2009-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece novas condições para a concessão de empréstimos e financiamentos passíveis de subvenção econômica pela União no âmbito do REVITALIZA destinados a operações de capital de giro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3681"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-01-29"
 ementa: "Estabelece novas condições para a concessão de empréstimos e financiamentos passíveis de subvenção econômica pela União no âmbito do REVITALIZA destinados a operações de capital de giro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3681"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.681
 

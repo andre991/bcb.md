@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34983"
+id: "bcb:comunicado:34983"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34983"
 titulo: "Comunicado N° 34.983"
-data_publicacao: "2019-12-31"
+data: "2019-12-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 28, 29 e 30 de dezembro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34983"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-31"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 28, 29 e 30 de dezembro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34983"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.983
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-45"
+id: "bcb:ato-do-presidente:45"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "45"
 titulo: "ATO-PRESI N. 000045"
-data_publicacao: "1994-07-20"
+data: "1994-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do BANCO GARA- VELO S.A., CGC n. 29.012.655, com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=45"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-20"
 ementa: "I - decretar a liquidacao extrajudicial do BANCO GARA- VELO S.A., CGC n. 29.012.655, com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=45"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000045
 

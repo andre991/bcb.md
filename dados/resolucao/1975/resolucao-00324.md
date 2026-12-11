@@ -1,15 +1,20 @@
 ---
-id: "resolucao-324"
+id: "bcb:resolucao:324"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "324"
 titulo: "Resolução Nº 324"
-data_publicacao: "1975-05-30"
+data: "1975-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera normas referentes a financiamentos com correção monetária prefixada concedidos ao consumidor ou usuário final."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=324"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-05-30"
 ementa: "Altera normas referentes a financiamentos com correção monetária prefixada concedidos ao consumidor ou usuário final."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=324"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 324
 

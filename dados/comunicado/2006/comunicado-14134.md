@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14134"
+id: "bcb:comunicado:14134"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14134"
 titulo: "COMUNICADO N. 014134"
-data_publicacao: "2006-02-01"
+data: "2006-02-01"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre o disposto no art. 1°, § 1°, da Resolução 3.336, de 2005, que dispõe sobre concessão de prazo para pagamento das dívidas de operações contratadas ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) e sobre ajustes na Linha de Crédito Pronaf Cotas-Partes."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14134"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-02-01"
 ementa: "Esclarece sobre o disposto no art. 1°, § 1°, da Resolução 3.336, de 2005, que dispõe sobre concessão de prazo para pagamento das dívidas de operações contratadas ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) e sobre ajustes na Linha de Crédito Pronaf Cotas-Partes."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14134"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014134
 

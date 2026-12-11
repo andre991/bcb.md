@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45814"
+id: "bcb:comunicado:45814"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45814"
 titulo: "Comunicado N° 45.814"
-data_publicacao: "2026-08-25"
+data: "2026-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45814"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-08-25"
 ementa: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45814"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.814
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2407"
+id: "bcb:circular:2407"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2407"
 titulo: "Circular Nº 2.407"
-data_publicacao: "1994-02-23"
+data: "1994-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a remessa de informações para atualização do Cadastro Informativo (CADIN) dos Créditos não Quitados para com o Setor Público Federal."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2407"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-02-23"
 ementa: "Dispõe sobre a remessa de informações para atualização do Cadastro Informativo (CADIN) dos Créditos não Quitados para com o Setor Público Federal."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2407"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.407
 

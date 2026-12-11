@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-704"
+id: "bcb:ato-do-presidente:704"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "704"
 titulo: "ATO-PRESI N. 000704"
-data_publicacao: "1997-07-15"
+data: "1997-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 17.04.96, publicado no Diario Oficial da Uniao de 18.04.96, NOVA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 17.357.864/0001-68), com sede em Belo Hori- zonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=704"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-07-15"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 17.04.96, publicado no Diario Oficial da Uniao de 18.04.96, NOVA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 17.357.864/0001-68), com sede em Belo Hori- zonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=704"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000704
 

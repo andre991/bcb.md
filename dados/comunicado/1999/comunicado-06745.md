@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6745"
+id: "bcb:comunicado:6745"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6745"
 titulo: "COMUNICADO N. 006745"
-data_publicacao: "1999-05-17"
+data: "1999-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 14 de maio de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6745"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-05-17"
 ementa: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 14 de maio de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6745"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006745
 

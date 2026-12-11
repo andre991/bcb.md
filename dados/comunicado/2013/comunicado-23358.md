@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23358"
+id: "bcb:comunicado:23358"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23358"
 titulo: "Comunicado Nº 23.358"
-data_publicacao: "2013-01-11"
+data: "2013-01-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a estrutura administrativa do Departamento de Organização do Sistema Financeiro - Deorf"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23358"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-11"
 ementa: "Divulga a estrutura administrativa do Departamento de Organização do Sistema Financeiro - Deorf"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23358"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.358
 

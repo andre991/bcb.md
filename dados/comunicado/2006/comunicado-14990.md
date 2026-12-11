@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14990"
+id: "bcb:comunicado:14990"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14990"
 titulo: "COMUNICADO N. 014990"
-data_publicacao: "2006-10-23"
+data: "2006-10-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 20 de outubro de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14990"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-10-23"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 20 de outubro de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14990"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014990
 

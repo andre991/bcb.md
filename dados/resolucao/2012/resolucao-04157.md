@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4157"
+id: "bcb:resolucao:4157"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4157"
 titulo: "Resolução Nº 4.157"
-data_publicacao: "2012-11-22"
+data: "2012-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 9º da Resolução nº 2.827, de 30 de março de 2001, que passa a vigorar acrescido do § 5º."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4157"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-11-22"
 ementa: "Altera o art. 9º da Resolução nº 2.827, de 30 de março de 2001, que passa a vigorar acrescido do § 5º."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4157"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.157
 

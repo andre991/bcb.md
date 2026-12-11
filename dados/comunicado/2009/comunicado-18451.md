@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18451"
+id: "bcb:comunicado:18451"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18451"
 titulo: "COMUNICADO N. 018451"
-data_publicacao: "2009-05-13"
+data: "2009-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Itaú Unibanco Banco Múltiplo S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18451"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-05-13"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Itaú Unibanco Banco Múltiplo S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18451"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018451
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22011"
+id: "bcb:comunicado:22011"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22011"
 titulo: "Comunicado Nº 22.011"
-data_publicacao: "2012-02-15"
+data: "2012-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à constituição da Broker Brasil Corretora de Câmbio Limitada."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22011"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-15"
 ementa: "Divulga Declaração de Propósito relativa à constituição da Broker Brasil Corretora de Câmbio Limitada."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22011"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.011
 

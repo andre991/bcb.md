@@ -1,15 +1,20 @@
 ---
-id: "circular-520"
+id: "bcb:circular:520"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "520"
 titulo: "Circular Nº 520"
-data_publicacao: "1980-04-11"
+data: "1980-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta os financiamentos de custeio, nos estados de Mato Grosso, Mato Grosso do Sul e Minas Gerais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=520"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-04-11"
 ementa: "Regulamenta os financiamentos de custeio, nos estados de Mato Grosso, Mato Grosso do Sul e Minas Gerais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=520"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 520
 

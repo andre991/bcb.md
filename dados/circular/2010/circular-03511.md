@@ -1,15 +1,20 @@
 ---
-id: "circular-3511"
+id: "bcb:circular:3511"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3511"
 titulo: "Circular Nº 3.511"
-data_publicacao: "2010-11-05"
+data: "2010-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova o novo Regulamento do Sistema Especial de Liquidação e de Custódia (Selic)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3511"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-05"
 ementa: "Aprova o novo Regulamento do Sistema Especial de Liquidação e de Custódia (Selic)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3511"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.511
 

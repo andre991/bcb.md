@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29529"
+id: "bcb:comunicado:29529"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29529"
 titulo: "Comunicado N° 29.529"
-data_publicacao: "2016-05-25"
+data: "2016-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Confidence de Câmbio S.A. e da Confidence Corretora de Câmbio S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29529"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-05-25"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Confidence de Câmbio S.A. e da Confidence Corretora de Câmbio S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29529"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.529
 

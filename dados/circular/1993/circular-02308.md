@@ -1,15 +1,20 @@
 ---
-id: "circular-2308"
+id: "bcb:circular:2308"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2308"
 titulo: "Circular Nº 2.308"
-data_publicacao: "1993-05-19"
+data: "1993-05-19"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE A METODOLOGIA DE CÁLCULO PARA A NOVA FAIXA DE FINANCIAMENTOS HABITACIONAIS E SOBRE OS DEPÓSITOS INTERFINANCEIROS HABITACIONAIS (DIH) ESTABELECIDOS PELA RESOLUÇÃO Nº 1.981, DE 30.04.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2308"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-05-19"
 ementa: "DISPÕE SOBRE A METODOLOGIA DE CÁLCULO PARA A NOVA FAIXA DE FINANCIAMENTOS HABITACIONAIS E SOBRE OS DEPÓSITOS INTERFINANCEIROS HABITACIONAIS (DIH) ESTABELECIDOS PELA RESOLUÇÃO Nº 1.981, DE 30.04.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2308"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.308
 

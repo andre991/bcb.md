@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45201"
+id: "bcb:comunicado:45201"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45201"
 titulo: "Comunicado N° 45.201"
-data_publicacao: "2026-05-08"
+data: "2026-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45201"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-05-08"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45201"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.201
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-60"
+id: "bcb:instrucao-normativa-bcb:60"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "60"
 titulo: "Instrução Normativa BCB N° 60"
-data_publicacao: "2020-12-17"
+data: "2020-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga a Carta Circular nº 4.002, que estabelece a forma de prestação de informações de arranjos de pagamento não integrantes do SPB."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=60"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-17"
 ementa: "Revoga a Carta Circular nº 4.002, que estabelece a forma de prestação de informações de arranjos de pagamento não integrantes do SPB."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=60"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 60
 

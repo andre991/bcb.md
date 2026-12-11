@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3868"
+id: "bcb:carta-circular:3868"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3868"
 titulo: "Carta Circular N° 3.868"
-data_publicacao: "2018-03-19"
+data: "2018-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga esclarecimentos a respeito da aplicação do disposto na Circular nº 3.847, de 13 de setembro de 2017, no que diz respeito à suspensão dos registros de operações com a Venezuela, no âmbito do Convênio de Pagamentos e Créditos Recíprocos (CCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3868"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-19"
 ementa: "Divulga esclarecimentos a respeito da aplicação do disposto na Circular nº 3.847, de 13 de setembro de 2017, no que diz respeito à suspensão dos registros de operações com a Venezuela, no âmbito do Convênio de Pagamentos e Créditos Recíprocos (CCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3868"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.868
 

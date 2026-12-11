@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5040"
+id: "bcb:resolucao-cmn:5040"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5040"
 titulo: "Resolução CMN N° 5.040"
-data_publicacao: "2022-09-29"
+data: "2022-09-29"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta regras atinentes às alíquotas básicas de adicional para enquadramento de empreendimento no Programa de Garantia da Atividade Agropecuária (MCR 12-10)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5040"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-09-29"
 ementa: "Ajusta regras atinentes às alíquotas básicas de adicional para enquadramento de empreendimento no Programa de Garantia da Atividade Agropecuária (MCR 12-10)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5040"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.040
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2511"
+id: "bcb:circular:2511"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2511"
 titulo: "Circular Nº 2.511"
-data_publicacao: "1994-12-02"
+data: "1994-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o alcance das disposições do art. 1º da Resolução nº 2.118, de 19.10.94, e da Circular nº 2.499, de 20.10.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2511"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-02"
 ementa: "Dispõe sobre o alcance das disposições do art. 1º da Resolução nº 2.118, de 19.10.94, e da Circular nº 2.499, de 20.10.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2511"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.511
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2922"
+id: "bcb:resolucao:2922"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2922"
 titulo: "Resolução Nº 2.922"
-data_publicacao: "2002-01-17"
+data: "2002-01-17"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a aplicação de recursos das entidades de previdência complementar, das sociedades seguradoras e das sociedades de capitalização."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2922"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-17"
 ementa: "Dispõe sobre a aplicação de recursos das entidades de previdência complementar, das sociedades seguradoras e das sociedades de capitalização."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2922"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.922
 

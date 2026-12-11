@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1472"
+id: "bcb:resolucao:1472"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1472"
 titulo: "Resolução Nº 1.472"
-data_publicacao: "1988-03-29"
+data: "1988-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - SUPRESSAO DO DISPOSITIVO DO MCR 2-6-2, QUE LIMITA O VALOR DE CADA LIBERACAO AOS GASTOS DE ATE UM MES, COM O OBJETIVO DE DESBUROCRATIZAR O CREDITO RURAL, BEM COMO EVITAR DESPESAS COM O DESLOCAMENTO DOS MUTUARIOS AS AGENCIAS BANCARIAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1472"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-03-29"
 ementa: "CREDITO RURAL - SUPRESSAO DO DISPOSITIVO DO MCR 2-6-2, QUE LIMITA O VALOR DE CADA LIBERACAO AOS GASTOS DE ATE UM MES, COM O OBJETIVO DE DESBUROCRATIZAR O CREDITO RURAL, BEM COMO EVITAR DESPESAS COM O DESLOCAMENTO DOS MUTUARIOS AS AGENCIAS BANCARIAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1472"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.472
 

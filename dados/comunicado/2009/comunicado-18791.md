@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18791"
+id: "bcb:comunicado:18791"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18791"
 titulo: "COMUNICADO N. 018791"
-data_publicacao: "2009-08-10"
+data: "2009-08-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Banco S.R.M. de Investimento S.A. e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18791"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-08-10"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Banco S.R.M. de Investimento S.A. e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18791"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018791
 

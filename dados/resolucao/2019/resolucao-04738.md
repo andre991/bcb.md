@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4738"
+id: "bcb:resolucao:4738"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4738"
 titulo: "Resolução N° 4.738"
-data_publicacao: "2019-08-14"
+data: "2019-08-14"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a prorrogação das parcelas das operações de crédito rural de custeio destinadas à cultura do arroz."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4738"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-14"
 ementa: "Autoriza a prorrogação das parcelas das operações de crédito rural de custeio destinadas à cultura do arroz."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4738"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.738
 

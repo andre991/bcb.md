@@ -1,15 +1,20 @@
 ---
-id: "circular-534"
+id: "bcb:circular:534"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "534"
 titulo: "Circular Nº 534"
-data_publicacao: "1980-05-16"
+data: "1980-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "FINANCIAMENTOS EXTERNOS PARA IMPORTACAO E EMPRESTIMOS EM MOEDA ESTRANGEIRA - RESOLUCAO 613, DE 08/05/80 - NORMAS COMPLEMENTARES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=534"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-05-16"
 ementa: "FINANCIAMENTOS EXTERNOS PARA IMPORTACAO E EMPRESTIMOS EM MOEDA ESTRANGEIRA - RESOLUCAO 613, DE 08/05/80 - NORMAS COMPLEMENTARES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=534"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 534
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10686"
+id: "bcb:comunicado:10686"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10686"
 titulo: "COMUNICADO N. 010686"
-data_publicacao: "2003-01-29"
+data: "2003-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA RESULTADO DE LEILÕES DE VENDA CONJUGADOS COM LEILÕES DE COM- PRA DE MOEDA ESTRANGEIRA NO MERCADO INTERBANCÁRIO DE CÂMBIO"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10686"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-01-29"
 ementa: "DIVULGA RESULTADO DE LEILÕES DE VENDA CONJUGADOS COM LEILÕES DE COM- PRA DE MOEDA ESTRANGEIRA NO MERCADO INTERBANCÁRIO DE CÂMBIO"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10686"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010686
 

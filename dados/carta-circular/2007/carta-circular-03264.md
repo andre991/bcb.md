@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3264"
+id: "bcb:carta-circular:3264"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3264"
 titulo: "Carta Circular Nº 3.264"
-data_publicacao: "2007-02-09"
+data: "2007-02-09"
 orgao: "Banco Central do Brasil"
+resumo: "Cria subtítulos no Cosif para registro de resultados decorrentes de atos cooperativos e atos não cooperativos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3264"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-02-09"
 ementa: "Cria subtítulos no Cosif para registro de resultados decorrentes de atos cooperativos e atos não cooperativos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3264"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.264
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1093"
+id: "bcb:resolucao:1093"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1093"
 titulo: "Resolução Nº 1.093"
-data_publicacao: "1986-02-20"
+data: "1986-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "Determina que as caixas econômicas constituam encaixe obrigatório, a ser recolhido ao BCB, a semelhança do estabelecido para o recolhimento compulsório incidente sobre os depósitos a vista e sob aviso a que se sujeitam os bancos comerciais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1093"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-02-20"
 ementa: "Determina que as caixas econômicas constituam encaixe obrigatório, a ser recolhido ao BCB, a semelhança do estabelecido para o recolhimento compulsório incidente sobre os depósitos a vista e sob aviso a que se sujeitam os bancos comerciais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1093"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.093
 

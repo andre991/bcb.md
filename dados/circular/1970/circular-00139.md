@@ -1,15 +1,20 @@
 ---
-id: "circular-139"
+id: "bcb:circular:139"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "139"
 titulo: "Circular Nº 139"
-data_publicacao: "1970-07-01"
+data: "1970-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS DE AVISO PREVIO - CONTAGEM DE PRAZO DE AVISO-PREVIO A QUE SE REFERE A RESOLUCAO 15, DE 28/01/66. USO FACULTATIVO DO COPIADOR DE CARTAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=139"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-07-01"
 ementa: "DEPOSITOS DE AVISO PREVIO - CONTAGEM DE PRAZO DE AVISO-PREVIO A QUE SE REFERE A RESOLUCAO 15, DE 28/01/66. USO FACULTATIVO DO COPIADOR DE CARTAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=139"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 139
 

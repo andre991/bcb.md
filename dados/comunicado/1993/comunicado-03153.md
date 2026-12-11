@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3153"
+id: "bcb:comunicado:3153"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3153"
 titulo: "COMUNICADO N. 003153"
-data_publicacao: "1993-01-14"
+data: "1993-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TR PARA O MES DE JANEIRO DE 1993 E A TRD PARA OS DIAS 14, 15, 18, 19, 20, 21, 22, 25, 26, 27, 28 E 29 DE JA- NEIRO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3153"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-01-14"
 ementa: "FIXA A TR PARA O MES DE JANEIRO DE 1993 E A TRD PARA OS DIAS 14, 15, 18, 19, 20, 21, 22, 25, 26, 27, 28 E 29 DE JA- NEIRO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3153"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003153
 

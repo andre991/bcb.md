@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2078"
+id: "bcb:resolucao:2078"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2078"
 titulo: "Resolução Nº 2.078"
-data_publicacao: "1994-06-15"
+data: "1994-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera normas relativas à abertura, manutenção e movimentação de contas de depósitos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2078"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-15"
 ementa: "Altera normas relativas à abertura, manutenção e movimentação de contas de depósitos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2078"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.078
 

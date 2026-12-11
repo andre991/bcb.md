@@ -1,15 +1,20 @@
 ---
-id: "resolucao-733"
+id: "bcb:resolucao:733"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "733"
 titulo: "Resolução Nº 733"
-data_publicacao: "1982-04-28"
+data: "1982-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO A ZERO DA ALIQUOTA PARA AS IMPORTACOES DECOUROS E PELES DE BOVINOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=733"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-04-28"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO A ZERO DA ALIQUOTA PARA AS IMPORTACOES DECOUROS E PELES DE BOVINOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=733"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 733
 

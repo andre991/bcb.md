@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-692"
+id: "bcb:ato-de-diretor:692"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "692"
 titulo: "Ato de Diretor N° 692"
-data_publicacao: "2024-10-23"
+data: "2024-10-23"
 orgao: "Banco Central do Brasil"
+resumo: "Encerra a liquidação extrajudicial da Patacão Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=692"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-10-23"
 ementa: "Encerra a liquidação extrajudicial da Patacão Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=692"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 692
 

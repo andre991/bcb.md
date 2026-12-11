@@ -1,14 +1,18 @@
 ---
-id: "comunicado-21229"
+id: "bcb:comunicado:21229"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21229"
 titulo: "COMUNICADO N. 021229"
-data_publicacao: "2011-07-05"
+data: "2011-07-05"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21229"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-07-05"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21229"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021229
 

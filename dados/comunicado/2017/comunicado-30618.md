@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30618"
+id: "bcb:comunicado:30618"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30618"
 titulo: "Comunicado N° 30.618"
-data_publicacao: "2017-04-11"
+data: "2017-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Economia e Crédito Mútuo dos Médicos e Demais Profissionais da Saúde de Teófilo Otoni Ltda. - Unicred Três Vales."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30618"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-04-11"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Economia e Crédito Mútuo dos Médicos e Demais Profissionais da Saúde de Teófilo Otoni Ltda. - Unicred Três Vales."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30618"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.618
 

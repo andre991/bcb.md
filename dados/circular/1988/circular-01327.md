@@ -1,15 +1,20 @@
 ---
-id: "circular-1327"
+id: "bcb:circular:1327"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1327"
 titulo: "Circular Nº 1.327"
-data_publicacao: "1988-06-30"
+data: "1988-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "APOSTILAMENTO DE CARTAS-PATENTES DE INSTITUICOES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL DO BRASIL - PROPOSTA DE ALTERACAO DA SISTEMATICA VIGENTE, RESSALVADOS OS CASOS DE MUDANCA DE DENOMINACAO, TRANSFERENCIA DE SEDE E PRORROGACAO DO PRAZO DE FUNCIONAMENTO DE COOPERATIVAS DE CREDITO. ALTERACAO DO ITEM II DA RESOLUCAO 663, DE 17/12/80, E DA ALINEA \"A\" DO ARTIGO QUINTO DO REGULAMENTO ANEXO A RESOLUCAO 759, DE 12/08/82."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1327"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-06-30"
 ementa: "APOSTILAMENTO DE CARTAS-PATENTES DE INSTITUICOES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL DO BRASIL - PROPOSTA DE ALTERACAO DA SISTEMATICA VIGENTE, RESSALVADOS OS CASOS DE MUDANCA DE DENOMINACAO, TRANSFERENCIA DE SEDE E PRORROGACAO DO PRAZO DE FUNCIONAMENTO DE COOPERATIVAS DE CREDITO. ALTERACAO DO ITEM II DA RESOLUCAO 663, DE 17/12/80, E DA ALINEA \"A\" DO ARTIGO QUINTO DO REGULAMENTO ANEXO A RESOLUCAO 759, DE 12/08/82."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1327"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.327
 

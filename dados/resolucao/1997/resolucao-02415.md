@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2415"
+id: "bcb:resolucao:2415"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2415"
 titulo: "Resolução Nº 2.415"
-data_publicacao: "1997-08-11"
+data: "1997-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe acerca da liberação de encaixe obrigatório sobre recursos captados em caderneta de poupança rural para aplicação em financiamentos rurais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2415"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-08-11"
 ementa: "Dispõe acerca da liberação de encaixe obrigatório sobre recursos captados em caderneta de poupança rural para aplicação em financiamentos rurais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2415"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.415
 

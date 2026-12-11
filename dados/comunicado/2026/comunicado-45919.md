@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45919"
+id: "bcb:comunicado:45919"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45919"
 titulo: "Comunicado N° 45.919"
-data_publicacao: "2026-09-11"
+data: "2026-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45919"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-09-11"
 ementa: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45919"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.919
 

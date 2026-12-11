@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19275"
+id: "bcb:comunicado:19275"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19275"
 titulo: "COMUNICADO N. 019275"
-data_publicacao: "2010-01-15"
+data: "2010-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a implantação do serviço Slim600, de acesso ao Sistema LIMITES - Limites operacionais."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19275"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-01-15"
 ementa: "Comunica a implantação do serviço Slim600, de acesso ao Sistema LIMITES - Limites operacionais."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19275"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019275
 

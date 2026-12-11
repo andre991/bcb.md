@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32325"
+id: "bcb:comunicado:32325"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32325"
 titulo: "Comunicado N° 32.325"
-data_publicacao: "2018-07-18"
+data: "2018-07-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito Credicitrus Sicoob Credicitrus."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32325"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-07-18"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito Credicitrus Sicoob Credicitrus."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32325"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.325
 

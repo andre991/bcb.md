@@ -1,15 +1,20 @@
 ---
-id: "circular-3001"
+id: "bcb:circular:3001"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3001"
 titulo: "Circular Nº 3.001"
-data_publicacao: "2000-08-24"
+data: "2000-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o registro de valores correspondentes a recebimentos e pagamentos por conta de terceiros."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3001"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-08-24"
 ementa: "Dispõe sobre o registro de valores correspondentes a recebimentos e pagamentos por conta de terceiros."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3001"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.001
 

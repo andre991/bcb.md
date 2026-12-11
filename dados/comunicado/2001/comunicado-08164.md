@@ -1,14 +1,18 @@
 ---
-id: "comunicado-8164"
+id: "bcb:comunicado:8164"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8164"
 titulo: "COMUNICADO N. 008164"
-data_publicacao: "2001-01-23"
+data: "2001-01-23"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8164"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-01-23"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8164"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008164
 

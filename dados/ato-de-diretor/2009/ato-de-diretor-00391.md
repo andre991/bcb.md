@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-391"
+id: "bcb:ato-de-diretor:391"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "391"
 titulo: "ATO-DE-DIRETOR N. 000391"
-data_publicacao: "2009-09-01"
+data: "2009-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a partir de 31.08.2009, BRUNO COLOMBO FIGUEIREDO (matrícula 1.692.682-X) da função de Relator da Comissão que procede a INQUÉRITO na empresa COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS COMERCIÁRIOS DE IGUATAMA LTDA. (CREDICOM) - Em liquidação extrajudicial (CNPJ 66.455.718/0001-80), com sede em Iguatama (MG), para a qual foi nomeado pelo ATO DE DIRETOR 388, de 16.06.2009, publicado no Diário Oficial da União de 17.06.2009, em razão do início do período de vigência de licença capacitação do referido servidor."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=391"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-09-01"
 ementa: "I - dispensar, a partir de 31.08.2009, BRUNO COLOMBO FIGUEIREDO (matrícula 1.692.682-X) da função de Relator da Comissão que procede a INQUÉRITO na empresa COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS COMERCIÁRIOS DE IGUATAMA LTDA. (CREDICOM) - Em liquidação extrajudicial (CNPJ 66.455.718/0001-80), com sede em Iguatama (MG), para a qual foi nomeado pelo ATO DE DIRETOR 388, de 16.06.2009, publicado no Diário Oficial da União de 17.06.2009, em razão do início do período de vigência de licença capacitação do referido servidor."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=391"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000391
 

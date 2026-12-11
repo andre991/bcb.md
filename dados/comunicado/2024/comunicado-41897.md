@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41897"
+id: "bcb:comunicado:41897"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41897"
 titulo: "Comunicado N° 41.897"
-data_publicacao: "2024-07-23"
+data: "2024-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 20, 21 e 22 de julho de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41897"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-07-23"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 20, 21 e 22 de julho de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41897"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.897
 

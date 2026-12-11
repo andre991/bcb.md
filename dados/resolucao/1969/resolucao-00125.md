@@ -1,15 +1,20 @@
 ---
-id: "resolucao-125"
+id: "bcb:resolucao:125"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "125"
 titulo: "Resolução Nº 125"
-data_publicacao: "1969-09-12"
+data: "1969-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICADO FIRCE 10 - EMPRESTIMO EXTERNO - REGISTRO - ANUENCIA PREVIA DO BANCO CENTRAL PARA CONTRATACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=125"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1969-09-12"
 ementa: "COMUNICADO FIRCE 10 - EMPRESTIMO EXTERNO - REGISTRO - ANUENCIA PREVIA DO BANCO CENTRAL PARA CONTRATACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=125"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 125
 

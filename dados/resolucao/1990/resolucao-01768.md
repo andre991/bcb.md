@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1768"
+id: "bcb:resolucao:1768"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1768"
 titulo: "Resolução Nº 1.768"
-data_publicacao: "1990-11-14"
+data: "1990-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O REGULAMENTO DO SEGMENTO RURAL DO PRODECER II E DISPÕE SOBRE PRORROGAÇÃO DE VENCIMENTO DE DÍVIDAS ORIUNDAS DE FINANCIAMENTOS DE CUSTEIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1768"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-14"
 ementa: "ALTERA O REGULAMENTO DO SEGMENTO RURAL DO PRODECER II E DISPÕE SOBRE PRORROGAÇÃO DE VENCIMENTO DE DÍVIDAS ORIUNDAS DE FINANCIAMENTOS DE CUSTEIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1768"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.768
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3340"
+id: "bcb:carta-circular:3340"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3340"
 titulo: "Carta Circular Nº 3.340"
-data_publicacao: "2008-09-11"
+data: "2008-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Presta esclarecimentos e divulga procedimentos para formalização de comunicação referente à solicitação de transferência de recursos provenientes das deficiências de aplicação em crédito rural - Resolução nº 3.607, de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3340"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-09-11"
 ementa: "Presta esclarecimentos e divulga procedimentos para formalização de comunicação referente à solicitação de transferência de recursos provenientes das deficiências de aplicação em crédito rural - Resolução nº 3.607, de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3340"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.340
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28771"
+id: "bcb:comunicado:28771"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28771"
 titulo: "Comunicado N° 28.771"
-data_publicacao: "2015-11-24"
+data: "2015-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 21, 22 e 23 de novembro de 2015."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28771"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-11-24"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 21, 22 e 23 de novembro de 2015."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28771"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.771
 

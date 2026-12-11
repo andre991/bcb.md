@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41889"
+id: "bcb:comunicado:41889"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41889"
 titulo: "Comunicado N° 41.889"
-data_publicacao: "2024-07-19"
+data: "2024-07-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em assumir a condição de controlador de Sociedade de Crédito, Financiamento e Investimento, conforme consta do pedido de autorização para funcionamento de 5 de fevereiro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41889"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-07-19"
 ementa: "Divulga nome de pessoa com interesse em assumir a condição de controlador de Sociedade de Crédito, Financiamento e Investimento, conforme consta do pedido de autorização para funcionamento de 5 de fevereiro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41889"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.889
 

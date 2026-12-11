@@ -1,15 +1,20 @@
 ---
-id: "circular-1169"
+id: "bcb:circular:1169"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1169"
 titulo: "Circular Nº 1.169"
-data_publicacao: "1987-05-13"
+data: "1987-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "CORRECAO MONETARIA DOS SALDOS DAS CONTAS INTEGRANTES DO ATIVO PERMANENTE E DO PATRIMONIO LIQUIDO - PROPOE CORRECAO MONETARIA MENSAL, INDEPENDENTEMENTE DO LEVANTAMENTO DE DEMONSTRACOES FINANCEIRAS TRADICIONAIS E DE FINAL DE SEMESTRE, SOBRE OS SALDOS DAS CONTAS DO ATIVO PERMANENTE E DO PATRIMONIO LIQUIDO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1169"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-05-13"
 ementa: "CORRECAO MONETARIA DOS SALDOS DAS CONTAS INTEGRANTES DO ATIVO PERMANENTE E DO PATRIMONIO LIQUIDO - PROPOE CORRECAO MONETARIA MENSAL, INDEPENDENTEMENTE DO LEVANTAMENTO DE DEMONSTRACOES FINANCEIRAS TRADICIONAIS E DE FINAL DE SEMESTRE, SOBRE OS SALDOS DAS CONTAS DO ATIVO PERMANENTE E DO PATRIMONIO LIQUIDO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1169"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.169
 

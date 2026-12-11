@@ -1,15 +1,20 @@
 ---
-id: "circular-3824"
+id: "bcb:circular:3824"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3824"
 titulo: "Circular N° 3.824"
-data_publicacao: "2017-01-26"
+data: "2017-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.683, de 4 de novembro de 2013, que dispõe sobre instituições de pagamento e prestação de serviços de pagamentos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3824"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-01-26"
 ementa: "Altera a Circular nº 3.683, de 4 de novembro de 2013, que dispõe sobre instituições de pagamento e prestação de serviços de pagamentos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3824"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.824
 

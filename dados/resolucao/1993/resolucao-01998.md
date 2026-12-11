@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1998"
+id: "bcb:resolucao:1998"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1998"
 titulo: "Resolução Nº 1.998"
-data_publicacao: "1993-06-30"
+data: "1993-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE AS NORMAS BÁSICAS APLICÁVEIS AOS FINANCIAMENTOS DAS EXPORTAÇÕES BRASILEIRAS REALIZADOS AO AMPARO DO PROGRAMA DE FINANCIAMENTO ÀS EXPORTAÇÕES (PROEX)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1998"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-06-30"
 ementa: "ESTABELECE AS NORMAS BÁSICAS APLICÁVEIS AOS FINANCIAMENTOS DAS EXPORTAÇÕES BRASILEIRAS REALIZADOS AO AMPARO DO PROGRAMA DE FINANCIAMENTO ÀS EXPORTAÇÕES (PROEX)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1998"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.998
 

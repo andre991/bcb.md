@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5097"
+id: "bcb:comunicado:5097"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5097"
 titulo: "COMUNICADO N. 005097"
-data_publicacao: "1996-04-24"
+data: "1996-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 23 de abril de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5097"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-04-24"
 ementa: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 23 de abril de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5097"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005097
 

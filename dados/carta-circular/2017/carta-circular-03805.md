@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3805"
+id: "bcb:carta-circular:3805"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3805"
 titulo: "Carta Circular N° 3.805"
-data_publicacao: "2017-02-08"
+data: "2017-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo estabelecido pela Carta Circular nº 3.786, de 2016, para registro das informações do MCR Documento 20-2 nos campos correspondentes do Sistema de Operações do Crédito Rural e do Proagro (Sicor)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3805"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-02-08"
 ementa: "Prorroga o prazo estabelecido pela Carta Circular nº 3.786, de 2016, para registro das informações do MCR Documento 20-2 nos campos correspondentes do Sistema de Operações do Crédito Rural e do Proagro (Sicor)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3805"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.805
 

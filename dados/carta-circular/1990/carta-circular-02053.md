@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2053"
+id: "bcb:carta-circular:2053"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2053"
 titulo: "Carta Circular Nº 2.053"
-data_publicacao: "1990-02-22"
+data: "1990-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios para a fixação de prazos para contratação de operações de câmbio de importação. Circular n° 1.557, de 20.12.89."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2053"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-02-22"
 ementa: "Estabelece critérios para a fixação de prazos para contratação de operações de câmbio de importação. Circular n° 1.557, de 20.12.89."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2053"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.053
 

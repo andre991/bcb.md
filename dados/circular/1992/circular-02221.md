@@ -1,15 +1,20 @@
 ---
-id: "circular-2221"
+id: "bcb:circular:2221"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2221"
 titulo: "Circular Nº 2.221"
-data_publicacao: "1992-09-03"
+data: "1992-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "DEFINE O NÚMERO DE \"DEALERS\" QUE ATUARÃO NOS LEILÕES DE CÂMBIO REALIZADOS PELO BANCO CENTRAL DO BRASIL E ESTABELECE CRITÉRIOS E PROCEDIMENTOS RELATIVOS AO SEU CREDENCIAMENTO E DESCREDENCIAMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2221"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-03"
 ementa: "DEFINE O NÚMERO DE \"DEALERS\" QUE ATUARÃO NOS LEILÕES DE CÂMBIO REALIZADOS PELO BANCO CENTRAL DO BRASIL E ESTABELECE CRITÉRIOS E PROCEDIMENTOS RELATIVOS AO SEU CREDENCIAMENTO E DESCREDENCIAMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2221"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.221
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2259"
+id: "bcb:resolucao:2259"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2259"
 titulo: "Resolução Nº 2.259"
-data_publicacao: "1996-03-15"
+data: "1996-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre zoneamento agrícola para plantio de trigo, safra de inverno 1996, redução de alíquota de adicional do PROAGRO e ajuste nas condições de financiamento de custeio da lavoura."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2259"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-03-15"
 ementa: "Dispõe sobre zoneamento agrícola para plantio de trigo, safra de inverno 1996, redução de alíquota de adicional do PROAGRO e ajuste nas condições de financiamento de custeio da lavoura."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2259"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.259
 

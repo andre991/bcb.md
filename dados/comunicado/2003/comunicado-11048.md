@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11048"
+id: "bcb:comunicado:11048"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11048"
 titulo: "COMUNICADO N. 011048"
-data_publicacao: "2003-05-21"
+data: "2003-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Krediling S.A. Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11048"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-05-21"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Krediling S.A. Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11048"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011048
 

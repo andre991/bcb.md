@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7690"
+id: "bcb:comunicado:7690"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7690"
 titulo: "COMUNICADO N. 007690"
-data_publicacao: "2000-07-13"
+data: "2000-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial das empresas BANCO HEXABANCO S.A. e PRIME EMPREENDIMENTOS COMERCIAIS LTDA., a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens dos controladores e dos ex- administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7690"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-07-13"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial das empresas BANCO HEXABANCO S.A. e PRIME EMPREENDIMENTOS COMERCIAIS LTDA., a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens dos controladores e dos ex- administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7690"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007690
 

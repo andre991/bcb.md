@@ -1,15 +1,20 @@
 ---
-id: "circular-3314"
+id: "bcb:circular:3314"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3314"
 titulo: "Circular Nº 3.314"
-data_publicacao: "2006-02-02"
+data: "2006-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as modificações no capital social, a constituição do fundo de reserva, a destinação das sobras e a compensação das perdas das cooperativas de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3314"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-02-02"
 ementa: "Dispõe sobre as modificações no capital social, a constituição do fundo de reserva, a destinação das sobras e a compensação das perdas das cooperativas de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3314"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.314
 

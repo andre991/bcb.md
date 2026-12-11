@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30661"
+id: "bcb:comunicado:30661"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30661"
 titulo: "Comunicado N° 30.661"
-data_publicacao: "2017-04-25"
+data: "2017-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Industrial do Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30661"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-04-25"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Industrial do Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30661"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.661
 

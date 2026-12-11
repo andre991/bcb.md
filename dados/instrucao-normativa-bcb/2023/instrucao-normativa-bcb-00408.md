@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-408"
+id: "bcb:instrucao-normativa-bcb:408"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "408"
 titulo: "Instrução Normativa BCB N° 408"
-data_publicacao: "2023-08-25"
+data: "2023-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Leiaute e as Instruções complementares relativas a informações de operações de crédito voltadas a programas emergenciais do documento 3040 - Dados de Risco de Crédito, do Sistema de Informações de Créditos (SCR), de que tratam a Circular nº 3.870, de 19 de dezembro de 2017, e a Carta Circular nº 3.869, de 19 de março de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=408"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-08-25"
 ementa: "Altera o Leiaute e as Instruções complementares relativas a informações de operações de crédito voltadas a programas emergenciais do documento 3040 - Dados de Risco de Crédito, do Sistema de Informações de Créditos (SCR), de que tratam a Circular nº 3.870, de 19 de dezembro de 2017, e a Carta Circular nº 3.869, de 19 de março de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=408"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 408
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-849"
+id: "bcb:ato-do-presidente:849"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "849"
 titulo: "ATO-PRESI N. 000849"
-data_publicacao: "1999-03-31"
+data: "1999-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudicial a que foi submetida, por Ato de 15.08.96, publicado no Diario Oficial da Uniao de 20.08.96, a ITAPEMIRIM EMPREENDIMENTOS E CONSORCIOS S/C LTDA. (CGC n. 00.720.656/0001-89), com sede em Brasilia (DF);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=849"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-31"
 ementa: "I - declarar cessada a liquidacao extrajudicial a que foi submetida, por Ato de 15.08.96, publicado no Diario Oficial da Uniao de 20.08.96, a ITAPEMIRIM EMPREENDIMENTOS E CONSORCIOS S/C LTDA. (CGC n. 00.720.656/0001-89), com sede em Brasilia (DF);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=849"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000849
 

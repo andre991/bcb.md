@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-522"
+id: "bcb:instrucao-normativa-bcb:522"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "522"
 titulo: "Instrução Normativa BCB N° 522"
-data_publicacao: "2024-09-17"
+data: "2024-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida os procedimentos de remessa da Estatística Bancária pelos bancos comerciais, bancos múltiplos com carteira comercial e pela Caixa Econômica Federal."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=522"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-17"
 ementa: "Consolida os procedimentos de remessa da Estatística Bancária pelos bancos comerciais, bancos múltiplos com carteira comercial e pela Caixa Econômica Federal."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=522"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 522
 

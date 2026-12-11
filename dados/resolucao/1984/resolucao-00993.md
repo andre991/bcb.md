@@ -1,15 +1,20 @@
 ---
-id: "resolucao-993"
+id: "bcb:resolucao:993"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "993"
 titulo: "Resolução Nº 993"
-data_publicacao: "1984-12-19"
+data: "1984-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - RECURSOS OBRIGATORIOS - MULTA PREVISTA NO MCR 18-3-14, INDEPENDENTEMENTE DO PERIODO DE ATRASO - FIXACAO ENTRE 10% E 50% DA DEFICIENCIA DE RECOLHIMENTO. VER VOTO CMN 295/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=993"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-12-19"
 ementa: "CREDITO RURAL - RECURSOS OBRIGATORIOS - MULTA PREVISTA NO MCR 18-3-14, INDEPENDENTEMENTE DO PERIODO DE ATRASO - FIXACAO ENTRE 10% E 50% DA DEFICIENCIA DE RECOLHIMENTO. VER VOTO CMN 295/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=993"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 993
 

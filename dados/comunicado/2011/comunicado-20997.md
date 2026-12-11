@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20997"
+id: "bcb:comunicado:20997"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20997"
 titulo: "COMUNICADO N. 020997"
-data_publicacao: "2011-05-03"
+data: "2011-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados Vale do Jaguari - SICREDI Vale do Jaguari RS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20997"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-05-03"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados Vale do Jaguari - SICREDI Vale do Jaguari RS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20997"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020997
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-357"
+id: "bcb:resolucao:357"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "357"
 titulo: "Resolução Nº 357"
-data_publicacao: "1976-01-12"
+data: "1976-01-12"
 orgao: "Banco Central do Brasil"
+resumo: "Altera normas referentes à alíquota de IOF incidente em operações de crédito e/ou investimento e operações de crédito para repasse de recursos em moeda estrangeira, e operações de empréstimo a estudantes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=357"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-01-12"
 ementa: "Altera normas referentes à alíquota de IOF incidente em operações de crédito e/ou investimento e operações de crédito para repasse de recursos em moeda estrangeira, e operações de empréstimo a estudantes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=357"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 357
 

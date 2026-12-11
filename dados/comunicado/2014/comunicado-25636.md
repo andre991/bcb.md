@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25636"
+id: "bcb:comunicado:25636"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25636"
 titulo: "Comunicado Nº 25.636"
-data_publicacao: "2014-04-11"
+data: "2014-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão da Região de Três Pontas Ltda. - Sicoob Copersul."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25636"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-11"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão da Região de Três Pontas Ltda. - Sicoob Copersul."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25636"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.636
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36520"
+id: "bcb:comunicado:36520"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36520"
 titulo: "Comunicado N° 36.520"
-data_publicacao: "2020-12-15"
+data: "2020-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 12, 13 e 14 de dezembro de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36520"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-15"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 12, 13 e 14 de dezembro de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36520"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.520
 

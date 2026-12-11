@@ -1,15 +1,20 @@
 ---
-id: "resolucao-946"
+id: "bcb:resolucao:946"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "946"
 titulo: "Resolução Nº 946"
-data_publicacao: "1984-08-21"
+data: "1984-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGUROE SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS(IOF) - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE PELES EM BRUTO DE SUINOS, (NBM/TAB 41-01-10-00), POR 180 DIAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=946"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-08-21"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGUROE SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS(IOF) - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE PELES EM BRUTO DE SUINOS, (NBM/TAB 41-01-10-00), POR 180 DIAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=946"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 946
 

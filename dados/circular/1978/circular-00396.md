@@ -1,15 +1,20 @@
 ---
-id: "circular-396"
+id: "bcb:circular:396"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "396"
 titulo: "Circular Nº 396"
-data_publicacao: "1978-10-19"
+data: "1978-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "BANCO CENTRAL - SERVICOS DE ADMINISTRACAO - MANUAL DE NORMAS E INSTRUCOES - INCLUSAO DO TITULO 22 - SOCIEDADES DE INVESTIMENTO - DECRETO-LEI 1401, DE 09/05/75."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=396"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-10-19"
 ementa: "BANCO CENTRAL - SERVICOS DE ADMINISTRACAO - MANUAL DE NORMAS E INSTRUCOES - INCLUSAO DO TITULO 22 - SOCIEDADES DE INVESTIMENTO - DECRETO-LEI 1401, DE 09/05/75."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=396"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 396
 

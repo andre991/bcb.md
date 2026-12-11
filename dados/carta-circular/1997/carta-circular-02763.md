@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2763"
+id: "bcb:carta-circular:2763"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2763"
 titulo: "Carta Circular Nº 2.763"
-data_publicacao: "1997-09-02"
+data: "1997-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Dispoe sobre cumprimento de exigibilidade de aplicacao em credito rural, na forma prevista no art. 1., 5., do Decreto n. 1.947, de 28.06.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2763"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-02"
 ementa: "Dispoe sobre cumprimento de exigibilidade de aplicacao em credito rural, na forma prevista no art. 1., 5., do Decreto n. 1.947, de 28.06.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2763"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.763
 

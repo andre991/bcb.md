@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6604"
+id: "bcb:comunicado:6604"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6604"
 titulo: "COMUNICADO N. 006604"
-data_publicacao: "1999-02-12"
+data: "1999-02-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 11 de fevereiro de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6604"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-02-12"
 ementa: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 11 de fevereiro de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6604"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006604
 

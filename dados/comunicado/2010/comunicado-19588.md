@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19588"
+id: "bcb:comunicado:19588"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19588"
 titulo: "COMUNICADO N. 019588"
-data_publicacao: "2010-04-16"
+data: "2010-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a incidência da indisponibilidade sobre os bens de ex- administrador da Euro Distribuidora de Títulos e Valores Mobiliários S.A. - Em liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19588"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-16"
 ementa: "Comunica às instituições financeiras e bolsas de valores a incidência da indisponibilidade sobre os bens de ex- administrador da Euro Distribuidora de Títulos e Valores Mobiliários S.A. - Em liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19588"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019588
 

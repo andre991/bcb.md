@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-91"
+id: "bcb:resolucao-bcb:91"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "91"
 titulo: "Resolução BCB N° 91"
-data_publicacao: "2021-04-27"
+data: "2021-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Política de Auditoria Interna do Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=91"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-04-27"
 ementa: "Divulga a Política de Auditoria Interna do Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=91"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 91
 

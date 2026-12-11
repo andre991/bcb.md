@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33148"
+id: "bcb:comunicado:33148"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33148"
 titulo: "Comunicado N° 33.148"
-data_publicacao: "2019-02-12"
+data: "2019-02-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banestes S.A. Banco do Estado do Espírito Santo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33148"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-02-12"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banestes S.A. Banco do Estado do Espírito Santo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33148"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.148
 

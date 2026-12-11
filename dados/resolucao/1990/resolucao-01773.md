@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1773"
+id: "bcb:resolucao:1773"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1773"
 titulo: "Resolução Nº 1.773"
-data_publicacao: "1990-11-28"
+data: "1990-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "REVOGA A RESOLUÇÃO Nº 1.531, DE 30.11.88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1773"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-28"
 ementa: "REVOGA A RESOLUÇÃO Nº 1.531, DE 30.11.88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1773"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.773
 

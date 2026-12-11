@@ -1,14 +1,18 @@
 ---
-id: "comunicado-20636"
+id: "bcb:comunicado:20636"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20636"
 titulo: "COMUNICADO N. 020636"
-data_publicacao: "2011-02-22"
+data: "2011-02-22"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20636"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-22"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20636"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020636
 

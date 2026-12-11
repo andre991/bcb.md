@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-441"
+id: "bcb:ato-do-presidente:441"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "441"
 titulo: "ATO-PRESI N. 000441"
-data_publicacao: "1995-12-28"
+data: "1995-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada, a partir desta data, a liquidacao extrajudicial a que foi submetida, por Ato de 22.05.84, publicado no Diario Oficial da Uniao de 23.05.84, a APESP-ASSOCIACAO DE POUPANCA E EMPRESTIMO DE SAO PAULO (CGC n. 62.141.700/0001-53), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=441"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-12-28"
 ementa: "I - declarar cessada, a partir desta data, a liquidacao extrajudicial a que foi submetida, por Ato de 22.05.84, publicado no Diario Oficial da Uniao de 23.05.84, a APESP-ASSOCIACAO DE POUPANCA E EMPRESTIMO DE SAO PAULO (CGC n. 62.141.700/0001-53), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=441"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000441
 

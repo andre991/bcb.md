@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23162"
+id: "bcb:comunicado:23162"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23162"
 titulo: "Comunicado Nº 23.162"
-data_publicacao: "2012-11-27"
+data: "2012-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a relação dos Decretos em vigor que dispõem sobre a execução, no território nacional, das Resoluções do Conselho de Segurança das Nações Unidas (CSNU)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23162"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-11-27"
 ementa: "Divulga a relação dos Decretos em vigor que dispõem sobre a execução, no território nacional, das Resoluções do Conselho de Segurança das Nações Unidas (CSNU)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23162"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.162
 

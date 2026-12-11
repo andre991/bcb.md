@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30176"
+id: "bcb:comunicado:30176"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30176"
 titulo: "Comunicado N° 30.176"
-data_publicacao: "2016-11-24"
+data: "2016-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco de Desenvolvimento de Minas Gerais S.A. BDMG."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30176"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-11-24"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco de Desenvolvimento de Minas Gerais S.A. BDMG."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30176"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.176
 

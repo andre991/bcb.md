@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-585"
+id: "bcb:instrucao-normativa-bcb:585"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "585"
 titulo: "Instrução Normativa BCB N° 585"
-data_publicacao: "2025-01-29"
+data: "2025-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos e modelos de documentos necessários à instrução de pedidos de autorização relacionados a arranjos de pagamento integrantes do Sistema de Pagamentos Brasileiro (SPB)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=585"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-01-29"
 ementa: "Divulga procedimentos e modelos de documentos necessários à instrução de pedidos de autorização relacionados a arranjos de pagamento integrantes do Sistema de Pagamentos Brasileiro (SPB)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=585"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 585
 

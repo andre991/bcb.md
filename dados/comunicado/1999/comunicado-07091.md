@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7091"
+id: "bcb:comunicado:7091"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7091"
 titulo: "COMUNICADO N. 007091"
-data_publicacao: "1999-11-25"
+data: "1999-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas para venda de Letras do Tesouro Nacional (LTN) e de Notas do Tesouro Nacional, Serie S (NTN-S)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7091"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-25"
 ementa: "Divulga condicoes para acolhimento de propostas para venda de Letras do Tesouro Nacional (LTN) e de Notas do Tesouro Nacional, Serie S (NTN-S)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7091"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007091
 

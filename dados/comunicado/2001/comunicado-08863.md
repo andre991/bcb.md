@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8863"
+id: "bcb:comunicado:8863"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8863"
 titulo: "COMUNICADO N. 008863"
-data_publicacao: "2001-09-19"
+data: "2001-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa SELIC, a partir de 20 de setembro de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8863"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-09-19"
 ementa: "Divulga a meta para a Taxa SELIC, a partir de 20 de setembro de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8863"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008863
 

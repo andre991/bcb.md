@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12491"
+id: "bcb:comunicado:12491"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12491"
 titulo: "COMUNICADO N. 012491"
-data_publicacao: "2004-09-08"
+data: "2004-09-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 04, 05 e 06 de setembro de 2004."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12491"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-09-08"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 04, 05 e 06 de setembro de 2004."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12491"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012491
 

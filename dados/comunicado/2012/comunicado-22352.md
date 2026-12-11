@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22352"
+id: "bcb:comunicado:22352"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22352"
 titulo: "Comunicado Nº 22.352"
-data_publicacao: "2012-04-25"
+data: "2012-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar autorização para funcionamento de cooperativa de crédito, em consonância com o disposto nos incisos I e III e parágrafo único do artigo 40 da Resolução nº 3.859, de 27 de maio de 2010."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22352"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-25"
 ementa: "Divulga intenção de cancelar autorização para funcionamento de cooperativa de crédito, em consonância com o disposto nos incisos I e III e parágrafo único do artigo 40 da Resolução nº 3.859, de 27 de maio de 2010."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22352"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.352
 

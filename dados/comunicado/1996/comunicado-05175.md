@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5175"
+id: "bcb:comunicado:5175"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5175"
 titulo: "COMUNICADO N. 005175"
-data_publicacao: "1996-06-18"
+data: "1996-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF referen- tes aos dias 15, 16 e 17 de junho de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5175"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-18"
 ementa: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF referen- tes aos dias 15, 16 e 17 de junho de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5175"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005175
 

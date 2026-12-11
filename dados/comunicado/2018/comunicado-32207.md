@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32207"
+id: "bcb:comunicado:32207"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32207"
 titulo: "Comunicado N° 32.207"
-data_publicacao: "2018-06-20"
+data: "2018-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 19 de junho de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32207"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-06-20"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 19 de junho de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32207"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.207
 

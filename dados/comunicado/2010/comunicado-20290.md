@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20290"
+id: "bcb:comunicado:20290"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20290"
 titulo: "COMUNICADO N. 020290"
-data_publicacao: "2010-11-08"
+data: "2010-11-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Safdié Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20290"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-08"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Safdié Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20290"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020290
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20882"
+id: "bcb:comunicado:20882"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20882"
 titulo: "COMUNICADO N. 020882"
-data_publicacao: "2011-04-08"
+data: "2011-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Panamericano S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20882"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-08"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Panamericano S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20882"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020882
 

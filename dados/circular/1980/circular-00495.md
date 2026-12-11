@@ -1,15 +1,20 @@
 ---
-id: "circular-495"
+id: "bcb:circular:495"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "495"
 titulo: "Circular Nº 495"
-data_publicacao: "1980-01-15"
+data: "1980-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA ESPECIAL DE LIQUIDACAO E DE CUSTODIA DE LTN - SELIC - EXTENSAO DE SUA SISTEMATICA AS OPERACOES COM ORTN E COM TITULOS ESTADUAIS E MUNICIPAIS QUE POSSUAM CLAUSULA DE CORRECAO MONETARIA, IDENTICA A DAS ORTN."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=495"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-01-15"
 ementa: "SISTEMA ESPECIAL DE LIQUIDACAO E DE CUSTODIA DE LTN - SELIC - EXTENSAO DE SUA SISTEMATICA AS OPERACOES COM ORTN E COM TITULOS ESTADUAIS E MUNICIPAIS QUE POSSUAM CLAUSULA DE CORRECAO MONETARIA, IDENTICA A DAS ORTN."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=495"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 495
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19829"
+id: "bcb:comunicado:19829"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19829"
 titulo: "COMUNICADO N. 019829"
-data_publicacao: "2010-06-17"
+data: "2010-06-17"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19829"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-17"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19829"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019829
 

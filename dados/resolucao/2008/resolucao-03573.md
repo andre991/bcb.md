@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3573"
+id: "bcb:resolucao:3573"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3573"
 titulo: "Resolução Nº 3.573"
-data_publicacao: "2008-05-29"
+data: "2008-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os prazos e disposições complementares para a efetivação do contido nos arts. 29 e 30 da Medida Provisória n° 432, de 27 de maio de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3573"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-29"
 ementa: "Estabelece os prazos e disposições complementares para a efetivação do contido nos arts. 29 e 30 da Medida Provisória n° 432, de 27 de maio de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3573"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.573
 

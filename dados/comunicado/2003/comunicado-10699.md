@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10699"
+id: "bcb:comunicado:10699"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10699"
 titulo: "COMUNICADO N. 010699"
-data_publicacao: "2003-02-04"
+data: "2003-02-04"
 orgao: "Banco Central do Brasil"
+resumo: "RETRANSMISSÃO DA ERRATA CONSTANTE NO CORREIO 103015558, DE 03/02/2003, RELATIVO AO BOLETIM DE FECHAMENTO (PTAX), DE 03/02/2003."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10699"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-02-04"
 ementa: "RETRANSMISSÃO DA ERRATA CONSTANTE NO CORREIO 103015558, DE 03/02/2003, RELATIVO AO BOLETIM DE FECHAMENTO (PTAX), DE 03/02/2003."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10699"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010699
 

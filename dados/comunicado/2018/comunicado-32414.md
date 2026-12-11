@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32414"
+id: "bcb:comunicado:32414"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32414"
 titulo: "Comunicado N° 32.414"
-data_publicacao: "2018-08-10"
+data: "2018-08-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga autorização para alteração de regulamento de sistema, no âmbito do Sistema de Pagamentos Brasileiro (SPB)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32414"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-08-10"
 ementa: "Divulga autorização para alteração de regulamento de sistema, no âmbito do Sistema de Pagamentos Brasileiro (SPB)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32414"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.414
 

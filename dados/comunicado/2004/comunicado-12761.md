@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12761"
+id: "bcb:comunicado:12761"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12761"
 titulo: "COMUNICADO N. 012761"
-data_publicacao: "2004-12-15"
+data: "2004-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento de autorização para administrar grupo de consórcio da Anhanguera Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12761"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-15"
 ementa: "Divulga Declaração de Propósito de cancelamento de autorização para administrar grupo de consórcio da Anhanguera Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12761"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012761
 

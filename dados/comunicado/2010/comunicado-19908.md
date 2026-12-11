@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19908"
+id: "bcb:comunicado:19908"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19908"
 titulo: "COMUNICADO N. 019908"
-data_publicacao: "2010-07-09"
+data: "2010-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Habitasul Crédito Imobiliário S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19908"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-09"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Habitasul Crédito Imobiliário S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19908"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019908
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4565"
+id: "bcb:resolucao:4565"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4565"
 titulo: "Resolução N° 4.565"
-data_publicacao: "2017-04-27"
+data: "2017-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a renegociação de operações de crédito rural de custeio e de investimento contratadas por produtores rurais que tiveram prejuízos em decorrência de seca ou estiagem em municípios do estado de Minas Gerais compreendidos na área de atuação da Superintendência de Desenvolvimento do Nordeste (Sudene)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4565"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-04-27"
 ementa: "Autoriza a renegociação de operações de crédito rural de custeio e de investimento contratadas por produtores rurais que tiveram prejuízos em decorrência de seca ou estiagem em municípios do estado de Minas Gerais compreendidos na área de atuação da Superintendência de Desenvolvimento do Nordeste (Sudene)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4565"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.565
 

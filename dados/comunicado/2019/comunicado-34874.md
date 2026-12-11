@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34874"
+id: "bcb:comunicado:34874"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34874"
 titulo: "Comunicado N° 34.874"
-data_publicacao: "2019-12-12"
+data: "2019-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) Cooperativa de Crédito, Poupança e Investimento Alto Uruguai - Sicredi Alto Uruguai RS/SC/MG."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34874"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-12"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) Cooperativa de Crédito, Poupança e Investimento Alto Uruguai - Sicredi Alto Uruguai RS/SC/MG."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34874"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.874
 

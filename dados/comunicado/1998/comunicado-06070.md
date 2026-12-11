@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6070"
+id: "bcb:comunicado:6070"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6070"
 titulo: "COMUNICADO N. 006070"
-data_publicacao: "1998-03-10"
+data: "1998-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Alteracao do destino de informacoes requeridas em normas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6070"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-03-10"
 ementa: "Alteracao do destino de informacoes requeridas em normas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6070"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006070
 

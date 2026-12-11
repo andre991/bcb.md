@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5688"
+id: "bcb:comunicado:5688"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5688"
 titulo: "COMUNICADO N. 005688"
-data_publicacao: "1997-06-27"
+data: "1997-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica atualizacao nas regras do Ser- vico de Compensacao de Cheques e Outros Papeis (SCCOP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5688"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-27"
 ementa: "Comunica atualizacao nas regras do Ser- vico de Compensacao de Cheques e Outros Papeis (SCCOP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5688"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005688
 

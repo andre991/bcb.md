@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5236"
+id: "bcb:resolucao-cmn:5236"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5236"
 titulo: "Resolução CMN N° 5.236"
-data_publicacao: "2025-07-24"
+data: "2025-07-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Estabelece as condições necessárias à realização de leilões para recuperação de créditos pelas instituições financeiras e os mecanismos de controle e de aferição de resultados de que tratam a Lei nº 14.042, de 19 de agosto de 2020, e a Lei nº 14.043, de 19 de agosto de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5236"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-24"
 ementa: "Estabelece as condições necessárias à realização de leilões para recuperação de créditos pelas instituições financeiras e os mecanismos de controle e de aferição de resultados de que tratam a Lei nº 14.042, de 19 de agosto de 2020, e a Lei nº 14.043, de 19 de agosto de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5236"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.236
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-670"
+id: "bcb:ato-do-presidente:670"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "670"
 titulo: "ATO-PRESI N. 000670"
-data_publicacao: "1997-05-06"
+data: "1997-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 20.07.94, publicado no Diario Oficial da Uniao de 21.07.94, a GAVE - CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS S.A. (CGC n. 55.547.061/0001-65), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=670"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-06"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 20.07.94, publicado no Diario Oficial da Uniao de 21.07.94, a GAVE - CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS S.A. (CGC n. 55.547.061/0001-65), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=670"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000670
 

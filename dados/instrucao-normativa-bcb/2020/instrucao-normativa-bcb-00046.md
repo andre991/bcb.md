@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-46"
+id: "bcb:instrucao-normativa-bcb:46"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "46"
 titulo: "Instrução Normativa BCB N° 46"
-data_publicacao: "2020-11-18"
+data: "2020-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Instruções de Preenchimento e a Tabela de Correlação de Campos do documento de código 2011 - Demonstrativo Diário de Acompanhamento das Parcelas de Requerimento de Capital e dos Limites Operacionais (DDR), de que tratam a Circular nº 3.742, de 8 de janeiro de 2015, e a Carta Circular nº 3.989, de 6 de dezembro de 2019."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=46"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-18"
 ementa: "Altera as Instruções de Preenchimento e a Tabela de Correlação de Campos do documento de código 2011 - Demonstrativo Diário de Acompanhamento das Parcelas de Requerimento de Capital e dos Limites Operacionais (DDR), de que tratam a Circular nº 3.742, de 8 de janeiro de 2015, e a Carta Circular nº 3.989, de 6 de dezembro de 2019."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=46"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 46
 

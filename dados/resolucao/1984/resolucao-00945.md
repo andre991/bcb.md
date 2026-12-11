@@ -1,15 +1,20 @@
 ---
-id: "resolucao-945"
+id: "bcb:resolucao:945"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "945"
 titulo: "Resolução Nº 945"
-data_publicacao: "1984-08-21"
+data: "1984-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "MEIO CIRCULANTE - EXTINCAO DO CENTAVO, CONFORME A LEI 7214, DE 15/08/84."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=945"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-08-21"
 ementa: "MEIO CIRCULANTE - EXTINCAO DO CENTAVO, CONFORME A LEI 7214, DE 15/08/84."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=945"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 945
 

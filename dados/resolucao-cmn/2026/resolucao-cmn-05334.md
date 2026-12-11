@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5334"
+id: "bcb:resolucao-cmn:5334"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5334"
 titulo: "Resolução CMN N° 5.334"
-data_publicacao: "2026-08-24"
+data: "2026-08-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 5.330, de 23 de julho de 2026, que dispõe sobre a contratação, pelas instituições financeiras, de linha de crédito rural para composição de dívidas rurais para liquidação ou amortização de operações de crédito rural e sobre a prorrogação do vencimento de operações de crédito rural que se enquadrem na linha de composição de dívidas, nos termos da Medida Provisória nº 1.376, de 15 de julho de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5334"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-08-24"
 ementa: "Altera a Resolução CMN nº 5.330, de 23 de julho de 2026, que dispõe sobre a contratação, pelas instituições financeiras, de linha de crédito rural para composição de dívidas rurais para liquidação ou amortização de operações de crédito rural e sobre a prorrogação do vencimento de operações de crédito rural que se enquadrem na linha de composição de dívidas, nos termos da Medida Provisória nº 1.376, de 15 de julho de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5334"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.334
 

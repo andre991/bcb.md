@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1769"
+id: "bcb:resolucao:1769"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1769"
 titulo: "Resolução Nº 1.769"
-data_publicacao: "1990-11-28"
+data: "1990-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃODECRETO Nº 99.179, DE 15.03.90 - PERMITE ÀS SOCIEDADES DE ARRENDAMENTO MERCANTIL A REALIZAÇÃO DE OPERAÇÕES DE \"LEASING\" COM BENS IMPORTADOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1769"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-28"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃODECRETO Nº 99.179, DE 15.03.90 - PERMITE ÀS SOCIEDADES DE ARRENDAMENTO MERCANTIL A REALIZAÇÃO DE OPERAÇÕES DE \"LEASING\" COM BENS IMPORTADOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1769"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.769
 

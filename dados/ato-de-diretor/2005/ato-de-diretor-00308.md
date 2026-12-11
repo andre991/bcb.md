@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-308"
+id: "bcb:ato-de-diretor:308"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "308"
 titulo: "ATO-DE-DIRETOR N. 000308"
-data_publicacao: "2005-08-17"
+data: "2005-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 15 (quinze) dias, o prazo para conclusão do inquérito procedido na E-FINANCIAL TECNOLOGIA E SERVIÇOS LTDA. (CNPJ 01.054.396/0001-12), sob intervenção decretada por Ato Presi 1.094, de 08.04.2005, com sede em São Paulo (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=308"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-08-17"
 ementa: "prorrogar, por 15 (quinze) dias, o prazo para conclusão do inquérito procedido na E-FINANCIAL TECNOLOGIA E SERVIÇOS LTDA. (CNPJ 01.054.396/0001-12), sob intervenção decretada por Ato Presi 1.094, de 08.04.2005, com sede em São Paulo (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=308"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000308
 

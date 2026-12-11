@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14908"
+id: "bcb:comunicado:14908"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14908"
 titulo: "COMUNICADO N. 014908"
-data_publicacao: "2006-09-25"
+data: "2006-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de alteração de controle societário do Torre Corretora de Câmbio S/A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14908"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-09-25"
 ementa: "Divulga Declaração de Propósito de alteração de controle societário do Torre Corretora de Câmbio S/A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14908"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014908
 

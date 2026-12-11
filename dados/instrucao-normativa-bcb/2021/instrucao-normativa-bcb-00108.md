@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-108"
+id: "bcb:instrucao-normativa-bcb:108"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "108"
 titulo: "Instrução Normativa BCB N° 108"
-data_publicacao: "2021-05-19"
+data: "2021-05-19"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a retirada de circulação de cédulas e moedas metálicas nacionais tidas como falsas ou de legitimidade duvidosa."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=108"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-05-19"
 ementa: "Estabelece procedimentos para a retirada de circulação de cédulas e moedas metálicas nacionais tidas como falsas ou de legitimidade duvidosa."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=108"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 108
 

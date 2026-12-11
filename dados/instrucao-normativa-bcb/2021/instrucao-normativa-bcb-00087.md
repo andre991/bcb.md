@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-87"
+id: "bcb:instrucao-normativa-bcb:87"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "87"
 titulo: "Instrução Normativa BCB N° 87"
-data_publicacao: "2021-03-12"
+data: "2021-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Instruções Normativas BCB nº 43 e nº 49, alterando os prazos para o processo de homologação de QR Codes e para a implementação do Pix Cobrança para pagamentos com vencimento, respectivamente."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=87"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-03-12"
 ementa: "Altera as Instruções Normativas BCB nº 43 e nº 49, alterando os prazos para o processo de homologação de QR Codes e para a implementação do Pix Cobrança para pagamentos com vencimento, respectivamente."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=87"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 87
 

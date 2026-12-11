@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2416"
+id: "bcb:resolucao:2416"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2416"
 titulo: "Resolução Nº 2.416"
-data_publicacao: "1997-08-14"
+data: "1997-08-14"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a consolidação e o reescalonamento de dívidas de crédito rural, contratado ao amparo do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2416"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-08-14"
 ementa: "Dispõe sobre a consolidação e o reescalonamento de dívidas de crédito rural, contratado ao amparo do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2416"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.416
 

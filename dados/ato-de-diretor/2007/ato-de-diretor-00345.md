@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-345"
+id: "bcb:ato-de-diretor:345"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "345"
 titulo: "ATO-DE-DIRETOR N. 000345"
-data_publicacao: "2007-04-20"
+data: "2007-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a pedido, a partir desta data, FERNANDO LUCIANO DANTAS, carteira de identidade 151.438 - SSP/RN e CPF 074.220.674-20, da função de liquidante da empresa AUTOBENS ADMINISTRAÇÃO DE CONSÓRCIOS S/C LTDA. (CNPJ 80.507.114/0001- 61), com sede em Recife (PE);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=345"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-04-20"
 ementa: "I - dispensar, a pedido, a partir desta data, FERNANDO LUCIANO DANTAS, carteira de identidade 151.438 - SSP/RN e CPF 074.220.674-20, da função de liquidante da empresa AUTOBENS ADMINISTRAÇÃO DE CONSÓRCIOS S/C LTDA. (CNPJ 80.507.114/0001- 61), com sede em Recife (PE);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=345"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000345
 

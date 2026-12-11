@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4830"
+id: "bcb:comunicado:4830"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4830"
 titulo: "COMUNICADO N. 004830"
-data_publicacao: "1995-10-16"
+data: "1995-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF refe- rentes aos dias 12 e 13 de outubro de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4830"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-10-16"
 ementa: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF refe- rentes aos dias 12 e 13 de outubro de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4830"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004830
 

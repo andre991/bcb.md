@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1002"
+id: "bcb:resolucao:1002"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1002"
 titulo: "Resolução Nº 1.002"
-data_publicacao: "1985-05-02"
+data: "1985-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE RENDA NA FONTE - ALTERACAO DE ALIQUOTAS DO IMPOSTO DE RENDA INCIDENTES SOBRE OS JUROS DE TITULOS E DEPOSITOS SUJEITOS A CORRECAO MONETARIA POS-FIXADA - REVOGACAO DA RESOLUCAO 399, DE 22/12/76."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1002"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-05-02"
 ementa: "IMPOSTO DE RENDA NA FONTE - ALTERACAO DE ALIQUOTAS DO IMPOSTO DE RENDA INCIDENTES SOBRE OS JUROS DE TITULOS E DEPOSITOS SUJEITOS A CORRECAO MONETARIA POS-FIXADA - REVOGACAO DA RESOLUCAO 399, DE 22/12/76."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1002"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.002
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31814"
+id: "bcb:comunicado:31814"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31814"
 titulo: "Comunicado N° 31.814"
-data_publicacao: "2018-03-26"
+data: "2018-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do China Construction Bank (Brasil) Banco Múltiplo S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31814"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-26"
 ementa: "Divulga Declaração de Propósito de responsabilidade do China Construction Bank (Brasil) Banco Múltiplo S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31814"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.814
 

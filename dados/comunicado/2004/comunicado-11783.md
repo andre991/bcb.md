@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11783"
+id: "bcb:comunicado:11783"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11783"
 titulo: "COMUNICADO N. 011783"
-data_publicacao: "2004-01-16"
+data: "2004-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 15 de janeiro de 2004."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11783"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-01-16"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 15 de janeiro de 2004."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11783"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011783
 

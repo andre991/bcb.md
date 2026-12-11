@@ -1,15 +1,20 @@
 ---
-id: "circular-2965"
+id: "bcb:circular:2965"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2965"
 titulo: "Circular Nº 2.965"
-data_publicacao: "2000-02-08"
+data: "2000-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "Institui e disciplina a concessão de Redesconto do Banco Central, nas modalidades de redesconto e de compra, com compromisso de revenda, de títulos, de créditos e de direitos creditórios integrantes do ativo de instituições financeiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2965"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-02-08"
 ementa: "Institui e disciplina a concessão de Redesconto do Banco Central, nas modalidades de redesconto e de compra, com compromisso de revenda, de títulos, de créditos e de direitos creditórios integrantes do ativo de instituições financeiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2965"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.965
 

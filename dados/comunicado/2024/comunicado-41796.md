@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41796"
+id: "bcb:comunicado:41796"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41796"
 titulo: "Comunicado N° 41.796"
-data_publicacao: "2024-06-27"
+data: "2024-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41796"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-06-27"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41796"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.796
 

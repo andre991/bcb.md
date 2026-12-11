@@ -1,15 +1,20 @@
 ---
-id: "circular-2148"
+id: "bcb:circular:2148"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2148"
 titulo: "Circular Nº 2.148"
-data_publicacao: "1992-03-24"
+data: "1992-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "ATUALIZA OS VALORES BÁSICOS DE CUSTEIO (VBC) DAS SAFRAS 1991/1992 E 1992 E DISPÕE SOBRE MEDIDAS COMPLEMENTARES DECORRENTES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2148"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-03-24"
 ementa: "ATUALIZA OS VALORES BÁSICOS DE CUSTEIO (VBC) DAS SAFRAS 1991/1992 E 1992 E DISPÕE SOBRE MEDIDAS COMPLEMENTARES DECORRENTES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2148"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.148
 

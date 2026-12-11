@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8060"
+id: "bcb:comunicado:8060"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8060"
 titulo: "COMUNICADO N. 008060"
-data_publicacao: "2000-12-08"
+data: "2000-12-08"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financeiras e Bolsas de Valores determinacao de autoridade judiciaria referente a ex- administradores da extinta Colmeia Associacao de Poupanca e Emprestimos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8060"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-08"
 ementa: "Transmite as Instituicoes Financeiras e Bolsas de Valores determinacao de autoridade judiciaria referente a ex- administradores da extinta Colmeia Associacao de Poupanca e Emprestimos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8060"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008060
 

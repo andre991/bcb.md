@@ -1,14 +1,18 @@
 ---
-id: "comunicado-conjunto-30"
+id: "bcb:comunicado-conjunto:30"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado Conjunto"
 numero: "30"
 titulo: "COMUNICADO-CONJUNTO N. 000030"
-data_publicacao: "1990-11-19"
+data: "1990-11-19"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado%20Conjunto&numero=30"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-19"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado%20Conjunto&numero=30"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO-CONJUNTO N. 000030
 

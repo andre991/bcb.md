@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20185"
+id: "bcb:comunicado:20185"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20185"
 titulo: "COMUNICADO N. 020185"
-data_publicacao: "2010-09-30"
+data: "2010-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga concessão de efeito suspensivo ao indeferimento do pleito de constituição da AMÉRICA CORRETORA DE CÂMBIO LTDA., tornando sem efeito a perda de validade, a partir de 2 de outubro de 2010, da autorização detida pela AMÉRICA EXCHANGE TUR AGÊNCIA DE TURISMO LTDA. para operar no mercado de câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20185"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-09-30"
 ementa: "Divulga concessão de efeito suspensivo ao indeferimento do pleito de constituição da AMÉRICA CORRETORA DE CÂMBIO LTDA., tornando sem efeito a perda de validade, a partir de 2 de outubro de 2010, da autorização detida pela AMÉRICA EXCHANGE TUR AGÊNCIA DE TURISMO LTDA. para operar no mercado de câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20185"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020185
 

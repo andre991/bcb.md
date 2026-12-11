@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4115"
+id: "bcb:resolucao:4115"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4115"
 titulo: "Resolução Nº 4.115"
-data_publicacao: "2012-07-26"
+data: "2012-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.087, de 24 de maio de 2012, que dispõe sobre o estatuto e o regulamento do Fundo Garantidor de Créditos (FGC), e altera e consolida as normas que dispõem sobre a captação de depósitos a prazo, com garantia especial proporcionada pelo FGC."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4115"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-07-26"
 ementa: "Altera a Resolução nº 4.087, de 24 de maio de 2012, que dispõe sobre o estatuto e o regulamento do Fundo Garantidor de Créditos (FGC), e altera e consolida as normas que dispõem sobre a captação de depósitos a prazo, com garantia especial proporcionada pelo FGC."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4115"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.115
 

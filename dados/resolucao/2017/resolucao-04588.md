@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4588"
+id: "bcb:resolucao:4588"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4588"
 titulo: "Resolução N° 4.588"
-data_publicacao: "2017-06-29"
+data: "2017-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a atividade de auditoria interna nas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4588"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-06-29"
 ementa: "Dispõe sobre a atividade de auditoria interna nas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4588"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.588
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2117"
+id: "bcb:carta-circular:2117"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2117"
 titulo: "Carta Circular Nº 2.117"
-data_publicacao: "1990-10-11"
+data: "1990-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "Inclui municípios na Zona 1 do estado da Bahia."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2117"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-10-11"
 ementa: "Inclui municípios na Zona 1 do estado da Bahia."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2117"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.117
 

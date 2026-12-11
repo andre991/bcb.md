@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1693"
+id: "bcb:resolucao:1693"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1693"
 titulo: "Resolução Nº 1.693"
-data_publicacao: "1990-03-26"
+data: "1990-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a emissão de Letras do Banco Central do Brasil (LBC) em cruzeiros."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1693"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-26"
 ementa: "Autoriza a emissão de Letras do Banco Central do Brasil (LBC) em cruzeiros."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1693"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.693
 

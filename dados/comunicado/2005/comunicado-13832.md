@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13832"
+id: "bcb:comunicado:13832"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13832"
 titulo: "COMUNICADO N. 013832"
-data_publicacao: "2005-11-04"
+data: "2005-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Credito Rural de Tiros Ltda. - Sicoob Creditiros, em transformação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13832"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-11-04"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Credito Rural de Tiros Ltda. - Sicoob Creditiros, em transformação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13832"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013832
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3388"
+id: "bcb:carta-circular:3388"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3388"
 titulo: "Carta Circular Nº 3.388"
-data_publicacao: "2009-03-24"
+data: "2009-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Cria subtítulo contábil para controle dos valores da provisão adicional para operações de crédito, arrendamento mercantil e outras operações com características de concessão de crédito no Cosif."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3388"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-24"
 ementa: "Cria subtítulo contábil para controle dos valores da provisão adicional para operações de crédito, arrendamento mercantil e outras operações com características de concessão de crédito no Cosif."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3388"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.388
 

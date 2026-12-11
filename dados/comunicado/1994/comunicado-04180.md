@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4180"
+id: "bcb:comunicado:4180"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4180"
 titulo: "COMUNICADO N. 004180"
-data_publicacao: "1994-09-20"
+data: "1994-09-20"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4180"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-20"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4180"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004180
 

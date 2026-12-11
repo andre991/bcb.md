@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22537"
+id: "bcb:comunicado:22537"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22537"
 titulo: "Comunicado Nº 22.537"
-data_publicacao: "2012-05-24"
+data: "2012-05-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 23 de maio de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22537"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-24"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 23 de maio de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22537"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.537
 

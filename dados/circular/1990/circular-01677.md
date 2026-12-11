@@ -1,15 +1,20 @@
 ---
-id: "circular-1677"
+id: "bcb:circular:1677"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1677"
 titulo: "Circular Nº 1.677"
-data_publicacao: "1990-04-18"
+data: "1990-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - LINHAS DE CREDITO EM MOEDAS ESTRANGEIRAS. FINANCIAMENTO A EXPORTACAO. ISENCAO DO IMPOSTO DE RENDA PREVISTA NO ARTIGO 1 DO DECRETO-LEI 815, DE 04/09/69. JUROS. DECRETO-LEI 2303, DE 21/11/86. REVOGACAO DA CIRCULAR 1589, DE 02/03/90. DEFINICAO DAS TAXAS (COMPRA E VENDA) E PARIDADES DISPONIVEIS NO SISBACEN. COTACAO PARA CONTABILIDADE, RELATIVAS AO DIA UTIL ANTERIOR. FORMULARIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1677"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-18"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - LINHAS DE CREDITO EM MOEDAS ESTRANGEIRAS. FINANCIAMENTO A EXPORTACAO. ISENCAO DO IMPOSTO DE RENDA PREVISTA NO ARTIGO 1 DO DECRETO-LEI 815, DE 04/09/69. JUROS. DECRETO-LEI 2303, DE 21/11/86. REVOGACAO DA CIRCULAR 1589, DE 02/03/90. DEFINICAO DAS TAXAS (COMPRA E VENDA) E PARIDADES DISPONIVEIS NO SISBACEN. COTACAO PARA CONTABILIDADE, RELATIVAS AO DIA UTIL ANTERIOR. FORMULARIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1677"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.677
 

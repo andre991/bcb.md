@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34506"
+id: "bcb:comunicado:34506"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34506"
 titulo: "Comunicado N° 34.506"
-data_publicacao: "2019-10-24"
+data: "2019-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "Informa procedimentos a serem adotados pelas instituições financeiras em caso de solicitação de esclarecimentos técnicos relacionados às normas editadas pelo Banco Central e pelo Conselho Monetário Nacional, concernentes ao crédito rural e ao Proagro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34506"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-24"
 ementa: "Informa procedimentos a serem adotados pelas instituições financeiras em caso de solicitação de esclarecimentos técnicos relacionados às normas editadas pelo Banco Central e pelo Conselho Monetário Nacional, concernentes ao crédito rural e ao Proagro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34506"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.506
 

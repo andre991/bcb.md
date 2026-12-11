@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16101"
+id: "bcb:comunicado:16101"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16101"
 titulo: "COMUNICADO N. 016101"
-data_publicacao: "2007-09-17"
+data: "2007-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar autorização de funcionamento de cooperativa de crédito, em consonância com o disposto no parágrafo único do artigo 36 da Resolução 3.442, de 28 de fevereiro de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16101"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-09-17"
 ementa: "Divulga intenção de cancelar autorização de funcionamento de cooperativa de crédito, em consonância com o disposto no parágrafo único do artigo 36 da Resolução 3.442, de 28 de fevereiro de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16101"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016101
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-425"
+id: "bcb:resolucao:425"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "425"
 titulo: "Resolução Nº 425"
-data_publicacao: "1977-04-22"
+data: "1977-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "ISENCAO DO RECOLHIMENTO RESTITUIVEL DE TRATA A RESOLUCAO 354, DE 02/12/75, DO BANCO CENTRAL, SOBRE A IMPORTACAO DE ATE 150 MIL TONELADAS DE FEIJAO DE TODOS OS TIPOS E VARIEDADES - PAISES DA ALALC - RESOLUCAO 425."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=425"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-04-22"
 ementa: "ISENCAO DO RECOLHIMENTO RESTITUIVEL DE TRATA A RESOLUCAO 354, DE 02/12/75, DO BANCO CENTRAL, SOBRE A IMPORTACAO DE ATE 150 MIL TONELADAS DE FEIJAO DE TODOS OS TIPOS E VARIEDADES - PAISES DA ALALC - RESOLUCAO 425."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=425"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 425
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25870"
+id: "bcb:comunicado:25870"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25870"
 titulo: "Comunicado Nº 25.870"
-data_publicacao: "2014-05-20"
+data: "2014-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Fundo Garantidor do Cooperativismo de Crédito (FGCoop)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25870"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-05-20"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Fundo Garantidor do Cooperativismo de Crédito (FGCoop)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25870"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.870
 

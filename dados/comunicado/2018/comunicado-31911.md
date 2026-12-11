@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31911"
+id: "bcb:comunicado:31911"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31911"
 titulo: "Comunicado N° 31.911"
-data_publicacao: "2018-04-18"
+data: "2018-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito, Poupança e Investimento de Associados do Noroeste de Mato Grosso e Acre - Sicredi Noroeste MT e Acre."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31911"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-04-18"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito, Poupança e Investimento de Associados do Noroeste de Mato Grosso e Acre - Sicredi Noroeste MT e Acre."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31911"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.911
 

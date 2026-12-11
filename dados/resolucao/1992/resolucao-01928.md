@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1928"
+id: "bcb:resolucao:1928"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1928"
 titulo: "Resolução Nº 1.928"
-data_publicacao: "1992-05-26"
+data: "1992-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a atualização dos limites mínimos de capital realizado das empresas comerciais exportadoras e das empresas comerciais exportadoras, constituídas a partir de consórcios de exportação de empresas de pequeno porte produtoras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1928"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-05-26"
 ementa: "Dispõe sobre a atualização dos limites mínimos de capital realizado das empresas comerciais exportadoras e das empresas comerciais exportadoras, constituídas a partir de consórcios de exportação de empresas de pequeno porte produtoras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1928"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.928
 

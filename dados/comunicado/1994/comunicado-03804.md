@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3804"
+id: "bcb:comunicado:3804"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3804"
 titulo: "COMUNICADO N. 003804"
-data_publicacao: "1994-03-30"
+data: "1994-03-30"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3804"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-30"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3804"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003804
 

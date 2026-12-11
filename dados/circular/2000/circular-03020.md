@@ -1,15 +1,20 @@
 ---
-id: "circular-3020"
+id: "bcb:circular:3020"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3020"
 titulo: "Circular Nº 3.020"
-data_publicacao: "2000-12-22"
+data: "2000-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critério de apropriação contábil de receitas e despesas decorrentes de operações ativas e passivas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3020"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-22"
 ementa: "Estabelece critério de apropriação contábil de receitas e despesas decorrentes de operações ativas e passivas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3020"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.020
 

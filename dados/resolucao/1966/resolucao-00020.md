@@ -1,15 +1,20 @@
 ---
-id: "resolucao-20"
+id: "bcb:resolucao:20"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "20"
 titulo: "Resolução Nº 20"
-data_publicacao: "1966-03-04"
+data: "1966-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTACAO, NORMAS E CONSTITUICAO FUNCIONAMENTO DAS SOCIEDADES DE CREDITO IMOBILIARIO - AUTORIZACAO DO BANCO CENTRAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=20"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-03-04"
 ementa: "REGULAMENTACAO, NORMAS E CONSTITUICAO FUNCIONAMENTO DAS SOCIEDADES DE CREDITO IMOBILIARIO - AUTORIZACAO DO BANCO CENTRAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=20"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 20
 

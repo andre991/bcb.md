@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2611"
+id: "bcb:resolucao:2611"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2611"
 titulo: "Resolução Nº 2.611"
-data_publicacao: "1999-06-30"
+data: "1999-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece encargos financeiros para operações de crédito agroindustrial contratadas com recursos das Operações Oficiais de Crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2611"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-30"
 ementa: "Estabelece encargos financeiros para operações de crédito agroindustrial contratadas com recursos das Operações Oficiais de Crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2611"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.611
 

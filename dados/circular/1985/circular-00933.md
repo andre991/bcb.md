@@ -1,15 +1,20 @@
 ---
-id: "circular-933"
+id: "bcb:circular:933"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "933"
 titulo: "Circular Nº 933"
-data_publicacao: "1985-05-31"
+data: "1985-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE FINANCIAMENTO AS EMPRESAS COMERCIAL-EXPORTADORAS E A PRODUCAO PARA EXPORTACAO - EQUILIZACAO DE TAXAS - PROPOE A ELAVACAO, DE 10 PARA ATE 15 PONTOS DE PERCENTAGEM A.A., PREVISTA PARA OS FINANCIAMENTOS, DE QUE TRATA O PROGRAMA DE FINANCIAMENTO A EXPORTACAO DE CACAU EM AMENDOAS. RESOLUCOES, 694, DE 17/06/81, 882, DE 21/12/83, 883, DE 21/12/83 E 950, DE 21/08/84."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=933"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-05-31"
 ementa: "PROGRAMA DE FINANCIAMENTO AS EMPRESAS COMERCIAL-EXPORTADORAS E A PRODUCAO PARA EXPORTACAO - EQUILIZACAO DE TAXAS - PROPOE A ELAVACAO, DE 10 PARA ATE 15 PONTOS DE PERCENTAGEM A.A., PREVISTA PARA OS FINANCIAMENTOS, DE QUE TRATA O PROGRAMA DE FINANCIAMENTO A EXPORTACAO DE CACAU EM AMENDOAS. RESOLUCOES, 694, DE 17/06/81, 882, DE 21/12/83, 883, DE 21/12/83 E 950, DE 21/08/84."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=933"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 933
 

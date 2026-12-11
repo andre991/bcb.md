@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2567"
+id: "bcb:resolucao:2567"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2567"
 titulo: "Resolução Nº 2.567"
-data_publicacao: "1998-11-06"
+data: "1998-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera disposição regulamentar acerca da utilização de recursos da Unidade Orçamentária Operações Oficiais de Crédito, destinados à cobertura e ao financiamento de despesas com a formação e manutenção de estoques públicos de produtos agropecuários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2567"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-11-06"
 ementa: "Altera disposição regulamentar acerca da utilização de recursos da Unidade Orçamentária Operações Oficiais de Crédito, destinados à cobertura e ao financiamento de despesas com a formação e manutenção de estoques públicos de produtos agropecuários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2567"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.567
 

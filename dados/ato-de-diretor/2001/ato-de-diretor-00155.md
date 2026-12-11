@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-155"
+id: "bcb:ato-de-diretor:155"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "155"
 titulo: "ATO-DE-DIRETOR N. 000155"
-data_publicacao: "2001-05-03"
+data: "2001-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO na empresa URUGUAIANA ADMINISTRADORA DE CONSORCIOS LTDA. - em liquidacao extrajudicial - (CNPJ 90.796.871/0001-56), com sede em Uruguaiana (RS), COMISSAO composta por ADAO CHAVES DA SILVA (matricula 0.088.160-0), na funcao de Presidente, LUIS FERNANDO TRASEL (matricula 6.365.475-X), na funcao de Relator, e LUIZ CARLOS CORREA FEIO (matricula 6.423.148-8), como Secretario, todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=155"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-05-03"
 ementa: "nomear, para proceder a INQUERITO na empresa URUGUAIANA ADMINISTRADORA DE CONSORCIOS LTDA. - em liquidacao extrajudicial - (CNPJ 90.796.871/0001-56), com sede em Uruguaiana (RS), COMISSAO composta por ADAO CHAVES DA SILVA (matricula 0.088.160-0), na funcao de Presidente, LUIS FERNANDO TRASEL (matricula 6.365.475-X), na funcao de Relator, e LUIZ CARLOS CORREA FEIO (matricula 6.423.148-8), como Secretario, todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=155"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000155
 

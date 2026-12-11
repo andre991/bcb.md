@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2163"
+id: "bcb:resolucao:2163"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2163"
 titulo: "Resolução Nº 2.163"
-data_publicacao: "1995-05-31"
+data: "1995-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece as alíquotas de exportação para os produtos da cana-de-açúcar que menciona e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2163"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-31"
 ementa: "Estabelece as alíquotas de exportação para os produtos da cana-de-açúcar que menciona e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2163"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.163
 

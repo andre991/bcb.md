@@ -1,15 +1,20 @@
 ---
-id: "circular-1501"
+id: "bcb:circular:1501"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1501"
 titulo: "Circular Nº 1.501"
-data_publicacao: "1989-06-23"
+data: "1989-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova o Regulamento que disciplina as operações de câmbio processadas no mercado de câmbio de taxas administradas e destinadas a cobertura de gastos em viagens ao exterior."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1501"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-06-23"
 ementa: "Aprova o Regulamento que disciplina as operações de câmbio processadas no mercado de câmbio de taxas administradas e destinadas a cobertura de gastos em viagens ao exterior."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1501"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.501
 

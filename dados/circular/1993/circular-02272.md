@@ -1,15 +1,20 @@
 ---
-id: "circular-2272"
+id: "bcb:circular:2272"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2272"
 titulo: "Circular Nº 2.272"
-data_publicacao: "1993-01-29"
+data: "1993-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA VALORES BÁSICOS DE CUSTEIO (VBC) DAS SAFRAS 1991/1992 E 1992 E DISPÕE SOBRE MEDIDAS COMPLEMENTARES DECORRENTES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2272"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-01-29"
 ementa: "ALTERA VALORES BÁSICOS DE CUSTEIO (VBC) DAS SAFRAS 1991/1992 E 1992 E DISPÕE SOBRE MEDIDAS COMPLEMENTARES DECORRENTES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2272"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.272
 

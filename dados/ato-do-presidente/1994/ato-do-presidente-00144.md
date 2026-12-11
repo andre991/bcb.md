@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-144"
+id: "bcb:ato-do-presidente:144"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "144"
 titulo: "ATO-PRESI N. 000144"
-data_publicacao: "1994-12-01"
+data: "1994-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. WILLIAM MORENO EMEDIATO das fun- coes de liquidante do BANCO HERCULES S.A. - Em Liquidacao Extrajudi- cial, com sede na cidade de Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=144"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-01"
 ementa: "I - dispensar o Sr. WILLIAM MORENO EMEDIATO das fun- coes de liquidante do BANCO HERCULES S.A. - Em Liquidacao Extrajudi- cial, com sede na cidade de Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=144"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000144
 

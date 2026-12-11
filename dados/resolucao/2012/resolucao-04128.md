@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4128"
+id: "bcb:resolucao:4128"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4128"
 titulo: "Resolução Nº 4.128"
-data_publicacao: "2012-08-23"
+data: "2012-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a prorrogação de financiamentos ao amparo do Fundo de Terras e da Reforma Agrária aos agricultores familiares que tiveram prejuízos em decorrência de eventos climáticos e altera a Resolução nº 3.861, de 27 de maio de 2010."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4128"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-23"
 ementa: "Autoriza a prorrogação de financiamentos ao amparo do Fundo de Terras e da Reforma Agrária aos agricultores familiares que tiveram prejuízos em decorrência de eventos climáticos e altera a Resolução nº 3.861, de 27 de maio de 2010."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4128"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.128
 

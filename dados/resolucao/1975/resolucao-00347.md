@@ -1,15 +1,20 @@
 ---
-id: "resolucao-347"
+id: "bcb:resolucao:347"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "347"
 titulo: "Resolução Nº 347"
-data_publicacao: "1975-11-13"
+data: "1975-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Imposto sobre Operações Financeiras (IOF) - Altera base de incidência."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=347"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-11-13"
 ementa: "Imposto sobre Operações Financeiras (IOF) - Altera base de incidência."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=347"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 347
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8078"
+id: "bcb:comunicado:8078"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8078"
 titulo: "COMUNICADO N. 008078"
-data_publicacao: "2000-12-14"
+data: "2000-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 13 de dezembro de 2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8078"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-14"
 ementa: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 13 de dezembro de 2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8078"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008078
 

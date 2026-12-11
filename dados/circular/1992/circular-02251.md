@@ -1,15 +1,20 @@
 ---
-id: "circular-2251"
+id: "bcb:circular:2251"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2251"
 titulo: "Circular Nº 2.251"
-data_publicacao: "1992-11-18"
+data: "1992-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE ACERCA DO PRAZO DE ENQUADRAMENTO DAS APLICAÇÕES DOS RECURSOS DOS FUNDOS DE INVESTIMENTO EM \"COMMODITIES\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2251"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-11-18"
 ementa: "DISPÕE ACERCA DO PRAZO DE ENQUADRAMENTO DAS APLICAÇÕES DOS RECURSOS DOS FUNDOS DE INVESTIMENTO EM \"COMMODITIES\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2251"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.251
 

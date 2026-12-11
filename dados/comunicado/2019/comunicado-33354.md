@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33354"
+id: "bcb:comunicado:33354"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33354"
 titulo: "Comunicado N° 33.354"
-data_publicacao: "2019-04-03"
+data: "2019-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece atualizações no MCR Documento 19 - Relatório de comprovação de perdas (RCP) do Programa de Garantia da Atividade Agropecuária (Proagro), em decorrência das disposições da Carta Circular nº 3.938, de 8 de março de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33354"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-03"
 ementa: "Esclarece atualizações no MCR Documento 19 - Relatório de comprovação de perdas (RCP) do Programa de Garantia da Atividade Agropecuária (Proagro), em decorrência das disposições da Carta Circular nº 3.938, de 8 de março de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33354"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.354
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1083"
+id: "bcb:resolucao:1083"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1083"
 titulo: "Resolução Nº 1.083"
-data_publicacao: "1986-01-30"
+data: "1986-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL E AGROINDUSTRIAL - OS ENCARGOS PARA O PRIMEIRO SEMESTRE DE 1986 DAS OPERACOES CONTRATADAS AO AMPARO DA RESOLUCAO 782, DE 16/12/82, SERAO FIXADOS EM 103% AA 117% AA, RESPECTIVAMENTE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1083"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-01-30"
 ementa: "CREDITO RURAL E AGROINDUSTRIAL - OS ENCARGOS PARA O PRIMEIRO SEMESTRE DE 1986 DAS OPERACOES CONTRATADAS AO AMPARO DA RESOLUCAO 782, DE 16/12/82, SERAO FIXADOS EM 103% AA 117% AA, RESPECTIVAMENTE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1083"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.083
 

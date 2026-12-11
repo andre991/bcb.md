@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26286"
+id: "bcb:comunicado:26286"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26286"
 titulo: "Comunicado Nº 26.286"
-data_publicacao: "2014-08-12"
+data: "2014-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 09, 10 e 11 de agosto de 2014"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26286"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-08-12"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 09, 10 e 11 de agosto de 2014"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26286"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.286
 

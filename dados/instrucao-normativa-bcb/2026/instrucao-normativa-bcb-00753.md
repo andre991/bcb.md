@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-753"
+id: "bcb:instrucao-normativa-bcb:753"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "753"
 titulo: "Instrução Normativa BCB N° 753"
-data_publicacao: "2026-07-01"
+data: "2026-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 210, de 21 de dezembro de 2021, que altera e consolida os procedimentos de remessa do Balancete e do Balanço Patrimonial Analítico do Conglomerado Prudencial e os procedimentos de registro das instituições que não integram conglomerado prudencial, e altera as Instruções de preenchimento e o Leiaute dos documentos de códigos 4060 - Balancete Patrimonial Analítico - Conglomerado Prudencial e 4066 - Balanço Patrimonial Analítico - Conglomerado Prudencial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=753"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-01"
 ementa: "Altera a Instrução Normativa BCB nº 210, de 21 de dezembro de 2021, que altera e consolida os procedimentos de remessa do Balancete e do Balanço Patrimonial Analítico do Conglomerado Prudencial e os procedimentos de registro das instituições que não integram conglomerado prudencial, e altera as Instruções de preenchimento e o Leiaute dos documentos de códigos 4060 - Balancete Patrimonial Analítico - Conglomerado Prudencial e 4066 - Balanço Patrimonial Analítico - Conglomerado Prudencial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=753"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 753
 

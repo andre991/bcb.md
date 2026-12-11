@@ -1,15 +1,20 @@
 ---
-id: "circular-953"
+id: "bcb:circular:953"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "953"
 titulo: "Circular Nº 953"
-data_publicacao: "1985-08-08"
+data: "1985-08-08"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - PRODECER II - PROGRAMA DE COOPERACAO NIPO-BRASILEIRA PARA O DESENVOLVIMENTO DOS CERRADOS. VER VOTO CMN 067/85 E 091/85."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=953"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-08-08"
 ementa: "CREDITO RURAL - PRODECER II - PROGRAMA DE COOPERACAO NIPO-BRASILEIRA PARA O DESENVOLVIMENTO DOS CERRADOS. VER VOTO CMN 067/85 E 091/85."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=953"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 953
 

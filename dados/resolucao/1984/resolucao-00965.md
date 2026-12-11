@@ -1,15 +1,20 @@
 ---
-id: "resolucao-965"
+id: "bcb:resolucao:965"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "965"
 titulo: "Resolução Nº 965"
-data_publicacao: "1984-09-12"
+data: "1984-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES SEGURADORAS - APLICACAO DE RESERVAS TECNICAS - ALTERACAO DO INCISO SEGUNDO E DA ALINEA \"E\" DO INCISO TERCEIRO, DO ITEM II DA RESOLUCAO 338, DE 13/08/75, MODIFICADA PELA RESOLUCAO 687, DE 18/03/81."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=965"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-09-12"
 ementa: "SOCIEDADES SEGURADORAS - APLICACAO DE RESERVAS TECNICAS - ALTERACAO DO INCISO SEGUNDO E DA ALINEA \"E\" DO INCISO TERCEIRO, DO ITEM II DA RESOLUCAO 338, DE 13/08/75, MODIFICADA PELA RESOLUCAO 687, DE 18/03/81."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=965"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 965
 

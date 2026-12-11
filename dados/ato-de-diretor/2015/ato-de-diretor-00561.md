@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-561"
+id: "bcb:ato-de-diretor:561"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "561"
 titulo: "Ato de Diretor Nº 561"
-data_publicacao: "2015-08-20"
+data: "2015-08-20"
 orgao: "Banco Central do Brasil"
+resumo: "Fluxo Corretora de Câmbio S.A. - Em liquidação extrajudicial - prorrogação do prazo para conclusão do inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=561"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-08-20"
 ementa: "Fluxo Corretora de Câmbio S.A. - Em liquidação extrajudicial - prorrogação do prazo para conclusão do inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=561"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor Nº 561
 

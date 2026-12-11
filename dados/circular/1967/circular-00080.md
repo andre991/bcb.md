@@ -1,15 +1,20 @@
 ---
-id: "circular-80"
+id: "bcb:circular:80"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "80"
 titulo: "Circular Nº 80"
-data_publicacao: "1967-03-10"
+data: "1967-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "EMPRESTIMOS DE AGENCIAS INTERNACIONAIS REPASSADOS ATRAVES DOS BANCOS DE INVESTIMENTOS, COMO ENQUADRADOS NA ALINEA \"I\" DO ITEM XXXIX DA RESOLUCAO 18, DE 18/02/66 - EXCLUSAO DE RECURSOS DOS LIMITES OPERACIONAIS ESTABELECIDOS NA LETRA I DA MENCIONADA RESOLUCAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=80"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-03-10"
 ementa: "EMPRESTIMOS DE AGENCIAS INTERNACIONAIS REPASSADOS ATRAVES DOS BANCOS DE INVESTIMENTOS, COMO ENQUADRADOS NA ALINEA \"I\" DO ITEM XXXIX DA RESOLUCAO 18, DE 18/02/66 - EXCLUSAO DE RECURSOS DOS LIMITES OPERACIONAIS ESTABELECIDOS NA LETRA I DA MENCIONADA RESOLUCAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=80"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 80
 

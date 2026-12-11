@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3901"
+id: "bcb:comunicado:3901"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3901"
 titulo: "COMUNICADO N. 003901"
-data_publicacao: "1994-05-17"
+data: "1994-05-17"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3901"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-05-17"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3901"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003901
 

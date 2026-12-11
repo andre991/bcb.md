@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40688"
+id: "bcb:comunicado:40688"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40688"
 titulo: "Comunicado N° 40.688"
-data_publicacao: "2023-09-19"
+data: "2023-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40688"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-09-19"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40688"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.688
 

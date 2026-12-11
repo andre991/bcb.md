@@ -1,15 +1,20 @@
 ---
-id: "circular-2236"
+id: "bcb:circular:2236"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2236"
 titulo: "Circular Nº 2.236"
-data_publicacao: "1992-09-30"
+data: "1992-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA NOVA DATA PARA FINS DE ISENÇÃO DE SUBTÍTULO CONTÁBIL DA OBRIGATORIEDADE DE RECOLHIMENTO COMPULSÓRIO/ENCAIXE OBRIGATÓRIO SOBRE RECURSOS À VISTA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2236"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-30"
 ementa: "FIXA NOVA DATA PARA FINS DE ISENÇÃO DE SUBTÍTULO CONTÁBIL DA OBRIGATORIEDADE DE RECOLHIMENTO COMPULSÓRIO/ENCAIXE OBRIGATÓRIO SOBRE RECURSOS À VISTA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2236"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.236
 

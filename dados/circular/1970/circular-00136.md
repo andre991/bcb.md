@@ -1,15 +1,20 @@
 ---
-id: "circular-136"
+id: "bcb:circular:136"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "136"
 titulo: "Circular Nº 136"
-data_publicacao: "1970-06-09"
+data: "1970-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS COMPULSORIOS - O RECOLHIMENTO COMPULSORIO SERA DEVIDO, EM QUALQUER CIRCUNSTANCIA, APOS DECORRIDO O PRAZO DE DOIS ANOS E, ANTES DISSO, SEMPRE QUE O VOLUME DOS DEPOSITOS ULTRAPASSAR O LIMITE DE 3800 VEZES O MAIOR SALARIO MINIMO VIGENTE NO PAIS, ESTABELECIDO PELOS ITENS I E II DA RESOLUCAO 141, DE 23/03/70."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=136"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-06-09"
 ementa: "DEPOSITOS COMPULSORIOS - O RECOLHIMENTO COMPULSORIO SERA DEVIDO, EM QUALQUER CIRCUNSTANCIA, APOS DECORRIDO O PRAZO DE DOIS ANOS E, ANTES DISSO, SEMPRE QUE O VOLUME DOS DEPOSITOS ULTRAPASSAR O LIMITE DE 3800 VEZES O MAIOR SALARIO MINIMO VIGENTE NO PAIS, ESTABELECIDO PELOS ITENS I E II DA RESOLUCAO 141, DE 23/03/70."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=136"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 136
 

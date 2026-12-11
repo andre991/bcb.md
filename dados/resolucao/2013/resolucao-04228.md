@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4228"
+id: "bcb:resolucao:4228"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4228"
 titulo: "Resolução Nº 4.228"
-data_publicacao: "2013-06-18"
+data: "2013-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as normas do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), de que trata o Capítulo 10 do Manual de Crédito Rural (MCR), para aplicação a partir de 1º de julho de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4228"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-18"
 ementa: "Altera as normas do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), de que trata o Capítulo 10 do Manual de Crédito Rural (MCR), para aplicação a partir de 1º de julho de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4228"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.228
 

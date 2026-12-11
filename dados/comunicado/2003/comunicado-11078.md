@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11078"
+id: "bcb:comunicado:11078"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11078"
 titulo: "COMUNICADO N. 011078"
-data_publicacao: "2003-05-28"
+data: "2003-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre as Orientações da Dinor constantes da transação PPAC300 do Sistema de Informações Banco Central - Sisbacen."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11078"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-05-28"
 ementa: "Esclarece sobre as Orientações da Dinor constantes da transação PPAC300 do Sistema de Informações Banco Central - Sisbacen."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11078"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011078
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2883"
+id: "bcb:comunicado:2883"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2883"
 titulo: "COMUNICADO N. 002883"
-data_publicacao: "1992-06-15"
+data: "1992-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE DESCENTRALIZACAO - DESCEN- TRALIZA OS SERVICOS DE AUTORIZACAO E REGISTRO DE OPERACOES DE INVESTIMENTOS ESTRANGEIROS NO BRASIL."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2883"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-06-15"
 ementa: "PROGRAMA DE DESCENTRALIZACAO - DESCEN- TRALIZA OS SERVICOS DE AUTORIZACAO E REGISTRO DE OPERACOES DE INVESTIMENTOS ESTRANGEIROS NO BRASIL."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2883"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002883
 

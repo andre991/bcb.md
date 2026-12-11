@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9561"
+id: "bcb:comunicado:9561"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9561"
 titulo: "COMUNICADO N. 009561"
-data_publicacao: "2002-05-28"
+data: "2002-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 25, 26 e 27 de maio de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9561"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-28"
 ementa: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 25, 26 e 27 de maio de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9561"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009561
 

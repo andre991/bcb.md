@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2002"
+id: "bcb:resolucao:2002"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2002"
 titulo: "Resolução Nº 2.002"
-data_publicacao: "1993-07-01"
+data: "1993-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE FINANCIAMENTOS COM RECURSOS DAS OPERAÇÕES OFICIAIS DE CRÉDITO PARA CAPTALIZAÇÃO DE COOPERATIVAS DO GRUPO I E AQUISIÇÃO DE CORRETIVOS DE SOLO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2002"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-01"
 ementa: "DISPÕE SOBRE FINANCIAMENTOS COM RECURSOS DAS OPERAÇÕES OFICIAIS DE CRÉDITO PARA CAPTALIZAÇÃO DE COOPERATIVAS DO GRUPO I E AQUISIÇÃO DE CORRETIVOS DE SOLO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2002"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.002
 

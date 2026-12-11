@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-20"
+id: "bcb:ato-de-diretor:20"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "20"
 titulo: "ATO-DE-DIRETOR N. 000020"
-data_publicacao: "1997-01-29"
+data: "1997-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. VANDERLEI MARTINS FRAN- CA da Comissao nomeada para proceder a INQUERITO na empresa CONSORCIO NACIONAL TAPAJOS LTDA. (CGC n. 25.459.272/0001-85), em liquidacao extrajudicial, com sede em Goiania (GO);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=20"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-29"
 ementa: "I - dispensar o Sr. VANDERLEI MARTINS FRAN- CA da Comissao nomeada para proceder a INQUERITO na empresa CONSORCIO NACIONAL TAPAJOS LTDA. (CGC n. 25.459.272/0001-85), em liquidacao extrajudicial, com sede em Goiania (GO);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=20"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000020
 

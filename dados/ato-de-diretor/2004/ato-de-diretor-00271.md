@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-271"
+id: "bcb:ato-de-diretor:271"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "271"
 titulo: "ATO-DE-DIRETOR N. 000271"
-data_publicacao: "2004-02-11"
+data: "2004-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 60 (sessenta) dias, o prazo para conclusão do inquérito procedido na CONAB CONSÓRCIO NACIONAL DE BENS LTDA. - Em liquidação extrajudicial - (CNPJ 35.004.522/0001-46), com sede em Fortaleza (CE)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=271"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-02-11"
 ementa: "prorrogar, por 60 (sessenta) dias, o prazo para conclusão do inquérito procedido na CONAB CONSÓRCIO NACIONAL DE BENS LTDA. - Em liquidação extrajudicial - (CNPJ 35.004.522/0001-46), com sede em Fortaleza (CE)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=271"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000271
 

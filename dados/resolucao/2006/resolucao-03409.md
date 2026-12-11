@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3409"
+id: "bcb:resolucao:3409"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3409"
 titulo: "Resolução Nº 3.409"
-data_publicacao: "2006-09-28"
+data: "2006-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Define a metodologia de cálculo do percentual referente à remuneração básica dos depósitos de poupança de que trata o parágrafo único do art. 18-A da Lei 8.177, de 1991, com a redação dada pelo art. 1º da Medida Provisória 321, de 2006."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3409"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-09-28"
 ementa: "Define a metodologia de cálculo do percentual referente à remuneração básica dos depósitos de poupança de que trata o parágrafo único do art. 18-A da Lei 8.177, de 1991, com a redação dada pelo art. 1º da Medida Provisória 321, de 2006."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3409"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.409
 

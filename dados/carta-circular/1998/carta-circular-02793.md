@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2793"
+id: "bcb:carta-circular:2793"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2793"
 titulo: "Carta Circular Nº 2.793"
-data_publicacao: "1998-03-24"
+data: "1998-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a aplicacao de recursos resgatados de fundos de investimento financeiro, cujas quotas sejam de titularidade de investidores estrangeiros representando interesses coletivos, em fundos de renda fixa - capital estrangeiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2793"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-03-24"
 ementa: "Estabelece procedimentos para a aplicacao de recursos resgatados de fundos de investimento financeiro, cujas quotas sejam de titularidade de investidores estrangeiros representando interesses coletivos, em fundos de renda fixa - capital estrangeiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2793"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.793
 

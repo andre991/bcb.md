@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13541"
+id: "bcb:comunicado:13541"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13541"
 titulo: "COMUNICADO N. 013541"
-data_publicacao: "2005-07-21"
+data: "2005-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores, a incidência de indisponibilidade sobre os bens de controlador da Marcas Reunidas Administradora de Consórcios S/C Ltda. - Em liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13541"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-07-21"
 ementa: "Comunica às instituições financeiras e bolsas de valores, a incidência de indisponibilidade sobre os bens de controlador da Marcas Reunidas Administradora de Consórcios S/C Ltda. - Em liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13541"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013541
 

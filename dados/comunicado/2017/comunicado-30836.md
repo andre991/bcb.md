@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30836"
+id: "bcb:comunicado:30836"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30836"
 titulo: "Comunicado N° 30.836"
-data_publicacao: "2017-06-07"
+data: "2017-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a cessação da liquidação extrajudicial da Vila Velha Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30836"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-06-07"
 ementa: "Comunica a cessação da liquidação extrajudicial da Vila Velha Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30836"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.836
 

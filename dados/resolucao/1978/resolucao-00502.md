@@ -1,15 +1,20 @@
 ---
-id: "resolucao-502"
+id: "bcb:resolucao:502"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "502"
 titulo: "Resolução Nº 502"
-data_publicacao: "1978-11-22"
+data: "1978-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "RESOLUCAO 443, DE 14/09/77 - ISENCAO DO RECOLHIMENTO RESTITUIVEL PARA IMPORTACAO DE CEM MIL TONELADAS DE ARROZ DA POSICAO 10.06.03.00 DA NBM - A MEDIDA APLICAR-SE-A AS GUIAS DE IMPORTACAO EMITIDAS ATE 31/01/79."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=502"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-11-22"
 ementa: "RESOLUCAO 443, DE 14/09/77 - ISENCAO DO RECOLHIMENTO RESTITUIVEL PARA IMPORTACAO DE CEM MIL TONELADAS DE ARROZ DA POSICAO 10.06.03.00 DA NBM - A MEDIDA APLICAR-SE-A AS GUIAS DE IMPORTACAO EMITIDAS ATE 31/01/79."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=502"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 502
 

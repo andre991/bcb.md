@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4040"
+id: "bcb:resolucao:4040"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4040"
 titulo: "Resolução Nº 4.040"
-data_publicacao: "2011-12-15"
+data: "2011-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.339, de 26 de janeiro de 2006, que disciplina a realização de operações compromissadas envolvendo títulos de renda fixa."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4040"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-15"
 ementa: "Altera a Resolução nº 3.339, de 26 de janeiro de 2006, que disciplina a realização de operações compromissadas envolvendo títulos de renda fixa."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4040"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.040
 

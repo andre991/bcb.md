@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30574"
+id: "bcb:comunicado:30574"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30574"
 titulo: "Comunicado N° 30.574"
-data_publicacao: "2017-03-31"
+data: "2017-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Intesa Sanpaolo Brasil S.A. Banco Múltiplo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30574"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-03-31"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Intesa Sanpaolo Brasil S.A. Banco Múltiplo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30574"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.574
 

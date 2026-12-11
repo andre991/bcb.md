@@ -1,15 +1,20 @@
 ---
-id: "circular-2832"
+id: "bcb:circular:2832"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2832"
 titulo: "Circular Nº 2.832"
-data_publicacao: "1998-08-24"
+data: "1998-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Permite o ingresso de recursos no País a título de Adiantamento para Futuro Aumento de Capital com o objetivo exclusivo de participação em processos de privatização da União e de concessões de serviços públicos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2832"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-24"
 ementa: "Permite o ingresso de recursos no País a título de Adiantamento para Futuro Aumento de Capital com o objetivo exclusivo de participação em processos de privatização da União e de concessões de serviços públicos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2832"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.832
 

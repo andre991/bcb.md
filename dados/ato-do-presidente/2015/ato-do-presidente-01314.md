@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1314"
+id: "bcb:ato-do-presidente:1314"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1314"
 titulo: "Ato do Presidente N° 1.314"
-data_publicacao: "2015-12-18"
+data: "2015-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Designa substituto de função comissionada por prazo certo."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1314"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-18"
 ementa: "Designa substituto de função comissionada por prazo certo."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1314"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.314
 

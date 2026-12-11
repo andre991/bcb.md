@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-186"
+id: "bcb:resolucao-bcb:186"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "186"
 titulo: "Resolução BCB N° 186"
-data_publicacao: "2022-02-15"
+data: "2022-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 111, de 6 de julho de 2021, que dispõe sobre os critérios para a classificação de instrumentos na carteira de negociação ou na carteira bancária, sobre os requisitos de governança relativos às mesas de operações em que são gerenciados os instrumentos sujeitos ao risco de mercado, e sobre as exigências para o reconhecimento de transferências internas de risco na apuração dos requerimentos mínimos de que trata a Resolução nº 4.193, de 1º de março de 2013."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=186"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-02-15"
 ementa: "Altera a Resolução BCB nº 111, de 6 de julho de 2021, que dispõe sobre os critérios para a classificação de instrumentos na carteira de negociação ou na carteira bancária, sobre os requisitos de governança relativos às mesas de operações em que são gerenciados os instrumentos sujeitos ao risco de mercado, e sobre as exigências para o reconhecimento de transferências internas de risco na apuração dos requerimentos mínimos de que trata a Resolução nº 4.193, de 1º de março de 2013."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=186"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 186
 

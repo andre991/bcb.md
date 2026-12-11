@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41783"
+id: "bcb:comunicado:41783"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41783"
 titulo: "Comunicado N° 41.783"
-data_publicacao: "2024-06-25"
+data: "2024-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 22, 23 e 24 de junho de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41783"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-06-25"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 22, 23 e 24 de junho de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41783"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.783
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17540"
+id: "bcb:comunicado:17540"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17540"
 titulo: "COMUNICADO N. 017540"
-data_publicacao: "2008-10-17"
+data: "2008-10-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de taxas para concessão de empréstimo em moeda estrangeira pelo Banco Central do Brasil a instituições financeiras bancárias autorizadas a operar no mercado de câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17540"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-10-17"
 ementa: "Divulga a realização de leilão de taxas para concessão de empréstimo em moeda estrangeira pelo Banco Central do Brasil a instituições financeiras bancárias autorizadas a operar no mercado de câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17540"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017540
 

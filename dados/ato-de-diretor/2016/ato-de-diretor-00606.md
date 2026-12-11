@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-606"
+id: "bcb:ato-de-diretor:606"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "606"
 titulo: "Ato de Diretor N° 606"
-data_publicacao: "2016-09-02"
+data: "2016-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Catedral Corretora de Câmbio e Títulos Mobiliários Ltda. - Arquivamento dos autos do inquérito instaurado em decorrência da decretação do regime de liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=606"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-09-02"
 ementa: "Catedral Corretora de Câmbio e Títulos Mobiliários Ltda. - Arquivamento dos autos do inquérito instaurado em decorrência da decretação do regime de liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=606"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 606
 

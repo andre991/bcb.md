@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4398"
+id: "bcb:resolucao:4398"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4398"
 titulo: "Resolução Nº 4.398"
-data_publicacao: "2014-12-30"
+data: "2014-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a data de entrada em vigor da Resolução nº 4.375, de 30 de setembro de 2014, que deu nova redação à Seção 10 do Capítulo 16 do Manual de Crédito Rural (MCR) - Proagro Mais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4398"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-30"
 ementa: "Altera a data de entrada em vigor da Resolução nº 4.375, de 30 de setembro de 2014, que deu nova redação à Seção 10 do Capítulo 16 do Manual de Crédito Rural (MCR) - Proagro Mais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4398"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.398
 

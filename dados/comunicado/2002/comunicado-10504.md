@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10504"
+id: "bcb:comunicado:10504"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10504"
 titulo: "COMUNICADO N. 010504"
-data_publicacao: "2002-12-11"
+data: "2002-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na AGK Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10504"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-11"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na AGK Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10504"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010504
 

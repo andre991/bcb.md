@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30890"
+id: "bcb:comunicado:30890"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30890"
 titulo: "Comunicado N° 30.890"
-data_publicacao: "2017-06-22"
+data: "2017-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 21 de junho de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30890"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-06-22"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 21 de junho de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30890"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.890
 

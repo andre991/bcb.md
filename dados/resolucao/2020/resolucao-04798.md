@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4798"
+id: "bcb:resolucao:4798"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4798"
 titulo: "Resolução N° 4.798"
-data_publicacao: "2020-04-06"
+data: "2020-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha de crédito especial com recursos dos Fundos Constitucionais de Financiamento do Norte (FNO), do Nordeste (FNE) e do Centro-Oeste (FCO), de que trata o art. 8º-A da Lei nº 10.177, de 12 de janeiro de 2001, e estabelece encargos financeiros, prazos, limites, finalidades e demais condições desse financiamento, destinado a atender aos setores produtivos, industrial, comercial e de serviços dos Municípios com situação de emergência ou estado de calamidade pública reconhecidos pelo Poder Executivo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4798"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-06"
 ementa: "Institui linha de crédito especial com recursos dos Fundos Constitucionais de Financiamento do Norte (FNO), do Nordeste (FNE) e do Centro-Oeste (FCO), de que trata o art. 8º-A da Lei nº 10.177, de 12 de janeiro de 2001, e estabelece encargos financeiros, prazos, limites, finalidades e demais condições desse financiamento, destinado a atender aos setores produtivos, industrial, comercial e de serviços dos Municípios com situação de emergência ou estado de calamidade pública reconhecidos pelo Poder Executivo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4798"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.798
 

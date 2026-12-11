@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4093"
+id: "bcb:comunicado:4093"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4093"
 titulo: "COMUNICADO N. 004093"
-data_publicacao: "1994-08-09"
+data: "1994-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RELATIVAS AOS DIAS, 01, 02, 03, 04 E 05 DE AGOSTO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4093"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-09"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RELATIVAS AOS DIAS, 01, 02, 03, 04 E 05 DE AGOSTO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4093"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004093
 

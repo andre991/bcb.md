@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43535"
+id: "bcb:comunicado:43535"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43535"
 titulo: "Comunicado N° 43.535"
-data_publicacao: "2025-07-18"
+data: "2025-07-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilões de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43535"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-18"
 ementa: "Divulga o resultado de leilões de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43535"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.535
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2653"
+id: "bcb:comunicado:2653"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2653"
 titulo: "COMUNICADO N. 002653"
-data_publicacao: "1991-12-26"
+data: "1991-12-26"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2653"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-26"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2653"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002653
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8459"
+id: "bcb:comunicado:8459"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8459"
 titulo: "COMUNICADO N. 008459"
-data_publicacao: "2001-05-21"
+data: "2001-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Unibanco _ Uniao de Bancos Brasileiros S.A., na Unibanco Leasing S.A. - Arrendamento Mercantil, no Banco Fininvest S.A., na Fininvest Leasing Arrendamento Mercantil, na Fininvest S.A. Distribuidora de Titulos e Valores Mobiliarios, no Banco Dibens S.A., na Dibens S.A. Leasing Arrendamento Mercantil, no Banco Bandeirantes S.A. e na Bandeirantes S.A. _ Arrendamento Mercantil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8459"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-05-21"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Unibanco _ Uniao de Bancos Brasileiros S.A., na Unibanco Leasing S.A. - Arrendamento Mercantil, no Banco Fininvest S.A., na Fininvest Leasing Arrendamento Mercantil, na Fininvest S.A. Distribuidora de Titulos e Valores Mobiliarios, no Banco Dibens S.A., na Dibens S.A. Leasing Arrendamento Mercantil, no Banco Bandeirantes S.A. e na Bandeirantes S.A. _ Arrendamento Mercantil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8459"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008459
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31923"
+id: "bcb:comunicado:31923"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31923"
 titulo: "Comunicado N° 31.923"
-data_publicacao: "2018-04-23"
+data: "2018-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa Central de Crédito, Poupança e Investimento do Centro Norte do Brasil - Central Sicredi Centro Norte."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31923"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-04-23"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa Central de Crédito, Poupança e Investimento do Centro Norte do Brasil - Central Sicredi Centro Norte."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31923"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.923
 

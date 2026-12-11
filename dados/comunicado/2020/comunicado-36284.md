@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36284"
+id: "bcb:comunicado:36284"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36284"
 titulo: "Comunicado N° 36.284"
-data_publicacao: "2020-10-16"
+data: "2020-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 15 de outubro de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36284"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-16"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 15 de outubro de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36284"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.284
 

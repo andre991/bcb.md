@@ -1,15 +1,20 @@
 ---
-id: "circular-1498"
+id: "bcb:circular:1498"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1498"
 titulo: "Circular Nº 1.498"
-data_publicacao: "1989-06-21"
+data: "1989-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a alínea b do item 1 da Circular nº 1.484/89, dispondo sobre atualização monetária das operações ativas de instituições financeiras, com base na variação do valor nominal do BTN ou do valor do BTN fiscal."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1498"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-06-21"
 ementa: "Altera a alínea b do item 1 da Circular nº 1.484/89, dispondo sobre atualização monetária das operações ativas de instituições financeiras, com base na variação do valor nominal do BTN ou do valor do BTN fiscal."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1498"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.498
 

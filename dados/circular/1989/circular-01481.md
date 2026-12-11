@@ -1,15 +1,20 @@
 ---
-id: "circular-1481"
+id: "bcb:circular:1481"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1481"
 titulo: "Circular Nº 1.481"
-data_publicacao: "1989-05-11"
+data: "1989-05-11"
 orgao: "Banco Central do Brasil"
+resumo: "Extingue os documentos contábeis que ora relaciona, e institui novo modelo do Catálogo de Documentos (Cadoc), para remessa de informação ao Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1481"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-05-11"
 ementa: "Extingue os documentos contábeis que ora relaciona, e institui novo modelo do Catálogo de Documentos (Cadoc), para remessa de informação ao Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1481"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.481
 

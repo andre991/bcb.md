@@ -1,15 +1,20 @@
 ---
-id: "circular-1293"
+id: "bcb:circular:1293"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1293"
 titulo: "Circular Nº 1.293"
-data_publicacao: "1988-02-26"
+data: "1988-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES COMPROMISSADAS REALIZADAS COM TITULOS PRIVADOS - VEDACAO TEMPORARIA PARA AQUELES EMITIDOS A PARTIR DE 25/02/88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1293"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-02-26"
 ementa: "OPERACOES COMPROMISSADAS REALIZADAS COM TITULOS PRIVADOS - VEDACAO TEMPORARIA PARA AQUELES EMITIDOS A PARTIR DE 25/02/88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1293"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.293
 

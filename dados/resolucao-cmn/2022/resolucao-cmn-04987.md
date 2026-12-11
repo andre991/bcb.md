@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4987"
+id: "bcb:resolucao-cmn:4987"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4987"
 titulo: "Resolução CMN N° 4.987"
-data_publicacao: "2022-03-08"
+data: "2022-03-08"
 orgao: "Conselho Monetário Nacional"
+resumo: "Institui linha emergencial de crédito rural e autoriza a renegociação de operações de crédito rural de custeio e investimento para agricultores familiares e produtores rurais cujos empreendimentos tenham sido prejudicados pelo excesso de chuvas e suas consequências em municípios da área de atuação da Superintendência de Desenvolvimento do Nordeste (Sudene) com decretação de situação de emergência ou estado de calamidade pública reconhecidos pelo Poder Executivo Federal."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4987"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-08"
 ementa: "Institui linha emergencial de crédito rural e autoriza a renegociação de operações de crédito rural de custeio e investimento para agricultores familiares e produtores rurais cujos empreendimentos tenham sido prejudicados pelo excesso de chuvas e suas consequências em municípios da área de atuação da Superintendência de Desenvolvimento do Nordeste (Sudene) com decretação de situação de emergência ou estado de calamidade pública reconhecidos pelo Poder Executivo Federal."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4987"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.987
 

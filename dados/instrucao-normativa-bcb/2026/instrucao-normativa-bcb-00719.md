@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-719"
+id: "bcb:instrucao-normativa-bcb:719"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "719"
 titulo: "Instrução Normativa BCB N° 719"
-data_publicacao: "2026-04-01"
+data: "2026-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga a Instrução Normativa BCB nº 62, de 22 de dezembro de 2020, que estabelece procedimentos para a divulgação de informações sobre dependências das instituições financeiras e das demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=719"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-01"
 ementa: "Revoga a Instrução Normativa BCB nº 62, de 22 de dezembro de 2020, que estabelece procedimentos para a divulgação de informações sobre dependências das instituições financeiras e das demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=719"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 719
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2588"
+id: "bcb:carta-circular:2588"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2588"
 titulo: "Carta Circular Nº 2.588"
-data_publicacao: "1995-10-13"
+data: "1995-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera instruções relativas ao cadastramento de operações no sistema Registro Comum de Operações Rurais (RECOR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2588"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-10-13"
 ementa: "Altera instruções relativas ao cadastramento de operações no sistema Registro Comum de Operações Rurais (RECOR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2588"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.588
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-coseg-3"
+id: "bcb:resolucao-coseg:3"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução Coseg"
 numero: "3"
 titulo: "Resolução Coseg N° 3"
-data_publicacao: "2026-06-16"
+data: "2026-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Regulamento do Edifício-Sede do Banco Central do Brasil, em Belém."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Coseg&numero=3"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-16"
 ementa: "Divulga o Regulamento do Edifício-Sede do Banco Central do Brasil, em Belém."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Coseg&numero=3"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Coseg N° 3
 

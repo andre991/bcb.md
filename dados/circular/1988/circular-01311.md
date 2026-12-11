@@ -1,15 +1,20 @@
 ---
-id: "circular-1311"
+id: "bcb:circular:1311"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1311"
 titulo: "Circular Nº 1.311"
-data_publicacao: "1988-04-28"
+data: "1988-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE APOIO AO PEQUENO PRODUTOR RURAL (PAPP) - ESTABELECE QUE OS CREDITOS RURAIS CONCEDIDOS AO AMPARO DO PROGRAMA DE APOIO AO PEQUENO PRODUTOR RURAL (PAPP), SOB A EGIDE DA RESOLUCAO 1131, DE 15/05/86, CUJOS TOMADORES NAO OPTARAM POR NOVO REGIME DE ENCARGOS FINANCEIROS FICAM SUJEITOS A TAXA DE 835 NO PERIODO DE 01/03/88 A 31/08/88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1311"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-04-28"
 ementa: "PROGRAMA DE APOIO AO PEQUENO PRODUTOR RURAL (PAPP) - ESTABELECE QUE OS CREDITOS RURAIS CONCEDIDOS AO AMPARO DO PROGRAMA DE APOIO AO PEQUENO PRODUTOR RURAL (PAPP), SOB A EGIDE DA RESOLUCAO 1131, DE 15/05/86, CUJOS TOMADORES NAO OPTARAM POR NOVO REGIME DE ENCARGOS FINANCEIROS FICAM SUJEITOS A TAXA DE 835 NO PERIODO DE 01/03/88 A 31/08/88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1311"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.311
 

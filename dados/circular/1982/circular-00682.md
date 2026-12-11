@@ -1,15 +1,20 @@
 ---
-id: "circular-682"
+id: "bcb:circular:682"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "682"
 titulo: "Circular Nº 682"
-data_publicacao: "1982-03-05"
+data: "1982-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica aos estabelecimentos bancários que as agências de quinta categoria instituídas pela Resolução nº 653/1980 equiparam-se às agências pioneiras, para efeito de cálculo de capital mínimo, preconizado na Resolução nº 429/1977."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=682"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-03-05"
 ementa: "Comunica aos estabelecimentos bancários que as agências de quinta categoria instituídas pela Resolução nº 653/1980 equiparam-se às agências pioneiras, para efeito de cálculo de capital mínimo, preconizado na Resolução nº 429/1977."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=682"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 682
 

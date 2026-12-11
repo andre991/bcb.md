@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6607"
+id: "bcb:comunicado:6607"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6607"
 titulo: "COMUNICADO N. 006607"
-data_publicacao: "1999-02-19"
+data: "1999-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 18 de fevereiro de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6607"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-02-19"
 ementa: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 18 de fevereiro de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6607"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006607
 

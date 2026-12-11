@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39471"
+id: "bcb:comunicado:39471"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39471"
 titulo: "Comunicado N° 39.471"
-data_publicacao: "2022-11-28"
+data: "2022-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a)CONSIGA ADMINISTRADORA DE CONSÓRCIOS LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39471"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-28"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a)CONSIGA ADMINISTRADORA DE CONSÓRCIOS LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39471"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.471
 

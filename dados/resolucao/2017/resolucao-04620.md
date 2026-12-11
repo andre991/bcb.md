@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4620"
+id: "bcb:resolucao:4620"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4620"
 titulo: "Resolução N° 4.620"
-data_publicacao: "2017-12-21"
+data: "2017-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.222, de 23 de maio de 2013, que dispõe sobre o estatuto e o regulamento do Fundo Garantidor de Créditos (FGC), para disciplinar a garantida ordinária e outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4620"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-21"
 ementa: "Altera a Resolução nº 4.222, de 23 de maio de 2013, que dispõe sobre o estatuto e o regulamento do Fundo Garantidor de Créditos (FGC), para disciplinar a garantida ordinária e outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4620"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.620
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-141"
+id: "bcb:resolucao:141"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "141"
 titulo: "Resolução Nº 141"
-data_publicacao: "1970-03-23"
+data: "1970-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "REMANEJAMENTO DE AGENCIAS DE ESTABELECIMENTOS BANCARIOS COMERCIAIS E DAS CAIXAS ECONOMICAS - CLASSIFICACAO DAS DEPENDENCIAS BANCARIAS EM AGENCIAS PIONEIRAS, ESPECIAIS E EM MAIS QUATRO CATEGORIAS - TRANSFERENCIAS ENTRE AS AGENCIAS PARA PRACAS DESASSISTIDAS, (EXCETO AS PIONEIRAS) - REVOGACAO DA RESOLUCAO 107, DE 03/02/69, E DAS DEMAIS DISPOSICOES EM CONTRARIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=141"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-03-23"
 ementa: "REMANEJAMENTO DE AGENCIAS DE ESTABELECIMENTOS BANCARIOS COMERCIAIS E DAS CAIXAS ECONOMICAS - CLASSIFICACAO DAS DEPENDENCIAS BANCARIAS EM AGENCIAS PIONEIRAS, ESPECIAIS E EM MAIS QUATRO CATEGORIAS - TRANSFERENCIAS ENTRE AS AGENCIAS PARA PRACAS DESASSISTIDAS, (EXCETO AS PIONEIRAS) - REVOGACAO DA RESOLUCAO 107, DE 03/02/69, E DAS DEMAIS DISPOSICOES EM CONTRARIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=141"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 141
 

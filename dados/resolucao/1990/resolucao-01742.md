@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1742"
+id: "bcb:resolucao:1742"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1742"
 titulo: "Resolução Nº 1.742"
-data_publicacao: "1990-08-30"
+data: "1990-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTACÃO REVOGA NORMATIVOS NÃO MAIS APLICÁVEIS AO SISTEMA FINANCEIRO DA HABITAÇÃO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1742"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-30"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTACÃO REVOGA NORMATIVOS NÃO MAIS APLICÁVEIS AO SISTEMA FINANCEIRO DA HABITAÇÃO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1742"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.742
 

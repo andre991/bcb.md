@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4719"
+id: "bcb:resolucao:4719"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4719"
 titulo: "Resolução N° 4.719"
-data_publicacao: "2019-05-30"
+data: "2019-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o prazo máximo para reembolso das operações de custeio agrícola contratadas para cumprimento das exigibilidades adicionais de aplicação no crédito rural de que trata a Seção 9 (Normas Transitórias) do Capítulo 6 (Recursos) do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4719"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-05-30"
 ementa: "Altera o prazo máximo para reembolso das operações de custeio agrícola contratadas para cumprimento das exigibilidades adicionais de aplicação no crédito rural de que trata a Seção 9 (Normas Transitórias) do Capítulo 6 (Recursos) do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4719"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.719
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23853"
+id: "bcb:comunicado:23853"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23853"
 titulo: "Comunicado Nº 23.853"
-data_publicacao: "2013-05-02"
+data: "2013-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Bom Despacho Ltda. Sicoob Credibom"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23853"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-02"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Bom Despacho Ltda. Sicoob Credibom"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23853"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.853
 

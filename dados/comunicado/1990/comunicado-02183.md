@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2183"
+id: "bcb:comunicado:2183"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2183"
 titulo: "COMUNICADO N. 002183"
-data_publicacao: "1990-09-14"
+data: "1990-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA A PERDA DO PODER LIBERATORIO DE CEDULAS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2183"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-14"
 ementa: "COMUNICA A PERDA DO PODER LIBERATORIO DE CEDULAS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2183"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002183
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1880"
+id: "bcb:circular:1880"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1880"
 titulo: "Circular Nº 1.880"
-data_publicacao: "1991-01-11"
+data: "1991-01-11"
 orgao: "Banco Central do Brasil"
+resumo: "SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS - DISCIPLINA A PARTICIPACAO DOS BANCOS NAS CAMARAS DE COMPENSACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1880"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-01-11"
 ementa: "SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS - DISCIPLINA A PARTICIPACAO DOS BANCOS NAS CAMARAS DE COMPENSACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1880"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.880
 

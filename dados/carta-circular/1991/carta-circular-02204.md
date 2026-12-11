@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2204"
+id: "bcb:carta-circular:2204"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2204"
 titulo: "Carta Circular Nº 2.204"
-data_publicacao: "1991-08-23"
+data: "1991-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE A MUDANCA DE DOMICILIO BANCARIO DE SALDOS EM CRUZADOS NOVOS DEPOSITADOS ORIGINALMENTE EM INSTITUICOES LIQUIDADAS EXTRAJUDICIALMENTE - CIRCULAR 2005, DE 08/08/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2204"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-23"
 ementa: "ESCLARECE SOBRE A MUDANCA DE DOMICILIO BANCARIO DE SALDOS EM CRUZADOS NOVOS DEPOSITADOS ORIGINALMENTE EM INSTITUICOES LIQUIDADAS EXTRAJUDICIALMENTE - CIRCULAR 2005, DE 08/08/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2204"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.204
 

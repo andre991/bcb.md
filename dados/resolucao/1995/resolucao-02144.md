@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2144"
+id: "bcb:resolucao:2144"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2144"
 titulo: "Resolução Nº 2.144"
-data_publicacao: "1995-02-22"
+data: "1995-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre operações de \"factoring\" e operações privativas de instituições financeiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2144"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-02-22"
 ementa: "Esclarece sobre operações de \"factoring\" e operações privativas de instituições financeiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2144"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.144
 

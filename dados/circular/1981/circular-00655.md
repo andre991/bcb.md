@@ -1,15 +1,20 @@
 ---
-id: "circular-655"
+id: "bcb:circular:655"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "655"
 titulo: "Circular Nº 655"
-data_publicacao: "1981-11-18"
+data: "1981-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica que foram consolidadas no MNI as disposições aplicáveis aos financiamentos relacionados com a execução do Subprograma de Armazenagem Coletora, Intermediaria e Terminal, que integra o Pronazem."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=655"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-11-18"
 ementa: "Comunica que foram consolidadas no MNI as disposições aplicáveis aos financiamentos relacionados com a execução do Subprograma de Armazenagem Coletora, Intermediaria e Terminal, que integra o Pronazem."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=655"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 655
 

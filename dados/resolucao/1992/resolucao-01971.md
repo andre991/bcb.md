@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1971"
+id: "bcb:resolucao:1971"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1971"
 titulo: "Resolução Nº 1.971"
-data_publicacao: "1992-10-14"
+data: "1992-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE FIXAÇÃO DE PREÇO DE REFERÊNCIA EM UREF PARA CAFÉ, COMPOSIÇÃO DE DÍVIDAS DE CAFEICULTORES E CONDIÇÕES ESPECIAIS PARA FINANCIAMENTO DA SAFRA DE CAFÉ 1992/1993."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1971"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-10-14"
 ementa: "DISPÕE SOBRE FIXAÇÃO DE PREÇO DE REFERÊNCIA EM UREF PARA CAFÉ, COMPOSIÇÃO DE DÍVIDAS DE CAFEICULTORES E CONDIÇÕES ESPECIAIS PARA FINANCIAMENTO DA SAFRA DE CAFÉ 1992/1993."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1971"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.971
 

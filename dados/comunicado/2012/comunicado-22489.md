@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22489"
+id: "bcb:comunicado:22489"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22489"
 titulo: "Comunicado Nº 22.489"
-data_publicacao: "2012-05-16"
+data: "2012-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Empresários de Praia Grande e Região - Sicoob Cooperace"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22489"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-16"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Empresários de Praia Grande e Região - Sicoob Cooperace"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22489"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.489
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39197"
+id: "bcb:comunicado:39197"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39197"
 titulo: "Comunicado N° 39.197"
-data_publicacao: "2022-09-27"
+data: "2022-09-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39197"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-09-27"
 ementa: "Divulga o resultado de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39197"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.197
 

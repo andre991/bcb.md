@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22568"
+id: "bcb:comunicado:22568"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22568"
 titulo: "Comunicado Nº 22.568"
-data_publicacao: "2012-05-31"
+data: "2012-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da EBS Capital Corretora de Câmbio S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22568"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-31"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da EBS Capital Corretora de Câmbio S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22568"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.568
 

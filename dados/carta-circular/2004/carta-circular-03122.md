@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3122"
+id: "bcb:carta-circular:3122"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3122"
 titulo: "Carta Circular Nº 3.122"
-data_publicacao: "2004-02-27"
+data: "2004-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca dos procedimentos para a prestação de informações de que trata a Circular 2.894, de 1999, relativas ao acompanhamento e ao controle da exposição em ouro, em moedas estrangeiras e em ativos e passivos sujeitos à variação cambial."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3122"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-02-27"
 ementa: "Esclarece acerca dos procedimentos para a prestação de informações de que trata a Circular 2.894, de 1999, relativas ao acompanhamento e ao controle da exposição em ouro, em moedas estrangeiras e em ativos e passivos sujeitos à variação cambial."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3122"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.122
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3369"
+id: "bcb:comunicado:3369"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3369"
 titulo: "COMUNICADO N. 003369"
-data_publicacao: "1993-06-16"
+data: "1993-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RE- LATIVAS AOS DIAS 12, 13 E 14 DE JUNHO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3369"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-06-16"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RE- LATIVAS AOS DIAS 12, 13 E 14 DE JUNHO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3369"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003369
 

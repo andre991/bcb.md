@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32572"
+id: "bcb:comunicado:32572"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32572"
 titulo: "Comunicado N° 32.572"
-data_publicacao: "2018-09-19"
+data: "2018-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 20 de setembro de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32572"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-09-19"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 20 de setembro de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32572"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.572
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8257"
+id: "bcb:comunicado:8257"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8257"
 titulo: "COMUNICADO N. 008257"
-data_publicacao: "2001-03-08"
+data: "2001-03-08"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a estrutura administrativa do Departamento de Capitais Estrangeiros e Cambio-DECEC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8257"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-08"
 ementa: "Comunica a estrutura administrativa do Departamento de Capitais Estrangeiros e Cambio-DECEC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8257"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008257
 

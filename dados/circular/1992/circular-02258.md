@@ -1,15 +1,20 @@
 ---
-id: "circular-2258"
+id: "bcb:circular:2258"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2258"
 titulo: "Circular Nº 2.258"
-data_publicacao: "1992-12-22"
+data: "1992-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE CRITÉRIOS E PROCEDIMENTOS COMPLEMENTARES À RESOLUÇÃO Nº 1.974, DE 04.12.92, RELATIVOS À ABERTURA E MANUTENÇÃO DE DEPENDÊNCIAS E A PARTICIPAÇÕES SOCIETÁRIAS, NO EXTERIOR, DE INSTITUIÇÕES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2258"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-12-22"
 ementa: "ESTABELECE CRITÉRIOS E PROCEDIMENTOS COMPLEMENTARES À RESOLUÇÃO Nº 1.974, DE 04.12.92, RELATIVOS À ABERTURA E MANUTENÇÃO DE DEPENDÊNCIAS E A PARTICIPAÇÕES SOCIETÁRIAS, NO EXTERIOR, DE INSTITUIÇÕES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2258"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.258
 

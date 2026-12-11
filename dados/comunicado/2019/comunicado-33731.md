@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33731"
+id: "bcb:comunicado:33731"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33731"
 titulo: "Comunicado N° 33.731"
-data_publicacao: "2019-06-18"
+data: "2019-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 15, 16 e 17 de junho de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33731"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-06-18"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 15, 16 e 17 de junho de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33731"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.731
 

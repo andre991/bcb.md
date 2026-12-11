@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-160"
+id: "bcb:instrucao-normativa-bcb:160"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "160"
 titulo: "Instrução Normativa BCB N° 160"
-data_publicacao: "2021-10-01"
+data: "2021-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os limites de valor para as transações no âmbito do Pix."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=160"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-01"
 ementa: "Dispõe sobre os limites de valor para as transações no âmbito do Pix."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=160"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 160
 

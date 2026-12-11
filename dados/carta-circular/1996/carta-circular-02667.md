@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2667"
+id: "bcb:carta-circular:2667"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2667"
 titulo: "Carta Circular Nº 2.667"
-data_publicacao: "1996-07-04"
+data: "1996-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre procedimentos para movimentacao de numerario entre Instituicoes Financeiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2667"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-07-04"
 ementa: "Esclarece sobre procedimentos para movimentacao de numerario entre Instituicoes Financeiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2667"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.667
 

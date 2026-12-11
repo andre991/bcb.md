@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-671"
+id: "bcb:ato-de-diretor:671"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "671"
 titulo: "Ato de Diretor N° 671"
-data_publicacao: "2020-07-01"
+data: "2020-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta o encerramento da liquidação extrajudicial da Perfil Corretora de Câmbio, Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=671"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-07-01"
 ementa: "Decreta o encerramento da liquidação extrajudicial da Perfil Corretora de Câmbio, Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=671"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 671
 

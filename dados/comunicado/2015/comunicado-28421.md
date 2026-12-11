@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28421"
+id: "bcb:comunicado:28421"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28421"
 titulo: "Comunicado N° 28.421"
-data_publicacao: "2015-09-09"
+data: "2015-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 05, 06, 07 e 08 de setembro de 2015"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28421"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-09-09"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 05, 06, 07 e 08 de setembro de 2015"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28421"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.421
 

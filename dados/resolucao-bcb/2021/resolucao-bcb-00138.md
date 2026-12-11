@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-138"
+id: "bcb:resolucao-bcb:138"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "138"
 titulo: "Resolução BCB N° 138"
-data_publicacao: "2021-09-09"
+data: "2021-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 4.015, de 4 de maio de 2020, que dispõe sobre o escopo de dados e serviços do Sistema Financeiro Aberto (Open Banking)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=138"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-09"
 ementa: "Altera a Circular nº 4.015, de 4 de maio de 2020, que dispõe sobre o escopo de dados e serviços do Sistema Financeiro Aberto (Open Banking)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=138"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 138
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28264"
+id: "bcb:comunicado:28264"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28264"
 titulo: "Comunicado Nº 28.264"
-data_publicacao: "2015-08-06"
+data: "2015-08-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Fundo Garantidor do Cooperativismo de Crédito (FGCoop)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28264"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-08-06"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Fundo Garantidor do Cooperativismo de Crédito (FGCoop)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28264"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.264
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2024"
+id: "bcb:comunicado:2024"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2024"
 titulo: "COMUNICADO N. 002024"
-data_publicacao: "1990-02-14"
+data: "1990-02-14"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA A RETIFICACAO DOS NOMES DOS SO- CIOS-GERENTES DA FALIDA FIRMA AMBIEN- TAR- REVESTIMENTOS E COMERCIO LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2024"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-02-14"
 ementa: "COMUNICA A RETIFICACAO DOS NOMES DOS SO- CIOS-GERENTES DA FALIDA FIRMA AMBIEN- TAR- REVESTIMENTOS E COMERCIO LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2024"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002024
 

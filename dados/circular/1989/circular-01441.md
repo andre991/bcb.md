@@ -1,15 +1,20 @@
 ---
-id: "circular-1441"
+id: "bcb:circular:1441"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1441"
 titulo: "Circular Nº 1.441"
-data_publicacao: "1989-02-15"
+data: "1989-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe que os depósitos a prazo fixo, que tenham prazo superior a noventa dias, podem ser atualizados por índice de preços livremente pactuado entre as partes, na forma que indica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1441"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-02-15"
 ementa: "Dispõe que os depósitos a prazo fixo, que tenham prazo superior a noventa dias, podem ser atualizados por índice de preços livremente pactuado entre as partes, na forma que indica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1441"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.441
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3955"
+id: "bcb:circular:3955"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3955"
 titulo: "Circular N° 3.955"
-data_publicacao: "2019-07-29"
+data: "2019-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos a serem observados no processo de registro de gestor de banco de dados para a recepção de informações de adimplemento de que trata a Lei nº 12.414, de 9 de junho de 2011, oriundas de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, bem como procedimentos a serem observados nos processos de cancelamento do referido registro, de comunicação de designação ou desligamento de diretor responsável e de comunicação de alteração no grupo de controle."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3955"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-07-29"
 ementa: "Estabelece procedimentos a serem observados no processo de registro de gestor de banco de dados para a recepção de informações de adimplemento de que trata a Lei nº 12.414, de 9 de junho de 2011, oriundas de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, bem como procedimentos a serem observados nos processos de cancelamento do referido registro, de comunicação de designação ou desligamento de diretor responsável e de comunicação de alteração no grupo de controle."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3955"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.955
 

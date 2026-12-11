@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1266"
+id: "bcb:ato-do-presidente:1266"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1266"
 titulo: "Ato do Presidente Nº 1.266"
-data_publicacao: "2014-01-27"
+data: "2014-01-27"
 orgao: "Banco Central do Brasil"
+resumo: "Ratifica a vigência do regime de liquidação extrajudicial, decretado e restabelecido por atos do Ministro de Estado Presidente do Banco Central do Brasil, em relação às empresas Oboé Crédito, Financiamento e Investimento S.A., Oboé Distribuidora de Títulos e Valores Mobiliários S.A., Oboé Tecnologia e Serviços Financeiros S.A. e Cia. de Investimento Oboé."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1266"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-01-27"
 ementa: "Ratifica a vigência do regime de liquidação extrajudicial, decretado e restabelecido por atos do Ministro de Estado Presidente do Banco Central do Brasil, em relação às empresas Oboé Crédito, Financiamento e Investimento S.A., Oboé Distribuidora de Títulos e Valores Mobiliários S.A., Oboé Tecnologia e Serviços Financeiros S.A. e Cia. de Investimento Oboé."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1266"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente Nº 1.266
 

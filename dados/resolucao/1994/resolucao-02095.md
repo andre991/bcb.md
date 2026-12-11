@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2095"
+id: "bcb:resolucao:2095"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2095"
 titulo: "Resolução Nº 2.095"
-data_publicacao: "1994-07-27"
+data: "1994-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera critérios de suspensão de impedimento para operar no crédito rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2095"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-27"
 ementa: "Altera critérios de suspensão de impedimento para operar no crédito rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2095"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.095
 

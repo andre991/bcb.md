@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16942"
+id: "bcb:comunicado:16942"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16942"
 titulo: "COMUNICADO N. 016942"
-data_publicacao: "2008-05-27"
+data: "2008-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados do Sul do Estado de Santa Catarina - SICREDI Sul Catarinense SC"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16942"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-27"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados do Sul do Estado de Santa Catarina - SICREDI Sul Catarinense SC"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16942"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016942
 

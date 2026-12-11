@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3938"
+id: "bcb:carta-circular:3938"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3938"
 titulo: "Carta Circular N° 3.938"
-data_publicacao: "2019-03-08"
+data: "2019-03-08"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza o MCR Documento 19 - Relatório de comprovação de perdas do Proagro (RCP) e o MCR Documento 25 - Recurso à Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuária."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3938"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-03-08"
 ementa: "Atualiza o MCR Documento 19 - Relatório de comprovação de perdas do Proagro (RCP) e o MCR Documento 25 - Recurso à Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuária."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3938"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.938
 

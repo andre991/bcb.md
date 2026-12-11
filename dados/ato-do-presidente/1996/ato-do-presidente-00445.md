@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-445"
+id: "bcb:ato-do-presidente:445"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "445"
 titulo: "ATO-PRESI N. 000445"
-data_publicacao: "1996-01-02"
+data: "1996-01-02"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar os Srs. JOSE EMILIO PASSOS CAR- VALHO QUINTAS, LUIZ PEREGRINO FERNANDES VIEIRA DA CUNHA e SERGIO CA- RUSO do Conselho Diretor da BANERJ - DISTRIBUIDORA DE TITULOS E VALO- RES MOBILIARIOS S.A. (CGC n. 33.885.724/0001-19), sob regime de admi- nistracao especial temporaria e com sede no Rio de Janeiro (RJ)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=445"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-02"
 ementa: "I - dispensar os Srs. JOSE EMILIO PASSOS CAR- VALHO QUINTAS, LUIZ PEREGRINO FERNANDES VIEIRA DA CUNHA e SERGIO CA- RUSO do Conselho Diretor da BANERJ - DISTRIBUIDORA DE TITULOS E VALO- RES MOBILIARIOS S.A. (CGC n. 33.885.724/0001-19), sob regime de admi- nistracao especial temporaria e com sede no Rio de Janeiro (RJ)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=445"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000445
 

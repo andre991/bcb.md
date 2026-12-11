@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22426"
+id: "bcb:comunicado:22426"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22426"
 titulo: "Comunicado Nº 22.426"
-data_publicacao: "2012-05-07"
+data: "2012-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos para a remessa de informações solicitadas pela CPMI-Vegas, em meio eletrônico."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22426"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-07"
 ementa: "Divulga os procedimentos para a remessa de informações solicitadas pela CPMI-Vegas, em meio eletrônico."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22426"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.426
 

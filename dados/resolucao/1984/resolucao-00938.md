@@ -1,15 +1,20 @@
 ---
-id: "resolucao-938"
+id: "bcb:resolucao:938"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "938"
 titulo: "Resolução Nº 938"
-data_publicacao: "1984-08-01"
+data: "1984-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO) - INCIDENCIA DA CORRECAO MONETARIA E DO ADICIONAL SOBRE OS RECURSOS PROPRIOS DOS MUTUARIOS, A SEU CRITERIO. PROPOE A INCLUSAO NO LIMITE DE COBERTURA A CORRECAO MONETARIA DOS RECURSOS PARTICULARES, QUE INCIDIRAO, POR CONSEQUINTE, NOS ADICIONAIS PREVISTOS, CONFORME A OPCAO PARA ENQUADRAMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=938"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-08-01"
 ementa: "CREDITO RURAL - PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO) - INCIDENCIA DA CORRECAO MONETARIA E DO ADICIONAL SOBRE OS RECURSOS PROPRIOS DOS MUTUARIOS, A SEU CRITERIO. PROPOE A INCLUSAO NO LIMITE DE COBERTURA A CORRECAO MONETARIA DOS RECURSOS PARTICULARES, QUE INCIDIRAO, POR CONSEQUINTE, NOS ADICIONAIS PREVISTOS, CONFORME A OPCAO PARA ENQUADRAMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=938"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 938
 

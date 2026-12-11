@@ -1,15 +1,20 @@
 ---
-id: "resolucao-748"
+id: "bcb:resolucao:748"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "748"
 titulo: "Resolução Nº 748"
-data_publicacao: "1982-07-23"
+data: "1982-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "CAMBIO MANUAL - IRREGULARIDADES NAS VENDAS DE CAMBIO NAS FRONTEIRAS DO ESTADO DO RIO GRANDE DO SUL - VENDA DE CAMBIO PARA ATENDER A GASTOS PESSOAIS DE VIAJANTES QUE SE DESTINEM A PAISES SUL AMERICANOS - LIMITE DE US$500.00."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=748"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-07-23"
 ementa: "CAMBIO MANUAL - IRREGULARIDADES NAS VENDAS DE CAMBIO NAS FRONTEIRAS DO ESTADO DO RIO GRANDE DO SUL - VENDA DE CAMBIO PARA ATENDER A GASTOS PESSOAIS DE VIAJANTES QUE SE DESTINEM A PAISES SUL AMERICANOS - LIMITE DE US$500.00."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=748"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 748
 

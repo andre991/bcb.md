@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2062"
+id: "bcb:carta-circular:2062"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2062"
 titulo: "Carta Circular Nº 2.062"
-data_publicacao: "1990-04-06"
+data: "1990-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos de entrega e especificação das fitas magnéticas com dados de conversão de cruzados novos para cruzeiros relativas a folhas de pagamento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2062"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-06"
 ementa: "Estabelece procedimentos de entrega e especificação das fitas magnéticas com dados de conversão de cruzados novos para cruzeiros relativas a folhas de pagamento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2062"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.062
 

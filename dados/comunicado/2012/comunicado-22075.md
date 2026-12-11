@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22075"
+id: "bcb:comunicado:22075"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22075"
 titulo: "Comunicado Nº 22.075"
-data_publicacao: "2012-03-02"
+data: "2012-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Cooperativo Sicredi S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22075"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-02"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Cooperativo Sicredi S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22075"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.075
 

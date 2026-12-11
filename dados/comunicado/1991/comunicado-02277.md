@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2277"
+id: "bcb:comunicado:2277"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2277"
 titulo: "COMUNICADO N. 002277"
-data_publicacao: "1991-01-14"
+data: "1991-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O EXTRAVIO DE CERTIFICADOS"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2277"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-01-14"
 ementa: "COMUNICA O EXTRAVIO DE CERTIFICADOS"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2277"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002277
 

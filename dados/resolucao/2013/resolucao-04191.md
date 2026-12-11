@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4191"
+id: "bcb:resolucao:4191"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4191"
 titulo: "Resolução Nº 4.191"
-data_publicacao: "2013-02-28"
+data: "2013-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza o Banco Central do Brasil a realizar operação de Redesconto do Banco Central, na modalidade compra com compromisso de revenda, de um dia útil, com instituições financeiras titulares de Conta de Liquidação, e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4191"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-02-28"
 ementa: "Autoriza o Banco Central do Brasil a realizar operação de Redesconto do Banco Central, na modalidade compra com compromisso de revenda, de um dia útil, com instituições financeiras titulares de Conta de Liquidação, e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4191"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.191
 

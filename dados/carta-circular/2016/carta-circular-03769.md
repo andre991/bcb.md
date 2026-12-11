@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3769"
+id: "bcb:carta-circular:3769"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3769"
 titulo: "Carta Circular N° 3.769"
-data_publicacao: "2016-06-20"
+data: "2016-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "Cria e altera rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) para registro de direitos creditórios descontados."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3769"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-06-20"
 ementa: "Cria e altera rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) para registro de direitos creditórios descontados."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3769"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.769
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2158"
+id: "bcb:circular:2158"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2158"
 titulo: "Circular Nº 2.158"
-data_publicacao: "1992-04-10"
+data: "1992-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PROCEDIMENTOS COMPLEMENTARES PARA EFEITO DE CORRECAO MONETARIA, ELABORACAO E REMESSA DE DEMONSTRACOES FINANCEIRAS, FACE AO DISPOSTO NOS ARTS. 38 E 51 DA LEI Nº 8.383, DE 30/12/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2158"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-04-10"
 ementa: "ESTABELECE PROCEDIMENTOS COMPLEMENTARES PARA EFEITO DE CORRECAO MONETARIA, ELABORACAO E REMESSA DE DEMONSTRACOES FINANCEIRAS, FACE AO DISPOSTO NOS ARTS. 38 E 51 DA LEI Nº 8.383, DE 30/12/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2158"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.158
 

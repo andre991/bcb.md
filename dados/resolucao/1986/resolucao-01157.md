@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1157"
+id: "bcb:resolucao:1157"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1157"
 titulo: "Resolução Nº 1.157"
-data_publicacao: "1986-07-27"
+data: "1986-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "REDUCAO A ZERO DA ALIQUOTA DO IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF), INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE EQUIPAMENTOS, MAQUINAS E APARELHOS IMPORTADOS POR EMPRESA DE CURTUME E DESTINADOS AO SEU EQUIPAMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1157"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-07-27"
 ementa: "REDUCAO A ZERO DA ALIQUOTA DO IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF), INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE EQUIPAMENTOS, MAQUINAS E APARELHOS IMPORTADOS POR EMPRESA DE CURTUME E DESTINADOS AO SEU EQUIPAMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1157"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.157
 

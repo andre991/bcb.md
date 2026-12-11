@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18429"
+id: "bcb:comunicado:18429"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18429"
 titulo: "COMUNICADO N. 018429"
-data_publicacao: "2009-05-07"
+data: "2009-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Momento Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18429"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-05-07"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Momento Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18429"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018429
 

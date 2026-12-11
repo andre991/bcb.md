@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1067"
+id: "bcb:ato-do-presidente:1067"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1067"
 titulo: "ATO-PRESI N. 001067"
-data_publicacao: "2004-05-19"
+data: "2004-05-19"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetido, pelo Ato PRESI 959, de 21.02.2002, publicado no Diário Oficial da União de 22.02.2002, o CONSÓRCIO NACIONAL LITORAL S/C LTDA. (CNPJ 54.351.366/0001-34), com sede em Santos (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1067"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-05-19"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetido, pelo Ato PRESI 959, de 21.02.2002, publicado no Diário Oficial da União de 22.02.2002, o CONSÓRCIO NACIONAL LITORAL S/C LTDA. (CNPJ 54.351.366/0001-34), com sede em Santos (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1067"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001067
 

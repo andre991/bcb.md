@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3498"
+id: "bcb:comunicado:3498"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3498"
 titulo: "COMUNICADO N. 003498"
-data_publicacao: "1993-09-08"
+data: "1993-09-08"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 03, 04 E 05 DE SETEMBRO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3498"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-09-08"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 03, 04 E 05 DE SETEMBRO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3498"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003498
 

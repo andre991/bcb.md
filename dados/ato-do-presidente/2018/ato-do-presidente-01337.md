@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1337"
+id: "bcb:ato-do-presidente:1337"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1337"
 titulo: "Ato do Presidente N° 1.337"
-data_publicacao: "2018-05-22"
+data: "2018-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta a liquidação extrajudicial da Gradual Corretora de Câmbio, Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1337"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-22"
 ementa: "Decreta a liquidação extrajudicial da Gradual Corretora de Câmbio, Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1337"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.337
 

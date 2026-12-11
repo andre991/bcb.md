@@ -1,15 +1,20 @@
 ---
-id: "circular-415"
+id: "bcb:circular:415"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "415"
 titulo: "Circular Nº 415"
-data_publicacao: "1979-01-24"
+data: "1979-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova as normas cambiais a serem observadas em relação às exportações para pagamento a prazo superior a 180 dias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=415"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-01-24"
 ementa: "Aprova as normas cambiais a serem observadas em relação às exportações para pagamento a prazo superior a 180 dias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=415"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 415
 

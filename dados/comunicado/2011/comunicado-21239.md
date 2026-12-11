@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21239"
+id: "bcb:comunicado:21239"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21239"
 titulo: "COMUNICADO N. 021239"
-data_publicacao: "2011-07-06"
+data: "2011-07-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Agência de Fomento de Alagoas S.A. - Afal."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21239"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-07-06"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Agência de Fomento de Alagoas S.A. - Afal."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21239"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021239
 

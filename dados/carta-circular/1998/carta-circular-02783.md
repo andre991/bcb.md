@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2783"
+id: "bcb:carta-circular:2783"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2783"
 titulo: "Carta Circular Nº 2.783"
-data_publicacao: "1998-01-29"
+data: "1998-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece a respeito das informacoes requeridas no artigo 2º da Circular 2.132, de 06.02.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2783"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-01-29"
 ementa: "Esclarece a respeito das informacoes requeridas no artigo 2º da Circular 2.132, de 06.02.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2783"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.783
 

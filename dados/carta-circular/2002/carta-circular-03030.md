@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3030"
+id: "bcb:carta-circular:3030"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3030"
 titulo: "Carta Circular Nº 3.030"
-data_publicacao: "2002-07-30"
+data: "2002-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga esclarecimentos quanto ao cálculo do depósito prévio para participação nas sessões diárias da Centralizadora da Compensação de Cheques e Outros Papéis - Compe, de que trata a Circular 3.103, de 28 de março de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3030"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-30"
 ementa: "Divulga esclarecimentos quanto ao cálculo do depósito prévio para participação nas sessões diárias da Centralizadora da Compensação de Cheques e Outros Papéis - Compe, de que trata a Circular 3.103, de 28 de março de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3030"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.030
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37810"
+id: "bcb:comunicado:37810"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37810"
 titulo: "Comunicado N° 37.810"
-data_publicacao: "2021-10-15"
+data: "2021-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Galapagos Capital Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37810"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-15"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Galapagos Capital Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37810"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.810
 

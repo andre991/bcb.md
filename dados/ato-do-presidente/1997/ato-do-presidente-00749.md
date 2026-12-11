@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-749"
+id: "bcb:ato-do-presidente:749"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "749"
 titulo: "ATO-PRESI N. 000749"
-data_publicacao: "1997-10-03"
+data: "1997-10-03"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a pedido, a partir de 06.10.97, o Sr. ANTONIO CARLOS FEITOSA do Conselho Diretor do BANCO DO ESTADO DE SAO PAULO S.A. (CGC n. 61.411.633/0001-87), em regime de administracao especial temporaria, com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=749"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-10-03"
 ementa: "I - dispensar, a pedido, a partir de 06.10.97, o Sr. ANTONIO CARLOS FEITOSA do Conselho Diretor do BANCO DO ESTADO DE SAO PAULO S.A. (CGC n. 61.411.633/0001-87), em regime de administracao especial temporaria, com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=749"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000749
 

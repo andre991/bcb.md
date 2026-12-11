@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4091"
+id: "bcb:resolucao:4091"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4091"
 titulo: "Resolução Nº 4.091"
-data_publicacao: "2012-05-24"
+data: "2012-05-24"
 orgao: "Banco Central do Brasil"
+resumo: "Acrescenta o art. 9°-Z à Resolução nº 2.827, de 30 de março de 2001, autorizando a concessão de financiamento aos Estados afetados pelas medidas previstas na Resolução nº 13, de 2012, do Senado Federal."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4091"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-24"
 ementa: "Acrescenta o art. 9°-Z à Resolução nº 2.827, de 30 de março de 2001, autorizando a concessão de financiamento aos Estados afetados pelas medidas previstas na Resolução nº 13, de 2012, do Senado Federal."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4091"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.091
 

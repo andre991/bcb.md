@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21791"
+id: "bcb:comunicado:21791"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21791"
 titulo: "COMUNICADO N. 021791"
-data_publicacao: "2011-12-15"
+data: "2011-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Mútuo dos Médicos das Microrregiões de Goiânia e Anápolis Ltda., em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21791"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-15"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Mútuo dos Médicos das Microrregiões de Goiânia e Anápolis Ltda., em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21791"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021791
 

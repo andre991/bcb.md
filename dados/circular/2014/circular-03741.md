@@ -1,15 +1,20 @@
 ---
-id: "circular-3741"
+id: "bcb:circular:3741"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3741"
 titulo: "Circular Nº 3.741"
-data_publicacao: "2014-12-29"
+data: "2014-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a fixação do valor do Adicional de Capital Principal (ACP), de que trata a Resolução nº 4.193, de 1º de março de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3741"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-29"
 ementa: "Dispõe sobre a fixação do valor do Adicional de Capital Principal (ACP), de que trata a Resolução nº 4.193, de 1º de março de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3741"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.741
 

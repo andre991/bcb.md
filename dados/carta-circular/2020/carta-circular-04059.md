@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4059"
+id: "bcb:carta-circular:4059"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4059"
 titulo: "Carta Circular N° 4.059"
-data_publicacao: "2020-06-09"
+data: "2020-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a entrada em vigor da Carta Circular nº 3.989, de 6 de dezembro de 2019, em função dos impactos da Covid-19 na economia."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4059"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-09"
 ementa: "Altera a entrada em vigor da Carta Circular nº 3.989, de 6 de dezembro de 2019, em função dos impactos da Covid-19 na economia."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4059"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.059
 

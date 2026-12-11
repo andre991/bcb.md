@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12686"
+id: "bcb:comunicado:12686"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12686"
 titulo: "COMUNICADO N. 012686"
-data_publicacao: "2004-11-23"
+data: "2004-11-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento de autorização para administrar grupo de consórcio da Motobrás Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12686"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-11-23"
 ementa: "Divulga Declaração de Propósito de cancelamento de autorização para administrar grupo de consórcio da Motobrás Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12686"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012686
 

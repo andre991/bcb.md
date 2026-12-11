@@ -1,15 +1,20 @@
 ---
-id: "circular-1918"
+id: "bcb:circular:1918"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1918"
 titulo: "Circular Nº 1.918"
-data_publicacao: "1991-03-21"
+data: "1991-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE SOBRE A TRANSFERENCIA DE TITULARIDADE DE CRUZADOS NOVOS E REGULAMENTA A QUITACAO, EM CRUZADOS NOVOS, DE FINANCIAMENTOS HABITACIONAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1918"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-03-21"
 ementa: "DISPOE SOBRE A TRANSFERENCIA DE TITULARIDADE DE CRUZADOS NOVOS E REGULAMENTA A QUITACAO, EM CRUZADOS NOVOS, DE FINANCIAMENTOS HABITACIONAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1918"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.918
 

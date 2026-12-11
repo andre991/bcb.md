@@ -1,15 +1,20 @@
 ---
-id: "circular-1493"
+id: "bcb:circular:1493"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1493"
 titulo: "Circular Nº 1.493"
-data_publicacao: "1989-06-08"
+data: "1989-06-08"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular BCB nº 1.484/1989, item 1, alínea b, que trata de atualização monetária das operações ativas de instituições financeira."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1493"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-06-08"
 ementa: "Altera a Circular BCB nº 1.484/1989, item 1, alínea b, que trata de atualização monetária das operações ativas de instituições financeira."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1493"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.493
 

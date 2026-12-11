@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1677"
+id: "bcb:resolucao:1677"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1677"
 titulo: "Resolução Nº 1.677"
-data_publicacao: "1990-01-17"
+data: "1990-01-17"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA DISPOSITIVOS DA RESOLUÇÃO Nº 1.612, DE 23.06.89, RELATIVOS ÀS APLICAÇÕES DAS ENTIDADES DE PREVIDÊNCIA PRIVADA E SOCIEDADES SEGURADORAS E DE CAPITALIZAÇÃO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1677"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-01-17"
 ementa: "ALTERA DISPOSITIVOS DA RESOLUÇÃO Nº 1.612, DE 23.06.89, RELATIVOS ÀS APLICAÇÕES DAS ENTIDADES DE PREVIDÊNCIA PRIVADA E SOCIEDADES SEGURADORAS E DE CAPITALIZAÇÃO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1677"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.677
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1736"
+id: "bcb:circular:1736"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1736"
 titulo: "Circular Nº 1.736"
-data_publicacao: "1990-05-24"
+data: "1990-05-24"
 orgao: "Banco Central do Brasil"
+resumo: "CIRCULARES 1663, DE 11/10/90, 1687, DE 20/04/90 E 1724, DE 10/08/90 - ALTERACAO DO DEMONSTRATIVO PARA APURACAO DO LIMITE DE DEFICIENCIA EM CRUZADOS NOVOS E OUTROS DISPOSITIVOS E PROCEDIMENTOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1736"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-24"
 ementa: "CIRCULARES 1663, DE 11/10/90, 1687, DE 20/04/90 E 1724, DE 10/08/90 - ALTERACAO DO DEMONSTRATIVO PARA APURACAO DO LIMITE DE DEFICIENCIA EM CRUZADOS NOVOS E OUTROS DISPOSITIVOS E PROCEDIMENTOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1736"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.736
 

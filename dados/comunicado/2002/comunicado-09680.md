@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9680"
+id: "bcb:comunicado:9680"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9680"
 titulo: "COMUNICADO N. 009680"
-data_publicacao: "2002-06-28"
+data: "2002-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Vision S/A Corretora de Câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9680"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-28"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Vision S/A Corretora de Câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9680"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009680
 

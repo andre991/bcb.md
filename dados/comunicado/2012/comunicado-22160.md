@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22160"
+id: "bcb:comunicado:22160"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22160"
 titulo: "Comunicado Nº 22.160"
-data_publicacao: "2012-03-22"
+data: "2012-03-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cecresp - Central das Cooperativas de Crédito do Estado de São Paulo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22160"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-22"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cecresp - Central das Cooperativas de Crédito do Estado de São Paulo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22160"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.160
 

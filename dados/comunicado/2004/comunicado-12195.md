@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12195"
+id: "bcb:comunicado:12195"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12195"
 titulo: "COMUNICADO N. 012195"
-data_publicacao: "2004-05-27"
+data: "2004-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 26 de maio de 2004."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12195"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-05-27"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 26 de maio de 2004."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12195"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012195
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3570"
+id: "bcb:circular:3570"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3570"
 titulo: "Circular Nº 3.570"
-data_publicacao: "2011-12-23"
+data: "2011-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece a obrigatoriedade de prestação de informações relacionadas às Resoluções do Conselho de Segurança das Nações Unidas (CSNU) incorporadas ao ordenamento jurídico brasileiro, promove alterações no Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI) e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3570"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-23"
 ementa: "Estabelece a obrigatoriedade de prestação de informações relacionadas às Resoluções do Conselho de Segurança das Nações Unidas (CSNU) incorporadas ao ordenamento jurídico brasileiro, promove alterações no Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI) e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3570"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.570
 

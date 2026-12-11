@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1100"
+id: "bcb:ato-do-presidente:1100"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1100"
 titulo: "ATO-PRESI N. 001100"
-data_publicacao: "2005-07-07"
+data: "2005-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da UNYAMA CONSÓRCIO UNIÃO DOS REVENDEDORES DE MOTOCICLETAS LTDA. S/C (CNPJ 30.902.415/0001-11), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1100"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-07-07"
 ementa: "I - decretar a liquidação extrajudicial da UNYAMA CONSÓRCIO UNIÃO DOS REVENDEDORES DE MOTOCICLETAS LTDA. S/C (CNPJ 30.902.415/0001-11), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1100"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001100
 

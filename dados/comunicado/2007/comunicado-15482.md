@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15482"
+id: "bcb:comunicado:15482"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15482"
 titulo: "COMUNICADO N. 015482"
-data_publicacao: "2007-03-22"
+data: "2007-03-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na BMW Leasing do Brasil S.A. - Arrendamento Mercantil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15482"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-03-22"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na BMW Leasing do Brasil S.A. - Arrendamento Mercantil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15482"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015482
 

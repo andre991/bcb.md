@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4647"
+id: "bcb:resolucao:4647"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4647"
 titulo: "Resolução N° 4.647"
-data_publicacao: "2018-03-28"
+data: "2018-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.598, de 29 de agosto de 2017, que dispõe sobre a emissão de Letra Imobiliária Garantida (LIG)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4647"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-28"
 ementa: "Altera a Resolução nº 4.598, de 29 de agosto de 2017, que dispõe sobre a emissão de Letra Imobiliária Garantida (LIG)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4647"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.647
 

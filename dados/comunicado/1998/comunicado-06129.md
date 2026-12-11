@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6129"
+id: "bcb:comunicado:6129"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6129"
 titulo: "COMUNICADO N. 006129"
-data_publicacao: "1998-04-23"
+data: "1998-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento do inquerito da ASTRA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. e o levantamento da indisponi- bilidade de bens do controlador e do ex-administrador."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6129"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-04-23"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento do inquerito da ASTRA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. e o levantamento da indisponi- bilidade de bens do controlador e do ex-administrador."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6129"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006129
 

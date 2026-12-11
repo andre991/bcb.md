@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22662"
+id: "bcb:comunicado:22662"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22662"
 titulo: "Comunicado Nº 22.662"
-data_publicacao: "2012-06-27"
+data: "2012-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa Central de Crédito da Agricultura Familiar e Economia Solidária - ASCOOB CENTRAL"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22662"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-27"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa Central de Crédito da Agricultura Familiar e Economia Solidária - ASCOOB CENTRAL"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22662"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.662
 

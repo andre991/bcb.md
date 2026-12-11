@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2622"
+id: "bcb:resolucao:2622"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2622"
 titulo: "Resolução Nº 2.622"
-data_publicacao: "1999-07-29"
+data: "1999-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a realização de operações de não residentes no País em contratos futuros de produtos agropecuários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2622"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-07-29"
 ementa: "Dispõe sobre a realização de operações de não residentes no País em contratos futuros de produtos agropecuários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2622"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.622
 

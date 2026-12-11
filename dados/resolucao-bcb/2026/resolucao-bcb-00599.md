@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-599"
+id: "bcb:resolucao-bcb:599"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "599"
 titulo: "Resolução BCB N° 599"
-data_publicacao: "2026-10-08"
+data: "2026-10-08"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 277, de 31 de dezembro de 2022, que regulamenta o mercado de câmbio, para incluir código de classificação de finalidade de operação de câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=599"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-10-08"
 ementa: "Altera a Resolução BCB nº 277, de 31 de dezembro de 2022, que regulamenta o mercado de câmbio, para incluir código de classificação de finalidade de operação de câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=599"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 599
 

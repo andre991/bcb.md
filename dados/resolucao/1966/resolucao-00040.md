@@ -1,15 +1,20 @@
 ---
-id: "resolucao-40"
+id: "bcb:resolucao:40"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "40"
 titulo: "Resolução Nº 40"
-data_publicacao: "1966-10-28"
+data: "1966-10-28"
 orgao: "Banco Central do Brasil"
+resumo: "Imposto sobre Operações Financeiras (IOF) - Incidências nas operações de crédito e de seguros realizados por instituições financeiras e sociedades seguradoras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=40"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-10-28"
 ementa: "Imposto sobre Operações Financeiras (IOF) - Incidências nas operações de crédito e de seguros realizados por instituições financeiras e sociedades seguradoras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=40"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 40
 

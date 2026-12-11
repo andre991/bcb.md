@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2807"
+id: "bcb:resolucao:2807"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2807"
 titulo: "Resolução Nº 2.807"
-data_publicacao: "2000-12-21"
+data: "2000-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Excetua das disposições do inciso IV do art. 2º da Resolução nº 2.653, de 1999, alterada pelas Resoluções nº 2.668, de 1999, nº 2.727, de 2000, nº 2.784, de 2000, e nº 2.800, de 2000, as operações de crédito realizadas no âmbito do Programa de Modernização da Administração Tributária - PMAT e acrescenta inciso ao parágrafo 1º do art. 3º da Resolução nº 2.784, de 2000."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2807"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-21"
 ementa: "Excetua das disposições do inciso IV do art. 2º da Resolução nº 2.653, de 1999, alterada pelas Resoluções nº 2.668, de 1999, nº 2.727, de 2000, nº 2.784, de 2000, e nº 2.800, de 2000, as operações de crédito realizadas no âmbito do Programa de Modernização da Administração Tributária - PMAT e acrescenta inciso ao parágrafo 1º do art. 3º da Resolução nº 2.784, de 2000."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2807"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.807
 

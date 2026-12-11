@@ -1,15 +1,20 @@
 ---
-id: "circular-611"
+id: "bcb:circular:611"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "611"
 titulo: "Circular Nº 611"
-data_publicacao: "1981-02-26"
+data: "1981-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - REFORMULACAO DAS NORMAS COMPLEMENTARES A CIRCULAR 603, DE 10/02/81 - REMUNERACAO DAS COOPERATIVAS E FIXACAO DA CORRECAO MONETARIA DE 65% A PARTIR DE 1982 NO CASO DE DESTILARIAS AUTONOMAS - PROALCOOL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=611"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-02-26"
 ementa: "CREDITO RURAL - REFORMULACAO DAS NORMAS COMPLEMENTARES A CIRCULAR 603, DE 10/02/81 - REMUNERACAO DAS COOPERATIVAS E FIXACAO DA CORRECAO MONETARIA DE 65% A PARTIR DE 1982 NO CASO DE DESTILARIAS AUTONOMAS - PROALCOOL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=611"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 611
 

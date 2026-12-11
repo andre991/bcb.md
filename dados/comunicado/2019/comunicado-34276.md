@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34276"
+id: "bcb:comunicado:34276"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34276"
 titulo: "Comunicado N° 34.276"
-data_publicacao: "2019-09-23"
+data: "2019-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Bank of America Merrill Lynch Banco Múltiplo S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34276"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-09-23"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Bank of America Merrill Lynch Banco Múltiplo S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34276"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.276
 

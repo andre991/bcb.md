@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4224"
+id: "bcb:resolucao:4224"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4224"
 titulo: "Resolução Nº 4.224"
-data_publicacao: "2013-06-13"
+data: "2013-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para a contratação de operações de crédito com recursos do Fundo de Desenvolvimento da Amazônia (FDA) e do Fundo de Desenvolvimento do Nordeste (FDNE), de que trata o caput do art. 5º da Resolução nº 4.171, de 20 de dezembro de 2012."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4224"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-13"
 ementa: "Prorroga o prazo para a contratação de operações de crédito com recursos do Fundo de Desenvolvimento da Amazônia (FDA) e do Fundo de Desenvolvimento do Nordeste (FDNE), de que trata o caput do art. 5º da Resolução nº 4.171, de 20 de dezembro de 2012."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4224"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.224
 

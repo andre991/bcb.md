@@ -1,15 +1,20 @@
 ---
-id: "circular-404"
+id: "bcb:circular:404"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "404"
 titulo: "Circular Nº 404"
-data_publicacao: "1978-11-08"
+data: "1978-11-08"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADE DE ARRENDAMENTO MERCANTIL - CREDITOS EM LIQUIDACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=404"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-11-08"
 ementa: "SOCIEDADE DE ARRENDAMENTO MERCANTIL - CREDITOS EM LIQUIDACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=404"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 404
 

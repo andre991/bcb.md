@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20867"
+id: "bcb:comunicado:20867"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20867"
 titulo: "COMUNICADO N. 020867"
-data_publicacao: "2011-04-06"
+data: "2011-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de São Roque de Minas Ltda. - SICOOB SAROMCREDI."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20867"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-06"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de São Roque de Minas Ltda. - SICOOB SAROMCREDI."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20867"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020867
 

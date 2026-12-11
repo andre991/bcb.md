@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3837"
+id: "bcb:carta-circular:3837"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3837"
 titulo: "Carta Circular N° 3.837"
-data_publicacao: "2017-08-30"
+data: "2017-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga metodologia de cálculo e procedimentos para o ressarcimento dos custos a que estão sujeitos os participantes do Sistema Especial de Liquidação e de Custódia (Selic)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3837"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-08-30"
 ementa: "Divulga metodologia de cálculo e procedimentos para o ressarcimento dos custos a que estão sujeitos os participantes do Sistema Especial de Liquidação e de Custódia (Selic)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3837"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.837
 

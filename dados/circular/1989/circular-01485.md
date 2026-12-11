@@ -1,15 +1,20 @@
 ---
-id: "circular-1485"
+id: "bcb:circular:1485"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1485"
 titulo: "Circular Nº 1.485"
-data_publicacao: "1989-05-17"
+data: "1989-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os limites para realização de operações compromissadas, envolvendo títulos de renda fixa, de que trata o Regulamento anexo à Resolução nº 1.088/1986."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1485"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-05-17"
 ementa: "Altera os limites para realização de operações compromissadas, envolvendo títulos de renda fixa, de que trata o Regulamento anexo à Resolução nº 1.088/1986."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1485"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.485
 

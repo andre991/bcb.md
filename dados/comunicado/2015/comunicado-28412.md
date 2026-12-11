@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28412"
+id: "bcb:comunicado:28412"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28412"
 titulo: "Comunicado N° 28.412"
-data_publicacao: "2015-09-08"
+data: "2015-09-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 24 de setembro de 2015, a autorização para operar no mercado de câmbio detida pela DG Câmbio Turismo Ltda. (antiga Pioneer Viagens e Turismo Ltda.) perderá a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28412"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-09-08"
 ementa: "Divulga que, em 24 de setembro de 2015, a autorização para operar no mercado de câmbio detida pela DG Câmbio Turismo Ltda. (antiga Pioneer Viagens e Turismo Ltda.) perderá a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28412"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.412
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-8"
+id: "bcb:resolucao:8"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "8"
 titulo: "Resolução Nº 8"
-data_publicacao: "1965-11-13"
+data: "1965-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDO GERAL PARA AGRICULTURA E INDUSTRIA - FUNAGRI - EMPRESTIMOS ESPECIAIS PARA AQUISICAO DE TRATORES, MAQUINAS E IMPLEMENTOS AGRICOLAS, DE FABRICACAO NACIONAL, PARA OS AGRICULTORES - CONDICOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=8"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1965-11-13"
 ementa: "FUNDO GERAL PARA AGRICULTURA E INDUSTRIA - FUNAGRI - EMPRESTIMOS ESPECIAIS PARA AQUISICAO DE TRATORES, MAQUINAS E IMPLEMENTOS AGRICOLAS, DE FABRICACAO NACIONAL, PARA OS AGRICULTORES - CONDICOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=8"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 8
 

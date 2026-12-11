@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15188"
+id: "bcb:comunicado:15188"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15188"
 titulo: "COMUNICADO N. 015188"
-data_publicacao: "2006-12-28"
+data: "2006-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Economia e Crédito Mútuo dos Empresários de Leme - Sicoob Crediacil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15188"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-12-28"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Economia e Crédito Mútuo dos Empresários de Leme - Sicoob Crediacil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15188"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015188
 

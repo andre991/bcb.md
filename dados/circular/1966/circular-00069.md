@@ -1,15 +1,20 @@
 ---
-id: "circular-69"
+id: "bcb:circular:69"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "69"
 titulo: "Circular Nº 69"
-data_publicacao: "1966-12-30"
+data: "1966-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a instalação do serviço de fiscalização financeira na delegacia de São Paulo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=69"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-12-30"
 ementa: "Comunica a instalação do serviço de fiscalização financeira na delegacia de São Paulo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=69"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 69
 

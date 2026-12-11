@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3675"
+id: "bcb:resolucao:3675"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3675"
 titulo: "Resolução Nº 3.675"
-data_publicacao: "2009-01-29"
+data: "2009-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para o embarque de mercadorias ou para a prestação de serviços com entrega de documentos pactuada em contrato de câmbio de exportação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3675"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-01-29"
 ementa: "Prorroga o prazo para o embarque de mercadorias ou para a prestação de serviços com entrega de documentos pactuada em contrato de câmbio de exportação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3675"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.675
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8180"
+id: "bcb:comunicado:8180"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8180"
 titulo: "COMUNICADO N. 008180"
-data_publicacao: "2001-01-30"
+data: "2001-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 27, 28 e 29 de janeiro de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8180"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-01-30"
 ementa: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 27, 28 e 29 de janeiro de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8180"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008180
 

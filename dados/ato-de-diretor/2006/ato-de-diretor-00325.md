@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-325"
+id: "bcb:ato-de-diretor:325"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "325"
 titulo: "ATO-DE-DIRETOR N. 000325"
-data_publicacao: "2006-02-24"
+data: "2006-02-24"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 60 (sessenta) dias, a contar do dia 27.02.2006, o prazo para conclusão do inquérito procedido na OBJETIVA ADMINISTRADORA DE CONSÓRCIOS S/C LTDA - Em liquidação extrajudicial (CNPJ 79.197.976/0001-56), com sede em Curitiba (PR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=325"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-02-24"
 ementa: "prorrogar, por 60 (sessenta) dias, a contar do dia 27.02.2006, o prazo para conclusão do inquérito procedido na OBJETIVA ADMINISTRADORA DE CONSÓRCIOS S/C LTDA - Em liquidação extrajudicial (CNPJ 79.197.976/0001-56), com sede em Curitiba (PR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=325"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000325
 

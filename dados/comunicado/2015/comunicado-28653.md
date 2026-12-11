@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28653"
+id: "bcb:comunicado:28653"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28653"
 titulo: "Comunicado N° 28.653"
-data_publicacao: "2015-10-23"
+data: "2015-10-23"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação da Relação de Códigos de Erros associada ao Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28653"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-23"
 ementa: "Comunica a alteração e a publicação da Relação de Códigos de Erros associada ao Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28653"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.653
 

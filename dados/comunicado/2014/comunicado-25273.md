@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25273"
+id: "bcb:comunicado:25273"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25273"
 titulo: "Comunicado Nº 25.273"
-data_publicacao: "2014-02-12"
+data: "2014-02-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25273"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-02-12"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25273"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.273
 

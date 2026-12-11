@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2845"
+id: "bcb:carta-circular:2845"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2845"
 titulo: "Carta Circular Nº 2.845"
-data_publicacao: "1999-03-31"
+data: "1999-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Elimina subgrupos, desdobramentos de subgrupos, titulos e subtitulos contabeis do Plano Contabil das Instituicoes do Sistema Financeiro Nacional _ COSIF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2845"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-31"
 ementa: "Elimina subgrupos, desdobramentos de subgrupos, titulos e subtitulos contabeis do Plano Contabil das Instituicoes do Sistema Financeiro Nacional _ COSIF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2845"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.845
 

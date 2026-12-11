@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2920"
+id: "bcb:carta-circular:2920"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2920"
 titulo: "Carta Circular Nº 2.920"
-data_publicacao: "2000-06-21"
+data: "2000-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera subtítulos no COSIF destinados ao registro de créditos baixados como prejuízo e despesas de provisões operacionais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2920"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-21"
 ementa: "Altera subtítulos no COSIF destinados ao registro de créditos baixados como prejuízo e despesas de provisões operacionais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2920"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.920
 

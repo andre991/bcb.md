@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30360"
+id: "bcb:comunicado:30360"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30360"
 titulo: "Comunicado N° 30.360"
-data_publicacao: "2017-01-24"
+data: "2017-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/02/2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30360"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-01-24"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/02/2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30360"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.360
 

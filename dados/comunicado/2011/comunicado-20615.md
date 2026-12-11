@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20615"
+id: "bcb:comunicado:20615"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20615"
 titulo: "COMUNICADO N. 020615"
-data_publicacao: "2011-02-17"
+data: "2011-02-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga orientações preliminares e cronograma relativos à implementação, no Brasil, das recomendações do Comitê de Basileia para Supervisão Bancária acerca da estrutura de capital e de requerimentos de liquidez (Basileia III)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20615"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-17"
 ementa: "Divulga orientações preliminares e cronograma relativos à implementação, no Brasil, das recomendações do Comitê de Basileia para Supervisão Bancária acerca da estrutura de capital e de requerimentos de liquidez (Basileia III)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20615"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020615
 

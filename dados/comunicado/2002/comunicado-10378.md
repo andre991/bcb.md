@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10378"
+id: "bcb:comunicado:10378"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10378"
 titulo: "COMUNICADO N. 010378"
-data_publicacao: "2002-11-06"
+data: "2002-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações de venda de Notas do Banco Central do Brasil - Série Es- pecial (NBCE) vinculadas à realiza- ção de operações de \"swap\" a cota- ções preestabelecidas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10378"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-11-06"
 ementa: "Divulga condições para a realização de operações de venda de Notas do Banco Central do Brasil - Série Es- pecial (NBCE) vinculadas à realiza- ção de operações de \"swap\" a cota- ções preestabelecidas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10378"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010378
 

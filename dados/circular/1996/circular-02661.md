@@ -1,15 +1,20 @@
 ---
-id: "circular-2661"
+id: "bcb:circular:2661"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2661"
 titulo: "Circular Nº 2.661"
-data_publicacao: "1996-02-08"
+data: "1996-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece prazos mínimos para a contratação, renovação e prorrogação de operações de empréstimos externos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2661"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-08"
 ementa: "Estabelece prazos mínimos para a contratação, renovação e prorrogação de operações de empréstimos externos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2661"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.661
 

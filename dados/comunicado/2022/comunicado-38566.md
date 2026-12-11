@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38566"
+id: "bcb:comunicado:38566"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38566"
 titulo: "Comunicado N° 38.566"
-data_publicacao: "2022-04-25"
+data: "2022-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 21 e 22 de abril de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38566"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-04-25"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 21 e 22 de abril de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38566"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.566
 

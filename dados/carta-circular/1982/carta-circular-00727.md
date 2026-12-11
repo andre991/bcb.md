@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-727"
+id: "bcb:carta-circular:727"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "727"
 titulo: "Carta Circular Nº 727"
-data_publicacao: "1982-03-08"
+data: "1982-03-08"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o MNI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=727"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-03-08"
 ementa: "Altera o MNI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=727"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 727
 

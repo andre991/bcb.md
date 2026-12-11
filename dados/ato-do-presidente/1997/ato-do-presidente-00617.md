@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-617"
+id: "bcb:ato-do-presidente:617"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "617"
 titulo: "ATO-PRESI N. 000617"
-data_publicacao: "1997-01-29"
+data: "1997-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a partir desta data, os Srs. FRANCISCO DE ASSIS XAVIER, FRANCISCO JOSE MENDONCA SOUZA, REGINALDO BENTES DOS SANTOS e ROWILSON SIDRIM PESSOA do Conselho Diretor das empresas BANCO DO ESTADO DE RONDONIA S.A. (CGC n. 04.797.262/0001-80) e RONDONIA CREDITO IMOBILIARIO S.A. (CGC n. 04.924.130/0001-71), am- bas em regime de administracao especial temporaria, com sede em Porto Velho (RO)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=617"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-29"
 ementa: "I - dispensar, a partir desta data, os Srs. FRANCISCO DE ASSIS XAVIER, FRANCISCO JOSE MENDONCA SOUZA, REGINALDO BENTES DOS SANTOS e ROWILSON SIDRIM PESSOA do Conselho Diretor das empresas BANCO DO ESTADO DE RONDONIA S.A. (CGC n. 04.797.262/0001-80) e RONDONIA CREDITO IMOBILIARIO S.A. (CGC n. 04.924.130/0001-71), am- bas em regime de administracao especial temporaria, com sede em Porto Velho (RO)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=617"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000617
 

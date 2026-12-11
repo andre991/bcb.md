@@ -1,15 +1,20 @@
 ---
-id: "circular-637"
+id: "bcb:circular:637"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "637"
 titulo: "Circular Nº 637"
-data_publicacao: "1981-06-01"
+data: "1981-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "PROPOE REFORMULAR AS NORMAS REGULAMENTADORAS DA ASSISTENCIA TECNICA CONCERNENTE AO CREDITO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=637"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-06-01"
 ementa: "PROPOE REFORMULAR AS NORMAS REGULAMENTADORAS DA ASSISTENCIA TECNICA CONCERNENTE AO CREDITO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=637"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 637
 

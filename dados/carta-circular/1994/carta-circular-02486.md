@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2486"
+id: "bcb:carta-circular:2486"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2486"
 titulo: "Carta Circular Nº 2.486"
-data_publicacao: "1994-08-31"
+data: "1994-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o item \"4\" do Comunicado FIRCE n. 25."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2486"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-31"
 ementa: "Altera o item \"4\" do Comunicado FIRCE n. 25."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2486"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.486
 

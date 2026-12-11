@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25733"
+id: "bcb:comunicado:25733"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25733"
 titulo: "Comunicado Nº 25.733"
-data_publicacao: "2014-04-30"
+data: "2014-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Paraíso do Tocantins e Região Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25733"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-30"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Paraíso do Tocantins e Região Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25733"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.733
 

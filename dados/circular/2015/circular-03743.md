@@ -1,15 +1,20 @@
 ---
-id: "circular-3743"
+id: "bcb:circular:3743"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3743"
 titulo: "Circular Nº 3.743"
-data_publicacao: "2015-01-08"
+data: "2015-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova o regulamento que disciplina as atividades de registro e de depósito centralizado de ativos financeiros e a constituição de gravames e de ônus sobre ativos financeiros depositados."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3743"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-01-08"
 ementa: "Aprova o regulamento que disciplina as atividades de registro e de depósito centralizado de ativos financeiros e a constituição de gravames e de ônus sobre ativos financeiros depositados."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3743"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.743
 

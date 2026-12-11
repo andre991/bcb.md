@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18040"
+id: "bcb:comunicado:18040"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18040"
 titulo: "COMUNICADO N. 018040"
-data_publicacao: "2009-02-05"
+data: "2009-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de empréstimos em moeda estrangeira de que tratam a Resolução n° 3.672, de 17 de dezembro de 2008, e a Circular n° 3.434, de 4 de fevereiro de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18040"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-05"
 ementa: "Divulga a realização de empréstimos em moeda estrangeira de que tratam a Resolução n° 3.672, de 17 de dezembro de 2008, e a Circular n° 3.434, de 4 de fevereiro de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18040"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018040
 

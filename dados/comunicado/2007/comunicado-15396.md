@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15396"
+id: "bcb:comunicado:15396"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15396"
 titulo: "COMUNICADO N. 015396"
-data_publicacao: "2007-02-28"
+data: "2007-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Carmo do Cajuru Ltda., em transformação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15396"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-02-28"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Carmo do Cajuru Ltda., em transformação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15396"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015396
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-21539"
+id: "bcb:comunicado:21539"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21539"
 titulo: "COMUNICADO N. 021539"
-data_publicacao: "2011-09-29"
+data: "2011-09-29"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21539"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-29"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21539"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021539
 

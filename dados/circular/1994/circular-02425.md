@@ -1,15 +1,20 @@
 ---
-id: "circular-2425"
+id: "bcb:circular:2425"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2425"
 titulo: "Circular Nº 2.425"
-data_publicacao: "1994-06-15"
+data: "1994-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições de acesso à conta \"Reservas Bancárias\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2425"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-15"
 ementa: "Estabelece condições de acesso à conta \"Reservas Bancárias\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2425"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.425
 

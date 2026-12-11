@@ -1,15 +1,20 @@
 ---
-id: "circular-1055"
+id: "bcb:circular:1055"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1055"
 titulo: "Circular Nº 1.055"
-data_publicacao: "1986-08-08"
+data: "1986-08-08"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE INVESTIMENTOS AGROPECUARIOS (PROINAP) - EMPRESTIMO DO BANCO MUNDIAL NO VALOR DE US$500 MILHOES, CONFORME ORCAMENTO DO FUNAGRI CONSTANTE DO VOTO BCB 235/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1055"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-08-08"
 ementa: "PROGRAMA DE INVESTIMENTOS AGROPECUARIOS (PROINAP) - EMPRESTIMO DO BANCO MUNDIAL NO VALOR DE US$500 MILHOES, CONFORME ORCAMENTO DO FUNAGRI CONSTANTE DO VOTO BCB 235/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1055"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.055
 

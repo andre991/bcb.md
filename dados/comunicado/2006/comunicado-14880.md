@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14880"
+id: "bcb:comunicado:14880"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14880"
 titulo: "COMUNICADO N. 014880"
-data_publicacao: "2006-09-19"
+data: "2006-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica instruções às instituições financeiras para o recebimento de multas e de outros valores devidos ao Banco Central do Brasil por pes- soas físicas e jurídicas não deten- toras de conta Reservas Bancárias."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14880"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-09-19"
 ementa: "Comunica instruções às instituições financeiras para o recebimento de multas e de outros valores devidos ao Banco Central do Brasil por pes- soas físicas e jurídicas não deten- toras de conta Reservas Bancárias."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14880"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014880
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-292"
+id: "bcb:resolucao:292"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "292"
 titulo: "Resolução Nº 292"
-data_publicacao: "1974-07-23"
+data: "1974-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "MERCADO DE CAPITAIS - CONDICOES PARA UTILIZACAO DO BENEFICIO FISCAL PREVISTO NA ALINEA \"N\" DO ARTIGO SEGUNDO DO DECRETO-LEI 1338, DE 23/07/74. FUNDOS DE INVESTIMENTO. DECRETO-LEI 157, DE 10/02/67. APLICACAO DE RECURSOS. ALTERACAO DAS TAXAS MAXIMAS DE CAPTACAO DE RECURSOS ESTABELECIDAS PELA RESOLUCAO 286, DE 03/05/74. INCENTIVOS. DECRETO-LEI 403, DE 30/12/68. REVOGACAO DA RESOLUCAO 264, DE 23/08/73."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=292"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-07-23"
 ementa: "MERCADO DE CAPITAIS - CONDICOES PARA UTILIZACAO DO BENEFICIO FISCAL PREVISTO NA ALINEA \"N\" DO ARTIGO SEGUNDO DO DECRETO-LEI 1338, DE 23/07/74. FUNDOS DE INVESTIMENTO. DECRETO-LEI 157, DE 10/02/67. APLICACAO DE RECURSOS. ALTERACAO DAS TAXAS MAXIMAS DE CAPTACAO DE RECURSOS ESTABELECIDAS PELA RESOLUCAO 286, DE 03/05/74. INCENTIVOS. DECRETO-LEI 403, DE 30/12/68. REVOGACAO DA RESOLUCAO 264, DE 23/08/73."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=292"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 292
 

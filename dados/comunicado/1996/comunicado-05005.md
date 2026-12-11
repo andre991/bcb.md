@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5005"
+id: "bcb:comunicado:5005"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5005"
 titulo: "COMUNICADO N. 005005"
-data_publicacao: "1996-02-13"
+data: "1996-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF referen- tes aos dias 10, 11 e 12 de fevereiro de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5005"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-13"
 ementa: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF referen- tes aos dias 10, 11 e 12 de fevereiro de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5005"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005005
 

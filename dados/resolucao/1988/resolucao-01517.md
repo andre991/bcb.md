@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1517"
+id: "bcb:resolucao:1517"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1517"
 titulo: "Resolução Nº 1.517"
-data_publicacao: "1988-09-21"
+data: "1988-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas sobre ingresso de recursos externos como contrapartida para emissão e subscrição de debêntures."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1517"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-09-21"
 ementa: "Baixa normas sobre ingresso de recursos externos como contrapartida para emissão e subscrição de debêntures."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1517"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.517
 

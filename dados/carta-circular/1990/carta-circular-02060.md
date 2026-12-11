@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2060"
+id: "bcb:carta-circular:2060"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2060"
 titulo: "Carta Circular Nº 2.060"
-data_publicacao: "1990-03-30"
+data: "1990-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece procedimentos relacionados com a conversão de cruzados novos para cruzeiros - Medida Provisória n° 168, de 15.03.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2060"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-30"
 ementa: "Esclarece procedimentos relacionados com a conversão de cruzados novos para cruzeiros - Medida Provisória n° 168, de 15.03.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2060"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.060
 

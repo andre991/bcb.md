@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10417"
+id: "bcb:comunicado:10417"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10417"
 titulo: "COMUNICADO N. 010417"
-data_publicacao: "2002-11-18"
+data: "2002-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a compra de títulos, a qual faculta a realização de operação de venda de Letras Fi- nanceiras do Tesouro com deságios preestabelecidos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10417"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-11-18"
 ementa: "Divulga condições para a compra de títulos, a qual faculta a realização de operação de venda de Letras Fi- nanceiras do Tesouro com deságios preestabelecidos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10417"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010417
 

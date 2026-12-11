@@ -1,15 +1,20 @@
 ---
-id: "circular-549"
+id: "bcb:circular:549"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "549"
 titulo: "Circular Nº 549"
-data_publicacao: "1980-06-27"
+data: "1980-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica que o disposto no MNI-4-23-5-7 não se aplica às destilarias que indica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=549"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-06-27"
 ementa: "Comunica que o disposto no MNI-4-23-5-7 não se aplica às destilarias que indica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=549"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 549
 

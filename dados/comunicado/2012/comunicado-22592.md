@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22592"
+id: "bcb:comunicado:22592"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22592"
 titulo: "Comunicado Nº 22.592"
-data_publicacao: "2012-06-06"
+data: "2012-06-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Itaú Unibanco S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22592"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-06"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Itaú Unibanco S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22592"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.592
 

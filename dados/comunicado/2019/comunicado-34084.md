@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34084"
+id: "bcb:comunicado:34084"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34084"
 titulo: "Comunicado N° 34.084"
-data_publicacao: "2019-08-28"
+data: "2019-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34084"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-28"
 ementa: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34084"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.084
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33486"
+id: "bcb:comunicado:33486"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33486"
 titulo: "Comunicado N° 33.486"
-data_publicacao: "2019-04-30"
+data: "2019-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Fator de Inflação Implícita (FII) aplicável às operações de crédito rural com recursos controlados para o período de 1º de julho de 2019 a 30 de junho de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33486"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-30"
 ementa: "Divulga o Fator de Inflação Implícita (FII) aplicável às operações de crédito rural com recursos controlados para o período de 1º de julho de 2019 a 30 de junho de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33486"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.486
 

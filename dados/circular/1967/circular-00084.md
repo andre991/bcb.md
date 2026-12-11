@@ -1,15 +1,20 @@
 ---
-id: "circular-84"
+id: "bcb:circular:84"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "84"
 titulo: "Circular Nº 84"
-data_publicacao: "1967-03-21"
+data: "1967-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "MODELO DE DEMONSTRATIVO DO INDICE DE IMOBILIZACAO DOS BANCOS - RESOLUCAO 43 E CIRCULAR 67, AMBAS DE 28/12/66."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=84"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-03-21"
 ementa: "MODELO DE DEMONSTRATIVO DO INDICE DE IMOBILIZACAO DOS BANCOS - RESOLUCAO 43 E CIRCULAR 67, AMBAS DE 28/12/66."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=84"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 84
 

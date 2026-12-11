@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11189"
+id: "bcb:comunicado:11189"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11189"
 titulo: "COMUNICADO N. 011189"
-data_publicacao: "2003-07-04"
+data: "2003-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às Instituições Financeiras e Bolsas de Valores determinação de autoridade judiciária referente a suspensão de gravame de indisponibilidade de bens de José Francisco Carvalho Marotta (CPF 740.570.908-72), do controle da Marcas Reunidas Administradora de Consórcios S/C Ltda. - Em Liquidação Extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11189"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-07-04"
 ementa: "Transmite às Instituições Financeiras e Bolsas de Valores determinação de autoridade judiciária referente a suspensão de gravame de indisponibilidade de bens de José Francisco Carvalho Marotta (CPF 740.570.908-72), do controle da Marcas Reunidas Administradora de Consórcios S/C Ltda. - Em Liquidação Extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11189"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011189
 

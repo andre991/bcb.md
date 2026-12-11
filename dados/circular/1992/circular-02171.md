@@ -1,15 +1,20 @@
 ---
-id: "circular-2171"
+id: "bcb:circular:2171"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2171"
 titulo: "Circular Nº 2.171"
-data_publicacao: "1992-05-05"
+data: "1992-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "DISCIPLINA A CONTRATAÇÃO DE OPERAÇÕES DE COMPRA E VENDA DE MOEDA ESTRANGEIRA, NO MERCADO DE CÂMBIO DE TAXAS FLUTUANTES, COM O BANCO CENTRAL DO BRASIL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2171"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-05-05"
 ementa: "DISCIPLINA A CONTRATAÇÃO DE OPERAÇÕES DE COMPRA E VENDA DE MOEDA ESTRANGEIRA, NO MERCADO DE CÂMBIO DE TAXAS FLUTUANTES, COM O BANCO CENTRAL DO BRASIL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2171"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.171
 

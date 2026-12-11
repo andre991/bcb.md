@@ -1,15 +1,20 @@
 ---
-id: "circular-3060"
+id: "bcb:circular:3060"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3060"
 titulo: "Circular Nº 3.060"
-data_publicacao: "2001-09-20"
+data: "2001-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece regras de funcionamento da conta Reservas Bancárias, titulada por instituições financeiras no Banco Central do Brasil, no âmbito da Reestruturação do Sistema de Pagamentos Brasileiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3060"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-09-20"
 ementa: "Estabelece regras de funcionamento da conta Reservas Bancárias, titulada por instituições financeiras no Banco Central do Brasil, no âmbito da Reestruturação do Sistema de Pagamentos Brasileiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3060"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.060
 

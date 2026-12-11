@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1650"
+id: "bcb:resolucao:1650"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1650"
 titulo: "Resolução Nº 1.650"
-data_publicacao: "1989-10-25"
+data: "1989-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "ENQUADRAMENTO NO PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA - PROAGRO - DOS EMPREENDIMENTOS CONDUZIDOS EXCLUSIVAMENTE COM RECURSOS PROPRIOS DOS PRODUTORES RURAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1650"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-10-25"
 ementa: "ENQUADRAMENTO NO PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA - PROAGRO - DOS EMPREENDIMENTOS CONDUZIDOS EXCLUSIVAMENTE COM RECURSOS PROPRIOS DOS PRODUTORES RURAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1650"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.650
 

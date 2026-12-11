@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23840"
+id: "bcb:comunicado:23840"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23840"
 titulo: "Comunicado Nº 23.840"
-data_publicacao: "2013-04-29"
+data: "2013-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Cargill S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23840"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-29"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Cargill S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23840"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.840
 

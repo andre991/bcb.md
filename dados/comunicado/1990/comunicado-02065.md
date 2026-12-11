@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2065"
+id: "bcb:comunicado:2065"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2065"
 titulo: "COMUNICADO N. 002065"
-data_publicacao: "1990-03-29"
+data: "1990-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE A RESPEITO DE REAPRESENTACAO DE CHEQUES GRAFADOS EM CRUZADOS NOVOS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2065"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-29"
 ementa: "ESCLARECE A RESPEITO DE REAPRESENTACAO DE CHEQUES GRAFADOS EM CRUZADOS NOVOS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2065"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002065
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-978"
+id: "bcb:resolucao:978"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "978"
 titulo: "Resolução Nº 978"
-data_publicacao: "1984-12-10"
+data: "1984-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO ESOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS(IOF) - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE ACUMULADORES ELETRICOS - BATERIAS (NBM 85-04-01-01) INUTILIZADOS, PARA APROVEITAMENTO DO CHUMBO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=978"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-12-10"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO ESOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS(IOF) - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE ACUMULADORES ELETRICOS - BATERIAS (NBM 85-04-01-01) INUTILIZADOS, PARA APROVEITAMENTO DO CHUMBO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=978"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 978
 

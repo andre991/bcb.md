@@ -1,15 +1,20 @@
 ---
-id: "circular-2009"
+id: "bcb:circular:2009"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2009"
 titulo: "Circular Nº 2.009"
-data_publicacao: "1991-08-08"
+data: "1991-08-08"
 orgao: "Banco Central do Brasil"
+resumo: "DEMONSTRACAO CONSOLIDADA DE RECURSOS DE CONSORCIO - INSTITUI E ESTABELECE A OBRIGATORIEDADE NA ELABORACAO E REMESSA MENSAL DE DEMONSTRACOES FINANCEIRAS NO BALANCO GERAL ANALITICO - ESTABELECE CRITERIOS DE AVALIACAO E APROPRIACAO CONTABIL - CRIA, NO COSIF, O TITULO CONTABIL \"RENDAS DE TAXAS DE ADMINISTRACAO DE CONSORCIO\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2009"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-08"
 ementa: "DEMONSTRACAO CONSOLIDADA DE RECURSOS DE CONSORCIO - INSTITUI E ESTABELECE A OBRIGATORIEDADE NA ELABORACAO E REMESSA MENSAL DE DEMONSTRACOES FINANCEIRAS NO BALANCO GERAL ANALITICO - ESTABELECE CRITERIOS DE AVALIACAO E APROPRIACAO CONTABIL - CRIA, NO COSIF, O TITULO CONTABIL \"RENDAS DE TAXAS DE ADMINISTRACAO DE CONSORCIO\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2009"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.009
 

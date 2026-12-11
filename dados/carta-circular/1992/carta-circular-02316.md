@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2316"
+id: "bcb:carta-circular:2316"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2316"
 titulo: "Carta Circular Nº 2.316"
-data_publicacao: "1992-09-02"
+data: "1992-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE ACERCA DE FINANCIAMENTO FORMALIZADO COM RECURSOS DOS DEPOSITOS ESPECIAIS REMUNERADOS (DER)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2316"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-02"
 ementa: "ESCLARECE ACERCA DE FINANCIAMENTO FORMALIZADO COM RECURSOS DOS DEPOSITOS ESPECIAIS REMUNERADOS (DER)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2316"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.316
 

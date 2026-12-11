@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26398"
+id: "bcb:comunicado:26398"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26398"
 titulo: "Comunicado Nº 26.398"
-data_publicacao: "2014-09-04"
+data: "2014-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 03 de setembro de 2014"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26398"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-09-04"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 03 de setembro de 2014"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26398"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.398
 

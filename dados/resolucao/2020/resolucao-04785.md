@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4785"
+id: "bcb:resolucao:4785"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4785"
 titulo: "Resolução N° 4.785"
-data_publicacao: "2020-03-23"
+data: "2020-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.222, de 23 de maio de 2013, para autorizar a captação de Depósitos a Prazo com Garantia Especial (DPGE) sem cessão fiduciária em favor do Fundo Garantidor de Créditos (FGC) e para ajustar a contribuição adicional das instituições associadas e dá outras providências."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4785"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-23"
 ementa: "Altera a Resolução nº 4.222, de 23 de maio de 2013, para autorizar a captação de Depósitos a Prazo com Garantia Especial (DPGE) sem cessão fiduciária em favor do Fundo Garantidor de Créditos (FGC) e para ajustar a contribuição adicional das instituições associadas e dá outras providências."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4785"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.785
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2360"
+id: "bcb:comunicado:2360"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2360"
 titulo: "COMUNICADO N. 002360"
-data_publicacao: "1991-04-10"
+data: "1991-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE ACERCA DA PRESTACAO DE INFOR- MACOES RELATIVAMENTE AS APLICACOES DE RECURSOS DE FUNDOS DE APLICACAO FINAN- CEIRA EM TITULOS VINCULADOS A PROJETOS DE INVESTIMENTO NA AGRICULTURA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2360"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-10"
 ementa: "ESCLARECE ACERCA DA PRESTACAO DE INFOR- MACOES RELATIVAMENTE AS APLICACOES DE RECURSOS DE FUNDOS DE APLICACAO FINAN- CEIRA EM TITULOS VINCULADOS A PROJETOS DE INVESTIMENTO NA AGRICULTURA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2360"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002360
 

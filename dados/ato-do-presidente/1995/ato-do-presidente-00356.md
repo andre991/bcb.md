@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-356"
+id: "bcb:ato-do-presidente:356"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "356"
 titulo: "ATO-PRESI N. 000356"
-data_publicacao: "1995-08-11"
+data: "1995-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a intervencao no BANCO MERCANTIL S.A. (CGC n. 10.824.993/0001-70), com sede em Recife (PE);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=356"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-11"
 ementa: "I - decretar a intervencao no BANCO MERCANTIL S.A. (CGC n. 10.824.993/0001-70), com sede em Recife (PE);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=356"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000356
 

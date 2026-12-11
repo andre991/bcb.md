@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8043"
+id: "bcb:comunicado:8043"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8043"
 titulo: "COMUNICADO N. 008043"
-data_publicacao: "2000-12-04"
+data: "2000-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 01 de dezembro de 2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8043"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-04"
 ementa: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 01 de dezembro de 2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8043"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008043
 

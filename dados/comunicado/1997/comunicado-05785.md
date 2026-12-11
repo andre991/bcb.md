@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5785"
+id: "bcb:comunicado:5785"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5785"
 titulo: "COMUNICADO N. 005785"
-data_publicacao: "1997-09-03"
+data: "1997-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores, em aditamento ao comunicado no 005579, a inciden- cia da indisponibilidade sobre os bens de ex-administradores das em- presas FUNDACAO BAMERINDUS DE AS- SIST. SOCIAL e BAMERINDUS S.A. PART. EMPREENDIMENTOS e retificacao de nome de ex-administrador da BASTEC Tecnologia e Servicos Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5785"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-03"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores, em aditamento ao comunicado no 005579, a inciden- cia da indisponibilidade sobre os bens de ex-administradores das em- presas FUNDACAO BAMERINDUS DE AS- SIST. SOCIAL e BAMERINDUS S.A. PART. EMPREENDIMENTOS e retificacao de nome de ex-administrador da BASTEC Tecnologia e Servicos Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5785"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005785
 

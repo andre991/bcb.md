@@ -1,15 +1,20 @@
 ---
-id: "circular-3413"
+id: "bcb:circular:3413"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3413"
 titulo: "Circular Nº 3.413"
-data_publicacao: "2008-10-14"
+data: "2008-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "Reduz a alíquota do recolhimento compulsório e do encaixe obrigatório de que trata a Circular nº 3.274, de 10 de fevereiro de 2005."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3413"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-10-14"
 ementa: "Reduz a alíquota do recolhimento compulsório e do encaixe obrigatório de que trata a Circular nº 3.274, de 10 de fevereiro de 2005."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3413"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.413
 

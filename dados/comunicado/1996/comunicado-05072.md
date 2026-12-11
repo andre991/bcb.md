@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5072"
+id: "bcb:comunicado:5072"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5072"
 titulo: "COMUNICADO N. 005072"
-data_publicacao: "1996-04-08"
+data: "1996-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 03 de abril de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5072"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-04-08"
 ementa: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 03 de abril de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5072"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005072
 

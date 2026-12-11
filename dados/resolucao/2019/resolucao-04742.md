@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4742"
+id: "bcb:resolucao:4742"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4742"
 titulo: "Resolução N° 4.742"
-data_publicacao: "2019-08-29"
+data: "2019-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta normas a serem aplicadas às operações contratadas no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4742"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-29"
 ementa: "Ajusta normas a serem aplicadas às operações contratadas no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4742"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.742
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4220"
+id: "bcb:resolucao:4220"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4220"
 titulo: "Resolução Nº 4.220"
-data_publicacao: "2013-04-30"
+data: "2013-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a composição de dívidas referentes às prestações, com vencimento em 2012, 2013 e 2014, de operações de crédito rural de investimento contratadas, com recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), por produtores rurais que tiveram prejuízos em decorrência da estiagem na área de atuação da Superintendência do Desenvolvimento do Nordeste (Sudene)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4220"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-30"
 ementa: "Autoriza a composição de dívidas referentes às prestações, com vencimento em 2012, 2013 e 2014, de operações de crédito rural de investimento contratadas, com recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), por produtores rurais que tiveram prejuízos em decorrência da estiagem na área de atuação da Superintendência do Desenvolvimento do Nordeste (Sudene)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4220"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.220
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3975"
+id: "bcb:resolucao:3975"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3975"
 titulo: "Resolução Nº 3.975"
-data_publicacao: "2011-05-27"
+data: "2011-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a concessão de crédito ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé), destinado ao financiamento da recuperação de lavouras de café afetadas por chuva de granizo entre 1º de outubro de 2010 e 31 de maio de 2011, observadas as condições gerais de financiamento com recursos desse Fundo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3975"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-05-27"
 ementa: "Autoriza a concessão de crédito ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé), destinado ao financiamento da recuperação de lavouras de café afetadas por chuva de granizo entre 1º de outubro de 2010 e 31 de maio de 2011, observadas as condições gerais de financiamento com recursos desse Fundo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3975"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.975
 

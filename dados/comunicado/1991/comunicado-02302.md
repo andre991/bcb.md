@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2302"
+id: "bcb:comunicado:2302"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2302"
 titulo: "COMUNICADO N. 002302"
-data_publicacao: "1991-02-04"
+data: "1991-02-04"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA ALTERACAO NO CRITERIO DE DI- VULGACAO DA TAXA REFERENCIAL DAS LETRAS FINANCEIRAS DO TESOURO - LFT."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2302"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-04"
 ementa: "COMUNICA ALTERACAO NO CRITERIO DE DI- VULGACAO DA TAXA REFERENCIAL DAS LETRAS FINANCEIRAS DO TESOURO - LFT."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2302"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002302
 

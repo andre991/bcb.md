@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2368"
+id: "bcb:comunicado:2368"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2368"
 titulo: "COMUNICADO N. 002368"
-data_publicacao: "1991-04-17"
+data: "1991-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA INSTRUCOES COMPLEMENTARES PARA RECOLHIMENTO DE CEDULAS DE VALOR EQUIVA- LENTE A CR$ 0,50 (EFIGIE DE VILLA LOBOS), CR$ 1,00 (MACHADO DE ASSIS), CR$ 5,00 (CANDIDO PORTINARI) E CR$ 10,00 (CARLOS CHAGAS)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2368"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-17"
 ementa: "COMUNICA INSTRUCOES COMPLEMENTARES PARA RECOLHIMENTO DE CEDULAS DE VALOR EQUIVA- LENTE A CR$ 0,50 (EFIGIE DE VILLA LOBOS), CR$ 1,00 (MACHADO DE ASSIS), CR$ 5,00 (CANDIDO PORTINARI) E CR$ 10,00 (CARLOS CHAGAS)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2368"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002368
 

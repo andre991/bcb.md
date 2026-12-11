@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18296"
+id: "bcb:comunicado:18296"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18296"
 titulo: "COMUNICADO N. 018296"
-data_publicacao: "2009-04-06"
+data: "2009-04-06"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18296"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-06"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18296"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018296
 

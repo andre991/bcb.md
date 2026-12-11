@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2249"
+id: "bcb:carta-circular:2249"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2249"
 titulo: "Carta Circular Nº 2.249"
-data_publicacao: "1992-01-14"
+data: "1992-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "MERCADO DE CAMBIO DE TAXAS FLUTUANTES ATUALIZACAO N. 17. ESCLARECE QUANTO AO USO DOS BOLETOS DE COMPRA E VENDA NAS OPERACOES ENTRE INSTITUICOES CREDENCIADAS - INTERBANCARIO/INTERINSTITUICOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2249"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-14"
 ementa: "MERCADO DE CAMBIO DE TAXAS FLUTUANTES ATUALIZACAO N. 17. ESCLARECE QUANTO AO USO DOS BOLETOS DE COMPRA E VENDA NAS OPERACOES ENTRE INSTITUICOES CREDENCIADAS - INTERBANCARIO/INTERINSTITUICOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2249"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.249
 

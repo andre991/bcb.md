@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36321"
+id: "bcb:comunicado:36321"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36321"
 titulo: "Comunicado N° 36.321"
-data_publicacao: "2020-10-27"
+data: "2020-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36321"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-27"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36321"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.321
 

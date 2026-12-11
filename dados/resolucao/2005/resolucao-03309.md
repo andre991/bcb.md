@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3309"
+id: "bcb:resolucao:3309"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3309"
 titulo: "Resolução Nº 3.309"
-data_publicacao: "2005-08-31"
+data: "2005-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a certificação de empregados das cooperativas de crédito e sobre a atuação dessas instituições na distribuição de cotas de fundos de investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3309"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-08-31"
 ementa: "Dispõe sobre a certificação de empregados das cooperativas de crédito e sobre a atuação dessas instituições na distribuição de cotas de fundos de investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3309"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.309
 

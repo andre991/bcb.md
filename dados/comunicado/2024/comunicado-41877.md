@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41877"
+id: "bcb:comunicado:41877"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41877"
 titulo: "Comunicado N° 41.877"
-data_publicacao: "2024-07-17"
+data: "2024-07-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga pedido de cancelamento da autorização para funcionamento da Mega Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41877"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-07-17"
 ementa: "Divulga pedido de cancelamento da autorização para funcionamento da Mega Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41877"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.877
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18333"
+id: "bcb:comunicado:18333"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18333"
 titulo: "COMUNICADO N. 018333"
-data_publicacao: "2009-04-14"
+data: "2009-04-14"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica publicação de nova versão do Manual Técnico da Rede do Sistema Finan- ceiro Nacional."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18333"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-14"
 ementa: "Comunica publicação de nova versão do Manual Técnico da Rede do Sistema Finan- ceiro Nacional."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18333"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018333
 

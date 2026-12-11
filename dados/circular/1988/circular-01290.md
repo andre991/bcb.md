@@ -1,15 +1,20 @@
 ---
-id: "circular-1290"
+id: "bcb:circular:1290"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1290"
 titulo: "Circular Nº 1.290"
-data_publicacao: "1988-02-08"
+data: "1988-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Manual de Crédito Rural (MCR), cancelando os capítulos \"7 - Controles\", \"8 - Operações\", \"9 - Créditos de Custeio\", \"10 - Créditos de Investimento\" e \"11 - Créditos de Comercialização\", que passam a integrar novos capítulos ora divulgados."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1290"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-02-08"
 ementa: "Altera o Manual de Crédito Rural (MCR), cancelando os capítulos \"7 - Controles\", \"8 - Operações\", \"9 - Créditos de Custeio\", \"10 - Créditos de Investimento\" e \"11 - Créditos de Comercialização\", que passam a integrar novos capítulos ora divulgados."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1290"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.290
 

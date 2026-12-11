@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11575"
+id: "bcb:comunicado:11575"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11575"
 titulo: "COMUNICADO N. 011575"
-data_publicacao: "2003-11-05"
+data: "2003-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de participação do controle societário da Bancom Sociedade Corretora de Câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11575"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-11-05"
 ementa: "Divulga Declaração de Propósito de participação do controle societário da Bancom Sociedade Corretora de Câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11575"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011575
 

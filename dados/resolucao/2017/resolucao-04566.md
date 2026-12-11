@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4566"
+id: "bcb:resolucao:4566"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4566"
 titulo: "Resolução N° 4.566"
-data_publicacao: "2017-04-27"
+data: "2017-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o § 4º dos arts. 9º-N e 9º-S da Resolução nº 2.827, de 30 de março 2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4566"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-04-27"
 ementa: "Altera o § 4º dos arts. 9º-N e 9º-S da Resolução nº 2.827, de 30 de março 2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4566"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.566
 

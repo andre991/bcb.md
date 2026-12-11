@@ -1,15 +1,20 @@
 ---
-id: "circular-492"
+id: "bcb:circular:492"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "492"
 titulo: "Circular Nº 492"
-data_publicacao: "1980-01-07"
+data: "1980-01-07"
 orgao: "Banco Central do Brasil"
+resumo: "RESERVAS BANCARIAS - PROVIDENCIAS PARA CRIACAO DE UMA UNICA CONTA DE RESERVA DOS BANCOS COMERCIAIS, BANCOS DE DESENVOLVIMENTO E CAIXAS ECONOMICAS PARA MOVIMENTO DE RECURSOS JUNTO AO BANCO CENTRAL E IMPLEMENTACAO DO CHEQUE BANCO CENTRAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=492"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-01-07"
 ementa: "RESERVAS BANCARIAS - PROVIDENCIAS PARA CRIACAO DE UMA UNICA CONTA DE RESERVA DOS BANCOS COMERCIAIS, BANCOS DE DESENVOLVIMENTO E CAIXAS ECONOMICAS PARA MOVIMENTO DE RECURSOS JUNTO AO BANCO CENTRAL E IMPLEMENTACAO DO CHEQUE BANCO CENTRAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=492"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 492
 

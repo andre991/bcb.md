@@ -1,15 +1,20 @@
 ---
-id: "circular-3166"
+id: "bcb:circular:3166"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3166"
 titulo: "Circular Nº 3.166"
-data_publicacao: "2002-12-04"
+data: "2002-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a data-base de início para remessa de informações ao sistema Central de Risco de Crédito de cooperativas de crédito e sociedades de crédito ao microempreendedor."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3166"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-04"
 ementa: "Altera a data-base de início para remessa de informações ao sistema Central de Risco de Crédito de cooperativas de crédito e sociedades de crédito ao microempreendedor."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3166"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.166
 

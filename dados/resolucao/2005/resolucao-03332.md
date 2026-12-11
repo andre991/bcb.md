@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3332"
+id: "bcb:resolucao:3332"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3332"
 titulo: "Resolução Nº 3.332"
-data_publicacao: "2005-12-22"
+data: "2005-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a prestação de serviços de auditoria independente para as instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e para as câmaras e prestadores de serviços de compensação e de liquidação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3332"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-12-22"
 ementa: "Dispõe sobre a prestação de serviços de auditoria independente para as instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e para as câmaras e prestadores de serviços de compensação e de liquidação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3332"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.332
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9568"
+id: "bcb:comunicado:9568"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9568"
 titulo: "COMUNICADO N. 009568"
-data_publicacao: "2002-06-03"
+data: "2002-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as instituicoes financeiras e bolsas de valores solicitacao da Agencia Nacional de Saude Suplementar, referente a indisponibilidade de bens de administrado- res da MED PROG Medicina Programada Ltda. - Em liquidacao extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9568"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-03"
 ementa: "Transmite as instituicoes financeiras e bolsas de valores solicitacao da Agencia Nacional de Saude Suplementar, referente a indisponibilidade de bens de administrado- res da MED PROG Medicina Programada Ltda. - Em liquidacao extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9568"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009568
 

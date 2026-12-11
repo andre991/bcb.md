@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29558"
+id: "bcb:comunicado:29558"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29558"
 titulo: "Comunicado N° 29.558"
-data_publicacao: "2016-06-02"
+data: "2016-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Avista S.A. Crédito Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29558"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-06-02"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Avista S.A. Crédito Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29558"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.558
 

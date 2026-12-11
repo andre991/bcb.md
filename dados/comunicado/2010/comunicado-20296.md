@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20296"
+id: "bcb:comunicado:20296"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20296"
 titulo: "COMUNICADO N. 020296"
-data_publicacao: "2010-11-09"
+data: "2010-11-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Estrela Mineira S/A Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20296"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-09"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Estrela Mineira S/A Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20296"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020296
 

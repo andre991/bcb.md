@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6861"
+id: "bcb:comunicado:6861"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6861"
 titulo: "COMUNICADO N. 006861"
-data_publicacao: "1999-07-21"
+data: "1999-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financeiras Bolsas de Valores comunicacao de autoridade judiciaria referente a ex- administrador da Comind S.A. Distribuidora de Titulos e Valores Mobiliarios."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6861"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-07-21"
 ementa: "Transmite as Instituicoes Financeiras Bolsas de Valores comunicacao de autoridade judiciaria referente a ex- administrador da Comind S.A. Distribuidora de Titulos e Valores Mobiliarios."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6861"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006861
 

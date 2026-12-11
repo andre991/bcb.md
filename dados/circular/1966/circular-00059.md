@@ -1,15 +1,20 @@
 ---
-id: "circular-59"
+id: "bcb:circular:59"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "59"
 titulo: "Circular Nº 59"
-data_publicacao: "1966-12-08"
+data: "1966-12-08"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUICAO DE SISTEMA DE ASSISTENCIA AS SOCIEDADES DE CREDITO E FINANCIAMENTO - A ASSISTENCIA A SER CONCEDIDA AS FINANCEIRAS SERA LIMITADA AO VALOR TOTAL DO CAPITAL SOCIAL E RESERVAS - RECOLHIMENTO, PELO BANCO CENTRAL, DE 10% DO MONTANTE DO ATIVO, 10% DO DISPONIVEL DAS SOCIEDADES, DANDO A ESSES DEPOSITOS LIVRE MOVIMENTACAO, DESDE QUE MANTIDO PERMANENTEMENTE O PERCENTUAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=59"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-12-08"
 ementa: "INSTITUICAO DE SISTEMA DE ASSISTENCIA AS SOCIEDADES DE CREDITO E FINANCIAMENTO - A ASSISTENCIA A SER CONCEDIDA AS FINANCEIRAS SERA LIMITADA AO VALOR TOTAL DO CAPITAL SOCIAL E RESERVAS - RECOLHIMENTO, PELO BANCO CENTRAL, DE 10% DO MONTANTE DO ATIVO, 10% DO DISPONIVEL DAS SOCIEDADES, DANDO A ESSES DEPOSITOS LIVRE MOVIMENTACAO, DESDE QUE MANTIDO PERMANENTEMENTE O PERCENTUAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=59"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 59
 

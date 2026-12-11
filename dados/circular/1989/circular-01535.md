@@ -1,15 +1,20 @@
 ---
-id: "circular-1535"
+id: "bcb:circular:1535"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1535"
 titulo: "Circular Nº 1.535"
-data_publicacao: "1989-09-25"
+data: "1989-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o verso do documento 1 do MNI 16/8, objetivando o aperfeiçoamento do modelo-padrão do cheque."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1535"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-09-25"
 ementa: "Altera o verso do documento 1 do MNI 16/8, objetivando o aperfeiçoamento do modelo-padrão do cheque."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1535"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.535
 

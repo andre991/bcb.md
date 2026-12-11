@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37200"
+id: "bcb:comunicado:37200"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37200"
 titulo: "Comunicado N° 37.200"
-data_publicacao: "2021-05-28"
+data: "2021-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituição financeira sediada no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37200"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-05-28"
 ementa: "Divulga nome de representante de instituição financeira sediada no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37200"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.200
 

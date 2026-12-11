@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7826"
+id: "bcb:comunicado:7826"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7826"
 titulo: "COMUNICADO N. 007826"
-data_publicacao: "2000-09-05"
+data: "2000-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de representantes de instituicoes financeiras ou assemelhadas sediadas no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7826"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-09-05"
 ementa: "Divulga nomes de representantes de instituicoes financeiras ou assemelhadas sediadas no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7826"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007826
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-724"
+id: "bcb:instrucao-normativa-bcb:724"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "724"
 titulo: "Instrução Normativa BCB N° 724"
-data_publicacao: "2026-04-16"
+data: "2026-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 7.0 do Manual de Escopo de Dados e Serviços do Open Finance."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=724"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-16"
 ementa: "Divulga a versão 7.0 do Manual de Escopo de Dados e Serviços do Open Finance."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=724"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 724
 

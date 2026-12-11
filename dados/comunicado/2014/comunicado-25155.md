@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25155"
+id: "bcb:comunicado:25155"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25155"
 titulo: "Comunicado Nº 25.155"
-data_publicacao: "2014-01-22"
+data: "2014-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no MSB Bank S.A. Banco de Câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25155"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-01-22"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no MSB Bank S.A. Banco de Câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25155"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.155
 

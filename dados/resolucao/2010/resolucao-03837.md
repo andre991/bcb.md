@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3837"
+id: "bcb:resolucao:3837"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3837"
 titulo: "Resolução Nº 3.837"
-data_publicacao: "2010-02-25"
+data: "2010-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o estabelecimento de alíquotas de adicional do Programa de Garantia da Atividade Agropecuária (Proagro) para enquadramento de operações de custeio agrícola de cacau, eucalipto, mamão, maracujá, milho safrinha consorciado com braquiária e pinus."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3837"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-02-25"
 ementa: "Dispõe sobre o estabelecimento de alíquotas de adicional do Programa de Garantia da Atividade Agropecuária (Proagro) para enquadramento de operações de custeio agrícola de cacau, eucalipto, mamão, maracujá, milho safrinha consorciado com braquiária e pinus."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3837"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.837
 

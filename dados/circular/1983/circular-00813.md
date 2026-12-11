@@ -1,15 +1,20 @@
 ---
-id: "circular-813"
+id: "bcb:circular:813"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "813"
 titulo: "Circular Nº 813"
-data_publicacao: "1983-09-01"
+data: "1983-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica aprovação, para adoção obrigatória, até o balanço de 31/12/83, da reedição do Plano Contábil dos Bancos Comerciais (Coban), que passa a constituir o volume autônomo do Manual de Normas e Instruções (MNI)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=813"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-09-01"
 ementa: "Comunica aprovação, para adoção obrigatória, até o balanço de 31/12/83, da reedição do Plano Contábil dos Bancos Comerciais (Coban), que passa a constituir o volume autônomo do Manual de Normas e Instruções (MNI)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=813"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 813
 

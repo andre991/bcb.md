@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29530"
+id: "bcb:comunicado:29530"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29530"
 titulo: "Comunicado N° 29.530"
-data_publicacao: "2016-05-25"
+data: "2016-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Economia e Crédito de Livre Admissão da Serra da Cantareira Sicoob Cantareira."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29530"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-05-25"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Economia e Crédito de Livre Admissão da Serra da Cantareira Sicoob Cantareira."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29530"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.530
 

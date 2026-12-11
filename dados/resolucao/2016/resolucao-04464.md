@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4464"
+id: "bcb:resolucao:4464"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4464"
 titulo: "Resolução N° 4.464"
-data_publicacao: "2016-02-11"
+data: "2016-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.932, de 16 de dezembro de 2010, que consolida as normas sobre direcionamento dos recursos captados em depósitos de poupança pelas entidades integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4464"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-02-11"
 ementa: "Altera a Resolução nº 3.932, de 16 de dezembro de 2010, que consolida as normas sobre direcionamento dos recursos captados em depósitos de poupança pelas entidades integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4464"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.464
 

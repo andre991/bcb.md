@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9307"
+id: "bcb:comunicado:9307"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9307"
 titulo: "COMUNICADO N. 009307"
-data_publicacao: "2002-03-08"
+data: "2002-03-08"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alteração na forma do repasse de arrecadação para o Instituto Nacional do Seguro Social - INSS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9307"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-08"
 ementa: "Comunica alteração na forma do repasse de arrecadação para o Instituto Nacional do Seguro Social - INSS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9307"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009307
 

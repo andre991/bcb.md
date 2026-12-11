@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1137"
+id: "bcb:resolucao:1137"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1137"
 titulo: "Resolução Nº 1.137"
-data_publicacao: "1986-06-05"
+data: "1986-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - PRECOS MINIMOS - PARCELAMENTO DOS PAGAMENTOS EFETUADOS PELO GOVERNO FEDERAL NAS OPERACOES DE AGF DIRETA DE MILHO, ARROZ, ALGODAO E SOJA - SAFRA 1985/1986 DAS REGIOES SUL, SUDESTE E CENTRO-OESTE E DA SAFRA 1986 DAS REGIOES NORTE E NORDESTE - ESQUEMA DE PARCELAMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1137"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-06-05"
 ementa: "CREDITO RURAL - PRECOS MINIMOS - PARCELAMENTO DOS PAGAMENTOS EFETUADOS PELO GOVERNO FEDERAL NAS OPERACOES DE AGF DIRETA DE MILHO, ARROZ, ALGODAO E SOJA - SAFRA 1985/1986 DAS REGIOES SUL, SUDESTE E CENTRO-OESTE E DA SAFRA 1986 DAS REGIOES NORTE E NORDESTE - ESQUEMA DE PARCELAMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1137"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.137
 

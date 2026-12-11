@@ -1,15 +1,20 @@
 ---
-id: "resolucao-691"
+id: "bcb:resolucao:691"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "691"
 titulo: "Resolução Nº 691"
-data_publicacao: "1981-04-29"
+data: "1981-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "EXTINCAO DO IMPOSTO DE EXPORTACAO INCIDENTE SOBRE AS VENDAS DE CAFE VERDE PARA O MERCADO EXTERNO - ALINEAS \"A\" E \"D\", DO ITEM IV DA RESOLUCAO 592, DE 07/12/79."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=691"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-04-29"
 ementa: "EXTINCAO DO IMPOSTO DE EXPORTACAO INCIDENTE SOBRE AS VENDAS DE CAFE VERDE PARA O MERCADO EXTERNO - ALINEAS \"A\" E \"D\", DO ITEM IV DA RESOLUCAO 592, DE 07/12/79."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=691"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 691
 

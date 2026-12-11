@@ -1,15 +1,20 @@
 ---
-id: "circular-1726"
+id: "bcb:circular:1726"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1726"
 titulo: "Circular Nº 1.726"
-data_publicacao: "1990-05-11"
+data: "1990-05-11"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - SISTEMA FINANCEIRO DA HABITACAO - TRANSFERENCIA DE FINANCIAMENTOS E QUITACAO DE SALDO DEVEDOR - ATUALIZACAO \"PRO RATA DIE\" DO SALDO DEVEDOR CONTABIL E DA PRESTACAO DO FINANCIAMENTO - QUE SEJA EFETUADA COM BASE NOS INDICES QUE CORRIGIRAO OS SALDOS DAS CONTAS DE DEPOSITOS DE POUPANCA NO MES EM QUE SE VERIFICAR A REFERIDA QUITACAO OU TRANSFERENCIA - LEI 8004, DE 14/03/90 - REGULAMENTACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1726"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-11"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - SISTEMA FINANCEIRO DA HABITACAO - TRANSFERENCIA DE FINANCIAMENTOS E QUITACAO DE SALDO DEVEDOR - ATUALIZACAO \"PRO RATA DIE\" DO SALDO DEVEDOR CONTABIL E DA PRESTACAO DO FINANCIAMENTO - QUE SEJA EFETUADA COM BASE NOS INDICES QUE CORRIGIRAO OS SALDOS DAS CONTAS DE DEPOSITOS DE POUPANCA NO MES EM QUE SE VERIFICAR A REFERIDA QUITACAO OU TRANSFERENCIA - LEI 8004, DE 14/03/90 - REGULAMENTACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1726"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.726
 

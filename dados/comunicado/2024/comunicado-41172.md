@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41172"
+id: "bcb:comunicado:41172"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41172"
 titulo: "Comunicado N° 41.172"
-data_publicacao: "2024-01-25"
+data: "2024-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) SHPP Brasil Sociedade de Crédito, Financiamento e Investimento S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41172"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-01-25"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) SHPP Brasil Sociedade de Crédito, Financiamento e Investimento S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41172"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.172
 

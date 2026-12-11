@@ -1,15 +1,20 @@
 ---
-id: "circular-1772"
+id: "bcb:circular:1772"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1772"
 titulo: "Circular Nº 1.772"
-data_publicacao: "1990-07-09"
+data: "1990-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "CIRCULARES 1663, DE 11/04/90, 1687, DE 18/04/90, 1759, DE 15/06/90 E 1765, DE 26/06/90 - ALTERACAO DA DATA DE VIGENCIA DA ATUALIZACAO DO LIMITE DE DEFICIENCIA EM CRUZADOS NOVOS, A PARTIR DA DATA-BASE DE CALCULO. ATUALIZACAO DIARIA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1772"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-09"
 ementa: "CIRCULARES 1663, DE 11/04/90, 1687, DE 18/04/90, 1759, DE 15/06/90 E 1765, DE 26/06/90 - ALTERACAO DA DATA DE VIGENCIA DA ATUALIZACAO DO LIMITE DE DEFICIENCIA EM CRUZADOS NOVOS, A PARTIR DA DATA-BASE DE CALCULO. ATUALIZACAO DIARIA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1772"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.772
 

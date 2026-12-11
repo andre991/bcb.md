@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1206"
+id: "bcb:ato-do-presidente:1206"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1206"
 titulo: "ATO-PRESI N. 001206"
-data_publicacao: "2011-10-25"
+data: "2011-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "Art. 1º Fica decretada, por extensão, a liquidação extrajudicial da Morada Viagens e Turismo Ltda., CNPJ 33.933.789/0001 -92, com sede na cidade do Rio de Janeiro (RJ), ora sob o regime de intervenção decretado pelo Ato Presi nº 1.186, de 28 de abril de 2011, publicado no Diário Oficial da União de 29 de abril de 2011."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1206"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-10-25"
 ementa: "Art. 1º Fica decretada, por extensão, a liquidação extrajudicial da Morada Viagens e Turismo Ltda., CNPJ 33.933.789/0001 -92, com sede na cidade do Rio de Janeiro (RJ), ora sob o regime de intervenção decretado pelo Ato Presi nº 1.186, de 28 de abril de 2011, publicado no Diário Oficial da União de 29 de abril de 2011."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1206"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001206
 

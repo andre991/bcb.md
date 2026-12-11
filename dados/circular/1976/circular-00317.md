@@ -1,15 +1,20 @@
 ---
-id: "circular-317"
+id: "bcb:circular:317"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "317"
 titulo: "Circular Nº 317"
-data_publicacao: "1976-12-01"
+data: "1976-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "IMOBILIZACOES BANCARIAS - NORMAS VISANDO A RACIONALIZACAO DE SERVICOS - RESOLUCAO 108."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=317"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-12-01"
 ementa: "IMOBILIZACOES BANCARIAS - NORMAS VISANDO A RACIONALIZACAO DE SERVICOS - RESOLUCAO 108."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=317"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 317
 

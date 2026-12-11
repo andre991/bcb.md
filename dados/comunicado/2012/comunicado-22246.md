@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22246"
+id: "bcb:comunicado:22246"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22246"
 titulo: "Comunicado Nº 22.246"
-data_publicacao: "2012-04-05"
+data: "2012-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banif - Banco Internacional do Funchal (BrasiL), S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22246"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-05"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banif - Banco Internacional do Funchal (BrasiL), S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22246"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.246
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5338"
+id: "bcb:comunicado:5338"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5338"
 titulo: "COMUNICADO N. 005338"
-data_publicacao: "1996-10-21"
+data: "1996-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite, as Instituicoes Finan- ceiras e Bolsas de Valores, soli- citacao de autoridade judiciaria."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5338"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-10-21"
 ementa: "Transmite, as Instituicoes Finan- ceiras e Bolsas de Valores, soli- citacao de autoridade judiciaria."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5338"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005338
 

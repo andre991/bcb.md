@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2077"
+id: "bcb:resolucao:2077"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2077"
 titulo: "Resolução Nº 2.077"
-data_publicacao: "1994-06-06"
+data: "1994-06-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o item II do art. 1º e os arts. 2º, 4º, 5º e 6º da Resolução nº 1.693, de 26.03.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2077"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-06"
 ementa: "Altera o item II do art. 1º e os arts. 2º, 4º, 5º e 6º da Resolução nº 1.693, de 26.03.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2077"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.077
 

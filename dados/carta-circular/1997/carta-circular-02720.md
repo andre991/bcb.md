@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2720"
+id: "bcb:carta-circular:2720"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2720"
 titulo: "Carta Circular Nº 2.720"
-data_publicacao: "1997-02-13"
+data: "1997-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "Cria no COSIF atributos para as companhias hipotecárias e agências de fomento ou de desenvolvimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2720"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-13"
 ementa: "Cria no COSIF atributos para as companhias hipotecárias e agências de fomento ou de desenvolvimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2720"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.720
 

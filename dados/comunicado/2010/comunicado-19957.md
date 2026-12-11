@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19957"
+id: "bcb:comunicado:19957"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19957"
 titulo: "COMUNICADO N. 019957"
-data_publicacao: "2010-07-26"
+data: "2010-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de agência de turismo cuja autorização para operar no mercado de câmbio expirar-se-á em 22 de agosto de 2010."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19957"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-26"
 ementa: "Divulga nome de agência de turismo cuja autorização para operar no mercado de câmbio expirar-se-á em 22 de agosto de 2010."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19957"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019957
 

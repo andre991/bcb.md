@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13894"
+id: "bcb:comunicado:13894"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13894"
 titulo: "COMUNICADO N. 013894"
-data_publicacao: "2005-11-24"
+data: "2005-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Santo Antonio do Monte Ltda., - Credimonte, em transformação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13894"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-11-24"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Santo Antonio do Monte Ltda., - Credimonte, em transformação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13894"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013894
 

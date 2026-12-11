@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17897"
+id: "bcb:comunicado:17897"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17897"
 titulo: "COMUNICADO N. 017897"
-data_publicacao: "2009-01-09"
+data: "2009-01-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa nomeada para cargo de administração em Administradora de Consórcio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17897"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-01-09"
 ementa: "Divulga nome aprovado de pessoa nomeada para cargo de administração em Administradora de Consórcio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17897"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017897
 

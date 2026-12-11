@@ -1,15 +1,20 @@
 ---
-id: "circular-3805"
+id: "bcb:circular:3805"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3805"
 titulo: "Circular N° 3.805"
-data_publicacao: "2016-07-29"
+data: "2016-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.787, de 17 de março de 2016, que dispõe sobre assuntos de competência do Banco Central do Brasil relacionados à regulamentação da Lei nº 13.254, de 13 de janeiro de 2016, que trata do Regime Especial de Regularização Cambial e Tributária (RERCT)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3805"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-07-29"
 ementa: "Altera a Circular nº 3.787, de 17 de março de 2016, que dispõe sobre assuntos de competência do Banco Central do Brasil relacionados à regulamentação da Lei nº 13.254, de 13 de janeiro de 2016, que trata do Regime Especial de Regularização Cambial e Tributária (RERCT)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3805"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.805
 

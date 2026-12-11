@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4044"
+id: "bcb:resolucao:4044"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4044"
 titulo: "Resolução Nº 4.044"
-data_publicacao: "2011-12-15"
+data: "2011-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera condições para a concessão de crédito agroindustrial destinado à industrialização da cana-de-açúcar nos Biomas Amazônia e Pantanal e Bacia do Alto Paraguai, entre outras áreas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4044"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-15"
 ementa: "Altera condições para a concessão de crédito agroindustrial destinado à industrialização da cana-de-açúcar nos Biomas Amazônia e Pantanal e Bacia do Alto Paraguai, entre outras áreas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4044"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.044
 

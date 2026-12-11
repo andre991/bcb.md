@@ -1,15 +1,20 @@
 ---
-id: "circular-618"
+id: "bcb:circular:618"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "618"
 titulo: "Circular Nº 618"
-data_publicacao: "1981-03-30"
+data: "1981-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "RECURSOS OBRIGATORIOS - COMPENSACAO DA DEFICIENCIA PELO ACRESCIMO NO MES SEGUINTE, QUE SERA COMPUTADO PARA OS EFEITOS DOS RECOLHIMENTOS PREVISTOS NO MCR 18-1-8."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=618"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-03-30"
 ementa: "RECURSOS OBRIGATORIOS - COMPENSACAO DA DEFICIENCIA PELO ACRESCIMO NO MES SEGUINTE, QUE SERA COMPUTADO PARA OS EFEITOS DOS RECOLHIMENTOS PREVISTOS NO MCR 18-1-8."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=618"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 618
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-223"
+id: "bcb:instrucao-normativa-bcb:223"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "223"
 titulo: "Instrução Normativa BCB N° 223"
-data_publicacao: "2021-12-28"
+data: "2021-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos de solicitações de autorização para classificação diversa na carteira de negociação quando do reconhecimento contábil inicial, para reclassificação de uma operação específica para a carteira bancária ou para a carteira de negociação e para a constituição de mesa de operações dedicada ao registro de transferências internas de riscos com efeitos no requerimento de capital, de que tratam a Resolução nº 4.557, de 23 de fevereiro de 2017, e a Resolução BCB nº 111, de 6 de julho de 2021."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=223"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-28"
 ementa: "Dispõe sobre os procedimentos de solicitações de autorização para classificação diversa na carteira de negociação quando do reconhecimento contábil inicial, para reclassificação de uma operação específica para a carteira bancária ou para a carteira de negociação e para a constituição de mesa de operações dedicada ao registro de transferências internas de riscos com efeitos no requerimento de capital, de que tratam a Resolução nº 4.557, de 23 de fevereiro de 2017, e a Resolução BCB nº 111, de 6 de julho de 2021."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=223"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 223
 

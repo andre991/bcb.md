@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-701"
+id: "bcb:instrucao-normativa-bcb:701"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "701"
 titulo: "Instrução Normativa BCB N° 701"
-data_publicacao: "2026-01-22"
+data: "2026-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece a forma de comunicação e os requisitos mínimos a serem observados na elaboração, por empresa qualificada independente, de certificação técnica que acompanha a comunicação de interesse em prestar serviços de ativos virtuais no País, de que trata a Resolução BCB nº 520, de 10 de novembro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=701"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-01-22"
 ementa: "Estabelece a forma de comunicação e os requisitos mínimos a serem observados na elaboração, por empresa qualificada independente, de certificação técnica que acompanha a comunicação de interesse em prestar serviços de ativos virtuais no País, de que trata a Resolução BCB nº 520, de 10 de novembro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=701"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 701
 

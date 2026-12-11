@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32905"
+id: "bcb:comunicado:32905"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32905"
 titulo: "Comunicado N° 32.905"
-data_publicacao: "2018-12-18"
+data: "2018-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 15, 16 e 17 de dezembro de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32905"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-12-18"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 15, 16 e 17 de dezembro de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32905"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.905
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-211"
+id: "bcb:ato-de-diretor:211"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "211"
 titulo: "ATO-DE-DIRETOR N. 000211"
-data_publicacao: "2002-08-30"
+data: "2002-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUÉRITO na empresa ADMINISTRADORA DE CONSÓRCIO ALBUQUERQUE S/C LTDA. - Em liquidação extrajudicial - (CNPJ 01.230.473/0001-48), com sede em Anápolis (GO), COMISSÃO composta por RAIMUNDO NONATO ALMEIDA FILHO (matrícula 8.393.928-8), na função de Presidente, PAULO CÉSAR PEREIRA DINIZ (matrícula 8.077.050-9), na função de Relator, e THERESE EL KHOURI (matrícula 9.324.404-5), como Secretária, todos funcionários do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=211"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-30"
 ementa: "nomear, para proceder a INQUÉRITO na empresa ADMINISTRADORA DE CONSÓRCIO ALBUQUERQUE S/C LTDA. - Em liquidação extrajudicial - (CNPJ 01.230.473/0001-48), com sede em Anápolis (GO), COMISSÃO composta por RAIMUNDO NONATO ALMEIDA FILHO (matrícula 8.393.928-8), na função de Presidente, PAULO CÉSAR PEREIRA DINIZ (matrícula 8.077.050-9), na função de Relator, e THERESE EL KHOURI (matrícula 9.324.404-5), como Secretária, todos funcionários do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=211"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000211
 

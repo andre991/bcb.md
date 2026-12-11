@@ -1,15 +1,20 @@
 ---
-id: "circular-389"
+id: "bcb:circular:389"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "389"
 titulo: "Circular Nº 389"
-data_publicacao: "1978-08-11"
+data: "1978-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "EMPRESTIMOS EXTERNOS - RESOLUCAO 479, DE 29/06/78 - RETENCAO DO CONTRAVALOR EM CRUZEIROS - ELEVACAO DO PRAZO PARA LIBERACAO DOS DEPOSITOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=389"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-08-11"
 ementa: "EMPRESTIMOS EXTERNOS - RESOLUCAO 479, DE 29/06/78 - RETENCAO DO CONTRAVALOR EM CRUZEIROS - ELEVACAO DO PRAZO PARA LIBERACAO DOS DEPOSITOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=389"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 389
 

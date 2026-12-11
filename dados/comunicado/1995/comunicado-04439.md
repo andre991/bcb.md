@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4439"
+id: "bcb:comunicado:4439"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4439"
 titulo: "COMUNICADO N. 004439"
-data_publicacao: "1995-02-07"
+data: "1995-02-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais - TR relativas aos dias 04, 05 e 06 de fevereiro de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4439"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-02-07"
 ementa: "Divulga as taxas referenciais - TR relativas aos dias 04, 05 e 06 de fevereiro de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4439"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004439
 

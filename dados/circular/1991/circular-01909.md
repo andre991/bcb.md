@@ -1,15 +1,20 @@
 ---
-id: "circular-1909"
+id: "bcb:circular:1909"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1909"
 titulo: "Circular Nº 1.909"
-data_publicacao: "1991-02-27"
+data: "1991-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - DEFINICAO DE REGRAS PARA CALCULO E AJUSTAMENTO DOS DEPOSITOS DOS FUNDOS DE APLICACAO FINANCEIRA (FUNDAO) E PARA REMESSA DE INFORMACOES AO BANCO CENTRAL - REGULAMENTACAO DA RESOLUCAO 1787, 01/02/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1909"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-27"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - DEFINICAO DE REGRAS PARA CALCULO E AJUSTAMENTO DOS DEPOSITOS DOS FUNDOS DE APLICACAO FINANCEIRA (FUNDAO) E PARA REMESSA DE INFORMACOES AO BANCO CENTRAL - REGULAMENTACAO DA RESOLUCAO 1787, 01/02/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1909"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.909
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1999"
+id: "bcb:circular:1999"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1999"
 titulo: "Circular Nº 1.999"
-data_publicacao: "1991-08-01"
+data: "1991-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "DISCIPLINA A CONTRATAÇÃO DE OPERAÇÕES DE COMPRA E VENDA DE MOEDA ESTRANGEIRA, NO MERCADO DE CÂMBIO DE TAXAS LIVRES, COM O BANCO CENTRAL DO BRASIL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1999"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-01"
 ementa: "DISCIPLINA A CONTRATAÇÃO DE OPERAÇÕES DE COMPRA E VENDA DE MOEDA ESTRANGEIRA, NO MERCADO DE CÂMBIO DE TAXAS LIVRES, COM O BANCO CENTRAL DO BRASIL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1999"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.999
 

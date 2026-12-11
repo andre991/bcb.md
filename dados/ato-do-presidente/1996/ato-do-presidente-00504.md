@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-504"
+id: "bcb:ato-do-presidente:504"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "504"
 titulo: "ATO-PRESI N. 000504"
-data_publicacao: "1996-04-17"
+data: "1996-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do B F I - BANCO DE FINANCIAMENTO INTERNACIONAL S.A. (CGC n. 31.136.708/0001-06), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=504"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-04-17"
 ementa: "I - decretar a liquidacao extrajudicial do B F I - BANCO DE FINANCIAMENTO INTERNACIONAL S.A. (CGC n. 31.136.708/0001-06), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=504"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000504
 

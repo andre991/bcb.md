@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-804"
+id: "bcb:ato-do-presidente:804"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "804"
 titulo: "ATO-PRESI N. 000804"
-data_publicacao: "1998-05-15"
+data: "1998-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do BANCO BMD S.A. (CGC n. 60.892.304/0001-32), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=804"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-05-15"
 ementa: "I - decretar a liquidacao extrajudicial do BANCO BMD S.A. (CGC n. 60.892.304/0001-32), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=804"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000804
 

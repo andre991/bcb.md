@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4499"
+id: "bcb:comunicado:4499"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4499"
 titulo: "COMUNICADO N. 004499"
-data_publicacao: "1995-03-14"
+data: "1995-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais - TR relativas aos dias 11, 12 e 13 de mar¦o."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4499"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-14"
 ementa: "Divulga as taxas referenciais - TR relativas aos dias 11, 12 e 13 de mar¦o."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4499"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004499
 

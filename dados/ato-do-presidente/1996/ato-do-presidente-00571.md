@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-571"
+id: "bcb:ato-do-presidente:571"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "571"
 titulo: "ATO-PRESI N. 000571"
-data_publicacao: "1996-09-19"
+data: "1996-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada, a partir desta data, a liquidacao extrajudicial a que foi submetido, por Ato de 21.01.91, publicado no Diario Oficial da Uniao de 23.01.91, o BANCO GRANDE RIO S.A. (CGC n. 29.030.467/0001-66), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=571"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-09-19"
 ementa: "I - declarar cessada, a partir desta data, a liquidacao extrajudicial a que foi submetido, por Ato de 21.01.91, publicado no Diario Oficial da Uniao de 23.01.91, o BANCO GRANDE RIO S.A. (CGC n. 29.030.467/0001-66), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=571"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000571
 

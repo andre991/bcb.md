@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5744"
+id: "bcb:comunicado:5744"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5744"
 titulo: "COMUNICADO N. 005744"
-data_publicacao: "1997-08-12"
+data: "1997-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial da CEDRO DTVM LTDA., a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens do controlador e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5744"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-08-12"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial da CEDRO DTVM LTDA., a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens do controlador e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5744"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005744
 

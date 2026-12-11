@@ -1,15 +1,20 @@
 ---
-id: "circular-882"
+id: "bcb:circular:882"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "882"
 titulo: "Circular Nº 882"
-data_publicacao: "1984-09-05"
+data: "1984-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - NORMAS PARA APLICACAO DE RECURSOS PROPRIOS LIVRES - ENCARGOS FINANCEIROS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=882"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-09-05"
 ementa: "CREDITO RURAL - NORMAS PARA APLICACAO DE RECURSOS PROPRIOS LIVRES - ENCARGOS FINANCEIROS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=882"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 882
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14448"
+id: "bcb:comunicado:14448"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14448"
 titulo: "COMUNICADO N. 014448"
-data_publicacao: "2006-04-28"
+data: "2006-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a incidência da indisponibilidade sobre os bens de ex-administrador da Objetiva Administradora de Consórcios S/C Ltda. - Em liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14448"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-04-28"
 ementa: "Comunica às instituições financeiras e bolsas de valores a incidência da indisponibilidade sobre os bens de ex-administrador da Objetiva Administradora de Consórcios S/C Ltda. - Em liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14448"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014448
 

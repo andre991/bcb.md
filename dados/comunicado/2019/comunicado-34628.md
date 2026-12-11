@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34628"
+id: "bcb:comunicado:34628"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34628"
 titulo: "Comunicado N° 34.628"
-data_publicacao: "2019-11-06"
+data: "2019-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) Cooperativa de Crédito, Poupança e Investimento - Sicredi Pampa Gaúcho"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34628"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-06"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) Cooperativa de Crédito, Poupança e Investimento - Sicredi Pampa Gaúcho"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34628"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.628
 

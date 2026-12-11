@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-401"
+id: "bcb:resolucao-bcb:401"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "401"
 titulo: "Resolução BCB N° 401"
-data_publicacao: "2024-07-17"
+data: "2024-07-17"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 277, de 31 de dezembro de 2022, que regulamenta a Lei nº 14.286, de 29 de dezembro de 2021, para elevar limites de instituições para a realização de operações de câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=401"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-07-17"
 ementa: "Altera a Resolução BCB nº 277, de 31 de dezembro de 2022, que regulamenta a Lei nº 14.286, de 29 de dezembro de 2021, para elevar limites de instituições para a realização de operações de câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=401"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 401
 

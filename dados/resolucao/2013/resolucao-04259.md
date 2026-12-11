@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4259"
+id: "bcb:resolucao:4259"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4259"
 titulo: "Resolução Nº 4.259"
-data_publicacao: "2013-08-08"
+data: "2013-08-08"
 orgao: "Banco Central do Brasil"
+resumo: "Institui fatores de ponderação incidentes sobre os saldos das operações contratadas com recursos da exigibilidade da Poupança Rural (MCR 6-4) e promove ajustes no Capítulo 6 do Manual de Crédito Rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4259"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-08-08"
 ementa: "Institui fatores de ponderação incidentes sobre os saldos das operações contratadas com recursos da exigibilidade da Poupança Rural (MCR 6-4) e promove ajustes no Capítulo 6 do Manual de Crédito Rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4259"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.259
 

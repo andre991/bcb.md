@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2466"
+id: "bcb:resolucao:2466"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2466"
 titulo: "Resolução Nº 2.466"
-data_publicacao: "1998-02-19"
+data: "1998-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a administração de Fundos de Aposentadoria Programada Individual FAPI por sociedades corretoras de títulos e valores mobiliários e sociedades distribuidoras de títulos e valores mobiliários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2466"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-02-19"
 ementa: "Dispõe sobre a administração de Fundos de Aposentadoria Programada Individual FAPI por sociedades corretoras de títulos e valores mobiliários e sociedades distribuidoras de títulos e valores mobiliários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2466"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.466
 

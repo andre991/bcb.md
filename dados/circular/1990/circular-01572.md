@@ -1,15 +1,20 @@
 ---
-id: "circular-1572"
+id: "bcb:circular:1572"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1572"
 titulo: "Circular Nº 1.572"
-data_publicacao: "1990-01-31"
+data: "1990-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA DECISÃO DA DIRETORIA SOBRE O REGULAMENTO DO PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUÁRIA (PROAGRO), INSTITUÍDO PELA RESOLUÇÃO Nº 1.650, DE 25.10.89."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1572"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-01-31"
 ementa: "DIVULGA DECISÃO DA DIRETORIA SOBRE O REGULAMENTO DO PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUÁRIA (PROAGRO), INSTITUÍDO PELA RESOLUÇÃO Nº 1.650, DE 25.10.89."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1572"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.572
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4130"
+id: "bcb:comunicado:4130"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4130"
 titulo: "COMUNICADO N. 004130"
-data_publicacao: "1994-08-24"
+data: "1994-08-24"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4130"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-24"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4130"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004130
 

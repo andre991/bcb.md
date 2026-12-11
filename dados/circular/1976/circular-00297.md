@@ -1,15 +1,20 @@
 ---
-id: "circular-297"
+id: "bcb:circular:297"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "297"
 titulo: "Circular Nº 297"
-data_publicacao: "1976-04-09"
+data: "1976-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "TROCA DE RESERVAS INTERBANCARIAS - NORMAS DISCIPLINARES - COMPENSACAO DE CHEQUE - (MINUTA APROVADA PELO VOTO CMN 090/76)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=297"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-04-09"
 ementa: "TROCA DE RESERVAS INTERBANCARIAS - NORMAS DISCIPLINARES - COMPENSACAO DE CHEQUE - (MINUTA APROVADA PELO VOTO CMN 090/76)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=297"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 297
 

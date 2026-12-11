@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2774"
+id: "bcb:resolucao:2774"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2774"
 titulo: "Resolução Nº 2.774"
-data_publicacao: "2000-08-30"
+data: "2000-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivos do Regulamento anexo à Resolução nº 2.690, de 2000, que disciplina a constituição, a organização e o funcionamento das bolsas de valores."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2774"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-08-30"
 ementa: "Altera dispositivos do Regulamento anexo à Resolução nº 2.690, de 2000, que disciplina a constituição, a organização e o funcionamento das bolsas de valores."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2774"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.774
 

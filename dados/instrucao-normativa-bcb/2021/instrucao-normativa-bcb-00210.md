@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-210"
+id: "bcb:instrucao-normativa-bcb:210"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "210"
 titulo: "Instrução Normativa BCB N° 210"
-data_publicacao: "2021-12-21"
+data: "2021-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida os procedimentos de remessa do Balancete e do Balanço Patrimonial Analítico do Conglomerado Prudencial e os procedimentos de registro das instituições que não integram conglomerado prudencial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=210"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-21"
 ementa: "Altera e consolida os procedimentos de remessa do Balancete e do Balanço Patrimonial Analítico do Conglomerado Prudencial e os procedimentos de registro das instituições que não integram conglomerado prudencial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=210"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 210
 

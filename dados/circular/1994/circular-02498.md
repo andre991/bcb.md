@@ -1,15 +1,20 @@
 ---
-id: "circular-2498"
+id: "bcb:circular:2498"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2498"
 titulo: "Circular Nº 2.498"
-data_publicacao: "1994-10-20"
+data: "1994-10-20"
 orgao: "Banco Central do Brasil"
+resumo: "Cria títulos e subtítulos no COSIF para registro de contratos de assunção de obrigações e os inclui na base de cálculo do recolhimento compulsório/encaixe obrigatório."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2498"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-20"
 ementa: "Cria títulos e subtítulos no COSIF para registro de contratos de assunção de obrigações e os inclui na base de cálculo do recolhimento compulsório/encaixe obrigatório."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2498"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.498
 

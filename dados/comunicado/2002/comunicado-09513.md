@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9513"
+id: "bcb:comunicado:9513"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9513"
 titulo: "COMUNICADO N. 009513"
-data_publicacao: "2002-05-15"
+data: "2002-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as instituicoes financeiras e bolsas de valores solicitacao da Agencia Nacional de Saude Suplementar, referente a indisponibilidade de bens de administradores da Uniao de Assistencia Medica Ltda. - Sob regime de direcao fiscal."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9513"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-15"
 ementa: "Transmite as instituicoes financeiras e bolsas de valores solicitacao da Agencia Nacional de Saude Suplementar, referente a indisponibilidade de bens de administradores da Uniao de Assistencia Medica Ltda. - Sob regime de direcao fiscal."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9513"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009513
 

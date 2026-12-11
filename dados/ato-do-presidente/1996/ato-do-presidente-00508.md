@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-508"
+id: "bcb:ato-do-presidente:508"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "508"
 titulo: "ATO-PRESI N. 000508"
-data_publicacao: "1996-04-17"
+data: "1996-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar os INQUERITOS a que procedeu nas empresas ECONOMICO S.A. ARRENDAMENTO MERCANTIL - ECONLEASING (CGC n. 15.102.080/0001-63), com sede em Sao Caetano do Sul (SP), ECONOMICO S.A. CORRETORA DE CAMBIO E VALORES MOBILIARIOS (CGC n. 61.923.504/0001-78), com sede em Sao Pau- lo (SP) e ECONOMICO S.A DISTRIBUIDORA DE TITULOS E VALORES MOBILIA- RIOS (CGC n. 45.022.548/0001-70), com sede em Salvador (BA), todas sob Intervencao."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=508"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-04-17"
 ementa: "arquivar os INQUERITOS a que procedeu nas empresas ECONOMICO S.A. ARRENDAMENTO MERCANTIL - ECONLEASING (CGC n. 15.102.080/0001-63), com sede em Sao Caetano do Sul (SP), ECONOMICO S.A. CORRETORA DE CAMBIO E VALORES MOBILIARIOS (CGC n. 61.923.504/0001-78), com sede em Sao Pau- lo (SP) e ECONOMICO S.A DISTRIBUIDORA DE TITULOS E VALORES MOBILIA- RIOS (CGC n. 45.022.548/0001-70), com sede em Salvador (BA), todas sob Intervencao."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=508"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000508
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-585"
+id: "bcb:resolucao-bcb:585"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "585"
 titulo: "Resolução BCB N° 585"
-data_publicacao: "2026-08-24"
+data: "2026-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o formato padrão para identificação de contas bancárias mantidas no Brasil para fins de transferências internacionais de fundos (formato IBAN) e regulamenta seu uso."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=585"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-08-24"
 ementa: "Dispõe sobre o formato padrão para identificação de contas bancárias mantidas no Brasil para fins de transferências internacionais de fundos (formato IBAN) e regulamenta seu uso."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=585"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 585
 

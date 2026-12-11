@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3776"
+id: "bcb:carta-circular:3776"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3776"
 titulo: "Carta Circular N° 3.776"
-data_publicacao: "2016-07-22"
+data: "2016-07-22"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da multa e dos juros moratórios aplicados em caso de readmissão de consorciado excluído não contemplado em grupo de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3776"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-07-22"
 ementa: "Esclarece acerca da multa e dos juros moratórios aplicados em caso de readmissão de consorciado excluído não contemplado em grupo de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3776"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.776
 

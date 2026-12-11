@@ -1,15 +1,20 @@
 ---
-id: "circular-874"
+id: "bcb:circular:874"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "874"
 titulo: "Circular Nº 874"
-data_publicacao: "1984-08-13"
+data: "1984-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PRAZO MAXIMO DE CINCO ANOS PARA O VENCIMENTO DE ACOES SUBSCRITAS COMO RECURSOS PROVENIENTES DA LIBERACAO DE RECOLHIMENTO COMPULSORIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=874"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-08-13"
 ementa: "ESTABELECE PRAZO MAXIMO DE CINCO ANOS PARA O VENCIMENTO DE ACOES SUBSCRITAS COMO RECURSOS PROVENIENTES DA LIBERACAO DE RECOLHIMENTO COMPULSORIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=874"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 874
 

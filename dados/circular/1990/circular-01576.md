@@ -1,15 +1,20 @@
 ---
-id: "circular-1576"
+id: "bcb:circular:1576"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1576"
 titulo: "Circular Nº 1.576"
-data_publicacao: "1990-02-07"
+data: "1990-02-07"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PRAZO PARA A ENTRADA EM VIGOR DA EXIGÊNCIA DE FORMALIZAÇÃO DE CONTRATOS DE PRESTAÇÃO DE SERVIÇOS NA INTERMEDIAÇÃO DE OPERAÇÕES DE CÂMBIO, ESTIPULADA PELO ART. 4º DA CIRCULAR Nº 1.573, DE 1.2.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1576"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-02-07"
 ementa: "ESTABELECE PRAZO PARA A ENTRADA EM VIGOR DA EXIGÊNCIA DE FORMALIZAÇÃO DE CONTRATOS DE PRESTAÇÃO DE SERVIÇOS NA INTERMEDIAÇÃO DE OPERAÇÕES DE CÂMBIO, ESTIPULADA PELO ART. 4º DA CIRCULAR Nº 1.573, DE 1.2.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1576"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.576
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35157"
+id: "bcb:comunicado:35157"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35157"
 titulo: "Comunicado N° 35.157"
-data_publicacao: "2020-02-11"
+data: "2020-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 8, 9 e 10 de fevereiro de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35157"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-02-11"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 8, 9 e 10 de fevereiro de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35157"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.157
 

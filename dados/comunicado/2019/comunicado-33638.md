@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33638"
+id: "bcb:comunicado:33638"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33638"
 titulo: "Comunicado N° 33.638"
-data_publicacao: "2019-05-29"
+data: "2019-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento e Desenvolvimento do Estado do Piauí S.A. PIAUÍ FOMENTO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33638"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-05-29"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento e Desenvolvimento do Estado do Piauí S.A. PIAUÍ FOMENTO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33638"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.638
 

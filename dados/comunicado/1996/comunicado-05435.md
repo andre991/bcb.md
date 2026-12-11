@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5435"
+id: "bcb:comunicado:5435"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5435"
 titulo: "COMUNICADO N. 005435"
-data_publicacao: "1996-12-31"
+data: "1996-12-31"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da li- quidacao extrajudicial das empresas BANCO INTERUNION S.A. e INTERUNION S.A. CORRETORA DE TITULOS, VALORES E CAMBIO, a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens do controlador e ex-administradores"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5435"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-31"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da li- quidacao extrajudicial das empresas BANCO INTERUNION S.A. e INTERUNION S.A. CORRETORA DE TITULOS, VALORES E CAMBIO, a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens do controlador e ex-administradores"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5435"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005435
 

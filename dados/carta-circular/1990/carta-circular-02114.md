@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2114"
+id: "bcb:carta-circular:2114"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2114"
 titulo: "Carta Circular Nº 2.114"
-data_publicacao: "1990-09-19"
+data: "1990-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "Programa federal de desregulamentação. Dispõe sobre a celebração eletrônica de operações interbancárias de câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2114"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-19"
 ementa: "Programa federal de desregulamentação. Dispõe sobre a celebração eletrônica de operações interbancárias de câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2114"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.114
 

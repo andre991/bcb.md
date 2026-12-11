@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-35"
+id: "bcb:resolucao-bcb:35"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "35"
 titulo: "Resolução BCB N° 35"
-data_publicacao: "2020-10-29"
+data: "2020-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.952, de 27 de junho de 2019, que dispõe sobre o registro de recebíveis decorrentes de transações no âmbito de arranjo de pagamento baseado em conta pós-paga e de depósito à vista integrante do Sistema de Pagamentos Brasileiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=35"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-29"
 ementa: "Altera a Circular nº 3.952, de 27 de junho de 2019, que dispõe sobre o registro de recebíveis decorrentes de transações no âmbito de arranjo de pagamento baseado em conta pós-paga e de depósito à vista integrante do Sistema de Pagamentos Brasileiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=35"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 35
 

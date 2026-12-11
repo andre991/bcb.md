@@ -1,15 +1,20 @@
 ---
-id: "circular-2199"
+id: "bcb:circular:2199"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2199"
 titulo: "Circular Nº 2.199"
-data_publicacao: "1992-07-16"
+data: "1992-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE CONDIÇÕES PARA EMISSÃO E COLOCAÇÃO, NO EXTERIOR, DE TÍTULOS CONVERSÍVEIS EM AÇÕES DE EMPRESAS E INSTITUIÇÕES SEDIADAS NO PAÍS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2199"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-07-16"
 ementa: "ESTABELECE CONDIÇÕES PARA EMISSÃO E COLOCAÇÃO, NO EXTERIOR, DE TÍTULOS CONVERSÍVEIS EM AÇÕES DE EMPRESAS E INSTITUIÇÕES SEDIADAS NO PAÍS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2199"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.199
 

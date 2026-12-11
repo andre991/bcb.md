@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21680"
+id: "bcb:comunicado:21680"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21680"
 titulo: "COMUNICADO N. 021680"
-data_publicacao: "2011-11-10"
+data: "2011-11-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para administrar grupos de consórcios da Pampeiro - Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21680"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-11-10"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para administrar grupos de consórcios da Pampeiro - Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21680"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021680
 

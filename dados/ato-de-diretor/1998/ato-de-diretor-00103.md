@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-103"
+id: "bcb:ato-de-diretor:103"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "103"
 titulo: "ATO-DE-DIRETOR N. 000103"
-data_publicacao: "1998-08-14"
+data: "1998-08-14"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido nas empresas BANCO BRASILEIRO COMERCIAL S.A. (CGC n. 13.004.577/0001-13), com sede em Goiania (GO), BBC DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 62.214.648/0001-18), com sede em Sao Paulo (SP), e BBC LEASING - ARRENDAMENTO MERCANTIL S.A. (CGC n. 37.623.907/0001-17), com sede em Aparecida de Goiania (GO), todas em liquidacao extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=103"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-14"
 ementa: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido nas empresas BANCO BRASILEIRO COMERCIAL S.A. (CGC n. 13.004.577/0001-13), com sede em Goiania (GO), BBC DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 62.214.648/0001-18), com sede em Sao Paulo (SP), e BBC LEASING - ARRENDAMENTO MERCANTIL S.A. (CGC n. 37.623.907/0001-17), com sede em Aparecida de Goiania (GO), todas em liquidacao extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=103"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000103
 

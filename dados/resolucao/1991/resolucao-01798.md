@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1798"
+id: "bcb:resolucao:1798"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1798"
 titulo: "Resolução Nº 1.798"
-data_publicacao: "1991-02-27"
+data: "1991-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90 EXTINGUE A EXIGÊNCIA DE PRAZOS MÍNIMOS DE PAGAMENTO PARA AS IMPORTAÇÕES BRASILEIRAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1798"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-27"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90 EXTINGUE A EXIGÊNCIA DE PRAZOS MÍNIMOS DE PAGAMENTO PARA AS IMPORTAÇÕES BRASILEIRAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1798"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.798
 

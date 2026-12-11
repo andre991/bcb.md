@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5348"
+id: "bcb:resolucao-cmn:5348"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5348"
 titulo: "Resolução CMN N° 5.348"
-data_publicacao: "2026-11-19"
+data: "2026-11-19"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 5.296, de 23 de abril de 2026, para postergar a vigência dos dispositivos relativos ao indicador Liquidez de Curto Prazo Simplificado – LCRS e dispor sobre hipótese de dispensa do cumprimento dos limites mínimos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5348"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-11-19"
 ementa: "Altera a Resolução CMN nº 5.296, de 23 de abril de 2026, para postergar a vigência dos dispositivos relativos ao indicador Liquidez de Curto Prazo Simplificado – LCRS e dispor sobre hipótese de dispensa do cumprimento dos limites mínimos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5348"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.348
 

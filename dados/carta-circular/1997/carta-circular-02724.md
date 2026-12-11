@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2724"
+id: "bcb:carta-circular:2724"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2724"
 titulo: "Carta Circular Nº 2.724"
-data_publicacao: "1997-03-21"
+data: "1997-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Dispoe sobre os encargos financeiros aplicaveis aos financiamentos do PRONAGRI no periodo de 01.01.97 a 30.06.97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2724"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-03-21"
 ementa: "Dispoe sobre os encargos financeiros aplicaveis aos financiamentos do PRONAGRI no periodo de 01.01.97 a 30.06.97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2724"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.724
 

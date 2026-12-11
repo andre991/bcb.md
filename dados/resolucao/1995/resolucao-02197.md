@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2197"
+id: "bcb:resolucao:2197"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2197"
 titulo: "Resolução Nº 2.197"
-data_publicacao: "1995-08-31"
+data: "1995-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a constituição de entidade privada, sem fins lucrativos, destinada a administrar mecanismo de proteção a titulares de créditos contra instituições financeiras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2197"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-31"
 ementa: "Autoriza a constituição de entidade privada, sem fins lucrativos, destinada a administrar mecanismo de proteção a titulares de créditos contra instituições financeiras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2197"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.197
 

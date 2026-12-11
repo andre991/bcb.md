@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9256"
+id: "bcb:comunicado:9256"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9256"
 titulo: "COMUNICADO N. 009256"
-data_publicacao: "2002-02-13"
+data: "2002-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa no- meada para cargo de administracao em administradora de consorcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9256"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-02-13"
 ementa: "Divulga nome aprovado de pessoa no- meada para cargo de administracao em administradora de consorcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9256"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009256
 

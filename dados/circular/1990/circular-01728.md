@@ -1,15 +1,20 @@
 ---
-id: "circular-1728"
+id: "bcb:circular:1728"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1728"
 titulo: "Circular Nº 1.728"
-data_publicacao: "1990-05-11"
+data: "1990-05-11"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - LEI 8024, DE 12/04/90 - DEPOSITOS VOLUNTARIOS MANTIDOS NO BANCO CENTRAL COM BASE NA CAPTACAO DE DEPOSITOS EM CADERNETA DE POUPANCA - FIXACAO DE NORMAS PARA CONVERSAO E AJUSTES - ALTERACAO DO DISPOSTO NO ARTIGO 5 DA CIRCULAR 1703, DE 02/05/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1728"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-11"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - LEI 8024, DE 12/04/90 - DEPOSITOS VOLUNTARIOS MANTIDOS NO BANCO CENTRAL COM BASE NA CAPTACAO DE DEPOSITOS EM CADERNETA DE POUPANCA - FIXACAO DE NORMAS PARA CONVERSAO E AJUSTES - ALTERACAO DO DISPOSTO NO ARTIGO 5 DA CIRCULAR 1703, DE 02/05/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1728"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.728
 

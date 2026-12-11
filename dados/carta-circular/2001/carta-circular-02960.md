@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2960"
+id: "bcb:carta-circular:2960"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2960"
 titulo: "Carta Circular Nº 2.960"
-data_publicacao: "2001-04-11"
+data: "2001-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "Cria, altera e exclui títulos e subtítulos do COSIF e estabelece ajuste no CONEF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2960"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-04-11"
 ementa: "Cria, altera e exclui títulos e subtítulos do COSIF e estabelece ajuste no CONEF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2960"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.960
 

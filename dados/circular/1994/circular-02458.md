@@ -1,15 +1,20 @@
 ---
-id: "circular-2458"
+id: "bcb:circular:2458"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2458"
 titulo: "Circular Nº 2.458"
-data_publicacao: "1994-08-01"
+data: "1994-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o recolhimento do encaixe obrigatório com base nos recursos captados pelas entidades integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2458"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-01"
 ementa: "Dispõe sobre o recolhimento do encaixe obrigatório com base nos recursos captados pelas entidades integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2458"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.458
 

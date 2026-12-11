@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3560"
+id: "bcb:resolucao:3560"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3560"
 titulo: "Resolução Nº 3.560"
-data_publicacao: "2008-04-14"
+data: "2008-04-14"
 orgao: "Banco Central do Brasil"
+resumo: "Inclui o art. 9º-K na Resolução nº 2.827, de 30 de março de 2001, estabelecendo linha de financiamento do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), para contratação de operações de crédito no âmbito do Programa de Intervenções Viárias (Provias)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3560"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-04-14"
 ementa: "Inclui o art. 9º-K na Resolução nº 2.827, de 30 de março de 2001, estabelecendo linha de financiamento do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), para contratação de operações de crédito no âmbito do Programa de Intervenções Viárias (Provias)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3560"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.560
 

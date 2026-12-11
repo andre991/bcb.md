@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2856"
+id: "bcb:carta-circular:2856"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2856"
 titulo: "Carta Circular Nº 2.856"
-data_publicacao: "1999-07-04"
+data: "1999-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para ajuste contabil da posicao de cambio, decorrentes da edicao da Resolucao n. 2.588, de 25 de janeiro de 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2856"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-07-04"
 ementa: "Estabelece procedimentos para ajuste contabil da posicao de cambio, decorrentes da edicao da Resolucao n. 2.588, de 25 de janeiro de 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2856"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.856
 

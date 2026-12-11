@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1063"
+id: "bcb:ato-do-presidente:1063"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1063"
 titulo: "ATO-PRESI N. 001063"
-data_publicacao: "2004-04-14"
+data: "2004-04-14"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetido, pelo Ato PRESI 956, de 21.02.2002, publicado no Diário Oficial da União de 22.02.2002, o CONSÓRCIO NACIONAL LIDERAUTO LTDA (CNPJ 65.144.404/0001-02), com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1063"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-04-14"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetido, pelo Ato PRESI 956, de 21.02.2002, publicado no Diário Oficial da União de 22.02.2002, o CONSÓRCIO NACIONAL LIDERAUTO LTDA (CNPJ 65.144.404/0001-02), com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1063"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001063
 

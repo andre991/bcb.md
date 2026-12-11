@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7731"
+id: "bcb:comunicado:7731"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7731"
 titulo: "COMUNICADO N. 007731"
-data_publicacao: "2000-07-27"
+data: "2000-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relacao de novos codigos de Fontes de Recursos para registro de operacoes de credito rural contratadas ao amparo das Resolucoes n.s 2748, 2749, 2750, 2751, 2752, 2753, 2754, 2755, 2756 e 2757, todas de 29.06.2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7731"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-07-27"
 ementa: "Divulga relacao de novos codigos de Fontes de Recursos para registro de operacoes de credito rural contratadas ao amparo das Resolucoes n.s 2748, 2749, 2750, 2751, 2752, 2753, 2754, 2755, 2756 e 2757, todas de 29.06.2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7731"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007731
 

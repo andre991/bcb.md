@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2703"
+id: "bcb:carta-circular:2703"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2703"
 titulo: "Carta Circular Nº 2.703"
-data_publicacao: "1996-12-02"
+data: "1996-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo previsto no item III da Carta-Circular n. 2.695, de 28.10.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2703"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-02"
 ementa: "Prorroga o prazo previsto no item III da Carta-Circular n. 2.695, de 28.10.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2703"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.703
 

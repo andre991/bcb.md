@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1379"
+id: "bcb:ato-do-presidente:1379"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1379"
 titulo: "Ato do Presidente N° 1.379"
-data_publicacao: "2026-03-11"
+data: "2026-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta a liquidação extrajudicial da Dank Sociedade de Crédito Direto S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1379"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-11"
 ementa: "Decreta a liquidação extrajudicial da Dank Sociedade de Crédito Direto S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1379"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.379
 

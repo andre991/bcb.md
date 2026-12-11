@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7694"
+id: "bcb:comunicado:7694"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7694"
 titulo: "COMUNICADO N. 007694"
-data_publicacao: "2000-07-14"
+data: "2000-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga transacao do Sistema de Infor- macoes Banco Central (SISBACEN) para prestacao das informacoes relativas ao recolhimento compulsorio sobre recursos de depositos e de garantias realizadas, de que trata a Circular n. 2.987, de 23 de junho de 2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7694"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-07-14"
 ementa: "Divulga transacao do Sistema de Infor- macoes Banco Central (SISBACEN) para prestacao das informacoes relativas ao recolhimento compulsorio sobre recursos de depositos e de garantias realizadas, de que trata a Circular n. 2.987, de 23 de junho de 2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7694"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007694
 

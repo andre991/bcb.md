@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3164"
+id: "bcb:carta-circular:3164"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3164"
 titulo: "Carta Circular Nº 3.164"
-data_publicacao: "2005-02-17"
+data: "2005-02-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos quanto à prestação de informações e ao cálculo da exigibilidade de recolhimento compulsório e encaixe obrigatório sobre recursos à vista, de que trata a Circular 3.274, de 10 de fevereiro de 2005."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3164"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-02-17"
 ementa: "Divulga procedimentos quanto à prestação de informações e ao cálculo da exigibilidade de recolhimento compulsório e encaixe obrigatório sobre recursos à vista, de que trata a Circular 3.274, de 10 de fevereiro de 2005."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3164"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.164
 

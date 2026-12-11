@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14659"
+id: "bcb:comunicado:14659"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14659"
 titulo: "COMUNICADO N. 014659"
-data_publicacao: "2006-07-06"
+data: "2006-07-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga oferta de venda, conjugada a compra, de Letras do Tesouro Nacio- nal (LTN)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14659"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-07-06"
 ementa: "Divulga oferta de venda, conjugada a compra, de Letras do Tesouro Nacio- nal (LTN)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14659"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014659
 

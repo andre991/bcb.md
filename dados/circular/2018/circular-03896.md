@@ -1,15 +1,20 @@
 ---
-id: "circular-3896"
+id: "bcb:circular:3896"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3896"
 titulo: "Circular N° 3.896"
-data_publicacao: "2018-05-09"
+data: "2018-05-09"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para registro contábil e divulgação de informações acerca dos ativos componentes das carteiras de ativos e das obrigações por emissão de Letra Imobiliária Garantida (LIG) pela instituição emissora de LIG e pelo agente fiduciário nas hipóteses de decretação de intervenção, liquidação extrajudicial ou falência da instituição emissora, ou de reconhecimento do seu estado de insolvência pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3896"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-09"
 ementa: "Estabelece procedimentos para registro contábil e divulgação de informações acerca dos ativos componentes das carteiras de ativos e das obrigações por emissão de Letra Imobiliária Garantida (LIG) pela instituição emissora de LIG e pelo agente fiduciário nas hipóteses de decretação de intervenção, liquidação extrajudicial ou falência da instituição emissora, ou de reconhecimento do seu estado de insolvência pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3896"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.896
 

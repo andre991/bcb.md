@@ -1,15 +1,20 @@
 ---
-id: "circular-2468"
+id: "bcb:circular:2468"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2468"
 titulo: "Circular Nº 2.468"
-data_publicacao: "1994-08-24"
+data: "1994-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine regras para efeito do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2468"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-24"
 ementa: "Redefine regras para efeito do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2468"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.468
 

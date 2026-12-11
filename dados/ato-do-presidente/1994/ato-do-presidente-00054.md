@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-54"
+id: "bcb:ato-do-presidente:54"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "54"
 titulo: "ATO-PRESI N. 000054"
-data_publicacao: "1994-07-28"
+data: "1994-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do BANCO HER- CULES S.A., CGC n. 17.204.694, com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=54"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-28"
 ementa: "I - decretar a liquidacao extrajudicial do BANCO HER- CULES S.A., CGC n. 17.204.694, com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=54"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000054
 

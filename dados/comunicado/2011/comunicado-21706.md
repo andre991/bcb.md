@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21706"
+id: "bcb:comunicado:21706"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21706"
 titulo: "COMUNICADO N. 021706"
-data_publicacao: "2011-11-18"
+data: "2011-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a liberação de consultas, a título de teste, por meio de Web, de Web Service e de Arquivo, da nova versão do Sistema de Informações de Créditos (SCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21706"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-11-18"
 ementa: "Comunica a liberação de consultas, a título de teste, por meio de Web, de Web Service e de Arquivo, da nova versão do Sistema de Informações de Créditos (SCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21706"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021706
 

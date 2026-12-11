@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23425"
+id: "bcb:comunicado:23425"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23425"
 titulo: "Comunicado Nº 23.425"
-data_publicacao: "2013-01-30"
+data: "2013-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na NSG Positiva Corretora de Câmbio, Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23425"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-30"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na NSG Positiva Corretora de Câmbio, Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23425"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.425
 

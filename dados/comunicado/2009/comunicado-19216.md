@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19216"
+id: "bcb:comunicado:19216"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19216"
 titulo: "COMUNICADO N. 019216"
-data_publicacao: "2009-12-24"
+data: "2009-12-24"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19216"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-24"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19216"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019216
 

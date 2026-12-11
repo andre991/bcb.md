@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6365"
+id: "bcb:comunicado:6365"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6365"
 titulo: "COMUNICADO N. 006365"
-data_publicacao: "1998-09-09"
+data: "1998-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "Define codigo a ser utilizado no SELIC, relativamente as Notas do Banco Central do Brasil - Serie Flutuante - NBCF."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6365"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-09-09"
 ementa: "Define codigo a ser utilizado no SELIC, relativamente as Notas do Banco Central do Brasil - Serie Flutuante - NBCF."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6365"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006365
 

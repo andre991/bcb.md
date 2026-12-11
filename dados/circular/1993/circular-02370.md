@@ -1,15 +1,20 @@
 ---
-id: "circular-2370"
+id: "bcb:circular:2370"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2370"
 titulo: "Circular Nº 2.370"
-data_publicacao: "1993-10-07"
+data: "1993-10-07"
 orgao: "Banco Central do Brasil"
+resumo: "Mercado de Câmbio de Taxas Flutuantes Atualização nº 31."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2370"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-10-07"
 ementa: "Mercado de Câmbio de Taxas Flutuantes Atualização nº 31."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2370"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.370
 

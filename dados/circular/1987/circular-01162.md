@@ -1,15 +1,20 @@
 ---
-id: "circular-1162"
+id: "bcb:circular:1162"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1162"
 titulo: "Circular Nº 1.162"
-data_publicacao: "1987-04-24"
+data: "1987-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "FIXACAO DE LIMITES PARA O DIFERENCIAL MAXIMO ENTRE AS TAXAS DE CAPTACAO E DE CONTRATACAO DE OPERACOES DE CREDITO A PESSOAS JURIDICAS, PRATICADAS PELAS INSTITUICOES FINANCEIFAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1162"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-04-24"
 ementa: "FIXACAO DE LIMITES PARA O DIFERENCIAL MAXIMO ENTRE AS TAXAS DE CAPTACAO E DE CONTRATACAO DE OPERACOES DE CREDITO A PESSOAS JURIDICAS, PRATICADAS PELAS INSTITUICOES FINANCEIFAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1162"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.162
 

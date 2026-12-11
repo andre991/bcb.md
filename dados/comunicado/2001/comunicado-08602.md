@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8602"
+id: "bcb:comunicado:8602"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8602"
 titulo: "COMUNICADO N. 008602"
-data_publicacao: "2001-07-04"
+data: "2001-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Pernambucanas Financiadora S.A.-Credito Financiamento e Investimento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8602"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-04"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Pernambucanas Financiadora S.A.-Credito Financiamento e Investimento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8602"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008602
 

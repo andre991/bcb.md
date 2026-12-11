@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3512"
+id: "bcb:carta-circular:3512"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3512"
 titulo: "Carta Circular Nº 3.512"
-data_publicacao: "2011-06-24"
+data: "2011-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga critérios para credenciamento e descredenciamento de instituições 'dealers' que operarão com o Departamento de Operações das Reservas Internacionais (Depin) - Circular nº 3.083, de 30 de janeiro de 2002 e revoga a Carta-Circular 3.395, de 23 de abril de 2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3512"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-24"
 ementa: "Divulga critérios para credenciamento e descredenciamento de instituições 'dealers' que operarão com o Departamento de Operações das Reservas Internacionais (Depin) - Circular nº 3.083, de 30 de janeiro de 2002 e revoga a Carta-Circular 3.395, de 23 de abril de 2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3512"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.512
 

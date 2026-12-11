@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14937"
+id: "bcb:comunicado:14937"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14937"
 titulo: "COMUNICADO N. 014937"
-data_publicacao: "2006-10-03"
+data: "2006-10-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargos de direção no Banco Itaucred Financiamentos S.A., e na Fai - Financeira Americanas Itaú S.A. Crédito, Financiamento e Investimento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14937"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-10-03"
 ementa: "Divulga Declaração de Propósito de pretendente a cargos de direção no Banco Itaucred Financiamentos S.A., e na Fai - Financeira Americanas Itaú S.A. Crédito, Financiamento e Investimento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14937"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014937
 

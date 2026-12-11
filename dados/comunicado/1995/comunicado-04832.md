@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4832"
+id: "bcb:comunicado:4832"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4832"
 titulo: "COMUNICADO N. 004832"
-data_publicacao: "1995-10-17"
+data: "1995-10-17"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca de remessa de informacoes mensais e semanais sobre fundos de investimento financeiro e fundos de aplica- cao em quotas de fundos de in- vestimento financeiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4832"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-10-17"
 ementa: "Esclarece acerca de remessa de informacoes mensais e semanais sobre fundos de investimento financeiro e fundos de aplica- cao em quotas de fundos de in- vestimento financeiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4832"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004832
 

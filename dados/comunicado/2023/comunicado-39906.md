@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39906"
+id: "bcb:comunicado:39906"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39906"
 titulo: "Comunicado N° 39.906"
-data_publicacao: "2023-03-13"
+data: "2023-03-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em integrar o grupo de controle da Geru Sociedade de Crédito Direto S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39906"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-03-13"
 ementa: "Divulga nome de pessoa com interesse em integrar o grupo de controle da Geru Sociedade de Crédito Direto S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39906"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.906
 

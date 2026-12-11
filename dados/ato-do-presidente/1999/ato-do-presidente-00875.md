@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-875"
+id: "bcb:ato-do-presidente:875"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "875"
 titulo: "ATO-PRESI N. 000875"
-data_publicacao: "1999-10-15"
+data: "1999-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da COOPERATIVA DE CREDITO RURAL DE NOVA FRIBURGO LTDA.(CNPJ n. 86.811.130/0001-20), com sede em Nova Friburgo (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=875"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-15"
 ementa: "I - decretar a liquidacao extrajudicial da COOPERATIVA DE CREDITO RURAL DE NOVA FRIBURGO LTDA.(CNPJ n. 86.811.130/0001-20), com sede em Nova Friburgo (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=875"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000875
 

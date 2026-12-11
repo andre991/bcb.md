@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22684"
+id: "bcb:comunicado:22684"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22684"
 titulo: "Comunicado Nº 22.684"
-data_publicacao: "2012-07-03"
+data: "2012-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a integrar o grupo de controle societário da Sommar Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22684"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-07-03"
 ementa: "Divulga Declaração de Propósito de pretendentes a integrar o grupo de controle societário da Sommar Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22684"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.684
 

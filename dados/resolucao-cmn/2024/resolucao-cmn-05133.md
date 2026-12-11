@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5133"
+id: "bcb:resolucao-cmn:5133"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5133"
 titulo: "Resolução CMN N° 5.133"
-data_publicacao: "2024-05-13"
+data: "2024-05-13"
 orgao: "Conselho Monetário Nacional"
+resumo: "Estabelece, por tempo determinado, diante dos impactos da emergência climática no Rio Grande do Sul, critérios temporários para a caracterização das reestruturações de operações tituladas por contrapartes afetadas por tais eventos, para fins do gerenciamento do risco de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5133"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-05-13"
 ementa: "Estabelece, por tempo determinado, diante dos impactos da emergência climática no Rio Grande do Sul, critérios temporários para a caracterização das reestruturações de operações tituladas por contrapartes afetadas por tais eventos, para fins do gerenciamento do risco de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5133"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.133
 

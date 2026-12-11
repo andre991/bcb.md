@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3625"
+id: "bcb:resolucao:3625"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3625"
 titulo: "Resolução Nº 3.625"
-data_publicacao: "2008-10-30"
+data: "2008-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Eleva, para o período de 1º de novembro de 2008 a 30 de junho de 2009, a exigibilidade de aplicação em crédito rural de que trata o MCR 6-4, amplia a possibilidade de financiamento de CPR com recursos dessa fonte e reduz o encaixe obrigatório."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3625"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-10-30"
 ementa: "Eleva, para o período de 1º de novembro de 2008 a 30 de junho de 2009, a exigibilidade de aplicação em crédito rural de que trata o MCR 6-4, amplia a possibilidade de financiamento de CPR com recursos dessa fonte e reduz o encaixe obrigatório."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3625"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.625
 

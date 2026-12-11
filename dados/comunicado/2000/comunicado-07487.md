@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7487"
+id: "bcb:comunicado:7487"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7487"
 titulo: "COMUNICADO N. 007487"
-data_publicacao: "2000-05-03"
+data: "2000-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Remessa de copia da Comunicacao de Perdas (MCR - Documento n. 18) a Comissao Especial de Recursos (CER)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7487"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-05-03"
 ementa: "Remessa de copia da Comunicacao de Perdas (MCR - Documento n. 18) a Comissao Especial de Recursos (CER)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7487"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007487
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2744"
+id: "bcb:resolucao:2744"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2744"
 titulo: "Resolução Nº 2.744"
-data_publicacao: "2000-06-28"
+data: "2000-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa a meta para a inflação e seus respectivos intervalos de tolerância, bem como o índice de preços a que se aplicam, para o ano de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2744"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-28"
 ementa: "Fixa a meta para a inflação e seus respectivos intervalos de tolerância, bem como o índice de preços a que se aplicam, para o ano de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2744"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.744
 

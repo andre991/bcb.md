@@ -1,15 +1,20 @@
 ---
-id: "resolucao-478"
+id: "bcb:resolucao:478"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "478"
 titulo: "Resolução Nº 478"
-data_publicacao: "1978-06-20"
+data: "1978-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS COMPULSORIOS DOS BANCOS COMERCIAIS - NOVA SISTEMATICA DE AJUSTAMENTO - TAXA ALINHADA A DAS OPERACOES INTRALIMITES DE ASSISTENCIA FINANCEIRA DE EMERGENCIA - ALTERACOES NOS FORMULARIOS E NO MNI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=478"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-06-20"
 ementa: "DEPOSITOS COMPULSORIOS DOS BANCOS COMERCIAIS - NOVA SISTEMATICA DE AJUSTAMENTO - TAXA ALINHADA A DAS OPERACOES INTRALIMITES DE ASSISTENCIA FINANCEIRA DE EMERGENCIA - ALTERACOES NOS FORMULARIOS E NO MNI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=478"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 478
 

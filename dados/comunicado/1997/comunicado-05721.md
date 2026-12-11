@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5721"
+id: "bcb:comunicado:5721"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5721"
 titulo: "COMUNICADO N. 005721"
-data_publicacao: "1997-07-23"
+data: "1997-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica do Banco Central (TBC) e a Taxa de As- sistencia do Banco Central (TBAN) para o mes de agosto de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5721"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-07-23"
 ementa: "Divulga a Taxa Basica do Banco Central (TBC) e a Taxa de As- sistencia do Banco Central (TBAN) para o mes de agosto de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5721"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005721
 

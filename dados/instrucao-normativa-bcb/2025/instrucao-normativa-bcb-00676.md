@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-676"
+id: "bcb:instrucao-normativa-bcb:676"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "676"
 titulo: "Instrução Normativa BCB N° 676"
-data_publicacao: "2025-10-15"
+data: "2025-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos operacionais aplicáveis à liquidação ou amortização de dívidas de produtores rurais cujas atividades foram prejudicadas por eventos adversos, de que tratam a Medida Provisória nº 1314, de 5 de setembro de 2025, e a Resolução CMN nº 5.247, de 19 de setembro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=676"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-15"
 ementa: "Estabelece procedimentos operacionais aplicáveis à liquidação ou amortização de dívidas de produtores rurais cujas atividades foram prejudicadas por eventos adversos, de que tratam a Medida Provisória nº 1314, de 5 de setembro de 2025, e a Resolução CMN nº 5.247, de 19 de setembro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=676"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 676
 

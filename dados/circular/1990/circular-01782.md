@@ -1,15 +1,20 @@
 ---
-id: "circular-1782"
+id: "bcb:circular:1782"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1782"
 titulo: "Circular Nº 1.782"
-data_publicacao: "1990-07-20"
+data: "1990-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "RESERVAS BANCARIAS - REDEFINICAO DE CRITERIO PARA COBRANCA DOS CUSTOS PENAS POR DEFICIENCIAS APRESENTADAS NO PERIODO DE 16/04/90 A 25/05/90 - DISPENSA DA EXIGENCIA DE CUMPRIMENTO DA MEDIDA DE OBRIGATORIEDADE DE RECOLHIMENTO COMPULSORIO SOBRE DEPOSITOS A VISTA E SOB AVISO - INCIDENCIA DE CUSTOS EQUIVALENTES A VARIACAO DA LFT MAIS 12% AA SOBRE AS DEFICIENCIAS EM RELACAO AO SALDO MINIMO E SAQUES \"A DESCOBERTO\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1782"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-20"
 ementa: "RESERVAS BANCARIAS - REDEFINICAO DE CRITERIO PARA COBRANCA DOS CUSTOS PENAS POR DEFICIENCIAS APRESENTADAS NO PERIODO DE 16/04/90 A 25/05/90 - DISPENSA DA EXIGENCIA DE CUMPRIMENTO DA MEDIDA DE OBRIGATORIEDADE DE RECOLHIMENTO COMPULSORIO SOBRE DEPOSITOS A VISTA E SOB AVISO - INCIDENCIA DE CUSTOS EQUIVALENTES A VARIACAO DA LFT MAIS 12% AA SOBRE AS DEFICIENCIAS EM RELACAO AO SALDO MINIMO E SAQUES \"A DESCOBERTO\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1782"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.782
 

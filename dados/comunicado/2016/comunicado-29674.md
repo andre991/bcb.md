@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29674"
+id: "bcb:comunicado:29674"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29674"
 titulo: "Comunicado N° 29.674"
-data_publicacao: "2016-07-06"
+data: "2016-07-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Banrisul S.A. Corretora de Valores Mobiliários e Câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29674"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-07-06"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Banrisul S.A. Corretora de Valores Mobiliários e Câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29674"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.674
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2689"
+id: "bcb:resolucao:2689"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2689"
 titulo: "Resolução Nº 2.689"
-data_publicacao: "2000-01-26"
+data: "2000-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre aplicações de investidor não residente nos mercados financeiro e de capitais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2689"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-01-26"
 ementa: "Dispõe sobre aplicações de investidor não residente nos mercados financeiro e de capitais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2689"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.689
 

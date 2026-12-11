@@ -1,15 +1,20 @@
 ---
-id: "resolucao-766"
+id: "bcb:resolucao:766"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "766"
 titulo: "Resolução Nº 766"
-data_publicacao: "1982-10-06"
+data: "1982-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES A PRECOS FIXOS - CAPITALIZACAO DE RECURSOS EXTERNOS. ALTERACOES NO REGULAMENTO DA RESOLUCAO 366, DE 09/04/76."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=766"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-10-06"
 ementa: "OPERACOES A PRECOS FIXOS - CAPITALIZACAO DE RECURSOS EXTERNOS. ALTERACOES NO REGULAMENTO DA RESOLUCAO 366, DE 09/04/76."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=766"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 766
 

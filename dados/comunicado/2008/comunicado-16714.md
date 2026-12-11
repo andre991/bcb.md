@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16714"
+id: "bcb:comunicado:16714"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16714"
 titulo: "COMUNICADO N. 016714"
-data_publicacao: "2008-03-28"
+data: "2008-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito dos Empresários De Arapongas - Sicoob Arapongas"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16714"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-03-28"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito dos Empresários De Arapongas - Sicoob Arapongas"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16714"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016714
 

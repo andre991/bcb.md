@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4480"
+id: "bcb:comunicado:4480"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4480"
 titulo: "COMUNICADO N. 004480"
-data_publicacao: "1995-03-06"
+data: "1995-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "Levantamento parcial de restricoes cambiais - Republica Federal da Iu- goslavia"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4480"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-06"
 ementa: "Levantamento parcial de restricoes cambiais - Republica Federal da Iu- goslavia"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4480"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004480
 

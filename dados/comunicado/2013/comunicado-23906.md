@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23906"
+id: "bcb:comunicado:23906"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23906"
 titulo: "Comunicado Nº 23.906"
-data_publicacao: "2013-05-08"
+data: "2013-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração na Cooperativa de Crédito de Livre Admissão de Associados do Sudoeste da Bahia Ltda. - Sicoob Sudoeste."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23906"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-08"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração na Cooperativa de Crédito de Livre Admissão de Associados do Sudoeste da Bahia Ltda. - Sicoob Sudoeste."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23906"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.906
 

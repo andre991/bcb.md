@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38580"
+id: "bcb:comunicado:38580"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38580"
 titulo: "Comunicado N° 38.580"
-data_publicacao: "2022-04-27"
+data: "2022-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a)Riz Investimentos Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38580"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-04-27"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a)Riz Investimentos Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38580"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.580
 

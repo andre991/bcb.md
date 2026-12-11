@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29039"
+id: "bcb:comunicado:29039"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29039"
 titulo: "Comunicado N° 29.039"
-data_publicacao: "2016-01-26"
+data: "2016-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica errata na versão 4.07 do Catálogo de Serviços do SFN"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29039"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-01-26"
 ementa: "Comunica errata na versão 4.07 do Catálogo de Serviços do SFN"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29039"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.039
 

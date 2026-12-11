@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39136"
+id: "bcb:comunicado:39136"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39136"
 titulo: "Comunicado N° 39.136"
-data_publicacao: "2022-09-13"
+data: "2022-09-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de pessoas com interesse em integrar o grupo de controle de Sociedade de Crédito Direto."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39136"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-09-13"
 ementa: "Divulga nomes de pessoas com interesse em integrar o grupo de controle de Sociedade de Crédito Direto."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39136"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.136
 

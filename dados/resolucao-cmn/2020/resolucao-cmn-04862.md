@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4862"
+id: "bcb:resolucao-cmn:4862"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4862"
 titulo: "Resolução CMN N° 4.862"
-data_publicacao: "2020-10-23"
+data: "2020-10-23"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a data da entrada em vigor da Resolução nº 4.762, de 27 de novembro de 2019, que altera a Resolução nº 4.292, de 20 de dezembro de 2013, que dispõe sobre a portabilidade de operações de crédito realizadas com pessoas naturais, e da Resolução nº 4.790, de 26 de março de 2020, que dispõe sobre procedimentos para autorização e cancelamento de autorização de débitos em conta de depósitos e em conta-salário."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4862"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-23"
 ementa: "Altera a data da entrada em vigor da Resolução nº 4.762, de 27 de novembro de 2019, que altera a Resolução nº 4.292, de 20 de dezembro de 2013, que dispõe sobre a portabilidade de operações de crédito realizadas com pessoas naturais, e da Resolução nº 4.790, de 26 de março de 2020, que dispõe sobre procedimentos para autorização e cancelamento de autorização de débitos em conta de depósitos e em conta-salário."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4862"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.862
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16272"
+id: "bcb:comunicado:16272"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16272"
 titulo: "COMUNICADO N. 016272"
-data_publicacao: "2007-11-19"
+data: "2007-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 15 e 16 de novembro de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16272"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-11-19"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 15 e 16 de novembro de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16272"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016272
 

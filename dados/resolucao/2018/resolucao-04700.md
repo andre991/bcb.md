@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4700"
+id: "bcb:resolucao:4700"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4700"
 titulo: "Resolução N° 4.700"
-data_publicacao: "2018-11-27"
+data: "2018-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.222, de 23 de maio de 2013, e o seu Anexo I - Estatuto do Fundo Garantidor de Créditos (FGC) - para estabelecer critérios para eleição de membros do Conselho de Administração e da Diretoria Executiva do Fundo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4700"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-11-27"
 ementa: "Altera a Resolução nº 4.222, de 23 de maio de 2013, e o seu Anexo I - Estatuto do Fundo Garantidor de Créditos (FGC) - para estabelecer critérios para eleição de membros do Conselho de Administração e da Diretoria Executiva do Fundo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4700"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.700
 

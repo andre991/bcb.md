@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2220"
+id: "bcb:resolucao:2220"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2220"
 titulo: "Resolução Nº 2.220"
-data_publicacao: "1995-12-06"
+data: "1995-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre condições e procedimentos a serem observados na formalização das operações de alongamento de dívidas originárias de crédito rural, de que trata a Lei nº 9.138, de 29.11.95."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2220"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-12-06"
 ementa: "Dispõe sobre condições e procedimentos a serem observados na formalização das operações de alongamento de dívidas originárias de crédito rural, de que trata a Lei nº 9.138, de 29.11.95."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2220"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.220
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2326"
+id: "bcb:carta-circular:2326"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2326"
 titulo: "Carta Circular Nº 2.326"
-data_publicacao: "1992-10-09"
+data: "1992-10-09"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE A APLICACAO DA MULTA PECUNIARIA ESTABELECIDA PELA CIRCULAR 2212, DE 06/08/92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2326"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-10-09"
 ementa: "ESCLARECE SOBRE A APLICACAO DA MULTA PECUNIARIA ESTABELECIDA PELA CIRCULAR 2212, DE 06/08/92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2326"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.326
 

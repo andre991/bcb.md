@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2242"
+id: "bcb:comunicado:2242"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2242"
 titulo: "COMUNICADO N. 002242"
-data_publicacao: "1990-12-03"
+data: "1990-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "VEDA O CURSO SOB O SISTEMA DE CONVENIOS DE CREDITOS RECIPROCOS DOS INSTRUMENTOS DE PAGAMENTO EMITIDOS PELA REPUBLICA DOMINICANA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2242"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-03"
 ementa: "VEDA O CURSO SOB O SISTEMA DE CONVENIOS DE CREDITOS RECIPROCOS DOS INSTRUMENTOS DE PAGAMENTO EMITIDOS PELA REPUBLICA DOMINICANA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2242"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002242
 

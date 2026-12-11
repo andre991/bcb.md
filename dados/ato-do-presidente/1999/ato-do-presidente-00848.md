@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-848"
+id: "bcb:ato-do-presidente:848"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "848"
 titulo: "ATO-PRESI N. 000848"
-data_publicacao: "1999-03-31"
+data: "1999-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar FLAVIO DE SOUZA SIQUEIRA das funcoes de liquidante das empresas BANCO BAMERINDUS DO BRASIL S.A. (CGC n. 76.543.115/0001-94), BAMERINDUS S.A. PARTICIPACOES EMPREENDIMENTOS (CGC n. 76.543.156/0001-80), BASTEC TECNOLOGIA E SERVICOS LTDA. (CGC n. 80.572.944/0001-72) e FUNDACAO BAMERINDUS DE ASSISTENCIA SOCIAL (CGC n. 75.058.990/0001-18), todas em liquidacao extrajudicial, com sede em Curitiba (PR);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=848"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-31"
 ementa: "I - dispensar FLAVIO DE SOUZA SIQUEIRA das funcoes de liquidante das empresas BANCO BAMERINDUS DO BRASIL S.A. (CGC n. 76.543.115/0001-94), BAMERINDUS S.A. PARTICIPACOES EMPREENDIMENTOS (CGC n. 76.543.156/0001-80), BASTEC TECNOLOGIA E SERVICOS LTDA. (CGC n. 80.572.944/0001-72) e FUNDACAO BAMERINDUS DE ASSISTENCIA SOCIAL (CGC n. 75.058.990/0001-18), todas em liquidacao extrajudicial, com sede em Curitiba (PR);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=848"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000848
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1903"
+id: "bcb:resolucao:1903"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1903"
 titulo: "Resolução Nº 1.903"
-data_publicacao: "1992-02-13"
+data: "1992-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE NOVAS DIRETRIZES PARA A COBRANÇA E DISTRIBUIÇÃO DAS CONTRIBUIÇÕES PAGAS ÀS BOLSAS DE VALORES PELAS COMPANHIAS EMISSORAS DOS VALORES MOBILIÁRIOS NELAS ADMITIDOS À NEGOCIAÇÃO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1903"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-02-13"
 ementa: "ESTABELECE NOVAS DIRETRIZES PARA A COBRANÇA E DISTRIBUIÇÃO DAS CONTRIBUIÇÕES PAGAS ÀS BOLSAS DE VALORES PELAS COMPANHIAS EMISSORAS DOS VALORES MOBILIÁRIOS NELAS ADMITIDOS À NEGOCIAÇÃO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1903"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.903
 

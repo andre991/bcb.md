@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40945"
+id: "bcb:comunicado:40945"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40945"
 titulo: "Comunicado N° 40.945"
-data_publicacao: "2023-11-24"
+data: "2023-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de pessoas com interesse em integrar o grupo de controle de Instituição Financeira"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40945"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-11-24"
 ementa: "Divulga nomes de pessoas com interesse em integrar o grupo de controle de Instituição Financeira"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40945"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.945
 

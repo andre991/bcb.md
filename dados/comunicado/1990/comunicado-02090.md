@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2090"
+id: "bcb:comunicado:2090"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2090"
 titulo: "COMUNICADO N. 002090"
-data_publicacao: "1990-05-01"
+data: "1990-05-01"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DAS CONTAS DE POUPANCA E O FATOR DE CONVERSAO DOS LIMITES OPERACIONAIS E DE GARANTIA (VALOR REFERENCIAL DE FINAN- CIAMENTO - VRF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2090"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-01"
 ementa: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DAS CONTAS DE POUPANCA E O FATOR DE CONVERSAO DOS LIMITES OPERACIONAIS E DE GARANTIA (VALOR REFERENCIAL DE FINAN- CIAMENTO - VRF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2090"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002090
 

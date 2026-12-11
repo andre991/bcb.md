@@ -1,15 +1,20 @@
 ---
-id: "circular-205"
+id: "bcb:circular:205"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "205"
 titulo: "Circular Nº 205"
-data_publicacao: "1973-04-26"
+data: "1973-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas para cumprimento das disposições da Resolução nº 204/1971 no que se refere à classificação de dependências bancárias e cálculo do nível mínimo de capital."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=205"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-04-26"
 ementa: "Baixa normas para cumprimento das disposições da Resolução nº 204/1971 no que se refere à classificação de dependências bancárias e cálculo do nível mínimo de capital."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=205"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 205
 

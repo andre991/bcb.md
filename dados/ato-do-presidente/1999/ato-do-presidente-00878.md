@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-878"
+id: "bcb:ato-do-presidente:878"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "878"
 titulo: "ATO-PRESI N. 000878"
-data_publicacao: "1999-10-29"
+data: "1999-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "I _ decretar, por extensao, a liquidacao extrajudicial da BREEDING PARTICIPACOES S.A. (CNPJ n. 57.067.589/0001-62), com sede em Sao Paulo (SP), ora sob regime de intervencao, decretado pelo Ato PRESI n. 836, de 30.10.98 (D.O.U. de 04.11.98) e prorrogado pelo Ato PRESI n. 852, de 29.04.99 (D.O.U. de 30.04.99);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=878"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-29"
 ementa: "I _ decretar, por extensao, a liquidacao extrajudicial da BREEDING PARTICIPACOES S.A. (CNPJ n. 57.067.589/0001-62), com sede em Sao Paulo (SP), ora sob regime de intervencao, decretado pelo Ato PRESI n. 836, de 30.10.98 (D.O.U. de 04.11.98) e prorrogado pelo Ato PRESI n. 852, de 29.04.99 (D.O.U. de 30.04.99);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=878"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000878
 

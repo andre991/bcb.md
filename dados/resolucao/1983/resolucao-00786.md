@@ -1,15 +1,20 @@
 ---
-id: "resolucao-786"
+id: "bcb:resolucao:786"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "786"
 titulo: "Resolução Nº 786"
-data_publicacao: "1983-01-11"
+data: "1983-01-11"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS DE INVESTIMENTO - LIMITE DE CRESCIMENTO DAS APLICACOES - ALTERNATIVA PROPOSTA PELA ANBID - ASSOCIACAO NACIONAL DOS BANCOS DE INVESTIMENTO - ELEVACAO DE 10% PARA 20% DO LIMITE DE CRESCIMENTO BRUTO DAS APLICACOES PARA O PRIMEIRO TRIMESTRE DE 1983."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=786"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-01-11"
 ementa: "BANCOS DE INVESTIMENTO - LIMITE DE CRESCIMENTO DAS APLICACOES - ALTERNATIVA PROPOSTA PELA ANBID - ASSOCIACAO NACIONAL DOS BANCOS DE INVESTIMENTO - ELEVACAO DE 10% PARA 20% DO LIMITE DE CRESCIMENTO BRUTO DAS APLICACOES PARA O PRIMEIRO TRIMESTRE DE 1983."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=786"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 786
 

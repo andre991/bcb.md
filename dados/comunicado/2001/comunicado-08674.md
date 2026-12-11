@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8674"
+id: "bcb:comunicado:8674"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8674"
 titulo: "COMUNICADO N. 008674"
-data_publicacao: "2001-07-24"
+data: "2001-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "Designa substituto de liquidante, por motivo de afastamento temporario do ti- tular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8674"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-24"
 ementa: "Designa substituto de liquidante, por motivo de afastamento temporario do ti- tular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8674"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008674
 

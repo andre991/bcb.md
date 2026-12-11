@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28063"
+id: "bcb:comunicado:28063"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28063"
 titulo: "Comunicado Nº 28.063"
-data_publicacao: "2015-06-24"
+data: "2015-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil a utilização do BC Correio para o envio de solicitação de informações, formalização de exigências e demais comunicações relacionadas com a instrução e o exame de processos no âmbito do Departamento de Organização do Sistema Financeiro (Deorf)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28063"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-06-24"
 ementa: "Comunica às instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil a utilização do BC Correio para o envio de solicitação de informações, formalização de exigências e demais comunicações relacionadas com a instrução e o exame de processos no âmbito do Departamento de Organização do Sistema Financeiro (Deorf)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28063"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.063
 

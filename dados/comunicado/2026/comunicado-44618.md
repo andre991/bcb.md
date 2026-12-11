@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44618"
+id: "bcb:comunicado:44618"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44618"
 titulo: "Comunicado N° 44.618"
-data_publicacao: "2026-01-28"
+data: "2026-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em assumir a condição de controlador de instituição de pagamento, conforme consta do pedido de autorização para funcionamento de 10 de junho de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44618"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-01-28"
 ementa: "Divulga nome de pessoa com interesse em assumir a condição de controlador de instituição de pagamento, conforme consta do pedido de autorização para funcionamento de 10 de junho de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44618"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.618
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3778"
+id: "bcb:carta-circular:3778"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3778"
 titulo: "Carta Circular N° 3.778"
-data_publicacao: "2016-08-22"
+data: "2016-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o Documento 6 do Manual de Crédito Rural (MCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3778"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-08-22"
 ementa: "Institui o Documento 6 do Manual de Crédito Rural (MCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3778"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.778
 

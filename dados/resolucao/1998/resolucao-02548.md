@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2548"
+id: "bcb:resolucao:2548"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2548"
 titulo: "Resolução Nº 2.548"
-data_publicacao: "1998-09-24"
+data: "1998-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os limites mínimos de capital realizado e patrimônio líquido para a administração de Fundos de Aposentadoria Programada Individual - FAPI."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2548"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-09-24"
 ementa: "Dispõe sobre os limites mínimos de capital realizado e patrimônio líquido para a administração de Fundos de Aposentadoria Programada Individual - FAPI."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2548"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.548
 

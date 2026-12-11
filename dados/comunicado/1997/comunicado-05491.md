@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5491"
+id: "bcb:comunicado:5491"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5491"
 titulo: "COMUNICADO N. 005491"
-data_publicacao: "1997-02-05"
+data: "1997-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas de instituicoes finan- ceiras para compra de Bonus do Ban- co Central do Brasil (BBC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5491"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-05"
 ementa: "Divulga condicoes para acolhimento de propostas de instituicoes finan- ceiras para compra de Bonus do Ban- co Central do Brasil (BBC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5491"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005491
 

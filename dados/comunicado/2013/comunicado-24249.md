@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24249"
+id: "bcb:comunicado:24249"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24249"
 titulo: "Comunicado Nº 24.249"
-data_publicacao: "2013-07-26"
+data: "2013-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o lançamento das cédulas de 2 e 5 reais da Segunda Família de Cédulas do Real, de circulação comum."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24249"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-07-26"
 ementa: "Divulga o lançamento das cédulas de 2 e 5 reais da Segunda Família de Cédulas do Real, de circulação comum."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24249"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.249
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1430"
+id: "bcb:resolucao:1430"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1430"
 titulo: "Resolução Nº 1.430"
-data_publicacao: "1987-12-15"
+data: "1987-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES DE CREDITO RURAL E AGROINDUSTRIAL - ENCARGOS POR INADIMPLEMENTO - UTILIZACAO DE OBRIGACOES DO TESOURO NACIONAL (OTN) COMO FATOR DE CORRECAO MONETARIA EM SUBSTITUICAO AS TAXAS DE REMUNERACAO DAS LETRAS DO BANCO CENTRAL (LBC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1430"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-12-15"
 ementa: "OPERACOES DE CREDITO RURAL E AGROINDUSTRIAL - ENCARGOS POR INADIMPLEMENTO - UTILIZACAO DE OBRIGACOES DO TESOURO NACIONAL (OTN) COMO FATOR DE CORRECAO MONETARIA EM SUBSTITUICAO AS TAXAS DE REMUNERACAO DAS LETRAS DO BANCO CENTRAL (LBC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1430"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.430
 

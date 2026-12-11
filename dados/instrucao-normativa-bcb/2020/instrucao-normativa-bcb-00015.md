@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-15"
+id: "bcb:instrucao-normativa-bcb:15"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "15"
 titulo: "Instrução Normativa BCB N° 15"
-data_publicacao: "2020-09-11"
+data: "2020-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece formas de acondicionamento de milheiros, os modelos e os padrões de cores das etiquetas para identificação de cédulas nas operações de depósito de numerário, e divulga as características básicas das embalagens originais de numerário novo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=15"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-09-11"
 ementa: "Estabelece formas de acondicionamento de milheiros, os modelos e os padrões de cores das etiquetas para identificação de cédulas nas operações de depósito de numerário, e divulga as características básicas das embalagens originais de numerário novo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=15"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 15
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-339"
+id: "bcb:ato-de-diretor:339"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "339"
 titulo: "ATO-DE-DIRETOR N. 000339"
-data_publicacao: "2006-12-14"
+data: "2006-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 60 (sessenta) dias, a contar do dia 27.12.2006, o prazo para conclusão do inquérito procedido na FLORISA ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. - Em liquidação extrajudicial (CNPJ 80.670.136/0001-48), com sede em Florianópolis (SC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=339"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-12-14"
 ementa: "prorrogar, por 60 (sessenta) dias, a contar do dia 27.12.2006, o prazo para conclusão do inquérito procedido na FLORISA ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. - Em liquidação extrajudicial (CNPJ 80.670.136/0001-48), com sede em Florianópolis (SC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=339"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000339
 

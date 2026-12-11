@@ -1,15 +1,20 @@
 ---
-id: "circular-1407"
+id: "bcb:circular:1407"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1407"
 titulo: "Circular Nº 1.407"
-data_publicacao: "1988-12-29"
+data: "1988-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "CONTABILIZACAO DE OURO FISICO OU CERTIFICADO DE CUSTODIA DE OURO - CRIACAO DA CONTA \"PROVISAO PARA PERDAS EM APLICACOES TEMPORARIAS EM OURO\" - CODIGO 1.1.4.99.00-2 - ALTERACAO DOS ITENS 1-3-3-2 A 1-3-3-4 DO PLANO CONTABIL DAS INSTITUICOES DO SISTEMA FINANCEIRO NACIONAL (COSIF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1407"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-12-29"
 ementa: "CONTABILIZACAO DE OURO FISICO OU CERTIFICADO DE CUSTODIA DE OURO - CRIACAO DA CONTA \"PROVISAO PARA PERDAS EM APLICACOES TEMPORARIAS EM OURO\" - CODIGO 1.1.4.99.00-2 - ALTERACAO DOS ITENS 1-3-3-2 A 1-3-3-4 DO PLANO CONTABIL DAS INSTITUICOES DO SISTEMA FINANCEIRO NACIONAL (COSIF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1407"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.407
 

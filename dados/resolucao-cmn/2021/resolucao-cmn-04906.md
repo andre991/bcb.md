@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4906"
+id: "bcb:resolucao-cmn:4906"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4906"
 titulo: "Resolução CMN N° 4.906"
-data_publicacao: "2021-04-29"
+data: "2021-04-29"
 orgao: "Conselho Monetário Nacional"
+resumo: "Eleva, excepcionalmente para o ano agrícola 2021/2022, o limite do crédito de custeio para produção de milho e sorgo e autoriza o Financiamento para Garantia de Preços ao Produtor (FGPP) ao amparo de Recursos Obrigatórios, quando destinado à aquisição de milho e sorgo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4906"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-04-29"
 ementa: "Eleva, excepcionalmente para o ano agrícola 2021/2022, o limite do crédito de custeio para produção de milho e sorgo e autoriza o Financiamento para Garantia de Preços ao Produtor (FGPP) ao amparo de Recursos Obrigatórios, quando destinado à aquisição de milho e sorgo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4906"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.906
 

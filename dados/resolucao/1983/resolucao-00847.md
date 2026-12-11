@@ -1,15 +1,20 @@
 ---
-id: "resolucao-847"
+id: "bcb:resolucao:847"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "847"
 titulo: "Resolução Nº 847"
-data_publicacao: "1983-07-20"
+data: "1983-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - INCIDENCIA SOBRE CERTOS PRODUTOS DE ACO, LIGA, FERRAMENTA EXCLUSIVAMENTE NASEXPORTACOES PARA OS ESTADOS UNIDOS DA AMERICA - FIXACAO DA ALIQUOTA DE 18,77% - ALTERACAO DA RESOLUCAO 819, DE 27/04/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=847"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-07-20"
 ementa: "IMPOSTO DE EXPORTACAO - INCIDENCIA SOBRE CERTOS PRODUTOS DE ACO, LIGA, FERRAMENTA EXCLUSIVAMENTE NASEXPORTACOES PARA OS ESTADOS UNIDOS DA AMERICA - FIXACAO DA ALIQUOTA DE 18,77% - ALTERACAO DA RESOLUCAO 819, DE 27/04/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=847"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 847
 

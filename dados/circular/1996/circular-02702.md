@@ -1,15 +1,20 @@
 ---
-id: "circular-2702"
+id: "bcb:circular:2702"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2702"
 titulo: "Circular Nº 2.702"
-data_publicacao: "1996-07-03"
+data: "1996-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a transferência pelos bancos múltiplos com carteira comercial, bancos comerciais e caixas econômicas de numerário excedente para suprimento de outras instituições da mesma espécie."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2702"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-07-03"
 ementa: "Dispõe sobre a transferência pelos bancos múltiplos com carteira comercial, bancos comerciais e caixas econômicas de numerário excedente para suprimento de outras instituições da mesma espécie."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2702"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.702
 

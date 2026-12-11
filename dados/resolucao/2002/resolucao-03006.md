@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3006"
+id: "bcb:resolucao:3006"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3006"
 titulo: "Resolução Nº 3.006"
-data_publicacao: "2002-07-30"
+data: "2002-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza o Banco Central do Brasil a lançar opções de venda de títulos públicos federais."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3006"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-30"
 ementa: "Autoriza o Banco Central do Brasil a lançar opções de venda de títulos públicos federais."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3006"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.006
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3880"
+id: "bcb:carta-circular:3880"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3880"
 titulo: "Carta Circular N° 3.880"
-data_publicacao: "2018-05-11"
+data: "2018-05-11"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a remessa de informações relativas à avaliação direta da qualidade do atendimento prestado pela ouvidoria a clientes e usuários de que trata a Circular no 3.881, de 2018."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3880"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-11"
 ementa: "Dispõe sobre a remessa de informações relativas à avaliação direta da qualidade do atendimento prestado pela ouvidoria a clientes e usuários de que trata a Circular no 3.881, de 2018."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3880"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.880
 

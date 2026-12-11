@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23839"
+id: "bcb:comunicado:23839"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23839"
 titulo: "Comunicado Nº 23.839"
-data_publicacao: "2013-04-29"
+data: "2013-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para administrar grupos de consórcios da Administradora de Consórcios Sudamérica Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23839"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-29"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para administrar grupos de consórcios da Administradora de Consórcios Sudamérica Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23839"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.839
 

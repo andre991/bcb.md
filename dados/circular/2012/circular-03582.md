@@ -1,15 +1,20 @@
 ---
-id: "circular-3582"
+id: "bcb:circular:3582"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3582"
 titulo: "Circular Nº 3.582"
-data_publicacao: "2012-03-09"
+data: "2012-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos relativos ao processo administrativo punitivo e aos critérios para aplicação de penalidades previstas na Lei nº 11.795, de 8 de outubro de 2008, por infrações a dispositivos legais e regulamentares que disciplinam a atividade de administração de grupos de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3582"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-09"
 ementa: "Dispõe sobre os procedimentos relativos ao processo administrativo punitivo e aos critérios para aplicação de penalidades previstas na Lei nº 11.795, de 8 de outubro de 2008, por infrações a dispositivos legais e regulamentares que disciplinam a atividade de administração de grupos de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3582"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.582
 

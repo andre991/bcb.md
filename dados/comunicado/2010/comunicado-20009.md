@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20009"
+id: "bcb:comunicado:20009"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20009"
 titulo: "COMUNICADO N. 020009"
-data_publicacao: "2010-08-06"
+data: "2010-08-06"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a disponibilidade do Manual de Estatísticas de Crédito e de Arrenda- mento Mercantil, relativo ao documento 3050, de que trata a Carta-Circular nº 3.463, de 2010."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20009"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-06"
 ementa: "Comunica a disponibilidade do Manual de Estatísticas de Crédito e de Arrenda- mento Mercantil, relativo ao documento 3050, de que trata a Carta-Circular nº 3.463, de 2010."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20009"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020009
 

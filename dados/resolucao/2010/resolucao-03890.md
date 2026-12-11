@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3890"
+id: "bcb:resolucao:3890"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3890"
 titulo: "Resolução Nº 3.890"
-data_publicacao: "2010-07-29"
+data: "2010-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Mantém, para a Safra 2010/2011, a excepcionalidade de substituição da documentação comprobatória de regularidade fundiária de que trata o item 18 da Seção 1 do Capítulo 2 do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3890"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-29"
 ementa: "Mantém, para a Safra 2010/2011, a excepcionalidade de substituição da documentação comprobatória de regularidade fundiária de que trata o item 18 da Seção 1 do Capítulo 2 do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3890"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.890
 

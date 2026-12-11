@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-268"
+id: "bcb:ato-de-diretor:268"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "268"
 titulo: "ATO-DE-DIRETOR N. 000268"
-data_publicacao: "2004-01-16"
+data: "2004-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o INQUÉRITO realizado na empresa CONSÓRCIO NACIONAL SIGAE LTDA. - Em liquidação extrajudicial - (CNPJ 64.480.734/0001-06), com sede em Pirapora (MG)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=268"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-01-16"
 ementa: "arquivar o INQUÉRITO realizado na empresa CONSÓRCIO NACIONAL SIGAE LTDA. - Em liquidação extrajudicial - (CNPJ 64.480.734/0001-06), com sede em Pirapora (MG)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=268"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000268
 

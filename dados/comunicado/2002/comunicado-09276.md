@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9276"
+id: "bcb:comunicado:9276"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9276"
 titulo: "COMUNICADO N. 009276"
-data_publicacao: "2002-02-21"
+data: "2002-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da União dos Revendedores Administradora de Consórcio Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens do controlador e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9276"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-02-21"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da União dos Revendedores Administradora de Consórcio Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens do controlador e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9276"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009276
 

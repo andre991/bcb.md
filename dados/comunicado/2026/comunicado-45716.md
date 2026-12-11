@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45716"
+id: "bcb:comunicado:45716"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45716"
 titulo: "Comunicado N° 45.716"
-data_publicacao: "2026-08-10"
+data: "2026-08-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 26 de agosto de 2026, a autorização para operar no mercado de câmbio detida pela Moreira Câmbio e Turismo Eireli. perderá a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45716"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-08-10"
 ementa: "Divulga que, em 26 de agosto de 2026, a autorização para operar no mercado de câmbio detida pela Moreira Câmbio e Turismo Eireli. perderá a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45716"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.716
 

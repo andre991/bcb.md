@@ -1,15 +1,20 @@
 ---
-id: "circular-79"
+id: "bcb:circular:79"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "79"
 titulo: "Circular Nº 79"
-data_publicacao: "1967-03-10"
+data: "1967-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "BAIXA NORMAS PARA A CONSTITUICAO E FUNCIONAMENTO DE SOCIEDADE DE CREDITO IMOBILIARIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=79"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-03-10"
 ementa: "BAIXA NORMAS PARA A CONSTITUICAO E FUNCIONAMENTO DE SOCIEDADE DE CREDITO IMOBILIARIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=79"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 79
 

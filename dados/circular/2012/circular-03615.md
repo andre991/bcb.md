@@ -1,15 +1,20 @@
 ---
-id: "circular-3615"
+id: "bcb:circular:3615"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3615"
 titulo: "Circular Nº 3.615"
-data_publicacao: "2012-11-28"
+data: "2012-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a participação de servidor no segundo dia de reunião da 171ª sessão ordinária do Comitê de Política Monetária (Copom), em 28 de novembro de 2012."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3615"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-11-28"
 ementa: "Autoriza a participação de servidor no segundo dia de reunião da 171ª sessão ordinária do Comitê de Política Monetária (Copom), em 28 de novembro de 2012."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3615"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.615
 

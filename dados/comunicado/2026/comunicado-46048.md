@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46048"
+id: "bcb:comunicado:46048"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46048"
 titulo: "Comunicado N° 46.048"
-data_publicacao: "2026-09-30"
+data: "2026-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em assumir a condição de controlador de sociedade de crédito, financiamento e investimento, conforme consta do pedido de alteração de controle de 30 de janeiro de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46048"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-09-30"
 ementa: "Divulga nome de pessoa com interesse em assumir a condição de controlador de sociedade de crédito, financiamento e investimento, conforme consta do pedido de alteração de controle de 30 de janeiro de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46048"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.048
 

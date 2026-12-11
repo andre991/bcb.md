@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2615"
+id: "bcb:resolucao:2615"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2615"
 titulo: "Resolução Nº 2.615"
-data_publicacao: "1999-06-30"
+data: "1999-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa as metas para a inflação e seus respectivos intervalos de tolerância, bem como o índice de preços a que se aplicam, para os anos 2001, 2000 e 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2615"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-30"
 ementa: "Fixa as metas para a inflação e seus respectivos intervalos de tolerância, bem como o índice de preços a que se aplicam, para os anos 2001, 2000 e 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2615"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.615
 

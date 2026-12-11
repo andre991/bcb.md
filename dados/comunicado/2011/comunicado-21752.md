@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21752"
+id: "bcb:comunicado:21752"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21752"
 titulo: "COMUNICADO N. 021752"
-data_publicacao: "2011-12-02"
+data: "2011-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação de liquidação extrajudicial da São Paulo Corretora de Valores Ltda., nomeação do respectivo liquidante, incidência de indisponibilidade sobre os bens dos controladores e do ex-administrador."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21752"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-02"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação de liquidação extrajudicial da São Paulo Corretora de Valores Ltda., nomeação do respectivo liquidante, incidência de indisponibilidade sobre os bens dos controladores e do ex-administrador."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21752"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021752
 

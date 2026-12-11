@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27903"
+id: "bcb:comunicado:27903"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27903"
 titulo: "Comunicado Nº 27.903"
-data_publicacao: "2015-05-20"
+data: "2015-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Credito de Livre Admissão do Alto e Médio São Francisco Ltda. Sicoob São Francisco."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27903"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-20"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Credito de Livre Admissão do Alto e Médio São Francisco Ltda. Sicoob São Francisco."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27903"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.903
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2012"
+id: "bcb:resolucao:2012"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2012"
 titulo: "Resolução Nº 2.012"
-data_publicacao: "1993-07-30"
+data: "1993-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida e amplia as modalidades de proteção (\"hedge\") contra o risco de variações, no mercado internacional, de taxas de juros, paridades entre moedas e preços de mercadorias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2012"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-30"
 ementa: "Consolida e amplia as modalidades de proteção (\"hedge\") contra o risco de variações, no mercado internacional, de taxas de juros, paridades entre moedas e preços de mercadorias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2012"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.012
 

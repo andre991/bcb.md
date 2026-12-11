@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23650"
+id: "bcb:comunicado:23650"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23650"
 titulo: "Comunicado Nº 23.650"
-data_publicacao: "2013-03-25"
+data: "2013-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Cédula S/A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23650"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-25"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Cédula S/A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23650"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.650
 

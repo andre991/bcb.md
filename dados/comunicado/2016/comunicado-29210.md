@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29210"
+id: "bcb:comunicado:29210"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29210"
 titulo: "Comunicado N° 29.210"
-data_publicacao: "2016-03-10"
+data: "2016-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da na Cooperativa de Crédito de Livre Admissão de Associados do Sudeste Paraense SICREDI Carajás PA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29210"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-03-10"
 ementa: "Divulga Declaração de Propósito de responsabilidade da na Cooperativa de Crédito de Livre Admissão de Associados do Sudeste Paraense SICREDI Carajás PA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29210"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.210
 

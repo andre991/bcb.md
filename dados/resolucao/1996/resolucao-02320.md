@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2320"
+id: "bcb:resolucao:2320"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2320"
 titulo: "Resolução Nº 2.320"
-data_publicacao: "1996-10-01"
+data: "1996-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Estende ao Estado do Paraná disposições da Resolução nº 2.294, de 28.06.96, para a lavoura de algodão (PROAGRO Zoneamento Agrícola)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2320"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-10-01"
 ementa: "Estende ao Estado do Paraná disposições da Resolução nº 2.294, de 28.06.96, para a lavoura de algodão (PROAGRO Zoneamento Agrícola)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2320"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.320
 

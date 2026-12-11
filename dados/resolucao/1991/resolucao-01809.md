@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1809"
+id: "bcb:resolucao:1809"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1809"
 titulo: "Resolução Nº 1.809"
-data_publicacao: "1991-03-27"
+data: "1991-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "FACULTA A CAPTAÇÃO DE RECURSOS EXTERNOS POR PARTE DE BANCOS BRASILEIROS DE CAPITAL NACIONAL, MEDIANTE A EMISSÃO DE CERTIFICADOS DE DEPÓSITO, EM MOEDA ESTRANGEIRA, VISANDO À CAPITALIZAÇÃO DE SUAS AGÊNCIAS, FILIAIS E/OU SUBSIDIÁRIAS BANCÁRIAS SITUADAS NO EXTERIOR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1809"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-03-27"
 ementa: "FACULTA A CAPTAÇÃO DE RECURSOS EXTERNOS POR PARTE DE BANCOS BRASILEIROS DE CAPITAL NACIONAL, MEDIANTE A EMISSÃO DE CERTIFICADOS DE DEPÓSITO, EM MOEDA ESTRANGEIRA, VISANDO À CAPITALIZAÇÃO DE SUAS AGÊNCIAS, FILIAIS E/OU SUBSIDIÁRIAS BANCÁRIAS SITUADAS NO EXTERIOR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1809"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.809
 

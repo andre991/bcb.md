@@ -1,15 +1,20 @@
 ---
-id: "circular-2432"
+id: "bcb:circular:2432"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2432"
 titulo: "Circular Nº 2.432"
-data_publicacao: "1994-06-29"
+data: "1994-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine regras para o cálculo da remuneração dos depósitos dos Fundos de Renda Fixa - Curto Prazo junto ao Banco Central, bem assim torna sem efeito disposição que especifica, relativa a esses Fundos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2432"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-29"
 ementa: "Redefine regras para o cálculo da remuneração dos depósitos dos Fundos de Renda Fixa - Curto Prazo junto ao Banco Central, bem assim torna sem efeito disposição que especifica, relativa a esses Fundos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2432"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.432
 

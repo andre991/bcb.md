@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3967"
+id: "bcb:carta-circular:3967"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3967"
 titulo: "Carta Circular N° 3.967"
-data_publicacao: "2019-08-02"
+data: "2019-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para remessa de informações sobre cotistas de fundos de investimento, de que trata a Circular n 3.945, de 12 de junho de 2019."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3967"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-02"
 ementa: "Estabelece procedimentos para remessa de informações sobre cotistas de fundos de investimento, de que trata a Circular n 3.945, de 12 de junho de 2019."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3967"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.967
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25244"
+id: "bcb:comunicado:25244"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25244"
 titulo: "Comunicado Nº 25.244"
-data_publicacao: "2014-02-07"
+data: "2014-02-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da CREDFAZ MANAUS - Cooperativa de Economia e Crédito Mútuo dos Servidores da Secretaria da Fazenda do Estado do Amazonas em Manaus Ltda., em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25244"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-02-07"
 ementa: "Divulga Declaração de Propósito dos administradores da CREDFAZ MANAUS - Cooperativa de Economia e Crédito Mútuo dos Servidores da Secretaria da Fazenda do Estado do Amazonas em Manaus Ltda., em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25244"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.244
 

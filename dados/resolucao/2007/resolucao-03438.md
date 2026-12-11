@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3438"
+id: "bcb:resolucao:3438"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3438"
 titulo: "Resolução Nº 3.438"
-data_publicacao: "2007-01-22"
+data: "2007-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "Contingenciamento de Crédito ao Setor Público - Inclui o art. 9º-I na Resolução nº 2.827, de 30 de março de 2001 - Autoriza contratação de operações de crédito no âmbito do Programa de Atendimento Habitacional através do Poder Público - Pró-Moradia."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3438"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-01-22"
 ementa: "Contingenciamento de Crédito ao Setor Público - Inclui o art. 9º-I na Resolução nº 2.827, de 30 de março de 2001 - Autoriza contratação de operações de crédito no âmbito do Programa de Atendimento Habitacional através do Poder Público - Pró-Moradia."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3438"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.438
 

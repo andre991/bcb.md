@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1303"
+id: "bcb:ato-do-presidente:1303"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1303"
 titulo: "Ato do Presidente N° 1.303"
-data_publicacao: "2015-09-16"
+data: "2015-09-16"
 orgao: "Banco Central do Brasil"
+resumo: "Declara cessada a liquidação extrajudicial da Investnorte Corretora de Valores Mobiliários e Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1303"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-09-16"
 ementa: "Declara cessada a liquidação extrajudicial da Investnorte Corretora de Valores Mobiliários e Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1303"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.303
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2455"
+id: "bcb:carta-circular:2455"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2455"
 titulo: "Carta Circular Nº 2.455"
-data_publicacao: "1994-05-13"
+data: "1994-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Cria titulos contabeis no COSIF, para registro das operacoes refinanciadas com o Governo Federal de que trata a Lei n. 8.727/93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2455"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-05-13"
 ementa: "Cria titulos contabeis no COSIF, para registro das operacoes refinanciadas com o Governo Federal de que trata a Lei n. 8.727/93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2455"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.455
 

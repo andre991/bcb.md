@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17108"
+id: "bcb:comunicado:17108"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17108"
 titulo: "COMUNICADO N. 017108"
-data_publicacao: "2008-07-15"
+data: "2008-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 12, 13 e 14 de julho de 2008."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17108"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-15"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 12, 13 e 14 de julho de 2008."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17108"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017108
 

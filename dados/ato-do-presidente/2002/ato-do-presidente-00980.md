@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-980"
+id: "bcb:ato-do-presidente:980"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "980"
 titulo: "ATO-PRESI N. 000980"
-data_publicacao: "2002-08-01"
+data: "2002-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial do CONSÓRCIO NACIONAL DE UTILIDADES UTILAR UTICAR S/C LTDA. (CNPJ 33.638.701/0001-00), com sede em Goiânia (GO);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=980"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-01"
 ementa: "I - decretar a liquidação extrajudicial do CONSÓRCIO NACIONAL DE UTILIDADES UTILAR UTICAR S/C LTDA. (CNPJ 33.638.701/0001-00), com sede em Goiânia (GO);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=980"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000980
 

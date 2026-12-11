@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3471"
+id: "bcb:resolucao:3471"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3471"
 titulo: "Resolução Nº 3.471"
-data_publicacao: "2007-07-02"
+data: "2007-07-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.403, de 2006, no que se refere à concessão de crédito de comercialização destinado a financiar proteção de preços e/ou prêmios de risco e de equalização de preços."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3471"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-07-02"
 ementa: "Altera a Resolução nº 3.403, de 2006, no que se refere à concessão de crédito de comercialização destinado a financiar proteção de preços e/ou prêmios de risco e de equalização de preços."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3471"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.471
 

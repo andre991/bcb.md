@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41196"
+id: "bcb:comunicado:41196"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41196"
 titulo: "Comunicado N° 41.196"
-data_publicacao: "2024-01-31"
+data: "2024-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a5\" vigentes em fevereiro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41196"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-01-31"
 ementa: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a5\" vigentes em fevereiro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41196"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.196
 

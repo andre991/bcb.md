@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-180"
+id: "bcb:instrucao-normativa-bcb:180"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "180"
 titulo: "Instrução Normativa BCB N° 180"
-data_publicacao: "2021-10-25"
+data: "2021-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida os procedimentos para verificação dos critérios de elegibilidade das garantias vinculadas para a Linha Temporária Especial de Liquidez via emissão de Letra Financeira com garantia em ativos financeiros (LTEL-LFG), quanto aos eventos de competência do Departamento de Monitoramento do Sistema Financeiro (Desig), para a atualização dos ativos financeiros e para a solicitação de desconstituição de gravames sobre esses ativos financeiros, de que trata a Resolução BCB nº 144, de 24 de setembro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=180"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-25"
 ementa: "Consolida os procedimentos para verificação dos critérios de elegibilidade das garantias vinculadas para a Linha Temporária Especial de Liquidez via emissão de Letra Financeira com garantia em ativos financeiros (LTEL-LFG), quanto aos eventos de competência do Departamento de Monitoramento do Sistema Financeiro (Desig), para a atualização dos ativos financeiros e para a solicitação de desconstituição de gravames sobre esses ativos financeiros, de que trata a Resolução BCB nº 144, de 24 de setembro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=180"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 180
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32453"
+id: "bcb:comunicado:32453"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32453"
 titulo: "Comunicado N° 32.453"
-data_publicacao: "2018-08-23"
+data: "2018-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento do Estado de Mato Grosso S.A. Desenvolve MT."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32453"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-08-23"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento do Estado de Mato Grosso S.A. Desenvolve MT."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32453"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.453
 

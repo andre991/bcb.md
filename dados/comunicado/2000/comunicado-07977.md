@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7977"
+id: "bcb:comunicado:7977"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7977"
 titulo: "COMUNICADO N. 007977"
-data_publicacao: "2000-11-07"
+data: "2000-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na DC Corretora de Cambio, Titulos e Valores Mobiliarios S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7977"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-11-07"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na DC Corretora de Cambio, Titulos e Valores Mobiliarios S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7977"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007977
 

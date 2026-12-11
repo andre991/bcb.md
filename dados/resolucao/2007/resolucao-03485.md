@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3485"
+id: "bcb:resolucao:3485"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3485"
 titulo: "Resolução Nº 3.485"
-data_publicacao: "2007-08-02"
+data: "2007-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a redação dos arts. 3º, 7º e 8º e revoga o art. 4º do Regulamento anexo à Resolução nº 1.655, de 26 de outubro de 1989, que disciplina a constituição, a organização e o funcionamento das sociedades corretoras de valores mobiliários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3485"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-08-02"
 ementa: "Altera a redação dos arts. 3º, 7º e 8º e revoga o art. 4º do Regulamento anexo à Resolução nº 1.655, de 26 de outubro de 1989, que disciplina a constituição, a organização e o funcionamento das sociedades corretoras de valores mobiliários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3485"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.485
 

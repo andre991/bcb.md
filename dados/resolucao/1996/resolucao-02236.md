@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2236"
+id: "bcb:resolucao:2236"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2236"
 titulo: "Resolução Nº 2.236"
-data_publicacao: "1996-01-31"
+data: "1996-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a concessão de crédito a estados para liquidação de saldos devedores de operações de ARO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2236"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-31"
 ementa: "Autoriza a concessão de crédito a estados para liquidação de saldos devedores de operações de ARO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2236"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.236
 

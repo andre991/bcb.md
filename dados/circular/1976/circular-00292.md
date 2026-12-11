@@ -1,15 +1,20 @@
 ---
-id: "circular-292"
+id: "bcb:circular:292"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "292"
 titulo: "Circular Nº 292"
-data_publicacao: "1976-02-26"
+data: "1976-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES DE ARRENDAMENTO MERCANTIL - SUSPENDE, TEMPORARIAMENTE, O RECEBIMENTO, PELO BANCO CENTRAL DO BRASIL, DE NOVOS PROCESSOS DE AUTORIZACAO PARA FUNCIONAMENTO DE SOCIEDADES DE ARRENDAMENTO MERCANTIL E DEFINE QUE CADA GRUPO ECONOMICO SOMENTE PODERA OBTER AUTORIZACAO PARA FUNCIONAMENTO DE UMA SOCIEDADE DE ARRENDAMENTO MERCANTIL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=292"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-02-26"
 ementa: "SOCIEDADES DE ARRENDAMENTO MERCANTIL - SUSPENDE, TEMPORARIAMENTE, O RECEBIMENTO, PELO BANCO CENTRAL DO BRASIL, DE NOVOS PROCESSOS DE AUTORIZACAO PARA FUNCIONAMENTO DE SOCIEDADES DE ARRENDAMENTO MERCANTIL E DEFINE QUE CADA GRUPO ECONOMICO SOMENTE PODERA OBTER AUTORIZACAO PARA FUNCIONAMENTO DE UMA SOCIEDADE DE ARRENDAMENTO MERCANTIL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=292"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 292
 

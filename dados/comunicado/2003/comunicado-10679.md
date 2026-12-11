@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10679"
+id: "bcb:comunicado:10679"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10679"
 titulo: "COMUNICADO N. 010679"
-data_publicacao: "2003-01-28"
+data: "2003-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no BANESTES S.A.- Banco do Estado do Espirito Santo"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10679"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-01-28"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no BANESTES S.A.- Banco do Estado do Espirito Santo"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10679"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010679
 

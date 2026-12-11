@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3995"
+id: "bcb:resolucao:3995"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3995"
 titulo: "Resolução Nº 3.995"
-data_publicacao: "2011-07-28"
+data: "2011-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre linhas de crédito destinadas aos financiamentos ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé) e institui Linha de Financiamento de Capital de Giro para Indústrias de Café Solúvel."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3995"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-07-28"
 ementa: "Dispõe sobre linhas de crédito destinadas aos financiamentos ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé) e institui Linha de Financiamento de Capital de Giro para Indústrias de Café Solúvel."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3995"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.995
 

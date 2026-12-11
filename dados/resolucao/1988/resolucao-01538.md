@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1538"
+id: "bcb:resolucao:1538"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1538"
 titulo: "Resolução Nº 1.538"
-data_publicacao: "1988-11-30"
+data: "1988-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE FINANCIAMENTO A PRODUCAO E A AQUISICAO DE PRODUTOS DESTINADOS A EXPORTACAO - ALTERACAO DO NIVEL DE EQUALIZACAO DE TAXAS DE FINANCIAMENTO - REDUCAO PARA ATE 7,5% DA TAXA LIMITE DE EQUALIZACAO PREVISTA NA RESOLUCAO 1009, DE 02/05/85."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1538"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-11-30"
 ementa: "PROGRAMA DE FINANCIAMENTO A PRODUCAO E A AQUISICAO DE PRODUTOS DESTINADOS A EXPORTACAO - ALTERACAO DO NIVEL DE EQUALIZACAO DE TAXAS DE FINANCIAMENTO - REDUCAO PARA ATE 7,5% DA TAXA LIMITE DE EQUALIZACAO PREVISTA NA RESOLUCAO 1009, DE 02/05/85."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1538"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.538
 

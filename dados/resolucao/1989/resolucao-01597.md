@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1597"
+id: "bcb:resolucao:1597"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1597"
 titulo: "Resolução Nº 1.597"
-data_publicacao: "1989-03-29"
+data: "1989-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS VOLUNTARIOS JUNTO AO BANCO CENTRAL - PRORROGACAO ATE 28/04/89 DO PRAZO ESTABELECIDO NO ITEM I DA RESOLUCAO 1582, DE 22/02/89."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1597"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-03-29"
 ementa: "DEPOSITOS VOLUNTARIOS JUNTO AO BANCO CENTRAL - PRORROGACAO ATE 28/04/89 DO PRAZO ESTABELECIDO NO ITEM I DA RESOLUCAO 1582, DE 22/02/89."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1597"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.597
 

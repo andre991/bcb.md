@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-402"
+id: "bcb:resolucao-bcb:402"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "402"
 titulo: "Resolução BCB N° 402"
-data_publicacao: "2024-07-22"
+data: "2024-07-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o regulamento anexo à Resolução BCB nº 1, de 12 de agosto de 2020, que disciplina o funcionamento do arranjo de pagamentos Pix e aprova o seu regulamento, para instituir as regras de funcionamento do Pix Automático e realizar ajustes em dispositivos relacionados ao Pix Agendado."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=402"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-07-22"
 ementa: "Altera o regulamento anexo à Resolução BCB nº 1, de 12 de agosto de 2020, que disciplina o funcionamento do arranjo de pagamentos Pix e aprova o seu regulamento, para instituir as regras de funcionamento do Pix Automático e realizar ajustes em dispositivos relacionados ao Pix Agendado."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=402"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 402
 

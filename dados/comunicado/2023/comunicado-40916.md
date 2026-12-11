@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40916"
+id: "bcb:comunicado:40916"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40916"
 titulo: "Comunicado N° 40.916"
-data_publicacao: "2023-11-16"
+data: "2023-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40916"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-11-16"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40916"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.916
 

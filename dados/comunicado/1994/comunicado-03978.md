@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3978"
+id: "bcb:comunicado:3978"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3978"
 titulo: "COMUNICADO N. 003978"
-data_publicacao: "1994-06-17"
+data: "1994-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas de instituicoes financeiras para compra de Letras do Banco Central do Brasil - LBC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3978"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-17"
 ementa: "Divulga condicoes para acolhimento de propostas de instituicoes financeiras para compra de Letras do Banco Central do Brasil - LBC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3978"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003978
 

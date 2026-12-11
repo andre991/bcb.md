@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36824"
+id: "bcb:comunicado:36824"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36824"
 titulo: "Comunicado N° 36.824"
-data_publicacao: "2021-03-02"
+data: "2021-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36824"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-03-02"
 ementa: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36824"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.824
 

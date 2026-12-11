@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-460"
+id: "bcb:instrucao-normativa-bcb:460"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "460"
 titulo: "Instrução Normativa BCB N° 460"
-data_publicacao: "2024-03-28"
+data: "2024-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as redações da Carta Circular nº 3.853, de 19 de dezembro de 2017 e da Instrução Normativa n° 389, de 6 de junho de 2023, que detalham, respectivamente, as rubricas contábeis a serem utilizadas no cálculo da parcela dos ativos ponderados pelo risco na forma simplificada (RWAS5) no que se refere ao risco de crédito, e as rubricas contábeis a serem utilizadas na apuração da parcela dos ativos ponderados pelo risco relativa aos serviços de pagamento prestados (RWASP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=460"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-03-28"
 ementa: "Altera as redações da Carta Circular nº 3.853, de 19 de dezembro de 2017 e da Instrução Normativa n° 389, de 6 de junho de 2023, que detalham, respectivamente, as rubricas contábeis a serem utilizadas no cálculo da parcela dos ativos ponderados pelo risco na forma simplificada (RWAS5) no que se refere ao risco de crédito, e as rubricas contábeis a serem utilizadas na apuração da parcela dos ativos ponderados pelo risco relativa aos serviços de pagamento prestados (RWASP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=460"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 460
 

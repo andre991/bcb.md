@@ -1,15 +1,20 @@
 ---
-id: "circular-2521"
+id: "bcb:circular:2521"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2521"
 titulo: "Circular Nº 2.521"
-data_publicacao: "1994-12-20"
+data: "1994-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine regras para efeito do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2521"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-20"
 ementa: "Redefine regras para efeito do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2521"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.521
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1486"
+id: "bcb:circular:1486"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1486"
 titulo: "Circular Nº 1.486"
-data_publicacao: "1989-05-19"
+data: "1989-05-19"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas complementares sobre direcionamento definido para os recursos captados em depósitos de poupança."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1486"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-05-19"
 ementa: "Baixa normas complementares sobre direcionamento definido para os recursos captados em depósitos de poupança."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1486"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.486
 

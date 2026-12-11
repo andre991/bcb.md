@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31304"
+id: "bcb:comunicado:31304"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31304"
 titulo: "Comunicado N° 31.304"
-data_publicacao: "2017-10-19"
+data: "2017-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira, o Redutor-R e a Taxa Referencial-TR relativos ao dia 18 de outubro de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31304"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-10-19"
 ementa: "Divulga a Taxa Básica Financeira, o Redutor-R e a Taxa Referencial-TR relativos ao dia 18 de outubro de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31304"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.304
 

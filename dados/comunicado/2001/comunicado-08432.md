@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8432"
+id: "bcb:comunicado:8432"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8432"
 titulo: "COMUNICADO N. 008432"
-data_publicacao: "2001-05-15"
+data: "2001-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 12, 13 e 14 de maio de 2001 ."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8432"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-05-15"
 ementa: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 12, 13 e 14 de maio de 2001 ."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8432"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008432
 

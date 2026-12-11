@@ -1,15 +1,20 @@
 ---
-id: "circular-1388"
+id: "bcb:circular:1388"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1388"
 titulo: "Circular Nº 1.388"
-data_publicacao: "1988-11-30"
+data: "1988-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "PROMOVE ALTERACOES NO REGULAMENTO ANEXO A RES CMN 1008/85 QUE TRATA DAS OPERACOES DE EMPRESTIMO DE LIQUIDEZ AOS BANCOS COMERCIAIS E CAIXAS ECONOMICAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1388"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-11-30"
 ementa: "PROMOVE ALTERACOES NO REGULAMENTO ANEXO A RES CMN 1008/85 QUE TRATA DAS OPERACOES DE EMPRESTIMO DE LIQUIDEZ AOS BANCOS COMERCIAIS E CAIXAS ECONOMICAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1388"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.388
 

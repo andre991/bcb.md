@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3638"
+id: "bcb:resolucao:3638"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3638"
 titulo: "Resolução Nº 3.638"
-data_publicacao: "2008-11-26"
+data: "2008-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre Empréstimo do Governo Federal (EGF), sobre mecanismos de proteção de preços, e aumenta o limite dos Créditos de Comercialização (MCR 3-4-3-\"a\") quando se tratar de Linha Especial de Crédito (LEC) para leite."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3638"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-11-26"
 ementa: "Dispõe sobre Empréstimo do Governo Federal (EGF), sobre mecanismos de proteção de preços, e aumenta o limite dos Créditos de Comercialização (MCR 3-4-3-\"a\") quando se tratar de Linha Especial de Crédito (LEC) para leite."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3638"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.638
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33766"
+id: "bcb:comunicado:33766"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33766"
 titulo: "Comunicado N° 33.766"
-data_publicacao: "2019-06-25"
+data: "2019-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda conjugado com leilão de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33766"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-06-25"
 ementa: "Divulga a realização de leilão de venda conjugado com leilão de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33766"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.766
 

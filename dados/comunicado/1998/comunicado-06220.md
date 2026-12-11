@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6220"
+id: "bcb:comunicado:6220"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6220"
 titulo: "COMUNICADO N. 006220"
-data_publicacao: "1998-06-15"
+data: "1998-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA CONDICOES PARA ACOLHIMENTO DE PROPOSTAS PARA COMPRA DE LETRAS DO BANCO CENTRAL DO BRASIL (LBC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6220"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-06-15"
 ementa: "DIVULGA CONDICOES PARA ACOLHIMENTO DE PROPOSTAS PARA COMPRA DE LETRAS DO BANCO CENTRAL DO BRASIL (LBC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6220"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006220
 

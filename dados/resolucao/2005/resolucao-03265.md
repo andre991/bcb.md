@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3265"
+id: "bcb:resolucao:3265"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3265"
 titulo: "Resolução Nº 3.265"
-data_publicacao: "2005-03-04"
+data: "2005-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o Mercado de Câmbio e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3265"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-04"
 ementa: "Dispõe sobre o Mercado de Câmbio e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3265"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.265
 

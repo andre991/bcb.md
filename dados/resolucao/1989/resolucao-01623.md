@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1623"
+id: "bcb:resolucao:1623"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1623"
 titulo: "Resolução Nº 1.623"
-data_publicacao: "1989-07-27"
+data: "1989-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "INVESTIMENTOS BRASILEIROS NO EXTERIOR - REMESSAS MEDIANTE COMPENSACAO CAMBIAL COM VENDA DE OURO AO BANCO CENTRAL - PRORROGACAO, POR TEMPO INDETERMINADO, DO PRAZO DE QUE TRATA O ITEM 2 DA CIRCULAR 1280, DE 18/01/88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1623"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-07-27"
 ementa: "INVESTIMENTOS BRASILEIROS NO EXTERIOR - REMESSAS MEDIANTE COMPENSACAO CAMBIAL COM VENDA DE OURO AO BANCO CENTRAL - PRORROGACAO, POR TEMPO INDETERMINADO, DO PRAZO DE QUE TRATA O ITEM 2 DA CIRCULAR 1280, DE 18/01/88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1623"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.623
 

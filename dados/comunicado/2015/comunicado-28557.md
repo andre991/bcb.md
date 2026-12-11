@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28557"
+id: "bcb:comunicado:28557"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28557"
 titulo: "Comunicado N° 28.557"
-data_publicacao: "2015-10-01"
+data: "2015-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a atualização da relação dos decretos em vigor que tratam da execução, no território nacional, das Resoluções do Conselho de Segurança das Nações Unidas (CSNU)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28557"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-01"
 ementa: "Comunica a atualização da relação dos decretos em vigor que tratam da execução, no território nacional, das Resoluções do Conselho de Segurança das Nações Unidas (CSNU)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28557"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.557
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19350"
+id: "bcb:comunicado:19350"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19350"
 titulo: "COMUNICADO N. 019350"
-data_publicacao: "2010-02-11"
+data: "2010-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na NSG Positiva DTVM S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19350"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-02-11"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na NSG Positiva DTVM S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19350"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019350
 

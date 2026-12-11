@@ -1,15 +1,20 @@
 ---
-id: "circular-3913"
+id: "bcb:circular:3913"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3913"
 titulo: "Circular N° 3.913"
-data_publicacao: "2018-09-05"
+data: "2018-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Regulamento do Sistema de Informações Banco Central (Sisbacen)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3913"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-09-05"
 ementa: "Divulga o Regulamento do Sistema de Informações Banco Central (Sisbacen)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3913"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.913
 

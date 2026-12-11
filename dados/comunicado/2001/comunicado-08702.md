@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8702"
+id: "bcb:comunicado:8702"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8702"
 titulo: "COMUNICADO N. 008702"
-data_publicacao: "2001-08-01"
+data: "2001-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao no Banco VR S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8702"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-01"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao no Banco VR S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8702"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008702
 

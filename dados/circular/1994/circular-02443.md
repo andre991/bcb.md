@@ -1,15 +1,20 @@
 ---
-id: "circular-2443"
+id: "bcb:circular:2443"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2443"
 titulo: "Circular Nº 2.443"
-data_publicacao: "1994-07-06"
+data: "1994-07-06"
 orgao: "Banco Central do Brasil"
+resumo: "Define nova sistemática para fins de cobrança de custos financeiros por deficiências na conta \"Reservas Bancárias\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2443"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-06"
 ementa: "Define nova sistemática para fins de cobrança de custos financeiros por deficiências na conta \"Reservas Bancárias\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2443"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.443
 

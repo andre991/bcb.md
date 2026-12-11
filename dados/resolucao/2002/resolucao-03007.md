@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3007"
+id: "bcb:resolucao:3007"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3007"
 titulo: "Resolução Nº 3.007"
-data_publicacao: "2002-08-02"
+data: "2002-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a oferta de contratos de opção de venda de café, safra 2001/2002, por intermédio da Companhia Nacional de Abastecimento (Conab)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3007"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-02"
 ementa: "Dispõe sobre a oferta de contratos de opção de venda de café, safra 2001/2002, por intermédio da Companhia Nacional de Abastecimento (Conab)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3007"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.007
 

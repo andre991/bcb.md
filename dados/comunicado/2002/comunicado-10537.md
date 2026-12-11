@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10537"
+id: "bcb:comunicado:10537"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10537"
 titulo: "COMUNICADO N. 010537"
-data_publicacao: "2002-12-17"
+data: "2002-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às instituições financeiras e bolsas de valores solicitação de autoridade judiciária referente a levantamento de indisponibilidade de bens de controlado e/ou ex- administrador do Banco do Estado do Amapá S.A. - Em liquidação ordinária."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10537"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-17"
 ementa: "Transmite às instituições financeiras e bolsas de valores solicitação de autoridade judiciária referente a levantamento de indisponibilidade de bens de controlado e/ou ex- administrador do Banco do Estado do Amapá S.A. - Em liquidação ordinária."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10537"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010537
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1788"
+id: "bcb:circular:1788"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1788"
 titulo: "Circular Nº 1.788"
-data_publicacao: "1990-08-01"
+data: "1990-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "CONTINGENCIAMENTO DO CREDITO AO SETOR PUBLICO - RESOLUCAO 1718, DE DE 29/05/90 - REGULAMENTACAO - INSTITUI OS NOVOS DEMONSTRATIVOS DAS OPERACOES SOB O CONTROLE DO SETOR PUBLICO, INCLUINDO OS DADOS INFORMATIVOS SOBRE AS OPERACOES DE FINANCIAMENTO A IMPORTACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1788"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-01"
 ementa: "CONTINGENCIAMENTO DO CREDITO AO SETOR PUBLICO - RESOLUCAO 1718, DE DE 29/05/90 - REGULAMENTACAO - INSTITUI OS NOVOS DEMONSTRATIVOS DAS OPERACOES SOB O CONTROLE DO SETOR PUBLICO, INCLUINDO OS DADOS INFORMATIVOS SOBRE AS OPERACOES DE FINANCIAMENTO A IMPORTACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1788"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.788
 

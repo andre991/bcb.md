@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-187"
+id: "bcb:instrucao-normativa-bcb:187"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "187"
 titulo: "Instrução Normativa BCB N° 187"
-data_publicacao: "2021-11-25"
+data: "2021-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga atos normativos já revogados tacitamente, cujos efeitos tenham se exaurido no tempo, ou vigentes, cuja necessidade ou cujo significado não pôde ser identificado."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=187"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-11-25"
 ementa: "Revoga atos normativos já revogados tacitamente, cujos efeitos tenham se exaurido no tempo, ou vigentes, cuja necessidade ou cujo significado não pôde ser identificado."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=187"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 187
 

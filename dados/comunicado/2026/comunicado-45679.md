@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45679"
+id: "bcb:comunicado:45679"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45679"
 titulo: "Comunicado N° 45.679"
-data_publicacao: "2026-08-04"
+data: "2026-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga pedido de cancelamento da autorização para funcionamento da Crystal BMC - Instituição de Pagamento Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45679"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-08-04"
 ementa: "Divulga pedido de cancelamento da autorização para funcionamento da Crystal BMC - Instituição de Pagamento Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45679"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.679
 

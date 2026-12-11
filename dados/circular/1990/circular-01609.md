@@ -1,15 +1,20 @@
 ---
-id: "circular-1609"
+id: "bcb:circular:1609"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1609"
 titulo: "Circular Nº 1.609"
-data_publicacao: "1990-03-20"
+data: "1990-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - MEDIDA PROVISORIA 168, DE 15/03/90. ESTABELECIMENTO DO HORARIO DE EXPEDIENTE BANCARIO. ATENDIMENTO AO PUBLICO NOS DIAS 21, 22 E 23/03/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1609"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-20"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - MEDIDA PROVISORIA 168, DE 15/03/90. ESTABELECIMENTO DO HORARIO DE EXPEDIENTE BANCARIO. ATENDIMENTO AO PUBLICO NOS DIAS 21, 22 E 23/03/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1609"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.609
 

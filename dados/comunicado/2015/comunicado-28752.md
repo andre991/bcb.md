@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28752"
+id: "bcb:comunicado:28752"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28752"
 titulo: "Comunicado N° 28.752"
-data_publicacao: "2015-11-18"
+data: "2015-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28752"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-11-18"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28752"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.752
 

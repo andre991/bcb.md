@@ -1,15 +1,20 @@
 ---
-id: "circular-2531"
+id: "bcb:circular:2531"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2531"
 titulo: "Circular Nº 2.531"
-data_publicacao: "1994-12-28"
+data: "1994-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento de Câmbio de Exportação instituído pela Circular nº 2.231, de 25.09.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2531"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-28"
 ementa: "Altera o Regulamento de Câmbio de Exportação instituído pela Circular nº 2.231, de 25.09.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2531"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.531
 

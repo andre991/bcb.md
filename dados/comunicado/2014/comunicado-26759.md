@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26759"
+id: "bcb:comunicado:26759"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26759"
 titulo: "Comunicado Nº 26.759"
-data_publicacao: "2014-11-14"
+data: "2014-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para administrar grupos de consórcios da Santa Emília Administradora de Consórcio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26759"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-11-14"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para administrar grupos de consórcios da Santa Emília Administradora de Consórcio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26759"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.759
 

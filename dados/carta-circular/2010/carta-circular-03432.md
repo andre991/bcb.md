@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3432"
+id: "bcb:carta-circular:3432"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3432"
 titulo: "Carta Circular Nº 3.432"
-data_publicacao: "2010-03-01"
+data: "2010-03-01"
 orgao: "Banco Central do Brasil"
+resumo: "Cria títulos contábeis no Cosif para o registro de letras financeiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3432"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-01"
 ementa: "Cria títulos contábeis no Cosif para o registro de letras financeiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3432"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.432
 

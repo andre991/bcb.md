@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11027"
+id: "bcb:comunicado:11027"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11027"
 titulo: "COMUNICADO N. 011027"
-data_publicacao: "2003-05-14"
+data: "2003-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga esclarecimentos perti- nentes à autorização para funcio- namento de dependência de insti- tuição financeira."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11027"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-05-14"
 ementa: "Divulga esclarecimentos perti- nentes à autorização para funcio- namento de dependência de insti- tuição financeira."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11027"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011027
 

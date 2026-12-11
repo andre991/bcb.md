@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40610"
+id: "bcb:comunicado:40610"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40610"
 titulo: "Comunicado N° 40.610"
-data_publicacao: "2023-08-31"
+data: "2023-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a5\" vigentes em setembro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40610"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-08-31"
 ementa: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a5\" vigentes em setembro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40610"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.610
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3865"
+id: "bcb:carta-circular:3865"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3865"
 titulo: "Carta Circular N° 3.865"
-data_publicacao: "2018-02-20"
+data: "2018-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga esclarecimentos a respeito da aplicação do disposto na Circular nº 3.857, de 14 de novembro de 2017, no que diz respeito ao fornecimento de documentos, dados ou informações relacionados aos recolhimentos compulsórios e direcionamentos obrigatórios controlados pelo Departamento de Operações Bancárias e de Sistema de Pagamentos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3865"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-02-20"
 ementa: "Divulga esclarecimentos a respeito da aplicação do disposto na Circular nº 3.857, de 14 de novembro de 2017, no que diz respeito ao fornecimento de documentos, dados ou informações relacionados aos recolhimentos compulsórios e direcionamentos obrigatórios controlados pelo Departamento de Operações Bancárias e de Sistema de Pagamentos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3865"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.865
 

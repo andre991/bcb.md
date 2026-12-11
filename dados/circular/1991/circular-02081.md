@@ -1,15 +1,20 @@
 ---
-id: "circular-2081"
+id: "bcb:circular:2081"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2081"
 titulo: "Circular Nº 2.081"
-data_publicacao: "1991-11-07"
+data: "1991-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE O INÍCIO DO PERÍODO DE AJUSTAMENTO DA EXIGIBILIDADE DO CRÉDITO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2081"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-07"
 ementa: "DISPÕE SOBRE O INÍCIO DO PERÍODO DE AJUSTAMENTO DA EXIGIBILIDADE DO CRÉDITO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2081"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.081
 

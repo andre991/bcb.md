@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35102"
+id: "bcb:comunicado:35102"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35102"
 titulo: "Comunicado N° 35.102"
-data_publicacao: "2020-01-31"
+data: "2020-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a2\" vigentes em fevereiro de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35102"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-01-31"
 ementa: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a2\" vigentes em fevereiro de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35102"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.102
 

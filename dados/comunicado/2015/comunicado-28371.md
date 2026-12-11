@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28371"
+id: "bcb:comunicado:28371"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28371"
 titulo: "Comunicado N° 28.371"
-data_publicacao: "2015-08-31"
+data: "2015-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 28 de agosto de 2015"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28371"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-08-31"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 28 de agosto de 2015"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28371"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.371
 

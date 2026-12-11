@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1869"
+id: "bcb:carta-circular:1869"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1869"
 titulo: "Carta Circular Nº 1.869"
-data_publicacao: "1988-12-15"
+data: "1988-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o MCA 16/13/6"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1869"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-12-15"
 ementa: "Altera o MCA 16/13/6"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1869"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.869
 

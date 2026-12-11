@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-46"
+id: "bcb:ato-do-presidente:46"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "46"
 titulo: "ATO-PRESI N. 000046"
-data_publicacao: "1994-07-20"
+data: "1994-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da GARAVELO & CIA., CGC n. 51.655.371, com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=46"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-20"
 ementa: "I - decretar a liquidacao extrajudicial da GARAVELO & CIA., CGC n. 51.655.371, com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=46"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000046
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-44"
+id: "bcb:resolucao:44"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "44"
 titulo: "Resolução Nº 44"
-data_publicacao: "1966-12-28"
+data: "1966-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - FINANCIAMENTO DE TRATORES, MAQUINAS AGRICOLAS E IMPLEMENTOS AGRICOLAS - SUPRIMENTO DE RECURSOS PELO FUNAGRI. CRIACAO DE GRUPO DE TRABALHO INTEGRADO PELOS REPRESENTANTES DO BANCO CENTRAL (GECRI E DEPEC), DO BANCO DO BRASIL S/A E DOS MINISTERIOS DO PLANEJAMENTO, DA COORDENACAO DE ORGANISMOS REGIONAIS, DA AGRICULTURA E DA INDUSTRIA E DO COMERCIO PARA PROCEDER A UM EXAME MAIS PROFUNDO DA MATERIA. ."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=44"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-12-28"
 ementa: "CREDITO RURAL - FINANCIAMENTO DE TRATORES, MAQUINAS AGRICOLAS E IMPLEMENTOS AGRICOLAS - SUPRIMENTO DE RECURSOS PELO FUNAGRI. CRIACAO DE GRUPO DE TRABALHO INTEGRADO PELOS REPRESENTANTES DO BANCO CENTRAL (GECRI E DEPEC), DO BANCO DO BRASIL S/A E DOS MINISTERIOS DO PLANEJAMENTO, DA COORDENACAO DE ORGANISMOS REGIONAIS, DA AGRICULTURA E DA INDUSTRIA E DO COMERCIO PARA PROCEDER A UM EXAME MAIS PROFUNDO DA MATERIA. ."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=44"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 44
 

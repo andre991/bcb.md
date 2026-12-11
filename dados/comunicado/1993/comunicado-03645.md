@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3645"
+id: "bcb:comunicado:3645"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3645"
 titulo: "COMUNICADO N. 003645"
-data_publicacao: "1993-12-22"
+data: "1993-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 18, 19 E 20 DE DEZEMBRO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3645"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-22"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 18, 19 E 20 DE DEZEMBRO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3645"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003645
 

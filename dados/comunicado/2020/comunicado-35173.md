@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35173"
+id: "bcb:comunicado:35173"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35173"
 titulo: "Comunicado N° 35.173"
-data_publicacao: "2020-02-13"
+data: "2020-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a decretação da liquidação extrajudicial da DACASA FINANCEIRA S/A SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO, a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores da instituição."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35173"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-02-13"
 ementa: "Comunica a decretação da liquidação extrajudicial da DACASA FINANCEIRA S/A SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO, a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores da instituição."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35173"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.173
 

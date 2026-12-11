@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2364"
+id: "bcb:comunicado:2364"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2364"
 titulo: "COMUNICADO N. 002364"
-data_publicacao: "1991-04-15"
+data: "1991-04-15"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2364"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-15"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2364"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002364
 

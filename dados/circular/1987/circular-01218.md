@@ -1,15 +1,20 @@
 ---
-id: "circular-1218"
+id: "bcb:circular:1218"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1218"
 titulo: "Circular Nº 1.218"
-data_publicacao: "1987-08-13"
+data: "1987-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES COMPROMISSADAS - ALTERACAO DOS LIMITES OPERACIONAIS DAS OPERACOES COMPROMISSADAS DE CURTO PRAZO - EQUIPARACAO AS DEMAIS OPERACOES DE CURTO PRAZO, PARA EFEITO DE COMPENSACAO DO IMPOSTO DE RENDA RETIDO NA FONTE - ARTIGO QUARTO DO DECRETO-LEI 2303, DE 21/11/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1218"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-08-13"
 ementa: "OPERACOES COMPROMISSADAS - ALTERACAO DOS LIMITES OPERACIONAIS DAS OPERACOES COMPROMISSADAS DE CURTO PRAZO - EQUIPARACAO AS DEMAIS OPERACOES DE CURTO PRAZO, PARA EFEITO DE COMPENSACAO DO IMPOSTO DE RENDA RETIDO NA FONTE - ARTIGO QUARTO DO DECRETO-LEI 2303, DE 21/11/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1218"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.218
 

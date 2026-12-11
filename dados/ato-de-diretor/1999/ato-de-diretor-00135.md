@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-135"
+id: "bcb:ato-de-diretor:135"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "135"
 titulo: "ATO-DE-DIRETOR N. 000135"
-data_publicacao: "1999-11-05"
+data: "1999-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido na empresa SOPOUPE ADMINISTRADORA DE CONSORCIOS S/C LTDA. (CNPJ n. 51.946.945/0001-31), sob regime falimentar, com sede em Sao Paulo (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=135"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-05"
 ementa: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido na empresa SOPOUPE ADMINISTRADORA DE CONSORCIOS S/C LTDA. (CNPJ n. 51.946.945/0001-31), sob regime falimentar, com sede em Sao Paulo (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=135"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000135
 

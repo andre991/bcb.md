@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20577"
+id: "bcb:comunicado:20577"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20577"
 titulo: "COMUNICADO N. 020577"
-data_publicacao: "2011-02-08"
+data: "2011-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente na participação do controle societário da Ponta Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20577"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-08"
 ementa: "Divulga Declaração de Propósito de pretendente na participação do controle societário da Ponta Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20577"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020577
 

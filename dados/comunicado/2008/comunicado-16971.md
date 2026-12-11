@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16971"
+id: "bcb:comunicado:16971"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16971"
 titulo: "COMUNICADO N. 016971"
-data_publicacao: "2008-06-04"
+data: "2008-06-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 03 de junho de 2008."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16971"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-06-04"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 03 de junho de 2008."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16971"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016971
 

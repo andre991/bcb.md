@@ -1,15 +1,20 @@
 ---
-id: "circular-3495"
+id: "bcb:circular:3495"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3495"
 titulo: "Circular Nº 3.495"
-data_publicacao: "2010-05-26"
+data: "2010-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o horário de atendimento ao público nas dependências das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil nos dias de jogos da seleção brasileira de futebol durante a Copa do Mundo de 2010."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3495"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-26"
 ementa: "Dispõe sobre o horário de atendimento ao público nas dependências das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil nos dias de jogos da seleção brasileira de futebol durante a Copa do Mundo de 2010."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3495"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.495
 

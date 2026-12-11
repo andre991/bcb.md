@@ -1,15 +1,20 @@
 ---
-id: "circular-1092"
+id: "bcb:circular:1092"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1092"
 titulo: "Circular Nº 1.092"
-data_publicacao: "1986-11-14"
+data: "1986-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADE DE CREDITO, FINANCIAMENTO E INVESTIMENTO - RESOLUCAO 1147, DE 26/06/86 - REDUCAO DO CREDITO - EXTRAVASAMENTO DO LIMITE E RECOLHIMENTO DO EXCESSO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1092"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-11-14"
 ementa: "SOCIEDADE DE CREDITO, FINANCIAMENTO E INVESTIMENTO - RESOLUCAO 1147, DE 26/06/86 - REDUCAO DO CREDITO - EXTRAVASAMENTO DO LIMITE E RECOLHIMENTO DO EXCESSO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1092"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.092
 

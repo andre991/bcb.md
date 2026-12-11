@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2468"
+id: "bcb:carta-circular:2468"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2468"
 titulo: "Carta Circular Nº 2.468"
-data_publicacao: "1994-06-27"
+data: "1994-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos a serem observados no Servico de Compensacao de Cheques e Outros Papeis (SCCOP) em funcao da mudanca do padrao monetario."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2468"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-27"
 ementa: "Estabelece procedimentos a serem observados no Servico de Compensacao de Cheques e Outros Papeis (SCCOP) em funcao da mudanca do padrao monetario."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2468"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.468
 

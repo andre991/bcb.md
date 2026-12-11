@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2530"
+id: "bcb:carta-circular:2530"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2530"
 titulo: "Carta Circular Nº 2.530"
-data_publicacao: "1995-01-31"
+data: "1995-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nova versao do Demonstrativo do Saldo Exigivel - Modelos A e B, de que trata a Circular n. 2.511, de 02.12.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2530"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-31"
 ementa: "Divulga nova versao do Demonstrativo do Saldo Exigivel - Modelos A e B, de que trata a Circular n. 2.511, de 02.12.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2530"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.530
 

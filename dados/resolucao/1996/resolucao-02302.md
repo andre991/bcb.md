@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2302"
+id: "bcb:resolucao:2302"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2302"
 titulo: "Resolução Nº 2.302"
-data_publicacao: "1996-07-25"
+data: "1996-07-25"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece normas e procedimentos para a instalação de dependências e para a participação societária, direta ou indireta, no exterior, de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2302"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-07-25"
 ementa: "Estabelece normas e procedimentos para a instalação de dependências e para a participação societária, direta ou indireta, no exterior, de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2302"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.302
 

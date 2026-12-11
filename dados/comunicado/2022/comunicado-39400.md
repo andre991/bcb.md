@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39400"
+id: "bcb:comunicado:39400"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39400"
 titulo: "Comunicado N° 39.400"
-data_publicacao: "2022-11-10"
+data: "2022-11-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39400"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-10"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39400"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.400
 

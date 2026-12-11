@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-462"
+id: "bcb:ato-do-presidente:462"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "462"
 titulo: "ATO-PRESI N. 000462"
-data_publicacao: "1996-01-16"
+data: "1996-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar, por extensao, a intervencao na ARATU EMPREENDIMENTOS E CORRETAGEM DE SEGUROS LTDA. (CGC n. 13.515.846/0001-06, com sede em Salvador (BA);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=462"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-16"
 ementa: "I - decretar, por extensao, a intervencao na ARATU EMPREENDIMENTOS E CORRETAGEM DE SEGUROS LTDA. (CGC n. 13.515.846/0001-06, com sede em Salvador (BA);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=462"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000462
 

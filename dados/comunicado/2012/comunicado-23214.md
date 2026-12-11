@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23214"
+id: "bcb:comunicado:23214"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23214"
 titulo: "Comunicado Nº 23.214"
-data_publicacao: "2012-12-06"
+data: "2012-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Original S.A. e no Banco Original do Agronegócio S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23214"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-06"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Original S.A. e no Banco Original do Agronegócio S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23214"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.214
 

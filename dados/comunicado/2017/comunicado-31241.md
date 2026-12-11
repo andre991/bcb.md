@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31241"
+id: "bcb:comunicado:31241"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31241"
 titulo: "Comunicado N° 31.241"
-data_publicacao: "2017-09-28"
+data: "2017-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito de que trata o Requerimento de Instituição de CPMI nº 1, de 2017, do Congresso Nacional (CPMI - JBS)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31241"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-09-28"
 ementa: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito de que trata o Requerimento de Instituição de CPMI nº 1, de 2017, do Congresso Nacional (CPMI - JBS)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31241"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.241
 

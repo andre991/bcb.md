@@ -1,15 +1,20 @@
 ---
-id: "circular-3385"
+id: "bcb:circular:3385"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3385"
 titulo: "Circular Nº 3.385"
-data_publicacao: "2008-05-30"
+data: "2008-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI) no tocante aos procedimentos relativos ao registro de operações de câmbio interbancárias eletrônicas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3385"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-30"
 ementa: "Altera o Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI) no tocante aos procedimentos relativos ao registro de operações de câmbio interbancárias eletrônicas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3385"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.385
 

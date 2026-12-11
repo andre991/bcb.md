@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23568"
+id: "bcb:comunicado:23568"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23568"
 titulo: "Comunicado Nº 23.568"
-data_publicacao: "2013-03-08"
+data: "2013-03-08"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Unânime - Cooperativa de Economia e Crédito Mútuo dos Servidores Públicos do Poder Executivo do Estado do Ceará, na Região Metropolitana de Fortaleza Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23568"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-08"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Unânime - Cooperativa de Economia e Crédito Mútuo dos Servidores Públicos do Poder Executivo do Estado do Ceará, na Região Metropolitana de Fortaleza Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23568"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.568
 

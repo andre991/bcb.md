@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40892"
+id: "bcb:comunicado:40892"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40892"
 titulo: "Comunicado N° 40.892"
-data_publicacao: "2023-11-09"
+data: "2023-11-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/01/2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40892"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-11-09"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/01/2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40892"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.892
 

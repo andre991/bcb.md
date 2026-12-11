@@ -1,15 +1,20 @@
 ---
-id: "circular-65"
+id: "bcb:circular:65"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "65"
 titulo: "Circular Nº 65"
-data_publicacao: "1966-12-22"
+data: "1966-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "ADOCAO DO NOVO HORARIO, PELO BANCO CENTRAL, PARA ATENDIMENTO AO PUBLICO - 09:30 AS 17:00 HORAS, SEM INTERRUPCAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=65"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-12-22"
 ementa: "ADOCAO DO NOVO HORARIO, PELO BANCO CENTRAL, PARA ATENDIMENTO AO PUBLICO - 09:30 AS 17:00 HORAS, SEM INTERRUPCAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=65"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 65
 

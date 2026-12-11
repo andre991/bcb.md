@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16960"
+id: "bcb:comunicado:16960"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16960"
 titulo: "COMUNICADO N. 016960"
-data_publicacao: "2008-05-30"
+data: "2008-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alteração no texto das Instruções de Preenchimento e no Leiaute do Demonstrativo de Risco de Mercado - DRM."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16960"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-30"
 ementa: "Comunica alteração no texto das Instruções de Preenchimento e no Leiaute do Demonstrativo de Risco de Mercado - DRM."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16960"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016960
 

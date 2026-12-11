@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9797"
+id: "bcb:comunicado:9797"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9797"
 titulo: "COMUNICADO N. 009797"
-data_publicacao: "2002-07-25"
+data: "2002-07-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para acolhimento de propostas de instituições finan- ceiras para compra de Letras Finan- ceiras do Tesouro (LFT)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9797"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-25"
 ementa: "Divulga condições para acolhimento de propostas de instituições finan- ceiras para compra de Letras Finan- ceiras do Tesouro (LFT)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9797"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009797
 

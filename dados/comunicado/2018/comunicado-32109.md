@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32109"
+id: "bcb:comunicado:32109"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32109"
 titulo: "Comunicado N° 32.109"
-data_publicacao: "2018-05-30"
+data: "2018-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Rabobank International Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32109"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-30"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Rabobank International Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32109"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.109
 

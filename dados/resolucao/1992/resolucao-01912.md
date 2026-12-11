@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1912"
+id: "bcb:resolucao:1912"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1912"
 titulo: "Resolução Nº 1.912"
-data_publicacao: "1992-03-11"
+data: "1992-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "AUTORIZA A CONSTITUIÇÃO DE FUNDOS DE INVESTIMENTO NOS TERMOS DA REGULAMENTAÇÃO A SER BAIXADA PELO BANCO CENTRAL DO BRASIL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1912"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-03-11"
 ementa: "AUTORIZA A CONSTITUIÇÃO DE FUNDOS DE INVESTIMENTO NOS TERMOS DA REGULAMENTAÇÃO A SER BAIXADA PELO BANCO CENTRAL DO BRASIL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1912"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.912
 

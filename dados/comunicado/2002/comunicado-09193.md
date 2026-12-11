@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9193"
+id: "bcb:comunicado:9193"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9193"
 titulo: "COMUNICADO N. 009193"
-data_publicacao: "2002-01-18"
+data: "2002-01-18"
 orgao: "Banco Central do Brasil"
+resumo: "Designa substituto de liquidante, por motivo de afastamento temporario do ti- tular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9193"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-18"
 ementa: "Designa substituto de liquidante, por motivo de afastamento temporario do ti- tular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9193"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009193
 

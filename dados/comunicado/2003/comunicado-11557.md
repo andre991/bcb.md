@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11557"
+id: "bcb:comunicado:11557"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11557"
 titulo: "COMUNICADO N. 011557"
-data_publicacao: "2003-10-30"
+data: "2003-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de representantes de instituições financeiras ou assemelhadas sediadas no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11557"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-10-30"
 ementa: "Divulga nomes de representantes de instituições financeiras ou assemelhadas sediadas no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11557"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011557
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3358"
+id: "bcb:resolucao:3358"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3358"
 titulo: "Resolução Nº 3.358"
-data_publicacao: "2006-03-31"
+data: "2006-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento anexo à Resolução 3.308, de 2005, que dispõe sobre a aplicação dos recursos das reservas, das provisões e dos fundos das sociedades seguradoras, das sociedades de capitalização e das entidades abertas de previdência complementar, bem como a aceitação dos ativos correspondentes como garantidores dos respectivos recursos, na forma da legislação e da regulamentação em vigor."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3358"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-31"
 ementa: "Altera o Regulamento anexo à Resolução 3.308, de 2005, que dispõe sobre a aplicação dos recursos das reservas, das provisões e dos fundos das sociedades seguradoras, das sociedades de capitalização e das entidades abertas de previdência complementar, bem como a aceitação dos ativos correspondentes como garantidores dos respectivos recursos, na forma da legislação e da regulamentação em vigor."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3358"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.358
 

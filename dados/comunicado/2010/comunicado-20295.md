@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20295"
+id: "bcb:comunicado:20295"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20295"
 titulo: "COMUNICADO N. 020295"
-data_publicacao: "2010-11-09"
+data: "2010-11-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão da União dos Vales do Piranga e Matipó Ltda. - SICOOB UNIÃO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20295"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-09"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão da União dos Vales do Piranga e Matipó Ltda. - SICOOB UNIÃO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20295"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020295
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-423"
+id: "bcb:ato-do-presidente:423"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "423"
 titulo: "ATO-PRESI N. 000423"
-data_publicacao: "1995-12-05"
+data: "1995-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do BANCO INVESTCORP S.A. (CGC n. 76.642.859/0001-66), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=423"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-12-05"
 ementa: "I - decretar a liquidacao extrajudicial do BANCO INVESTCORP S.A. (CGC n. 76.642.859/0001-66), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=423"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000423
 

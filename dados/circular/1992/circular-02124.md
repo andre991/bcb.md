@@ -1,15 +1,20 @@
 ---
-id: "circular-2124"
+id: "bcb:circular:2124"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2124"
 titulo: "Circular Nº 2.124"
-data_publicacao: "1992-01-24"
+data: "1992-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe acerca da exigibilidade dos fundos de aplicação financeira em títulos de desenvolvimento econômico (TDE), bem assim sobre os depósitos junto ao Banco Central por insuficiência na aquisição dos referidos títulos e no direcionamento de recursos captados via emissão de TDE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2124"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-24"
 ementa: "Dispõe acerca da exigibilidade dos fundos de aplicação financeira em títulos de desenvolvimento econômico (TDE), bem assim sobre os depósitos junto ao Banco Central por insuficiência na aquisição dos referidos títulos e no direcionamento de recursos captados via emissão de TDE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2124"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.124
 

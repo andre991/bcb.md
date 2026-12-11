@@ -1,15 +1,20 @@
 ---
-id: "circular-1625"
+id: "bcb:circular:1625"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1625"
 titulo: "Circular Nº 1.625"
-data_publicacao: "1990-03-26"
+data: "1990-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - LIMITE E CONDICOES PARA A CONVERSAO DE CRUZADOS NOVOS - PORTARIA DO MINISTERIO DA ECONOMIA, FAZENDA E PLANEJAMENTO 065, DE 23/03/90 - TRANSPORTADORES DE CARGA PORTADORES DE CHEQUES RELATIVOS A FRETES REALIZADOS ENTRE 14 E 16/03/90 DESDE QUE FIRMADO TERMO DE RESPONSABILIDADE PERANTE A INSTITUICAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1625"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-26"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - LIMITE E CONDICOES PARA A CONVERSAO DE CRUZADOS NOVOS - PORTARIA DO MINISTERIO DA ECONOMIA, FAZENDA E PLANEJAMENTO 065, DE 23/03/90 - TRANSPORTADORES DE CARGA PORTADORES DE CHEQUES RELATIVOS A FRETES REALIZADOS ENTRE 14 E 16/03/90 DESDE QUE FIRMADO TERMO DE RESPONSABILIDADE PERANTE A INSTITUICAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1625"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.625
 

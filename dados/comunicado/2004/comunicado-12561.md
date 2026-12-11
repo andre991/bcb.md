@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12561"
+id: "bcb:comunicado:12561"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12561"
 titulo: "COMUNICADO N. 012561"
-data_publicacao: "2004-10-05"
+data: "2004-10-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 02, 03 e 04 de outubro de 2004."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12561"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-10-05"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 02, 03 e 04 de outubro de 2004."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12561"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012561
 

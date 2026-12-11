@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4646"
+id: "bcb:resolucao:4646"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4646"
 titulo: "Resolução N° 4.646"
-data_publicacao: "2018-03-28"
+data: "2018-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre ajustes nas normas do Programa Nacional de Apoio ao Médio Produtor Rural (Pronamp) e dos financiamentos com recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4646"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-28"
 ementa: "Dispõe sobre ajustes nas normas do Programa Nacional de Apoio ao Médio Produtor Rural (Pronamp) e dos financiamentos com recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4646"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.646
 

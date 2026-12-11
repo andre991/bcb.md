@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17756"
+id: "bcb:comunicado:17756"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17756"
 titulo: "COMUNICADO N. 017756"
-data_publicacao: "2008-12-03"
+data: "2008-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga resultado de leilão de taxas para concessão de empréstimo em moeda estrangeira pelo Banco Central do Brasil a instituições financeiras bancárias autorizadas a operar no mercado de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17756"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-03"
 ementa: "Divulga resultado de leilão de taxas para concessão de empréstimo em moeda estrangeira pelo Banco Central do Brasil a instituições financeiras bancárias autorizadas a operar no mercado de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17756"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017756
 

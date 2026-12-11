@@ -1,15 +1,20 @@
 ---
-id: "circular-2266"
+id: "bcb:circular:2266"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2266"
 titulo: "Circular Nº 2.266"
-data_publicacao: "1993-01-20"
+data: "1993-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PROCEDIMENTOS PARA PUBLICAÇÃO DE DEMONSTRAÇÕES FINANCEIRAS E CLASSIFICAÇÃO DE DESPESA DE VARIAÇÃO MONETÁRIA DE IMPOSTOS E CONTRIBUIÇÕES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2266"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-01-20"
 ementa: "ESTABELECE PROCEDIMENTOS PARA PUBLICAÇÃO DE DEMONSTRAÇÕES FINANCEIRAS E CLASSIFICAÇÃO DE DESPESA DE VARIAÇÃO MONETÁRIA DE IMPOSTOS E CONTRIBUIÇÕES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2266"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.266
 

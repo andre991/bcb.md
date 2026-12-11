@@ -1,14 +1,18 @@
 ---
-id: "comunicado-17831"
+id: "bcb:comunicado:17831"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17831"
 titulo: "COMUNICADO N. 017831"
-data_publicacao: "2008-12-19"
+data: "2008-12-19"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17831"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-19"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17831"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017831
 

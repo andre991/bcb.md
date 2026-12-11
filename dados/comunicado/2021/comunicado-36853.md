@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36853"
+id: "bcb:comunicado:36853"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36853"
 titulo: "Comunicado N° 36.853"
-data_publicacao: "2021-03-09"
+data: "2021-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 6, 7 e 8 de março de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36853"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-03-09"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 6, 7 e 8 de março de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36853"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.853
 

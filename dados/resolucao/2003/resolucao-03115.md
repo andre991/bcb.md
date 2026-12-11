@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3115"
+id: "bcb:resolucao:3115"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3115"
 titulo: "Resolução Nº 3.115"
-data_publicacao: "2003-07-31"
+data: "2003-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre renegociação de operações de crédito rural amparadas por recursos do Programa Especial de Crédito para a Reforma Agrária (Procera), do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), dos Fundos Constitucionais de Financiamento do Norte, Nordeste e Centro-Oeste e de outras fontes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3115"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-07-31"
 ementa: "Dispõe sobre renegociação de operações de crédito rural amparadas por recursos do Programa Especial de Crédito para a Reforma Agrária (Procera), do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), dos Fundos Constitucionais de Financiamento do Norte, Nordeste e Centro-Oeste e de outras fontes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3115"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.115
 

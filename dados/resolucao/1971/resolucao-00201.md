@@ -1,15 +1,20 @@
 ---
-id: "resolucao-201"
+id: "bcb:resolucao:201"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "201"
 titulo: "Resolução Nº 201"
-data_publicacao: "1971-12-20"
+data: "1971-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUICOES FINANCEIRAS PRIVADAS - EMISSAO DE ACOES PREFERENCIAIS AO PORTADOR SEM DIREITO A VOTO - EXCETO AS COOPERATIVAS DE CREDITO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=201"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-12-20"
 ementa: "INSTITUICOES FINANCEIRAS PRIVADAS - EMISSAO DE ACOES PREFERENCIAIS AO PORTADOR SEM DIREITO A VOTO - EXCETO AS COOPERATIVAS DE CREDITO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=201"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 201
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-581"
+id: "bcb:resolucao-bcb:581"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "581"
 titulo: "Resolução BCB N° 581"
-data_publicacao: "2026-07-01"
+data: "2026-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alterações no Regulamento do Programa de Assistência à Saúde dos Servidores do Banco Central – PASBC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=581"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-01"
 ementa: "Divulga alterações no Regulamento do Programa de Assistência à Saúde dos Servidores do Banco Central – PASBC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=581"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 581
 

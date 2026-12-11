@@ -1,15 +1,20 @@
 ---
-id: "circular-2189"
+id: "bcb:circular:2189"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2189"
 titulo: "Circular Nº 2.189"
-data_publicacao: "1992-06-19"
+data: "1992-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta o disposto na Resolução nº 1.764, de 31.10.90, modificada pela Resolução nº 1.865, de 05.09.91, relativamente aos convênios de prestação de serviços para arrecadação de tributos de competência dos estados pelos estabelecimentos bancários oficiais nos termos da Lei Complementar nº 63, de 10.01.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2189"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-06-19"
 ementa: "Regulamenta o disposto na Resolução nº 1.764, de 31.10.90, modificada pela Resolução nº 1.865, de 05.09.91, relativamente aos convênios de prestação de serviços para arrecadação de tributos de competência dos estados pelos estabelecimentos bancários oficiais nos termos da Lei Complementar nº 63, de 10.01.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2189"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.189
 

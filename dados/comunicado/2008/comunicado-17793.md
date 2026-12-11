@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17793"
+id: "bcb:comunicado:17793"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17793"
 titulo: "COMUNICADO N. 017793"
-data_publicacao: "2008-12-12"
+data: "2008-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa nomeada para cargo de administração na Simpala Lançadora e Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17793"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-12"
 ementa: "Divulga nome aprovado de pessoa nomeada para cargo de administração na Simpala Lançadora e Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17793"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017793
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1537"
+id: "bcb:resolucao:1537"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1537"
 titulo: "Resolução Nº 1.537"
-data_publicacao: "1988-11-30"
+data: "1988-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "IMPORTACAO - ALTERACAO DOS PRAZOS MINIMOS DE PAGAMENTO DAS IMPORTACOES BRASILEIRAS ESTABELECIDOS NA RESOLUCAO 1485, DE 25/05/88 - REVOGACAO DAS RESOLUCOES 1485, DE 25/05/88 E 1511, DE 30/08/88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1537"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-11-30"
 ementa: "IMPORTACAO - ALTERACAO DOS PRAZOS MINIMOS DE PAGAMENTO DAS IMPORTACOES BRASILEIRAS ESTABELECIDOS NA RESOLUCAO 1485, DE 25/05/88 - REVOGACAO DAS RESOLUCOES 1485, DE 25/05/88 E 1511, DE 30/08/88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1537"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.537
 

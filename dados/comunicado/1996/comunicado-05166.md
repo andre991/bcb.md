@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5166"
+id: "bcb:comunicado:5166"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5166"
 titulo: "COMUNICADO N. 005166"
-data_publicacao: "1996-06-12"
+data: "1996-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relacao de novos codi- gos de empreendimentos para registro de operacoes de credi- to rural."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5166"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-12"
 ementa: "Divulga relacao de novos codi- gos de empreendimentos para registro de operacoes de credi- to rural."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5166"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005166
 

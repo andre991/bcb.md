@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18939"
+id: "bcb:comunicado:18939"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18939"
 titulo: "COMUNICADO N. 018939"
-data_publicacao: "2009-09-28"
+data: "2009-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar autorização de funcionamento de cooperativa de crédito, com fulcro no artigo 35 da Resolução 3.442, de 28 de fevereiro 2007, e aplicação subsidiária do disposto no parágrafo único do artigo 36 do mesmo dispositivo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18939"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-09-28"
 ementa: "Divulga intenção de cancelar autorização de funcionamento de cooperativa de crédito, com fulcro no artigo 35 da Resolução 3.442, de 28 de fevereiro 2007, e aplicação subsidiária do disposto no parágrafo único do artigo 36 do mesmo dispositivo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18939"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018939
 

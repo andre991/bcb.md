@@ -1,15 +1,20 @@
 ---
-id: "circular-261"
+id: "bcb:circular:261"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "261"
 titulo: "Circular Nº 261"
-data_publicacao: "1975-07-02"
+data: "1975-07-02"
 orgao: "Banco Central do Brasil"
+resumo: "AMPLIA A PARTICIPACAO DE INSTITUICOES FINANCEIRAS NO CAPITAL DE EMPRESAS COMERCIAIS EXPORTADORAS NACIONAIS, DEDICADAS A COMPRA DE MERCADORIAS NO MERCADO, ESPECIFICAMENTE PARA EXPORTACAO. COMPLEMENTACAO DA CIRCULAR BCB 126, DE 20/03/69."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=261"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-07-02"
 ementa: "AMPLIA A PARTICIPACAO DE INSTITUICOES FINANCEIRAS NO CAPITAL DE EMPRESAS COMERCIAIS EXPORTADORAS NACIONAIS, DEDICADAS A COMPRA DE MERCADORIAS NO MERCADO, ESPECIFICAMENTE PARA EXPORTACAO. COMPLEMENTACAO DA CIRCULAR BCB 126, DE 20/03/69."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=261"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 261
 

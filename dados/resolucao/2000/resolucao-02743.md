@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2743"
+id: "bcb:resolucao:2743"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2743"
 titulo: "Resolução Nº 2.743"
-data_publicacao: "2000-06-28"
+data: "2000-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera procedimentos para a participação societária, direta ou indireta, no País e no exterior, por parte de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2743"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-28"
 ementa: "Altera procedimentos para a participação societária, direta ou indireta, no País e no exterior, por parte de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2743"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.743
 

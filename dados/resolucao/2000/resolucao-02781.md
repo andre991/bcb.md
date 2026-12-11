@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2781"
+id: "bcb:resolucao:2781"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2781"
 titulo: "Resolução Nº 2.781"
-data_publicacao: "2000-10-18"
+data: "2000-10-18"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre desconto de Duplicata Rural (DR) e de Nota Promissória Rural (NPR) e sobre empréstimo a cooperativas para adiantamentos a cooperados, ao amparo de recursos obrigatórios (MCR 6-2)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2781"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-10-18"
 ementa: "Dispõe sobre desconto de Duplicata Rural (DR) e de Nota Promissória Rural (NPR) e sobre empréstimo a cooperativas para adiantamentos a cooperados, ao amparo de recursos obrigatórios (MCR 6-2)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2781"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.781
 

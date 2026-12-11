@@ -1,15 +1,20 @@
 ---
-id: "circular-3977"
+id: "bcb:circular:3977"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3977"
 titulo: "Circular N° 3.977"
-data_publicacao: "2020-01-22"
+data: "2020-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o reconhecimento da participação de pessoas naturais ou jurídicas residentes ou domiciliadas no exterior no capital de instituições financeiras com sede no País como de interesse do Governo brasileiro, tendo em vista o disposto no Decreto nº 10.029, de 26 de setembro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3977"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-01-22"
 ementa: "Dispõe sobre o reconhecimento da participação de pessoas naturais ou jurídicas residentes ou domiciliadas no exterior no capital de instituições financeiras com sede no País como de interesse do Governo brasileiro, tendo em vista o disposto no Decreto nº 10.029, de 26 de setembro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3977"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.977
 

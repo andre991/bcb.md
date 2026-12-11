@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36698"
+id: "bcb:comunicado:36698"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36698"
 titulo: "Comunicado N° 36.698"
-data_publicacao: "2021-01-29"
+data: "2021-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a3\" vigentes em fevereiro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36698"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-01-29"
 ementa: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a3\" vigentes em fevereiro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36698"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.698
 

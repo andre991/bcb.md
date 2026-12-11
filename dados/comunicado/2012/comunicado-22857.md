@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22857"
+id: "bcb:comunicado:22857"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22857"
 titulo: "Comunicado Nº 22.857"
-data_publicacao: "2012-08-20"
+data: "2012-08-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na BRAZILIAN MORTAGES COMPANHIA HIPOTECÁRIA"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22857"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-20"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na BRAZILIAN MORTAGES COMPANHIA HIPOTECÁRIA"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22857"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.857
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-707"
+id: "bcb:circular:707"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "707"
 titulo: "Circular Nº 707"
-data_publicacao: "1982-06-24"
+data: "1982-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas sobre a aplicação de recursos oriundos do exterior, sob a Resolução nº 63/1967, que não estejam empregados em operações de repasse."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=707"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-06-24"
 ementa: "Baixa normas sobre a aplicação de recursos oriundos do exterior, sob a Resolução nº 63/1967, que não estejam empregados em operações de repasse."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=707"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 707
 

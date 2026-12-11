@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5511"
+id: "bcb:comunicado:5511"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5511"
 titulo: "COMUNICADO N. 005511"
-data_publicacao: "1997-02-20"
+data: "1997-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Finan- ceiras e Bolsas de Valores reti- ficacao do comunicado no 005455."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5511"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-20"
 ementa: "Comunica as Instituicoes Finan- ceiras e Bolsas de Valores reti- ficacao do comunicado no 005455."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5511"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005511
 

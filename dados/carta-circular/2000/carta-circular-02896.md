@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2896"
+id: "bcb:carta-circular:2896"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2896"
 titulo: "Carta Circular Nº 2.896"
-data_publicacao: "2000-02-04"
+data: "2000-02-04"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a remessa das informações relativas a Circular 2.957, de dezembro de 1999 - Operações de crédito no mercado financeiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2896"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-02-04"
 ementa: "Esclarece sobre a remessa das informações relativas a Circular 2.957, de dezembro de 1999 - Operações de crédito no mercado financeiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2896"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.896
 

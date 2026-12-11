@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1172"
+id: "bcb:ato-do-presidente:1172"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1172"
 titulo: "ATO-PRESI N. 001172"
-data_publicacao: "2010-08-12"
+data: "2010-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da REGATA ADMINISTRADORA DE CONSÓRCIOS S/C LTDA., CNPJ 81.161.531/0001-68, com sede em Rio do Sul (SC);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1172"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-12"
 ementa: "I - decretar a liquidação extrajudicial da REGATA ADMINISTRADORA DE CONSÓRCIOS S/C LTDA., CNPJ 81.161.531/0001-68, com sede em Rio do Sul (SC);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1172"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001172
 

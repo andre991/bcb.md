@@ -1,15 +1,20 @@
 ---
-id: "circular-1515"
+id: "bcb:circular:1515"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1515"
 titulo: "Circular Nº 1.515"
-data_publicacao: "1989-07-25"
+data: "1989-07-25"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas complementares à Resolução nº 1.188/1989 que instituiu a Caderneta de Poupança Rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1515"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-07-25"
 ementa: "Baixa normas complementares à Resolução nº 1.188/1989 que instituiu a Caderneta de Poupança Rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1515"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.515
 

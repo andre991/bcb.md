@@ -1,15 +1,20 @@
 ---
-id: "circular-3507"
+id: "bcb:circular:3507"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3507"
 titulo: "Circular Nº 3.507"
-data_publicacao: "2010-10-06"
+data: "2010-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3507"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-10-06"
 ementa: "Altera o Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3507"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.507
 

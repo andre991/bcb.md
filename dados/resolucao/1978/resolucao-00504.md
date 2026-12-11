@@ -1,15 +1,20 @@
 ---
-id: "resolucao-504"
+id: "bcb:resolucao:504"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "504"
 titulo: "Resolução Nº 504"
-data_publicacao: "1978-12-20"
+data: "1978-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "REFORMULACAO DA SISTEMATICA DE COBRANCA E DISTRIBUICAO DAS ANUIDADES PAGAS PELAS COMPANHIAS ABERTAS AS BOLSAS DE VALORES, PARA ADMISSAO A NEGOCIACAO DE SEUS VALORES MOBILIARIOS - REVOGACAO DA RESOLUCAO 203, DE 20/12/71 E DASCIRCULARES 172, DE 28/12/71 E 217, DE 29/08/73."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=504"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-12-20"
 ementa: "REFORMULACAO DA SISTEMATICA DE COBRANCA E DISTRIBUICAO DAS ANUIDADES PAGAS PELAS COMPANHIAS ABERTAS AS BOLSAS DE VALORES, PARA ADMISSAO A NEGOCIACAO DE SEUS VALORES MOBILIARIOS - REVOGACAO DA RESOLUCAO 203, DE 20/12/71 E DASCIRCULARES 172, DE 28/12/71 E 217, DE 29/08/73."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=504"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 504
 

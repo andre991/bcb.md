@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1671"
+id: "bcb:carta-circular:1671"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1671"
 titulo: "Carta Circular Nº 1.671"
-data_publicacao: "1987-07-16"
+data: "1987-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE QUE, NO CASO DE PRESTACOES EM ATRASO, RELATIVAS A CONTRATOS DO SISTEMA FINANCEIRO DA HABITACAO COM CLAUSULAS QUE DISCIPLINEM A MATERIA DE FORMA DIVERSA DA RES CMN 1276/87, DEVEM SER RESPEITADAS AS CONDICOES CONTRATUAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1671"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-07-16"
 ementa: "DISPOE QUE, NO CASO DE PRESTACOES EM ATRASO, RELATIVAS A CONTRATOS DO SISTEMA FINANCEIRO DA HABITACAO COM CLAUSULAS QUE DISCIPLINEM A MATERIA DE FORMA DIVERSA DA RES CMN 1276/87, DEVEM SER RESPEITADAS AS CONDICOES CONTRATUAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1671"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.671
 

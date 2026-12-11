@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2201"
+id: "bcb:resolucao:2201"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2201"
 titulo: "Resolução Nº 2.201"
-data_publicacao: "1995-09-22"
+data: "1995-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos a serem observados em financiamentos sob a égide do Programa de Recuperação da Lavoura Cacaueira Baiana, com risco para o Tesouro Nacional."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2201"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-22"
 ementa: "Estabelece procedimentos a serem observados em financiamentos sob a égide do Programa de Recuperação da Lavoura Cacaueira Baiana, com risco para o Tesouro Nacional."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2201"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.201
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35594"
+id: "bcb:comunicado:35594"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35594"
 titulo: "Comunicado N° 35.594"
-data_publicacao: "2020-04-28"
+data: "2020-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 25, 26 e 27 de abril de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35594"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-28"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 25, 26 e 27 de abril de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35594"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.594
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3998"
+id: "bcb:resolucao:3998"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3998"
 titulo: "Resolução Nº 3.998"
-data_publicacao: "2011-07-28"
+data: "2011-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o registro de operações de cessão de créditos e de arrendamento mercantil em sistemas de registro e liquidação financeira de ativos autorizados pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3998"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-07-28"
 ementa: "Dispõe sobre o registro de operações de cessão de créditos e de arrendamento mercantil em sistemas de registro e liquidação financeira de ativos autorizados pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3998"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.998
 

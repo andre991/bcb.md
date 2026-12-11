@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19028"
+id: "bcb:comunicado:19028"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19028"
 titulo: "COMUNICADO N. 019028"
-data_publicacao: "2009-10-29"
+data: "2009-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica os procedimentos para a implementação da nova estrutura de capital - Basileia II."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19028"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-10-29"
 ementa: "Comunica os procedimentos para a implementação da nova estrutura de capital - Basileia II."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19028"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019028
 

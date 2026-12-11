@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-636"
+id: "bcb:instrucao-normativa-bcb:636"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "636"
 titulo: "Instrução Normativa BCB N° 636"
-data_publicacao: "2025-06-10"
+data: "2025-06-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o leiaute das informações de que trata a Circular n° 3.290, de 5 de setembro de 2005."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=636"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-10"
 ementa: "Altera o leiaute das informações de que trata a Circular n° 3.290, de 5 de setembro de 2005."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=636"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 636
 

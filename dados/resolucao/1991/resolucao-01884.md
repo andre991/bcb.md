@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1884"
+id: "bcb:resolucao:1884"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1884"
 titulo: "Resolução Nº 1.884"
-data_publicacao: "1991-11-14"
+data: "1991-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE ACERCA DO REAJUSTE DAS PRESTAÇÕES DOS FINANCIAMENTOS HABITACIONAIS FIRMADOS COM BASE NO PLANO DE EQUIVALÊNCIA SALARIAL POR CATEGORIA PROFISSIONAL (PES/CP)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1884"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-14"
 ementa: "ESCLARECE ACERCA DO REAJUSTE DAS PRESTAÇÕES DOS FINANCIAMENTOS HABITACIONAIS FIRMADOS COM BASE NO PLANO DE EQUIVALÊNCIA SALARIAL POR CATEGORIA PROFISSIONAL (PES/CP)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1884"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.884
 

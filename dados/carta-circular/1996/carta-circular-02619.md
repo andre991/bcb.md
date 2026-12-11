@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2619"
+id: "bcb:carta-circular:2619"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2619"
 titulo: "Carta Circular Nº 2.619"
-data_publicacao: "1996-02-14"
+data: "1996-02-14"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a prestacao de garantias a empresas receptoras de investimentos brasileiros no exterior."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2619"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-14"
 ementa: "Estabelece procedimentos para a prestacao de garantias a empresas receptoras de investimentos brasileiros no exterior."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2619"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.619
 

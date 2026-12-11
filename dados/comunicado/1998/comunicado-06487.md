@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6487"
+id: "bcb:comunicado:6487"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6487"
 titulo: "COMUNICADO N. 006487"
-data_publicacao: "1998-11-30"
+data: "1998-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga edital de venda com liqui- dacao em data futura de Notas do Banco Central do Brasil - Serie Es- pecial (NBCE) da carteira desta Au- tarquia."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6487"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-11-30"
 ementa: "Divulga edital de venda com liqui- dacao em data futura de Notas do Banco Central do Brasil - Serie Es- pecial (NBCE) da carteira desta Au- tarquia."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6487"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006487
 

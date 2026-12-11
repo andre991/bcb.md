@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18385"
+id: "bcb:comunicado:18385"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18385"
 titulo: "COMUNICADO N. 018385"
-data_publicacao: "2009-04-28"
+data: "2009-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituição financeira sediada no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18385"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-28"
 ementa: "Divulga nome de representante de instituição financeira sediada no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18385"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018385
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21336"
+id: "bcb:comunicado:21336"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21336"
 titulo: "COMUNICADO N. 021336"
-data_publicacao: "2011-08-04"
+data: "2011-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Mirae Asset Securities (Brasil) CTVM Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21336"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-04"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Mirae Asset Securities (Brasil) CTVM Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21336"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021336
 

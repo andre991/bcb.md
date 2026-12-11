@@ -1,15 +1,20 @@
 ---
-id: "circular-2669"
+id: "bcb:circular:2669"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2669"
 titulo: "Circular Nº 2.669"
-data_publicacao: "1996-02-28"
+data: "1996-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a classificação de fatores de risco associados a imóveis habitacionais não de uso próprio e a operações refinanciadas com o Governo Federal."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2669"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-28"
 ementa: "Altera a classificação de fatores de risco associados a imóveis habitacionais não de uso próprio e a operações refinanciadas com o Governo Federal."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2669"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.669
 

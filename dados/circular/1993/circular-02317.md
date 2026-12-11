@@ -1,15 +1,20 @@
 ---
-id: "circular-2317"
+id: "bcb:circular:2317"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2317"
 titulo: "Circular Nº 2.317"
-data_publicacao: "1993-05-28"
+data: "1993-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "REDEFINE A REMUNERAÇÃO E O DIRECIONAMENTO DAS APLICAÇÕES DOS RECURSOS DAS CONTAS DE DEPÓSITOS ESPECIAIS REMUNERADOS, BEM COMO O AJUSTAMENTO E A REMUNERAÇÃO DO RECOLHIMENTO COMPULSÓRIO SOBRE ESSES DEPÓSITOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2317"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-05-28"
 ementa: "REDEFINE A REMUNERAÇÃO E O DIRECIONAMENTO DAS APLICAÇÕES DOS RECURSOS DAS CONTAS DE DEPÓSITOS ESPECIAIS REMUNERADOS, BEM COMO O AJUSTAMENTO E A REMUNERAÇÃO DO RECOLHIMENTO COMPULSÓRIO SOBRE ESSES DEPÓSITOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2317"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.317
 

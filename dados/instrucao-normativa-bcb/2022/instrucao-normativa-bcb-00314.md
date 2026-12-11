@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-314"
+id: "bcb:instrucao-normativa-bcb:314"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "314"
 titulo: "Instrução Normativa BCB N° 314"
-data_publicacao: "2022-10-27"
+data: "2022-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Manual do Sistema de Registro de Operações de Crédito com o Setor Público (Manual do Cadip), de que trata a Instrução Normativa BCB nº 296, de 22 de agosto de 2022, tendo em vista o disposto na Resolução CMN nº 5.041, de 20 de outubro de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=314"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-10-27"
 ementa: "Altera o Manual do Sistema de Registro de Operações de Crédito com o Setor Público (Manual do Cadip), de que trata a Instrução Normativa BCB nº 296, de 22 de agosto de 2022, tendo em vista o disposto na Resolução CMN nº 5.041, de 20 de outubro de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=314"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 314
 

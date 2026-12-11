@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3271"
+id: "bcb:resolucao:3271"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3271"
 titulo: "Resolução Nº 3.271"
-data_publicacao: "2005-03-24"
+data: "2005-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução 3.198, de 2004, que regulamenta a prestação de serviços de auditoria independente para as instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e para as câmaras e prestadores de serviços de compensação e de liquidação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3271"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-24"
 ementa: "Altera a Resolução 3.198, de 2004, que regulamenta a prestação de serviços de auditoria independente para as instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e para as câmaras e prestadores de serviços de compensação e de liquidação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3271"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.271
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20455"
+id: "bcb:comunicado:20455"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20455"
 titulo: "COMUNICADO N. 020455"
-data_publicacao: "2010-12-30"
+data: "2010-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA NOVO CÓDIGO DE EMPREEN- DIMENTO PARA REGISTRO DE OPERA- ÇÕES DE CRÉDITO RURAL NO RECOR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20455"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-30"
 ementa: "DIVULGA NOVO CÓDIGO DE EMPREEN- DIMENTO PARA REGISTRO DE OPERA- ÇÕES DE CRÉDITO RURAL NO RECOR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20455"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020455
 

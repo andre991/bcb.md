@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13246"
+id: "bcb:comunicado:13246"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13246"
 titulo: "COMUNICADO N. 013246"
-data_publicacao: "2005-04-18"
+data: "2005-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento de autorização para administrar grupo de consórcio do Centauro Administradora de Consórcio S/C Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13246"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-04-18"
 ementa: "Divulga Declaração de Propósito de cancelamento de autorização para administrar grupo de consórcio do Centauro Administradora de Consórcio S/C Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13246"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013246
 

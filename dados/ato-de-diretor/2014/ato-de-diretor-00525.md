@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-525"
+id: "bcb:ato-de-diretor:525"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "525"
 titulo: "Ato de Diretor Nº 525"
-data_publicacao: "2014-06-17"
+data: "2014-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "Nomeia Comissão de Inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=525"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-06-17"
 ementa: "Nomeia Comissão de Inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=525"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor Nº 525
 

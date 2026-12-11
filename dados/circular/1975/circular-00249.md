@@ -1,15 +1,20 @@
 ---
-id: "circular-249"
+id: "bcb:circular:249"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "249"
 titulo: "Circular Nº 249"
-data_publicacao: "1975-04-14"
+data: "1975-04-14"
 orgao: "Banco Central do Brasil"
+resumo: "CRIACAO DO PROGRAMA DE SUBSIDIOS AO PRECO DE FERTILIZANTES. AUTORIZA O BANCO CENTRAL DO BRASIL (BCB) A PROCEDER AOS AJUSTAMENTOS, NO REGULAMENTO, QUE SE FIZEREM NECESSARIOS A PLENA EXECUCAO DO PROGRAMA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=249"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-04-14"
 ementa: "CRIACAO DO PROGRAMA DE SUBSIDIOS AO PRECO DE FERTILIZANTES. AUTORIZA O BANCO CENTRAL DO BRASIL (BCB) A PROCEDER AOS AJUSTAMENTOS, NO REGULAMENTO, QUE SE FIZEREM NECESSARIOS A PLENA EXECUCAO DO PROGRAMA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=249"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 249
 

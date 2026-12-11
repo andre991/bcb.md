@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4754"
+id: "bcb:resolucao:4754"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4754"
 titulo: "Resolução N° 4.754"
-data_publicacao: "2019-09-26"
+data: "2019-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.676, de 31 de julho de 2018, que dispõe sobre as condições gerais e os critérios para contratação de financiamento imobiliário pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil e disciplina o direcionamento dos recursos captados em depósitos de poupança."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4754"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-09-26"
 ementa: "Altera a Resolução nº 4.676, de 31 de julho de 2018, que dispõe sobre as condições gerais e os critérios para contratação de financiamento imobiliário pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil e disciplina o direcionamento dos recursos captados em depósitos de poupança."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4754"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.754
 

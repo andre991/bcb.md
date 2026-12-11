@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1784"
+id: "bcb:resolucao:1784"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1784"
 titulo: "Resolução Nº 1.784"
-data_publicacao: "1991-01-30"
+data: "1991-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece, como condição prévia a homologação de atos societários que impliquem o cancelamento da autorização para funcionar de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, a aquisição integral dos certificados de privatização de que trata a Resolução 1.721, de 27/06/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1784"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-01-30"
 ementa: "Estabelece, como condição prévia a homologação de atos societários que impliquem o cancelamento da autorização para funcionar de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, a aquisição integral dos certificados de privatização de que trata a Resolução 1.721, de 27/06/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1784"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.784
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3839"
+id: "bcb:circular:3839"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3839"
 titulo: "Circular N° 3.839"
-data_publicacao: "2017-06-28"
+data: "2017-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.461, de 24 de julho de 2009, que consolida as regras sobre os procedimentos a serem adotados na prevenção e combate às atividades relacionadas com os crimes previstos na Lei nº 9.613, de 3 de março de 1998."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3839"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-06-28"
 ementa: "Altera a Circular nº 3.461, de 24 de julho de 2009, que consolida as regras sobre os procedimentos a serem adotados na prevenção e combate às atividades relacionadas com os crimes previstos na Lei nº 9.613, de 3 de março de 1998."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3839"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.839
 

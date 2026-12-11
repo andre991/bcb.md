@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1343"
+id: "bcb:resolucao:1343"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1343"
 titulo: "Resolução Nº 1.343"
-data_publicacao: "1987-06-16"
+data: "1987-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "CADERNETA DE POUPANCA - DEPOSITOS NA SEGUNDA QUINZENA DE JUNHO. GANHOS EXTRAORDINARIOS. A REMUNERACAO DOS RECURSOS DEPOSITADOS EM POUPANCA NO PERIODO DE 17 A 30/06/87 SERA ATUALIZADA NO MES DE JULHO DE 1987 PELO RENDIMENTO DAS (LBC) LETRAS DO BANCO CENTRAL, NO PERIODO DE 30 DIAS CORRIDOS DO DIA DO DEPOSITO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1343"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-06-16"
 ementa: "CADERNETA DE POUPANCA - DEPOSITOS NA SEGUNDA QUINZENA DE JUNHO. GANHOS EXTRAORDINARIOS. A REMUNERACAO DOS RECURSOS DEPOSITADOS EM POUPANCA NO PERIODO DE 17 A 30/06/87 SERA ATUALIZADA NO MES DE JULHO DE 1987 PELO RENDIMENTO DAS (LBC) LETRAS DO BANCO CENTRAL, NO PERIODO DE 30 DIAS CORRIDOS DO DIA DO DEPOSITO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1343"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.343
 

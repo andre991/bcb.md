@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32348"
+id: "bcb:comunicado:32348"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32348"
 titulo: "Comunicado N° 32.348"
-data_publicacao: "2018-07-24"
+data: "2018-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 21, 22 e 23 de julho de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32348"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-07-24"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 21, 22 e 23 de julho de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32348"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.348
 

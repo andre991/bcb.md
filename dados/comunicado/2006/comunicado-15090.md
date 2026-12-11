@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15090"
+id: "bcb:comunicado:15090"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15090"
 titulo: "COMUNICADO N. 015090"
-data_publicacao: "2006-11-27"
+data: "2006-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às instituições financeiras e bolsas de valores, determinação de autoridade judiciária referente ao levantamento da indisponibilidade de bens de ex-administrador do Banco do Estado do Rio de Janeiro S.A. (CNPJ 33.147.315/0001-15) e da Banerj Distribuidora de Títulos e Valores Mobiliários S.A. (CNPJ 33.885.724/0001- 19)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15090"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-11-27"
 ementa: "Transmite às instituições financeiras e bolsas de valores, determinação de autoridade judiciária referente ao levantamento da indisponibilidade de bens de ex-administrador do Banco do Estado do Rio de Janeiro S.A. (CNPJ 33.147.315/0001-15) e da Banerj Distribuidora de Títulos e Valores Mobiliários S.A. (CNPJ 33.885.724/0001- 19)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15090"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015090
 

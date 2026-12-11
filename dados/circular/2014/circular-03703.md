@@ -1,15 +1,20 @@
 ---
-id: "circular-3703"
+id: "bcb:circular:3703"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3703"
 titulo: "Circular Nº 3.703"
-data_publicacao: "2014-04-09"
+data: "2014-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o horário de atendimento ao público nas dependências das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil nos dias de jogos da seleção brasileira de futebol durante a Copa do Mundo da Fifa Brasil 2014."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3703"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-09"
 ementa: "Dispõe sobre o horário de atendimento ao público nas dependências das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil nos dias de jogos da seleção brasileira de futebol durante a Copa do Mundo da Fifa Brasil 2014."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3703"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.703
 

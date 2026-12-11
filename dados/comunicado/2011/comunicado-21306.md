@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21306"
+id: "bcb:comunicado:21306"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21306"
 titulo: "COMUNICADO N. 021306"
-data_publicacao: "2011-07-27"
+data: "2011-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Caixa Estadual S.A. - Agência de Fomento/RS (Badesul Desenvolvimento)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21306"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-07-27"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Caixa Estadual S.A. - Agência de Fomento/RS (Badesul Desenvolvimento)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21306"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021306
 

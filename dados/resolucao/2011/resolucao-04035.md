@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4035"
+id: "bcb:resolucao:4035"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4035"
 titulo: "Resolução Nº 4.035"
-data_publicacao: "2011-11-30"
+data: "2011-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.954, de 24 de fevereiro de 2011, que dispõe sobre a contratação de correspondentes no País."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4035"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-11-30"
 ementa: "Altera a Resolução nº 3.954, de 24 de fevereiro de 2011, que dispõe sobre a contratação de correspondentes no País."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4035"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.035
 

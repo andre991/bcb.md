@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13870"
+id: "bcb:comunicado:13870"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13870"
 titulo: "COMUNICADO N. 013870"
-data_publicacao: "2005-11-17"
+data: "2005-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 15 e 16 de novembro de 2005."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13870"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-11-17"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 15 e 16 de novembro de 2005."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13870"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013870
 

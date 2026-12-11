@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6693"
+id: "bcb:comunicado:6693"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6693"
 titulo: "COMUNICADO N. 006693"
-data_publicacao: "1999-04-12"
+data: "1999-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Define tipos de custodia integran- tes do Sistema Especial de Liquida- cao e de Custodia (SELIC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6693"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-04-12"
 ementa: "Define tipos de custodia integran- tes do Sistema Especial de Liquida- cao e de Custodia (SELIC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6693"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006693
 

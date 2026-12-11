@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10685"
+id: "bcb:comunicado:10685"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10685"
 titulo: "COMUNICADO N. 010685"
-data_publicacao: "2003-01-29"
+data: "2003-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 28 de janeiro de 2003."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10685"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-01-29"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 28 de janeiro de 2003."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10685"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010685
 

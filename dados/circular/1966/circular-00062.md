@@ -1,15 +1,20 @@
 ---
-id: "circular-62"
+id: "bcb:circular:62"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "62"
 titulo: "Circular Nº 62"
-data_publicacao: "1966-12-19"
+data: "1966-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADE DE CREDITO, FINANCIAMENTO E INVESTIMENTO, AS DO TIPO MISTO E AS DE INVESTIMENTO - PROPOE QUE SE RESTABELECA O DIFERENCIAL ENTRE O CAPITAL EXIGIDO PARA AS SOCIEDADES DE INVESTIMENTO E OS DAS DEMAIS SOCIEDADES - PRORROGACAO DO PRAZO PARA REALIZACAO DA EXIGIBILIDADE DE CAPITAL MINIMO - REVOGACAO DA CIRCULAR 21, DE 21/12/65 E DA INSTRUCAO SUMOC 246, DE 03/09/63 - ANEXA MINUTA DE RESOLUCAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=62"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-12-19"
 ementa: "SOCIEDADE DE CREDITO, FINANCIAMENTO E INVESTIMENTO, AS DO TIPO MISTO E AS DE INVESTIMENTO - PROPOE QUE SE RESTABELECA O DIFERENCIAL ENTRE O CAPITAL EXIGIDO PARA AS SOCIEDADES DE INVESTIMENTO E OS DAS DEMAIS SOCIEDADES - PRORROGACAO DO PRAZO PARA REALIZACAO DA EXIGIBILIDADE DE CAPITAL MINIMO - REVOGACAO DA CIRCULAR 21, DE 21/12/65 E DA INSTRUCAO SUMOC 246, DE 03/09/63 - ANEXA MINUTA DE RESOLUCAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=62"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 62
 

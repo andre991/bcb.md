@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35211"
+id: "bcb:comunicado:35211"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35211"
 titulo: "Comunicado N° 35.211"
-data_publicacao: "2020-02-20"
+data: "2020-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da FIDD Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35211"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-02-20"
 ementa: "Divulga Declaração de Propósito de responsabilidade da FIDD Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35211"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.211
 

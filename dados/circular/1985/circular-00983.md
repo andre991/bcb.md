@@ -1,15 +1,20 @@
 ---
-id: "circular-983"
+id: "bcb:circular:983"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "983"
 titulo: "Circular Nº 983"
-data_publicacao: "1985-12-26"
+data: "1985-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "SETOR PUBLICO - CREDITOS EM LIQUIDACAO - BALANCO DE 31/12/85."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=983"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-12-26"
 ementa: "SETOR PUBLICO - CREDITOS EM LIQUIDACAO - BALANCO DE 31/12/85."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=983"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 983
 

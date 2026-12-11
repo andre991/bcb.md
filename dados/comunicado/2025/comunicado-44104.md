@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44104"
+id: "bcb:comunicado:44104"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44104"
 titulo: "Comunicado N° 44.104"
-data_publicacao: "2025-10-27"
+data: "2025-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44104"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-27"
 ementa: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44104"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.104
 

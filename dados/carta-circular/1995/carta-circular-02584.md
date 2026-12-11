@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2584"
+id: "bcb:carta-circular:2584"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2584"
 titulo: "Carta Circular Nº 2.584"
-data_publicacao: "1995-09-22"
+data: "1995-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece a respeito da revogação da regulamentação pertinente ao impedimento para operar em crédito rural (MCR 1-6)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2584"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-22"
 ementa: "Esclarece a respeito da revogação da regulamentação pertinente ao impedimento para operar em crédito rural (MCR 1-6)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2584"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.584
 

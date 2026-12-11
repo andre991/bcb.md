@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3984"
+id: "bcb:comunicado:3984"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3984"
 titulo: "COMUNICADO N. 003984"
-data_publicacao: "1994-06-21"
+data: "1994-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a paridade entre o Cruzeiro Real e a Unidade Real de Valor (URV) relativa ao dia 22 de junho de 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3984"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-21"
 ementa: "Divulga a paridade entre o Cruzeiro Real e a Unidade Real de Valor (URV) relativa ao dia 22 de junho de 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3984"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003984
 

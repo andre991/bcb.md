@@ -1,15 +1,20 @@
 ---
-id: "resolucao-983"
+id: "bcb:resolucao:983"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "983"
 titulo: "Resolução Nº 983"
-data_publicacao: "1984-12-13"
+data: "1984-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "EXAME DE SIMILARIDADE - CASOS ESPECIAIS DE IMPORTACOES COM FINANCIAMENTO EXTERNO (COBERTURA CAMBIAL), INVESTIMENTO EM MOEDA E ARRENDAMENTO MERCANTIL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=983"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-12-13"
 ementa: "EXAME DE SIMILARIDADE - CASOS ESPECIAIS DE IMPORTACOES COM FINANCIAMENTO EXTERNO (COBERTURA CAMBIAL), INVESTIMENTO EM MOEDA E ARRENDAMENTO MERCANTIL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=983"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 983
 

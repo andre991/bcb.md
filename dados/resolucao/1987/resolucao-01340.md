@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1340"
+id: "bcb:resolucao:1340"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1340"
 titulo: "Resolução Nº 1.340"
-data_publicacao: "1987-06-15"
+data: "1987-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "COMISSAO DE PERMANENCIA - OPERACOES COM TAXAS PREFIXADAS - PROPOE A APLICACAO DE DEFLATOR PREVISTO NO ARTIGO 13 DO DECRETO-LEI 2335, DE 12/06/87, A \"COMISSAO DE PERMANENCIA\" DE QUE TRATAM AS RESOLUCOES 1129, DE 15/05/86 E 1276, DE 20/03/87, QUE FOR COBRADA COM BASE EM TAXAS DE CONTRATOS FIRMADOS ANTERIORMENTE A 15/06/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1340"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-06-15"
 ementa: "COMISSAO DE PERMANENCIA - OPERACOES COM TAXAS PREFIXADAS - PROPOE A APLICACAO DE DEFLATOR PREVISTO NO ARTIGO 13 DO DECRETO-LEI 2335, DE 12/06/87, A \"COMISSAO DE PERMANENCIA\" DE QUE TRATAM AS RESOLUCOES 1129, DE 15/05/86 E 1276, DE 20/03/87, QUE FOR COBRADA COM BASE EM TAXAS DE CONTRATOS FIRMADOS ANTERIORMENTE A 15/06/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1340"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.340
 

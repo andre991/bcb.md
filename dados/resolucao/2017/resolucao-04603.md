@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4603"
+id: "bcb:resolucao:4603"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4603"
 titulo: "Resolução N° 4.603"
-data_publicacao: "2017-10-19"
+data: "2017-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta normas aplicáveis aos créditos de investimento, ao desconto de Duplicata Rural (DR) e de Nota Promissória Rural (NPR), ao Programa Nacional de Apoio ao Médio Produtor Rural (Pronamp), ao Fundo de Defesa da Economia Cafeeira (Funcafé) e ao Programa de Garantia da Atividade Agropecuária (Proagro)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4603"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-10-19"
 ementa: "Ajusta normas aplicáveis aos créditos de investimento, ao desconto de Duplicata Rural (DR) e de Nota Promissória Rural (NPR), ao Programa Nacional de Apoio ao Médio Produtor Rural (Pronamp), ao Fundo de Defesa da Economia Cafeeira (Funcafé) e ao Programa de Garantia da Atividade Agropecuária (Proagro)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4603"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.603
 

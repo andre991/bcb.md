@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12831"
+id: "bcb:comunicado:12831"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12831"
 titulo: "COMUNICADO N. 012831"
-data_publicacao: "2005-01-03"
+data: "2005-01-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 31 de dezembro de 2004."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12831"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-01-03"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 31 de dezembro de 2004."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12831"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012831
 

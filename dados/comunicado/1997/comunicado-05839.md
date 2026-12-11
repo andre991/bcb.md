@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5839"
+id: "bcb:comunicado:5839"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5839"
 titulo: "COMUNICADO N. 005839"
-data_publicacao: "1997-10-08"
+data: "1997-10-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 07 de outubro de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5839"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-10-08"
 ementa: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 07 de outubro de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5839"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005839
 

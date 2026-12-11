@@ -1,15 +1,20 @@
 ---
-id: "circular-1557"
+id: "bcb:circular:1557"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1557"
 titulo: "Circular Nº 1.557"
-data_publicacao: "1989-12-20"
+data: "1989-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Importação - Depósitos em Moedas Estrangeiras - Alteração de prazo para contratação de câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1557"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-12-20"
 ementa: "Importação - Depósitos em Moedas Estrangeiras - Alteração de prazo para contratação de câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1557"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.557
 

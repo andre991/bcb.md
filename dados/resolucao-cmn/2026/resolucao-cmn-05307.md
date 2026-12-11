@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5307"
+id: "bcb:resolucao-cmn:5307"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5307"
 titulo: "Resolução CMN N° 5.307"
-data_publicacao: "2026-05-26"
+data: "2026-05-26"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 5.300, de 5 de maio de 2026, que estabelece as condições, os encargos financeiros, os prazos e as demais normas regulamentadoras aplicáveis às linhas de financiamento para aquisição dos itens de que trata o art. 3º da Medida Provisória nº 1.353, de 30 de abril de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5307"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-05-26"
 ementa: "Altera a Resolução CMN nº 5.300, de 5 de maio de 2026, que estabelece as condições, os encargos financeiros, os prazos e as demais normas regulamentadoras aplicáveis às linhas de financiamento para aquisição dos itens de que trata o art. 3º da Medida Provisória nº 1.353, de 30 de abril de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5307"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.307
 

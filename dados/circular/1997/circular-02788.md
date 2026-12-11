@@ -1,15 +1,20 @@
 ---
-id: "circular-2788"
+id: "bcb:circular:2788"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2788"
 titulo: "Circular Nº 2.788"
-data_publicacao: "1997-11-27"
+data: "1997-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Mercado de Câmbio de Taxas Flutuantes Atualização nº 47."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2788"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-27"
 ementa: "Mercado de Câmbio de Taxas Flutuantes Atualização nº 47."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2788"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.788
 

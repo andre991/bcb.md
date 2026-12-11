@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3677"
+id: "bcb:comunicado:3677"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3677"
 titulo: "COMUNICADO N. 003677"
-data_publicacao: "1994-01-10"
+data: "1994-01-10"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 06 DE JANEIRO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3677"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-01-10"
 ementa: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 06 DE JANEIRO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3677"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003677
 

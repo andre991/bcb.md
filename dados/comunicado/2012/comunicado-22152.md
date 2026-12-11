@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22152"
+id: "bcb:comunicado:22152"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22152"
 titulo: "Comunicado Nº 22.152"
-data_publicacao: "2012-03-21"
+data: "2012-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão da Região de Orlândia."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22152"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-21"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão da Região de Orlândia."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22152"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.152
 

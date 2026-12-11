@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-597"
+id: "bcb:ato-do-presidente:597"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "597"
 titulo: "ATO-PRESI N. 000597"
-data_publicacao: "1996-12-19"
+data: "1996-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. CARLOS HENRIQUE DE PAULA das funcoes de interventor nas empresas BANORTE PATRIMONIAL S.A. (CGC n. 10.397.495/0001-98) e BANORTE LEASING - ARRENDAMENTO MERCANTIL S.A. (CGC n. 34.260.158/0001-12), ambas sob intervencao e com sede em Recife (PE);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=597"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-19"
 ementa: "I - dispensar o Sr. CARLOS HENRIQUE DE PAULA das funcoes de interventor nas empresas BANORTE PATRIMONIAL S.A. (CGC n. 10.397.495/0001-98) e BANORTE LEASING - ARRENDAMENTO MERCANTIL S.A. (CGC n. 34.260.158/0001-12), ambas sob intervencao e com sede em Recife (PE);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=597"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000597
 

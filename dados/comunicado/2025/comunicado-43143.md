@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43143"
+id: "bcb:comunicado:43143"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43143"
 titulo: "Comunicado N° 43.143"
-data_publicacao: "2025-05-05"
+data: "2025-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 2/6/2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43143"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-05-05"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 2/6/2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43143"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.143
 

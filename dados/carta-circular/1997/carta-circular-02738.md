@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2738"
+id: "bcb:carta-circular:2738"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2738"
 titulo: "Carta Circular Nº 2.738"
-data_publicacao: "1997-06-11"
+data: "1997-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "Cria e elimina subtitulos contabeis no COSIF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2738"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-11"
 ementa: "Cria e elimina subtitulos contabeis no COSIF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2738"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.738
 

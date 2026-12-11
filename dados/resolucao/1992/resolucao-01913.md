@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1913"
+id: "bcb:resolucao:1913"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1913"
 titulo: "Resolução Nº 1.913"
-data_publicacao: "1992-03-11"
+data: "1992-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE ENCARGOS FINANCEIROS PARA OPERAÇÕES DE EMPRÉSTIMO DO GOVERNO FEDERAL (EGF) FORMALIZADAS COM BASE EM RECURSOS DA EXIGIBILIDADE (MCR 6-2) E DAS OPERAÇÕES OFICIAIS DE CRÉDITO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1913"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-03-11"
 ementa: "ESTABELECE ENCARGOS FINANCEIROS PARA OPERAÇÕES DE EMPRÉSTIMO DO GOVERNO FEDERAL (EGF) FORMALIZADAS COM BASE EM RECURSOS DA EXIGIBILIDADE (MCR 6-2) E DAS OPERAÇÕES OFICIAIS DE CRÉDITO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1913"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.913
 

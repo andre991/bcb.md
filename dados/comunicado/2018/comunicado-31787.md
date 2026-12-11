@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31787"
+id: "bcb:comunicado:31787"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31787"
 titulo: "Comunicado N° 31.787"
-data_publicacao: "2018-03-20"
+data: "2018-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 17, 18 e 19 de março de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31787"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-20"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 17, 18 e 19 de março de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31787"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.787
 

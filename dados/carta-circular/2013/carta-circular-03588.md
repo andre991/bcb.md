@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3588"
+id: "bcb:carta-circular:3588"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3588"
 titulo: "Carta Circular Nº 3.588"
-data_publicacao: "2013-03-18"
+data: "2013-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece o uso do Sistema de Transferência de Arquivos (STA) para o intercâmbio de arquivos digitais entre o Banco Central do Brasil e as instituições cadastradas no Sisbacen."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3588"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-18"
 ementa: "Estabelece o uso do Sistema de Transferência de Arquivos (STA) para o intercâmbio de arquivos digitais entre o Banco Central do Brasil e as instituições cadastradas no Sisbacen."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3588"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.588
 

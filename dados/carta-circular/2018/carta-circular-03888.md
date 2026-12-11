@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3888"
+id: "bcb:carta-circular:3888"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3888"
 titulo: "Carta Circular N° 3.888"
-data_publicacao: "2018-06-25"
+data: "2018-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Anexo I da Carta Circular nº 3.636, de 6 de março de 2014."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3888"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-06-25"
 ementa: "Altera o Anexo I da Carta Circular nº 3.636, de 6 de março de 2014."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3888"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.888
 

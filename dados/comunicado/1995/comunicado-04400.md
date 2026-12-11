@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4400"
+id: "bcb:comunicado:4400"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4400"
 titulo: "COMUNICADO N. 004400"
-data_publicacao: "1995-01-18"
+data: "1995-01-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial - TR relativa ao dia 17 de janeiro de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4400"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-18"
 ementa: "Divulga a taxa referencial - TR relativa ao dia 17 de janeiro de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4400"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004400
 

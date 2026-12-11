@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4008"
+id: "bcb:carta-circular:4008"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4008"
 titulo: "Carta Circular N° 4.008"
-data_publicacao: "2020-02-21"
+data: "2020-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Anexo I à Carta Circular nº 3.636, de 6 de março de 2014, que divulga os títulos e subtítulos do Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif), utilizados como base de cálculo das contribuições ordinárias das instituições associadas ao Fundo Garantidor do Cooperativismo de Crédito (FGCoop)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4008"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-02-21"
 ementa: "Altera o Anexo I à Carta Circular nº 3.636, de 6 de março de 2014, que divulga os títulos e subtítulos do Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif), utilizados como base de cálculo das contribuições ordinárias das instituições associadas ao Fundo Garantidor do Cooperativismo de Crédito (FGCoop)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4008"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.008
 

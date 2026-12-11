@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41180"
+id: "bcb:comunicado:41180"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41180"
 titulo: "Comunicado N° 41.180"
-data_publicacao: "2024-01-26"
+data: "2024-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41180"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-01-26"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41180"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.180
 

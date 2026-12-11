@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4220"
+id: "bcb:comunicado:4220"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4220"
 titulo: "COMUNICADO N. 004220"
-data_publicacao: "1994-10-10"
+data: "1994-10-10"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4220"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-10"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4220"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004220
 

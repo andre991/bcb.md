@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18941"
+id: "bcb:comunicado:18941"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18941"
 titulo: "COMUNICADO N. 018941"
-data_publicacao: "2009-09-29"
+data: "2009-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga prazo de liquidação de operações com \"Units\" do Banco Santander Brasil S.A. realizadas no dia do \"Anúncio de Início\" da oferta pública de distribuição primária."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18941"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-09-29"
 ementa: "Divulga prazo de liquidação de operações com \"Units\" do Banco Santander Brasil S.A. realizadas no dia do \"Anúncio de Início\" da oferta pública de distribuição primária."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18941"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018941
 

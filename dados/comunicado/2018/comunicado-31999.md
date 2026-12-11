@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31999"
+id: "bcb:comunicado:31999"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31999"
 titulo: "Comunicado N° 31.999"
-data_publicacao: "2018-05-10"
+data: "2018-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relação de convênios celebrados entre o Banco Central do Brasil e os bancos centrais e autoridades supervisoras de outros países objetivando o intercâmbio de informações para fins de supervisão."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31999"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-10"
 ementa: "Divulga relação de convênios celebrados entre o Banco Central do Brasil e os bancos centrais e autoridades supervisoras de outros países objetivando o intercâmbio de informações para fins de supervisão."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31999"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.999
 

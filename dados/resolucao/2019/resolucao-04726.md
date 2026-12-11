@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4726"
+id: "bcb:resolucao:4726"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4726"
 titulo: "Resolução N° 4.726"
-data_publicacao: "2019-06-27"
+data: "2019-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Amplia o percentual de subdirecionamento dos recursos à vista (MCR 6-2) destinado à contratação de operações no âmbito do Programa Nacional de Apoio ao Médio Produtor Rural (Pronamp), altera o prazo das operações de custeio agrícola com recursos controlados, modifica as condições para alongamento dessas operações, institui subdirecionamento dos recursos captados por meio da emissão de Letras de Crédito do Agronegócio (MCR 6-7), simplifica as condições da linha de Financiamento para Garantia de Preços ao Produtor (FGPP) e promove outros ajustes no Capítulo 6 do MCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4726"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-06-27"
 ementa: "Amplia o percentual de subdirecionamento dos recursos à vista (MCR 6-2) destinado à contratação de operações no âmbito do Programa Nacional de Apoio ao Médio Produtor Rural (Pronamp), altera o prazo das operações de custeio agrícola com recursos controlados, modifica as condições para alongamento dessas operações, institui subdirecionamento dos recursos captados por meio da emissão de Letras de Crédito do Agronegócio (MCR 6-7), simplifica as condições da linha de Financiamento para Garantia de Preços ao Produtor (FGPP) e promove outros ajustes no Capítulo 6 do MCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4726"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.726
 

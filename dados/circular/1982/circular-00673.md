@@ -1,15 +1,20 @@
 ---
-id: "circular-673"
+id: "bcb:circular:673"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "673"
 titulo: "Circular Nº 673"
-data_publicacao: "1982-01-04"
+data: "1982-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas sobre os financiamentos de custeio de lavoura de trigo da safra de 1981/82."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=673"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-01-04"
 ementa: "Baixa normas sobre os financiamentos de custeio de lavoura de trigo da safra de 1981/82."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=673"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 673
 

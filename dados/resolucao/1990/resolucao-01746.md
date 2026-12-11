@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1746"
+id: "bcb:resolucao:1746"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1746"
 titulo: "Resolução Nº 1.746"
-data_publicacao: "1990-08-30"
+data: "1990-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "ATRIBUI À SECRETARIA NACIONAL DE ECONOMIA DO MINISTÉRIO DA ECONOMIA, FAZENDA E PLANEJAMENTO COMPETÊNCIA PARA AUTORIZAR IMPORTAÇÕES QUE NÃO ATENDAM ÀS DISPOSIÇÕES DA RESOLUÇÃO Nº 1.537, DE 30.11.88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1746"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-30"
 ementa: "ATRIBUI À SECRETARIA NACIONAL DE ECONOMIA DO MINISTÉRIO DA ECONOMIA, FAZENDA E PLANEJAMENTO COMPETÊNCIA PARA AUTORIZAR IMPORTAÇÕES QUE NÃO ATENDAM ÀS DISPOSIÇÕES DA RESOLUÇÃO Nº 1.537, DE 30.11.88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1746"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.746
 

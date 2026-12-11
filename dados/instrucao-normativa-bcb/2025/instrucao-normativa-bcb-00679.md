@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-679"
+id: "bcb:instrucao-normativa-bcb:679"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "679"
 titulo: "Instrução Normativa BCB N° 679"
-data_publicacao: "2025-10-30"
+data: "2025-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 511, de 30 de agosto de 2024, que estabelece os procedimentos necessários para pleitear a adesão ao Pix, para ajustar dispositivos referentes ao Mecanismo Especial de Devolução, a pendências posteriores à etapa cadastral e à assinatura de documentos no âmbito do processo de adesão ao Pix."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=679"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-30"
 ementa: "Altera a Instrução Normativa BCB nº 511, de 30 de agosto de 2024, que estabelece os procedimentos necessários para pleitear a adesão ao Pix, para ajustar dispositivos referentes ao Mecanismo Especial de Devolução, a pendências posteriores à etapa cadastral e à assinatura de documentos no âmbito do processo de adesão ao Pix."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=679"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 679
 

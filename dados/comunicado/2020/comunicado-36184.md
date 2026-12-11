@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36184"
+id: "bcb:comunicado:36184"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36184"
 titulo: "Comunicado N° 36.184"
-data_publicacao: "2020-09-17"
+data: "2020-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic, para fins de rolagem do vencimento de 2/10/2020"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36184"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-09-17"
 ementa: "Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic, para fins de rolagem do vencimento de 2/10/2020"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36184"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.184
 

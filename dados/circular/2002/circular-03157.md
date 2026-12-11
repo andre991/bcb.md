@@ -1,15 +1,20 @@
 ---
-id: "circular-3157"
+id: "bcb:circular:3157"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3157"
 titulo: "Circular Nº 3.157"
-data_publicacao: "2002-10-11"
+data: "2002-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as alíquotas e o valor da dedução relativas à exigibilidade adicional sobre depósitos de que trata a Circular 3.144, de 14 de agosto de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3157"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-11"
 ementa: "Altera as alíquotas e o valor da dedução relativas à exigibilidade adicional sobre depósitos de que trata a Circular 3.144, de 14 de agosto de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3157"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.157
 

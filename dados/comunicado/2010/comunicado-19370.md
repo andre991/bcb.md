@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19370"
+id: "bcb:comunicado:19370"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19370"
 titulo: "COMUNICADO N. 019370"
-data_publicacao: "2010-02-22"
+data: "2010-02-22"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19370"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-02-22"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19370"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019370
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12291"
+id: "bcb:comunicado:12291"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12291"
 titulo: "COMUNICADO N. 012291"
-data_publicacao: "2004-06-29"
+data: "2004-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 26, 27 e 28 de junho de 2004."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12291"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-06-29"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 26, 27 e 28 de junho de 2004."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12291"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012291
 

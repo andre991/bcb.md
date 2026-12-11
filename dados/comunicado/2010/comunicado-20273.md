@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20273"
+id: "bcb:comunicado:20273"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20273"
 titulo: "COMUNICADO N. 020273"
-data_publicacao: "2010-11-03"
+data: "2010-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Industrial do Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20273"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-03"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Industrial do Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20273"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020273
 

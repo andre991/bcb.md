@@ -1,15 +1,20 @@
 ---
-id: "circular-3341"
+id: "bcb:circular:3341"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3341"
 titulo: "Circular Nº 3.341"
-data_publicacao: "2007-02-07"
+data: "2007-02-07"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo estabelecido no art. 8º da Circular 3.290, de 2005, para a adaptação dos sistemas das instituições financeiras com a finalidade de atender o disposto em seus arts. 2º, 3º e 5º."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3341"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-02-07"
 ementa: "Prorroga o prazo estabelecido no art. 8º da Circular 3.290, de 2005, para a adaptação dos sistemas das instituições financeiras com a finalidade de atender o disposto em seus arts. 2º, 3º e 5º."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3341"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.341
 

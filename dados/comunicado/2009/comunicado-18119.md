@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18119"
+id: "bcb:comunicado:18119"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18119"
 titulo: "COMUNICADO N. 018119"
-data_publicacao: "2009-03-02"
+data: "2009-03-02"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18119"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-02"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18119"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018119
 

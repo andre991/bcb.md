@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2334"
+id: "bcb:carta-circular:2334"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2334"
 titulo: "Carta Circular Nº 2.334"
-data_publicacao: "1992-11-06"
+data: "1992-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PROCEDIMENTOS COMPLEMENTARES PARA EFEITO DE CORRECAO MONETARIA PATRIMONIAL E CRIA SUBTITULOS NO COSIF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2334"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-11-06"
 ementa: "ESTABELECE PROCEDIMENTOS COMPLEMENTARES PARA EFEITO DE CORRECAO MONETARIA PATRIMONIAL E CRIA SUBTITULOS NO COSIF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2334"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.334
 

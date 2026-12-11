@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3283"
+id: "bcb:carta-circular:3283"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3283"
 titulo: "Carta Circular Nº 3.283"
-data_publicacao: "2007-09-12"
+data: "2007-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "Cria subtítulos no Cosif para registro das aplicações em cotas de fundo de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3283"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-09-12"
 ementa: "Cria subtítulos no Cosif para registro das aplicações em cotas de fundo de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3283"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.283
 

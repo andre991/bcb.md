@@ -1,15 +1,20 @@
 ---
-id: "circular-2593"
+id: "bcb:circular:2593"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2593"
 titulo: "Circular Nº 2.593"
-data_publicacao: "1995-07-20"
+data: "1995-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine regras para efeito do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2593"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-07-20"
 ementa: "Redefine regras para efeito do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2593"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.593
 

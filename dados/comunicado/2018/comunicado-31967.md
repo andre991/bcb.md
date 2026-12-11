@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31967"
+id: "bcb:comunicado:31967"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31967"
 titulo: "Comunicado N° 31.967"
-data_publicacao: "2018-05-03"
+data: "2018-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31967"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-03"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31967"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.967
 

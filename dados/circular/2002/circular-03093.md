@@ -1,15 +1,20 @@
 ---
-id: "circular-3093"
+id: "bcb:circular:3093"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3093"
 titulo: "Circular Nº 3.093"
-data_publicacao: "2002-03-01"
+data: "2002-03-01"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine e consolida as regras do encaixe obrigatório sobre recursos de depósitos de poupança."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3093"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-01"
 ementa: "Redefine e consolida as regras do encaixe obrigatório sobre recursos de depósitos de poupança."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3093"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.093
 

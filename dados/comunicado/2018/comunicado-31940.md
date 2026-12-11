@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31940"
+id: "bcb:comunicado:31940"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31940"
 titulo: "Comunicado N° 31.940"
-data_publicacao: "2018-04-26"
+data: "2018-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito, Poupança e Investimento da Região da Produção - Sicredi Região da Produção - RS/SC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31940"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-04-26"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito, Poupança e Investimento da Região da Produção - Sicredi Região da Produção - RS/SC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31940"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.940
 

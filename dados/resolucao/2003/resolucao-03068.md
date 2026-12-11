@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3068"
+id: "bcb:resolucao:3068"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3068"
 titulo: "Resolução Nº 3.068"
-data_publicacao: "2003-02-27"
+data: "2003-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o Programa de Modernização da Frota de Tratores Agrícolas e Implementos Associados e Colheitadeiras (Moderfrota)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3068"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-02-27"
 ementa: "Dispõe sobre o Programa de Modernização da Frota de Tratores Agrícolas e Implementos Associados e Colheitadeiras (Moderfrota)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3068"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.068
 

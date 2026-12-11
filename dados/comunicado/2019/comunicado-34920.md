@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34920"
+id: "bcb:comunicado:34920"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34920"
 titulo: "Comunicado N° 34.920"
-data_publicacao: "2019-12-17"
+data: "2019-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO ALIANÇA - SICREDI ALIANÇA PR/SP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34920"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-17"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) COOPERATIVA DE CRÉDITO, POUPANÇA E INVESTIMENTO ALIANÇA - SICREDI ALIANÇA PR/SP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34920"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.920
 

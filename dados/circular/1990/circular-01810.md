@@ -1,15 +1,20 @@
 ---
-id: "circular-1810"
+id: "bcb:circular:1810"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1810"
 titulo: "Circular Nº 1.810"
-data_publicacao: "1990-09-10"
+data: "1990-09-10"
 orgao: "Banco Central do Brasil"
+resumo: "TRANSFERENCIA DE TITULARIDADE - ALTERACAO DAS CIRCULARES 1615, DE 22/03/90 E 1719, DE 09/05/90 - MUDANCA DA SISTEMATICA - APROVACAO A PRIORI ATE O DIA 12/09/90 FICANDO A POSTERIORI O EXAME DA DOCUMENTACAO COMPROBATORIA PELA DIFIS, SENDO DETERMINADO O CORRESPONDENTE ESTORNO QUANDO APURADA QUALQUER IRREGULARIDADE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1810"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-10"
 ementa: "TRANSFERENCIA DE TITULARIDADE - ALTERACAO DAS CIRCULARES 1615, DE 22/03/90 E 1719, DE 09/05/90 - MUDANCA DA SISTEMATICA - APROVACAO A PRIORI ATE O DIA 12/09/90 FICANDO A POSTERIORI O EXAME DA DOCUMENTACAO COMPROBATORIA PELA DIFIS, SENDO DETERMINADO O CORRESPONDENTE ESTORNO QUANDO APURADA QUALQUER IRREGULARIDADE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1810"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.810
 

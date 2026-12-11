@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3325"
+id: "bcb:resolucao:3325"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3325"
 titulo: "Resolução Nº 3.325"
-data_publicacao: "2005-11-08"
+data: "2005-11-08"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a concessão de prazo adicional para as operações contratadas ao amparo do Programa de Recuperação da Lavoura Cacaueira Baiana."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3325"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-11-08"
 ementa: "Dispõe sobre a concessão de prazo adicional para as operações contratadas ao amparo do Programa de Recuperação da Lavoura Cacaueira Baiana."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3325"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.325
 

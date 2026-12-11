@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5202"
+id: "bcb:resolucao-cmn:5202"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5202"
 titulo: "Resolução CMN N° 5.202"
-data_publicacao: "2025-03-27"
+data: "2025-03-27"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 4.994, de 24 de março de 2022, que dispõe sobre as diretrizes de aplicação dos recursos garantidores dos planos administrados pelas entidades fechadas de previdência complementar."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5202"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-03-27"
 ementa: "Altera a Resolução CMN nº 4.994, de 24 de março de 2022, que dispõe sobre as diretrizes de aplicação dos recursos garantidores dos planos administrados pelas entidades fechadas de previdência complementar."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5202"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.202
 

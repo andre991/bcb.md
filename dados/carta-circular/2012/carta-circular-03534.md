@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3534"
+id: "bcb:carta-circular:3534"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3534"
 titulo: "Carta Circular Nº 3.534"
-data_publicacao: "2012-01-27"
+data: "2012-01-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o cadastramento dos financiamentos de crédito rural previstos na Circular nº 3.573, de 23 de janeiro de 2012, no sistema Registro Comum de Operações Rurais - Recor, e presta esclarecimentos de ordem operacional."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3534"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-01-27"
 ementa: "Dispõe sobre o cadastramento dos financiamentos de crédito rural previstos na Circular nº 3.573, de 23 de janeiro de 2012, no sistema Registro Comum de Operações Rurais - Recor, e presta esclarecimentos de ordem operacional."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3534"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.534
 

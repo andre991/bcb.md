@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2069"
+id: "bcb:carta-circular:2069"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2069"
 titulo: "Carta Circular Nº 2.069"
-data_publicacao: "1990-04-20"
+data: "1990-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos aplicáveis a operações depositadas na forma da Circular n° 1.686, de 20.04.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2069"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-20"
 ementa: "Estabelece procedimentos aplicáveis a operações depositadas na forma da Circular n° 1.686, de 20.04.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2069"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.069
 

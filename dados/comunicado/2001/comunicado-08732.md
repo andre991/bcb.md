@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8732"
+id: "bcb:comunicado:8732"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8732"
 titulo: "COMUNICADO N. 008732"
-data_publicacao: "2001-08-09"
+data: "2001-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao no Banco de Desenvolvimento do Espirito Santo S/A - BANDES"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8732"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-09"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao no Banco de Desenvolvimento do Espirito Santo S/A - BANDES"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8732"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008732
 

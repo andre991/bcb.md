@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1247"
+id: "bcb:carta-circular:1247"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1247"
 titulo: "Carta Circular Nº 1.247"
-data_publicacao: "1985-07-12"
+data: "1985-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "RELACIONA PESSOS FISICAS E JURIDICAS IMPEDIDAS DE PARTICIPAR DE OPERACOES DE CREDITO DE QUALQUER MODALIDADE, COMO TOMADORAS OU INTERVENIENTES, NA FORMA DO MCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1247"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-07-12"
 ementa: "RELACIONA PESSOS FISICAS E JURIDICAS IMPEDIDAS DE PARTICIPAR DE OPERACOES DE CREDITO DE QUALQUER MODALIDADE, COMO TOMADORAS OU INTERVENIENTES, NA FORMA DO MCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1247"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.247
 

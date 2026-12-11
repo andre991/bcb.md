@@ -1,15 +1,20 @@
 ---
-id: "circular-2134"
+id: "bcb:circular:2134"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2134"
 titulo: "Circular Nº 2.134"
-data_publicacao: "1992-02-12"
+data: "1992-02-12"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO. ESTABELECE PROCEDIMENTOS PARA A AUTORIZAÇÃO AUTOMÁTICA E REGISTRO DAS OPERAÇÕES DE CRÉDITOS EXTERNOS MEDIANTE LANÇAMENTOS DE TÍTULOS NO MERCADO INTERNACIONAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2134"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-02-12"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO. ESTABELECE PROCEDIMENTOS PARA A AUTORIZAÇÃO AUTOMÁTICA E REGISTRO DAS OPERAÇÕES DE CRÉDITOS EXTERNOS MEDIANTE LANÇAMENTOS DE TÍTULOS NO MERCADO INTERNACIONAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2134"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.134
 

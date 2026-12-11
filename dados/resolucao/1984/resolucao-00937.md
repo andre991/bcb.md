@@ -1,15 +1,20 @@
 ---
-id: "resolucao-937"
+id: "bcb:resolucao:937"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "937"
 titulo: "Resolução Nº 937"
-data_publicacao: "1984-08-01"
+data: "1984-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ENCARGOS FINANCEIROS PARA OPERACOES AMPARADAS POR RECURSOS PROPRIOS LIVRES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=937"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-08-01"
 ementa: "CREDITO RURAL - ENCARGOS FINANCEIROS PARA OPERACOES AMPARADAS POR RECURSOS PROPRIOS LIVRES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=937"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 937
 

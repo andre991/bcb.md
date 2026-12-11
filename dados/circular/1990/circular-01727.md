@@ -1,15 +1,20 @@
 ---
-id: "circular-1727"
+id: "bcb:circular:1727"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1727"
 titulo: "Circular Nº 1.727"
-data_publicacao: "1990-05-11"
+data: "1990-05-11"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - RECOLHIMENTO DE ENCAIXE OBRIGATORIO SOBRE DEPOSITOS DE POUPANCA. UNIFORMIZACAO DE CRITERIO, ESTABELECENDO QUE O ENCAIXE OBRIGATORIO SOBRE DEPOSITOS DE POUPANCA DEVE SER CONSTITUIDO SOMENTE EM ESPECIE, AO INVES DE TITULOS PUBLICOS FEDERAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1727"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-11"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - RECOLHIMENTO DE ENCAIXE OBRIGATORIO SOBRE DEPOSITOS DE POUPANCA. UNIFORMIZACAO DE CRITERIO, ESTABELECENDO QUE O ENCAIXE OBRIGATORIO SOBRE DEPOSITOS DE POUPANCA DEVE SER CONSTITUIDO SOMENTE EM ESPECIE, AO INVES DE TITULOS PUBLICOS FEDERAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1727"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.727
 

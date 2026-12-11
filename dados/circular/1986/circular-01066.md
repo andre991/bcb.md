@@ -1,15 +1,20 @@
 ---
-id: "circular-1066"
+id: "bcb:circular:1066"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1066"
 titulo: "Circular Nº 1.066"
-data_publicacao: "1986-08-29"
+data: "1986-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "HORARIO BANCARIO - REVOGACAO DA CIRCULAR, 871, DE 26/07/84 - PENALIDADE A ADMINISTRADORES DE INSTITUICOES FINANCEIRAS - ISENCAO DE RESPONSABILIDADE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1066"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-08-29"
 ementa: "HORARIO BANCARIO - REVOGACAO DA CIRCULAR, 871, DE 26/07/84 - PENALIDADE A ADMINISTRADORES DE INSTITUICOES FINANCEIRAS - ISENCAO DE RESPONSABILIDADE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1066"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.066
 

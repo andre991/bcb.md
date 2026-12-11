@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6269"
+id: "bcb:comunicado:6269"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6269"
 titulo: "COMUNICADO N. 006269"
-data_publicacao: "1998-07-14"
+data: "1998-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a liberacao da transacao PESP 520 do Sistema de Informacoes Banco Central - SISBACEN para a remessa de informacoes sobre o Fundo de Aposentadoria Programada Individual - FAPI, de que tratam os incisos I e II do art. 2. da Circular n. 2.809, de 11.03.98."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6269"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-07-14"
 ementa: "Divulga a liberacao da transacao PESP 520 do Sistema de Informacoes Banco Central - SISBACEN para a remessa de informacoes sobre o Fundo de Aposentadoria Programada Individual - FAPI, de que tratam os incisos I e II do art. 2. da Circular n. 2.809, de 11.03.98."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6269"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006269
 

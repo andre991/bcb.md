@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25647"
+id: "bcb:comunicado:25647"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25647"
 titulo: "Comunicado Nº 25.647"
-data_publicacao: "2014-04-14"
+data: "2014-04-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/05/2014."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25647"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-14"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/05/2014."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25647"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.647
 

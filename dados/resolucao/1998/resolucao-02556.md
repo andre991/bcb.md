@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2556"
+id: "bcb:resolucao:2556"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2556"
 titulo: "Resolução Nº 2.556"
-data_publicacao: "1998-09-29"
+data: "1998-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha de crédito ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF), destinada ao financiamento, de forma associativa e integrada, da produção, industrialização e comercialização agropecuária."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2556"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-09-29"
 ementa: "Institui linha de crédito ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF), destinada ao financiamento, de forma associativa e integrada, da produção, industrialização e comercialização agropecuária."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2556"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.556
 

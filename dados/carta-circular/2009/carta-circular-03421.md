@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3421"
+id: "bcb:carta-circular:3421"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3421"
 titulo: "Carta Circular Nº 3.421"
-data_publicacao: "2009-12-16"
+data: "2009-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga instruções para o registro de operações de crédito contratadas ao amparo do art. 9º-P da Resolução nº 2.827, de 2001, incluído pela Resolução nº 3.770, de 2009, no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3421"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-16"
 ementa: "Divulga instruções para o registro de operações de crédito contratadas ao amparo do art. 9º-P da Resolução nº 2.827, de 2001, incluído pela Resolução nº 3.770, de 2009, no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3421"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.421
 

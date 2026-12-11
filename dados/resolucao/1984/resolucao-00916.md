@@ -1,15 +1,20 @@
 ---
-id: "resolucao-916"
+id: "bcb:resolucao:916"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "916"
 titulo: "Resolução Nº 916"
-data_publicacao: "1984-05-14"
+data: "1984-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza Banco do Brasil S/A a receber depósitos a prazo, com emissão de certificado de depósito, com prazo mínimo de 90 dias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=916"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-05-14"
 ementa: "Autoriza Banco do Brasil S/A a receber depósitos a prazo, com emissão de certificado de depósito, com prazo mínimo de 90 dias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=916"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 916
 

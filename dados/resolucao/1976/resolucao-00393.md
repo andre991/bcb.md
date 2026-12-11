@@ -1,15 +1,20 @@
 ---
-id: "resolucao-393"
+id: "bcb:resolucao:393"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "393"
 titulo: "Resolução Nº 393"
-data_publicacao: "1976-11-01"
+data: "1976-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERACAO DOS LIMITES DE POSICAO DE CAMBIO DOS ESTABELECIMENTOS BANCARIOS - CARTEIRAS DE CAMBIO - NORMAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=393"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-11-01"
 ementa: "ALTERACAO DOS LIMITES DE POSICAO DE CAMBIO DOS ESTABELECIMENTOS BANCARIOS - CARTEIRAS DE CAMBIO - NORMAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=393"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 393
 

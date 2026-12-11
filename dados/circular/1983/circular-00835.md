@@ -1,15 +1,20 @@
 ---
-id: "circular-835"
+id: "bcb:circular:835"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "835"
 titulo: "Circular Nº 835"
-data_publicacao: "1983-12-28"
+data: "1983-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO) - COBERTURA DA CORRECAO MONETARIA NOS CREDITOS FORMALIZADOS AO SEU AMPARO - PERIODO 10 DE MAIO A 29 DE JUNHO DE 1983."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=835"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-12-28"
 ementa: "PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO) - COBERTURA DA CORRECAO MONETARIA NOS CREDITOS FORMALIZADOS AO SEU AMPARO - PERIODO 10 DE MAIO A 29 DE JUNHO DE 1983."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=835"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 835
 

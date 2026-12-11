@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33093"
+id: "bcb:comunicado:33093"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33093"
 titulo: "Comunicado N° 33.093"
-data_publicacao: "2019-01-31"
+data: "2019-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilão de venda com recompra conjugado spot/termo de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33093"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-01-31"
 ementa: "Divulga o resultado de leilão de venda com recompra conjugado spot/termo de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33093"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.093
 

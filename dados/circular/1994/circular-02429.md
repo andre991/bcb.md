@@ -1,15 +1,20 @@
 ---
-id: "circular-2429"
+id: "bcb:circular:2429"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2429"
 titulo: "Circular Nº 2.429"
-data_publicacao: "1994-06-27"
+data: "1994-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza os agentes financeiros captadores de depósitos de poupança a açolherem, em 04.07.94, depósitos com efeito retroativo a 01.07.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2429"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-27"
 ementa: "Autoriza os agentes financeiros captadores de depósitos de poupança a açolherem, em 04.07.94, depósitos com efeito retroativo a 01.07.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2429"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.429
 

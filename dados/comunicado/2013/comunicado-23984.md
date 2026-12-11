@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23984"
+id: "bcb:comunicado:23984"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23984"
 titulo: "Comunicado Nº 23.984"
-data_publicacao: "2013-05-23"
+data: "2013-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Rabobank International Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23984"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-23"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Rabobank International Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23984"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.984
 

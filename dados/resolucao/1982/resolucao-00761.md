@@ -1,15 +1,20 @@
 ---
-id: "resolucao-761"
+id: "bcb:resolucao:761"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "761"
 titulo: "Resolução Nº 761"
-data_publicacao: "1982-09-14"
+data: "1982-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTO COMPULSORIO - REQUISITOS PARA INCIDENCIA DE PERCENTAGENS SOBRE OS SALDOS DAS CONTAS DE DEPOSITOS A PRAZO DE BANCOS COMERCIAIS, BANCOS DE DESENVOLVIMENTO E BANCOS DE INVESTIMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=761"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-09-14"
 ementa: "RECOLHIMENTO COMPULSORIO - REQUISITOS PARA INCIDENCIA DE PERCENTAGENS SOBRE OS SALDOS DAS CONTAS DE DEPOSITOS A PRAZO DE BANCOS COMERCIAIS, BANCOS DE DESENVOLVIMENTO E BANCOS DE INVESTIMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=761"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 761
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-706"
+id: "bcb:circular:706"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "706"
 titulo: "Circular Nº 706"
-data_publicacao: "1982-06-21"
+data: "1982-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "Determina a adoção de procedimentos com o objetivo de simplificar e acelerar a concessão de créditos de custeio de lavouras amparadas por VBC, da safra 1982/1983."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=706"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-06-21"
 ementa: "Determina a adoção de procedimentos com o objetivo de simplificar e acelerar a concessão de créditos de custeio de lavouras amparadas por VBC, da safra 1982/1983."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=706"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 706
 

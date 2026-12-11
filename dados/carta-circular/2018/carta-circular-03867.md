@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3867"
+id: "bcb:carta-circular:3867"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3867"
 titulo: "Carta Circular N° 3.867"
-data_publicacao: "2018-03-09"
+data: "2018-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Altera campos do Documento 6 (Demonstrativo das Exigibilidades e das Aplicações de Crédito Rural) do Manual de Crédito Rural relativos às subexigibilidades Pronaf e Pronamp."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3867"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-09"
 ementa: "Altera campos do Documento 6 (Demonstrativo das Exigibilidades e das Aplicações de Crédito Rural) do Manual de Crédito Rural relativos às subexigibilidades Pronaf e Pronamp."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3867"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.867
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5270"
+id: "bcb:resolucao-cmn:5270"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5270"
 titulo: "Resolução CMN N° 5.270"
-data_publicacao: "2025-12-18"
+data: "2025-12-18"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre ajustes nas normas do Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf) do Manual de Crédito Rural – MCR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5270"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-18"
 ementa: "Dispõe sobre ajustes nas normas do Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf) do Manual de Crédito Rural – MCR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5270"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.270
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2716"
+id: "bcb:circular:2716"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2716"
 titulo: "Circular Nº 2.716"
-data_publicacao: "1996-08-28"
+data: "1996-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta a contemplação por lance e a antecipação de pagamentos em grupos de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2716"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-08-28"
 ementa: "Regulamenta a contemplação por lance e a antecipação de pagamentos em grupos de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2716"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.716
 

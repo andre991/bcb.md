@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-251"
+id: "bcb:instrucao-normativa-bcb:251"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "251"
 titulo: "Instrução Normativa BCB N° 251"
-data_publicacao: "2022-03-29"
+data: "2022-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga Cartas Circulares referentes ao crédito rural e ao Programa de Garantia da Atividade Agropecuária (Proagro), para atendimento à revisão e à consolidação dos atos normativos inferiores a decreto de que trata o Decreto nº 10.139, de 28 de novembro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=251"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-29"
 ementa: "Revoga Cartas Circulares referentes ao crédito rural e ao Programa de Garantia da Atividade Agropecuária (Proagro), para atendimento à revisão e à consolidação dos atos normativos inferiores a decreto de que trata o Decreto nº 10.139, de 28 de novembro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=251"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 251
 

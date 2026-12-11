@@ -1,15 +1,20 @@
 ---
-id: "circular-1005"
+id: "bcb:circular:1005"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1005"
 titulo: "Circular Nº 1.005"
-data_publicacao: "1986-03-06"
+data: "1986-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "Depósitos compulsórios e encaixe obrigatórios sobre depósitos a vista e sob aviso - utilização de saldo de caixa para cumprimento de exigibilidade - propõe que os bancos comerciais sejam autorizados a cumprir suas exigibilidades, observada a seguinte composição a ser determinada pelo Banco Central sendo parte da moeda, parte em títulos públicos federais recebidos pelo seu valor nominal, parte com a média dos saldos diários da rubrica caixa, apurada nos respectivos períodos de cálculo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1005"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-03-06"
 ementa: "Depósitos compulsórios e encaixe obrigatórios sobre depósitos a vista e sob aviso - utilização de saldo de caixa para cumprimento de exigibilidade - propõe que os bancos comerciais sejam autorizados a cumprir suas exigibilidades, observada a seguinte composição a ser determinada pelo Banco Central sendo parte da moeda, parte em títulos públicos federais recebidos pelo seu valor nominal, parte com a média dos saldos diários da rubrica caixa, apurada nos respectivos períodos de cálculo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1005"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.005
 

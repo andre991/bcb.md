@@ -1,15 +1,20 @@
 ---
-id: "circular-2104"
+id: "bcb:circular:2104"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2104"
 titulo: "Circular Nº 2.104"
-data_publicacao: "1991-12-18"
+data: "1991-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE CRITERIOS E ORIENTACOES SOBRE PROCEDIMENTOS A SEREM ADOTADOS NO REGISTRO DA CORRECAO MONETARIA PATRIMONIAL PREVISTA NA LEI 8200, DE 28/06/91 E NO DECRETO 332, DE 04/11/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2104"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-18"
 ementa: "ESTABELECE CRITERIOS E ORIENTACOES SOBRE PROCEDIMENTOS A SEREM ADOTADOS NO REGISTRO DA CORRECAO MONETARIA PATRIMONIAL PREVISTA NA LEI 8200, DE 28/06/91 E NO DECRETO 332, DE 04/11/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2104"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.104
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1542"
+id: "bcb:circular:1542"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1542"
 titulo: "Circular Nº 1.542"
-data_publicacao: "1989-10-25"
+data: "1989-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "OURO - LIMITES PARA APLICAÇÃO, POR PARTE DAS INSTITUIÇÕES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL E DAS SOCIEDADES CORRETORAS DE MERCADORIAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1542"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-10-25"
 ementa: "OURO - LIMITES PARA APLICAÇÃO, POR PARTE DAS INSTITUIÇÕES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL E DAS SOCIEDADES CORRETORAS DE MERCADORIAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1542"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.542
 

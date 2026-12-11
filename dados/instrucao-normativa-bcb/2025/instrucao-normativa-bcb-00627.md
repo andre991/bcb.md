@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-627"
+id: "bcb:instrucao-normativa-bcb:627"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "627"
 titulo: "Instrução Normativa BCB N° 627"
-data_publicacao: "2025-05-29"
+data: "2025-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Leiaute, as Instruções de Preenchimento, e as Instruções complementares relativas a informações de operações de crédito voltadas a programas governamentais relativos ao documento 3040 - Dados de Risco de Crédito, do Sistema de Informações de Créditos (SCR), de que tratam a Circular nº 3.870, de 19 de dezembro de 2017, e a Carta Circular nº 3.869, de 19 de março de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=627"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-05-29"
 ementa: "Altera o Leiaute, as Instruções de Preenchimento, e as Instruções complementares relativas a informações de operações de crédito voltadas a programas governamentais relativos ao documento 3040 - Dados de Risco de Crédito, do Sistema de Informações de Créditos (SCR), de que tratam a Circular nº 3.870, de 19 de dezembro de 2017, e a Carta Circular nº 3.869, de 19 de março de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=627"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 627
 

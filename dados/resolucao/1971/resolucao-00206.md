@@ -1,15 +1,20 @@
 ---
-id: "resolucao-206"
+id: "bcb:resolucao:206"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "206"
 titulo: "Resolução Nº 206"
-data_publicacao: "1971-12-20"
+data: "1971-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "PIS - RECOLHIMENTO DAS CONTRIBUICOES DOS FABRICANTES DE CIGARROS - INDUSTRIA E COMERCIO VAREJISTAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=206"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-12-20"
 ementa: "PIS - RECOLHIMENTO DAS CONTRIBUICOES DOS FABRICANTES DE CIGARROS - INDUSTRIA E COMERCIO VAREJISTAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=206"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 206
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4715"
+id: "bcb:resolucao:4715"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4715"
 titulo: "Resolução N° 4.715"
-data_publicacao: "2019-04-25"
+data: "2019-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Define os recursos para os financiamentos ao amparo do Fundo de Defesa da Economia Cafeeira (Funcafé)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4715"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-25"
 ementa: "Define os recursos para os financiamentos ao amparo do Fundo de Defesa da Economia Cafeeira (Funcafé)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4715"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.715
 

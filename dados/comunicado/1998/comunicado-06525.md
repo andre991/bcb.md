@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6525"
+id: "bcb:comunicado:6525"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6525"
 titulo: "COMUNICADO N. 006525"
-data_publicacao: "1998-12-18"
+data: "1998-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas para compra de Notas do Banco Central do Brasil - Serie A (NBCA)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6525"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-12-18"
 ementa: "Divulga condicoes para acolhimento de propostas para compra de Notas do Banco Central do Brasil - Serie A (NBCA)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6525"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006525
 

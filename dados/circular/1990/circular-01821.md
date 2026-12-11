@@ -1,15 +1,20 @@
 ---
-id: "circular-1821"
+id: "bcb:circular:1821"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1821"
 titulo: "Circular Nº 1.821"
-data_publicacao: "1990-09-21"
+data: "1990-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTA O DISPOSTO NA RESOLUÇÃO Nº 1.752, DE 21.09.90, REFERENTE AO FINANCIAMENTO DE ESTOCAGEM DA PRODUÇÃO NACIONAL DE TRIGO E TRITICALE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1821"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-21"
 ementa: "REGULAMENTA O DISPOSTO NA RESOLUÇÃO Nº 1.752, DE 21.09.90, REFERENTE AO FINANCIAMENTO DE ESTOCAGEM DA PRODUÇÃO NACIONAL DE TRIGO E TRITICALE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1821"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.821
 

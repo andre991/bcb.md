@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18518"
+id: "bcb:comunicado:18518"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18518"
 titulo: "COMUNICADO N. 018518"
-data_publicacao: "2009-05-28"
+data: "2009-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Irmãos de Marco Administradora de Consórcio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18518"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-05-28"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Irmãos de Marco Administradora de Consórcio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18518"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018518
 

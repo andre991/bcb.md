@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3745"
+id: "bcb:carta-circular:3745"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3745"
 titulo: "Carta Circular N° 3.745"
-data_publicacao: "2015-12-22"
+data: "2015-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Carta Circular nº 3.731, de 13 de outubro de 2015, que cria rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3745"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-22"
 ementa: "Altera a Carta Circular nº 3.731, de 13 de outubro de 2015, que cria rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3745"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.745
 

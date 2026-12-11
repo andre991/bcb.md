@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2397"
+id: "bcb:resolucao:2397"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2397"
 titulo: "Resolução Nº 2.397"
-data_publicacao: "1997-06-25"
+data: "1997-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece encargos financeiros para operações de crédito rural contratadas com recursos das Operações Oficiais de Crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2397"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-25"
 ementa: "Estabelece encargos financeiros para operações de crédito rural contratadas com recursos das Operações Oficiais de Crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2397"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.397
 

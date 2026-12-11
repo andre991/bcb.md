@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1114"
+id: "bcb:ato-do-presidente:1114"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1114"
 titulo: "ATO-PRESI N. 001114"
-data_publicacao: "2006-02-23"
+data: "2006-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 47, de 20.7.94, publicado no Diário Oficial da União de 21.7.94, a GAVE CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS S.A. (CNPJ 55.547.061/0001-65), com sede em São Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1114"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-02-23"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 47, de 20.7.94, publicado no Diário Oficial da União de 21.7.94, a GAVE CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS S.A. (CNPJ 55.547.061/0001-65), com sede em São Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1114"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001114
 

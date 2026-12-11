@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4890"
+id: "bcb:resolucao-cmn:4890"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4890"
 titulo: "Resolução CMN N° 4.890"
-data_publicacao: "2021-02-26"
+data: "2021-02-26"
 orgao: "Conselho Monetário Nacional"
+resumo: "Concede prazo adicional de reembolso do crédito de custeio pecuário para retenção de matrizes bovinas de leite e autoriza a contratação de Financiamento para Garantia de Preços ao Produtor (FGPP), ao amparo de Recursos Obrigatórios, para o beneficiamento e industrialização de leite."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4890"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-02-26"
 ementa: "Concede prazo adicional de reembolso do crédito de custeio pecuário para retenção de matrizes bovinas de leite e autoriza a contratação de Financiamento para Garantia de Preços ao Produtor (FGPP), ao amparo de Recursos Obrigatórios, para o beneficiamento e industrialização de leite."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4890"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.890
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-697"
+id: "bcb:circular:697"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "697"
 titulo: "Circular Nº 697"
-data_publicacao: "1982-05-24"
+data: "1982-05-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relação atualizada dos municípios integrantes dos Núcleos de Prestação de Serviços no Projeto Sertanejo (Programa Especial de Apoio ao Desenvolvimento da Região Semi-árida do Nordeste)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=697"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-05-24"
 ementa: "Divulga relação atualizada dos municípios integrantes dos Núcleos de Prestação de Serviços no Projeto Sertanejo (Programa Especial de Apoio ao Desenvolvimento da Região Semi-árida do Nordeste)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=697"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 697
 

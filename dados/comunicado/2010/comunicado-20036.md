@@ -1,14 +1,18 @@
 ---
-id: "comunicado-20036"
+id: "bcb:comunicado:20036"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20036"
 titulo: "COMUNICADO N. 020036"
-data_publicacao: "2010-08-18"
+data: "2010-08-18"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20036"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-18"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20036"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020036
 

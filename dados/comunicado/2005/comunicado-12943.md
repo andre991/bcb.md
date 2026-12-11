@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12943"
+id: "bcb:comunicado:12943"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12943"
 titulo: "COMUNICADO N. 012943"
-data_publicacao: "2005-02-01"
+data: "2005-02-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12943"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-02-01"
 ementa: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12943"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012943
 

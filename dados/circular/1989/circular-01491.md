@@ -1,15 +1,20 @@
 ---
-id: "circular-1491"
+id: "bcb:circular:1491"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1491"
 titulo: "Circular Nº 1.491"
-data_publicacao: "1989-06-01"
+data: "1989-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "Suspende temporariamente a concessão de autorização para a constituição dos Fundos de Investimento em Ouro e funcionamento dos Clubes de Investimento em Ouro de que tratam as Circulares nº 1.482/1989 e 1.483/1989 respectivamente."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1491"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-06-01"
 ementa: "Suspende temporariamente a concessão de autorização para a constituição dos Fundos de Investimento em Ouro e funcionamento dos Clubes de Investimento em Ouro de que tratam as Circulares nº 1.482/1989 e 1.483/1989 respectivamente."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1491"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.491
 

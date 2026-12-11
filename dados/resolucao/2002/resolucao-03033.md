@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3033"
+id: "bcb:resolucao:3033"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3033"
 titulo: "Resolução Nº 3.033"
-data_publicacao: "2002-10-29"
+data: "2002-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prazo e renegociação de dívidas originárias do crédito rural, de que trata a Resolução 2.471, de 1998."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3033"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-29"
 ementa: "Dispõe sobre prazo e renegociação de dívidas originárias do crédito rural, de que trata a Resolução 2.471, de 1998."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3033"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.033
 

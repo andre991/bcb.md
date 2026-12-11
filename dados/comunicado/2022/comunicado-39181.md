@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39181"
+id: "bcb:comunicado:39181"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39181"
 titulo: "Comunicado N° 39.181"
-data_publicacao: "2022-09-23"
+data: "2022-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 22 de setembro de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39181"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-09-23"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 22 de setembro de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39181"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.181
 

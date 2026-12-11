@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43742"
+id: "bcb:comunicado:43742"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43742"
 titulo: "Comunicado N° 43.742"
-data_publicacao: "2025-08-25"
+data: "2025-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em integrar o grupo de controle de banco múltiplo, conforme consta do pedido de alteração de controle de 29 de maio de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43742"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-08-25"
 ementa: "Divulga nome de pessoas com interesse em integrar o grupo de controle de banco múltiplo, conforme consta do pedido de alteração de controle de 29 de maio de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43742"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.742
 

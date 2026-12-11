@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3472"
+id: "bcb:comunicado:3472"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3472"
 titulo: "COMUNICADO N. 003472"
-data_publicacao: "1993-08-23"
+data: "1993-08-23"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3472"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-08-23"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3472"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003472
 

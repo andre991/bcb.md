@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8375"
+id: "bcb:comunicado:8375"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8375"
 titulo: "COMUNICADO N. 008375"
-data_publicacao: "2001-04-19"
+data: "2001-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA O HORÁRIO DE APURAÇÃO DA POSI- ÇÃO DE CÂMBIO COMPRADA DAS INSTITUI- ÇÕES FINANCEIRAS, PARA FINS DE CONSTI- TUIÇÃO/LIBERAÇÃO DE DEPÓSITO NO BANCO CENTRAL DO BRASIL."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8375"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-04-19"
 ementa: "DIVULGA O HORÁRIO DE APURAÇÃO DA POSI- ÇÃO DE CÂMBIO COMPRADA DAS INSTITUI- ÇÕES FINANCEIRAS, PARA FINS DE CONSTI- TUIÇÃO/LIBERAÇÃO DE DEPÓSITO NO BANCO CENTRAL DO BRASIL."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8375"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008375
 

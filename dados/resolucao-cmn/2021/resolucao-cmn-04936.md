@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4936"
+id: "bcb:resolucao-cmn:4936"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4936"
 titulo: "Resolução CMN N° 4.936"
-data_publicacao: "2021-07-29"
+data: "2021-07-29"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 4.790, de 26 de março de 2020, que dispõe sobre procedimentos para autorização e cancelamento de autorização de débitos em conta de depósitos e em conta-salário."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4936"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-07-29"
 ementa: "Altera a Resolução nº 4.790, de 26 de março de 2020, que dispõe sobre procedimentos para autorização e cancelamento de autorização de débitos em conta de depósitos e em conta-salário."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4936"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.936
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2456"
+id: "bcb:circular:2456"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2456"
 titulo: "Circular Nº 2.456"
-data_publicacao: "1994-07-28"
+data: "1994-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a atualização de operações realizadas no âmbito do mercado financeiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2456"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-28"
 ementa: "Dispõe sobre a atualização de operações realizadas no âmbito do mercado financeiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2456"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.456
 

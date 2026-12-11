@@ -1,15 +1,20 @@
 ---
-id: "circular-2761"
+id: "bcb:circular:2761"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2761"
 titulo: "Circular Nº 2.761"
-data_publicacao: "1997-06-18"
+data: "1997-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a forma de expressão da taxa média ajustada dos financiamentos apurados no Sistema Especial de Liquidação e de Custódia (SELIC) para títulos federais, bem como a expressão percentual de fixação da Taxa Básica do Banco Central (TBC) e da Taxa de Assistência do Banco Central (TBAN)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2761"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-18"
 ementa: "Altera a forma de expressão da taxa média ajustada dos financiamentos apurados no Sistema Especial de Liquidação e de Custódia (SELIC) para títulos federais, bem como a expressão percentual de fixação da Taxa Básica do Banco Central (TBC) e da Taxa de Assistência do Banco Central (TBAN)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2761"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.761
 

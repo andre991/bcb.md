@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21366"
+id: "bcb:comunicado:21366"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21366"
 titulo: "COMUNICADO N. 021366"
-data_publicacao: "2011-08-12"
+data: "2011-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na NSG Capital DTVM S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21366"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-12"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na NSG Capital DTVM S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21366"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021366
 

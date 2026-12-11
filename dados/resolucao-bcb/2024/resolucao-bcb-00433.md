@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-433"
+id: "bcb:resolucao-bcb:433"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "433"
 titulo: "Resolução BCB N° 433"
-data_publicacao: "2024-11-21"
+data: "2024-11-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alterações no Regimento Interno do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=433"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-11-21"
 ementa: "Divulga alterações no Regimento Interno do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=433"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 433
 

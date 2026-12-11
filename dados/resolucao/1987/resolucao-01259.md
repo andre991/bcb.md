@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1259"
+id: "bcb:resolucao:1259"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1259"
 titulo: "Resolução Nº 1.259"
-data_publicacao: "1987-01-28"
+data: "1987-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "ADMINISTRACAO DO MEIO CIRCULANTE - PROGRAMA DE SUBSTITUICAO DAS CEDULAS E MOEDAS DE \"CRUZEIROS\". PRORROGACAO DO PRAZO DE VALIDADE PARA CIRCULACAO DAS CEDULAS E MOEDAS DOS VALORES DE CR$10,00, CR$20,00, CR$50,00, CR$100,00, CR$200,00, CR$500,00, CR$1.000,00, CR$5.000,00, CR$10.000,00, CR$50.000,00, CR$100.000,00 (DEZ, VINTE, CINQUENTA, CEM, DUZENTOS, QUINHENTOS, MIL, CINCO MIL, DEZ MIL, CINQUENTA MIL E CEM MIL CRUZEIROS), MANTIDA A CORRESPONDENCIA DE MIL \"CRUZEIROS\" PARA UM \"CRUZADO\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1259"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-01-28"
 ementa: "ADMINISTRACAO DO MEIO CIRCULANTE - PROGRAMA DE SUBSTITUICAO DAS CEDULAS E MOEDAS DE \"CRUZEIROS\". PRORROGACAO DO PRAZO DE VALIDADE PARA CIRCULACAO DAS CEDULAS E MOEDAS DOS VALORES DE CR$10,00, CR$20,00, CR$50,00, CR$100,00, CR$200,00, CR$500,00, CR$1.000,00, CR$5.000,00, CR$10.000,00, CR$50.000,00, CR$100.000,00 (DEZ, VINTE, CINQUENTA, CEM, DUZENTOS, QUINHENTOS, MIL, CINCO MIL, DEZ MIL, CINQUENTA MIL E CEM MIL CRUZEIROS), MANTIDA A CORRESPONDENCIA DE MIL \"CRUZEIROS\" PARA UM \"CRUZADO\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1259"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.259
 

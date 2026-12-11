@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2065"
+id: "bcb:carta-circular:2065"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2065"
 titulo: "Carta Circular Nº 2.065"
-data_publicacao: "1990-04-17"
+data: "1990-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios para fornecimento de combustíveis e lubrificantes e de produtos para uso e consumo de bordo de veículos estrangeiros."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2065"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-17"
 ementa: "Estabelece critérios para fornecimento de combustíveis e lubrificantes e de produtos para uso e consumo de bordo de veículos estrangeiros."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2065"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.065
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1419"
+id: "bcb:circular:1419"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1419"
 titulo: "Circular Nº 1.419"
-data_publicacao: "1989-01-16"
+data: "1989-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe que as exigibilidades de recolhimento compulsório sobre depósitos a vista dos bancos comerciais e de encaixe obrigatório sobre depósitos à vista movimentáveis por cheque das caixas econômicas passarão a corresponder à soma das parcelas que indica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1419"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-01-16"
 ementa: "Dispõe que as exigibilidades de recolhimento compulsório sobre depósitos a vista dos bancos comerciais e de encaixe obrigatório sobre depósitos à vista movimentáveis por cheque das caixas econômicas passarão a corresponder à soma das parcelas que indica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1419"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.419
 

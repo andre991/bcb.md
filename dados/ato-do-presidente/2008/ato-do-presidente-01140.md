@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1140"
+id: "bcb:ato-do-presidente:1140"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1140"
 titulo: "ATO-PRESI N. 001140"
-data_publicacao: "2008-03-19"
+data: "2008-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "I) declarar cessada a liquidação extrajudicial a que a UNIÃO DOS REVENDEDORES ADMINISTRADORA DE CONSÓRCIO LTDA.(CNPJ 42.178.194/0001-60), com sede no Rio de Janeiro (RJ), foi submetida pelo Ato PRESI 960, de 21 de fevereiro de 2002, publicado no Diário Oficial da União de 22 de fevereiro de 2002;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1140"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-03-19"
 ementa: "I) declarar cessada a liquidação extrajudicial a que a UNIÃO DOS REVENDEDORES ADMINISTRADORA DE CONSÓRCIO LTDA.(CNPJ 42.178.194/0001-60), com sede no Rio de Janeiro (RJ), foi submetida pelo Ato PRESI 960, de 21 de fevereiro de 2002, publicado no Diário Oficial da União de 22 de fevereiro de 2002;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1140"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001140
 

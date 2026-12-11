@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18072"
+id: "bcb:comunicado:18072"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18072"
 titulo: "COMUNICADO N. 018072"
-data_publicacao: "2009-02-13"
+data: "2009-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap, tendo por objetivo o prosseguimento da rolagem do venci- mento do dia 02 de março de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18072"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-13"
 ementa: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap, tendo por objetivo o prosseguimento da rolagem do venci- mento do dia 02 de março de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18072"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018072
 

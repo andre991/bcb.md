@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-509"
+id: "bcb:resolucao-bcb:509"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "509"
 titulo: "Resolução BCB N° 509"
-data_publicacao: "2025-10-03"
+data: "2025-10-03"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova o regulamento do Comitê de Governança, Riscos e Controles – GRC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=509"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-03"
 ementa: "Aprova o regulamento do Comitê de Governança, Riscos e Controles – GRC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=509"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 509
 

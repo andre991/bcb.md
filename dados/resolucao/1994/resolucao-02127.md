@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2127"
+id: "bcb:resolucao:2127"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2127"
 titulo: "Resolução Nº 2.127"
-data_publicacao: "1994-12-21"
+data: "1994-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Faculta às instituições financeiras públicas estaduais a cessão, a instituições não financeiras, de direitos creditórios oriundos de operações com órgãos ou entidades do correspondente governo e estabelece condições para renegociação das respectivas dívidas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2127"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-21"
 ementa: "Faculta às instituições financeiras públicas estaduais a cessão, a instituições não financeiras, de direitos creditórios oriundos de operações com órgãos ou entidades do correspondente governo e estabelece condições para renegociação das respectivas dívidas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2127"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.127
 

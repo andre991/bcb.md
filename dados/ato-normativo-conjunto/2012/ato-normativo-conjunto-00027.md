@@ -1,15 +1,20 @@
 ---
-id: "ato-normativo-conjunto-27"
+id: "bcb:ato-normativo-conjunto:27"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato Normativo Conjunto"
 numero: "27"
 titulo: "Ato Normativo Conjunto Nº 27"
-data_publicacao: "2012-02-08"
+data: "2012-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina a participação das instituições credenciadas a operar com o Departamento de Operações do Mercado Aberto e com a Coordenação-Geral de Operações da Dívida Pública nas operações especiais da Secretaria do Tesouro Nacional."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20Normativo%20Conjunto&numero=27"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-08"
 ementa: "Disciplina a participação das instituições credenciadas a operar com o Departamento de Operações do Mercado Aberto e com a Coordenação-Geral de Operações da Dívida Pública nas operações especiais da Secretaria do Tesouro Nacional."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20Normativo%20Conjunto&numero=27"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato Normativo Conjunto Nº 27
 

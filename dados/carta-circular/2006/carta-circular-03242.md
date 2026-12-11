@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3242"
+id: "bcb:carta-circular:3242"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3242"
 titulo: "Carta Circular Nº 3.242"
-data_publicacao: "2006-10-02"
+data: "2006-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "Cria subtítulos, mantém título e subtítulos, e exclui subtítulo contábil, no Cosif, para registro de recursos destinados ao pagamento de salários, proventos, soldos, vencimentos, aposentadorias, pensões e similares, e altera função de títulos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3242"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-10-02"
 ementa: "Cria subtítulos, mantém título e subtítulos, e exclui subtítulo contábil, no Cosif, para registro de recursos destinados ao pagamento de salários, proventos, soldos, vencimentos, aposentadorias, pensões e similares, e altera função de títulos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3242"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.242
 

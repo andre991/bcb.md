@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-944"
+id: "bcb:ato-do-presidente:944"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "944"
 titulo: "ATO-PRESI N. 000944"
-data_publicacao: "2001-10-11"
+data: "2001-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS SERVIDORES DAS ESCOLAS TECNICAS E AGROTECNICAS FEDERAIS DO ESPIRITO SANTO LTDA. - COOPETFES (CNPJ 01.260.250/0001-23), com sede em Vitoria (ES);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=944"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-10-11"
 ementa: "I - decretar a liquidacao extrajudicial da COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS SERVIDORES DAS ESCOLAS TECNICAS E AGROTECNICAS FEDERAIS DO ESPIRITO SANTO LTDA. - COOPETFES (CNPJ 01.260.250/0001-23), com sede em Vitoria (ES);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=944"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000944
 

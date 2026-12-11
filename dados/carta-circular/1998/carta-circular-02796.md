@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2796"
+id: "bcb:carta-circular:2796"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2796"
 titulo: "Carta Circular Nº 2.796"
-data_publicacao: "1998-04-03"
+data: "1998-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteracoes no Regulamento sobre Contrato de Cambio e Classificacao de Operacoes e no Regulamento do Mercado de Cambio de Taxas Flutuantes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2796"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-04-03"
 ementa: "Divulga alteracoes no Regulamento sobre Contrato de Cambio e Classificacao de Operacoes e no Regulamento do Mercado de Cambio de Taxas Flutuantes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2796"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.796
 

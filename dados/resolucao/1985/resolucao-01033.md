@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1033"
+id: "bcb:resolucao:1033"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1033"
 titulo: "Resolução Nº 1.033"
-data_publicacao: "1985-06-28"
+data: "1985-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "EMPRESTIMOS EXTERNOS - REDUZ A ZERO O BENEFICIO PECUNIARIO CRIADO PELO DECRETO-LEI 1411, DE 31/07/75, INCIDENTE SOBRE OS JUROS REMETIDOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1033"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-06-28"
 ementa: "EMPRESTIMOS EXTERNOS - REDUZ A ZERO O BENEFICIO PECUNIARIO CRIADO PELO DECRETO-LEI 1411, DE 31/07/75, INCIDENTE SOBRE OS JUROS REMETIDOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1033"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.033
 

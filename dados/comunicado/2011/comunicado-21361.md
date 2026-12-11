@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21361"
+id: "bcb:comunicado:21361"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21361"
 titulo: "COMUNICADO N. 021361"
-data_publicacao: "2011-08-12"
+data: "2011-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica extensão de autorização de envio dos documentos de códigos 3020, 3030 e 3081 para os documentos de códigos 3040 e 3045, de que trata a Carta Circular nº 3.517, de 27 de julho de 2011, relativos ao Sistema de Informações de Créditos (SCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21361"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-12"
 ementa: "Comunica extensão de autorização de envio dos documentos de códigos 3020, 3030 e 3081 para os documentos de códigos 3040 e 3045, de que trata a Carta Circular nº 3.517, de 27 de julho de 2011, relativos ao Sistema de Informações de Créditos (SCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21361"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021361
 

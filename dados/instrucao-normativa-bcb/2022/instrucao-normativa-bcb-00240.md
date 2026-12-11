@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-240"
+id: "bcb:instrucao-normativa-bcb:240"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "240"
 titulo: "Instrução Normativa BCB N° 240"
-data_publicacao: "2022-03-11"
+data: "2022-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos a respeito da prestação de informações e ao cálculo da exigibilidade de que trata a Resolução BCB nº 188, de 23 de fevereiro de 2022, que define e consolida as regras do recolhimento compulsório sobre recursos de depósitos de poupança."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=240"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-11"
 ementa: "Divulga procedimentos a respeito da prestação de informações e ao cálculo da exigibilidade de que trata a Resolução BCB nº 188, de 23 de fevereiro de 2022, que define e consolida as regras do recolhimento compulsório sobre recursos de depósitos de poupança."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=240"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 240
 

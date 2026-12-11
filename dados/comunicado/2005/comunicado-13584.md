@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13584"
+id: "bcb:comunicado:13584"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13584"
 titulo: "COMUNICADO N. 013584"
-data_publicacao: "2005-08-01"
+data: "2005-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente ao cargo de direção no Banco Votorantim S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13584"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-08-01"
 ementa: "Divulga Declaração de Propósito de pretendente ao cargo de direção no Banco Votorantim S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13584"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013584
 

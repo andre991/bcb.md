@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20391"
+id: "bcb:comunicado:20391"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20391"
 titulo: "COMUNICADO N. 020391"
-data_publicacao: "2010-12-10"
+data: "2010-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a disponibilização de instruções detalhadas a respeito do preenchimento de informações sobre negociação de operações nos documentos 3020 e 3030, de que trata a Carta- Circular nº 3.419, de 2009, referentes ao Sistema de Informações de Crédito (SCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20391"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-10"
 ementa: "Comunica a disponibilização de instruções detalhadas a respeito do preenchimento de informações sobre negociação de operações nos documentos 3020 e 3030, de que trata a Carta- Circular nº 3.419, de 2009, referentes ao Sistema de Informações de Crédito (SCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20391"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020391
 

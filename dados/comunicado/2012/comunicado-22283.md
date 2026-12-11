@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22283"
+id: "bcb:comunicado:22283"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22283"
 titulo: "Comunicado Nº 22.283"
-data_publicacao: "2012-04-11"
+data: "2012-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito Rural, de Pequenos Empresários, Microempresários e Microempreendedores de Esmeraldas Ltda. - Sicoob Crediesmeraldas"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22283"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-11"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito Rural, de Pequenos Empresários, Microempresários e Microempreendedores de Esmeraldas Ltda. - Sicoob Crediesmeraldas"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22283"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.283
 

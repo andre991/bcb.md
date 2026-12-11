@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-816"
+id: "bcb:ato-do-presidente:816"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "816"
 titulo: "ATO-PRESI N. 000816"
-data_publicacao: "1998-06-17"
+data: "1998-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar EDUARDO MARTINHO das funcoes de liquidante do CONSORCIO NACIONAL TAPAJOS LTDA. (CGC n. 25.459.272/0001-85), em liquidacao extrajudicial, com sede em Goiania (GO);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=816"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-06-17"
 ementa: "I - dispensar EDUARDO MARTINHO das funcoes de liquidante do CONSORCIO NACIONAL TAPAJOS LTDA. (CGC n. 25.459.272/0001-85), em liquidacao extrajudicial, com sede em Goiania (GO);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=816"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000816
 

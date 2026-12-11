@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3393"
+id: "bcb:carta-circular:3393"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3393"
 titulo: "Carta Circular Nº 3.393"
-data_publicacao: "2009-04-22"
+data: "2009-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para entrega do contrato de empréstimo em moeda estrangeira e dos documentos e garantias correspondentes. Resolução nº 3.622, de 09 de outubro de 2008, alterada pelas Resoluções nº 3.624, de 16 de outubro de 2008, nº 3.633, de 3 de novembro de 2008, nº 3.683, de 29 de janeiro de 2009 e nº 3.691, de 23 de março de 2009, e na Circular n° 3.418, de 4 de novembro de 2008, alterada pela Circular 3.444, de 25 de março de 2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3393"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-22"
 ementa: "Divulga procedimentos para entrega do contrato de empréstimo em moeda estrangeira e dos documentos e garantias correspondentes. Resolução nº 3.622, de 09 de outubro de 2008, alterada pelas Resoluções nº 3.624, de 16 de outubro de 2008, nº 3.633, de 3 de novembro de 2008, nº 3.683, de 29 de janeiro de 2009 e nº 3.691, de 23 de março de 2009, e na Circular n° 3.418, de 4 de novembro de 2008, alterada pela Circular 3.444, de 25 de março de 2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3393"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.393
 

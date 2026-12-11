@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22799"
+id: "bcb:comunicado:22799"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22799"
 titulo: "Comunicado Nº 22.799"
-data_publicacao: "2012-08-06"
+data: "2012-08-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente s a cargos na administração da Cooperativa de Crédito dos Funcionários das Secretarias de Agricultura, Meio Ambiente e Desenvolvimento Agrícola do Estado de São Paulo - COOPERCERES"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22799"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-06"
 ementa: "Divulga Declaração de Propósito de pretendente s a cargos na administração da Cooperativa de Crédito dos Funcionários das Secretarias de Agricultura, Meio Ambiente e Desenvolvimento Agrícola do Estado de São Paulo - COOPERCERES"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22799"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.799
 

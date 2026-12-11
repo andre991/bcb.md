@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-93"
+id: "bcb:instrucao-normativa-bcb:93"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "93"
 titulo: "Instrução Normativa BCB N° 93"
-data_publicacao: "2021-04-01"
+data: "2021-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 20, que dispõe sobre os limites de valor para as transações no âmbito do Pix."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=93"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-04-01"
 ementa: "Altera a Instrução Normativa BCB nº 20, que dispõe sobre os limites de valor para as transações no âmbito do Pix."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=93"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 93
 

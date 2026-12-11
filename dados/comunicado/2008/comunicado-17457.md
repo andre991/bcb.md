@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17457"
+id: "bcb:comunicado:17457"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17457"
 titulo: "COMUNICADO N. 017457"
-data_publicacao: "2008-09-30"
+data: "2008-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural Encosta Superior do Nordeste RS, em transformação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17457"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-09-30"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural Encosta Superior do Nordeste RS, em transformação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17457"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017457
 

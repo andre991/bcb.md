@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39552"
+id: "bcb:comunicado:39552"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39552"
 titulo: "Comunicado N° 39.552"
-data_publicacao: "2022-12-15"
+data: "2022-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/01/2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39552"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-12-15"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/01/2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39552"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.552
 

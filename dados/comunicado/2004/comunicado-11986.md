@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11986"
+id: "bcb:comunicado:11986"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11986"
 titulo: "COMUNICADO N. 011986"
-data_publicacao: "2004-03-22"
+data: "2004-03-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Zogbi S.A e na Zogbi Leasing S.A. Arrendamento Mercantil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11986"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-03-22"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Zogbi S.A e na Zogbi Leasing S.A. Arrendamento Mercantil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11986"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011986
 

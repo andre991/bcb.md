@@ -1,15 +1,20 @@
 ---
-id: "circular-1768"
+id: "bcb:circular:1768"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1768"
 titulo: "Circular Nº 1.768"
-data_publicacao: "1990-07-04"
+data: "1990-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "DEPÓSITOS EFETUADOS AO AMPARO DA RESOLUÇÃO Nº 1.564, DE 16.01.89 - LIBERAÇÃO DE LUCROS, DIVIDENDOS, BONIFICAÇÕES E RETORNOS DE INVESTIMENTOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1768"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-04"
 ementa: "DEPÓSITOS EFETUADOS AO AMPARO DA RESOLUÇÃO Nº 1.564, DE 16.01.89 - LIBERAÇÃO DE LUCROS, DIVIDENDOS, BONIFICAÇÕES E RETORNOS DE INVESTIMENTOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1768"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.768
 

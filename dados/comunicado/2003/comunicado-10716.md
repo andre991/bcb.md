@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10716"
+id: "bcb:comunicado:10716"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10716"
 titulo: "COMUNICADO N. 010716"
-data_publicacao: "2003-02-07"
+data: "2003-02-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o cancelamento da autorização para funcionamento do sistema de li- quidação da Centralclearing de Com- pensação e Liquidação S.A - Central"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10716"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-02-07"
 ementa: "Divulga o cancelamento da autorização para funcionamento do sistema de li- quidação da Centralclearing de Com- pensação e Liquidação S.A - Central"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10716"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010716
 

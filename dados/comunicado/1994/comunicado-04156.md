@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4156"
+id: "bcb:comunicado:4156"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4156"
 titulo: "COMUNICADO N. 004156"
-data_publicacao: "1994-09-06"
+data: "1994-09-06"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RELATIVAS AOS DIAS 03, 04 E 05 DE SETEMBRO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4156"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-06"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RELATIVAS AOS DIAS 03, 04 E 05 DE SETEMBRO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4156"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004156
 

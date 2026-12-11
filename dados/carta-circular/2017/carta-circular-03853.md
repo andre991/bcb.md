@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3853"
+id: "bcb:carta-circular:3853"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3853"
 titulo: "Carta Circular N° 3.853"
-data_publicacao: "2017-12-19"
+data: "2017-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Detalha rubricas contábeis a serem utilizadas no cálculo da parcela dos ativos ponderados pelo risco na forma simplificada (RWAS5) referente às exposições ao risco de crédito sujeitas à apuração do requerimento mínimo de capital mediante abordagem padronizada simplificada (RWARCSimp)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3853"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-19"
 ementa: "Detalha rubricas contábeis a serem utilizadas no cálculo da parcela dos ativos ponderados pelo risco na forma simplificada (RWAS5) referente às exposições ao risco de crédito sujeitas à apuração do requerimento mínimo de capital mediante abordagem padronizada simplificada (RWARCSimp)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3853"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.853
 

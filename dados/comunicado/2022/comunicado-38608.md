@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38608"
+id: "bcb:comunicado:38608"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38608"
 titulo: "Comunicado N° 38.608"
-data_publicacao: "2022-05-03"
+data: "2022-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 30 de abril e 1 e 2 de maio de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38608"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-05-03"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 30 de abril e 1 e 2 de maio de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38608"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.608
 

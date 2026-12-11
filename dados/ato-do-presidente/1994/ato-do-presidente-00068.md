@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-68"
+id: "bcb:ato-do-presidente:68"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "68"
 titulo: "ATO-PRESI N. 000068"
-data_publicacao: "1994-08-02"
+data: "1994-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. RONALDO JOSE DE SOUZA das funcoes de liquidante da DEALER DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A. - Em Liquidacao Extrajudicial, com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=68"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-02"
 ementa: "I - dispensar o Sr. RONALDO JOSE DE SOUZA das funcoes de liquidante da DEALER DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A. - Em Liquidacao Extrajudicial, com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=68"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000068
 

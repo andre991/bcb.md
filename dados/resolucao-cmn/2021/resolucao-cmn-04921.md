@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4921"
+id: "bcb:resolucao-cmn:4921"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4921"
 titulo: "Resolução CMN N° 4.921"
-data_publicacao: "2021-06-24"
+data: "2021-06-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta normas do Programa de Garantia de Preços para a Agricultura Familiar (PGPAF), no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4921"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-24"
 ementa: "Ajusta normas do Programa de Garantia de Preços para a Agricultura Familiar (PGPAF), no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4921"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.921
 

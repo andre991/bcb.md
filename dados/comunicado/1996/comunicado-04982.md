@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4982"
+id: "bcb:comunicado:4982"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4982"
 titulo: "COMUNICADO N. 004982"
-data_publicacao: "1996-01-26"
+data: "1996-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica, as Instituicoes Finan- ceiras e Bolsas de Valores, a in- cidencia de indisponibilidade so- bre os bens de ex-administradores do Banco Economico S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4982"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-26"
 ementa: "Comunica, as Instituicoes Finan- ceiras e Bolsas de Valores, a in- cidencia de indisponibilidade so- bre os bens de ex-administradores do Banco Economico S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4982"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004982
 

@@ -1,15 +1,20 @@
 ---
-id: "decisao-conjunta-18"
+id: "bcb:decisao-conjunta:18"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Decisão Conjunta"
 numero: "18"
 titulo: "DECISAO-CONJUNTA N. 000018"
-data_publicacao: "2010-02-11"
+data: "2010-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as instituições dealers do Banco Central do Brasil e da Secretaria do Tesouro Nacional."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Decis%C3%A3o%20Conjunta&numero=18"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-02-11"
 ementa: "Dispõe sobre as instituições dealers do Banco Central do Brasil e da Secretaria do Tesouro Nacional."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Decis%C3%A3o%20Conjunta&numero=18"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # DECISAO-CONJUNTA N. 000018
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3472"
+id: "bcb:carta-circular:3472"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3472"
 titulo: "Carta Circular Nº 3.472"
-data_publicacao: "2010-11-23"
+data: "2010-11-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga instruções sobre a codificação das normas e sobre a estrutura da organização do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3472"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-23"
 ementa: "Divulga instruções sobre a codificação das normas e sobre a estrutura da organização do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3472"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.472
 

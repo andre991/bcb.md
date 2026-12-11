@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30784"
+id: "bcb:comunicado:30784"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30784"
 titulo: "Comunicado N° 30.784"
-data_publicacao: "2017-05-23"
+data: "2017-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Honda S.A., da Honda Leasing S.A. - Arrendamento Mercantil e da Administradora de Consórcio Nacional Honda Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30784"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-05-23"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Honda S.A., da Honda Leasing S.A. - Arrendamento Mercantil e da Administradora de Consórcio Nacional Honda Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30784"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.784
 

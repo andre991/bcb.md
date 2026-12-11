@@ -1,15 +1,20 @@
 ---
-id: "circular-2882"
+id: "bcb:circular:2882"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2882"
 titulo: "Circular Nº 2.882"
-data_publicacao: "1999-04-22"
+data: "1999-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida as normas aplicáveis a repasses interbancários de recursos captados nos termos da Resolução nº 63, de 21 de agosto de 1967."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2882"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-04-22"
 ementa: "Altera e consolida as normas aplicáveis a repasses interbancários de recursos captados nos termos da Resolução nº 63, de 21 de agosto de 1967."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2882"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.882
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-99"
+id: "bcb:ato-de-diretor:99"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "99"
 titulo: "ATO-DE-DIRETOR N. 000099"
-data_publicacao: "1998-05-27"
+data: "1998-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido nas empresas BANCO APLICAP S.A. (CGC n. 33.861.840/0001-06) e APLICAP S.A. CORRETORA DE VALORES MOBILIARIOS (CGC n. 36.210.052/0001-30), ambas em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=99"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-05-27"
 ementa: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido nas empresas BANCO APLICAP S.A. (CGC n. 33.861.840/0001-06) e APLICAP S.A. CORRETORA DE VALORES MOBILIARIOS (CGC n. 36.210.052/0001-30), ambas em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=99"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000099
 

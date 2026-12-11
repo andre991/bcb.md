@@ -1,15 +1,20 @@
 ---
-id: "resolucao-633"
+id: "bcb:resolucao:633"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "633"
 titulo: "Resolução Nº 633"
-data_publicacao: "1980-08-27"
+data: "1980-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO (PRODUEX) - PROPOE SEJAM EXCLUIDAS, DAS DEDUCOES PREVISTAS NO ITME III DA DA RESOLUCAO 602, DE 05/03/80, PARA FINS DE CALCULO DO VALOR DOS CERTIFICADOS DE HABILITACAO EMITIDOS AO AMPARO DO PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO, AS IMPORTACOES DE COUROS BOVINOS CURTIDOS, ACABADOS E SEMI ACABADOS, QUANDO REALIZADAS SOB O REGIME DE \"DRAW BACK\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=633"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-08-27"
 ementa: "PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO (PRODUEX) - PROPOE SEJAM EXCLUIDAS, DAS DEDUCOES PREVISTAS NO ITME III DA DA RESOLUCAO 602, DE 05/03/80, PARA FINS DE CALCULO DO VALOR DOS CERTIFICADOS DE HABILITACAO EMITIDOS AO AMPARO DO PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO, AS IMPORTACOES DE COUROS BOVINOS CURTIDOS, ACABADOS E SEMI ACABADOS, QUANDO REALIZADAS SOB O REGIME DE \"DRAW BACK\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=633"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 633
 

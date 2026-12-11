@@ -1,15 +1,20 @@
 ---
-id: "resolucao-345"
+id: "bcb:resolucao:345"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "345"
 titulo: "Resolução Nº 345"
-data_publicacao: "1975-11-13"
+data: "1975-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas para cumprimento da Resolução nº 62/1975 do Senado Federal."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=345"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-11-13"
 ementa: "Baixa normas para cumprimento da Resolução nº 62/1975 do Senado Federal."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=345"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 345
 

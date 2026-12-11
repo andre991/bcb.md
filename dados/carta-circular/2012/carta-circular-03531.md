@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3531"
+id: "bcb:carta-circular:3531"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3531"
 titulo: "Carta Circular Nº 3.531"
-data_publicacao: "2012-01-13"
+data: "2012-01-13"
 orgao: "Banco Central do Brasil"
+resumo: "Cria e altera função de títulos contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional - Cosif - para registro do resultado líquido negativo decorrente de renegociação de operação de crédito anteriormente cedida."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3531"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-01-13"
 ementa: "Cria e altera função de títulos contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional - Cosif - para registro do resultado líquido negativo decorrente de renegociação de operação de crédito anteriormente cedida."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3531"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.531
 

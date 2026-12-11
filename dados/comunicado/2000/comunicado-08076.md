@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8076"
+id: "bcb:comunicado:8076"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8076"
 titulo: "COMUNICADO N. 008076"
-data_publicacao: "2000-12-13"
+data: "2000-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA DADOS DAS RESERVAS INTERNACIONAIS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8076"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-13"
 ementa: "DIVULGA DADOS DAS RESERVAS INTERNACIONAIS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8076"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008076
 

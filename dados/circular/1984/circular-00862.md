@@ -1,15 +1,20 @@
 ---
-id: "circular-862"
+id: "bcb:circular:862"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "862"
 titulo: "Circular Nº 862"
-data_publicacao: "1984-06-07"
+data: "1984-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o crescimento acumulado do saldo das operações das instituições financeiras e sociedades de arrendamento mercantil, classificáveis nas contas discriminadas no anexo da Resolução nº 831/1983, em relação ao mês de junho/1984."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=862"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-06-07"
 ementa: "Dispõe sobre o crescimento acumulado do saldo das operações das instituições financeiras e sociedades de arrendamento mercantil, classificáveis nas contas discriminadas no anexo da Resolução nº 831/1983, em relação ao mês de junho/1984."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=862"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 862
 

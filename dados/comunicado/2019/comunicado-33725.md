@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33725"
+id: "bcb:comunicado:33725"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33725"
 titulo: "Comunicado N° 33.725"
-data_publicacao: "2019-06-17"
+data: "2019-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Mercabenco Administradora de Consócio LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33725"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-06-17"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Mercabenco Administradora de Consócio LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33725"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.725
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6169"
+id: "bcb:comunicado:6169"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6169"
 titulo: "COMUNICADO N. 006169"
-data_publicacao: "1998-05-15"
+data: "1998-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial do BANCO BRASILEIRO COMERCIAL S.A., BBC DTVM LTDA. e BBC LEASING - ARREND. MER- CANTIL S.A., a nomeacao do respecti- vo liquidante e a incidencia de in- disponibilidade sobre os bens do controlador e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6169"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-05-15"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial do BANCO BRASILEIRO COMERCIAL S.A., BBC DTVM LTDA. e BBC LEASING - ARREND. MER- CANTIL S.A., a nomeacao do respecti- vo liquidante e a incidencia de in- disponibilidade sobre os bens do controlador e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6169"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006169
 

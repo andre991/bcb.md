@@ -1,15 +1,20 @@
 ---
-id: "circular-2176"
+id: "bcb:circular:2176"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2176"
 titulo: "Circular Nº 2.176"
-data_publicacao: "1992-05-25"
+data: "1992-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "FACULTA A APLICAÇÃO DE RECURSOS DOS FUNDOS MÚTUOS DE RENDA FIXA EM NOTAS PROMISSÓRIAS DE QUE TRATA A RESOLUÇÃO Nº 1.723, DE 27.06.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2176"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-05-25"
 ementa: "FACULTA A APLICAÇÃO DE RECURSOS DOS FUNDOS MÚTUOS DE RENDA FIXA EM NOTAS PROMISSÓRIAS DE QUE TRATA A RESOLUÇÃO Nº 1.723, DE 27.06.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2176"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.176
 

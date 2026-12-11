@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-520"
+id: "bcb:instrucao-normativa-bcb:520"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "520"
 titulo: "Instrução Normativa BCB N° 520"
-data_publicacao: "2024-09-06"
+data: "2024-09-06"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a prestação de informações relativas a títulos de crédito e direitos creditórios do agronegócio por instituições operadoras de sistema do mercado financeiro, e por instituições financeiras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=520"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-06"
 ementa: "Estabelece procedimentos para a prestação de informações relativas a títulos de crédito e direitos creditórios do agronegócio por instituições operadoras de sistema do mercado financeiro, e por instituições financeiras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=520"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 520
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3914"
+id: "bcb:resolucao:3914"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3914"
 titulo: "Resolução Nº 3.914"
-data_publicacao: "2010-10-20"
+data: "2010-10-20"
 orgao: "Banco Central do Brasil"
+resumo: "Veda a realização de operações de aluguel, troca e empréstimo de títulos, valores mobiliários e ouro ativo financeiro realizadas pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil a investidor não residente, nas situações que especifica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3914"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-10-20"
 ementa: "Veda a realização de operações de aluguel, troca e empréstimo de títulos, valores mobiliários e ouro ativo financeiro realizadas pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil a investidor não residente, nas situações que especifica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3914"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.914
 

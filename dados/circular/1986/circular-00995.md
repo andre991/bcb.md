@@ -1,15 +1,20 @@
 ---
-id: "circular-995"
+id: "bcb:circular:995"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "995"
 titulo: "Circular Nº 995"
-data_publicacao: "1986-01-30"
+data: "1986-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO BRASILEIRO DE FINANCIAMENTO - MEDIDAS TRANSITORIAS - REDUCAO DO TETO DE REEMPRESTIMO AO SETOR PRIVADO NO MES DE FEVEREIRO DE 1986 PARA US$25MILHOES DE DOLARES - O PRAZO PARA REEMPRESTIMO DOS RECURSOS DA FASE II, DEPOSITADOS NO BANCO CENTRAL TERA COMO DATA-LIMITE 17/02/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=995"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-01-30"
 ementa: "PLANO BRASILEIRO DE FINANCIAMENTO - MEDIDAS TRANSITORIAS - REDUCAO DO TETO DE REEMPRESTIMO AO SETOR PRIVADO NO MES DE FEVEREIRO DE 1986 PARA US$25MILHOES DE DOLARES - O PRAZO PARA REEMPRESTIMO DOS RECURSOS DA FASE II, DEPOSITADOS NO BANCO CENTRAL TERA COMO DATA-LIMITE 17/02/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=995"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 995
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-629"
+id: "bcb:resolucao:629"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "629"
 titulo: "Resolução Nº 629"
-data_publicacao: "1980-07-23"
+data: "1980-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "CONTA DE DEPOSITOS VOLUNTARIOS DE INSTITUICOES FINANCEIRAS JUNTO AO BANCO DO BRASIL S/A - MULTA PECUNIARIA PELA OCORRENCIA DE SALDO DEVEDOR - NORMAS COMPLEMENTARES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=629"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-07-23"
 ementa: "CONTA DE DEPOSITOS VOLUNTARIOS DE INSTITUICOES FINANCEIRAS JUNTO AO BANCO DO BRASIL S/A - MULTA PECUNIARIA PELA OCORRENCIA DE SALDO DEVEDOR - NORMAS COMPLEMENTARES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=629"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 629
 

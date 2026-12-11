@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9290"
+id: "bcb:comunicado:9290"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9290"
 titulo: "COMUNICADO N. 009290"
-data_publicacao: "2002-02-28"
+data: "2002-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao no Consorcio Nacional Luiza S/C Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9290"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-02-28"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao no Consorcio Nacional Luiza S/C Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9290"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009290
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3553"
+id: "bcb:comunicado:3553"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3553"
 titulo: "COMUNICADO N. 003553"
-data_publicacao: "1993-10-18"
+data: "1993-10-18"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa o valor da Unidade de Referencia Rural e Agroindustrial (UREF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3553"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-10-18"
 ementa: "Fixa o valor da Unidade de Referencia Rural e Agroindustrial (UREF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3553"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003553
 

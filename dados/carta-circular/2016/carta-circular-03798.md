@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3798"
+id: "bcb:carta-circular:3798"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3798"
 titulo: "Carta Circular N° 3.798"
-data_publicacao: "2016-12-26"
+data: "2016-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o MCR - Documento 19, Relatório de comprovação de perdas do Proagro (RCP), que passa a integrar o Manual de Crédito Rural, e especifica informações dos MCR Documentos - 18 e 19 a serem registradas no Sicor."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3798"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-12-26"
 ementa: "Institui o MCR - Documento 19, Relatório de comprovação de perdas do Proagro (RCP), que passa a integrar o Manual de Crédito Rural, e especifica informações dos MCR Documentos - 18 e 19 a serem registradas no Sicor."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3798"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.798
 

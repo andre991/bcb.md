@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1671"
+id: "bcb:resolucao:1671"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1671"
 titulo: "Resolução Nº 1.671"
-data_publicacao: "1989-12-07"
+data: "1989-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe que as remessas financeiras para o exterior resultantes de vendas de passagens marítimas internacionais são cursadas pelo mercado de câmbio de taxas flutuantes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1671"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-12-07"
 ementa: "Dispõe que as remessas financeiras para o exterior resultantes de vendas de passagens marítimas internacionais são cursadas pelo mercado de câmbio de taxas flutuantes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1671"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.671
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-293"
+id: "bcb:resolucao-bcb:293"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "293"
 titulo: "Resolução BCB N° 293"
-data_publicacao: "2023-02-15"
+data: "2023-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento anexo à Resolução BCB nº 1, de 12 de agosto de 2020, que disciplina o funcionamento do arranjo de pagamentos Pix, para definir dispositivos sobre o estabelecimento de parcerias entre participantes do Pix e para regulamentar disposições transitórias em relação a critérios e a condições para a terceirização de atividades e para o estabelecimento de parcerias entre participantes do Pix; e altera o Anexo I à Resolução BCB nº 177, de 22 de dezembro de 2021, que estabelece as condições e o rito para a aplicação das penalidades no âmbito do Pix, para ajustar dispositivos sobre infrações sujeitas a penalidade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=293"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-02-15"
 ementa: "Altera o Regulamento anexo à Resolução BCB nº 1, de 12 de agosto de 2020, que disciplina o funcionamento do arranjo de pagamentos Pix, para definir dispositivos sobre o estabelecimento de parcerias entre participantes do Pix e para regulamentar disposições transitórias em relação a critérios e a condições para a terceirização de atividades e para o estabelecimento de parcerias entre participantes do Pix; e altera o Anexo I à Resolução BCB nº 177, de 22 de dezembro de 2021, que estabelece as condições e o rito para a aplicação das penalidades no âmbito do Pix, para ajustar dispositivos sobre infrações sujeitas a penalidade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=293"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 293
 

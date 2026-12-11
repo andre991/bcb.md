@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2137"
+id: "bcb:comunicado:2137"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2137"
 titulo: "COMUNICADO N. 002137"
-data_publicacao: "1990-07-06"
+data: "1990-07-06"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O EXTRAVIO DE CERTIFICADO"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2137"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-06"
 ementa: "COMUNICA O EXTRAVIO DE CERTIFICADO"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2137"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002137
 

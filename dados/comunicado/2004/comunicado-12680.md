@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12680"
+id: "bcb:comunicado:12680"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12680"
 titulo: "COMUNICADO N. 012680"
-data_publicacao: "2004-11-19"
+data: "2004-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a fase em que se encontra o projeto do novo sistema BACEN JUD 2.0 e sinaliza quanto à tran- sição do sistema atual para o novo sistema."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12680"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-11-19"
 ementa: "Comunica a fase em que se encontra o projeto do novo sistema BACEN JUD 2.0 e sinaliza quanto à tran- sição do sistema atual para o novo sistema."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12680"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012680
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1734"
+id: "bcb:resolucao:1734"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1734"
 titulo: "Resolução Nº 1.734"
-data_publicacao: "1990-07-31"
+data: "1990-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "FACULTA A CAPTAÇÃO DE RECURSOS NO MERCADO EXTERNO, SOB A FORMA DE EMISSÃO DE \"COMMERCIAL PAPER\", NOS TERMOS E PARA OS FINS PREVISTOS NA RESOLUÇÃO Nº 63, DE 21.08.67."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1734"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-31"
 ementa: "FACULTA A CAPTAÇÃO DE RECURSOS NO MERCADO EXTERNO, SOB A FORMA DE EMISSÃO DE \"COMMERCIAL PAPER\", NOS TERMOS E PARA OS FINS PREVISTOS NA RESOLUÇÃO Nº 63, DE 21.08.67."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1734"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.734
 

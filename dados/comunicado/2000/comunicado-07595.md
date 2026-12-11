@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7595"
+id: "bcb:comunicado:7595"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7595"
 titulo: "COMUNICADO N. 007595"
-data_publicacao: "2000-06-02"
+data: "2000-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Bankboston Corretora de Cambio, Titulos e Valores Mobiliarios S.A. _ Em constituicao."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7595"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-02"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Bankboston Corretora de Cambio, Titulos e Valores Mobiliarios S.A. _ Em constituicao."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7595"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007595
 

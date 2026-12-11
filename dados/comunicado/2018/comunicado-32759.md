@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32759"
+id: "bcb:comunicado:32759"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32759"
 titulo: "Comunicado N° 32.759"
-data_publicacao: "2018-11-08"
+data: "2018-11-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32759"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-11-08"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32759"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.759
 

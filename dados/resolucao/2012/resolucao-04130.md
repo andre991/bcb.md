@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4130"
+id: "bcb:resolucao:4130"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4130"
 titulo: "Resolução Nº 4.130"
-data_publicacao: "2012-09-05"
+data: "2012-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a renegociação de operações da Linha Especial de Crédito (LEC) de laranja, contratadas nos termos da Resolução nº 3.986, de 30 de junho de 2011."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4130"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-09-05"
 ementa: "Autoriza a renegociação de operações da Linha Especial de Crédito (LEC) de laranja, contratadas nos termos da Resolução nº 3.986, de 30 de junho de 2011."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4130"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.130
 

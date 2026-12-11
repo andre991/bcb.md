@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19484"
+id: "bcb:comunicado:19484"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19484"
 titulo: "COMUNICADO N. 019484"
-data_publicacao: "2010-03-24"
+data: "2010-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores o levantamento do gravame de indisponibilidade sobre os bens de controladores e ex- administradores do Banco BMD S.A., BMD S.A. CCVM, BMD S.A. CFI, BMD S.A. DTVM, BMD LEASING S.A. ARRENDAMENTO MERCANTIL e BMD S.A. SERVIÇOS TÉCNICOS E ADMINISTRATIVOS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19484"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-24"
 ementa: "Comunica às instituições financeiras e bolsas de valores o levantamento do gravame de indisponibilidade sobre os bens de controladores e ex- administradores do Banco BMD S.A., BMD S.A. CCVM, BMD S.A. CFI, BMD S.A. DTVM, BMD LEASING S.A. ARRENDAMENTO MERCANTIL e BMD S.A. SERVIÇOS TÉCNICOS E ADMINISTRATIVOS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19484"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019484
 

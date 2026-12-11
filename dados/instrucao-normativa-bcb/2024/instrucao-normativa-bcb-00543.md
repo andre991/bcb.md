@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-543"
+id: "bcb:instrucao-normativa-bcb:543"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "543"
 titulo: "Instrução Normativa BCB N° 543"
-data_publicacao: "2024-11-06"
+data: "2024-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 433, de 1º de dezembro de 2023, que define as rubricas contábeis do grupo Compensação Passiva do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif) para utilização pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=543"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-11-06"
 ementa: "Altera a Instrução Normativa BCB nº 433, de 1º de dezembro de 2023, que define as rubricas contábeis do grupo Compensação Passiva do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif) para utilização pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=543"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 543
 

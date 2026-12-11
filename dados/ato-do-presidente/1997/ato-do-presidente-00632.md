@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-632"
+id: "bcb:ato-do-presidente:632"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "632"
 titulo: "ATO-PRESI N. 000632"
-data_publicacao: "1997-02-21"
+data: "1997-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar, por extensao, a liquidacao ex- trajudicial da MAXI-DIVISA S.A. DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS (CGC n. 33.798.794/0001-30), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=632"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-21"
 ementa: "I - decretar, por extensao, a liquidacao ex- trajudicial da MAXI-DIVISA S.A. DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS (CGC n. 33.798.794/0001-30), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=632"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000632
 

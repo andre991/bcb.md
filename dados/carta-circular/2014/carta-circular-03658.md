@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3658"
+id: "bcb:carta-circular:3658"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3658"
 titulo: "Carta Circular Nº 3.658"
-data_publicacao: "2014-05-13"
+data: "2014-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Cria rubricas contábeis e altera nomenclatura de desdobramento de subgrupo no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3658"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-05-13"
 ementa: "Cria rubricas contábeis e altera nomenclatura de desdobramento de subgrupo no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3658"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.658
 

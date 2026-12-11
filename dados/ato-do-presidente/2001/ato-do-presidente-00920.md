@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-920"
+id: "bcb:ato-do-presidente:920"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "920"
 titulo: "ATO-PRESI N. 000920"
-data_publicacao: "2001-03-28"
+data: "2001-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "I _ decretar a liquidacao extrajudicial da MAPPIN ADMINISTRADORA DE CONSORCIO S/C LTDA. (CNPJ 59.584.888/0001-08), com sede em Barueri (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=920"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-28"
 ementa: "I _ decretar a liquidacao extrajudicial da MAPPIN ADMINISTRADORA DE CONSORCIO S/C LTDA. (CNPJ 59.584.888/0001-08), com sede em Barueri (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=920"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000920
 

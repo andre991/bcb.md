@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31812"
+id: "bcb:comunicado:31812"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31812"
 titulo: "Comunicado N° 31.812"
-data_publicacao: "2018-03-26"
+data: "2018-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteração da área de atuação do Departamento do Meio Circulante do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31812"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-26"
 ementa: "Divulga alteração da área de atuação do Departamento do Meio Circulante do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31812"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.812
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-512"
+id: "bcb:ato-do-presidente:512"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "512"
 titulo: "ATO-PRESI N. 000512"
-data_publicacao: "1996-04-18"
+data: "1996-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o INQUERITO a que procedeu na IRMAOS GUIMARAES - CORRET0RA D E C A M B IO, TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 59.312.306/0001-26), em liquidacao extrajudicial, com sede em Sao Paulo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=512"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-04-18"
 ementa: "arquivar o INQUERITO a que procedeu na IRMAOS GUIMARAES - CORRET0RA D E C A M B IO, TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 59.312.306/0001-26), em liquidacao extrajudicial, com sede em Sao Paulo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=512"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000512
 

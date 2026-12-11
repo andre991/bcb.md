@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28853"
+id: "bcb:comunicado:28853"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28853"
 titulo: "Comunicado N° 28.853"
-data_publicacao: "2015-12-08"
+data: "2015-12-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 05, 06 e 07 de dezembro de 2015"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28853"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-08"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 05, 06 e 07 de dezembro de 2015"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28853"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.853
 

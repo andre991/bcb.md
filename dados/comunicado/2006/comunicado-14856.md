@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14856"
+id: "bcb:comunicado:14856"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14856"
 titulo: "COMUNICADO N. 014856"
-data_publicacao: "2006-09-11"
+data: "2006-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 07 e 08 de setembro de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14856"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-09-11"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 07 e 08 de setembro de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14856"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014856
 

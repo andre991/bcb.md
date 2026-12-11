@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-62"
+id: "bcb:instrucao-normativa-bcb:62"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "62"
 titulo: "Instrução Normativa BCB N° 62"
-data_publicacao: "2020-12-22"
+data: "2020-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a divulgação de informações sobre dependências das instituições financeiras e das demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=62"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-22"
 ementa: "Estabelece procedimentos para a divulgação de informações sobre dependências das instituições financeiras e das demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=62"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 62
 

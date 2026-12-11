@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-21"
+id: "bcb:ato-de-diretor:21"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "21"
 titulo: "ATO-DE-DIRETOR N. 000021"
-data_publicacao: "1997-02-06"
+data: "1997-02-06"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o INQUERITO a que procedeu na BANORTE LEASING - ARRENDAMENTO MERCANTIL S.A. (CGC n. 34.260.158/0001-12), com sede em Barueri (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=21"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-06"
 ementa: "arquivar o INQUERITO a que procedeu na BANORTE LEASING - ARRENDAMENTO MERCANTIL S.A. (CGC n. 34.260.158/0001-12), com sede em Barueri (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=21"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000021
 

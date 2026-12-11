@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29255"
+id: "bcb:comunicado:29255"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29255"
 titulo: "Comunicado N° 29.255"
-data_publicacao: "2016-03-22"
+data: "2016-03-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 19, 20 e 21 de março de 2016"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29255"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-03-22"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 19, 20 e 21 de março de 2016"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29255"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.255
 

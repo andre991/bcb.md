@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46103"
+id: "bcb:comunicado:46103"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46103"
 titulo: "Comunicado N° 46.103"
-data_publicacao: "2026-10-09"
+data: "2026-10-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilões de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46103"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-10-09"
 ementa: "Divulga o resultado de leilões de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46103"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.103
 

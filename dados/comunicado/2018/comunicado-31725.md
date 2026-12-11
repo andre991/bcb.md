@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31725"
+id: "bcb:comunicado:31725"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31725"
 titulo: "Comunicado N° 31.725"
-data_publicacao: "2018-03-02"
+data: "2018-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Cooperativo Sicredi S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31725"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-02"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Cooperativo Sicredi S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31725"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.725
 

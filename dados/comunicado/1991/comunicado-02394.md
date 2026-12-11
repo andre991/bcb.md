@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2394"
+id: "bcb:comunicado:2394"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2394"
 titulo: "COMUNICADO N. 002394"
-data_publicacao: "1991-05-22"
+data: "1991-05-22"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2394"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-22"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2394"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002394
 

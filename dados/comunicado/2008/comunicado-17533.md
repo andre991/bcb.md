@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17533"
+id: "bcb:comunicado:17533"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17533"
 titulo: "COMUNICADO N. 017533"
-data_publicacao: "2008-10-16"
+data: "2008-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Fator S.A. e Far S.A. Distribuidora de Títulos e Valores Mobiliários"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17533"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-10-16"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Fator S.A. e Far S.A. Distribuidora de Títulos e Valores Mobiliários"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17533"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017533
 

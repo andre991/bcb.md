@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2666"
+id: "bcb:resolucao:2666"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2666"
 titulo: "Resolução Nº 2.666"
-data_publicacao: "1999-11-11"
+data: "1999-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os critérios e as condições aplicáveis às operações de crédito rural alongadas/securitizadas ao amparo da Lei nº 9.138, de 1995, ou renegociadas com base na Resolução nº 2.471, de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2666"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-11"
 ementa: "Dispõe sobre os critérios e as condições aplicáveis às operações de crédito rural alongadas/securitizadas ao amparo da Lei nº 9.138, de 1995, ou renegociadas com base na Resolução nº 2.471, de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2666"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.666
 

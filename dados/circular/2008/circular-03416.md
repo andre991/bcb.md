@@ -1,15 +1,20 @@
 ---
-id: "circular-3416"
+id: "bcb:circular:3416"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3416"
 titulo: "Circular Nº 3.416"
-data_publicacao: "2008-10-24"
+data: "2008-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o cumprimento da exigibilidade de recolhimento compulsório e encaixe obrigatório sobre recursos à vista de que trata a Circular nº 3.274, de 10 de fevereiro de 2005."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3416"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-10-24"
 ementa: "Dispõe sobre o cumprimento da exigibilidade de recolhimento compulsório e encaixe obrigatório sobre recursos à vista de que trata a Circular nº 3.274, de 10 de fevereiro de 2005."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3416"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.416
 

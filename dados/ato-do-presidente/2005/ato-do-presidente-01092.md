@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1092"
+id: "bcb:ato-do-presidente:1092"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1092"
 titulo: "ATO-PRESI N. 001092"
-data_publicacao: "2005-03-11"
+data: "2005-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetido, pelo Ato PRESI 1.068, de 3.6.2004, publicado no Diário Oficial da União de 4.6.2004, o CONSÓRCIO UNIVOLKS LTDA. (CNPJ 04.623.641/0001-53), com sede em Manaus (AM);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1092"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-11"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetido, pelo Ato PRESI 1.068, de 3.6.2004, publicado no Diário Oficial da União de 4.6.2004, o CONSÓRCIO UNIVOLKS LTDA. (CNPJ 04.623.641/0001-53), com sede em Manaus (AM);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1092"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001092
 

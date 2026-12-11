@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-67"
+id: "bcb:resolucao-bcb:67"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "67"
 titulo: "Resolução BCB N° 67"
-data_publicacao: "2021-02-03"
+data: "2021-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta o Programa de Gestão e Desempenho das atividades desenvolvidas pelos servidores das carreiras do Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=67"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-02-03"
 ementa: "Regulamenta o Programa de Gestão e Desempenho das atividades desenvolvidas pelos servidores das carreiras do Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=67"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 67
 

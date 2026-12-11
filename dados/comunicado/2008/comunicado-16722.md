@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16722"
+id: "bcb:comunicado:16722"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16722"
 titulo: "COMUNICADO N. 016722"
-data_publicacao: "2008-04-01"
+data: "2008-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito dos Empresários da Grande Dourados - Sicoob Dourados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16722"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-04-01"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito dos Empresários da Grande Dourados - Sicoob Dourados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16722"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016722
 

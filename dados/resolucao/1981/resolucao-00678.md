@@ -1,15 +1,20 @@
 ---
-id: "resolucao-678"
+id: "bcb:resolucao:678"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "678"
 titulo: "Resolução Nº 678"
-data_publicacao: "1981-01-22"
+data: "1981-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS EM MOEDAS ESTRANGEIRAS NO BANCO CENTRAL - ALTERACAO DOS ARTIGOS 14 E 23 DA RESOLUCAO 351, DE 17/11/75, COM VISTAS A PERMITIR AS SOCIEDADES ARRENDADORAS E AS INSTITUICOES FINANCEIRAS AUTORIZADAS A PRATICA DE OPERACOES DE ARRENDAMENTO MERCANTIL A CONSTITUICAO DE DEPOSITOS VOLUNTARIOS JUNTO AO BANCO CENTRAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=678"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-01-22"
 ementa: "DEPOSITOS EM MOEDAS ESTRANGEIRAS NO BANCO CENTRAL - ALTERACAO DOS ARTIGOS 14 E 23 DA RESOLUCAO 351, DE 17/11/75, COM VISTAS A PERMITIR AS SOCIEDADES ARRENDADORAS E AS INSTITUICOES FINANCEIRAS AUTORIZADAS A PRATICA DE OPERACOES DE ARRENDAMENTO MERCANTIL A CONSTITUICAO DE DEPOSITOS VOLUNTARIOS JUNTO AO BANCO CENTRAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=678"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 678
 

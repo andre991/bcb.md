@@ -1,15 +1,20 @@
 ---
-id: "circular-499"
+id: "bcb:circular:499"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "499"
 titulo: "Circular Nº 499"
-data_publicacao: "1980-01-28"
+data: "1980-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS COMPULSORIOS DOS BANCOS COMERCIAIS - SISTEMATICA DE AJUSTAMENTO - DIVISAO DO SISTEMA BANCARIO EM DOIS GRUPOS (GRUPOS \"A\" E \"B\"), QUE PASSARAO OPERAR DEFASADAMENTE NA MOVIMENTACAO DOS DEPOSITOS COMPULSORIOS - REDUCAO DE 19 PARA 12 DIAS DO PRAZO DE ENTREGA DOS DOCUMENTOS COMPROBATORIOS DA EXIGIBILIDADE A QUE ESTAO SUJEITOS OS BANCOS COMERCIAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=499"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-01-28"
 ementa: "DEPOSITOS COMPULSORIOS DOS BANCOS COMERCIAIS - SISTEMATICA DE AJUSTAMENTO - DIVISAO DO SISTEMA BANCARIO EM DOIS GRUPOS (GRUPOS \"A\" E \"B\"), QUE PASSARAO OPERAR DEFASADAMENTE NA MOVIMENTACAO DOS DEPOSITOS COMPULSORIOS - REDUCAO DE 19 PARA 12 DIAS DO PRAZO DE ENTREGA DOS DOCUMENTOS COMPROBATORIOS DA EXIGIBILIDADE A QUE ESTAO SUJEITOS OS BANCOS COMERCIAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=499"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 499
 

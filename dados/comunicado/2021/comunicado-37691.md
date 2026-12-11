@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37691"
+id: "bcb:comunicado:37691"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37691"
 titulo: "Comunicado N° 37.691"
-data_publicacao: "2021-09-21"
+data: "2021-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 18, 19 e 20 de setembro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37691"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-21"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 18, 19 e 20 de setembro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37691"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.691
 

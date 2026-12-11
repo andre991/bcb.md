@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-236"
+id: "bcb:ato-de-diretor:236"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "236"
 titulo: "ATO-DE-DIRETOR N. 000236"
-data_publicacao: "2003-02-12"
+data: "2003-02-12"
 orgao: "Banco Central do Brasil"
+resumo: "I - nomear, para proceder a INQUÉRITO na empresa SÃO BRAZ ADMINISTRADORA DE CONSÓRCIOS LTDA. - Em liquidação extrajudicial - (CNPJ 03.652.252/0001-93), com sede em Brasília (DF), COMISSÃO composta por DOMINGOS JOSÉ BATISTA (matrícula 2.513.498-1), na função de Presidente, RENAN BRAGA (matrícula 8.528.370-3), na função de Relator, e JOSÉ AMAZONAS SANTIAGO VIEIRA (matrícula 5.236.454-2), como Secretário, todos funcionários do Banco Central do Brasil;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=236"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-02-12"
 ementa: "I - nomear, para proceder a INQUÉRITO na empresa SÃO BRAZ ADMINISTRADORA DE CONSÓRCIOS LTDA. - Em liquidação extrajudicial - (CNPJ 03.652.252/0001-93), com sede em Brasília (DF), COMISSÃO composta por DOMINGOS JOSÉ BATISTA (matrícula 2.513.498-1), na função de Presidente, RENAN BRAGA (matrícula 8.528.370-3), na função de Relator, e JOSÉ AMAZONAS SANTIAGO VIEIRA (matrícula 5.236.454-2), como Secretário, todos funcionários do Banco Central do Brasil;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=236"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000236
 

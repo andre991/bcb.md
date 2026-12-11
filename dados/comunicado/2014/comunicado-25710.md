@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25710"
+id: "bcb:comunicado:25710"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25710"
 titulo: "Comunicado Nº 25.710"
-data_publicacao: "2014-04-25"
+data: "2014-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito dos Médicos, Profissionais da Área de Saúde e Empresários da Região dos Campos Gerais Ltda. UNIPRIME CAMPOS GERAIS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25710"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-25"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito dos Médicos, Profissionais da Área de Saúde e Empresários da Região dos Campos Gerais Ltda. UNIPRIME CAMPOS GERAIS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25710"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.710
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6289"
+id: "bcb:comunicado:6289"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6289"
 titulo: "COMUNICADO N. 006289"
-data_publicacao: "1998-07-29"
+data: "1998-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financei- ras e Bolsas de Valores comunicacao de autoridade judiciaria, referente a falencia do Banco Universal S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6289"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-07-29"
 ementa: "Transmite as Instituicoes Financei- ras e Bolsas de Valores comunicacao de autoridade judiciaria, referente a falencia do Banco Universal S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6289"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006289
 

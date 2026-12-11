@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5176"
+id: "bcb:resolucao-cmn:5176"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5176"
 titulo: "Resolução CMN N° 5.176"
-data_publicacao: "2024-09-26"
+data: "2024-09-26"
 orgao: "Conselho Monetário Nacional"
+resumo: "Propõe remanejar os sublimites autorizados para contratação de operações de crédito com os órgãos e as entidades do setor público para o exercício de 2024, por meio da modificação do Anexo à Resolução CMN nº 4.995, de 24 de março de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5176"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-26"
 ementa: "Propõe remanejar os sublimites autorizados para contratação de operações de crédito com os órgãos e as entidades do setor público para o exercício de 2024, por meio da modificação do Anexo à Resolução CMN nº 4.995, de 24 de março de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5176"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.176
 

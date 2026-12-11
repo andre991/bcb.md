@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35924"
+id: "bcb:comunicado:35924"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35924"
 titulo: "Comunicado N° 35.924"
-data_publicacao: "2020-07-13"
+data: "2020-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica o arquivamento do inquérito e o levantamento da indisponibilidade dos bens dos controladores e dos ex-administradores da JN-Maxi Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35924"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-07-13"
 ementa: "Comunica o arquivamento do inquérito e o levantamento da indisponibilidade dos bens dos controladores e dos ex-administradores da JN-Maxi Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35924"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.924
 

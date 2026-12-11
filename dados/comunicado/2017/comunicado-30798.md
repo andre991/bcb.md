@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30798"
+id: "bcb:comunicado:30798"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30798"
 titulo: "Comunicado N° 30.798"
-data_publicacao: "2017-05-26"
+data: "2017-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a publicação de nova versão do Manual de Acesso ao STR via Internet."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30798"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-05-26"
 ementa: "Comunica a publicação de nova versão do Manual de Acesso ao STR via Internet."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30798"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.798
 

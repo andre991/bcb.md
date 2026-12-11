@@ -1,15 +1,20 @@
 ---
-id: "circular-3706"
+id: "bcb:circular:3706"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3706"
 titulo: "Circular Nº 3.706"
-data_publicacao: "2014-06-02"
+data: "2014-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.506, de 23 de setembro de 2010, que dispõe sobre a metodologia de apuração da taxa de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3706"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-06-02"
 ementa: "Altera a Circular nº 3.506, de 23 de setembro de 2010, que dispõe sobre a metodologia de apuração da taxa de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3706"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.706
 

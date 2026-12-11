@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3777"
+id: "bcb:comunicado:3777"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3777"
 titulo: "COMUNICADO N. 003777"
-data_publicacao: "1994-03-16"
+data: "1994-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a paridade entre o Cruzeiro Real e a Unidade Real de Valor (URV) relativa ao dia 17 de marco de 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3777"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-16"
 ementa: "Divulga a paridade entre o Cruzeiro Real e a Unidade Real de Valor (URV) relativa ao dia 17 de marco de 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3777"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003777
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24790"
+id: "bcb:comunicado:24790"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24790"
 titulo: "Comunicado Nº 24.790"
-data_publicacao: "2013-11-07"
+data: "2013-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração Banco Azteca do Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24790"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-11-07"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração Banco Azteca do Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24790"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.790
 

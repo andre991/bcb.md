@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2318"
+id: "bcb:carta-circular:2318"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2318"
 titulo: "Carta Circular Nº 2.318"
-data_publicacao: "1992-09-09"
+data: "1992-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "REGISTRO COMUM DE OPERACOES RURAIS (RECOR) RETIRA DOCUMENTOS DO MCR E DISPOE SOBRE PROCEDIMENTOS A SEREM ADOTADOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2318"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-09"
 ementa: "REGISTRO COMUM DE OPERACOES RURAIS (RECOR) RETIRA DOCUMENTOS DO MCR E DISPOE SOBRE PROCEDIMENTOS A SEREM ADOTADOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2318"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.318
 

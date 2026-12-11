@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3524"
+id: "bcb:resolucao:3524"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3524"
 titulo: "Resolução Nº 3.524"
-data_publicacao: "2007-12-20"
+data: "2007-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Complementa as disposições da Resolução nº 3.502, de 28 de setembro de 2007, que trata de novo cronograma e reprogramação do pagamento das dívidas de financiamentos ao amparo do Programa de Recuperação da Lavoura Cacaueira Baiana."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3524"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-12-20"
 ementa: "Complementa as disposições da Resolução nº 3.502, de 28 de setembro de 2007, que trata de novo cronograma e reprogramação do pagamento das dívidas de financiamentos ao amparo do Programa de Recuperação da Lavoura Cacaueira Baiana."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3524"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.524
 

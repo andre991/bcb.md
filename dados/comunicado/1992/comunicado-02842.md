@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2842"
+id: "bcb:comunicado:2842"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2842"
 titulo: "COMUNICADO N. 002842"
-data_publicacao: "1992-05-15"
+data: "1992-05-15"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2842"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-05-15"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2842"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002842
 

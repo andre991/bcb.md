@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46320"
+id: "bcb:comunicado:46320"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46320"
 titulo: "Comunicado N° 46.320"
-data_publicacao: "2026-11-18"
+data: "2026-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga pedido de cancelamento da autorização para funcionamento para prestação de serviço de pagamento nas modalidades emissor de moeda eletrônica, emissor de instrumento de pagamento pós-pago, credenciador e iniciador de transação de pagamento da Festor Instituição de Pagamento Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46320"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-11-18"
 ementa: "Divulga pedido de cancelamento da autorização para funcionamento para prestação de serviço de pagamento nas modalidades emissor de moeda eletrônica, emissor de instrumento de pagamento pós-pago, credenciador e iniciador de transação de pagamento da Festor Instituição de Pagamento Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46320"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.320
 

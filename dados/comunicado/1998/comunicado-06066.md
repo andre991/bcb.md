@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6066"
+id: "bcb:comunicado:6066"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6066"
 titulo: "COMUNICADO N. 006066"
-data_publicacao: "1998-03-09"
+data: "1998-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financei- ras e Bolsas de Valores, comunica- cao sobre liquidacao extrajudicial decretada no CENTRUS - INSTITUTO MATO GROSSO DE SEGURIDADE SOCIAL."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6066"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-03-09"
 ementa: "Transmite as Instituicoes Financei- ras e Bolsas de Valores, comunica- cao sobre liquidacao extrajudicial decretada no CENTRUS - INSTITUTO MATO GROSSO DE SEGURIDADE SOCIAL."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6066"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006066
 

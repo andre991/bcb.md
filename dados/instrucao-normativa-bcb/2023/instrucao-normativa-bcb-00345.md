@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-345"
+id: "bcb:instrucao-normativa-bcb:345"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "345"
 titulo: "Instrução Normativa BCB N° 345"
-data_publicacao: "2023-01-27"
+data: "2023-01-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 77, de 11 de fevereiro de 2021, que estabelece procedimentos, relativos ao envio de documentos e informações, de respostas a exigências e de interposição de recursos, à formalização de exigências, à comunicação da decisão e às demais comunicações relacionadas com a instrução e com o exame de processos de autorização conduzidos pelo Departamento de Organização do Sistema Financeiro (Deorf), e dá outras providências."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=345"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-01-27"
 ementa: "Altera a Instrução Normativa BCB nº 77, de 11 de fevereiro de 2021, que estabelece procedimentos, relativos ao envio de documentos e informações, de respostas a exigências e de interposição de recursos, à formalização de exigências, à comunicação da decisão e às demais comunicações relacionadas com a instrução e com o exame de processos de autorização conduzidos pelo Departamento de Organização do Sistema Financeiro (Deorf), e dá outras providências."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=345"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 345
 

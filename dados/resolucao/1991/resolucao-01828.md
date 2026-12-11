@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1828"
+id: "bcb:resolucao:1828"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1828"
 titulo: "Resolução Nº 1.828"
-data_publicacao: "1991-05-28"
+data: "1991-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O CRITÉRIO DE ATUALIZAÇÃO DO LIMITE DO CRÉDITO DO EMPRÉSTIMO DE RECUPERAÇÃO DE QUE TRATA A RESOLUÇÃO Nº 1.735, DE 31.07.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1828"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-28"
 ementa: "ALTERA O CRITÉRIO DE ATUALIZAÇÃO DO LIMITE DO CRÉDITO DO EMPRÉSTIMO DE RECUPERAÇÃO DE QUE TRATA A RESOLUÇÃO Nº 1.735, DE 31.07.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1828"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.828
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2441"
+id: "bcb:comunicado:2441"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2441"
 titulo: "COMUNICADO N. 002441"
-data_publicacao: "1991-06-28"
+data: "1991-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA O FATOR DE ATUALIZACAO DA UNI- DADE PADRAO DE CAPITAL (UPC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2441"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-28"
 ementa: "DIVULGA O FATOR DE ATUALIZACAO DA UNI- DADE PADRAO DE CAPITAL (UPC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2441"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002441
 

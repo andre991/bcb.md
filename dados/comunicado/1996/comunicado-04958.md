@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4958"
+id: "bcb:comunicado:4958"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4958"
 titulo: "COMUNICADO N. 004958"
-data_publicacao: "1996-01-09"
+data: "1996-01-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF referen- tes aos dias 06, 07 e 08 de janeiro de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4958"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-09"
 ementa: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF referen- tes aos dias 06, 07 e 08 de janeiro de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4958"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004958
 

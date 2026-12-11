@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-12"
+id: "bcb:carta-circular:12"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "12"
 titulo: "Carta Circular Nº 12"
-data_publicacao: "1969-08-27"
+data: "1969-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE SOBRE OS FINANCIAMENTOS DE AQUISICAO DE ADUBOS E OUTROS INSUMOS UTILIZADOS NAS ATIVIDADES RURAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=12"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1969-08-27"
 ementa: "DISPOE SOBRE OS FINANCIAMENTOS DE AQUISICAO DE ADUBOS E OUTROS INSUMOS UTILIZADOS NAS ATIVIDADES RURAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=12"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 12
 

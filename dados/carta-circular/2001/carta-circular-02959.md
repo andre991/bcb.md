@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2959"
+id: "bcb:carta-circular:2959"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2959"
 titulo: "Carta Circular Nº 2.959"
-data_publicacao: "2001-03-15"
+data: "2001-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as instrucoes de preenchimento, processamento e remessa do documento Informacoes Financeiras Trimestrais - IFT."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2959"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-15"
 ementa: "Divulga as instrucoes de preenchimento, processamento e remessa do documento Informacoes Financeiras Trimestrais - IFT."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2959"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.959
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44132"
+id: "bcb:comunicado:44132"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44132"
 titulo: "Comunicado N° 44.132"
-data_publicacao: "2025-10-31"
+data: "2025-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alteração na divulgação dos documentos previstos no Plano Contábil das Instituições do Sistema Financeiro Nacional – Cosif, por meio do Sistema Cosif e da página do Banco Central do Brasil na Internet."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44132"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-31"
 ementa: "Comunica alteração na divulgação dos documentos previstos no Plano Contábil das Instituições do Sistema Financeiro Nacional – Cosif, por meio do Sistema Cosif e da página do Banco Central do Brasil na Internet."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44132"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.132
 

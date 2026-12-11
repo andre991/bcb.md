@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2603"
+id: "bcb:resolucao:2603"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2603"
 titulo: "Resolução Nº 2.603"
-data_publicacao: "1999-03-30"
+data: "1999-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre operações de custeio de aveia, canola, cevada, trigo e triticale, ao amparo de recursos controlados do crédito rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2603"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-30"
 ementa: "Dispõe sobre operações de custeio de aveia, canola, cevada, trigo e triticale, ao amparo de recursos controlados do crédito rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2603"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.603
 

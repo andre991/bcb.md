@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3252"
+id: "bcb:resolucao:3252"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3252"
 titulo: "Resolução Nº 3.252"
-data_publicacao: "2004-12-16"
+data: "2004-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a indicação da data de relacionamento de clientes de instituições do Sistema Financeiro Nacional em formulários de cheque."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3252"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-16"
 ementa: "Dispõe sobre a indicação da data de relacionamento de clientes de instituições do Sistema Financeiro Nacional em formulários de cheque."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3252"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.252
 

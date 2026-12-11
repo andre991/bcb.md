@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2662"
+id: "bcb:comunicado:2662"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2662"
 titulo: "COMUNICADO N. 002662"
-data_publicacao: "1992-01-03"
+data: "1992-01-03"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2662"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-03"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2662"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002662
 

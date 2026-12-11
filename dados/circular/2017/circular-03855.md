@@ -1,15 +1,20 @@
 ---
-id: "circular-3855"
+id: "bcb:circular:3855"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3855"
 titulo: "Circular N° 3.855"
-data_publicacao: "2017-11-09"
+data: "2017-11-09"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.729, de 17 de novembro de 2014, que dispõe sobre o Sistema de Registro de Demandas do Cidadão (RDR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3855"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-11-09"
 ementa: "Altera a Circular nº 3.729, de 17 de novembro de 2014, que dispõe sobre o Sistema de Registro de Demandas do Cidadão (RDR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3855"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.855
 

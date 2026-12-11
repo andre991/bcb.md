@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3162"
+id: "bcb:comunicado:3162"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3162"
 titulo: "COMUNICADO N. 003162"
-data_publicacao: "1993-01-22"
+data: "1993-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA CREDENCIAMENTO DE EMPRESA DE TRANSPORTE AEREO INTERNACIONAL NOS TER- MOS DO COMUNICADO DECAM N. 1.025,DE 10.07.87."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3162"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-01-22"
 ementa: "DIVULGA CREDENCIAMENTO DE EMPRESA DE TRANSPORTE AEREO INTERNACIONAL NOS TER- MOS DO COMUNICADO DECAM N. 1.025,DE 10.07.87."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3162"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003162
 

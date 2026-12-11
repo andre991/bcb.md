@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4923"
+id: "bcb:resolucao-cmn:4923"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4923"
 titulo: "Resolução CMN N° 4.923"
-data_publicacao: "2021-06-24"
+data: "2021-06-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Revoga a Resolução nº 4.619, de 21 de dezembro de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4923"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-24"
 ementa: "Revoga a Resolução nº 4.619, de 21 de dezembro de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4923"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.923
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2711"
+id: "bcb:circular:2711"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2711"
 titulo: "Circular Nº 2.711"
-data_publicacao: "1996-08-28"
+data: "1996-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Cria a Taxa de Assistência do Banco Central (TBAN) e altera o Regulamento anexo à Circular nº 2.698, de 20.06.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2711"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-08-28"
 ementa: "Cria a Taxa de Assistência do Banco Central (TBAN) e altera o Regulamento anexo à Circular nº 2.698, de 20.06.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2711"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.711
 

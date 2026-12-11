@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33820"
+id: "bcb:comunicado:33820"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33820"
 titulo: "Comunicado N° 33.820"
-data_publicacao: "2019-07-05"
+data: "2019-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento de Goiás S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33820"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-07-05"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento de Goiás S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33820"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.820
 

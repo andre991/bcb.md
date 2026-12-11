@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19673"
+id: "bcb:comunicado:19673"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19673"
 titulo: "COMUNICADO N. 019673"
-data_publicacao: "2010-05-05"
+data: "2010-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Pine S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19673"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-05"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Pine S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19673"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019673
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11887"
+id: "bcb:comunicado:11887"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11887"
 titulo: "COMUNICADO N. 011887"
-data_publicacao: "2004-02-12"
+data: "2004-02-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga autorização de funciona- mento do Sistema de Liquidação Diferida da Transferências Inter- bancárias de Ordens de Crédito - SILOC, da Câmara Interbancária de Pagamento - CIP"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11887"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-02-12"
 ementa: "Divulga autorização de funciona- mento do Sistema de Liquidação Diferida da Transferências Inter- bancárias de Ordens de Crédito - SILOC, da Câmara Interbancária de Pagamento - CIP"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11887"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011887
 

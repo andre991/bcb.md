@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2375"
+id: "bcb:resolucao:2375"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2375"
 titulo: "Resolução Nº 2.375"
-data_publicacao: "1997-04-24"
+data: "1997-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a redação do art. 2º da Resolução nº 1.764, de 31.10.90, e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2375"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-04-24"
 ementa: "Altera a redação do art. 2º da Resolução nº 1.764, de 31.10.90, e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2375"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.375
 

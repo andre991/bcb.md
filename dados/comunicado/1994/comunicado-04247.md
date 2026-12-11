@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4247"
+id: "bcb:comunicado:4247"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4247"
 titulo: "COMUNICADO N. 004247"
-data_publicacao: "1994-10-26"
+data: "1994-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Cancela e estabelece novos codigos de empreendimentos para registro de opera- coes de credito rural"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4247"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-26"
 ementa: "Cancela e estabelece novos codigos de empreendimentos para registro de opera- coes de credito rural"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4247"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004247
 

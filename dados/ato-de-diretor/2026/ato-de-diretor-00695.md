@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-695"
+id: "bcb:ato-de-diretor:695"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "695"
 titulo: "Ato de Diretor N° 695"
-data_publicacao: "2026-02-18"
+data: "2026-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "Nomeação de servidores para compor a Comissão que procederá a inquérito nas instituições do conglomerado Master."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=695"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-02-18"
 ementa: "Nomeação de servidores para compor a Comissão que procederá a inquérito nas instituições do conglomerado Master."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=695"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 695
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26008"
+id: "bcb:comunicado:26008"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26008"
 titulo: "Comunicado Nº 26.008"
-data_publicacao: "2014-06-16"
+data: "2014-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão de Associados Alto Uruguai - Sicredi Alto Uruguai RS/SC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26008"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-06-16"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão de Associados Alto Uruguai - Sicredi Alto Uruguai RS/SC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26008"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.008
 

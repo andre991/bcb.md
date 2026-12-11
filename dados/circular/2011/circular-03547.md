@@ -1,15 +1,20 @@
 ---
-id: "circular-3547"
+id: "bcb:circular:3547"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3547"
 titulo: "Circular Nº 3.547"
-data_publicacao: "2011-07-07"
+data: "2011-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos e parâmetros relativos ao Processo Interno de Avaliação da Adequação de Capital (Icaap)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3547"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-07-07"
 ementa: "Estabelece procedimentos e parâmetros relativos ao Processo Interno de Avaliação da Adequação de Capital (Icaap)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3547"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.547
 

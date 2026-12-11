@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3737"
+id: "bcb:comunicado:3737"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3737"
 titulo: "COMUNICADO N. 003737"
-data_publicacao: "1994-02-23"
+data: "1994-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 19, 20 E 21 DE FEVEREIRO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3737"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-02-23"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 19, 20 E 21 DE FEVEREIRO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3737"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003737
 

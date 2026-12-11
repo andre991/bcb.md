@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34735"
+id: "bcb:comunicado:34735"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34735"
 titulo: "Comunicado N° 34.735"
-data_publicacao: "2019-11-22"
+data: "2019-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda conjugado com leilão de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic, para fins de rolagem do vencimento de 3/12/2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34735"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-22"
 ementa: "Divulga a realização de leilão de venda conjugado com leilão de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic, para fins de rolagem do vencimento de 3/12/2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34735"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.735
 

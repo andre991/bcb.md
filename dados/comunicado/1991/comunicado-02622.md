@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2622"
+id: "bcb:comunicado:2622"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2622"
 titulo: "COMUNICADO N. 002622"
-data_publicacao: "1991-12-06"
+data: "1991-12-06"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2622"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-06"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2622"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002622
 

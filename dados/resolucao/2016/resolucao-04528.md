@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4528"
+id: "bcb:resolucao:4528"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4528"
 titulo: "Resolução N° 4.528"
-data_publicacao: "2016-09-29"
+data: "2016-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as normas do Programa de Garantia da Atividade Agropecuária (Proagro) e do Programa de Garantia da Atividade Agropecuária da Agricultura Familiar (Proagro Mais), de que trata o Capítulo 16 (Programa de Garantia da Atividade Agropecuária - Proagro) do Manual de Crédito Rural (MCR), referentes às alíquotas do adicional e ao percentual de cobertura."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4528"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-09-29"
 ementa: "Altera as normas do Programa de Garantia da Atividade Agropecuária (Proagro) e do Programa de Garantia da Atividade Agropecuária da Agricultura Familiar (Proagro Mais), de que trata o Capítulo 16 (Programa de Garantia da Atividade Agropecuária - Proagro) do Manual de Crédito Rural (MCR), referentes às alíquotas do adicional e ao percentual de cobertura."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4528"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.528
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2372"
+id: "bcb:comunicado:2372"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2372"
 titulo: "COMUNICADO N. 002372"
-data_publicacao: "1991-04-23"
+data: "1991-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O CANCELAMENTO DE CERTIFICADO DE REGISTRO"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2372"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-23"
 ementa: "COMUNICA O CANCELAMENTO DE CERTIFICADO DE REGISTRO"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2372"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002372
 

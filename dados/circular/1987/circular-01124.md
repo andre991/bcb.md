@@ -1,15 +1,20 @@
 ---
-id: "circular-1124"
+id: "bcb:circular:1124"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1124"
 titulo: "Circular Nº 1.124"
-data_publicacao: "1987-02-05"
+data: "1987-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "LINHAS DE CREDITO EM MOEDAS ESTRANGEIRAS - FINANCIAMENTO DE EXPORTACOES PROCEDIMENTOS PARA COMPROVACAO DE APLICACAO DE RECURSOS DE CREDITOS OBTIDOS NO EXTERIOR PARA FINANCIAMENTO DE EXPORTACOES BRASILEIRAS DE MODO A FAZER JUS A ISENCAO DO IMPOSTO DE RENDA REVOGACAO DA CARTA-CIRCULAR GECAM 109, DE 30/04/71."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1124"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-02-05"
 ementa: "LINHAS DE CREDITO EM MOEDAS ESTRANGEIRAS - FINANCIAMENTO DE EXPORTACOES PROCEDIMENTOS PARA COMPROVACAO DE APLICACAO DE RECURSOS DE CREDITOS OBTIDOS NO EXTERIOR PARA FINANCIAMENTO DE EXPORTACOES BRASILEIRAS DE MODO A FAZER JUS A ISENCAO DO IMPOSTO DE RENDA REVOGACAO DA CARTA-CIRCULAR GECAM 109, DE 30/04/71."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1124"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.124
 

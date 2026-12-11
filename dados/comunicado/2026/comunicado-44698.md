@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44698"
+id: "bcb:comunicado:44698"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44698"
 titulo: "Comunicado N° 44.698"
-data_publicacao: "2026-02-09"
+data: "2026-02-09"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a ativação dos certificados digitais do Banco Central do Brasil, para uso exclusivo nos ambientes de homologação e de produção do SPI/ICOM, DICT e ARQ, na Rede do Sistema Financeiro Nacional (RSFN)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44698"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-02-09"
 ementa: "Comunica a ativação dos certificados digitais do Banco Central do Brasil, para uso exclusivo nos ambientes de homologação e de produção do SPI/ICOM, DICT e ARQ, na Rede do Sistema Financeiro Nacional (RSFN)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44698"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.698
 

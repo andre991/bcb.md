@@ -1,15 +1,20 @@
 ---
-id: "circular-1127"
+id: "bcb:circular:1127"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1127"
 titulo: "Circular Nº 1.127"
-data_publicacao: "1987-02-06"
+data: "1987-02-06"
 orgao: "Banco Central do Brasil"
+resumo: "EQUALIZACAO DE TAXAS DE JUROS (RESOLUCAO 882, DE 21/12/83) - MINUTA DE CIRCULAR REDEFININDO BASE E FORMULA DO CALCULO DO VALOR DA EQUALIZACAO DAS TAXAS DE JUROS DO PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO BEM COMO DAS SANCOES PREVISTAS NO CASO DE NAO EFETIVACAO DOS COMPROMISSOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1127"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-02-06"
 ementa: "EQUALIZACAO DE TAXAS DE JUROS (RESOLUCAO 882, DE 21/12/83) - MINUTA DE CIRCULAR REDEFININDO BASE E FORMULA DO CALCULO DO VALOR DA EQUALIZACAO DAS TAXAS DE JUROS DO PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO BEM COMO DAS SANCOES PREVISTAS NO CASO DE NAO EFETIVACAO DOS COMPROMISSOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1127"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.127
 

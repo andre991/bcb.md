@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9316"
+id: "bcb:comunicado:9316"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9316"
 titulo: "COMUNICADO N. 009316"
-data_publicacao: "2002-03-13"
+data: "2002-03-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 12 de marco de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9316"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-13"
 ementa: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 12 de marco de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9316"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009316
 

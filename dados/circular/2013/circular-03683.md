@@ -1,15 +1,20 @@
 ---
-id: "circular-3683"
+id: "bcb:circular:3683"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3683"
 titulo: "Circular Nº 3.683"
-data_publicacao: "2013-11-04"
+data: "2013-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os requisitos e os procedimentos para constituição, autorização para funcionamento, alterações de controle e reorganizações societárias, cancelamento da autorização para funcionamento, condições para o exercício de cargos de administração das instituições de pagamento e autorização para a prestação de serviços de pagamento por instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3683"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-11-04"
 ementa: "Estabelece os requisitos e os procedimentos para constituição, autorização para funcionamento, alterações de controle e reorganizações societárias, cancelamento da autorização para funcionamento, condições para o exercício de cargos de administração das instituições de pagamento e autorização para a prestação de serviços de pagamento por instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3683"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.683
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1545"
+id: "bcb:circular:1545"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1545"
 titulo: "Circular Nº 1.545"
-data_publicacao: "1989-11-10"
+data: "1989-11-10"
 orgao: "Banco Central do Brasil"
+resumo: "Atualização do Capítulo 4-14 do Manual de Normas e Instruções (MNI)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1545"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-11-10"
 ementa: "Atualização do Capítulo 4-14 do Manual de Normas e Instruções (MNI)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1545"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.545
 

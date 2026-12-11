@@ -1,15 +1,20 @@
 ---
-id: "circular-902"
+id: "bcb:circular:902"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "902"
 titulo: "Circular Nº 902"
-data_publicacao: "1984-12-13"
+data: "1984-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza os Bancos de Investimentos independentes a operar em câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=902"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-12-13"
 ementa: "Autoriza os Bancos de Investimentos independentes a operar em câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=902"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 902
 

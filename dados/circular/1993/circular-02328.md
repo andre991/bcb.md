@@ -1,15 +1,20 @@
 ---
-id: "circular-2328"
+id: "bcb:circular:2328"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2328"
 titulo: "Circular Nº 2.328"
-data_publicacao: "1993-07-07"
+data: "1993-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA PROCEDIMENTOS CONTÁBEIS PARA EFEITO DE CONTABILIZAÇÃO DE OPERAÇÕES REALIZADAS NOS MERCADOS A TERMO, FUTURO E DE OPÇÕES COM AÇÕES, OUTROS ATIVOS FINANCEIROS E MERCADORIAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2328"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-07"
 ementa: "ALTERA PROCEDIMENTOS CONTÁBEIS PARA EFEITO DE CONTABILIZAÇÃO DE OPERAÇÕES REALIZADAS NOS MERCADOS A TERMO, FUTURO E DE OPÇÕES COM AÇÕES, OUTROS ATIVOS FINANCEIROS E MERCADORIAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2328"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.328
 

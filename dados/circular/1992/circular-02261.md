@@ -1,15 +1,20 @@
 ---
-id: "circular-2261"
+id: "bcb:circular:2261"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2261"
 titulo: "Circular Nº 2.261"
-data_publicacao: "1992-12-29"
+data: "1992-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "ELEVA O LIMITE DE REMESSA DE JUROS DO SETOR PÚBLICO, AUTORIZADA NOS TERMOS DO ART. 3º DA RESOLUÇÃO Nº 1.938, DE 30.06.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2261"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-12-29"
 ementa: "ELEVA O LIMITE DE REMESSA DE JUROS DO SETOR PÚBLICO, AUTORIZADA NOS TERMOS DO ART. 3º DA RESOLUÇÃO Nº 1.938, DE 30.06.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2261"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.261
 

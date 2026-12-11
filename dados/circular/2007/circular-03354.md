@@ -1,15 +1,20 @@
 ---
-id: "circular-3354"
+id: "bcb:circular:3354"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3354"
 titulo: "Circular Nº 3.354"
-data_publicacao: "2007-06-27"
+data: "2007-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios mínimos para classificação de operações na carteira de negociação, conforme Resolução nº 3.464, de 26 de junho de 2007."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3354"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-06-27"
 ementa: "Estabelece critérios mínimos para classificação de operações na carteira de negociação, conforme Resolução nº 3.464, de 26 de junho de 2007."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3354"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.354
 

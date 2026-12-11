@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4589"
+id: "bcb:resolucao:4589"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4589"
 titulo: "Resolução N° 4.589"
-data_publicacao: "2017-06-29"
+data: "2017-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Define limite de exposição e limite global anual de crédito aos órgãos e entidades do setor público, a serem observados pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4589"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-06-29"
 ementa: "Define limite de exposição e limite global anual de crédito aos órgãos e entidades do setor público, a serem observados pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4589"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.589
 

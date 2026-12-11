@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39939"
+id: "bcb:comunicado:39939"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39939"
 titulo: "Comunicado N° 39.939"
-data_publicacao: "2023-03-21"
+data: "2023-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 18, 19 e 20 de março de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39939"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-03-21"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 18, 19 e 20 de março de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39939"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.939
 

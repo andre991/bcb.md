@@ -1,15 +1,20 @@
 ---
-id: "resolucao-919"
+id: "bcb:resolucao:919"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "919"
 titulo: "Resolução Nº 919"
-data_publicacao: "1984-05-14"
+data: "1984-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE OLEO DE SOJA REFINADO, DE INTERESSE INTERESSE DA POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=919"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-05-14"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE OLEO DE SOJA REFINADO, DE INTERESSE INTERESSE DA POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=919"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 919
 

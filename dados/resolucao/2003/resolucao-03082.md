@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3082"
+id: "bcb:resolucao:3082"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3082"
 titulo: "Resolução Nº 3.082"
-data_publicacao: "2003-05-29"
+data: "2003-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo de isenção do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista dos depósitos captados em agências pioneiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3082"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-05-29"
 ementa: "Prorroga o prazo de isenção do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista dos depósitos captados em agências pioneiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3082"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.082
 

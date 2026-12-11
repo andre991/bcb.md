@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23000"
+id: "bcb:comunicado:23000"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23000"
 titulo: "Comunicado Nº 23.000"
-data_publicacao: "2012-10-03"
+data: "2012-10-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Rural de Conselheiro Pena Ltda. - Sicoob Credicope, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23000"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-10-03"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Rural de Conselheiro Pena Ltda. - Sicoob Credicope, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23000"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.000
 

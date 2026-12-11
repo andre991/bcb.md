@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34201"
+id: "bcb:comunicado:34201"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34201"
 titulo: "Comunicado N° 34.201"
-data_publicacao: "2019-09-12"
+data: "2019-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga princípios para a promoção da Educação Financeira por parte das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34201"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-09-12"
 ementa: "Divulga princípios para a promoção da Educação Financeira por parte das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34201"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.201
 

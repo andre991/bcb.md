@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5932"
+id: "bcb:comunicado:5932"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5932"
 titulo: "COMUNICADO N. 005932"
-data_publicacao: "1997-12-02"
+data: "1997-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 29 e 30 de novembro e 01 de dezembro de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5932"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-02"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 29 e 30 de novembro e 01 de dezembro de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5932"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005932
 

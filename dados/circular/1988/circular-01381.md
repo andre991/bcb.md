@@ -1,15 +1,20 @@
 ---
-id: "circular-1381"
+id: "bcb:circular:1381"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1381"
 titulo: "Circular Nº 1.381"
-data_publicacao: "1988-11-30"
+data: "1988-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE SANEAMENTO DO SISTEMA SIDERBRAS (PSSS) - GRUPO SIDERBRAS - EMISSAO DE DEBENTURES NAO CONVERSIVEIS EM ACOES, COM GARANTIA DO TESOURO NACIONAL, OBJETIVANDO A LIQUIDACAO DE DEBITOS VENCIDOS E VINCENDOS ATE 31/12/88, JUNTO AO SISTEMA FINANCEIRO E A EMPREITEIROS E FORNECEDORES - ANEXA VOTO CMN 254/88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1381"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-11-30"
 ementa: "PLANO DE SANEAMENTO DO SISTEMA SIDERBRAS (PSSS) - GRUPO SIDERBRAS - EMISSAO DE DEBENTURES NAO CONVERSIVEIS EM ACOES, COM GARANTIA DO TESOURO NACIONAL, OBJETIVANDO A LIQUIDACAO DE DEBITOS VENCIDOS E VINCENDOS ATE 31/12/88, JUNTO AO SISTEMA FINANCEIRO E A EMPREITEIROS E FORNECEDORES - ANEXA VOTO CMN 254/88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1381"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.381
 

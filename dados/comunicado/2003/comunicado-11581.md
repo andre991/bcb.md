@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11581"
+id: "bcb:comunicado:11581"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11581"
 titulo: "COMUNICADO N. 011581"
-data_publicacao: "2003-11-07"
+data: "2003-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa eleita para cargo de órgão estatutário de instituições financeiras e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11581"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-11-07"
 ementa: "Divulga nome aprovado de pessoa eleita para cargo de órgão estatutário de instituições financeiras e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11581"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011581
 

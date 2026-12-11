@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11728"
+id: "bcb:comunicado:11728"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11728"
 titulo: "COMUNICADO N. 011728"
-data_publicacao: "2003-12-31"
+data: "2003-12-31"
 orgao: "Banco Central do Brasil"
+resumo: "Prestação de informação de que trata a Circular 3.217, de 2003, relativa ao acompanhamento e ao controle da exposição em ouro, em moedas estrangeiras e em ativos e passivos sujeitos à variação cambial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11728"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-12-31"
 ementa: "Prestação de informação de que trata a Circular 3.217, de 2003, relativa ao acompanhamento e ao controle da exposição em ouro, em moedas estrangeiras e em ativos e passivos sujeitos à variação cambial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11728"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011728
 

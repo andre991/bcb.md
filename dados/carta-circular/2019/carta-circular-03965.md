@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3965"
+id: "bcb:carta-circular:3965"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3965"
 titulo: "Carta Circular N° 3.965"
-data_publicacao: "2019-07-31"
+data: "2019-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza o MCR - Documento 5-A, que trata dos requisitos para o cadastramento de operações no Sistema de Operações do Crédito Rural e do Programa de Garantia da Atividade Agropecuária, em decorrência de aperfeiçoamentos operacionais no referido sistema."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3965"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-07-31"
 ementa: "Atualiza o MCR - Documento 5-A, que trata dos requisitos para o cadastramento de operações no Sistema de Operações do Crédito Rural e do Programa de Garantia da Atividade Agropecuária, em decorrência de aperfeiçoamentos operacionais no referido sistema."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3965"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.965
 

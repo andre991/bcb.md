@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-343"
+id: "bcb:ato-do-presidente:343"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "343"
 titulo: "ATO-PRESI N. 000343"
-data_publicacao: "1995-08-02"
+data: "1995-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "dispensar a Sr. MARIA AMELIA NUNES DOS SANTOS (matricula n. 6.826.150-0) da comissao que procede a inquerito no BANCO DO ESTADO DO RIO DE JANEIRO S.A., sob regime de administracao especial temporaria e com sede no Rio de Janeiro (RJ)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=343"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-02"
 ementa: "dispensar a Sr. MARIA AMELIA NUNES DOS SANTOS (matricula n. 6.826.150-0) da comissao que procede a inquerito no BANCO DO ESTADO DO RIO DE JANEIRO S.A., sob regime de administracao especial temporaria e com sede no Rio de Janeiro (RJ)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=343"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000343
 

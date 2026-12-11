@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4429"
+id: "bcb:comunicado:4429"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4429"
 titulo: "COMUNICADO N. 004429"
-data_publicacao: "1995-01-30"
+data: "1995-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica suspensao de impedimento para a pratica de operacoes de credito rural e agroindustrial - Determinacao judi- cial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4429"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-30"
 ementa: "Comunica suspensao de impedimento para a pratica de operacoes de credito rural e agroindustrial - Determinacao judi- cial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4429"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004429
 

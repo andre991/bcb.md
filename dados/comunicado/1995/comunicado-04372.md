@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4372"
+id: "bcb:comunicado:4372"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4372"
 titulo: "COMUNICADO N. 004372"
-data_publicacao: "1995-01-03"
+data: "1995-01-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o valor da Unidade Padrao de Capital (UPC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4372"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-03"
 ementa: "Divulga o valor da Unidade Padrao de Capital (UPC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4372"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004372
 

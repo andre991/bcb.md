@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28567"
+id: "bcb:comunicado:28567"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28567"
 titulo: "Comunicado N° 28.567"
-data_publicacao: "2015-10-02"
+data: "2015-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Concordia S/A Corretora de Valores Mobiliários, Câmbio e Commodities."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28567"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-02"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Concordia S/A Corretora de Valores Mobiliários, Câmbio e Commodities."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28567"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.567
 

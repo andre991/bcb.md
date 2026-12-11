@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-483"
+id: "bcb:instrucao-normativa-bcb:483"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "483"
 titulo: "Instrução Normativa BCB N° 483"
-data_publicacao: "2024-07-02"
+data: "2024-07-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 108, de 19 de maio de 2021, que estabelece procedimentos para a retirada de circulação de cédulas e moedas metálicas nacionais tidas como falsas ou de legitimidade duvidosa."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=483"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-07-02"
 ementa: "Altera a Instrução Normativa BCB nº 108, de 19 de maio de 2021, que estabelece procedimentos para a retirada de circulação de cédulas e moedas metálicas nacionais tidas como falsas ou de legitimidade duvidosa."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=483"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 483
 

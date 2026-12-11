@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1373"
+id: "bcb:resolucao:1373"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1373"
 titulo: "Resolução Nº 1.373"
-data_publicacao: "1987-08-13"
+data: "1987-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "MCR 6-3-1 - DISPOSICOES ESPECIAIS PARA UTILIZACAO DO CREDITO RURAL - PROPOE A APLICACAO DE ATUALIZACAO MONETARIA AS OPERACOES DE CREDITO RURAL REALIZADAS A TAXAS INFERIORES AS PRATICADAS NO MERCADO, EXCETUADOS OS FINANCIAMENTOS DESTINADOS AO CUSTEIO DE DE LAVOURAS COM VALOR BASICO DE CUSTEIO (VBC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1373"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-08-13"
 ementa: "MCR 6-3-1 - DISPOSICOES ESPECIAIS PARA UTILIZACAO DO CREDITO RURAL - PROPOE A APLICACAO DE ATUALIZACAO MONETARIA AS OPERACOES DE CREDITO RURAL REALIZADAS A TAXAS INFERIORES AS PRATICADAS NO MERCADO, EXCETUADOS OS FINANCIAMENTOS DESTINADOS AO CUSTEIO DE DE LAVOURAS COM VALOR BASICO DE CUSTEIO (VBC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1373"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.373
 

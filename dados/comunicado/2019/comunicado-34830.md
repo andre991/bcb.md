@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34830"
+id: "bcb:comunicado:34830"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34830"
 titulo: "Comunicado N° 34.830"
-data_publicacao: "2019-12-06"
+data: "2019-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) INTRAG DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34830"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-06"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) INTRAG DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34830"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.830
 

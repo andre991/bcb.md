@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3013"
+id: "bcb:comunicado:3013"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3013"
 titulo: "COMUNICADO N. 003013"
-data_publicacao: "1992-09-11"
+data: "1992-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA E O VALOR DA UNIDADE PADRAO DE CAPITAL (UPC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3013"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-11"
 ementa: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA E O VALOR DA UNIDADE PADRAO DE CAPITAL (UPC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3013"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003013
 

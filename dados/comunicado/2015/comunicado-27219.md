@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27219"
+id: "bcb:comunicado:27219"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27219"
 titulo: "Comunicado Nº 27.219"
-data_publicacao: "2015-02-06"
+data: "2015-02-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco do Estado de Sergipe S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27219"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-02-06"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco do Estado de Sergipe S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27219"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.219
 

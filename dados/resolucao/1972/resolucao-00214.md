@@ -1,15 +1,20 @@
 ---
-id: "resolucao-214"
+id: "bcb:resolucao:214"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "214"
 titulo: "Resolução Nº 214"
-data_publicacao: "1972-02-02"
+data: "1972-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "APERFEICOAMENTO DA SISTEMATICA DE DIVULGACAO DE INFORMACOES AO PUBLICO - PROSPECTO PADRONIZADO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=214"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-02-02"
 ementa: "APERFEICOAMENTO DA SISTEMATICA DE DIVULGACAO DE INFORMACOES AO PUBLICO - PROSPECTO PADRONIZADO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=214"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 214
 

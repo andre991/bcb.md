@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4688"
+id: "bcb:resolucao:4688"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4688"
 titulo: "Resolução N° 4.688"
-data_publicacao: "2018-09-25"
+data: "2018-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os Anexos I e II da Resolução nº 4.222, de 23 de maio de 2013 - Estatuto e Regulamento do Fundo Garantidor de Créditos (FGC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4688"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-09-25"
 ementa: "Altera os Anexos I e II da Resolução nº 4.222, de 23 de maio de 2013 - Estatuto e Regulamento do Fundo Garantidor de Créditos (FGC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4688"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.688
 

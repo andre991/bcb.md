@@ -1,15 +1,20 @@
 ---
-id: "circular-663"
+id: "bcb:circular:663"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "663"
 titulo: "Circular Nº 663"
-data_publicacao: "1981-12-18"
+data: "1981-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica relação de municípios incluídos entre os beneficiados com financiamentos do Programa de Aproveitamento de Recursos Hídricos do Nordeste Semi-Árido (Prohidro)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=663"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-12-18"
 ementa: "Comunica relação de municípios incluídos entre os beneficiados com financiamentos do Programa de Aproveitamento de Recursos Hídricos do Nordeste Semi-Árido (Prohidro)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=663"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 663
 

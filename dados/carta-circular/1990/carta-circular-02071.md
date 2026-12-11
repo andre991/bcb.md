@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2071"
+id: "bcb:carta-circular:2071"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2071"
 titulo: "Carta Circular Nº 2.071"
-data_publicacao: "1990-04-23"
+data: "1990-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica os procedimentos para movimentação de depósitos em moeda estrangeira na forma da Circular n° 1684, de 20.04.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2071"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-23"
 ementa: "Comunica os procedimentos para movimentação de depósitos em moeda estrangeira na forma da Circular n° 1684, de 20.04.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2071"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.071
 

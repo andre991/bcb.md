@@ -1,15 +1,20 @@
 ---
-id: "circular-3159"
+id: "bcb:circular:3159"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3159"
 titulo: "Circular Nº 3.159"
-data_publicacao: "2002-10-30"
+data: "2002-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga dispositivos que consideram como falta grave, de forma genérica e automática, o descumprimento de preceitos referidos em normas editadas e dispõe sobre a aplicação das penalidades cabíveis após o exame, caso a caso, acerca da gravidade de infrações cometidas pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3159"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-30"
 ementa: "Revoga dispositivos que consideram como falta grave, de forma genérica e automática, o descumprimento de preceitos referidos em normas editadas e dispõe sobre a aplicação das penalidades cabíveis após o exame, caso a caso, acerca da gravidade de infrações cometidas pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3159"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.159
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2319"
+id: "bcb:circular:2319"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2319"
 titulo: "Circular Nº 2.319"
-data_publicacao: "1993-06-09"
+data: "1993-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA A REDAÇÃO DO ITEM 17 DO DOCUMENTO Nº 4.1 DO MANUAL DE CRÉDITO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2319"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-06-09"
 ementa: "ALTERA A REDAÇÃO DO ITEM 17 DO DOCUMENTO Nº 4.1 DO MANUAL DE CRÉDITO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2319"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.319
 

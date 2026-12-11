@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3029"
+id: "bcb:carta-circular:3029"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3029"
 titulo: "Carta Circular Nº 3.029"
-data_publicacao: "2002-07-26"
+data: "2002-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga recomendação referente a operações ou propostas envolvendo paises nao cooperantes quanto a prevencao e repressao a lavagem de dinheiro"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3029"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-26"
 ementa: "Divulga recomendação referente a operações ou propostas envolvendo paises nao cooperantes quanto a prevencao e repressao a lavagem de dinheiro"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3029"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.029
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3770"
+id: "bcb:circular:3770"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3770"
 titulo: "Circular N° 3.770"
-data_publicacao: "2015-10-29"
+data: "2015-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.644, de 4 de março de 2013, que estabelece os procedimentos para o cálculo da parcela relativa dos ativos ponderados pelo risco sujeitas ao cálculo do requerimento de capital mediante abordagem padronizada (RWAcpad)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3770"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-29"
 ementa: "Altera a Circular nº 3.644, de 4 de março de 2013, que estabelece os procedimentos para o cálculo da parcela relativa dos ativos ponderados pelo risco sujeitas ao cálculo do requerimento de capital mediante abordagem padronizada (RWAcpad)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3770"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.770
 

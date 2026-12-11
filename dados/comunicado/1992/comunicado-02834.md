@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2834"
+id: "bcb:comunicado:2834"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2834"
 titulo: "COMUNICADO N. 002834"
-data_publicacao: "1992-05-12"
+data: "1992-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "FACULTA A PRORROGACAO DO EXPEDIENTE DAS AGENCIAS BANCARIAS PARA FINS DE RECEBI- MENTO DE DECLARACOES DO IMPOSTO DE REN- DA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2834"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-05-12"
 ementa: "FACULTA A PRORROGACAO DO EXPEDIENTE DAS AGENCIAS BANCARIAS PARA FINS DE RECEBI- MENTO DE DECLARACOES DO IMPOSTO DE REN- DA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2834"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002834
 

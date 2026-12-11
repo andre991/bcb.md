@@ -1,15 +1,20 @@
 ---
-id: "circular-987"
+id: "bcb:circular:987"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "987"
 titulo: "Circular Nº 987"
-data_publicacao: "1986-01-15"
+data: "1986-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "PROPOE SEJA DELEGADA AO DEPARTAMENTO DE NORMAS DO MERCADO DE CAPITAIS (DEMEC), COMPETENCIA PARA PROCEDER AS ALTERACOES NO PLANO CONTABIL DAS SOCIEDADES DISTRIBUIDORAS (CODIS), DECORRENTES DE MUDANCAS NA LEGISLACAO E REGULAMENTACAO APLICAVEIS AS SOCIEDADES DISTRIBUIDORAS - A ATUALIZACAO E REEDICAO ENTRARAO EM VIGOR EM 01/07/1986."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=987"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-01-15"
 ementa: "PROPOE SEJA DELEGADA AO DEPARTAMENTO DE NORMAS DO MERCADO DE CAPITAIS (DEMEC), COMPETENCIA PARA PROCEDER AS ALTERACOES NO PLANO CONTABIL DAS SOCIEDADES DISTRIBUIDORAS (CODIS), DECORRENTES DE MUDANCAS NA LEGISLACAO E REGULAMENTACAO APLICAVEIS AS SOCIEDADES DISTRIBUIDORAS - A ATUALIZACAO E REEDICAO ENTRARAO EM VIGOR EM 01/07/1986."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=987"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 987
 

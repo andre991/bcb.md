@@ -1,15 +1,20 @@
 ---
-id: "resolucao-602"
+id: "bcb:resolucao:602"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "602"
 titulo: "Resolução Nº 602"
-data_publicacao: "1980-03-05"
+data: "1980-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO - REFORMULACAO DA RESOLUCAO 518. REVOGACAO DAS RESOLUCOES 398, DE 22/12/76, 515, DE 08/02/79, 583, DE 07/12/79 E DAS CIRCULARES 322, DE 22/12/76 E 486, DE 21/12/79. COMENTARIOS DOS CONSELHEIROS LUIS EULALIO DE BUENO VIDIGAL FILHO, ANGELO CALMON DE SA, CARLOS GERALDO LANGONI, BENEDICTO FONSECA MOREIRA, ERNANE GALVEAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=602"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-03-05"
 ementa: "PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO - REFORMULACAO DA RESOLUCAO 518. REVOGACAO DAS RESOLUCOES 398, DE 22/12/76, 515, DE 08/02/79, 583, DE 07/12/79 E DAS CIRCULARES 322, DE 22/12/76 E 486, DE 21/12/79. COMENTARIOS DOS CONSELHEIROS LUIS EULALIO DE BUENO VIDIGAL FILHO, ANGELO CALMON DE SA, CARLOS GERALDO LANGONI, BENEDICTO FONSECA MOREIRA, ERNANE GALVEAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=602"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 602
 

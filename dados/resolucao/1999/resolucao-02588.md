@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2588"
+id: "bcb:resolucao:2588"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2588"
 titulo: "Resolução Nº 2.588"
-data_publicacao: "1999-01-25"
+data: "1999-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Unifica as posições de câmbio dos mercados de câmbio de taxas livres e de taxas flutuantes e mantém as disposições normativas vigentes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2588"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-01-25"
 ementa: "Unifica as posições de câmbio dos mercados de câmbio de taxas livres e de taxas flutuantes e mantém as disposições normativas vigentes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2588"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.588
 

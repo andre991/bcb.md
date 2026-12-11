@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3887"
+id: "bcb:comunicado:3887"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3887"
 titulo: "COMUNICADO N. 003887"
-data_publicacao: "1994-05-10"
+data: "1994-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a paridade entre o Cruzeiro Real e a Unidade Real de Valor (URV) relativa ao dia 11 de maio de 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3887"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-05-10"
 ementa: "Divulga a paridade entre o Cruzeiro Real e a Unidade Real de Valor (URV) relativa ao dia 11 de maio de 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3887"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003887
 

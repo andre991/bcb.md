@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-164"
+id: "bcb:ato-do-presidente:164"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "164"
 titulo: "ATO-PRESI N. 000164"
-data_publicacao: "1994-12-30"
+data: "1994-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar regime de administracao especial tempora- ria, pelo prazo de 12 (doze) meses, no BANCO DO ESTADO DO RIO DE JA- NEIRO S/A. (CGC n. 33.147.315), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=164"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-30"
 ementa: "I - decretar regime de administracao especial tempora- ria, pelo prazo de 12 (doze) meses, no BANCO DO ESTADO DO RIO DE JA- NEIRO S/A. (CGC n. 33.147.315), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=164"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000164
 

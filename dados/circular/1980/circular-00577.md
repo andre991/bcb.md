@@ -1,15 +1,20 @@
 ---
-id: "circular-577"
+id: "bcb:circular:577"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "577"
 titulo: "Circular Nº 577"
-data_publicacao: "1980-10-29"
+data: "1980-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "REDESCONTO ESPECIAL - EMPRESAS COMERCIAIS EXPORTADORES - REFORMULACAO DA LINHA ESPECIAL DE REDESCONTO DESTINADA A OFERECER SUPORTE FINANCEIRO AOS BANCOS COMERCIAIS AUTORIZADOS A OPERAR EM CAMBIO, PARA FINANCIAMENTO DAS EMPRESAS COMERCIAIS EXPORTADORAS - REVOGACAO DA RESOLUCAO 329, DE 16/07/75 E DA RESOLUCAO 581, DE 07/12/79, REVOGACAO DAS CIRCULARES 264, DE 16/07/75, E 484, DE 21/12/79."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=577"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-10-29"
 ementa: "REDESCONTO ESPECIAL - EMPRESAS COMERCIAIS EXPORTADORES - REFORMULACAO DA LINHA ESPECIAL DE REDESCONTO DESTINADA A OFERECER SUPORTE FINANCEIRO AOS BANCOS COMERCIAIS AUTORIZADOS A OPERAR EM CAMBIO, PARA FINANCIAMENTO DAS EMPRESAS COMERCIAIS EXPORTADORAS - REVOGACAO DA RESOLUCAO 329, DE 16/07/75 E DA RESOLUCAO 581, DE 07/12/79, REVOGACAO DAS CIRCULARES 264, DE 16/07/75, E 484, DE 21/12/79."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=577"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 577
 

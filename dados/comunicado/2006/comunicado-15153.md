@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15153"
+id: "bcb:comunicado:15153"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15153"
 titulo: "COMUNICADO N. 015153"
-data_publicacao: "2006-12-15"
+data: "2006-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de crédito de livre admissão do sudeste Paraense - Sicredi Carajás PA"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15153"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-12-15"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de crédito de livre admissão do sudeste Paraense - Sicredi Carajás PA"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15153"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015153
 

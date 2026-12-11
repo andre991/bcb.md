@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44206"
+id: "bcb:comunicado:44206"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44206"
 titulo: "Comunicado N° 44.206"
-data_publicacao: "2025-11-13"
+data: "2025-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44206"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-11-13"
 ementa: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44206"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.206
 

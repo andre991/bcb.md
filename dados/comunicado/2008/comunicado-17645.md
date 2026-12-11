@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17645"
+id: "bcb:comunicado:17645"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17645"
 titulo: "COMUNICADO N. 017645"
-data_publicacao: "2008-11-06"
+data: "2008-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 05 de novembro de 2008."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17645"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-11-06"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 05 de novembro de 2008."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17645"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017645
 

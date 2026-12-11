@@ -1,15 +1,20 @@
 ---
-id: "ato-normativo-conjunto-30"
+id: "bcb:ato-normativo-conjunto:30"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato Normativo Conjunto"
 numero: "30"
 titulo: "Ato Normativo Conjunto Nº 30"
-data_publicacao: "2015-01-30"
+data: "2015-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as instituições dealers da Coordenação-Geral de Operações da Dívida Pública e do Departamento de Operações do Mercado Aberto."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20Normativo%20Conjunto&numero=30"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-01-30"
 ementa: "Dispõe sobre as instituições dealers da Coordenação-Geral de Operações da Dívida Pública e do Departamento de Operações do Mercado Aberto."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20Normativo%20Conjunto&numero=30"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato Normativo Conjunto Nº 30
 

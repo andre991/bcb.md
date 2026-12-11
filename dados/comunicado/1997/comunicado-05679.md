@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5679"
+id: "bcb:comunicado:5679"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5679"
 titulo: "COMUNICADO N. 005679"
-data_publicacao: "1997-06-20"
+data: "1997-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica o levantamento parcial de restricoes cambiais - Iraque"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5679"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-20"
 ementa: "Comunica o levantamento parcial de restricoes cambiais - Iraque"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5679"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005679
 

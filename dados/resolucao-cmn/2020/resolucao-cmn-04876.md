@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4876"
+id: "bcb:resolucao-cmn:4876"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4876"
 titulo: "Resolução CMN N° 4.876"
-data_publicacao: "2020-12-23"
+data: "2020-12-23"
 orgao: "Conselho Monetário Nacional"
+resumo: "Institui linha emergencial de crédito rural de custeio para produtores que tiveram perdas em decorrência de seca ou estiagem nos Estados do Rio Grande do Sul e de Santa Catarina."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4876"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-23"
 ementa: "Institui linha emergencial de crédito rural de custeio para produtores que tiveram perdas em decorrência de seca ou estiagem nos Estados do Rio Grande do Sul e de Santa Catarina."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4876"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.876
 

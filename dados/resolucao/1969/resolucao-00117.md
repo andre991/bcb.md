@@ -1,15 +1,20 @@
 ---
-id: "resolucao-117"
+id: "bcb:resolucao:117"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "117"
 titulo: "Resolução Nº 117"
-data_publicacao: "1969-05-27"
+data: "1969-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS PRIVADOS DE INVESTIMENTO - FIXACAO DE CAPITAL MINIMO - REVOGACAO DA RESOLUCAO 57."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=117"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1969-05-27"
 ementa: "BANCOS PRIVADOS DE INVESTIMENTO - FIXACAO DE CAPITAL MINIMO - REVOGACAO DA RESOLUCAO 57."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=117"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 117
 

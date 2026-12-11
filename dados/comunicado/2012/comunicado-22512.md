@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22512"
+id: "bcb:comunicado:22512"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22512"
 titulo: "Comunicado Nº 22.512"
-data_publicacao: "2012-05-18"
+data: "2012-05-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo de Pequeno Empresário, Microempresário e ou Micro- Empreendedor de Concórdia e Região -SICOOB - TRANSCREDI"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22512"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-18"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo de Pequeno Empresário, Microempresário e ou Micro- Empreendedor de Concórdia e Região -SICOOB - TRANSCREDI"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22512"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.512
 

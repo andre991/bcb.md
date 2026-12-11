@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28226"
+id: "bcb:comunicado:28226"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28226"
 titulo: "Comunicado Nº 28.226"
-data_publicacao: "2015-07-30"
+data: "2015-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 30 de julho de 2015."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28226"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-07-30"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 30 de julho de 2015."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28226"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.226
 

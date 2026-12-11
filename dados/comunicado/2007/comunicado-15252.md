@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15252"
+id: "bcb:comunicado:15252"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15252"
 titulo: "COMUNICADO N. 015252"
-data_publicacao: "2007-01-18"
+data: "2007-01-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de representantes de instituições financeiras ou assemelhadas sediadas no exterior"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15252"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-01-18"
 ementa: "Divulga nomes de representantes de instituições financeiras ou assemelhadas sediadas no exterior"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15252"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015252
 

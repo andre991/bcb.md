@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2314"
+id: "bcb:comunicado:2314"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2314"
 titulo: "COMUNICADO N. 002314"
-data_publicacao: "1991-02-13"
+data: "1991-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTACAO. DESCENTRALIZA A EMISSAO DE AUTORIZACOES PREVIAS PARA AS CONVERSOES DE DIVIDA EM INVESTIMENTO QUE ESPECIFICA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2314"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-13"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTACAO. DESCENTRALIZA A EMISSAO DE AUTORIZACOES PREVIAS PARA AS CONVERSOES DE DIVIDA EM INVESTIMENTO QUE ESPECIFICA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2314"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002314
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4332"
+id: "bcb:resolucao:4332"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4332"
 titulo: "Resolução Nº 4.332"
-data_publicacao: "2014-05-26"
+data: "2014-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a redação do caput do art. 9º-J da Resolução nº 2.827, de 30 de março de 2001, para definir novo prazo para contratações de operações de crédito no âmbito do Programa Caminho da Escola."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4332"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-05-26"
 ementa: "Altera a redação do caput do art. 9º-J da Resolução nº 2.827, de 30 de março de 2001, para definir novo prazo para contratações de operações de crédito no âmbito do Programa Caminho da Escola."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4332"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.332
 

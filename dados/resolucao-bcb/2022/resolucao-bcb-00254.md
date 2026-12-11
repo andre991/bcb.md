@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-254"
+id: "bcb:resolucao-bcb:254"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "254"
 titulo: "Resolução BCB N° 254"
-data_publicacao: "2022-10-27"
+data: "2022-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "Constitui o Grupo Técnico de Prevenção à Lavagem de Dinheiro e ao Financiamento do Terrorismo (GTPLD/FT)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=254"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-10-27"
 ementa: "Constitui o Grupo Técnico de Prevenção à Lavagem de Dinheiro e ao Financiamento do Terrorismo (GTPLD/FT)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=254"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 254
 

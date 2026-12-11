@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2289"
+id: "bcb:carta-circular:2289"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2289"
 titulo: "Carta Circular Nº 2.289"
-data_publicacao: "1992-06-22"
+data: "1992-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGACAO DE CRITERIOS PARA SELECAO DE INSTITUICOES CREDENCIADAS A OPERAR COM O DEMAB - DEPARTAMENTO DE OPERACOES DE MERCADO ABERTO - DEALERS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2289"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-06-22"
 ementa: "DIVULGACAO DE CRITERIOS PARA SELECAO DE INSTITUICOES CREDENCIADAS A OPERAR COM O DEMAB - DEPARTAMENTO DE OPERACOES DE MERCADO ABERTO - DEALERS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2289"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.289
 

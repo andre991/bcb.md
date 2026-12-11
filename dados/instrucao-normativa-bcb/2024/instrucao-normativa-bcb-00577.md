@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-577"
+id: "bcb:instrucao-normativa-bcb:577"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "577"
 titulo: "Instrução Normativa BCB N° 577"
-data_publicacao: "2024-12-26"
+data: "2024-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Instruções Normativas BCB ns. 428 e 433, ambas de 1º de dezembro de 2023, para criar rubricas contábeis no elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=577"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-26"
 ementa: "Altera as Instruções Normativas BCB ns. 428 e 433, ambas de 1º de dezembro de 2023, para criar rubricas contábeis no elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=577"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 577
 

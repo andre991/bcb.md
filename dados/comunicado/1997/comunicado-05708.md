@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5708"
+id: "bcb:comunicado:5708"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5708"
 titulo: "COMUNICADO N. 005708"
-data_publicacao: "1997-07-14"
+data: "1997-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 11 de julho de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5708"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-07-14"
 ementa: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 11 de julho de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5708"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005708
 

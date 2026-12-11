@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5506"
+id: "bcb:comunicado:5506"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5506"
 titulo: "COMUNICADO N. 005506"
-data_publicacao: "1997-02-18"
+data: "1997-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 15, 16 e 17 de fe- vereiro de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5506"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-18"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 15, 16 e 17 de fe- vereiro de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5506"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005506
 

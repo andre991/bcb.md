@@ -1,15 +1,20 @@
 ---
-id: "resolucao-283"
+id: "bcb:resolucao:283"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "283"
 titulo: "Resolução Nº 283"
-data_publicacao: "1974-03-29"
+data: "1974-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "ABASTECIMENTO DE CARNE BOVINA - MEDIDAS PROVISORIAS PARA SUA REGULARIZACAO: 1) EDICAO DE NOVO TABELAMENTO EXCLUSIVAMENTE A VAREJO - LIBERACAO DO PRECO DOS CORTES ESPECIAIS; 2) RETIRADA DA INCIDENCIA DE TAXA DE CONTRIBUICAO CAMBIAL; 3) LIMITACAO DAS EXPORTACOES DE CARNES INDUSTRIALIZADAS EM 25 MIL TONELADAS. REVOGACAO DAS RESOLUCOES 240, DE 12/01/73 E 271, DE 19/11/73."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=283"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-03-29"
 ementa: "ABASTECIMENTO DE CARNE BOVINA - MEDIDAS PROVISORIAS PARA SUA REGULARIZACAO: 1) EDICAO DE NOVO TABELAMENTO EXCLUSIVAMENTE A VAREJO - LIBERACAO DO PRECO DOS CORTES ESPECIAIS; 2) RETIRADA DA INCIDENCIA DE TAXA DE CONTRIBUICAO CAMBIAL; 3) LIMITACAO DAS EXPORTACOES DE CARNES INDUSTRIALIZADAS EM 25 MIL TONELADAS. REVOGACAO DAS RESOLUCOES 240, DE 12/01/73 E 271, DE 19/11/73."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=283"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 283
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-640"
+id: "bcb:circular:640"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "640"
 titulo: "Circular Nº 640"
-data_publicacao: "1981-06-10"
+data: "1981-06-10"
 orgao: "Banco Central do Brasil"
+resumo: "Em aditamento a Circular nº 612/1981 comunica que o estado do Piauí foi incluído nas áreas selecionadas do Programa de Expansão de Áreas Agrícolas (Proexpan)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=640"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-06-10"
 ementa: "Em aditamento a Circular nº 612/1981 comunica que o estado do Piauí foi incluído nas áreas selecionadas do Programa de Expansão de Áreas Agrícolas (Proexpan)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=640"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 640
 

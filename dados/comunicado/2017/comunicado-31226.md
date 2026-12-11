@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31226"
+id: "bcb:comunicado:31226"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31226"
 titulo: "Comunicado N° 31.226"
-data_publicacao: "2017-09-26"
+data: "2017-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 23, 24 e 25 de setembro de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31226"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-09-26"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 23, 24 e 25 de setembro de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31226"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.226
 

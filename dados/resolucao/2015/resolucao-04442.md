@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4442"
+id: "bcb:resolucao:4442"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4442"
 titulo: "Resolução N° 4.442"
-data_publicacao: "2015-10-29"
+data: "2015-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera disposições da Resolução nº 4.192, de 1º de março de 2013, que dispõe sobre a metodologia para apuração do Patrimônio de Referência (PR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4442"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-29"
 ementa: "Altera disposições da Resolução nº 4.192, de 1º de março de 2013, que dispõe sobre a metodologia para apuração do Patrimônio de Referência (PR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4442"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.442
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2133"
+id: "bcb:comunicado:2133"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2133"
 titulo: "COMUNICADO N. 002133"
-data_publicacao: "1990-07-03"
+data: "1990-07-03"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2133"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-03"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2133"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002133
 

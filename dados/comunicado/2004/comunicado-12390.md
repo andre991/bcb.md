@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12390"
+id: "bcb:comunicado:12390"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12390"
 titulo: "COMUNICADO N. 012390"
-data_publicacao: "2004-07-29"
+data: "2004-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Lagoa da Prata Ltda, em transformação para cooperativa de crédito de pequenos empresários, microempresários e microempreendedores"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12390"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-07-29"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Lagoa da Prata Ltda, em transformação para cooperativa de crédito de pequenos empresários, microempresários e microempreendedores"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12390"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012390
 

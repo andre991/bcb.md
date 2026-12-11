@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41762"
+id: "bcb:comunicado:41762"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41762"
 titulo: "Comunicado N° 41.762"
-data_publicacao: "2024-06-19"
+data: "2024-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 20 de junho de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41762"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-06-19"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 20 de junho de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41762"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.762
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-844"
+id: "bcb:ato-do-presidente:844"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "844"
 titulo: "ATO-PRESI N. 000844"
-data_publicacao: "1999-03-23"
+data: "1999-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar, por extensao, a liquidacao extrajudicial da CREFISUL LEASING S.A. ARRENDAMENTO MERCANTIL (CGC n. 00.410.345/0001-13), com sede em Sao Bernardo do Campo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=844"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-23"
 ementa: "I - decretar, por extensao, a liquidacao extrajudicial da CREFISUL LEASING S.A. ARRENDAMENTO MERCANTIL (CGC n. 00.410.345/0001-13), com sede em Sao Bernardo do Campo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=844"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000844
 

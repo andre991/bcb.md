@@ -1,15 +1,20 @@
 ---
-id: "resolucao-594"
+id: "bcb:resolucao:594"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "594"
 titulo: "Resolução Nº 594"
-data_publicacao: "1980-01-16"
+data: "1980-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS COMPULSORIOS DOS BANCOS COMERCIAIS - SISTEMATICA DE AJUSTAMENTO - DIVISAO DO SISTEMA BANCARIO EM DOIS GRUPOS (GRUPOS \"A\" E \"B\"), QUE PASSARAO OPERAR DEFASADAMENTE NA MOVIMENTACAO DOS DEPOSITOS COMPULSORIOS - REDUCAO DE 19 PARA 12 DIAS DO PRAZO DE ENTREGA DOS DOCUMENTOS COMPROBATORIOS DA EXIGIBILIDADE A QUE ESTAO SUJEITOS OS BANCOS COMERCIAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=594"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-01-16"
 ementa: "DEPOSITOS COMPULSORIOS DOS BANCOS COMERCIAIS - SISTEMATICA DE AJUSTAMENTO - DIVISAO DO SISTEMA BANCARIO EM DOIS GRUPOS (GRUPOS \"A\" E \"B\"), QUE PASSARAO OPERAR DEFASADAMENTE NA MOVIMENTACAO DOS DEPOSITOS COMPULSORIOS - REDUCAO DE 19 PARA 12 DIAS DO PRAZO DE ENTREGA DOS DOCUMENTOS COMPROBATORIOS DA EXIGIBILIDADE A QUE ESTAO SUJEITOS OS BANCOS COMERCIAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=594"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 594
 

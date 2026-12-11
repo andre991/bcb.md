@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6003"
+id: "bcb:comunicado:6003"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6003"
 titulo: "COMUNICADO N. 006003"
-data_publicacao: "1998-01-20"
+data: "1998-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 17, 18 e 19 de janeiro de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6003"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-01-20"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 17, 18 e 19 de janeiro de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6003"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006003
 

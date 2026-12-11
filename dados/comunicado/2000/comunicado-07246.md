@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7246"
+id: "bcb:comunicado:7246"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7246"
 titulo: "COMUNICADO N. 007246"
-data_publicacao: "2000-01-26"
+data: "2000-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "TRANSMITE AS INSTITUICOES FINANCEIRAS E BOLSAS DE VALORES COMUNICACAO DE AUTORIDADE JUDICIARIA REFERENTE AO BANCO DO PROGRESSO S.A.(SOB FALENCIA)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7246"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-01-26"
 ementa: "TRANSMITE AS INSTITUICOES FINANCEIRAS E BOLSAS DE VALORES COMUNICACAO DE AUTORIDADE JUDICIARIA REFERENTE AO BANCO DO PROGRESSO S.A.(SOB FALENCIA)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7246"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007246
 

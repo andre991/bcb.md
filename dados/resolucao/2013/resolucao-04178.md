@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4178"
+id: "bcb:resolucao:4178"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4178"
 titulo: "Resolução Nº 4.178"
-data_publicacao: "2013-01-07"
+data: "2013-01-07"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as normas para renegociação das operações de crédito fundiário contratadas ao amparo do Fundo de Terras e da Reforma Agrária, inclusive as operações do Programa Cédula da Terra contratadas no âmbito do Acordo de Empréstimo 4.147-BR, de que trata a Seção 8 do Capítulo 18 do Manual de Crédito Rural (MCR 18-8), e revoga a Resolução nº 4.029, de 18 de novembro de 2011."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4178"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-07"
 ementa: "Altera as normas para renegociação das operações de crédito fundiário contratadas ao amparo do Fundo de Terras e da Reforma Agrária, inclusive as operações do Programa Cédula da Terra contratadas no âmbito do Acordo de Empréstimo 4.147-BR, de que trata a Seção 8 do Capítulo 18 do Manual de Crédito Rural (MCR 18-8), e revoga a Resolução nº 4.029, de 18 de novembro de 2011."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4178"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.178
 

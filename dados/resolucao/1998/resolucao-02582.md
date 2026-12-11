@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2582"
+id: "bcb:resolucao:2582"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2582"
 titulo: "Resolução Nº 2.582"
-data_publicacao: "1998-12-23"
+data: "1998-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de prazo adicional para operações de EGF/COV."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2582"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-12-23"
 ementa: "Dispõe sobre concessão de prazo adicional para operações de EGF/COV."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2582"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.582
 

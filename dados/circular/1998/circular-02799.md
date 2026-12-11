@@ -1,15 +1,20 @@
 ---
-id: "circular-2799"
+id: "bcb:circular:2799"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2799"
 titulo: "Circular Nº 2.799"
-data_publicacao: "1998-01-14"
+data: "1998-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a vinculação de títulos públicos federais e admite o cômputo, até a posição relativa a 31.03.98, para fins de atendimento da exigibilidade de aplicação em financiamentos habitacionais, de cartas de crédito para financiamento à produção de unidades habitacionais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2799"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-01-14"
 ementa: "Esclarece sobre a vinculação de títulos públicos federais e admite o cômputo, até a posição relativa a 31.03.98, para fins de atendimento da exigibilidade de aplicação em financiamentos habitacionais, de cartas de crédito para financiamento à produção de unidades habitacionais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2799"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.799
 

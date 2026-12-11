@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-687"
+id: "bcb:ato-do-presidente:687"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "687"
 titulo: "ATO-PRESI N. 000687"
-data_publicacao: "1997-06-04"
+data: "1997-06-04"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 10.07.95, publicado no Diario Oficial da Uniao de 11.07.95, a ADMINISTRADORA UBAENSE DE CONSORCIOS LTDA. (CGC n. 17.989.104/0001-73), com sede em Uba (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=687"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-04"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 10.07.95, publicado no Diario Oficial da Uniao de 11.07.95, a ADMINISTRADORA UBAENSE DE CONSORCIOS LTDA. (CGC n. 17.989.104/0001-73), com sede em Uba (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=687"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000687
 

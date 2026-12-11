@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6281"
+id: "bcb:comunicado:6281"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6281"
 titulo: "COMUNICADO N. 006281"
-data_publicacao: "1998-07-21"
+data: "1998-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 18, 19 e 20 de julho de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6281"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-07-21"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 18, 19 e 20 de julho de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6281"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006281
 

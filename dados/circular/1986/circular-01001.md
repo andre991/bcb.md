@@ -1,15 +1,20 @@
 ---
-id: "circular-1001"
+id: "bcb:circular:1001"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1001"
 titulo: "Circular Nº 1.001"
-data_publicacao: "1986-02-28"
+data: "1986-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Horário bancário - instituições financeiras e demais entidades autorizadas a funcionar pelo Banco Central - comunica a adoção de expediente interno normal, no dia 3/3/1986, abrindo para o público a partir das 13 horas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1001"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-02-28"
 ementa: "Horário bancário - instituições financeiras e demais entidades autorizadas a funcionar pelo Banco Central - comunica a adoção de expediente interno normal, no dia 3/3/1986, abrindo para o público a partir das 13 horas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1001"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.001
 

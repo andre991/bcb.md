@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30141"
+id: "bcb:comunicado:30141"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30141"
 titulo: "Comunicado N° 30.141"
-data_publicacao: "2016-11-14"
+data: "2016-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/12/2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30141"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-11-14"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/12/2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30141"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.141
 

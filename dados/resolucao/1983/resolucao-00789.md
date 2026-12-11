@@ -1,15 +1,20 @@
 ---
-id: "resolucao-789"
+id: "bcb:resolucao:789"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "789"
 titulo: "Resolução Nº 789"
-data_publicacao: "1983-01-11"
+data: "1983-01-11"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES DE ARRENDAMENTO MERCANTIL (LEASING DE IMPORTACAO) - REDUZ PARA 2,5% (DOIS E MEIO POR CENTO), A ALIQUOTA DO IMPOSTO DE RENDA INCIDENTE NA FONTE SOBRE O VALOR DAS REMESSAS PARA O EXTERIOR, REFERENTES A CONTRATOS, COM DIREITO A BENEFICIO PECUNIARIO - ALTERACAO DA RESOLUCAO 666, DE 17/12/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=789"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-01-11"
 ementa: "OPERACOES DE ARRENDAMENTO MERCANTIL (LEASING DE IMPORTACAO) - REDUZ PARA 2,5% (DOIS E MEIO POR CENTO), A ALIQUOTA DO IMPOSTO DE RENDA INCIDENTE NA FONTE SOBRE O VALOR DAS REMESSAS PARA O EXTERIOR, REFERENTES A CONTRATOS, COM DIREITO A BENEFICIO PECUNIARIO - ALTERACAO DA RESOLUCAO 666, DE 17/12/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=789"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 789
 

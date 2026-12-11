@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21096"
+id: "bcb:comunicado:21096"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21096"
 titulo: "COMUNICADO N. 021096"
-data_publicacao: "2011-05-25"
+data: "2011-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco de Tokyo-Mitsubishi UFJ Brasil S/A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21096"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-05-25"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco de Tokyo-Mitsubishi UFJ Brasil S/A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21096"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021096
 

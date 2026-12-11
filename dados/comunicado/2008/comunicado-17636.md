@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17636"
+id: "bcb:comunicado:17636"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17636"
 titulo: "COMUNICADO N. 017636"
-data_publicacao: "2008-11-04"
+data: "2008-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17636"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-11-04"
 ementa: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17636"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017636
 

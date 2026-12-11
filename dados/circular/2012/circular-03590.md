@@ -1,15 +1,20 @@
 ---
-id: "circular-3590"
+id: "bcb:circular:3590"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3590"
 titulo: "Circular Nº 3.590"
-data_publicacao: "2012-04-26"
+data: "2012-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a análise de atos de concentração no Sistema Financeiro Nacional pelo Banco Central do Brasil. (Redação dada pela Circular nº 3.800, de 29/6/2016.)"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3590"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-26"
 ementa: "Dispõe sobre a análise de atos de concentração no Sistema Financeiro Nacional pelo Banco Central do Brasil. (Redação dada pela Circular nº 3.800, de 29/6/2016.)"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3590"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.590
 

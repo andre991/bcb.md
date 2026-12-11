@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1536"
+id: "bcb:resolucao:1536"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1536"
 titulo: "Resolução Nº 1.536"
-data_publicacao: "1988-11-30"
+data: "1988-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO) - REVISAO DO ENQUADRAMENTO NO PROAGRO POR ADITIVO AO INSTRUMENTO DE CREDITO, NO CASO DE MUDANCA DO OBJETIVO INICIAL DO FINANCIAMENTO CONTRATADO, DE MODO A COMPATIBILIZAR AS NORMAS DO REFERIDO PROGRAMA COM AS DE CREDITO RURAL - ALTERACAO DA REDACAO DO MCR 7-2-13 E ACRESCENTA AO MCR O ITEM 7-3-17."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1536"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-11-30"
 ementa: "PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO) - REVISAO DO ENQUADRAMENTO NO PROAGRO POR ADITIVO AO INSTRUMENTO DE CREDITO, NO CASO DE MUDANCA DO OBJETIVO INICIAL DO FINANCIAMENTO CONTRATADO, DE MODO A COMPATIBILIZAR AS NORMAS DO REFERIDO PROGRAMA COM AS DE CREDITO RURAL - ALTERACAO DA REDACAO DO MCR 7-2-13 E ACRESCENTA AO MCR O ITEM 7-3-17."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1536"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.536
 

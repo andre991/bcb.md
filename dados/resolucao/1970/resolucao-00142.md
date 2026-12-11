@@ -1,15 +1,20 @@
 ---
-id: "resolucao-142"
+id: "bcb:resolucao:142"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "142"
 titulo: "Resolução Nº 142"
-data_publicacao: "1970-03-23"
+data: "1970-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "DECRETO-LEI 73, DE 21/11/66 - ARTIGO 28 - APLICACAO DE RESERVAS TECNICAS DAS SOCIEDADES SEGURADORAS - PRORROGACAO DO PRAZO DE VIGENCIA DA RESOLUCAO 113, DE 21/09/67."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=142"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-03-23"
 ementa: "DECRETO-LEI 73, DE 21/11/66 - ARTIGO 28 - APLICACAO DE RESERVAS TECNICAS DAS SOCIEDADES SEGURADORAS - PRORROGACAO DO PRAZO DE VIGENCIA DA RESOLUCAO 113, DE 21/09/67."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=142"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 142
 

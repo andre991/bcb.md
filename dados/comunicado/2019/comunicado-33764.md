@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33764"
+id: "bcb:comunicado:33764"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33764"
 titulo: "Comunicado N° 33.764"
-data_publicacao: "2019-06-24"
+data: "2019-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as alterações e as publicações do Dicionário de Domínios e da Relação de Códigos de Erros associados ao Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33764"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-06-24"
 ementa: "Comunica as alterações e as publicações do Dicionário de Domínios e da Relação de Códigos de Erros associados ao Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33764"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.764
 

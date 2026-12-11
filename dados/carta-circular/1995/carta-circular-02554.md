@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2554"
+id: "bcb:carta-circular:2554"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2554"
 titulo: "Carta Circular Nº 2.554"
-data_publicacao: "1995-06-13"
+data: "1995-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condicoes para a antecipacao de pagamento de importacoes brasileiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2554"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-13"
 ementa: "Estabelece condicoes para a antecipacao de pagamento de importacoes brasileiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2554"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.554
 

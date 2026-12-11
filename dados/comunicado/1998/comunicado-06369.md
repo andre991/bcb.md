@@ -1,14 +1,18 @@
 ---
-id: "comunicado-6369"
+id: "bcb:comunicado:6369"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6369"
 titulo: "COMUNICADO N. 006369"
-data_publicacao: "1998-09-11"
+data: "1998-09-11"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6369"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-09-11"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6369"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006369
 

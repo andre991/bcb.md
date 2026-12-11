@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4034"
+id: "bcb:resolucao:4034"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4034"
 titulo: "Resolução Nº 4.034"
-data_publicacao: "2011-11-30"
+data: "2011-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a redação dos arts. 2º e 4º da Resolução nº 3.284, de 25 de maio de 2005, e 1º da Resolução nº 2.423, de 23 de setembro de 1997, e dá outras providências."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4034"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-11-30"
 ementa: "Altera a redação dos arts. 2º e 4º da Resolução nº 3.284, de 25 de maio de 2005, e 1º da Resolução nº 2.423, de 23 de setembro de 1997, e dá outras providências."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4034"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.034
 

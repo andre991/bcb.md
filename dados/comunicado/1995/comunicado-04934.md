@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4934"
+id: "bcb:comunicado:4934"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4934"
 titulo: "COMUNICADO N. 004934"
-data_publicacao: "1995-12-21"
+data: "1995-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece a documentacao necessaria a instrucao de processos relativos as operacoes de credito por antecipacao de receita orcamentaria e por divida fundada, nos termos do disposto nos arts. 13 e 14, da Resolucao n. 69/95, do Senado Federal."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4934"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-12-21"
 ementa: "Esclarece a documentacao necessaria a instrucao de processos relativos as operacoes de credito por antecipacao de receita orcamentaria e por divida fundada, nos termos do disposto nos arts. 13 e 14, da Resolucao n. 69/95, do Senado Federal."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4934"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004934
 

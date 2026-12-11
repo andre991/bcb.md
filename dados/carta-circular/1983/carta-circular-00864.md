@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-864"
+id: "bcb:carta-circular:864"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "864"
 titulo: "Carta Circular Nº 864"
-data_publicacao: "1983-03-28"
+data: "1983-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA ALTERACAO NA RELACAO DOS ESTABELECIMENTOS BANCARIOS DE QUE TRATA O ITEM 16-11-3-7 DO MNI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=864"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-03-28"
 ementa: "COMUNICA ALTERACAO NA RELACAO DOS ESTABELECIMENTOS BANCARIOS DE QUE TRATA O ITEM 16-11-3-7 DO MNI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=864"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 864
 

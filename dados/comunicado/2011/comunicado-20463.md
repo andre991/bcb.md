@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20463"
+id: "bcb:comunicado:20463"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20463"
 titulo: "COMUNICADO N. 020463"
-data_publicacao: "2011-01-04"
+data: "2011-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Profissionais da Saúde das Regiões de Americana e Piracicaba - Unicred Bandeirante, em transformação para cooperativa de crédito de pequenos empresários, microempresários e microempreendedores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20463"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-01-04"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Profissionais da Saúde das Regiões de Americana e Piracicaba - Unicred Bandeirante, em transformação para cooperativa de crédito de pequenos empresários, microempresários e microempreendedores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20463"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020463
 

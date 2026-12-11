@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40624"
+id: "bcb:comunicado:40624"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40624"
 titulo: "Comunicado N° 40.624"
-data_publicacao: "2023-09-04"
+data: "2023-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 1 de setembro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40624"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-09-04"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 1 de setembro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40624"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.624
 

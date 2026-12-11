@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1718"
+id: "bcb:resolucao:1718"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1718"
 titulo: "Resolução Nº 1.718"
-data_publicacao: "1990-05-29"
+data: "1990-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Endividamento público - limitação dos empréstimos ao setor público."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1718"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-29"
 ementa: "Endividamento público - limitação dos empréstimos ao setor público."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1718"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.718
 

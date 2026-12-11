@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13335"
+id: "bcb:comunicado:13335"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13335"
 titulo: "COMUNICADO N. 013335"
-data_publicacao: "2005-05-13"
+data: "2005-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa nomeada para cargo de administração em administradora de consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13335"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-05-13"
 ementa: "Divulga nome aprovado de pessoa nomeada para cargo de administração em administradora de consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13335"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013335
 

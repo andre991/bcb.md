@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5016"
+id: "bcb:comunicado:5016"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5016"
 titulo: "COMUNICADO N. 005016"
-data_publicacao: "1996-02-23"
+data: "1996-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, as Instituicoes Integrantes do Sistema Nacional de Credito Rural, relacao de novos numeros-codigos para registro de operacoes de credito rural."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5016"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-23"
 ementa: "Divulga, as Instituicoes Integrantes do Sistema Nacional de Credito Rural, relacao de novos numeros-codigos para registro de operacoes de credito rural."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5016"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005016
 

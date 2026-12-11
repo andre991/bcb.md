@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19522"
+id: "bcb:comunicado:19522"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19522"
 titulo: "COMUNICADO N. 019522"
-data_publicacao: "2010-04-01"
+data: "2010-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Société Générale Leasing S.A. Arrendamento Mercantil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19522"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-01"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Société Générale Leasing S.A. Arrendamento Mercantil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19522"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019522
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2472"
+id: "bcb:comunicado:2472"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2472"
 titulo: "COMUNICADO N. 002472"
-data_publicacao: "1991-07-24"
+data: "1991-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA PROIBICAO JUDICIAL DE REMESSA AO EXTERIOR PARA INSTITUICAO ESPECIFI- CADA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2472"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-24"
 ementa: "COMUNICA PROIBICAO JUDICIAL DE REMESSA AO EXTERIOR PARA INSTITUICAO ESPECIFI- CADA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2472"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002472
 

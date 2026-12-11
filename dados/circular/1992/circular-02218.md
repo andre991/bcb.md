@@ -1,15 +1,20 @@
 ---
-id: "circular-2218"
+id: "bcb:circular:2218"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2218"
 titulo: "Circular Nº 2.218"
-data_publicacao: "1992-08-26"
+data: "1992-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PROCEDIMENTOS COMPLEMENTARES PARA EFEITO DE CORREÇÃO MONETÁRIA PATRIMONIAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2218"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-08-26"
 ementa: "ESTABELECE PROCEDIMENTOS COMPLEMENTARES PARA EFEITO DE CORREÇÃO MONETÁRIA PATRIMONIAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2218"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.218
 

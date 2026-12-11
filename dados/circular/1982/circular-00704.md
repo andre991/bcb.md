@@ -1,15 +1,20 @@
 ---
-id: "circular-704"
+id: "bcb:circular:704"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "704"
 titulo: "Circular Nº 704"
-data_publicacao: "1982-06-18"
+data: "1982-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 349/1979, que dispõe sobre depósitos em moedas estrangeiras, junto a bancos autorizados a operar em câmbio, no País, efetuados por mutuários de empréstimos externos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=704"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-06-18"
 ementa: "Altera a Circular nº 349/1979, que dispõe sobre depósitos em moedas estrangeiras, junto a bancos autorizados a operar em câmbio, no País, efetuados por mutuários de empréstimos externos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=704"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 704
 

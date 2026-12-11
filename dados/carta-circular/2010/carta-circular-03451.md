@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3451"
+id: "bcb:carta-circular:3451"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3451"
 titulo: "Carta Circular Nº 3.451"
-data_publicacao: "2010-06-07"
+data: "2010-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece forma, prazos e condições para remessa de informações sobre operações de crédito, no âmbito do Sistema de Informações de Crédito (SCR) de que trata a Circular nº 3.445, de 2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3451"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-07"
 ementa: "Estabelece forma, prazos e condições para remessa de informações sobre operações de crédito, no âmbito do Sistema de Informações de Crédito (SCR) de que trata a Circular nº 3.445, de 2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3451"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.451
 

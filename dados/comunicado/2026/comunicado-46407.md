@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46407"
+id: "bcb:comunicado:46407"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46407"
 titulo: "Comunicado N° 46.407"
-data_publicacao: "2026-12-01"
+data: "2026-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilões de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46407"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-12-01"
 ementa: "Divulga o resultado de leilões de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46407"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.407
 

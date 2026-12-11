@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-62"
+id: "bcb:resolucao-bcb:62"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "62"
 titulo: "Resolução BCB N° 62"
-data_publicacao: "2021-01-13"
+data: "2021-01-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Portaria nº 97.162, de 22 de fevereiro de 2018, que estabelece regras e critérios para a cessão e para o afastamento de servidores da Carreira de Especialista do Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=62"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-01-13"
 ementa: "Altera a Portaria nº 97.162, de 22 de fevereiro de 2018, que estabelece regras e critérios para a cessão e para o afastamento de servidores da Carreira de Especialista do Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=62"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 62
 

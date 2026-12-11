@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-394"
+id: "bcb:ato-de-diretor:394"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "394"
 titulo: "ATO-DE-DIRETOR N. 000394"
-data_publicacao: "2009-10-09"
+data: "2009-10-09"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a pedido, JOSÉ RAIMUNDO DOS SANTOS (matrícula 5.799.835-3) da função de Relator da Comissão que procede a INQUÉRITO na empresa COOPERATIVA DE CRÉDITO RURAL DO VALE DO PARAÍBA LTDA.-COOPERVALE - Em liquidação extrajudicial (CNPJ 00.177.554/0001-69), com sede no município de Resende (RJ), para a qual foi nomeado pelo ATO DE DIRETOR 387, de 16.06.2009, publicado no Diário Oficial da União de 17.06.2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=394"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-10-09"
 ementa: "I - dispensar, a pedido, JOSÉ RAIMUNDO DOS SANTOS (matrícula 5.799.835-3) da função de Relator da Comissão que procede a INQUÉRITO na empresa COOPERATIVA DE CRÉDITO RURAL DO VALE DO PARAÍBA LTDA.-COOPERVALE - Em liquidação extrajudicial (CNPJ 00.177.554/0001-69), com sede no município de Resende (RJ), para a qual foi nomeado pelo ATO DE DIRETOR 387, de 16.06.2009, publicado no Diário Oficial da União de 17.06.2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=394"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000394
 

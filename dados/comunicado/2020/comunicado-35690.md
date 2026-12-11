@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35690"
+id: "bcb:comunicado:35690"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35690"
 titulo: "Comunicado N° 35.690"
-data_publicacao: "2020-05-19"
+data: "2020-05-19"
 orgao: "Banco Central do Brasil"
+resumo: "Presta esclarecimento sobre o dia dedicado a Corpus Christi no ano-calendário de 2020, para fins de operações praticadas no mercado financeiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35690"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-19"
 ementa: "Presta esclarecimento sobre o dia dedicado a Corpus Christi no ano-calendário de 2020, para fins de operações praticadas no mercado financeiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35690"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.690
 

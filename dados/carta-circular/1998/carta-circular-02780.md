@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2780"
+id: "bcb:carta-circular:2780"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2780"
 titulo: "Carta Circular Nº 2.780"
-data_publicacao: "1998-01-08"
+data: "1998-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o formulario \"CREDITO IMOBILIARIO CAPTACAO E REPASSES DE RECURSOS EXTERNOS \", instituido pela Carta-Circular n. 2.575, de 09.05.95."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2780"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-01-08"
 ementa: "Altera o formulario \"CREDITO IMOBILIARIO CAPTACAO E REPASSES DE RECURSOS EXTERNOS \", instituido pela Carta-Circular n. 2.575, de 09.05.95."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2780"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.780
 

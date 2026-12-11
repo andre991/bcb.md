@@ -1,15 +1,20 @@
 ---
-id: "circular-2582"
+id: "bcb:circular:2582"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2582"
 titulo: "Circular Nº 2.582"
-data_publicacao: "1995-06-21"
+data: "1995-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza o diferimento de gastos relativos ao redimensionamento de recursos humanos, materiais e tecnológicos e da rede de dependências, decorrentes da execução de projetos de reorganização administrativa e reestruturação e modernização de sistemas operacionais, visando a redução de custos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2582"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-21"
 ementa: "Autoriza o diferimento de gastos relativos ao redimensionamento de recursos humanos, materiais e tecnológicos e da rede de dependências, decorrentes da execução de projetos de reorganização administrativa e reestruturação e modernização de sistemas operacionais, visando a redução de custos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2582"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.582
 

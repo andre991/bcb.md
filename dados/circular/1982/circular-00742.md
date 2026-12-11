@@ -1,15 +1,20 @@
 ---
-id: "circular-742"
+id: "bcb:circular:742"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "742"
 titulo: "Circular Nº 742"
-data_publicacao: "1982-11-05"
+data: "1982-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica que o Programa de Pólos Agropecuários e Agrominerais da Amazônia (Polamazônia) passa a constituir o capítulo 29 do Manual de Crédito Rural (MCR), com alterações em relação às normas antes em vigor."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=742"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-11-05"
 ementa: "Comunica que o Programa de Pólos Agropecuários e Agrominerais da Amazônia (Polamazônia) passa a constituir o capítulo 29 do Manual de Crédito Rural (MCR), com alterações em relação às normas antes em vigor."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=742"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 742
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-405"
+id: "bcb:ato-do-presidente:405"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "405"
 titulo: "ATO-PRESI N. 000405"
-data_publicacao: "1995-11-18"
+data: "1995-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar regime de administracao espe- cial temporaria, pelo prazo de 12 (doze) meses, no BANCO NACIONAL S/A (CGC n. 17.157.777/0001-67), com sede em Belo Horizonte (MG); e"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=405"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-11-18"
 ementa: "I - decretar regime de administracao espe- cial temporaria, pelo prazo de 12 (doze) meses, no BANCO NACIONAL S/A (CGC n. 17.157.777/0001-67), com sede em Belo Horizonte (MG); e"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=405"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000405
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3720"
+id: "bcb:resolucao:3720"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3720"
 titulo: "Resolução Nº 3.720"
-data_publicacao: "2009-04-30"
+data: "2009-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a linha de crédito ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé), destinada ao financiamento da recuperação de lavouras de café afetadas por chuva de granizo e concede novo prazo de contratação da Linha Especial de Crédito para financiamento da aquisição de Cédula de Produto Rural (CPR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3720"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-30"
 ementa: "Dispõe sobre a linha de crédito ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé), destinada ao financiamento da recuperação de lavouras de café afetadas por chuva de granizo e concede novo prazo de contratação da Linha Especial de Crédito para financiamento da aquisição de Cédula de Produto Rural (CPR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3720"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.720
 

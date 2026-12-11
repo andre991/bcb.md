@@ -1,15 +1,20 @@
 ---
-id: "circular-3663"
+id: "bcb:circular:3663"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3663"
 titulo: "Circular Nº 3.663"
-data_publicacao: "2013-07-11"
+data: "2013-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento anexo à Circular nº 3.105, de 5 de abril de 2002, que dispõe sobre o Redesconto do Banco Central."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3663"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-07-11"
 ementa: "Altera o Regulamento anexo à Circular nº 3.105, de 5 de abril de 2002, que dispõe sobre o Redesconto do Banco Central."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3663"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.663
 

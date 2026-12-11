@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25006"
+id: "bcb:comunicado:25006"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25006"
 titulo: "Comunicado Nº 25.006"
-data_publicacao: "2013-12-19"
+data: "2013-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no HSBC Bank Brasil S.A. - Banco Múltiplo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25006"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-19"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no HSBC Bank Brasil S.A. - Banco Múltiplo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25006"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.006
 

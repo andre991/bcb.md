@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17824"
+id: "bcb:comunicado:17824"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17824"
 titulo: "COMUNICADO N. 017824"
-data_publicacao: "2008-12-18"
+data: "2008-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar autorização de funcionamento de cooperativa de crédito, com fulcro no artigo 35 da Resolução 3.442, de 28 de fevereiro 2007, e aplicação subsidiária do disposto no parágrafo único do artigo 36 do mesmo dispositivo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17824"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-18"
 ementa: "Divulga intenção de cancelar autorização de funcionamento de cooperativa de crédito, com fulcro no artigo 35 da Resolução 3.442, de 28 de fevereiro 2007, e aplicação subsidiária do disposto no parágrafo único do artigo 36 do mesmo dispositivo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17824"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017824
 

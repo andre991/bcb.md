@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2569"
+id: "bcb:resolucao:2569"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2569"
 titulo: "Resolução Nº 2.569"
-data_publicacao: "1998-11-13"
+data: "1998-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre operações de responsabilidade de cooperativas enquadradas no Programa de Revitalização de Cooperativas de Produção Agropecuária RECOOP, de que trata a Medida Provisória nº 1.715-2, de 29.10.98."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2569"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-11-13"
 ementa: "Dispõe sobre operações de responsabilidade de cooperativas enquadradas no Programa de Revitalização de Cooperativas de Produção Agropecuária RECOOP, de que trata a Medida Provisória nº 1.715-2, de 29.10.98."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2569"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.569
 

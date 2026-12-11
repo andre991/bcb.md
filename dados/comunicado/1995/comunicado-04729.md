@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4729"
+id: "bcb:comunicado:4729"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4729"
 titulo: "COMUNICADO N. 004729"
-data_publicacao: "1995-08-17"
+data: "1995-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 16 de agosto de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4729"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-17"
 ementa: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 16 de agosto de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4729"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004729
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1066"
+id: "bcb:carta-circular:1066"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1066"
 titulo: "Carta Circular Nº 1.066"
-data_publicacao: "1984-08-15"
+data: "1984-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "RELACIONA PESSOAS FISICAS E JURIDICAS IMPEDIDAS DE PARTICIPAR DE OPERACOES DE CREDITO DE QUALQUER MODALIDADE, COMO TOMADORAS OU INTERVENIENTES, NA FORMA DO MCR 2/2/16/A."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1066"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-08-15"
 ementa: "RELACIONA PESSOAS FISICAS E JURIDICAS IMPEDIDAS DE PARTICIPAR DE OPERACOES DE CREDITO DE QUALQUER MODALIDADE, COMO TOMADORAS OU INTERVENIENTES, NA FORMA DO MCR 2/2/16/A."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1066"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.066
 

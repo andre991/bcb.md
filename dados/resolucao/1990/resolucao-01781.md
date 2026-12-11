@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1781"
+id: "bcb:resolucao:1781"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1781"
 titulo: "Resolução Nº 1.781"
-data_publicacao: "1990-12-26"
+data: "1990-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "AUTORIZA A REMESSA PARA O EXTERIOR DO VALOR EM MOEDA ESTRANGEIRA DAS OPERAÇÕES QUE MENCIONA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1781"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-26"
 ementa: "AUTORIZA A REMESSA PARA O EXTERIOR DO VALOR EM MOEDA ESTRANGEIRA DAS OPERAÇÕES QUE MENCIONA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1781"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.781
 

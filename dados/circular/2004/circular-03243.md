@@ -1,15 +1,20 @@
 ---
-id: "circular-3243"
+id: "bcb:circular:3243"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3243"
 titulo: "Circular Nº 3.243"
-data_publicacao: "2004-06-23"
+data: "2004-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as disposições sobre a utilização de cartões de crédito internacionais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3243"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-06-23"
 ementa: "Altera as disposições sobre a utilização de cartões de crédito internacionais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3243"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.243
 

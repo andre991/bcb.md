@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3386"
+id: "bcb:carta-circular:3386"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3386"
 titulo: "Carta Circular Nº 3.386"
-data_publicacao: "2009-03-23"
+data: "2009-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica adoção de critério para aceitação do registro de operações no âmbito do Convênio de Pagamentos e Créditos Recíprocos - CCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3386"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-23"
 ementa: "Comunica adoção de critério para aceitação do registro de operações no âmbito do Convênio de Pagamentos e Créditos Recíprocos - CCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3386"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.386
 

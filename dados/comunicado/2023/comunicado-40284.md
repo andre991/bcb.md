@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40284"
+id: "bcb:comunicado:40284"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40284"
 titulo: "Comunicado N° 40.284"
-data_publicacao: "2023-06-15"
+data: "2023-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em participar do controle societário de Sociedade de Crédito Direto"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40284"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-06-15"
 ementa: "Divulga nome de pessoas com interesse em participar do controle societário de Sociedade de Crédito Direto"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40284"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.284
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-319"
+id: "bcb:circular:319"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "319"
 titulo: "Circular Nº 319"
-data_publicacao: "1976-12-08"
+data: "1976-12-08"
 orgao: "Banco Central do Brasil"
+resumo: "PORTARIA 450, DE 18/11/76, DO MINISTRO DA FAZENDA - PROVISAO PARA CREDITOS DE LIQUIDACAO DUVIDOSA - BANCOS DE INVESTIMENTO E SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=319"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-12-08"
 ementa: "PORTARIA 450, DE 18/11/76, DO MINISTRO DA FAZENDA - PROVISAO PARA CREDITOS DE LIQUIDACAO DUVIDOSA - BANCOS DE INVESTIMENTO E SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=319"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 319
 

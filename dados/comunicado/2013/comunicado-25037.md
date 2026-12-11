@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25037"
+id: "bcb:comunicado:25037"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25037"
 titulo: "Comunicado Nº 25.037"
-data_publicacao: "2013-12-26"
+data: "2013-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilões de venda com compromisso de recompra de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25037"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-26"
 ementa: "Divulga a realização de leilões de venda com compromisso de recompra de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25037"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.037
 

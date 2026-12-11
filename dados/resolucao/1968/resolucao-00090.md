@@ -1,15 +1,20 @@
 ---
-id: "resolucao-90"
+id: "bcb:resolucao:90"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "90"
 titulo: "Resolução Nº 90"
-data_publicacao: "1968-03-26"
+data: "1968-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERACAO DE CRITERIO NO RECOLHIMENTO DO IMPOSTO DE EXPORTACAO DE COURO BOVINO VERDE, SECO, SALGADO, SECO SALGADO E ESPICHADO DE QUALQUER TIPO OU ORIGEM, DE QUE TRATA O ITEM II DA RESOLUCAO 42, DE 07/12/66 - ESTENDE ATE O ATO DA EMISSAO DA GUIA DE EMBARQUE (CUJA EXPEDICAO SERA CONDICIONADA A COMPARACAO DO PAGAMENTO DO TRIBUTO) O PRAZO PARA O RECOLHIMENTO AOS ESTABELECIMENTOS BANCARIOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=90"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1968-03-26"
 ementa: "ALTERACAO DE CRITERIO NO RECOLHIMENTO DO IMPOSTO DE EXPORTACAO DE COURO BOVINO VERDE, SECO, SALGADO, SECO SALGADO E ESPICHADO DE QUALQUER TIPO OU ORIGEM, DE QUE TRATA O ITEM II DA RESOLUCAO 42, DE 07/12/66 - ESTENDE ATE O ATO DA EMISSAO DA GUIA DE EMBARQUE (CUJA EXPEDICAO SERA CONDICIONADA A COMPARACAO DO PAGAMENTO DO TRIBUTO) O PRAZO PARA O RECOLHIMENTO AOS ESTABELECIMENTOS BANCARIOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=90"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 90
 

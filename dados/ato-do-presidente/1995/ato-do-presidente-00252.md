@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-252"
+id: "bcb:ato-do-presidente:252"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "252"
 titulo: "ATO-PRESI N. 000252"
-data_publicacao: "1995-03-24"
+data: "1995-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. MARCO ANTONIO BELEM DA SILVA das funcoes de liquidante da BRASBANCO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA, ora sob regime de liquidacao extrajudicial, com se- de na cidade de Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=252"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-24"
 ementa: "I - dispensar o Sr. MARCO ANTONIO BELEM DA SILVA das funcoes de liquidante da BRASBANCO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA, ora sob regime de liquidacao extrajudicial, com se- de na cidade de Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=252"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000252
 

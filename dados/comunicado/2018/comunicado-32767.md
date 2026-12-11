@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32767"
+id: "bcb:comunicado:32767"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32767"
 titulo: "Comunicado N° 32.767"
-data_publicacao: "2018-11-12"
+data: "2018-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Estrela Mineira Crédito, Financiamento e Investimento S.A. e Zema Administradora de Consorcio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32767"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-11-12"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Estrela Mineira Crédito, Financiamento e Investimento S.A. e Zema Administradora de Consorcio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32767"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.767
 

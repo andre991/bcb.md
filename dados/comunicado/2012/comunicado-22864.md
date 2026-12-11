@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22864"
+id: "bcb:comunicado:22864"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22864"
 titulo: "Comunicado Nº 22.864"
-data_publicacao: "2012-08-21"
+data: "2012-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de assunção de controle acionário e de pretendentes a cargos de administração na COMAUTO CONSÓRCIO MARILIENSE DE AUTOMÓVEIS LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22864"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-21"
 ementa: "Divulga Declaração de Propósito de assunção de controle acionário e de pretendentes a cargos de administração na COMAUTO CONSÓRCIO MARILIENSE DE AUTOMÓVEIS LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22864"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.864
 

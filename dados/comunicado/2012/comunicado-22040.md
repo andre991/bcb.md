@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22040"
+id: "bcb:comunicado:22040"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22040"
 titulo: "Comunicado Nº 22.040"
-data_publicacao: "2012-02-23"
+data: "2012-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos aos dias 18, 19, 20, 21 e 22 de fevereiro de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22040"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-23"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos aos dias 18, 19, 20, 21 e 22 de fevereiro de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22040"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.040
 

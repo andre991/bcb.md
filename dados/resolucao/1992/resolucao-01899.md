@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1899"
+id: "bcb:resolucao:1899"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1899"
 titulo: "Resolução Nº 1.899"
-data_publicacao: "1992-02-29"
+data: "1992-02-29"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE A ATUALIZAÇÃO DE PARCELAS A DESEMBOLSAR EM OPERAÇÕES AGROINDUSTRIAIS E DE INVESTIMENTOS RURAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1899"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-02-29"
 ementa: "DISPÕE SOBRE A ATUALIZAÇÃO DE PARCELAS A DESEMBOLSAR EM OPERAÇÕES AGROINDUSTRIAIS E DE INVESTIMENTOS RURAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1899"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.899
 

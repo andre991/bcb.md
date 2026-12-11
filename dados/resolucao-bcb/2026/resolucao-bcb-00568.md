@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-568"
+id: "bcb:resolucao-bcb:568"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "568"
 titulo: "Resolução BCB N° 568"
-data_publicacao: "2026-05-06"
+data: "2026-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento de Avaliação de Desempenho dos Servidores da Carreira de Especialista do Banco Central do Brasil durante o Estágio Probatório."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=568"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-05-06"
 ementa: "Altera o Regulamento de Avaliação de Desempenho dos Servidores da Carreira de Especialista do Banco Central do Brasil durante o Estágio Probatório."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=568"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 568
 

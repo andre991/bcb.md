@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21138"
+id: "bcb:comunicado:21138"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21138"
 titulo: "COMUNICADO N. 021138"
-data_publicacao: "2011-06-03"
+data: "2011-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoa nomeada para cargo de direção em administradora de consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21138"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-03"
 ementa: "Divulga nomes aprovados de pessoa nomeada para cargo de direção em administradora de consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21138"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021138
 

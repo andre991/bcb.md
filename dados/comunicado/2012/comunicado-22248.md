@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22248"
+id: "bcb:comunicado:22248"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22248"
 titulo: "Comunicado Nº 22.248"
-data_publicacao: "2012-04-05"
+data: "2012-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimento para o fornecimento de certidão pelo Departamento de Organização do Sistema Financeiro - Deorf."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22248"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-05"
 ementa: "Divulga procedimento para o fornecimento de certidão pelo Departamento de Organização do Sistema Financeiro - Deorf."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22248"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.248
 

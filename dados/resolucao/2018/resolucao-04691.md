@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4691"
+id: "bcb:resolucao:4691"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4691"
 titulo: "Resolução N° 4.691"
-data_publicacao: "2018-10-29"
+data: "2018-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Resoluções ns. 3.932, de 16 de dezembro de 2010, e 4.676, de 31 de julho de 2018, que dispõem sobre o direcionamento dos recursos captados em depósitos de poupança pelas entidades integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4691"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-10-29"
 ementa: "Altera as Resoluções ns. 3.932, de 16 de dezembro de 2010, e 4.676, de 31 de julho de 2018, que dispõem sobre o direcionamento dos recursos captados em depósitos de poupança pelas entidades integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4691"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.691
 

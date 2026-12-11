@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39473"
+id: "bcb:comunicado:39473"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39473"
 titulo: "Comunicado N° 39.473"
-data_publicacao: "2022-11-29"
+data: "2022-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 26, 27 e 28 de novembro de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39473"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-29"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 26, 27 e 28 de novembro de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39473"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.473
 

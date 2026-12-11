@@ -1,15 +1,20 @@
 ---
-id: "circular-2139"
+id: "bcb:circular:2139"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2139"
 titulo: "Circular Nº 2.139"
-data_publicacao: "1992-02-26"
+data: "1992-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERACAO DOS VALORES ESTABELECIDOS EM BONUS DO TESOURO NACIONAL - BTN - PREVISTOS EM ARTIGOS DO REGULAMENTO ANEXO A RESOLUCAO 1682, DE 31/01/90 E NOS MODELOS DO TERMO DE COMPROMISSO E DO CANCELAMENTO DO TERMO DE COMPROMISSO QUE CONSTITUEM OS ANEXOS I E II DA CIRCULAR 1591, DE 09/09/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2139"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-02-26"
 ementa: "ALTERACAO DOS VALORES ESTABELECIDOS EM BONUS DO TESOURO NACIONAL - BTN - PREVISTOS EM ARTIGOS DO REGULAMENTO ANEXO A RESOLUCAO 1682, DE 31/01/90 E NOS MODELOS DO TERMO DE COMPROMISSO E DO CANCELAMENTO DO TERMO DE COMPROMISSO QUE CONSTITUEM OS ANEXOS I E II DA CIRCULAR 1591, DE 09/09/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2139"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.139
 

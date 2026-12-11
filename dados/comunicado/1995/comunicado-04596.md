@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4596"
+id: "bcb:comunicado:4596"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4596"
 titulo: "COMUNICADO N. 004596"
-data_publicacao: "1995-05-23"
+data: "1995-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais - TR relativas aos dias 20, 21 e 22 de maio de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4596"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-23"
 ementa: "Divulga as taxas referenciais - TR relativas aos dias 20, 21 e 22 de maio de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4596"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004596
 

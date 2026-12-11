@@ -1,15 +1,20 @@
 ---
-id: "circular-2754"
+id: "bcb:circular:2754"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2754"
 titulo: "Circular Nº 2.754"
-data_publicacao: "1997-05-07"
+data: "1997-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a cobrança de prestações em atraso de contratos de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2754"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-07"
 ementa: "Dispõe sobre a cobrança de prestações em atraso de contratos de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2754"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.754
 

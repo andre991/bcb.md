@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33970"
+id: "bcb:comunicado:33970"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33970"
 titulo: "Comunicado N° 33.970"
-data_publicacao: "2019-08-08"
+data: "2019-08-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da PBM Picchioni Belgo Mineira Distribuidora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33970"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-08"
 ementa: "Divulga Declaração de Propósito de responsabilidade da PBM Picchioni Belgo Mineira Distribuidora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33970"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.970
 

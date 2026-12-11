@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24740"
+id: "bcb:comunicado:24740"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24740"
 titulo: "Comunicado Nº 24.740"
-data_publicacao: "2013-10-29"
+data: "2013-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento do Paraná S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24740"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-10-29"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento do Paraná S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24740"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.740
 

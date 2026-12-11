@@ -1,14 +1,18 @@
 ---
-id: "comunicado-5459"
+id: "bcb:comunicado:5459"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5459"
 titulo: "COMUNICADO N. 005459"
-data_publicacao: "1997-01-20"
+data: "1997-01-20"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5459"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-20"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5459"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005459
 

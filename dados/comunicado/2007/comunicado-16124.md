@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16124"
+id: "bcb:comunicado:16124"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16124"
 titulo: "COMUNICADO N. 016124"
-data_publicacao: "2007-09-24"
+data: "2007-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16124"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-09-24"
 ementa: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16124"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016124
 

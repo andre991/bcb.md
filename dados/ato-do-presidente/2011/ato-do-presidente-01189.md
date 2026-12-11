@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1189"
+id: "bcb:ato-do-presidente:1189"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1189"
 titulo: "ATO-PRESI N. 001189"
-data_publicacao: "2011-05-25"
+data: "2011-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "Art. 1º Fica cessada a liquidação extrajudicial a que a Capitânea - Distribuidora de Títulos e Valores Mobiliários Ltda. (CNPJ 62.063.813/0001-88), com sede na cidade de São Paulo (SP), foi submetida por ato desta Autarquia de 21 de junho de 1989, publicado no Diário Oficial da União de 22 de junho de 1989."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1189"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-05-25"
 ementa: "Art. 1º Fica cessada a liquidação extrajudicial a que a Capitânea - Distribuidora de Títulos e Valores Mobiliários Ltda. (CNPJ 62.063.813/0001-88), com sede na cidade de São Paulo (SP), foi submetida por ato desta Autarquia de 21 de junho de 1989, publicado no Diário Oficial da União de 22 de junho de 1989."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1189"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001189
 

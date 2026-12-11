@@ -1,15 +1,20 @@
 ---
-id: "circular-3359"
+id: "bcb:circular:3359"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3359"
 titulo: "Circular Nº 3.359"
-data_publicacao: "2007-08-23"
+data: "2007-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a instituição de componente organizacional de ouvidoria pelas administradoras de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3359"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-08-23"
 ementa: "Dispõe sobre a instituição de componente organizacional de ouvidoria pelas administradoras de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3359"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.359
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2081"
+id: "bcb:resolucao:2081"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2081"
 titulo: "Resolução Nº 2.081"
-data_publicacao: "1994-06-24"
+data: "1994-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza o Banco Central do Brasil a emitir títulos de sua responsabilidade e vendê-los a termo a instituições financeiras estaduais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2081"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-24"
 ementa: "Autoriza o Banco Central do Brasil a emitir títulos de sua responsabilidade e vendê-los a termo a instituições financeiras estaduais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2081"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.081
 

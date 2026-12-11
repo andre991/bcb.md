@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-652"
+id: "bcb:ato-de-diretor:652"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "652"
 titulo: "Ato de Diretor N° 652"
-data_publicacao: "2019-04-11"
+data: "2019-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "Designa servidor para integrar a Comissão que procede ao inquérito na empresa Walpires S.A. CCTVM - Em liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=652"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-11"
 ementa: "Designa servidor para integrar a Comissão que procede ao inquérito na empresa Walpires S.A. CCTVM - Em liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=652"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 652
 

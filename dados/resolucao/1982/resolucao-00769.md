@@ -1,15 +1,20 @@
 ---
-id: "resolucao-769"
+id: "bcb:resolucao:769"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "769"
 titulo: "Resolução Nº 769"
-data_publicacao: "1982-10-25"
+data: "1982-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - INCIDENCIA SOBRE CHAPAS GROSSAS DE ACO CARBONO EXPORTADAS PARA OS ESTADOS UNIDOS DA AMERICA - ALTERACAO DO ITEM IV DA RESOLUCAO 765, DE 23/09/82."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=769"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-10-25"
 ementa: "IMPOSTO DE EXPORTACAO - INCIDENCIA SOBRE CHAPAS GROSSAS DE ACO CARBONO EXPORTADAS PARA OS ESTADOS UNIDOS DA AMERICA - ALTERACAO DO ITEM IV DA RESOLUCAO 765, DE 23/09/82."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=769"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 769
 

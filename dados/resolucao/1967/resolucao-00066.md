@@ -1,15 +1,20 @@
 ---
-id: "resolucao-66"
+id: "bcb:resolucao:66"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "66"
 titulo: "Resolução Nº 66"
-data_publicacao: "1967-09-12"
+data: "1967-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "COMISSAO CONSULTIVA BANCARIA - AMPLIACAO DE SUA COMPOSICAO, DOS ATUAIS 16 INTEGRANTES PARA 17, INCLUINDO REPRESENTANTE DOS BANCOS PRIVADOS DE INVESTIMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=66"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-09-12"
 ementa: "COMISSAO CONSULTIVA BANCARIA - AMPLIACAO DE SUA COMPOSICAO, DOS ATUAIS 16 INTEGRANTES PARA 17, INCLUINDO REPRESENTANTE DOS BANCOS PRIVADOS DE INVESTIMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=66"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 66
 

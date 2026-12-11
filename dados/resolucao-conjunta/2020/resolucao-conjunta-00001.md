@@ -1,15 +1,20 @@
 ---
-id: "resolucao-conjunta-1"
+id: "bcb:resolucao-conjunta:1"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução Conjunta"
 numero: "1"
 titulo: "Resolução Conjunta Nº 1"
-data_publicacao: "2020-05-04"
+data: "2020-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a implementação do Open Finance."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=1"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-04"
 ementa: "Dispõe sobre a implementação do Open Finance."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=1"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Conjunta Nº 1
 

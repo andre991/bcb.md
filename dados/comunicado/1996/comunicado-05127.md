@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5127"
+id: "bcb:comunicado:5127"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5127"
 titulo: "COMUNICADO N. 005127"
-data_publicacao: "1996-05-16"
+data: "1996-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financei- ras e Bolsas de Valores a inciden- cia do gravame de indisponibilida- de de bens de ex-administrador da IEP ITAPIRACEM EMPREENDIMENTOS E PART. S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5127"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-05-16"
 ementa: "Comunica as Instituicoes Financei- ras e Bolsas de Valores a inciden- cia do gravame de indisponibilida- de de bens de ex-administrador da IEP ITAPIRACEM EMPREENDIMENTOS E PART. S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5127"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005127
 

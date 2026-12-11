@@ -1,15 +1,20 @@
 ---
-id: "circular-2267"
+id: "bcb:circular:2267"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2267"
 titulo: "Circular Nº 2.267"
-data_publicacao: "1993-01-20"
+data: "1993-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE EXIGIBILIDADE DE APLICAÇÕES EM CRÉDITO RURAL (MCR 6-2)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2267"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-01-20"
 ementa: "DISPÕE SOBRE EXIGIBILIDADE DE APLICAÇÕES EM CRÉDITO RURAL (MCR 6-2)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2267"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.267
 

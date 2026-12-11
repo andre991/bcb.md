@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32015"
+id: "bcb:comunicado:32015"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32015"
 titulo: "Comunicado N° 32.015"
-data_publicacao: "2018-05-11"
+data: "2018-05-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco de Desenvolvimento de Minas Gerais S.A. - BDMG."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32015"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-11"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco de Desenvolvimento de Minas Gerais S.A. - BDMG."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32015"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.015
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1954"
+id: "bcb:circular:1954"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1954"
 titulo: "Circular Nº 1.954"
-data_publicacao: "1991-05-10"
+data: "1991-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS - ALTERA O VALOR LIMITE DOS CHEQUES TROCADOS NAS SESSOES ESPECIFICAS - ESTABELECE CRITERIOS PARA O SISTEMA DE TROCAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1954"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-10"
 ementa: "SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS - ALTERA O VALOR LIMITE DOS CHEQUES TROCADOS NAS SESSOES ESPECIFICAS - ESTABELECE CRITERIOS PARA O SISTEMA DE TROCAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1954"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.954
 

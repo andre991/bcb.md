@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14867"
+id: "bcb:comunicado:14867"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14867"
 titulo: "COMUNICADO N. 014867"
-data_publicacao: "2006-09-13"
+data: "2006-09-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa PATIO SPM S.A. - Crédito, Financiamento e Investimento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14867"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-09-13"
 ementa: "Divulga Declaração de Propósito de constituição da empresa PATIO SPM S.A. - Crédito, Financiamento e Investimento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14867"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014867
 

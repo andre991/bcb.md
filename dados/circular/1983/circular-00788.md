@@ -1,15 +1,20 @@
 ---
-id: "circular-788"
+id: "bcb:circular:788"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "788"
 titulo: "Circular Nº 788"
-data_publicacao: "1983-06-27"
+data: "1983-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO CONTABIL DOS FUNDOS FISCAIS DE INVESTIMENTO (CODIF) - NORMAS RELATIVAS A SUA REEEDICAO PARA IMPLANTACAO OBRIGATORIA E GRADATIVA A PARTIR DE 01/07/83. REVOGA A CIRCULAR 571, DE 01/10/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=788"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-06-27"
 ementa: "PLANO CONTABIL DOS FUNDOS FISCAIS DE INVESTIMENTO (CODIF) - NORMAS RELATIVAS A SUA REEEDICAO PARA IMPLANTACAO OBRIGATORIA E GRADATIVA A PARTIR DE 01/07/83. REVOGA A CIRCULAR 571, DE 01/10/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=788"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 788
 

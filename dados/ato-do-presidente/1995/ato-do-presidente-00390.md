@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-390"
+id: "bcb:ato-do-presidente:390"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "390"
 titulo: "ATO-PRESI N. 000390"
-data_publicacao: "1995-10-17"
+data: "1995-10-17"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o inquerito a que procedeu na DUARTE ROSA S.A. CORRETORA DE CAMBIO E VALORES, em Liquidacao Extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=390"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-10-17"
 ementa: "arquivar o inquerito a que procedeu na DUARTE ROSA S.A. CORRETORA DE CAMBIO E VALORES, em Liquidacao Extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=390"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000390
 

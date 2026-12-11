@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33330"
+id: "bcb:comunicado:33330"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33330"
 titulo: "Comunicado N° 33.330"
-data_publicacao: "2019-03-29"
+data: "2019-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o percentual e o limite máximo de taxa de juros para os contratos firmados a taxas prefixadas no âmbito do Sistema Financeiro da Habitação (SFH) com vigência em abril de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33330"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-03-29"
 ementa: "Divulga o percentual e o limite máximo de taxa de juros para os contratos firmados a taxas prefixadas no âmbito do Sistema Financeiro da Habitação (SFH) com vigência em abril de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33330"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.330
 

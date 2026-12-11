@@ -1,15 +1,20 @@
 ---
-id: "resolucao-537"
+id: "bcb:resolucao:537"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "537"
 titulo: "Resolução Nº 537"
-data_publicacao: "1979-05-16"
+data: "1979-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "COMISSAO CONSULTIVA DE MERCADO DE CAPITAIS (COMEC) E COMISSAO CONSULTIVA BANCARIA (COBAN), MEDIANTE INCLUSAO DE REPRESENTANTE DA ASSOCIACAO NACIONAL DOS DIRIGENTESDE INSTITUICOES DO MERCADO ABERTO (ANDIMA)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=537"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-05-16"
 ementa: "COMISSAO CONSULTIVA DE MERCADO DE CAPITAIS (COMEC) E COMISSAO CONSULTIVA BANCARIA (COBAN), MEDIANTE INCLUSAO DE REPRESENTANTE DA ASSOCIACAO NACIONAL DOS DIRIGENTESDE INSTITUICOES DO MERCADO ABERTO (ANDIMA)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=537"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 537
 

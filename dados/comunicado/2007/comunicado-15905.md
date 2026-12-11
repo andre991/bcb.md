@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15905"
+id: "bcb:comunicado:15905"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15905"
 titulo: "COMUNICADO N. 015905"
-data_publicacao: "2007-07-23"
+data: "2007-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 20 de julho de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15905"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-07-23"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 20 de julho de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15905"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015905
 

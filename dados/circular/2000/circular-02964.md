@@ -1,15 +1,20 @@
 ---
-id: "circular-2964"
+id: "bcb:circular:2964"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2964"
 titulo: "Circular Nº 2.964"
-data_publicacao: "2000-02-03"
+data: "2000-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece a obrigatoriedade da elaboração, remessa e publicação de demonstrações financeiras por sociedades de crédito ao microempreendedor."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2964"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-02-03"
 ementa: "Estabelece a obrigatoriedade da elaboração, remessa e publicação de demonstrações financeiras por sociedades de crédito ao microempreendedor."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2964"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.964
 

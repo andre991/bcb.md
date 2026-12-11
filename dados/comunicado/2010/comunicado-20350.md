@@ -1,14 +1,18 @@
 ---
-id: "comunicado-20350"
+id: "bcb:comunicado:20350"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20350"
 titulo: "COMUNICADO N. 020350"
-data_publicacao: "2010-11-30"
+data: "2010-11-30"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20350"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-30"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20350"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020350
 

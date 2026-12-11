@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2505"
+id: "bcb:carta-circular:2505"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2505"
 titulo: "Carta Circular Nº 2.505"
-data_publicacao: "1994-10-25"
+data: "1994-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca das operacoes de financiamento de aquisicao de bens e de prestacao de servicos mediante cartao de credito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2505"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-25"
 ementa: "Esclarece acerca das operacoes de financiamento de aquisicao de bens e de prestacao de servicos mediante cartao de credito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2505"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.505
 

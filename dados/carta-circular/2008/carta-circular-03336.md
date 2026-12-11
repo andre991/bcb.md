@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3336"
+id: "bcb:carta-circular:3336"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3336"
 titulo: "Carta Circular Nº 3.336"
-data_publicacao: "2008-08-06"
+data: "2008-08-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga instruções sobre operações conjugadas a serem realizadas com as instituições credenciadas a operar com o Departamento de Operações do Mercado Aberto (Demab)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3336"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-08-06"
 ementa: "Divulga instruções sobre operações conjugadas a serem realizadas com as instituições credenciadas a operar com o Departamento de Operações do Mercado Aberto (Demab)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3336"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.336
 

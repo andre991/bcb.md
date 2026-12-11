@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5245"
+id: "bcb:resolucao-cmn:5245"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5245"
 titulo: "Resolução CMN N° 5.245"
-data_publicacao: "2025-08-28"
+data: "2025-08-28"
 orgao: "Conselho Monetário Nacional"
+resumo: "Estabelece regra transitória aplicável à captação de Depósitos Interfinanceiros Vinculados ao Crédito Rural por sistemas cooperativos de crédito organizados em três níveis."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5245"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-08-28"
 ementa: "Estabelece regra transitória aplicável à captação de Depósitos Interfinanceiros Vinculados ao Crédito Rural por sistemas cooperativos de crédito organizados em três níveis."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5245"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.245
 

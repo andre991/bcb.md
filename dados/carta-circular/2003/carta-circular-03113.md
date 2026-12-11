@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3113"
+id: "bcb:carta-circular:3113"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3113"
 titulo: "Carta Circular Nº 3.113"
-data_publicacao: "2003-12-23"
+data: "2003-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga instruções para o registro de operações e enquadramento de protocolos de intenções no Sistema de Registro de Operações com o Setor Público (Cadip), com base na Resolução 2.827, de 2001, e alterações posteriores."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3113"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-12-23"
 ementa: "Divulga instruções para o registro de operações e enquadramento de protocolos de intenções no Sistema de Registro de Operações com o Setor Público (Cadip), com base na Resolução 2.827, de 2001, e alterações posteriores."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3113"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.113
 

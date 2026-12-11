@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4101"
+id: "bcb:resolucao:4101"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4101"
 titulo: "Resolução Nº 4.101"
-data_publicacao: "2012-06-28"
+data: "2012-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a dispensa da lavratura de aditivo para formalização das renegociações realizadas ao amparo do art. 2º da Lei nº 10.437, de 25 de abril de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4101"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-28"
 ementa: "Dispõe sobre a dispensa da lavratura de aditivo para formalização das renegociações realizadas ao amparo do art. 2º da Lei nº 10.437, de 25 de abril de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4101"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.101
 

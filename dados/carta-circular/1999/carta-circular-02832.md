@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2832"
+id: "bcb:carta-circular:2832"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2832"
 titulo: "Carta Circular Nº 2.832"
-data_publicacao: "1999-01-20"
+data: "1999-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Cria subtitulos no COSIF para o registro das acoes de empresas de liquidacao e custodia vinculadas a bolsas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2832"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-01-20"
 ementa: "Cria subtitulos no COSIF para o registro das acoes de empresas de liquidacao e custodia vinculadas a bolsas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2832"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.832
 

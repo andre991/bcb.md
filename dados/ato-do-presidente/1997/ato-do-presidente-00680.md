@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-680"
+id: "bcb:ato-do-presidente:680"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "680"
 titulo: "ATO-PRESI N. 000680"
-data_publicacao: "1997-05-21"
+data: "1997-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da SEQUEVEL ADMINISTRADORA DE CONSORCIOS S/C LTDA.(CGC n. 77.107.100/0001-46), com sede em Aracatuba (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=680"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-21"
 ementa: "I - decretar a liquidacao extrajudicial da SEQUEVEL ADMINISTRADORA DE CONSORCIOS S/C LTDA.(CGC n. 77.107.100/0001-46), com sede em Aracatuba (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=680"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000680
 

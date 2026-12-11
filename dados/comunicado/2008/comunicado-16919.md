@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16919"
+id: "bcb:comunicado:16919"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16919"
 titulo: "COMUNICADO N. 016919"
-data_publicacao: "2008-05-20"
+data: "2008-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco ABN Amro Real S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16919"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-20"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco ABN Amro Real S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16919"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016919
 

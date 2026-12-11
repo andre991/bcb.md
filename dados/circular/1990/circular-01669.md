@@ -1,15 +1,20 @@
 ---
-id: "circular-1669"
+id: "bcb:circular:1669"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1669"
 titulo: "Circular Nº 1.669"
-data_publicacao: "1990-04-16"
+data: "1990-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - ENCAIXE OBRIGATORIO - LINHA ESPECIAL DE CREDITO DESTINA A SUPRIR AS CAIXAS ECONOMICAS, SOCIEDADES DE CREDITO IMOBILIARIO, ASSOCIACOES DE POUPANCA E EMPRESTIMO E BANCOS MULTIPLOS COM CARTEIRA DE CREDITO IMOBILIARIO DE RECURSOS ATE O NIVEL DAS LIBERACOES DECORRENTES DO DIRECIONAMENTO OBRIGATORIO DOS DEPOSITOS DE POUPANCA PARA A PRODUCAO DE IMOVEIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1669"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-16"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - ENCAIXE OBRIGATORIO - LINHA ESPECIAL DE CREDITO DESTINA A SUPRIR AS CAIXAS ECONOMICAS, SOCIEDADES DE CREDITO IMOBILIARIO, ASSOCIACOES DE POUPANCA E EMPRESTIMO E BANCOS MULTIPLOS COM CARTEIRA DE CREDITO IMOBILIARIO DE RECURSOS ATE O NIVEL DAS LIBERACOES DECORRENTES DO DIRECIONAMENTO OBRIGATORIO DOS DEPOSITOS DE POUPANCA PARA A PRODUCAO DE IMOVEIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1669"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.669
 

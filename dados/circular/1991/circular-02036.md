@@ -1,15 +1,20 @@
 ---
-id: "circular-2036"
+id: "bcb:circular:2036"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2036"
 titulo: "Circular Nº 2.036"
-data_publicacao: "1991-09-12"
+data: "1991-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "EXCLUI A CONTA \"RECURSOS DO PROAGRO\" DA INCIDENCIA DO RECOLHIMENTO COMPULSORIO - ENCAIXE OBRIGATORIO SOBRE RECURSOS A VISTA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2036"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-09-12"
 ementa: "EXCLUI A CONTA \"RECURSOS DO PROAGRO\" DA INCIDENCIA DO RECOLHIMENTO COMPULSORIO - ENCAIXE OBRIGATORIO SOBRE RECURSOS A VISTA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2036"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.036
 

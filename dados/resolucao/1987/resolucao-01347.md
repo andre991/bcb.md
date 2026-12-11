@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1347"
+id: "bcb:resolucao:1347"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1347"
 titulo: "Resolução Nº 1.347"
-data_publicacao: "1987-06-18"
+data: "1987-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "MCR 18 - RECURSOS OBRIGATORIOS - INCLUSAO DE OPERACOES DE DESCONTO - PROPOE A REINCLUCAO DO DESCONTO DE TITULOS ORIUNDOS DA COMERCIALIZACAO AGRICOLA NO MCR 18, EXCETO CANA-DE-ACUCAR, CAFE, CACAU E SERINGA, DESDE QUE FORMALIZADO NO PRAZO MAXIMO DE NOVENTA DIAS, CONTADOS DA EMISSAO AO VENCIMENTO, COMPATIBILIZANDO OS RETORNOS COM A EPOCA DE DEMANDA DO CUSTEIO DA SAFRA DE VERAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1347"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-06-18"
 ementa: "MCR 18 - RECURSOS OBRIGATORIOS - INCLUSAO DE OPERACOES DE DESCONTO - PROPOE A REINCLUCAO DO DESCONTO DE TITULOS ORIUNDOS DA COMERCIALIZACAO AGRICOLA NO MCR 18, EXCETO CANA-DE-ACUCAR, CAFE, CACAU E SERINGA, DESDE QUE FORMALIZADO NO PRAZO MAXIMO DE NOVENTA DIAS, CONTADOS DA EMISSAO AO VENCIMENTO, COMPATIBILIZANDO OS RETORNOS COM A EPOCA DE DEMANDA DO CUSTEIO DA SAFRA DE VERAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1347"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.347
 

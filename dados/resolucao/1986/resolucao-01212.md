@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1212"
+id: "bcb:resolucao:1212"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1212"
 titulo: "Resolução Nº 1.212"
-data_publicacao: "1986-11-24"
+data: "1986-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas delimitando as respectivas competências do BCB e da CVM na alienação de controle acionário das instituições financeiras (Sociedades Anônimas de Capital Aberto, que dependem de autorização de funcionamento do Estado."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1212"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-11-24"
 ementa: "Baixa normas delimitando as respectivas competências do BCB e da CVM na alienação de controle acionário das instituições financeiras (Sociedades Anônimas de Capital Aberto, que dependem de autorização de funcionamento do Estado."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1212"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.212
 

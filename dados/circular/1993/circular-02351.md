@@ -1,15 +1,20 @@
 ---
-id: "circular-2351"
+id: "bcb:circular:2351"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2351"
 titulo: "Circular Nº 2.351"
-data_publicacao: "1993-08-04"
+data: "1993-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O TOTAL DE COTAS REFERENCIADAS EM MOTOCICLETAS ESTABELECIDO POR MEIO DA CIRCULAR Nº 2.230, DE 23.09.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2351"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-08-04"
 ementa: "ALTERA O TOTAL DE COTAS REFERENCIADAS EM MOTOCICLETAS ESTABELECIDO POR MEIO DA CIRCULAR Nº 2.230, DE 23.09.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2351"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.351
 

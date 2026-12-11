@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44094"
+id: "bcb:comunicado:44094"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44094"
 titulo: "Comunicado N° 44.094"
-data_publicacao: "2025-10-23"
+data: "2025-10-23"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a realização de leilão de venda à vista de dólares dos Estados Unidos referenciado à taxa Ptax."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44094"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-23"
 ementa: "Comunica a realização de leilão de venda à vista de dólares dos Estados Unidos referenciado à taxa Ptax."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44094"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.094
 

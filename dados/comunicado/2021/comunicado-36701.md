@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36701"
+id: "bcb:comunicado:36701"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36701"
 titulo: "Comunicado N° 36.701"
-data_publicacao: "2021-01-29"
+data: "2021-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os componentes prefixados da Taxa de Juros dos Fundos Constitucionais (TFC)"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36701"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-01-29"
 ementa: "Divulga os componentes prefixados da Taxa de Juros dos Fundos Constitucionais (TFC)"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36701"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.701
 

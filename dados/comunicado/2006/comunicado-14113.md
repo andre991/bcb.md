@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14113"
+id: "bcb:comunicado:14113"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14113"
 titulo: "COMUNICADO N. 014113"
-data_publicacao: "2006-01-27"
+data: "2006-01-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco J.Safra S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14113"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-01-27"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco J.Safra S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14113"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014113
 

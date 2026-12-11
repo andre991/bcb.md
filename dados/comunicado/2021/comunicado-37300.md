@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37300"
+id: "bcb:comunicado:37300"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37300"
 titulo: "Comunicado N° 37.300"
-data_publicacao: "2021-06-22"
+data: "2021-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 19, 20 e 21 de junho de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37300"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-22"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 19, 20 e 21 de junho de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37300"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.300
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2271"
+id: "bcb:resolucao:2271"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2271"
 titulo: "Resolução Nº 2.271"
-data_publicacao: "1996-04-18"
+data: "1996-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios para credenciamento de operações de crédito externo de interesse dos Estados, do Distrito Federal, dos Municípios, de suas autarquias, de suas fundações e de suas empresas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2271"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-04-18"
 ementa: "Estabelece critérios para credenciamento de operações de crédito externo de interesse dos Estados, do Distrito Federal, dos Municípios, de suas autarquias, de suas fundações e de suas empresas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2271"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.271
 

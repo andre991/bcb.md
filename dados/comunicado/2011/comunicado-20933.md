@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20933"
+id: "bcb:comunicado:20933"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20933"
 titulo: "COMUNICADO N. 020933"
-data_publicacao: "2011-04-19"
+data: "2011-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Mútuo dos Profissionais da Área da Saúde e dos Empresários do Setor Industrial Associados ao SINBI da Alta Noroeste de São Paulo - Sicredi Alta Noroeste SP, com vistas à agregação de nova modalidade de cooperativa."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20933"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-19"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Mútuo dos Profissionais da Área da Saúde e dos Empresários do Setor Industrial Associados ao SINBI da Alta Noroeste de São Paulo - Sicredi Alta Noroeste SP, com vistas à agregação de nova modalidade de cooperativa."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20933"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020933
 

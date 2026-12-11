@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33515"
+id: "bcb:comunicado:33515"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33515"
 titulo: "Comunicado N° 33.515"
-data_publicacao: "2019-05-07"
+data: "2019-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa Central de Economia e Crédito Mutuo Sicoob UniMais."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33515"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-05-07"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa Central de Economia e Crédito Mutuo Sicoob UniMais."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33515"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.515
 

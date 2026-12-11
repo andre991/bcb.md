@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2237"
+id: "bcb:carta-circular:2237"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2237"
 titulo: "Carta Circular Nº 2.237"
-data_publicacao: "1991-12-05"
+data: "1991-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PARAMETROS PARA O REDIMENSIONAMENTO DA CAMARA DE COMPENSACAO DO RIO DE JANEIRO - DETERMINA A QUANTIDADE DE GUICHES A SEREM INSTALADOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2237"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-05"
 ementa: "ESTABELECE PARAMETROS PARA O REDIMENSIONAMENTO DA CAMARA DE COMPENSACAO DO RIO DE JANEIRO - DETERMINA A QUANTIDADE DE GUICHES A SEREM INSTALADOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2237"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.237
 

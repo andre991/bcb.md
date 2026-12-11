@@ -1,15 +1,20 @@
 ---
-id: "circular-3702"
+id: "bcb:circular:3702"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3702"
 titulo: "Circular Nº 3.702"
-data_publicacao: "2014-03-28"
+data: "2014-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.691, de 16 de dezembro de 2013, que regulamenta o mercado de câmbio, para dispor sobre a documentação de operações de organismos internacionais e sobre o prazo de registro das transferências internacionais em reais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3702"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-03-28"
 ementa: "Altera a Circular nº 3.691, de 16 de dezembro de 2013, que regulamenta o mercado de câmbio, para dispor sobre a documentação de operações de organismos internacionais e sobre o prazo de registro das transferências internacionais em reais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3702"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.702
 

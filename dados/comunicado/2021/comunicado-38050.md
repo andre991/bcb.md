@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38050"
+id: "bcb:comunicado:38050"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38050"
 titulo: "Comunicado N° 38.050"
-data_publicacao: "2021-12-13"
+data: "2021-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda conjugado com leilão de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38050"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-13"
 ementa: "Divulga a realização de leilão de venda conjugado com leilão de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38050"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.050
 

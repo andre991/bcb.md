@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-22"
+id: "bcb:instrucao-normativa-bcb:22"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "22"
 titulo: "Instrução Normativa BCB N° 22"
-data_publicacao: "2020-10-05"
+data: "2020-10-05"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Leiaute e as Instruções de preenchimento do documento de código 2061 - Demonstrativo de Limites Operacionais (DLO), de que trata a Carta Circular nº 3.663, de 27 de junho de 2014, tendo em vista as medidas adotadas para o combate dos efeitos da pandemia de Coronavírus na economia."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=22"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-05"
 ementa: "Altera o Leiaute e as Instruções de preenchimento do documento de código 2061 - Demonstrativo de Limites Operacionais (DLO), de que trata a Carta Circular nº 3.663, de 27 de junho de 2014, tendo em vista as medidas adotadas para o combate dos efeitos da pandemia de Coronavírus na economia."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=22"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 22
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11840"
+id: "bcb:comunicado:11840"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11840"
 titulo: "COMUNICADO N. 011840"
-data_publicacao: "2004-01-30"
+data: "2004-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o lancamento de moedas de ouro e prata em comemoracao ao centenario da FIFA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11840"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-01-30"
 ementa: "Divulga o lancamento de moedas de ouro e prata em comemoracao ao centenario da FIFA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11840"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011840
 

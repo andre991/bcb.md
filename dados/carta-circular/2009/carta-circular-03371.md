@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3371"
+id: "bcb:carta-circular:3371"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3371"
 titulo: "Carta Circular Nº 3.371"
-data_publicacao: "2009-01-12"
+data: "2009-01-12"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca dos planos de segurança das dependências das instituições financeiras, de que trata a Lei nº 7.102, de 1983, e a compatibilidade com os requisitos de acessibilidade, previstos no Decreto nº 5.296, de 2004."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3371"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-01-12"
 ementa: "Esclarece acerca dos planos de segurança das dependências das instituições financeiras, de que trata a Lei nº 7.102, de 1983, e a compatibilidade com os requisitos de acessibilidade, previstos no Decreto nº 5.296, de 2004."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3371"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.371
 

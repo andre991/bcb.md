@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1227"
+id: "bcb:resolucao:1227"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1227"
 titulo: "Resolução Nº 1.227"
-data_publicacao: "1986-12-03"
+data: "1986-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS COMERCIAIS - CONCESSAO AOS BANCOS COMERCIAIS DE LINHA ESPECIAL DE FINANCIAMENTO DE CURTO PRAZO NO LIMITE DE ATE 50% DAS EXIGIBILIDADES DOS DEPOSITOS COMPULSORIOS SOBRE DEPOSITOS A VISTA, DE CADA INSTITUICAO - ENCARGOS FINANCEIROS CORRESPONDENTES A REMUNERACAO DAS LETRAS DO BANCO CENTRAL (LBC), NO PERIODO, ACRESCIDOS DE JUROS A SEREM ESTABELECIDOS PELO BANCO CENTRAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1227"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-12-03"
 ementa: "BANCOS COMERCIAIS - CONCESSAO AOS BANCOS COMERCIAIS DE LINHA ESPECIAL DE FINANCIAMENTO DE CURTO PRAZO NO LIMITE DE ATE 50% DAS EXIGIBILIDADES DOS DEPOSITOS COMPULSORIOS SOBRE DEPOSITOS A VISTA, DE CADA INSTITUICAO - ENCARGOS FINANCEIROS CORRESPONDENTES A REMUNERACAO DAS LETRAS DO BANCO CENTRAL (LBC), NO PERIODO, ACRESCIDOS DE JUROS A SEREM ESTABELECIDOS PELO BANCO CENTRAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1227"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.227
 

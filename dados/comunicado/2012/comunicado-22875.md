@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22875"
+id: "bcb:comunicado:22875"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22875"
 titulo: "Comunicado Nº 22.875"
-data_publicacao: "2012-08-23"
+data: "2012-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na RB CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22875"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-23"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na RB CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22875"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.875
 

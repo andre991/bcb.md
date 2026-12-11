@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13688"
+id: "bcb:comunicado:13688"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13688"
 titulo: "COMUNICADO N. 013688"
-data_publicacao: "2005-09-05"
+data: "2005-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o valor da Unidade Padrão de Capital (UPC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13688"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-05"
 ementa: "Divulga o valor da Unidade Padrão de Capital (UPC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13688"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013688
 

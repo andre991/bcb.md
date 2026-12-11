@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11948"
+id: "bcb:comunicado:11948"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11948"
 titulo: "COMUNICADO N. 011948"
-data_publicacao: "2004-03-04"
+data: "2004-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa a autorização inicial para administrar grupos de consórcios e de pretendentes a cargos de direção na Destaque Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11948"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-03-04"
 ementa: "Divulga Declaração de Propósito relativa a autorização inicial para administrar grupos de consórcios e de pretendentes a cargos de direção na Destaque Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11948"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011948
 

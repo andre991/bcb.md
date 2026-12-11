@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13108"
+id: "bcb:comunicado:13108"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13108"
 titulo: "COMUNICADO N. 013108"
-data_publicacao: "2005-03-14"
+data: "2005-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga oferta de venda, conjugada a compra, de Letras do Tesouro Nacio- nal (LTN)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13108"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-14"
 ementa: "Divulga oferta de venda, conjugada a compra, de Letras do Tesouro Nacio- nal (LTN)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13108"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013108
 

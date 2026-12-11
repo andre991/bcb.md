@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20640"
+id: "bcb:comunicado:20640"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20640"
 titulo: "COMUNICADO N. 020640"
-data_publicacao: "2011-02-22"
+data: "2011-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa BR Partners Corretora de Títulos e Valores Mobiliários S.A. e de pretendentes a cargos de diretores na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20640"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-22"
 ementa: "Divulga Declaração de Propósito de constituição da empresa BR Partners Corretora de Títulos e Valores Mobiliários S.A. e de pretendentes a cargos de diretores na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20640"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020640
 

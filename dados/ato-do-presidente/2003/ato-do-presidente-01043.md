@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1043"
+id: "bcb:ato-do-presidente:1043"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1043"
 titulo: "ATO-PRESI N. 001043"
-data_publicacao: "2003-10-03"
+data: "2003-10-03"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 943, de 11.10.2001, publicado no Diário Oficial da União de 15.10.2001, a COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS EM EMPRESAS PRIVADAS DE TELECOMUNICAÇÕES - CREDITEL (CNPJ 27.059.344/0001-22), com sede em Vitória (ES);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1043"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-10-03"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 943, de 11.10.2001, publicado no Diário Oficial da União de 15.10.2001, a COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS EM EMPRESAS PRIVADAS DE TELECOMUNICAÇÕES - CREDITEL (CNPJ 27.059.344/0001-22), com sede em Vitória (ES);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1043"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001043
 

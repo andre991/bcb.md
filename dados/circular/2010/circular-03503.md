@@ -1,15 +1,20 @@
 ---
-id: "circular-3503"
+id: "bcb:circular:3503"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3503"
 titulo: "Circular Nº 3.503"
-data_publicacao: "2010-07-26"
+data: "2010-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre procedimentos complementares relativos ao funcionamento de componente organizacional de ouvidoria nas instituições financeiras, nas demais instituições autorizadas a funcionar pelo Banco Central do Brasil e nas administradoras de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3503"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-26"
 ementa: "Dispõe sobre procedimentos complementares relativos ao funcionamento de componente organizacional de ouvidoria nas instituições financeiras, nas demais instituições autorizadas a funcionar pelo Banco Central do Brasil e nas administradoras de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3503"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.503
 

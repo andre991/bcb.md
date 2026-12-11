@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16806"
+id: "bcb:comunicado:16806"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16806"
 titulo: "COMUNICADO N. 016806"
-data_publicacao: "2008-04-17"
+data: "2008-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Mensagens do Sistema de Pagamentos Brasileiro e a disponibilidade para testes do Grupo de Serviços CAM"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16806"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-04-17"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Mensagens do Sistema de Pagamentos Brasileiro e a disponibilidade para testes do Grupo de Serviços CAM"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16806"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016806
 

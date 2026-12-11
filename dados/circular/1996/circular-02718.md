@@ -1,15 +1,20 @@
 ---
-id: "circular-2718"
+id: "bcb:circular:2718"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2718"
 titulo: "Circular Nº 2.718"
-data_publicacao: "1996-09-05"
+data: "1996-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta o disposto na Resolução nº 2.312, de 05.09.96, quanto à aplicação de recursos externos em repasse a empresas exportadoras no País."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2718"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-09-05"
 ementa: "Regulamenta o disposto na Resolução nº 2.312, de 05.09.96, quanto à aplicação de recursos externos em repasse a empresas exportadoras no País."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2718"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.718
 

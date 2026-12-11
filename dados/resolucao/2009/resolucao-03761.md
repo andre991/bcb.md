@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3761"
+id: "bcb:resolucao:3761"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3761"
 titulo: "Resolução Nº 3.761"
-data_publicacao: "2009-07-29"
+data: "2009-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.105, de 25 de junho de 2003, que dispõe sobre a concessão de prazo ao Banco Nacional de Desenvolvimento Econômico e Social para enquadramento no limite de aplicação de recursos no Ativo Permanente, de que trata a Resolução nº 2.283, de 5 de junho de 1996."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3761"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-29"
 ementa: "Altera a Resolução nº 3.105, de 25 de junho de 2003, que dispõe sobre a concessão de prazo ao Banco Nacional de Desenvolvimento Econômico e Social para enquadramento no limite de aplicação de recursos no Ativo Permanente, de que trata a Resolução nº 2.283, de 5 de junho de 1996."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3761"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.761
 

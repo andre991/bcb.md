@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2816"
+id: "bcb:resolucao:2816"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2816"
 titulo: "Resolução Nº 2.816"
-data_publicacao: "2001-02-22"
+data: "2001-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre refinanciamento de parcelas vencidas até 2000, reescalonamento de parcelas vincendas em 2001 e fixação de encargos financeiros a partir de 2001, relativamente aos financiamentos contratados ao amparo do Programa de Cooperação Nipo-Brasileira para o Desenvolvimento dos Cerrados 3ª Fase (PRODECER III)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2816"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-02-22"
 ementa: "Dispõe sobre refinanciamento de parcelas vencidas até 2000, reescalonamento de parcelas vincendas em 2001 e fixação de encargos financeiros a partir de 2001, relativamente aos financiamentos contratados ao amparo do Programa de Cooperação Nipo-Brasileira para o Desenvolvimento dos Cerrados 3ª Fase (PRODECER III)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2816"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.816
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27850"
+id: "bcb:comunicado:27850"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27850"
 titulo: "Comunicado Nº 27.850"
-data_publicacao: "2015-05-13"
+data: "2015-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão do Sudoeste de Minas Gerais e Nordeste de São Paulo Ltda. - Sicoob Agrocredi."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27850"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-13"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão do Sudoeste de Minas Gerais e Nordeste de São Paulo Ltda. - Sicoob Agrocredi."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27850"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.850
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1464"
+id: "bcb:circular:1464"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1464"
 titulo: "Circular Nº 1.464"
-data_publicacao: "1989-03-22"
+data: "1989-03-22"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe que a parcela relativa às operações de cessão de crédito, realizadas por instituições financeiras com pessoas físicas e pessoas jurídicas de natureza privada, será contingenciada sempre junto as instituições cessionárias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1464"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-03-22"
 ementa: "Dispõe que a parcela relativa às operações de cessão de crédito, realizadas por instituições financeiras com pessoas físicas e pessoas jurídicas de natureza privada, será contingenciada sempre junto as instituições cessionárias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1464"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.464
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6992"
+id: "bcb:comunicado:6992"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6992"
 titulo: "COMUNICADO N. 006992"
-data_publicacao: "1999-10-15"
+data: "1999-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores, o levantamento do gravame de indisponibilidade sobre os bens de ex-administradores da Uniplan Administradora de Consorcios S/C Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6992"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-15"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores, o levantamento do gravame de indisponibilidade sobre os bens de ex-administradores da Uniplan Administradora de Consorcios S/C Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6992"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006992
 

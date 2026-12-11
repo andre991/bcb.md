@@ -1,15 +1,20 @@
 ---
-id: "circular-2710"
+id: "bcb:circular:2710"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2710"
 titulo: "Circular Nº 2.710"
-data_publicacao: "1996-08-16"
+data: "1996-08-16"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo de entrega de declarações do Censo de Capitais Estrangeiros."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2710"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-08-16"
 ementa: "Prorroga o prazo de entrega de declarações do Censo de Capitais Estrangeiros."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2710"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.710
 

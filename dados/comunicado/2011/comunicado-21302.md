@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21302"
+id: "bcb:comunicado:21302"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21302"
 titulo: "COMUNICADO N. 021302"
-data_publicacao: "2011-07-26"
+data: "2011-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Multicred Corretora de Valores e Câmbio S/A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21302"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-07-26"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Multicred Corretora de Valores e Câmbio S/A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21302"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021302
 

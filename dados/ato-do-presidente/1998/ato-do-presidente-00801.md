@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-801"
+id: "bcb:ato-do-presidente:801"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "801"
 titulo: "ATO-PRESI N. 000801"
-data_publicacao: "1998-05-15"
+data: "1998-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do BANCO BRASILEIRO COMERCIAL S.A. (CGC n. 13.004.577/0001-13), com sede em Goiania (GO);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=801"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-05-15"
 ementa: "I - decretar a liquidacao extrajudicial do BANCO BRASILEIRO COMERCIAL S.A. (CGC n. 13.004.577/0001-13), com sede em Goiania (GO);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=801"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000801
 

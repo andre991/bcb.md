@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35860"
+id: "bcb:comunicado:35860"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35860"
 titulo: "Comunicado N° 35.860"
-data_publicacao: "2020-06-26"
+data: "2020-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado do leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35860"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-26"
 ementa: "Divulga o resultado do leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35860"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.860
 

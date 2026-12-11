@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4940"
+id: "bcb:resolucao-cmn:4940"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4940"
 titulo: "Resolução CMN N° 4.940"
-data_publicacao: "2021-08-26"
+data: "2021-08-26"
 orgao: "Conselho Monetário Nacional"
+resumo: "Consolida, em ato normativo único, as normas que dispõem sobre procedimentos de salvaguarda às instituições financeiras à vista do disposto no art. 33 da Lei Complementar nº 101, de 4 de maio 2000, procedimentos para exigir comprovação de cumprimento dos limites e condições para a contratação de operações de crédito, e procedimentos a serem observados para operações realizadas pelas instituições financeiras ao amparo dos §§ 1º, 2º e 3º do art. 65 da Lei Complementar nº 101, de 2000, em atendimento ao Decreto nº 10.139, de 28 de novembro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4940"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-08-26"
 ementa: "Consolida, em ato normativo único, as normas que dispõem sobre procedimentos de salvaguarda às instituições financeiras à vista do disposto no art. 33 da Lei Complementar nº 101, de 4 de maio 2000, procedimentos para exigir comprovação de cumprimento dos limites e condições para a contratação de operações de crédito, e procedimentos a serem observados para operações realizadas pelas instituições financeiras ao amparo dos §§ 1º, 2º e 3º do art. 65 da Lei Complementar nº 101, de 2000, em atendimento ao Decreto nº 10.139, de 28 de novembro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4940"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.940
 

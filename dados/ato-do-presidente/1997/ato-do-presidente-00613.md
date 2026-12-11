@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-613"
+id: "bcb:ato-do-presidente:613"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "613"
 titulo: "ATO-PRESI N. 000613"
-data_publicacao: "1997-01-23"
+data: "1997-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 28.12.95, publicado no Diario Oficial da Uniao de 29.12.95, a COOPERATIVA DE CREDITO RURAL DE TERE- SOPOLIS LTDA. - TERECREDI (CGC n. 36.463.255/0001-38), com sede na cidade de Teresopolis (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=613"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-23"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 28.12.95, publicado no Diario Oficial da Uniao de 29.12.95, a COOPERATIVA DE CREDITO RURAL DE TERE- SOPOLIS LTDA. - TERECREDI (CGC n. 36.463.255/0001-38), com sede na cidade de Teresopolis (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=613"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000613
 

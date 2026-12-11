@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-311"
+id: "bcb:instrucao-normativa-bcb:311"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "311"
 titulo: "Instrução Normativa BCB N° 311"
-data_publicacao: "2022-10-19"
+data: "2022-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos para remessa do Relatório do Conglomerado Prudencial de que tratam a Resolução CMN nº 4.911, de 27 de maio de 2021, e a Resolução BCB nº 146, de 28 de setembro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=311"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-10-19"
 ementa: "Estabelece os procedimentos para remessa do Relatório do Conglomerado Prudencial de que tratam a Resolução CMN nº 4.911, de 27 de maio de 2021, e a Resolução BCB nº 146, de 28 de setembro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=311"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 311
 

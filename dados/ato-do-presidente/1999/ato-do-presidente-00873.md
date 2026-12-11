@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-873"
+id: "bcb:ato-do-presidente:873"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "873"
 titulo: "ATO-PRESI N. 000873"
-data_publicacao: "1999-10-15"
+data: "1999-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do CONSORCIO NACIONAL APIS S/C LTDA.(CNPJ n. 49.134.018/0001-75), com sede em Londrina (PR);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=873"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-15"
 ementa: "I - decretar a liquidacao extrajudicial do CONSORCIO NACIONAL APIS S/C LTDA.(CNPJ n. 49.134.018/0001-75), com sede em Londrina (PR);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=873"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000873
 

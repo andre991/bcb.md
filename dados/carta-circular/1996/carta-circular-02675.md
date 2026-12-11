@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2675"
+id: "bcb:carta-circular:2675"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2675"
 titulo: "Carta Circular Nº 2.675"
-data_publicacao: "1996-08-14"
+data: "1996-08-14"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para envio de informacoes sobre aplicacoes em credito rural e agroindustrial, relativas a posicao de julho de 1996 (Documento n. 24 do Manual de Credito Rural - MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2675"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-08-14"
 ementa: "Prorroga o prazo para envio de informacoes sobre aplicacoes em credito rural e agroindustrial, relativas a posicao de julho de 1996 (Documento n. 24 do Manual de Credito Rural - MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2675"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.675
 

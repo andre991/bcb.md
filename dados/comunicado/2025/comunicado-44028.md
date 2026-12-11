@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44028"
+id: "bcb:comunicado:44028"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44028"
 titulo: "Comunicado N° 44.028"
-data_publicacao: "2025-10-14"
+data: "2025-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44028"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-14"
 ementa: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44028"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.028
 

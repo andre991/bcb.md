@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-699"
+id: "bcb:ato-de-diretor:699"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "699"
 titulo: "Ato de Diretor N° 699"
-data_publicacao: "2026-04-30"
+data: "2026-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Nomear membro para compor Comissão para proceder a inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=699"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-30"
 ementa: "Nomear membro para compor Comissão para proceder a inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=699"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 699
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3765"
+id: "bcb:carta-circular:3765"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3765"
 titulo: "Carta Circular N° 3.765"
-data_publicacao: "2016-04-26"
+data: "2016-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Carta Circular nº 3.316, de 30 de abril de 2008, que detalha a composição do Indicador de Exposição ao Risco Operacional (IE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3765"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-04-26"
 ementa: "Altera a Carta Circular nº 3.316, de 30 de abril de 2008, que detalha a composição do Indicador de Exposição ao Risco Operacional (IE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3765"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.765
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-201"
+id: "bcb:resolucao-bcb:201"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "201"
 titulo: "Resolução BCB N° 201"
-data_publicacao: "2022-03-11"
+data: "2022-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a metodologia facultativa simplificada para apuração do requerimento mínimo de Patrimônio de Referência Simplificado (PRS5) para os conglomerados prudenciais classificados como do Tipo 3, sobre os requisitos para opção por essa metodologia e sobre a estrutura simplificada de gerenciamento contínuo de riscos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=201"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-11"
 ementa: "Dispõe sobre a metodologia facultativa simplificada para apuração do requerimento mínimo de Patrimônio de Referência Simplificado (PRS5) para os conglomerados prudenciais classificados como do Tipo 3, sobre os requisitos para opção por essa metodologia e sobre a estrutura simplificada de gerenciamento contínuo de riscos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=201"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 201
 

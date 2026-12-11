@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1627"
+id: "bcb:resolucao:1627"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1627"
 titulo: "Resolução Nº 1.627"
-data_publicacao: "1989-08-24"
+data: "1989-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "CONTINGENCIAMENTO DO CREDITO AO SETOR PUBLICO - EXCEPCIONALIZACAO DE FINANCIAMENTOS DO BNDES - BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO E SOCIAL COM RECURSOS DO FUNDO DE MARINHA MERCANTE (FMM) - ALTERACAO DO ITEM III DA RESOLUCAO 1469, DE 21/03/88, COM A NOVA REDACAO DADA PELAS RESOLUCOES 1544, DE 22/12/88 E 1610, DE 23/06/89."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1627"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-08-24"
 ementa: "CONTINGENCIAMENTO DO CREDITO AO SETOR PUBLICO - EXCEPCIONALIZACAO DE FINANCIAMENTOS DO BNDES - BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO E SOCIAL COM RECURSOS DO FUNDO DE MARINHA MERCANTE (FMM) - ALTERACAO DO ITEM III DA RESOLUCAO 1469, DE 21/03/88, COM A NOVA REDACAO DADA PELAS RESOLUCOES 1544, DE 22/12/88 E 1610, DE 23/06/89."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1627"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.627
 

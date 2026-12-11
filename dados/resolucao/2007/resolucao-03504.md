@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3504"
+id: "bcb:resolucao:3504"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3504"
 titulo: "Resolução Nº 3.504"
-data_publicacao: "2007-10-26"
+data: "2007-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha de crédito especial, com subvenção econômica pela União, para financiamentos e empréstimos a empresas dos setores de pedras ornamentais; beneficiamento de madeira; beneficiamento de couro; calçados e artefatos de couro; de têxteis; de confecção, inclusive linha lar, e de móveis de madeira."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3504"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-10-26"
 ementa: "Institui linha de crédito especial, com subvenção econômica pela União, para financiamentos e empréstimos a empresas dos setores de pedras ornamentais; beneficiamento de madeira; beneficiamento de couro; calçados e artefatos de couro; de têxteis; de confecção, inclusive linha lar, e de móveis de madeira."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3504"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.504
 

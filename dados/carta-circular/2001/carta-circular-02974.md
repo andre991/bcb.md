@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2974"
+id: "bcb:carta-circular:2974"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2974"
 titulo: "Carta Circular Nº 2.974"
-data_publicacao: "2001-09-12"
+data: "2001-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga normativos da area de cambio"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2974"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-09-12"
 ementa: "Revoga normativos da area de cambio"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2974"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.974
 

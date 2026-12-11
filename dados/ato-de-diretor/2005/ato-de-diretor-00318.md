@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-318"
+id: "bcb:ato-de-diretor:318"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "318"
 titulo: "ATO-DE-DIRETOR N. 000318"
-data_publicacao: "2005-10-20"
+data: "2005-10-20"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 20 (vinte) dias, o prazo para conclusão do inquérito procedido na ARARANGUAENSE ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. - Em liquidação extrajudicial (CNPJ 81.545.550/0001-98), com sede em Criciúma (SC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=318"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-10-20"
 ementa: "prorrogar, por 20 (vinte) dias, o prazo para conclusão do inquérito procedido na ARARANGUAENSE ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. - Em liquidação extrajudicial (CNPJ 81.545.550/0001-98), com sede em Criciúma (SC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=318"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000318
 

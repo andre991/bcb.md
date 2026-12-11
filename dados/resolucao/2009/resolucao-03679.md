@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3679"
+id: "bcb:resolucao:3679"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3679"
 titulo: "Resolução Nº 3.679"
-data_publicacao: "2009-01-29"
+data: "2009-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta os arts. 24, 25 e 26 da Lei n° 11.775, de 17 de setembro de 2008, e revoga a Resolução nº 3.580, de 29 de maio de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3679"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-01-29"
 ementa: "Regulamenta os arts. 24, 25 e 26 da Lei n° 11.775, de 17 de setembro de 2008, e revoga a Resolução nº 3.580, de 29 de maio de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3679"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.679
 

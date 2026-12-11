@@ -1,15 +1,20 @@
 ---
-id: "resolucao-220"
+id: "bcb:resolucao:220"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "220"
 titulo: "Resolução Nº 220"
-data_publicacao: "1972-05-10"
+data: "1972-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "IMPLANTACAO DO REGULAMENTO PARA A AUDITORIA DOS DEMONSTRATIVOS CONTABEIS DAS EMPRESAS REGISTRADAS NO BANCO CENTRAL E PARA O REGISTRO DE AUDITORES INDEPENDENTES - REVOGACAO DA RESOLUCAO 07, DE 13/09/65."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=220"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-05-10"
 ementa: "IMPLANTACAO DO REGULAMENTO PARA A AUDITORIA DOS DEMONSTRATIVOS CONTABEIS DAS EMPRESAS REGISTRADAS NO BANCO CENTRAL E PARA O REGISTRO DE AUDITORES INDEPENDENTES - REVOGACAO DA RESOLUCAO 07, DE 13/09/65."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=220"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 220
 

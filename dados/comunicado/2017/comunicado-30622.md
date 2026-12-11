@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30622"
+id: "bcb:comunicado:30622"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30622"
 titulo: "Comunicado N° 30.622"
-data_publicacao: "2017-04-11"
+data: "2017-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito dos Produtores Rurais e Empresários do Interior Paulista Sicoob Cocred."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30622"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-04-11"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito dos Produtores Rurais e Empresários do Interior Paulista Sicoob Cocred."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30622"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.622
 

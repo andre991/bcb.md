@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25723"
+id: "bcb:comunicado:25723"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25723"
 titulo: "Comunicado Nº 25.723"
-data_publicacao: "2014-04-29"
+data: "2014-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 5 de maio de 2014, a autorização para operar no mercado de câmbio detida pela América Exchange Tur Agência de Turismo Ltda. perderá a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25723"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-29"
 ementa: "Divulga que, em 5 de maio de 2014, a autorização para operar no mercado de câmbio detida pela América Exchange Tur Agência de Turismo Ltda. perderá a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25723"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.723
 

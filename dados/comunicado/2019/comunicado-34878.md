@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34878"
+id: "bcb:comunicado:34878"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34878"
 titulo: "Comunicado N° 34.878"
-data_publicacao: "2019-12-12"
+data: "2019-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34878"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-12"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34878"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.878
 

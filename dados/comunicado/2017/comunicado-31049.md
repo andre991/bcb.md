@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31049"
+id: "bcb:comunicado:31049"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31049"
 titulo: "Comunicado N° 31.049"
-data_publicacao: "2017-08-01"
+data: "2017-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Chloe DTVM Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31049"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-08-01"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Chloe DTVM Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31049"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.049
 

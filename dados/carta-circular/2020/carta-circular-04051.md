@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4051"
+id: "bcb:carta-circular:4051"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4051"
 titulo: "Carta Circular N° 4.051"
-data_publicacao: "2020-05-14"
+data: "2020-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a remessa de demonstrações financeiras individuais e consolidadas, anuais, semestrais e intermediárias, em forma de dados abertos, para fins de constituição da Central de Demonstrações Financeiras do Sistema Financeiro Nacional, de que trata a Circular nº 3.964, de 25 de setembro de 2019 e a Carta Circular nº 3.981, de 25 de outubro de 2019."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4051"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-14"
 ementa: "Dispõe sobre a remessa de demonstrações financeiras individuais e consolidadas, anuais, semestrais e intermediárias, em forma de dados abertos, para fins de constituição da Central de Demonstrações Financeiras do Sistema Financeiro Nacional, de que trata a Circular nº 3.964, de 25 de setembro de 2019 e a Carta Circular nº 3.981, de 25 de outubro de 2019."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4051"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.051
 

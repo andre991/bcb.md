@@ -1,15 +1,20 @@
 ---
-id: "circular-252"
+id: "bcb:circular:252"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "252"
 titulo: "Circular Nº 252"
-data_publicacao: "1975-05-08"
+data: "1975-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUI ROTEIRO PARA INSTRUCAO DOS PROCESSOS DE INTERESSE DAS SOCIEDADES DE INVESTIMENTO DE QUE TRATA A RESOLUCAO 323, DE 08/05/75."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=252"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-05-08"
 ementa: "INSTITUI ROTEIRO PARA INSTRUCAO DOS PROCESSOS DE INTERESSE DAS SOCIEDADES DE INVESTIMENTO DE QUE TRATA A RESOLUCAO 323, DE 08/05/75."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=252"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 252
 

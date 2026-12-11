@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10464"
+id: "bcb:comunicado:10464"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10464"
 titulo: "COMUNICADO N. 010464"
-data_publicacao: "2002-11-29"
+data: "2002-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas para cargos de orgaos estatutarios de instituições financeiras e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10464"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-11-29"
 ementa: "Divulga nomes aprovados de pessoas eleitas para cargos de orgaos estatutarios de instituições financeiras e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10464"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010464
 

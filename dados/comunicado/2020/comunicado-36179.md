@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36179"
+id: "bcb:comunicado:36179"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36179"
 titulo: "Comunicado N° 36.179"
-data_publicacao: "2020-09-16"
+data: "2020-09-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36179"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-09-16"
 ementa: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36179"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.179
 

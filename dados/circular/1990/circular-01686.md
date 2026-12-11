@@ -1,15 +1,20 @@
 ---
-id: "circular-1686"
+id: "bcb:circular:1686"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1686"
 titulo: "Circular Nº 1.686"
-data_publicacao: "1990-04-20"
+data: "1990-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA DECISÃO DA DIRETORIA, RELACIONADA A DEPÓSITOS NOS TERMOS DA RESOLUÇÃO Nº 1564, DE 16.01.89."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1686"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-20"
 ementa: "DIVULGA DECISÃO DA DIRETORIA, RELACIONADA A DEPÓSITOS NOS TERMOS DA RESOLUÇÃO Nº 1564, DE 16.01.89."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1686"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.686
 

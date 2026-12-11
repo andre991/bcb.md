@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4908"
+id: "bcb:resolucao-cmn:4908"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4908"
 titulo: "Resolução CMN N° 4.908"
-data_publicacao: "2021-04-29"
+data: "2021-04-29"
 orgao: "Conselho Monetário Nacional"
+resumo: "Autoriza a prorrogação de parcelas dos financiamentos realizados com recursos do Fundo Constitucional de Financiamento do Norte (FNO), do Fundo Constitucional de Financiamento do Nordeste (FNE) e do Fundo Constitucional de Financiamento do Centro- Oeste (FCO) para atender os setores e atividades mais afetados pela pandemia da Covid-19."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4908"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-04-29"
 ementa: "Autoriza a prorrogação de parcelas dos financiamentos realizados com recursos do Fundo Constitucional de Financiamento do Norte (FNO), do Fundo Constitucional de Financiamento do Nordeste (FNE) e do Fundo Constitucional de Financiamento do Centro- Oeste (FCO) para atender os setores e atividades mais afetados pela pandemia da Covid-19."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4908"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.908
 

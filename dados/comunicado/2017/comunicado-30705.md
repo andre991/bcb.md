@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30705"
+id: "bcb:comunicado:30705"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30705"
 titulo: "Comunicado N° 30.705"
-data_publicacao: "2017-05-05"
+data: "2017-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Crediare S.A. Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30705"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-05-05"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Crediare S.A. Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30705"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.705
 

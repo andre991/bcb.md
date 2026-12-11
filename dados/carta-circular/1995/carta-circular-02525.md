@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2525"
+id: "bcb:carta-circular:2525"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2525"
 titulo: "Carta Circular Nº 2.525"
-data_publicacao: "1995-01-05"
+data: "1995-01-05"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre o alcance das disposicoes da Circular n. 2.511, de 02.12.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2525"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-05"
 ementa: "Esclarece sobre o alcance das disposicoes da Circular n. 2.511, de 02.12.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2525"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.525
 

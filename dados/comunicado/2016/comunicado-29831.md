@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29831"
+id: "bcb:comunicado:29831"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29831"
 titulo: "Comunicado N° 29.831"
-data_publicacao: "2016-08-17"
+data: "2016-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 16 de agosto de 2016"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29831"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-08-17"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 16 de agosto de 2016"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29831"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.831
 

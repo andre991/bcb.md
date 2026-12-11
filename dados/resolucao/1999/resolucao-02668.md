@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2668"
+id: "bcb:resolucao:2668"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2668"
 titulo: "Resolução Nº 2.668"
-data_publicacao: "1999-11-25"
+data: "1999-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 2.653, de 1999, que estabelece as regras para o contingenciamento do crédito ao setor público."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2668"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-25"
 ementa: "Altera a Resolução nº 2.653, de 1999, que estabelece as regras para o contingenciamento do crédito ao setor público."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2668"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.668
 

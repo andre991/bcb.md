@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4628"
+id: "bcb:resolucao:4628"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4628"
 titulo: "Resolução N° 4.628"
-data_publicacao: "2018-01-25"
+data: "2018-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta o inciso II do art. 5º-C da Lei nº 10.260, de 12 de julho de 2001, de que trata o Fundo de Financiamento Estudantil (FIES), com a finalidade de estabelecer a forma de definição da taxa de juros real igual a zero."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4628"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-01-25"
 ementa: "Regulamenta o inciso II do art. 5º-C da Lei nº 10.260, de 12 de julho de 2001, de que trata o Fundo de Financiamento Estudantil (FIES), com a finalidade de estabelecer a forma de definição da taxa de juros real igual a zero."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4628"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.628
 

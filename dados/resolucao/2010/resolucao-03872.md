@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3872"
+id: "bcb:resolucao:3872"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3872"
 titulo: "Resolução Nº 3.872"
-data_publicacao: "2010-06-22"
+data: "2010-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece prazos e disposições complementares para a efetivação do contido no § 2º do art. 3º da Lei nº 11.775, de 17 de setembro de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3872"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-22"
 ementa: "Estabelece prazos e disposições complementares para a efetivação do contido no § 2º do art. 3º da Lei nº 11.775, de 17 de setembro de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3872"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.872
 

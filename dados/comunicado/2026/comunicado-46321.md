@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46321"
+id: "bcb:comunicado:46321"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46321"
 titulo: "Comunicado N° 46.321"
-data_publicacao: "2026-11-18"
+data: "2026-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46321"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-11-18"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46321"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.321
 

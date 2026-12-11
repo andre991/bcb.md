@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6271"
+id: "bcb:comunicado:6271"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6271"
 titulo: "COMUNICADO N. 006271"
-data_publicacao: "1998-07-15"
+data: "1998-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos a serem adotados quando da constituicao de fundos de in- vestimentos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6271"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-07-15"
 ementa: "Divulga procedimentos a serem adotados quando da constituicao de fundos de in- vestimentos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6271"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006271
 

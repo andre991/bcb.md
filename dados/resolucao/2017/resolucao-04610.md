@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4610"
+id: "bcb:resolucao:4610"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4610"
 titulo: "Resolução N° 4.610"
-data_publicacao: "2017-11-30"
+data: "2017-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Define limite global anual para contratação de operações de crédito com órgãos e entidades do setor público em 2018 a ser observado pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4610"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-11-30"
 ementa: "Define limite global anual para contratação de operações de crédito com órgãos e entidades do setor público em 2018 a ser observado pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4610"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.610
 

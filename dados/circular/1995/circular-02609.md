@@ -1,15 +1,20 @@
 ---
-id: "circular-2609"
+id: "bcb:circular:2609"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2609"
 titulo: "Circular Nº 2.609"
-data_publicacao: "1995-08-31"
+data: "1995-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Especifica operações não sujeitas ao disposto nos arts. 1º da Resolução nº 2.118, de 19.10.94, e 1º e 2º da Circular nº 2.499, de 20.10.94, e dispõe sobre a renegociação de operações de crédito vencidas até 31.07.95."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2609"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-31"
 ementa: "Especifica operações não sujeitas ao disposto nos arts. 1º da Resolução nº 2.118, de 19.10.94, e 1º e 2º da Circular nº 2.499, de 20.10.94, e dispõe sobre a renegociação de operações de crédito vencidas até 31.07.95."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2609"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.609
 

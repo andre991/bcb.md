@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2221"
+id: "bcb:comunicado:2221"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2221"
 titulo: "COMUNICADO N. 002221"
-data_publicacao: "1990-11-05"
+data: "1990-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O EXTRAVIO DE CERTIFICADOS"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2221"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-05"
 ementa: "COMUNICA O EXTRAVIO DE CERTIFICADOS"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2221"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002221
 

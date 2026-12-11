@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5796"
+id: "bcb:comunicado:5796"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5796"
 titulo: "COMUNICADO N. 005796"
-data_publicacao: "1997-09-09"
+data: "1997-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre os procedimentos a se- rem observados nos casos de participa- cao estrangeira no capital das insti- tuicoes integrantes do Sistema Finan- ceiro Nacional."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5796"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-09"
 ementa: "Esclarece sobre os procedimentos a se- rem observados nos casos de participa- cao estrangeira no capital das insti- tuicoes integrantes do Sistema Finan- ceiro Nacional."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5796"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005796
 

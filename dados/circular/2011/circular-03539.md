@@ -1,15 +1,20 @@
 ---
-id: "circular-3539"
+id: "bcb:circular:3539"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3539"
 titulo: "Circular Nº 3.539"
-data_publicacao: "2011-06-02"
+data: "2011-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os arts. 8º e 9º do Regulamento anexo à Circular nº 3.057, de 31 de agosto de 2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3539"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-02"
 ementa: "Altera os arts. 8º e 9º do Regulamento anexo à Circular nº 3.057, de 31 de agosto de 2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3539"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.539
 

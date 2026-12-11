@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2028"
+id: "bcb:comunicado:2028"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2028"
 titulo: "COMUNICADO N. 002028"
-data_publicacao: "1990-02-20"
+data: "1990-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O DESBLOQUEIO DAS CONTAS COR- RENTES, DO DESCONTO DE TITULOS CONSTITU- TIVOS DE DIVIDAS ATIVAS E DOS INVESTI- MENTOS MOBILIARIOS, PELO ENCERRAMENTO DA FALENCIA DA FIRMA MAPPI DO BRASIL S/A - INDUSTRIAS FARMACEUTICAS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2028"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-02-20"
 ementa: "COMUNICA O DESBLOQUEIO DAS CONTAS COR- RENTES, DO DESCONTO DE TITULOS CONSTITU- TIVOS DE DIVIDAS ATIVAS E DOS INVESTI- MENTOS MOBILIARIOS, PELO ENCERRAMENTO DA FALENCIA DA FIRMA MAPPI DO BRASIL S/A - INDUSTRIAS FARMACEUTICAS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2028"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002028
 

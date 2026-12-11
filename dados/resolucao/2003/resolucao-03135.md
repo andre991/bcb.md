@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3135"
+id: "bcb:resolucao:3135"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3135"
 titulo: "Resolução Nº 3.135"
-data_publicacao: "2003-10-31"
+data: "2003-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prazo e condições para pagamento das dívidas vencidas de financiamentos formalizados ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), com risco da União."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3135"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-10-31"
 ementa: "Dispõe sobre prazo e condições para pagamento das dívidas vencidas de financiamentos formalizados ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), com risco da União."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3135"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.135
 

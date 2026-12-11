@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-64"
+id: "bcb:instrucao-normativa-bcb:64"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "64"
 titulo: "Instrução Normativa BCB N° 64"
-data_publicacao: "2020-12-23"
+data: "2020-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 4, de 10 de agosto de 2020, que estabelece os procedimentos para a prestação de informações relativas ao direcionamento dos recursos captados em depósitos de poupança, de que trata a Resolução CMN nº 4.676, de 31 de julho de 2018."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=64"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-23"
 ementa: "Altera a Instrução Normativa BCB nº 4, de 10 de agosto de 2020, que estabelece os procedimentos para a prestação de informações relativas ao direcionamento dos recursos captados em depósitos de poupança, de que trata a Resolução CMN nº 4.676, de 31 de julho de 2018."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=64"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 64
 

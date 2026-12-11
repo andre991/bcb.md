@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4524"
+id: "bcb:comunicado:4524"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4524"
 titulo: "COMUNICADO N. 004524"
-data_publicacao: "1995-03-29"
+data: "1995-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Lancamento da moeda comemorativa dos 30 Anos do Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4524"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-29"
 ementa: "Lancamento da moeda comemorativa dos 30 Anos do Banco Central do Brasil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4524"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004524
 

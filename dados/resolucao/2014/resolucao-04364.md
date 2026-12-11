@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4364"
+id: "bcb:resolucao:4364"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4364"
 titulo: "Resolução Nº 4.364"
-data_publicacao: "2014-08-28"
+data: "2014-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta o disposto na Seção 17 (Créditos para os Beneficiários do PNCF e do PNRA), e suas remissões correlatas, do Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura Familiar - Pronaf) do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4364"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-08-28"
 ementa: "Ajusta o disposto na Seção 17 (Créditos para os Beneficiários do PNCF e do PNRA), e suas remissões correlatas, do Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura Familiar - Pronaf) do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4364"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.364
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-417"
+id: "bcb:instrucao-normativa-bcb:417"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "417"
 titulo: "Instrução Normativa BCB N° 417"
-data_publicacao: "2023-10-25"
+data: "2023-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece normas e condições para atuação de servidores no desempenho eventual de atividades com percepção da Gratificação por Encargo de Curso ou Concurso de que trata o art. 76-A da Lei nº 8.112, de 11 de dezembro de 1990."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=417"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-10-25"
 ementa: "Estabelece normas e condições para atuação de servidores no desempenho eventual de atividades com percepção da Gratificação por Encargo de Curso ou Concurso de que trata o art. 76-A da Lei nº 8.112, de 11 de dezembro de 1990."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=417"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 417
 

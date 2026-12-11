@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1499"
+id: "bcb:resolucao:1499"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1499"
 titulo: "Resolução Nº 1.499"
-data_publicacao: "1988-07-27"
+data: "1988-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece limites de endividamento para as Sociedades de Crédito Imobiliário."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1499"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-07-27"
 ementa: "Estabelece limites de endividamento para as Sociedades de Crédito Imobiliário."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1499"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.499
 

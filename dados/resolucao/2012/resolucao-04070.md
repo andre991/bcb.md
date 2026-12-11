@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4070"
+id: "bcb:resolucao:4070"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4070"
 titulo: "Resolução Nº 4.070"
-data_publicacao: "2012-04-26"
+data: "2012-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a prorrogação e a renegociação de operações de crédito contratadas com recursos administrados pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES), no âmbito do Programa de Sustentação de Investimentos (PSI), por produtores rurais que tiveram prejuízos em decorrência de adversidades climáticas nas regiões Sul, Nordeste e Norte."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4070"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-26"
 ementa: "Autoriza a prorrogação e a renegociação de operações de crédito contratadas com recursos administrados pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES), no âmbito do Programa de Sustentação de Investimentos (PSI), por produtores rurais que tiveram prejuízos em decorrência de adversidades climáticas nas regiões Sul, Nordeste e Norte."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4070"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.070
 

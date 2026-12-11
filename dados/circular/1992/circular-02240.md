@@ -1,15 +1,20 @@
 ---
-id: "circular-2240"
+id: "bcb:circular:2240"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2240"
 titulo: "Circular Nº 2.240"
-data_publicacao: "1992-10-07"
+data: "1992-10-07"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE ACERCA DO CUMPRIMENTO DO LIMITE DE DIVERSIFICAÇÃO DE RISCO A QUE ESTÃO SUJEITAS AS INSTITUIÇÕES FINANCEIRAS E DEMAIS INSTITUIÇÕES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2240"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-10-07"
 ementa: "DISPÕE ACERCA DO CUMPRIMENTO DO LIMITE DE DIVERSIFICAÇÃO DE RISCO A QUE ESTÃO SUJEITAS AS INSTITUIÇÕES FINANCEIRAS E DEMAIS INSTITUIÇÕES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2240"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.240
 

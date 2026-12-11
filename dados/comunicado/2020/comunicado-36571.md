@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36571"
+id: "bcb:comunicado:36571"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36571"
 titulo: "Comunicado N° 36.571"
-data_publicacao: "2020-12-28"
+data: "2020-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Inter S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36571"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-28"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Inter S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36571"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.571
 

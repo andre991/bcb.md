@@ -1,15 +1,20 @@
 ---
-id: "circular-1161"
+id: "bcb:circular:1161"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1161"
 titulo: "Circular Nº 1.161"
-data_publicacao: "1987-04-24"
+data: "1987-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA FINANCEIRO DA HABITACAO - IMOVEIS USADOS - IMOVEIS COM MAIS DE 180 DIAS DE HABITE-SE - VALOR MAXIMO DE FINANCIAMENTO - PRAZO MAXIMO DE FINANCIAMENTO - COMPROMETIMENTO DE RENDA. PROPOE QUE SEJAM BAIXADOS NORMATIVOS DISCIPLINANDO AS CONDICOES DE FINANCIAMENTO PARA A COMERCIALIZACAO DE IMOVEIS, ESTABELECIDAS PARA O SISTEMA FINANCEIRO DA HABITACAO (SFH)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1161"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-04-24"
 ementa: "SISTEMA FINANCEIRO DA HABITACAO - IMOVEIS USADOS - IMOVEIS COM MAIS DE 180 DIAS DE HABITE-SE - VALOR MAXIMO DE FINANCIAMENTO - PRAZO MAXIMO DE FINANCIAMENTO - COMPROMETIMENTO DE RENDA. PROPOE QUE SEJAM BAIXADOS NORMATIVOS DISCIPLINANDO AS CONDICOES DE FINANCIAMENTO PARA A COMERCIALIZACAO DE IMOVEIS, ESTABELECIDAS PARA O SISTEMA FINANCEIRO DA HABITACAO (SFH)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1161"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.161
 

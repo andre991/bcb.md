@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19799"
+id: "bcb:comunicado:19799"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19799"
 titulo: "COMUNICADO N. 019799"
-data_publicacao: "2010-06-09"
+data: "2010-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 10 de junho de 2010."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19799"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-09"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 10 de junho de 2010."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19799"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019799
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7466"
+id: "bcb:comunicado:7466"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7466"
 titulo: "COMUNICADO N. 007466"
-data_publicacao: "2000-04-20"
+data: "2000-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o lancamento de cedula de circulacao comum, no valor de dez reais, em comemoracao aos 500 Anos do Descobrimento do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7466"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-04-20"
 ementa: "Divulga o lancamento de cedula de circulacao comum, no valor de dez reais, em comemoracao aos 500 Anos do Descobrimento do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7466"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007466
 

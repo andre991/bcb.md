@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36500"
+id: "bcb:comunicado:36500"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36500"
 titulo: "Comunicado N° 36.500"
-data_publicacao: "2020-12-09"
+data: "2020-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica atualização na versão 5.01 do Catálogo de Serviços do SFN"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36500"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-09"
 ementa: "Comunica atualização na versão 5.01 do Catálogo de Serviços do SFN"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36500"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.500
 

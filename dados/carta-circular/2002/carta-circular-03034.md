@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3034"
+id: "bcb:carta-circular:3034"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3034"
 titulo: "Carta Circular Nº 3.034"
-data_publicacao: "2002-08-19"
+data: "2002-08-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos relativos ao cumprimento e à consulta à exigibilidade adicional sobre depósitos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3034"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-19"
 ementa: "Divulga procedimentos relativos ao cumprimento e à consulta à exigibilidade adicional sobre depósitos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3034"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.034
 

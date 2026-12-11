@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2984"
+id: "bcb:carta-circular:2984"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2984"
 titulo: "Carta Circular Nº 2.984"
-data_publicacao: "2001-11-07"
+data: "2001-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "Cria fases intermediarias para os testes previstos na Circular 3060, de 20 de setembro de 2001 e da outras providencias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2984"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-11-07"
 ementa: "Cria fases intermediarias para os testes previstos na Circular 3060, de 20 de setembro de 2001 e da outras providencias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2984"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.984
 

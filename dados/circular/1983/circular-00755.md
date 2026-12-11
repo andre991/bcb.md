@@ -1,15 +1,20 @@
 ---
-id: "circular-755"
+id: "bcb:circular:755"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "755"
 titulo: "Circular Nº 755"
-data_publicacao: "1983-01-11"
+data: "1983-01-11"
 orgao: "Banco Central do Brasil"
+resumo: "POSTO AVANCADO DE CREDITO RURAL (PACRE) - PROPOSTA DE ALTERACAO DAS NORMAS EM VIGOR PARA CRIACAO, CONCESSAO E FUNCIONAMENTO DOS PACRES - LOCALIZACAO E AQUISICAO DE INFORMACOES DETALHADAS SOBRE A LOCALIDADE ONDE E PLEITEADA SUA INSTALACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=755"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-01-11"
 ementa: "POSTO AVANCADO DE CREDITO RURAL (PACRE) - PROPOSTA DE ALTERACAO DAS NORMAS EM VIGOR PARA CRIACAO, CONCESSAO E FUNCIONAMENTO DOS PACRES - LOCALIZACAO E AQUISICAO DE INFORMACOES DETALHADAS SOBRE A LOCALIDADE ONDE E PLEITEADA SUA INSTALACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=755"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 755
 

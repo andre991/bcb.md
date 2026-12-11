@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1511"
+id: "bcb:resolucao:1511"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1511"
 titulo: "Resolução Nº 1.511"
-data_publicacao: "1988-08-30"
+data: "1988-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "PRAZOS MINIMOS DE PAGAMENTO NAS IMPORTACOES - CARTEIRA DECOMERCIO EXTERIOR (CACEX) DO BANCO DO BRASIL S/A - AUTORIZAR, EM CASOS EXCEPCIONAIS OU COMPROVADA URGENCIA, IMPORTACOES QUE NAO ATENDAM AS DISPOSICOES DA RESOLUCAO 1485, DE 25/05/88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1511"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-08-30"
 ementa: "PRAZOS MINIMOS DE PAGAMENTO NAS IMPORTACOES - CARTEIRA DECOMERCIO EXTERIOR (CACEX) DO BANCO DO BRASIL S/A - AUTORIZAR, EM CASOS EXCEPCIONAIS OU COMPROVADA URGENCIA, IMPORTACOES QUE NAO ATENDAM AS DISPOSICOES DA RESOLUCAO 1485, DE 25/05/88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1511"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.511
 

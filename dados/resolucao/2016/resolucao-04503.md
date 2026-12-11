@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4503"
+id: "bcb:resolucao:4503"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4503"
 titulo: "Resolução N° 4.503"
-data_publicacao: "2016-06-30"
+data: "2016-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Define os encargos financeiros e o bônus de adimplência das operações rurais realizadas com recursos dos Fundos Constitucionais de Financiamento para o período de 1º de julho de 2016 a 30 de junho de 2017."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4503"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-06-30"
 ementa: "Define os encargos financeiros e o bônus de adimplência das operações rurais realizadas com recursos dos Fundos Constitucionais de Financiamento para o período de 1º de julho de 2016 a 30 de junho de 2017."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4503"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.503
 

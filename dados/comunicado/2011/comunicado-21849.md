@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21849"
+id: "bcb:comunicado:21849"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21849"
 titulo: "COMUNICADO N. 021849"
-data_publicacao: "2011-12-29"
+data: "2011-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Ca- tálogo de Mensagens e de Arquivos da RSFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21849"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-29"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Ca- tálogo de Mensagens e de Arquivos da RSFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21849"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021849
 

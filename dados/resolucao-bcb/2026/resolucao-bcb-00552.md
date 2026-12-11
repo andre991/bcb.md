@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-552"
+id: "bcb:resolucao-bcb:552"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "552"
 titulo: "Resolução BCB N° 552"
-data_publicacao: "2026-03-03"
+data: "2026-03-03"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Resoluções BCB ns. 28, de 23 de outubro de 2020; 51, de 16 de dezembro de 2020; 65, de 26 de janeiro de 2021; 85, de 8 de abril de 2021; 93, de 6 de maio de 2021; 155, de 14 de outubro de 2021; 260, de 22 de novembro de 2022; 343, de 4 de outubro de 2023; e 432, de 13 de novembro de 2024, para incluir em seus escopos de aplicação as sociedades prestadoras de serviços de ativos virtuais autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=552"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-03"
 ementa: "Altera as Resoluções BCB ns. 28, de 23 de outubro de 2020; 51, de 16 de dezembro de 2020; 65, de 26 de janeiro de 2021; 85, de 8 de abril de 2021; 93, de 6 de maio de 2021; 155, de 14 de outubro de 2021; 260, de 22 de novembro de 2022; 343, de 4 de outubro de 2023; e 432, de 13 de novembro de 2024, para incluir em seus escopos de aplicação as sociedades prestadoras de serviços de ativos virtuais autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=552"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 552
 

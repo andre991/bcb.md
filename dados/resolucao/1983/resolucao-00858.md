@@ -1,15 +1,20 @@
 ---
-id: "resolucao-858"
+id: "bcb:resolucao:858"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "858"
 titulo: "Resolução Nº 858"
-data_publicacao: "1983-09-15"
+data: "1983-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - IMPORTACAO DE GRAO, FARELO E OLEO BRUTO DE SOJA - REDUCAO PARA ZERO DA ALIQUOTA DO IOF - IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS INCIDENTE NA LIQUIDACAO DAS OPERACOES DE CAMBIO DESTAS IMPORTACOES DESTINADAS A COMPLEMENTAR A OFERTA NACIONAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=858"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-09-15"
 ementa: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - IMPORTACAO DE GRAO, FARELO E OLEO BRUTO DE SOJA - REDUCAO PARA ZERO DA ALIQUOTA DO IOF - IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS INCIDENTE NA LIQUIDACAO DAS OPERACOES DE CAMBIO DESTAS IMPORTACOES DESTINADAS A COMPLEMENTAR A OFERTA NACIONAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=858"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 858
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3534"
+id: "bcb:resolucao:3534"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3534"
 titulo: "Resolução Nº 3.534"
-data_publicacao: "2008-01-31"
+data: "2008-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Define termos relacionados aos instrumentos financeiros, para fins de registro contábil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3534"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-01-31"
 ementa: "Define termos relacionados aos instrumentos financeiros, para fins de registro contábil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3534"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.534
 

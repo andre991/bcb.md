@@ -1,15 +1,20 @@
 ---
-id: "circular-2865"
+id: "bcb:circular:2865"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2865"
 titulo: "Circular Nº 2.865"
-data_publicacao: "1999-02-25"
+data: "1999-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a obtenção de autorização para a representação, no País, de instituições financeiras ou assemelhadas sediadas no exterior."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2865"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-02-25"
 ementa: "Estabelece procedimentos para a obtenção de autorização para a representação, no País, de instituições financeiras ou assemelhadas sediadas no exterior."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2865"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.865
 

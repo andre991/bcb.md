@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15652"
+id: "bcb:comunicado:15652"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15652"
 titulo: "COMUNICADO N. 015652"
-data_publicacao: "2007-05-03"
+data: "2007-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de Financeira Alfa S.A. - Crédito, Financiamento e Investimentos"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15652"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-05-03"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de Financeira Alfa S.A. - Crédito, Financiamento e Investimentos"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15652"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015652
 

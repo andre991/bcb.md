@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2319"
+id: "bcb:carta-circular:2319"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2319"
 titulo: "Carta Circular Nº 2.319"
-data_publicacao: "1992-09-15"
+data: "1992-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE A UTILIZACAO DE TAXAS PRATICADAS EM DEPOSITOS INTERFINANCEIROS COMO REFERENCIAL EM OPERACOES CONTRATADAS A TAXAS FLUTUANTES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2319"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-15"
 ementa: "ESCLARECE SOBRE A UTILIZACAO DE TAXAS PRATICADAS EM DEPOSITOS INTERFINANCEIROS COMO REFERENCIAL EM OPERACOES CONTRATADAS A TAXAS FLUTUANTES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2319"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.319
 

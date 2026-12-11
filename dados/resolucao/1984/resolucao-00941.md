@@ -1,15 +1,20 @@
 ---
-id: "resolucao-941"
+id: "bcb:resolucao:941"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "941"
 titulo: "Resolução Nº 941"
-data_publicacao: "1984-08-21"
+data: "1984-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS A PRAZO FIXO - PRAZO MINIMO DE VENCIMENTO - FIXA EM 180 DIAS, O PRAZO PARA RECEBIMENTO PELOS BANCOS COMERCIAIS, BANCOS DE INVESTIMENTO, BANCOS DE DESENVOLVIMENTO E PELO BANCO DO BRASIL S/A, DE DEPOSITOS COM OU SEM EMISSAO DE CERTIFICADO - ALTERACAO DO ITEM I DA RESOLUCAO 916, DE 14/05/84 - REVOGACAO DA RESOLUCAO 894, DE 13/01/84."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=941"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-08-21"
 ementa: "DEPOSITOS A PRAZO FIXO - PRAZO MINIMO DE VENCIMENTO - FIXA EM 180 DIAS, O PRAZO PARA RECEBIMENTO PELOS BANCOS COMERCIAIS, BANCOS DE INVESTIMENTO, BANCOS DE DESENVOLVIMENTO E PELO BANCO DO BRASIL S/A, DE DEPOSITOS COM OU SEM EMISSAO DE CERTIFICADO - ALTERACAO DO ITEM I DA RESOLUCAO 916, DE 14/05/84 - REVOGACAO DA RESOLUCAO 894, DE 13/01/84."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=941"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 941
 

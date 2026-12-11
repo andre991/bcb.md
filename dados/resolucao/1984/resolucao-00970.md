@@ -1,15 +1,20 @@
 ---
-id: "resolucao-970"
+id: "bcb:resolucao:970"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "970"
 titulo: "Resolução Nº 970"
-data_publicacao: "1984-11-07"
+data: "1984-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "REDUZ PARA ZERO A ALIQUOTA DO IOF, INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE PRODUTOS ORIGINARIOS DA BOLIVIA, DO EQUADOR E DO PARAGUAI E CONSTANTE NOS ACORDOS REGIONAIS DE ABERTURA DE MERCADOS DA ALADI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=970"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-11-07"
 ementa: "REDUZ PARA ZERO A ALIQUOTA DO IOF, INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE PRODUTOS ORIGINARIOS DA BOLIVIA, DO EQUADOR E DO PARAGUAI E CONSTANTE NOS ACORDOS REGIONAIS DE ABERTURA DE MERCADOS DA ALADI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=970"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 970
 

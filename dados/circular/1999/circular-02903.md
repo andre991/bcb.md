@@ -1,15 +1,20 @@
 ---
-id: "circular-2903"
+id: "bcb:circular:2903"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2903"
 titulo: "Circular Nº 2.903"
-data_publicacao: "1999-06-30"
+data: "1999-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o depósito no Banco Central do Brasil do excedente à posição de câmbio comprada e consolida as normas relativas a posição de câmbio vendida."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2903"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-30"
 ementa: "Dispõe sobre o depósito no Banco Central do Brasil do excedente à posição de câmbio comprada e consolida as normas relativas a posição de câmbio vendida."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2903"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.903
 

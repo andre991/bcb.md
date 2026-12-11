@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5200"
+id: "bcb:resolucao-cmn:5200"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5200"
 titulo: "Resolução CMN N° 5.200"
-data_publicacao: "2025-02-20"
+data: "2025-02-20"
 orgao: "Conselho Monetário Nacional"
+resumo: "Autoriza a prorrogação do prazo de pagamento das parcelas com vencimento previsto para 2025 das operações de crédito rural contratadas ou renegociadas por agricultores familiares, mini, pequenos e demais produtores rurais ao amparo da Resolução CMN nº 5.120, de 7 de fevereiro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5200"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-02-20"
 ementa: "Autoriza a prorrogação do prazo de pagamento das parcelas com vencimento previsto para 2025 das operações de crédito rural contratadas ou renegociadas por agricultores familiares, mini, pequenos e demais produtores rurais ao amparo da Resolução CMN nº 5.120, de 7 de fevereiro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5200"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.200
 

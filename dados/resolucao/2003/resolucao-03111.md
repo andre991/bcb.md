@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3111"
+id: "bcb:resolucao:3111"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3111"
 titulo: "Resolução Nº 3.111"
-data_publicacao: "2003-07-31"
+data: "2003-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o conceito de empresa ligada nos casos de aquisição de Certificados de Recebíveis Imobiliários - CRI."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3111"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-07-31"
 ementa: "Dispõe sobre o conceito de empresa ligada nos casos de aquisição de Certificados de Recebíveis Imobiliários - CRI."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3111"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.111
 

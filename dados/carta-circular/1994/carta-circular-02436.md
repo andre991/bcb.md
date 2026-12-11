@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2436"
+id: "bcb:carta-circular:2436"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2436"
 titulo: "Carta Circular Nº 2.436"
-data_publicacao: "1994-02-07"
+data: "1994-02-07"
 orgao: "Banco Central do Brasil"
+resumo: "Servico de Compensacao de Cheques e Outros Papeis: divulga a classificacao dos bancos com direito a guiche nas Camaras de Compensacao de Brasilia (DF), Rio de Janeiro (RJ) e Sao Paulo (SP)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2436"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-02-07"
 ementa: "Servico de Compensacao de Cheques e Outros Papeis: divulga a classificacao dos bancos com direito a guiche nas Camaras de Compensacao de Brasilia (DF), Rio de Janeiro (RJ) e Sao Paulo (SP)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2436"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.436
 

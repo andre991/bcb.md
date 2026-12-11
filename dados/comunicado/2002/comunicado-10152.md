@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10152"
+id: "bcb:comunicado:10152"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10152"
 titulo: "COMUNICADO N. 010152"
-data_publicacao: "2002-09-26"
+data: "2002-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Informa sobre rolagem do montante refe- rente aos leilões de venda conjugados com leilões de compra de moeda estran- geira no mercado interbancário de câmbio que vencerão no dia 2 de outubro de 2002"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10152"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-26"
 ementa: "Informa sobre rolagem do montante refe- rente aos leilões de venda conjugados com leilões de compra de moeda estran- geira no mercado interbancário de câmbio que vencerão no dia 2 de outubro de 2002"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10152"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010152
 

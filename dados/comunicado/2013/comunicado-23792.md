@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23792"
+id: "bcb:comunicado:23792"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23792"
 titulo: "Comunicado Nº 23.792"
-data_publicacao: "2013-04-22"
+data: "2013-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Corval Corretora de Valores Mobiliários S/A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23792"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-22"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Corval Corretora de Valores Mobiliários S/A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23792"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.792
 

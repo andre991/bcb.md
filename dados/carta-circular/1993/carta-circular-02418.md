@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2418"
+id: "bcb:carta-circular:2418"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2418"
 titulo: "Carta Circular Nº 2.418"
-data_publicacao: "1993-11-18"
+data: "1993-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Mantem e atualiza documentos, esquema de registro contabil e titulos e subtitulos de uso das administradoras e de grupos de consorcio, do COSIF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2418"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-11-18"
 ementa: "Mantem e atualiza documentos, esquema de registro contabil e titulos e subtitulos de uso das administradoras e de grupos de consorcio, do COSIF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2418"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.418
 

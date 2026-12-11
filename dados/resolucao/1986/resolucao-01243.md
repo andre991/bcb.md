@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1243"
+id: "bcb:resolucao:1243"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1243"
 titulo: "Resolução Nº 1.243"
-data_publicacao: "1986-12-31"
+data: "1986-12-31"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES DE CREDITO COM PESSOAS FISICAS - MANUTENCAO DO CONTINGENCIAMENTO ATE 31/01/87 - DELEGACAO DE PODERES AO BANCO CENTRAL PARA O SEU DISCIPLINAMENTO - MINUTA DE RESOLUCAO - ALTERACAO DAS RESOLUCOES 1146 E 1147, AMBAS DE 26/06/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1243"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-12-31"
 ementa: "OPERACOES DE CREDITO COM PESSOAS FISICAS - MANUTENCAO DO CONTINGENCIAMENTO ATE 31/01/87 - DELEGACAO DE PODERES AO BANCO CENTRAL PARA O SEU DISCIPLINAMENTO - MINUTA DE RESOLUCAO - ALTERACAO DAS RESOLUCOES 1146 E 1147, AMBAS DE 26/06/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1243"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.243
 

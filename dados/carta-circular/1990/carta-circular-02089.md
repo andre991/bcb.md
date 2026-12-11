@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2089"
+id: "bcb:carta-circular:2089"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2089"
 titulo: "Carta Circular Nº 2.089"
-data_publicacao: "1990-05-22"
+data: "1990-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios a serem observados no preenchimento e na remessa dos formulários utilizados para informar a composição mensal da carteira de aplicações de fundos mútuos de ações, fundos mútuos de renda fixa e fundos de aplicações de curto prazo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2089"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-22"
 ementa: "Estabelece critérios a serem observados no preenchimento e na remessa dos formulários utilizados para informar a composição mensal da carteira de aplicações de fundos mútuos de ações, fundos mútuos de renda fixa e fundos de aplicações de curto prazo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2089"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.089
 

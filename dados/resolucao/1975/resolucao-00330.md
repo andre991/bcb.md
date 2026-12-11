@@ -1,15 +1,20 @@
 ---
-id: "resolucao-330"
+id: "bcb:resolucao:330"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "330"
 titulo: "Resolução Nº 330"
-data_publicacao: "1975-07-16"
+data: "1975-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Mantém, para os bancos autorizados a operar em câmbio, linha especial de redesconto destinada a amparar títulos representativos de operações de crédito efetivadas em decorrência de depósito de mercadorias em armazéns sob o regime de entreposto aduaneiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=330"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-07-16"
 ementa: "Mantém, para os bancos autorizados a operar em câmbio, linha especial de redesconto destinada a amparar títulos representativos de operações de crédito efetivadas em decorrência de depósito de mercadorias em armazéns sob o regime de entreposto aduaneiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=330"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 330
 

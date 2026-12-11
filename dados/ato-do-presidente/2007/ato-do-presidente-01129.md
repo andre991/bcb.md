@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1129"
+id: "bcb:ato-do-presidente:1129"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1129"
 titulo: "ATO-PRESI N. 001129"
-data_publicacao: "2007-03-22"
+data: "2007-03-22"
 orgao: "Banco Central do Brasil"
+resumo: "I) declarar cessada a liquidação extrajudicial a que foi submetida pelo Ato PRESI 1.087, de 14.01.2005, publicado no Diário Oficial da União de 17.01.2005, a CASA DO RÁDIO ADMINISTRADORA DE CONSÓRCIOS LTDA. (CNPJ 25.692.740/0001-67), com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1129"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-03-22"
 ementa: "I) declarar cessada a liquidação extrajudicial a que foi submetida pelo Ato PRESI 1.087, de 14.01.2005, publicado no Diário Oficial da União de 17.01.2005, a CASA DO RÁDIO ADMINISTRADORA DE CONSÓRCIOS LTDA. (CNPJ 25.692.740/0001-67), com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1129"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001129
 

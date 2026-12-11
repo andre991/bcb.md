@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11414"
+id: "bcb:comunicado:11414"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11414"
 titulo: "COMUNICADO N. 011414"
-data_publicacao: "2003-09-12"
+data: "2003-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Administradora de Consórcios Amantini S/C Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11414"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-09-12"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Administradora de Consórcios Amantini S/C Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11414"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011414
 

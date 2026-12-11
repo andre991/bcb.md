@@ -1,15 +1,20 @@
 ---
-id: "circular-770"
+id: "bcb:circular:770"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "770"
 titulo: "Circular Nº 770"
-data_publicacao: "1983-04-06"
+data: "1983-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "EMPRESTIMOS EXTERNOS - DEPOSITOS LEM MOEDA ESTRANGEIRA NO BANCO CENTRAL. VER VOTOS CMN 114/83 E 510/82."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=770"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-04-06"
 ementa: "EMPRESTIMOS EXTERNOS - DEPOSITOS LEM MOEDA ESTRANGEIRA NO BANCO CENTRAL. VER VOTOS CMN 114/83 E 510/82."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=770"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 770
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2464"
+id: "bcb:carta-circular:2464"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2464"
 titulo: "Carta Circular Nº 2.464"
-data_publicacao: "1994-06-06"
+data: "1994-06-06"
 orgao: "Banco Central do Brasil"
+resumo: "Operacoes de cambio destinadas ao pagamento de importacoes de produtos de fabricacao, de origem e de procedencia cubana."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2464"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-06"
 ementa: "Operacoes de cambio destinadas ao pagamento de importacoes de produtos de fabricacao, de origem e de procedencia cubana."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2464"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.464
 

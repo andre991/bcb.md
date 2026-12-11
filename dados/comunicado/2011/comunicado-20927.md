@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20927"
+id: "bcb:comunicado:20927"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20927"
 titulo: "COMUNICADO N. 020927"
-data_publicacao: "2011-04-18"
+data: "2011-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa Central de Crédito Rural com Interação Solidária - Cresol Central SC/RS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20927"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-18"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa Central de Crédito Rural com Interação Solidária - Cresol Central SC/RS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20927"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020927
 

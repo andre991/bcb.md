@@ -1,15 +1,20 @@
 ---
-id: "circular-3578"
+id: "bcb:circular:3578"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3578"
 titulo: "Circular Nº 3.578"
-data_publicacao: "2012-02-16"
+data: "2012-02-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre procedimentos aplicáveis à contabilização e divulgação, pelas administradoras de consórcio, de eventos subsequentes ao período a que se referem as demonstrações contábeis."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3578"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-16"
 ementa: "Dispõe sobre procedimentos aplicáveis à contabilização e divulgação, pelas administradoras de consórcio, de eventos subsequentes ao período a que se referem as demonstrações contábeis."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3578"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.578
 

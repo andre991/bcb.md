@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1042"
+id: "bcb:resolucao:1042"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1042"
 titulo: "Resolução Nº 1.042"
-data_publicacao: "1985-08-15"
+data: "1985-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "COMISSAO CONSULTIVA DE MERCADO DE CAPITAIS (COMEC) - AMPLIACAO - MEDIANTE A INCLUSAO DE REPRESENTANTE DA ASSOCIACAO BRASILEIRA DE BANCOS COMERCIAIS (ABBC) E DO BANCO NACIONAL DE HABITACAO (BNH)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1042"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-08-15"
 ementa: "COMISSAO CONSULTIVA DE MERCADO DE CAPITAIS (COMEC) - AMPLIACAO - MEDIANTE A INCLUSAO DE REPRESENTANTE DA ASSOCIACAO BRASILEIRA DE BANCOS COMERCIAIS (ABBC) E DO BANCO NACIONAL DE HABITACAO (BNH)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1042"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.042
 

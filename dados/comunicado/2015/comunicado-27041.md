@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27041"
+id: "bcb:comunicado:27041"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27041"
 titulo: "Comunicado Nº 27.041"
-data_publicacao: "2015-01-06"
+data: "2015-01-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a integrar o grupo de controle societário do Itaú Unibanco Holding S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27041"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-01-06"
 ementa: "Divulga Declaração de Propósito de pretendentes a integrar o grupo de controle societário do Itaú Unibanco Holding S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27041"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.041
 

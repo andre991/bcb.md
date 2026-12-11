@@ -1,15 +1,20 @@
 ---
-id: "circular-3707"
+id: "bcb:circular:3707"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3707"
 titulo: "Circular Nº 3.707"
-data_publicacao: "2014-06-16"
+data: "2014-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o Sistema de Pagamentos em Moeda Local (SML) entre o Banco Central do Brasil (BCB) e o Banco Central da República Argentina (BCRA)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3707"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-06-16"
 ementa: "Dispõe sobre o Sistema de Pagamentos em Moeda Local (SML) entre o Banco Central do Brasil (BCB) e o Banco Central da República Argentina (BCRA)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3707"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.707
 

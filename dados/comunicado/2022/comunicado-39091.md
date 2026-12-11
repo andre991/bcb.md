@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39091"
+id: "bcb:comunicado:39091"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39091"
 titulo: "Comunicado N° 39.091"
-data_publicacao: "2022-09-01"
+data: "2022-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a)Cooperativa de Crédito, Poupança e Investimento Progresso - Sicredi Progresso PR/SP"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39091"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-09-01"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a)Cooperativa de Crédito, Poupança e Investimento Progresso - Sicredi Progresso PR/SP"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39091"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.091
 

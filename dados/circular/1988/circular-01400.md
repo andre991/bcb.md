@@ -1,15 +1,20 @@
 ---
-id: "circular-1400"
+id: "bcb:circular:1400"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1400"
 titulo: "Circular Nº 1.400"
-data_publicacao: "1988-12-28"
+data: "1988-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "REEMPRESTIMOS DE VALORES DEPOSITADOS NO BANCO CENTRAL DO BRASIL (RELENDING) - QUOTAS MENSAIS, LIBERACAO DOS RECURSOS E CONVERSAO EM INVESTIMENTO NORMAS COMPLEMENTARES A RESOLUCAO 1539, DE 30/11/88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1400"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-12-28"
 ementa: "REEMPRESTIMOS DE VALORES DEPOSITADOS NO BANCO CENTRAL DO BRASIL (RELENDING) - QUOTAS MENSAIS, LIBERACAO DOS RECURSOS E CONVERSAO EM INVESTIMENTO NORMAS COMPLEMENTARES A RESOLUCAO 1539, DE 30/11/88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1400"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.400
 

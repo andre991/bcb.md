@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6260"
+id: "bcb:comunicado:6260"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6260"
 titulo: "COMUNICADO N. 006260"
-data_publicacao: "1998-07-10"
+data: "1998-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Finan- ceiras e Bolsas de Valores comu- nicacao de autoridade judiciaria referente a ex-administradores da Cooperativa de Credito dos Lavra- dores de Cana de Acucar do Estado do Rio de Janeiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6260"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-07-10"
 ementa: "Transmite as Instituicoes Finan- ceiras e Bolsas de Valores comu- nicacao de autoridade judiciaria referente a ex-administradores da Cooperativa de Credito dos Lavra- dores de Cana de Acucar do Estado do Rio de Janeiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6260"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006260
 

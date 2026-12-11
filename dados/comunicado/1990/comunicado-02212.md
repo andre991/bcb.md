@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2212"
+id: "bcb:comunicado:2212"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2212"
 titulo: "COMUNICADO N. 002212"
-data_publicacao: "1990-10-25"
+data: "1990-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE O FERIADO BANCARIO DO DIA 2 DE NOVEMBRO DE 1990."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2212"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-10-25"
 ementa: "ESCLARECE SOBRE O FERIADO BANCARIO DO DIA 2 DE NOVEMBRO DE 1990."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2212"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002212
 

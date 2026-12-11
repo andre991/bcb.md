@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19395"
+id: "bcb:comunicado:19395"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19395"
 titulo: "COMUNICADO N. 019395"
-data_publicacao: "2010-03-03"
+data: "2010-03-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à transferência de controle societário e de pretendentes a cargos de administração na Caruana S.A. - Sociedade de Crédito, Financiamento e Investimento (em transformação para Banco Aliança S.A.)"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19395"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-03"
 ementa: "Divulga Declaração de Propósito relativa à transferência de controle societário e de pretendentes a cargos de administração na Caruana S.A. - Sociedade de Crédito, Financiamento e Investimento (em transformação para Banco Aliança S.A.)"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19395"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019395
 

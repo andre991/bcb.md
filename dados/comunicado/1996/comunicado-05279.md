@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5279"
+id: "bcb:comunicado:5279"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5279"
 titulo: "COMUNICADO N. 005279"
-data_publicacao: "1996-09-03"
+data: "1996-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF referen- tes aos dias 31 de agosto e 01 e 02 de setembro de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5279"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-09-03"
 ementa: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF referen- tes aos dias 31 de agosto e 01 e 02 de setembro de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5279"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005279
 

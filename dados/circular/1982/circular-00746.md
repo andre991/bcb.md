@@ -1,15 +1,20 @@
 ---
-id: "circular-746"
+id: "bcb:circular:746"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "746"
 titulo: "Circular Nº 746"
-data_publicacao: "1982-11-17"
+data: "1982-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas relativas ao pagamento e ao recolhimento do imposto de exportação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=746"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-11-17"
 ementa: "Baixa normas relativas ao pagamento e ao recolhimento do imposto de exportação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=746"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 746
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21790"
+id: "bcb:comunicado:21790"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21790"
 titulo: "COMUNICADO N. 021790"
-data_publicacao: "2011-12-15"
+data: "2011-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga resultado de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21790"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-15"
 ementa: "Divulga resultado de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21790"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021790
 

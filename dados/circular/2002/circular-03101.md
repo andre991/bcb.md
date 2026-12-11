@@ -1,15 +1,20 @@
 ---
-id: "circular-3101"
+id: "bcb:circular:3101"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3101"
 titulo: "Circular Nº 3.101"
-data_publicacao: "2002-04-01"
+data: "2002-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta a conta Reservas Bancárias e institui e regulamenta a Conta de Liquidação no Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3101"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-01"
 ementa: "Regulamenta a conta Reservas Bancárias e institui e regulamenta a Conta de Liquidação no Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3101"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.101
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-889"
+id: "bcb:resolucao:889"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "889"
 titulo: "Resolução Nº 889"
-data_publicacao: "1983-12-27"
+data: "1983-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES DE DESIMOBILIZACAO DE ATIVOS - INCORPORACAO DA CORRECAO MONETARIA PLENA - ALTERACAO DE CRITERIO NA FIXACAO DE ENCARGOS - ALINEA \"C\", DO ITEM I, DA RESOLUCAO 836, DE 09/06/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=889"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-12-27"
 ementa: "OPERACOES DE DESIMOBILIZACAO DE ATIVOS - INCORPORACAO DA CORRECAO MONETARIA PLENA - ALTERACAO DE CRITERIO NA FIXACAO DE ENCARGOS - ALINEA \"C\", DO ITEM I, DA RESOLUCAO 836, DE 09/06/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=889"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 889
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-408"
+id: "bcb:circular:408"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "408"
 titulo: "Circular Nº 408"
-data_publicacao: "1978-11-30"
+data: "1978-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "CAPITAL MINIMO DOS ESTABELECIMENTOS BANCARIOS - REVISAO DE CRITERIOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=408"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-11-30"
 ementa: "CAPITAL MINIMO DOS ESTABELECIMENTOS BANCARIOS - REVISAO DE CRITERIOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=408"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 408
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-416"
+id: "bcb:resolucao:416"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "416"
 titulo: "Resolução Nº 416"
-data_publicacao: "1977-01-26"
+data: "1977-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL DE INVESTIMENTO E DE CUSTEIO - PARTICIPACAO DE RECURSOS PROPRIOS DOS MUTUARIOS. AQUISICAO DE COLHEITADEIRAS. TAXA DE JUROS VARIAVEIS E LIMITES DOS FINANCIAMENTOS. REVOGACAO DA CIRCULAR 327, DE 30/12/76."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=416"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-01-26"
 ementa: "CREDITO RURAL DE INVESTIMENTO E DE CUSTEIO - PARTICIPACAO DE RECURSOS PROPRIOS DOS MUTUARIOS. AQUISICAO DE COLHEITADEIRAS. TAXA DE JUROS VARIAVEIS E LIMITES DOS FINANCIAMENTOS. REVOGACAO DA CIRCULAR 327, DE 30/12/76."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=416"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 416
 

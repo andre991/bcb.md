@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16464"
+id: "bcb:comunicado:16464"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16464"
 titulo: "COMUNICADO N. 016464"
-data_publicacao: "2008-01-24"
+data: "2008-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de representantes de instituições financeiras ou assemelhadas sediadas no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16464"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-01-24"
 ementa: "Divulga nomes de representantes de instituições financeiras ou assemelhadas sediadas no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16464"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016464
 

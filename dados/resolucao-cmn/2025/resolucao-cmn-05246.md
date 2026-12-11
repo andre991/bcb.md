@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5246"
+id: "bcb:resolucao-cmn:5246"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5246"
 titulo: "Resolução CMN N° 5.246"
-data_publicacao: "2025-08-28"
+data: "2025-08-28"
 orgao: "Conselho Monetário Nacional"
+resumo: "Institui procedimento para prestação de informações pelos agentes do Programa de Garantia da Atividade Agropecuária relativas a operações objeto de contestação em processos judiciais."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5246"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-08-28"
 ementa: "Institui procedimento para prestação de informações pelos agentes do Programa de Garantia da Atividade Agropecuária relativas a operações objeto de contestação em processos judiciais."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5246"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.246
 

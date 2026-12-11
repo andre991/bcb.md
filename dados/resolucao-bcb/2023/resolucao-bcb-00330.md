@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-330"
+id: "bcb:resolucao-bcb:330"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "330"
 titulo: "Resolução BCB N° 330"
-data_publicacao: "2023-06-27"
+data: "2023-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.748, de 27 de fevereiro de 2015, que dispõe sobre a metodologia para apuração da Razão de Alavancagem (RA), remessa ao Banco Central do Brasil e divulgação das respectivas informações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=330"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-06-27"
 ementa: "Altera a Circular nº 3.748, de 27 de fevereiro de 2015, que dispõe sobre a metodologia para apuração da Razão de Alavancagem (RA), remessa ao Banco Central do Brasil e divulgação das respectivas informações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=330"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 330
 

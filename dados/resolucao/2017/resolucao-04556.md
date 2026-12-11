@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4556"
+id: "bcb:resolucao:4556"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4556"
 titulo: "Resolução N° 4.556"
-data_publicacao: "2017-02-23"
+data: "2017-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os arts. 9º-N, 9º-S e 9º-Z da Resolução nº 2.827, de 30 de março de 2001, com a finalidade de manter as autorizações de descontingenciamento de crédito às renegociações de que trata o art. 2º da Lei Complementar nº 156, de 28 de dezembro de 2016."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4556"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-02-23"
 ementa: "Altera os arts. 9º-N, 9º-S e 9º-Z da Resolução nº 2.827, de 30 de março de 2001, com a finalidade de manter as autorizações de descontingenciamento de crédito às renegociações de que trata o art. 2º da Lei Complementar nº 156, de 28 de dezembro de 2016."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4556"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.556
 

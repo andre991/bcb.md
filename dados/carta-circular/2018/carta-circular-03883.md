@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3883"
+id: "bcb:carta-circular:3883"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3883"
 titulo: "Carta Circular N° 3.883"
-data_publicacao: "2018-05-29"
+data: "2018-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Cria rubricas contábeis e complementa função de título no Plano Contábil das Instituições do Sistema Financeiro Nacional para registro de operações relativas a depósitos de municípios em cooperativas de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3883"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-29"
 ementa: "Cria rubricas contábeis e complementa função de título no Plano Contábil das Instituições do Sistema Financeiro Nacional para registro de operações relativas a depósitos de municípios em cooperativas de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3883"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.883
 

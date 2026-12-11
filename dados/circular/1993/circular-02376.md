@@ -1,15 +1,20 @@
 ---
-id: "circular-2376"
+id: "bcb:circular:2376"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2376"
 titulo: "Circular Nº 2.376"
-data_publicacao: "1993-11-04"
+data: "1993-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os prazos estabelecidos no art. 4º da Circular nº 2.367, de 23.09.93, e fixa prazo específico para a prestação de informações sobre alguns dados de operações contratadas até 24.09.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2376"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-11-04"
 ementa: "Altera os prazos estabelecidos no art. 4º da Circular nº 2.367, de 23.09.93, e fixa prazo específico para a prestação de informações sobre alguns dados de operações contratadas até 24.09.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2376"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.376
 

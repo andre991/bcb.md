@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39567"
+id: "bcb:comunicado:39567"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39567"
 titulo: "Comunicado N° 39.567"
-data_publicacao: "2022-12-20"
+data: "2022-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39567"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-12-20"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39567"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.567
 

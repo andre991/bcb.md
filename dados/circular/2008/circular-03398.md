@@ -1,15 +1,20 @@
 ---
-id: "circular-3398"
+id: "bcb:circular:3398"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3398"
 titulo: "Circular Nº 3.398"
-data_publicacao: "2008-07-23"
+data: "2008-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a remessa de informações relativas à apuração dos limites e padrões mínimos regulamentares que especifica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3398"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-23"
 ementa: "Estabelece procedimentos para a remessa de informações relativas à apuração dos limites e padrões mínimos regulamentares que especifica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3398"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.398
 

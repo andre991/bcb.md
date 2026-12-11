@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-886"
+id: "bcb:ato-do-presidente:886"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "886"
 titulo: "ATO-PRESI N. 000886"
-data_publicacao: "2000-01-20"
+data: "2000-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "I _ declarar cessada a liquidacao extrajudicial a que foi submetida por Ato de 20.09.90, publicado no Diario Oficial da Uniao de 24.09.90, a BANDERN _ CREDITO IMOBILIARIO S.A. (CNPJ n. 08.529.190/0001-40), com sede em Natal (RN);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=886"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-01-20"
 ementa: "I _ declarar cessada a liquidacao extrajudicial a que foi submetida por Ato de 20.09.90, publicado no Diario Oficial da Uniao de 24.09.90, a BANDERN _ CREDITO IMOBILIARIO S.A. (CNPJ n. 08.529.190/0001-40), com sede em Natal (RN);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=886"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000886
 

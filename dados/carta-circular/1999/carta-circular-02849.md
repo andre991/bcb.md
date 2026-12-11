@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2849"
+id: "bcb:carta-circular:2849"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2849"
 titulo: "Carta Circular Nº 2.849"
-data_publicacao: "1999-04-29"
+data: "1999-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece a apuracao do multiplicador dos juros das Notas do Banco Central do Brasil - Serie Especial (NBCE), com prazo em dias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2849"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-04-29"
 ementa: "Esclarece a apuracao do multiplicador dos juros das Notas do Banco Central do Brasil - Serie Especial (NBCE), com prazo em dias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2849"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.849
 

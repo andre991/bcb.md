@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-672"
+id: "bcb:instrucao-normativa-bcb:672"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "672"
 titulo: "Instrução Normativa BCB N° 672"
-data_publicacao: "2025-10-02"
+data: "2025-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 584, de 28 de janeiro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=672"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-02"
 ementa: "Altera a Instrução Normativa BCB nº 584, de 28 de janeiro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=672"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 672
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20762"
+id: "bcb:comunicado:20762"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20762"
 titulo: "COMUNICADO N. 020762"
-data_publicacao: "2011-03-21"
+data: "2011-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Pequenos Empresários, Microempresários e Microempreendedores de Paranavaí - Sicoob Paranavaí."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20762"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-21"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Pequenos Empresários, Microempresários e Microempreendedores de Paranavaí - Sicoob Paranavaí."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20762"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020762
 

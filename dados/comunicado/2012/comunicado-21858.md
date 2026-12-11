@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21858"
+id: "bcb:comunicado:21858"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21858"
 titulo: "COMUNICADO N. 021858"
-data_publicacao: "2012-01-02"
+data: "2012-01-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de agência de turismo cuja autorização para operar no mercado de câmbio perderá a validade em 30 de janeiro de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21858"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-01-02"
 ementa: "Divulga nome de agência de turismo cuja autorização para operar no mercado de câmbio perderá a validade em 30 de janeiro de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21858"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021858
 

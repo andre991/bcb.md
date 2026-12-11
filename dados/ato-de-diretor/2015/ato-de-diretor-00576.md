@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-576"
+id: "bcb:ato-de-diretor:576"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "576"
 titulo: "Ato de Diretor N° 576"
-data_publicacao: "2015-12-17"
+data: "2015-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "DN Administradora de Consórcios Ltda. - Em liquidação extrajudicial - prorrogação do prazo para conclusão do inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=576"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-17"
 ementa: "DN Administradora de Consórcios Ltda. - Em liquidação extrajudicial - prorrogação do prazo para conclusão do inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=576"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 576
 

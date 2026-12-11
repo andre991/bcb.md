@@ -1,15 +1,20 @@
 ---
-id: "resolucao-759"
+id: "bcb:resolucao:759"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "759"
 titulo: "Resolução Nº 759"
-data_publicacao: "1982-08-12"
+data: "1982-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS COMERCIAIS AUTORIZADOS A OPERAR EM CAMBIO - NORMAS PARA INSTALACAO E FUNCIONAMENTO DE POSTOS DE CAMBIO MANUAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=759"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-08-12"
 ementa: "BANCOS COMERCIAIS AUTORIZADOS A OPERAR EM CAMBIO - NORMAS PARA INSTALACAO E FUNCIONAMENTO DE POSTOS DE CAMBIO MANUAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=759"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 759
 

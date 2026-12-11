@@ -1,15 +1,20 @@
 ---
-id: "circular-2173"
+id: "bcb:circular:2173"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2173"
 titulo: "Circular Nº 2.173"
-data_publicacao: "1992-05-06"
+data: "1992-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "CORRECAO MONETARIA PATRIMONIAL - OBRIGATORIEDADE DE SUA ADOCAO PARA AS COOPERATIVAS DE CREDITO, A PARTIR DE 01/07/92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2173"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-05-06"
 ementa: "CORRECAO MONETARIA PATRIMONIAL - OBRIGATORIEDADE DE SUA ADOCAO PARA AS COOPERATIVAS DE CREDITO, A PARTIR DE 01/07/92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2173"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.173
 

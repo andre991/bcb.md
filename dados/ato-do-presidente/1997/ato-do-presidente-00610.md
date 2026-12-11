@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-610"
+id: "bcb:ato-do-presidente:610"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "610"
 titulo: "ATO-PRESI N. 000610"
-data_publicacao: "1997-01-16"
+data: "1997-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do CONSORCIO NACIONAL TAPAJOS LTDA.(CGC n. 25.459.272/0001-85), com sede em Goiania (GO);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=610"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-16"
 ementa: "I - decretar a liquidacao extrajudicial do CONSORCIO NACIONAL TAPAJOS LTDA.(CGC n. 25.459.272/0001-85), com sede em Goiania (GO);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=610"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000610
 

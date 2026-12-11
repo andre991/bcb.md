@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-353"
+id: "bcb:ato-de-diretor:353"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "353"
 titulo: "ATO-DE-DIRETOR N. 000353"
-data_publicacao: "2008-03-10"
+data: "2008-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o servidor ALEXANDRE WEHBY (matrícula 0.443.370-X), da função de Secretário da Comissão que procede a INQUÉRITO na empresa INVESTNORTE - CORRETORA DE VALORES MOBILIÁRIOS E CÂMBIO LTDA. - Em liquidação extrajudicial (CNPJ 09.493.503/0001-10), com sede em Recife (PE), para a qual foi nomeado pelo ATO DE DIRETOR 351, de 12.11.2007, publicado no Diário Oficial da União de 14.11.2007;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=353"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-03-10"
 ementa: "I - dispensar o servidor ALEXANDRE WEHBY (matrícula 0.443.370-X), da função de Secretário da Comissão que procede a INQUÉRITO na empresa INVESTNORTE - CORRETORA DE VALORES MOBILIÁRIOS E CÂMBIO LTDA. - Em liquidação extrajudicial (CNPJ 09.493.503/0001-10), com sede em Recife (PE), para a qual foi nomeado pelo ATO DE DIRETOR 351, de 12.11.2007, publicado no Diário Oficial da União de 14.11.2007;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=353"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000353
 

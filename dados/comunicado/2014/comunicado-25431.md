@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25431"
+id: "bcb:comunicado:25431"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25431"
 titulo: "Comunicado Nº 25.431"
-data_publicacao: "2014-03-14"
+data: "2014-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Goldman Sachs do Brasil Banco Múltiplo S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25431"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-03-14"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Goldman Sachs do Brasil Banco Múltiplo S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25431"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.431
 

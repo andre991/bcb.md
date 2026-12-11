@@ -1,15 +1,20 @@
 ---
-id: "circular-2675"
+id: "bcb:circular:2675"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2675"
 titulo: "Circular Nº 2.675"
-data_publicacao: "1996-03-29"
+data: "1996-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as disposições do art. 3º da Circular nº 2.650, de 27.12.95."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2675"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-03-29"
 ementa: "Altera as disposições do art. 3º da Circular nº 2.650, de 27.12.95."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2675"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.675
 

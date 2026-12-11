@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-566"
+id: "bcb:resolucao-bcb:566"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "566"
 titulo: "Resolução BCB N° 566"
-data_publicacao: "2026-05-04"
+data: "2026-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a prestação de serviços de pagamento de salários, proventos, soldos, vencimentos, aposentadorias, pensões e similares pelas instituições financeiras, instituições de pagamento e demais instituições autorizadas a funcionar pelo Banco Central do Brasil e a portabilidade salarial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=566"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-05-04"
 ementa: "Dispõe sobre a prestação de serviços de pagamento de salários, proventos, soldos, vencimentos, aposentadorias, pensões e similares pelas instituições financeiras, instituições de pagamento e demais instituições autorizadas a funcionar pelo Banco Central do Brasil e a portabilidade salarial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=566"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 566
 

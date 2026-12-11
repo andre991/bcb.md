@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4204"
+id: "bcb:resolucao:4204"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4204"
 titulo: "Resolução Nº 4.204"
-data_publicacao: "2013-03-28"
+data: "2013-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Concede novo prazo para contratação de operações ao amparo das linhas especiais de crédito, com recursos do Fundo Constitucional de Financiamento do Norte (FNO), para atender agricultores familiares e produtores rurais afetados pelas enchentes ou enxurradas na região Norte, de que tratam o MCR 4-7-2 e MCR 10-19-5 e 8."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4204"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-28"
 ementa: "Concede novo prazo para contratação de operações ao amparo das linhas especiais de crédito, com recursos do Fundo Constitucional de Financiamento do Norte (FNO), para atender agricultores familiares e produtores rurais afetados pelas enchentes ou enxurradas na região Norte, de que tratam o MCR 4-7-2 e MCR 10-19-5 e 8."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4204"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.204
 

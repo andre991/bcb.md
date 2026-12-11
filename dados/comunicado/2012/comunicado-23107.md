@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23107"
+id: "bcb:comunicado:23107"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23107"
 titulo: "Comunicado Nº 23.107"
-data_publicacao: "2012-11-07"
+data: "2012-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à aquisição do controle societário do Banco Ribeirão Preto S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23107"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-11-07"
 ementa: "Divulga Declaração de Propósito relativa à aquisição do controle societário do Banco Ribeirão Preto S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23107"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.107
 

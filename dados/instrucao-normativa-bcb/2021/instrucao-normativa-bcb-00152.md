@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-152"
+id: "bcb:instrucao-normativa-bcb:152"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "152"
 titulo: "Instrução Normativa BCB N° 152"
-data_publicacao: "2021-09-06"
+data: "2021-09-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Anexo à Instrução Normativa BCB nº 94, de 8 de abril de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=152"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-06"
 ementa: "Altera o Anexo à Instrução Normativa BCB nº 94, de 8 de abril de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=152"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 152
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2943"
+id: "bcb:carta-circular:2943"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2943"
 titulo: "Carta Circular Nº 2.943"
-data_publicacao: "2000-11-03"
+data: "2000-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga instruções relativas ao cadastramento das operações contratadas ao amparo do Programa de Revitalização de Cooperativas de Produção Agropecuária - RECOOP, no sistema Registro Comum de Operações Rurais - RECOR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2943"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-11-03"
 ementa: "Divulga instruções relativas ao cadastramento das operações contratadas ao amparo do Programa de Revitalização de Cooperativas de Produção Agropecuária - RECOOP, no sistema Registro Comum de Operações Rurais - RECOR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2943"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.943
 

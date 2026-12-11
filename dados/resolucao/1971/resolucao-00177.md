@@ -1,15 +1,20 @@
 ---
-id: "resolucao-177"
+id: "bcb:resolucao:177"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "177"
 titulo: "Resolução Nº 177"
-data_publicacao: "1971-03-09"
+data: "1971-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA, NO REGULAMENTO QUE DISCIPLINA A CONSTITUICAO, ORGANIZACAO E FUNCIONAMENTO DAS BOLSAS DE VALORES, NORMAS RELATIVAS AS CAIXAS DE LIQUIDACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=177"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-03-09"
 ementa: "ALTERA, NO REGULAMENTO QUE DISCIPLINA A CONSTITUICAO, ORGANIZACAO E FUNCIONAMENTO DAS BOLSAS DE VALORES, NORMAS RELATIVAS AS CAIXAS DE LIQUIDACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=177"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 177
 

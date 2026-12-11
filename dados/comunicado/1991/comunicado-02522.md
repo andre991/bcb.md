@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2522"
+id: "bcb:comunicado:2522"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2522"
 titulo: "COMUNICADO N. 002522"
-data_publicacao: "1991-08-30"
+data: "1991-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA ESCLARECIMENTOS A RESPEITO DA PRESTACAO DAS INFORMACOES DE QUE TRATAM AS CIRCULARES N.S 2.002 E 2.003, DE 06.08.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2522"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-30"
 ementa: "DIVULGA ESCLARECIMENTOS A RESPEITO DA PRESTACAO DAS INFORMACOES DE QUE TRATAM AS CIRCULARES N.S 2.002 E 2.003, DE 06.08.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2522"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002522
 

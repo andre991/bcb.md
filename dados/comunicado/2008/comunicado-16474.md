@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16474"
+id: "bcb:comunicado:16474"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16474"
 titulo: "COMUNICADO N. 016474"
-data_publicacao: "2008-01-29"
+data: "2008-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Banco S.R.M. de Investimento S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16474"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-01-29"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Banco S.R.M. de Investimento S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16474"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016474
 

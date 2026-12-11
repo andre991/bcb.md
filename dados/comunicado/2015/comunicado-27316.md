@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27316"
+id: "bcb:comunicado:27316"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27316"
 titulo: "Comunicado Nº 27.316"
-data_publicacao: "2015-02-26"
+data: "2015-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Scotiabank Brasil S.A. Banco Múltiplo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27316"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-02-26"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Scotiabank Brasil S.A. Banco Múltiplo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27316"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.316
 

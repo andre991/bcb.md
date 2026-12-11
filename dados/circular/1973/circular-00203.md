@@ -1,15 +1,20 @@
 ---
-id: "circular-203"
+id: "bcb:circular:203"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "203"
 titulo: "Circular Nº 203"
-data_publicacao: "1973-03-16"
+data: "1973-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "SUBSIDIO AOS FINANCIAMENTOS DE AQUISICAO DE RACOES BALANCEADAS PARA AVICULTURA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=203"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-03-16"
 ementa: "SUBSIDIO AOS FINANCIAMENTOS DE AQUISICAO DE RACOES BALANCEADAS PARA AVICULTURA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=203"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 203
 

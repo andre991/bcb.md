@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3706"
+id: "bcb:resolucao:3706"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3706"
 titulo: "Resolução Nº 3.706"
-data_publicacao: "2009-03-27"
+data: "2009-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a concessão de financiamentos imobiliários, o direcionamento dos recursos captados em depósitos de poupança pelas entidades integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE), a realização de operações de microcrédito destinadas à população de baixa renda e a microempreendedores e altera a Resolução nº 2.828, de 2001, que trata da constituição e do funcionamento de agências de fomento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3706"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-27"
 ementa: "Dispõe sobre a concessão de financiamentos imobiliários, o direcionamento dos recursos captados em depósitos de poupança pelas entidades integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE), a realização de operações de microcrédito destinadas à população de baixa renda e a microempreendedores e altera a Resolução nº 2.828, de 2001, que trata da constituição e do funcionamento de agências de fomento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3706"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.706
 

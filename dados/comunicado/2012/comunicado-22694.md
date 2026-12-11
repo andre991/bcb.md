@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22694"
+id: "bcb:comunicado:22694"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22694"
 titulo: "Comunicado Nº 22.694"
-data_publicacao: "2012-07-05"
+data: "2012-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargos na administração da UNICRED PORTO VELHO - Cooperativa de Crédito de Livre Admissão de Associados de Porto Velho e Região Norte de Rondônia Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22694"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-07-05"
 ementa: "Divulga Declaração de Propósito de pretendente a cargos na administração da UNICRED PORTO VELHO - Cooperativa de Crédito de Livre Admissão de Associados de Porto Velho e Região Norte de Rondônia Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22694"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.694
 

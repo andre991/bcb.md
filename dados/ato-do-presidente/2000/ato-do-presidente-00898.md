@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-898"
+id: "bcb:ato-do-presidente:898"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "898"
 titulo: "ATO-PRESI N. 000898"
-data_publicacao: "2000-07-13"
+data: "2000-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "I _ decretar, por extensao, a liquidacao extrajudicial da PRIME EMPREENDIMENTOS COMERCIAIS LTDA. (CNPJ 54.649.033/0001-96), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=898"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-07-13"
 ementa: "I _ decretar, por extensao, a liquidacao extrajudicial da PRIME EMPREENDIMENTOS COMERCIAIS LTDA. (CNPJ 54.649.033/0001-96), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=898"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000898
 

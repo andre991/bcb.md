@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2690"
+id: "bcb:comunicado:2690"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2690"
 titulo: "COMUNICADO N. 002690"
-data_publicacao: "1992-01-20"
+data: "1992-01-20"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2690"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-20"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2690"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002690
 

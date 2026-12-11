@@ -1,15 +1,20 @@
 ---
-id: "circular-295"
+id: "bcb:circular:295"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "295"
 titulo: "Circular Nº 295"
-data_publicacao: "1976-03-12"
+data: "1976-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a concessão de créditos à pré-comercialização e comercialização de arroz nas regiões Sudeste, Sul e Centro-Oeste."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=295"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-03-12"
 ementa: "Autoriza a concessão de créditos à pré-comercialização e comercialização de arroz nas regiões Sudeste, Sul e Centro-Oeste."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=295"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 295
 

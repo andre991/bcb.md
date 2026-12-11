@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3101"
+id: "bcb:resolucao:3101"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3101"
 titulo: "Resolução Nº 3.101"
-data_publicacao: "2003-06-25"
+data: "2003-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha de crédito, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé), destinada ao financiamento de despesas de custeio das lavouras cafeeiras no período agrícola 2003/2004."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3101"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-06-25"
 ementa: "Institui linha de crédito, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé), destinada ao financiamento de despesas de custeio das lavouras cafeeiras no período agrícola 2003/2004."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3101"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.101
 

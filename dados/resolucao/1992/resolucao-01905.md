@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1905"
+id: "bcb:resolucao:1905"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1905"
 titulo: "Resolução Nº 1.905"
-data_publicacao: "1992-02-18"
+data: "1992-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA AS RESOLUÇÕES NºS. 1.844 E 1.845, DE 31.07.91, QUE TRATAM DO PROGRAMA DE FINANCIAMENTO AS EXPORTAÇÕES (PROEX)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1905"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-02-18"
 ementa: "ALTERA AS RESOLUÇÕES NºS. 1.844 E 1.845, DE 31.07.91, QUE TRATAM DO PROGRAMA DE FINANCIAMENTO AS EXPORTAÇÕES (PROEX)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1905"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.905
 

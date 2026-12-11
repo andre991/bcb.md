@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26413"
+id: "bcb:comunicado:26413"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26413"
 titulo: "Comunicado Nº 26.413"
-data_publicacao: "2014-09-09"
+data: "2014-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 06, 07 e 08 de setembro de 2014"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26413"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-09-09"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 06, 07 e 08 de setembro de 2014"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26413"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.413
 

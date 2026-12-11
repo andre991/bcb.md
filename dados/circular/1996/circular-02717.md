@@ -1,15 +1,20 @@
 ---
-id: "circular-2717"
+id: "bcb:circular:2717"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2717"
 titulo: "Circular Nº 2.717"
-data_publicacao: "1996-09-03"
+data: "1996-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga regulamento que estabelece condições para credenciamento, acesso e utilização do SISBACEN Sistema de Informações Banco Central."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2717"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-09-03"
 ementa: "Divulga regulamento que estabelece condições para credenciamento, acesso e utilização do SISBACEN Sistema de Informações Banco Central."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2717"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.717
 

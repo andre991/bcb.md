@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1689"
+id: "bcb:resolucao:1689"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1689"
 titulo: "Resolução Nº 1.689"
-data_publicacao: "1990-03-18"
+data: "1990-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTA A SUBSTITUIÇÃO DO MEIO CIRCULANTE, DECORRENTE DA INSTITUIÇÃO DO \"CRUZEIRO\" COMO A UNIDADE DO SISTEMA MONETÁRIO BRASILEIRO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1689"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-18"
 ementa: "REGULAMENTA A SUBSTITUIÇÃO DO MEIO CIRCULANTE, DECORRENTE DA INSTITUIÇÃO DO \"CRUZEIRO\" COMO A UNIDADE DO SISTEMA MONETÁRIO BRASILEIRO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1689"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.689
 

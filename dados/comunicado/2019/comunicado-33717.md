@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33717"
+id: "bcb:comunicado:33717"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33717"
 titulo: "Comunicado N° 33.717"
-data_publicacao: "2019-06-13"
+data: "2019-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33717"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-06-13"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33717"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.717
 

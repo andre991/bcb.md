@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4680"
+id: "bcb:comunicado:4680"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4680"
 titulo: "COMUNICADO N. 004680"
-data_publicacao: "1995-07-17"
+data: "1995-07-17"
 orgao: "Banco Central do Brasil"
+resumo: "Informa sobre a disponibilidade de transacao no Sistema de Informacoes Banco Central (SISBACEN) prevista no art. 6. da Circular n. 2.586, de 30.06.95, e presta outros esclarecimen- tos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4680"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-07-17"
 ementa: "Informa sobre a disponibilidade de transacao no Sistema de Informacoes Banco Central (SISBACEN) prevista no art. 6. da Circular n. 2.586, de 30.06.95, e presta outros esclarecimen- tos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4680"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004680
 

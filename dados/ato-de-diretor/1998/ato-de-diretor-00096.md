@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-96"
+id: "bcb:ato-de-diretor:96"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "96"
 titulo: "ATO-DE-DIRETOR N. 000096"
-data_publicacao: "1998-04-16"
+data: "1998-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o INQUERITO a que procedeu na empresa TRADER DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC N. 27.911.387/0001-94), em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=96"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-04-16"
 ementa: "arquivar o INQUERITO a que procedeu na empresa TRADER DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC N. 27.911.387/0001-94), em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=96"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000096
 

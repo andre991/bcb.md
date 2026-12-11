@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7292"
+id: "bcb:comunicado:7292"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7292"
 titulo: "COMUNICADO N. 007292"
-data_publicacao: "2000-02-16"
+data: "2000-02-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa SELIC e as taxas de acrescimo a Taxa SELIC a serem utilizadas nas operacoes do Redesconto do Banco Central, a partir de 17 de fevereiro de 2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7292"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-02-16"
 ementa: "Divulga a meta para a Taxa SELIC e as taxas de acrescimo a Taxa SELIC a serem utilizadas nas operacoes do Redesconto do Banco Central, a partir de 17 de fevereiro de 2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7292"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007292
 

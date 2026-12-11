@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1767"
+id: "bcb:resolucao:1767"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1767"
 titulo: "Resolução Nº 1.767"
-data_publicacao: "1990-11-01"
+data: "1990-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA LIMITES DE FINANCIAMENTO PARA A CULTURA DO ALGODÃO DA SAFRA DE VERÃO 1990/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1767"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-01"
 ementa: "ALTERA LIMITES DE FINANCIAMENTO PARA A CULTURA DO ALGODÃO DA SAFRA DE VERÃO 1990/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1767"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.767
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-973"
+id: "bcb:resolucao:973"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "973"
 titulo: "Resolução Nº 973"
-data_publicacao: "1984-12-07"
+data: "1984-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - IOF - REDUZ PARA ZERO A ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE ARROZ, COMPREENDIDAS NOS ITENS DA NOMENCLATURA BRASILEIRA DE MERCADORIAS (NBM), QUANDO ORIGINARIAS DE PAISES MEMBROS DA ASSOCIACAO LATINO-AMERICANA DE INTEGRACAO (ALADI)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=973"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-12-07"
 ementa: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - IOF - REDUZ PARA ZERO A ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE ARROZ, COMPREENDIDAS NOS ITENS DA NOMENCLATURA BRASILEIRA DE MERCADORIAS (NBM), QUANDO ORIGINARIAS DE PAISES MEMBROS DA ASSOCIACAO LATINO-AMERICANA DE INTEGRACAO (ALADI)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=973"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 973
 

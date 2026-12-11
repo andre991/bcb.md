@@ -1,15 +1,20 @@
 ---
-id: "resolucao-604"
+id: "bcb:resolucao:604"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "604"
 titulo: "Resolução Nº 604"
-data_publicacao: "1980-03-05"
+data: "1980-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - RECURSOS OBRIGATORIOS - EXIGENCIA DE APLICACAO DO PERCENTUAL DE 15% DAS POSICOES LIQUIDAS DOS DEPOSITOS CAPTADOS NAS AREAS DA SUDENE/SUDAM EM OPERACOES DE CREDITO RURAL EFETIVADAS NA PROPRIA REGIAO DE CAPTACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=604"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-03-05"
 ementa: "CREDITO RURAL - RECURSOS OBRIGATORIOS - EXIGENCIA DE APLICACAO DO PERCENTUAL DE 15% DAS POSICOES LIQUIDAS DOS DEPOSITOS CAPTADOS NAS AREAS DA SUDENE/SUDAM EM OPERACOES DE CREDITO RURAL EFETIVADAS NA PROPRIA REGIAO DE CAPTACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=604"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 604
 

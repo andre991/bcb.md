@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14414"
+id: "bcb:comunicado:14414"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14414"
 titulo: "COMUNICADO N. 014414"
-data_publicacao: "2006-04-20"
+data: "2006-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Cooperativa de Crédito Rural Cachoeiro de Itapemirim"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14414"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-04-20"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Cooperativa de Crédito Rural Cachoeiro de Itapemirim"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14414"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014414
 

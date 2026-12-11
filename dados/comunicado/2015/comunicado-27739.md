@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27739"
+id: "bcb:comunicado:27739"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27739"
 titulo: "Comunicado Nº 27.739"
-data_publicacao: "2015-04-28"
+data: "2015-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão da Região Central e Oeste Mineiro Ltda. - Sicoob Divicred."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27739"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-28"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão da Região Central e Oeste Mineiro Ltda. - Sicoob Divicred."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27739"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.739
 

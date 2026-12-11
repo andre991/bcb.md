@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2116"
+id: "bcb:resolucao:2116"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2116"
 titulo: "Resolução Nº 2.116"
-data_publicacao: "1994-10-19"
+data: "1994-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Institui a Terceira Fase do Programa de Cooperação Nipo-Brasileira para o Desenvolvimento dos Cerrados (PRODECER III) - Segmento Rural."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2116"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-19"
 ementa: "Institui a Terceira Fase do Programa de Cooperação Nipo-Brasileira para o Desenvolvimento dos Cerrados (PRODECER III) - Segmento Rural."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2116"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.116
 

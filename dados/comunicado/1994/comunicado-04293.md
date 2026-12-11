@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4293"
+id: "bcb:comunicado:4293"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4293"
 titulo: "COMUNICADO N. 004293"
-data_publicacao: "1994-11-18"
+data: "1994-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial - TR relativa ao dia 17 de novembro de 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4293"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-18"
 ementa: "Divulga a taxa referencial - TR relativa ao dia 17 de novembro de 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4293"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004293
 

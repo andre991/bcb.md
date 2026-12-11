@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4457"
+id: "bcb:resolucao:4457"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4457"
 titulo: "Resolução N° 4.457"
-data_publicacao: "2015-12-24"
+data: "2015-12-24"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta as normas a serem aplicadas às operações contratadas no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4457"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-24"
 ementa: "Ajusta as normas a serem aplicadas às operações contratadas no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4457"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.457
 

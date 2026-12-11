@@ -1,15 +1,20 @@
 ---
-id: "circular-442"
+id: "bcb:circular:442"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "442"
 titulo: "Circular Nº 442"
-data_publicacao: "1979-07-12"
+data: "1979-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "EMPRESTIMOS DE LIQUIDEZ - CONTABILIZACAO DOS TITULOS PUBLICOS FEDERAIS (LTN OU ORTN) DADOS EM CAUCAO NAS OPERACOES DA ESPECIE - INSTITUIDA A CONTA TITULOS VINCULADOS A EMPRESTIMOS DE LIQUIDEZ - COBAN."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=442"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-07-12"
 ementa: "EMPRESTIMOS DE LIQUIDEZ - CONTABILIZACAO DOS TITULOS PUBLICOS FEDERAIS (LTN OU ORTN) DADOS EM CAUCAO NAS OPERACOES DA ESPECIE - INSTITUIDA A CONTA TITULOS VINCULADOS A EMPRESTIMOS DE LIQUIDEZ - COBAN."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=442"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 442
 

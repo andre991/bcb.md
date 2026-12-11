@@ -1,15 +1,20 @@
 ---
-id: "circular-573"
+id: "bcb:circular:573"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "573"
 titulo: "Circular Nº 573"
-data_publicacao: "1980-10-14"
+data: "1980-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "DEJUR - DEPARTAMENTO JURIDICO DO BANCO CENTRAL - REORGANIZACAO DA ESTRUTURA ORGANIZACIONAL - ALTERACAO DO MNI MANUAL DE NORMAS E INSTRUCOES - TITULO 3 E CAPITULO 3."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=573"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-10-14"
 ementa: "DEJUR - DEPARTAMENTO JURIDICO DO BANCO CENTRAL - REORGANIZACAO DA ESTRUTURA ORGANIZACIONAL - ALTERACAO DO MNI MANUAL DE NORMAS E INSTRUCOES - TITULO 3 E CAPITULO 3."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=573"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 573
 

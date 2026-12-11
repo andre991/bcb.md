@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8809"
+id: "bcb:comunicado:8809"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8809"
 titulo: "COMUNICADO N. 008809"
-data_publicacao: "2001-09-03"
+data: "2001-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as instituicoes financeiras e bolsas de valores solicitacao da Superin- tendencia de Seguros Privados - SUSEP, re- ferente a levantamento de indisponibilida- de de bens de ex-administrador da Compa- nhia Internacional de Seguros."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8809"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-09-03"
 ementa: "Transmite as instituicoes financeiras e bolsas de valores solicitacao da Superin- tendencia de Seguros Privados - SUSEP, re- ferente a levantamento de indisponibilida- de de bens de ex-administrador da Compa- nhia Internacional de Seguros."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8809"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008809
 

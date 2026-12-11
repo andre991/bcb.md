@@ -1,15 +1,20 @@
 ---
-id: "circular-1449"
+id: "bcb:circular:1449"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1449"
 titulo: "Circular Nº 1.449"
-data_publicacao: "1989-02-20"
+data: "1989-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa diretrizes para as operações financeiras dos consórcios."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1449"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-02-20"
 ementa: "Baixa diretrizes para as operações financeiras dos consórcios."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1449"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.449
 

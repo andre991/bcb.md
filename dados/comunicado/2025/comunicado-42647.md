@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42647"
+id: "bcb:comunicado:42647"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42647"
 titulo: "Comunicado N° 42.647"
-data_publicacao: "2025-01-02"
+data: "2025-01-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42647"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-01-02"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42647"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.647
 

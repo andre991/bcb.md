@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41359"
+id: "bcb:comunicado:41359"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41359"
 titulo: "Comunicado N° 41.359"
-data_publicacao: "2024-03-13"
+data: "2024-03-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/05/2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41359"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-03-13"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/05/2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41359"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.359
 

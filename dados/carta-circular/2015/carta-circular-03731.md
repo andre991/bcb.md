@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3731"
+id: "bcb:carta-circular:3731"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3731"
 titulo: "Carta Circular N° 3.731"
-data_publicacao: "2015-10-13"
+data: "2015-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "Cria rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3731"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-13"
 ementa: "Cria rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3731"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.731
 

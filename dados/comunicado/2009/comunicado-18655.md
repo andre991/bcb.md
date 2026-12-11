@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18655"
+id: "bcb:comunicado:18655"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18655"
 titulo: "COMUNICADO N. 018655"
-data_publicacao: "2009-07-02"
+data: "2009-07-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nova versão do Regulamento do Grupo Técnico de Segurança da Rede do Sistema Financeiro Nacional."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18655"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-02"
 ementa: "Divulga nova versão do Regulamento do Grupo Técnico de Segurança da Rede do Sistema Financeiro Nacional."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18655"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018655
 

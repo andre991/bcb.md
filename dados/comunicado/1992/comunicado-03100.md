@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3100"
+id: "bcb:comunicado:3100"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3100"
 titulo: "COMUNICADO N. 003100"
-data_publicacao: "1992-12-02"
+data: "1992-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA OS DIAS 03 E 04 DE DE- ZEMBRO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3100"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-12-02"
 ementa: "FIXA A TRD PARA OS DIAS 03 E 04 DE DE- ZEMBRO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3100"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003100
 

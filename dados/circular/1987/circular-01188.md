@@ -1,15 +1,20 @@
 ---
-id: "circular-1188"
+id: "bcb:circular:1188"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1188"
 titulo: "Circular Nº 1.188"
-data_publicacao: "1987-06-15"
+data: "1987-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "OBRIGACOES DO TESOURO NACIONAL (OTN) - DIVULGACAO DO COEFICIENTE DE ATUALIZACAO MENSAL - ITEM III DA RESOLUCAO 1216, DE 24/11/87, PARA O MES DE JUNHO DE 1987: 1,23443484."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1188"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-06-15"
 ementa: "OBRIGACOES DO TESOURO NACIONAL (OTN) - DIVULGACAO DO COEFICIENTE DE ATUALIZACAO MENSAL - ITEM III DA RESOLUCAO 1216, DE 24/11/87, PARA O MES DE JUNHO DE 1987: 1,23443484."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1188"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.188
 

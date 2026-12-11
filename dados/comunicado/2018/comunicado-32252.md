@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32252"
+id: "bcb:comunicado:32252"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32252"
 titulo: "Comunicado N° 32.252"
-data_publicacao: "2018-06-29"
+data: "2018-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a0\" vigentes em julho de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32252"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-06-29"
 ementa: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a0\" vigentes em julho de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32252"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.252
 

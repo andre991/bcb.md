@@ -1,15 +1,20 @@
 ---
-id: "circular-3681"
+id: "bcb:circular:3681"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3681"
 titulo: "Circular Nº 3.681"
-data_publicacao: "2013-11-04"
+data: "2013-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o gerenciamento de riscos, os requerimentos mínimos de patrimônio, a governança de instituições de pagamento, a preservação do valor e da liquidez dos saldos em contas de pagamento, e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3681"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-11-04"
 ementa: "Dispõe sobre o gerenciamento de riscos, os requerimentos mínimos de patrimônio, a governança de instituições de pagamento, a preservação do valor e da liquidez dos saldos em contas de pagamento, e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3681"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.681
 

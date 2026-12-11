@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13430"
+id: "bcb:comunicado:13430"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13430"
 titulo: "COMUNICADO N. 013430"
-data_publicacao: "2005-06-08"
+data: "2005-06-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Comerciantes do Ramo de Confecções do Vestuário da região Nordeste do Rio Grande do Sul - Sicredi Fecomércio nordeste, em transformação para cooperativa de crédito de pequenos empresários, microempresários e microempreendedores"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13430"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-06-08"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Comerciantes do Ramo de Confecções do Vestuário da região Nordeste do Rio Grande do Sul - Sicredi Fecomércio nordeste, em transformação para cooperativa de crédito de pequenos empresários, microempresários e microempreendedores"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13430"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013430
 

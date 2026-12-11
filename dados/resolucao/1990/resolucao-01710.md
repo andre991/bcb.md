@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1710"
+id: "bcb:resolucao:1710"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1710"
 titulo: "Resolução Nº 1.710"
-data_publicacao: "1990-05-14"
+data: "1990-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTA A AQUISIÇÃO DOS CERTIFICADOS DE PRIVATIZAÇÃO DE QUE TRATA A LEI Nº 8.018, DE 11.04.90, POR PARTE DAS ENTIDADES FECHADAS DE PREVIDÊNCIA PRIVADA, SOCIEDADES SEGURADORAS, SOCIEDADES DE CAPITALIZAÇÃO E ENTIDADES ABERTAS DE PREVIDÊNCIA PRIVADA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1710"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-14"
 ementa: "REGULAMENTA A AQUISIÇÃO DOS CERTIFICADOS DE PRIVATIZAÇÃO DE QUE TRATA A LEI Nº 8.018, DE 11.04.90, POR PARTE DAS ENTIDADES FECHADAS DE PREVIDÊNCIA PRIVADA, SOCIEDADES SEGURADORAS, SOCIEDADES DE CAPITALIZAÇÃO E ENTIDADES ABERTAS DE PREVIDÊNCIA PRIVADA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1710"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.710
 

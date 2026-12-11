@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-568"
+id: "bcb:ato-de-diretor:568"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "568"
 titulo: "Ato de Diretor N° 568"
-data_publicacao: "2015-10-13"
+data: "2015-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa e nomeia liquidante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=568"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-13"
 ementa: "Dispensa e nomeia liquidante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=568"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 568
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9419"
+id: "bcb:comunicado:9419"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9419"
 titulo: "COMUNICADO N. 009419"
-data_publicacao: "2002-04-19"
+data: "2002-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga autorização para funcionamento das câmaras e dos prestadores de serviço de compensação e de liquidação."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9419"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-19"
 ementa: "Divulga autorização para funcionamento das câmaras e dos prestadores de serviço de compensação e de liquidação."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9419"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009419
 

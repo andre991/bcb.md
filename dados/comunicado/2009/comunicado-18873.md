@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18873"
+id: "bcb:comunicado:18873"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18873"
 titulo: "COMUNICADO N. 018873"
-data_publicacao: "2009-09-08"
+data: "2009-09-08"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18873"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-09-08"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18873"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018873
 

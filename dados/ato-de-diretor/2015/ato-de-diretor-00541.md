@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-541"
+id: "bcb:ato-de-diretor:541"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "541"
 titulo: "Ato de Diretor Nº 541"
-data_publicacao: "2015-02-26"
+data: "2015-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "Guarumoto Administração de Consórcios S/C Ltda. - Em liquidação extrajudicial - prorrogação do prazo para conclusão dos trabalhos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=541"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-02-26"
 ementa: "Guarumoto Administração de Consórcios S/C Ltda. - Em liquidação extrajudicial - prorrogação do prazo para conclusão dos trabalhos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=541"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor Nº 541
 

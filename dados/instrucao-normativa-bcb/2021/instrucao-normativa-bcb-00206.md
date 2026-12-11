@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-206"
+id: "bcb:instrucao-normativa-bcb:206"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "206"
 titulo: "Instrução Normativa BCB N° 206"
-data_publicacao: "2021-12-13"
+data: "2021-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Cria subtítulos contábeis e altera a função de título no Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=206"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-13"
 ementa: "Cria subtítulos contábeis e altera a função de título no Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=206"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 206
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7495"
+id: "bcb:comunicado:7495"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7495"
 titulo: "COMUNICADO N. 007495"
-data_publicacao: "2000-05-04"
+data: "2000-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica o desimpedimento para prestar servicos para o Programa de Garantia da Atividade Agropecuaria-PROAGRO, na forma do MCR 7-9-13."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7495"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-05-04"
 ementa: "Comunica o desimpedimento para prestar servicos para o Programa de Garantia da Atividade Agropecuaria-PROAGRO, na forma do MCR 7-9-13."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7495"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007495
 

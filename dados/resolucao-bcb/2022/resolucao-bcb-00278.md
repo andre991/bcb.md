@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-278"
+id: "bcb:resolucao-bcb:278"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "278"
 titulo: "Resolução BCB N° 278"
-data_publicacao: "2022-12-31"
+data: "2022-12-31"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta a Lei nº 14.286, de 29 de dezembro de 2021, em relação ao capital estrangeiro no País, nas operações de crédito externo e de investimento estrangeiro direto, bem como a prestação de informações ao Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=278"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-12-31"
 ementa: "Regulamenta a Lei nº 14.286, de 29 de dezembro de 2021, em relação ao capital estrangeiro no País, nas operações de crédito externo e de investimento estrangeiro direto, bem como a prestação de informações ao Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=278"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 278
 

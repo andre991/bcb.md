@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3914"
+id: "bcb:carta-circular:3914"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3914"
 titulo: "Carta Circular N° 3.914"
-data_publicacao: "2018-11-06"
+data: "2018-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos para a prestação de informações relativas ao direcionamento dos recursos captados em depósitos de poupança, de que trata a Resolução nº 4.676, de 31 de julho de 2018."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3914"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-11-06"
 ementa: "Estabelece os procedimentos para a prestação de informações relativas ao direcionamento dos recursos captados em depósitos de poupança, de que trata a Resolução nº 4.676, de 31 de julho de 2018."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3914"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.914
 

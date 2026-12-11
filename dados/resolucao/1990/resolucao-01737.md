@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1737"
+id: "bcb:resolucao:1737"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1737"
 titulo: "Resolução Nº 1.737"
-data_publicacao: "1990-08-16"
+data: "1990-08-16"
 orgao: "Banco Central do Brasil"
+resumo: "REAJUSTA OS PARÂMETROS DE CLASSIFICAÇÃO DOS PRODUTORES RURAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1737"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-16"
 ementa: "REAJUSTA OS PARÂMETROS DE CLASSIFICAÇÃO DOS PRODUTORES RURAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1737"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.737
 

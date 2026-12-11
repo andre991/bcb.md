@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3500"
+id: "bcb:resolucao:3500"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3500"
 titulo: "Resolução Nº 3.500"
-data_publicacao: "2007-09-28"
+data: "2007-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Resoluções nºs 3.495, 3.496 e 3.497, todas de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3500"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-09-28"
 ementa: "Altera as Resoluções nºs 3.495, 3.496 e 3.497, todas de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3500"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.500
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-35"
+id: "bcb:ato-de-diretor:35"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "35"
 titulo: "ATO-DE-DIRETOR N. 000035"
-data_publicacao: "1997-04-23"
+data: "1997-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a pedido, o Sr. JOSE REYNAL- DO ANGOTTI das funcoes de presidente da Comissao nomeada para proce- der a INQUERITO na empresa CONSORCIO NACIONAL TAPAJOS LTDA. (CGC n. 25.459.272/0001-85), em liquidacao extrajudicial, com sede em Goiania (GO);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=35"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-04-23"
 ementa: "I - dispensar, a pedido, o Sr. JOSE REYNAL- DO ANGOTTI das funcoes de presidente da Comissao nomeada para proce- der a INQUERITO na empresa CONSORCIO NACIONAL TAPAJOS LTDA. (CGC n. 25.459.272/0001-85), em liquidacao extrajudicial, com sede em Goiania (GO);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=35"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000035
 

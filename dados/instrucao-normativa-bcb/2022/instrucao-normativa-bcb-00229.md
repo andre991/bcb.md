@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-229"
+id: "bcb:instrucao-normativa-bcb:229"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "229"
 titulo: "Instrução Normativa BCB N° 229"
-data_publicacao: "2022-01-14"
+data: "2022-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta disposição do MCR - Documento 1 referente ao parâmetro para suspensão das operações de crédito rural registradas no Sistema de Operações do Crédito Rural e do Proagro (Sicor)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=229"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-01-14"
 ementa: "Ajusta disposição do MCR - Documento 1 referente ao parâmetro para suspensão das operações de crédito rural registradas no Sistema de Operações do Crédito Rural e do Proagro (Sicor)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=229"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 229
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-20343"
+id: "bcb:comunicado:20343"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20343"
 titulo: "COMUNICADO N. 020343"
-data_publicacao: "2010-11-26"
+data: "2010-11-26"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20343"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-26"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20343"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020343
 

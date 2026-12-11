@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6022"
+id: "bcb:comunicado:6022"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6022"
 titulo: "COMUNICADO N. 006022"
-data_publicacao: "1998-02-03"
+data: "1998-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica endereco para apresentacao de pleitos de operacoes de credito com o Setor Publico."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6022"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-02-03"
 ementa: "Comunica endereco para apresentacao de pleitos de operacoes de credito com o Setor Publico."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6022"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006022
 

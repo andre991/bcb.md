@@ -1,15 +1,20 @@
 ---
-id: "circular-2322"
+id: "bcb:circular:2322"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2322"
 titulo: "Circular Nº 2.322"
-data_publicacao: "1993-06-17"
+data: "1993-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE CONDIÇÕES PARA A CONTRATAÇÃO DE CÂMBIO DE IMPORTAÇÃO PARA LIQUIDAÇÃO FUTURA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2322"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-06-17"
 ementa: "ESTABELECE CONDIÇÕES PARA A CONTRATAÇÃO DE CÂMBIO DE IMPORTAÇÃO PARA LIQUIDAÇÃO FUTURA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2322"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.322
 

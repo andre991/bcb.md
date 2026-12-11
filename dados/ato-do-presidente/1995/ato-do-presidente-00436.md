@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-436"
+id: "bcb:ato-do-presidente:436"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "436"
 titulo: "ATO-PRESI N. 000436"
-data_publicacao: "1995-12-28"
+data: "1995-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da COOPERATIVA DE CREDITO RURAL DE TERESOPOLIS LTDA. - TERECREDI (CGC n. 36.463.255/0001-38), com sede em Teresopolis (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=436"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-12-28"
 ementa: "I - decretar a liquidacao extrajudicial da COOPERATIVA DE CREDITO RURAL DE TERESOPOLIS LTDA. - TERECREDI (CGC n. 36.463.255/0001-38), com sede em Teresopolis (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=436"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000436
 

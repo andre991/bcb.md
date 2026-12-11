@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3075"
+id: "bcb:carta-circular:3075"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3075"
 titulo: "Carta Circular Nº 3.075"
-data_publicacao: "2003-01-03"
+data: "2003-01-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os limites individuais de que trata a Circular 3.146, de 30 de agosto de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3075"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-01-03"
 ementa: "Dispõe sobre os limites individuais de que trata a Circular 3.146, de 30 de agosto de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3075"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.075
 

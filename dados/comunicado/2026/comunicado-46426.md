@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46426"
+id: "bcb:comunicado:46426"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46426"
 titulo: "Comunicado N° 46.426"
-data_publicacao: "2026-12-02"
+data: "2026-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46426"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-12-02"
 ementa: "Divulga as condições de oferta pública para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46426"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.426
 

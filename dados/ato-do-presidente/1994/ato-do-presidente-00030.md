@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-30"
+id: "bcb:ato-do-presidente:30"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "30"
 titulo: "ATO-PRESI N. 000030"
-data_publicacao: "1994-06-10"
+data: "1994-06-10"
 orgao: "Banco Central do Brasil"
+resumo: "dispensar o Sr. ALGEDAS ANTONIO SINCKEVICIUS das funcoes de liquidante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=30"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-10"
 ementa: "dispensar o Sr. ALGEDAS ANTONIO SINCKEVICIUS das funcoes de liquidante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=30"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000030
 

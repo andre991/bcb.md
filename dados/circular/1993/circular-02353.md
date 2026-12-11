@@ -1,15 +1,20 @@
 ---
-id: "circular-2353"
+id: "bcb:circular:2353"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2353"
 titulo: "Circular Nº 2.353"
-data_publicacao: "1993-08-04"
+data: "1993-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para efeito de correção monetária patrimonial, face ao disposto na Lei nº 8.541/92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2353"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-08-04"
 ementa: "Estabelece procedimentos para efeito de correção monetária patrimonial, face ao disposto na Lei nº 8.541/92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2353"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.353
 

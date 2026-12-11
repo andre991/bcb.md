@@ -1,15 +1,20 @@
 ---
-id: "circular-2951"
+id: "bcb:circular:2951"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2951"
 titulo: "Circular Nº 2.951"
-data_publicacao: "1999-11-11"
+data: "1999-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "Conceitua intermediação de \"swap\" e estabelece procedimentos para o registro contábil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2951"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-11"
 ementa: "Conceitua intermediação de \"swap\" e estabelece procedimentos para o registro contábil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2951"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.951
 

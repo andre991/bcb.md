@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5663"
+id: "bcb:comunicado:5663"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5663"
 titulo: "COMUNICADO N. 005663"
-data_publicacao: "1997-06-09"
+data: "1997-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 06 de junho de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5663"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-09"
 ementa: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 06 de junho de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5663"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005663
 

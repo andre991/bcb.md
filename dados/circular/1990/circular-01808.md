@@ -1,15 +1,20 @@
 ---
-id: "circular-1808"
+id: "bcb:circular:1808"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1808"
 titulo: "Circular Nº 1.808"
-data_publicacao: "1990-09-05"
+data: "1990-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE E COMPLEMENTA AS DISPOSIÇÕES DA PORTARIA Nº 499, DE 28.08.90, DO MEFP, QUE TRATA DO PAGAMENTO DE DÍVIDAS EM CRUZADOS NOVOS REFERENTES A OPERAÇÕES DE CRÉDITO RURAL E AGROINDUSTRIAL CONTRATADAS ANTES DE 15.03.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1808"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-05"
 ementa: "ESCLARECE E COMPLEMENTA AS DISPOSIÇÕES DA PORTARIA Nº 499, DE 28.08.90, DO MEFP, QUE TRATA DO PAGAMENTO DE DÍVIDAS EM CRUZADOS NOVOS REFERENTES A OPERAÇÕES DE CRÉDITO RURAL E AGROINDUSTRIAL CONTRATADAS ANTES DE 15.03.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1808"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.808
 

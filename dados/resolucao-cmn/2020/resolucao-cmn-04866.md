@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4866"
+id: "bcb:resolucao-cmn:4866"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4866"
 titulo: "Resolução CMN N° 4.866"
-data_publicacao: "2020-10-26"
+data: "2020-10-26"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 4.280, de 31 de outubro de 2013, que dispõe sobre a elaboração, a divulgação e a remessa de demonstrações contábeis consolidadas do conglomerado prudencial."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4866"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-26"
 ementa: "Altera a Resolução nº 4.280, de 31 de outubro de 2013, que dispõe sobre a elaboração, a divulgação e a remessa de demonstrações contábeis consolidadas do conglomerado prudencial."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4866"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.866
 

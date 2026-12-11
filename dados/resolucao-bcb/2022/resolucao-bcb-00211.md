@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-211"
+id: "bcb:resolucao-bcb:211"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "211"
 titulo: "Resolução BCB N° 211"
-data_publicacao: "2022-03-22"
+data: "2022-03-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivos do Regulamento anexo à Resolução BCB nº 105, 9 de junho de 2021, que disciplina o funcionamento do Sistema de Transferência de Reservas (STR), da conta Reservas Bancárias e da Conta de Liquidação no Banco Central do Brasil, para dispor sobre a manutenção de Conta de Liquidação e a participação no STR por fundos garantidores de crédito, e autoriza a realização de operações compromissadas entre o Banco Central do Brasil e os fundos garantidores de crédito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=211"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-22"
 ementa: "Altera dispositivos do Regulamento anexo à Resolução BCB nº 105, 9 de junho de 2021, que disciplina o funcionamento do Sistema de Transferência de Reservas (STR), da conta Reservas Bancárias e da Conta de Liquidação no Banco Central do Brasil, para dispor sobre a manutenção de Conta de Liquidação e a participação no STR por fundos garantidores de crédito, e autoriza a realização de operações compromissadas entre o Banco Central do Brasil e os fundos garantidores de crédito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=211"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 211
 

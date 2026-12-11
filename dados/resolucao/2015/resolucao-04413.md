@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4413"
+id: "bcb:resolucao:4413"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4413"
 titulo: "Resolução Nº 4.413"
-data_publicacao: "2015-06-02"
+data: "2015-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Define os encargos financeiros dos programas de investimento agropecuários amparados por recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), a partir de 1º de julho de 2015."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4413"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-06-02"
 ementa: "Define os encargos financeiros dos programas de investimento agropecuários amparados por recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), a partir de 1º de julho de 2015."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4413"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.413
 

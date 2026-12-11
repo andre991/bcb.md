@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6227"
+id: "bcb:comunicado:6227"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6227"
 titulo: "COMUNICADO N. 006227"
-data_publicacao: "1998-06-19"
+data: "1998-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 18 de junho de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6227"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-06-19"
 ementa: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 18 de junho de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6227"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006227
 

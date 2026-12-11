@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44573"
+id: "bcb:comunicado:44573"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44573"
 titulo: "Comunicado N° 44.573"
-data_publicacao: "2026-01-21"
+data: "2026-01-21"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a decretação da liquidação extrajudicial da Will Financeira S.A. Crédito, Financiamento e Investimento, a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores da instituição."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44573"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-01-21"
 ementa: "Comunica a decretação da liquidação extrajudicial da Will Financeira S.A. Crédito, Financiamento e Investimento, a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores da instituição."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44573"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.573
 

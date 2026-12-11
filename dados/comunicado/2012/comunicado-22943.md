@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22943"
+id: "bcb:comunicado:22943"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22943"
 titulo: "Comunicado Nº 22.943"
-data_publicacao: "2012-09-14"
+data: "2012-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação de liquidação extrajudicial do Banco Prosper S.A., a nomeação do respectivo liquidante e a incidência de in-disponibilidade sobre os bens dos controladores e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22943"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-09-14"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação de liquidação extrajudicial do Banco Prosper S.A., a nomeação do respectivo liquidante e a incidência de in-disponibilidade sobre os bens dos controladores e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22943"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.943
 

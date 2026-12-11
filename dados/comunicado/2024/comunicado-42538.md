@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42538"
+id: "bcb:comunicado:42538"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42538"
 titulo: "Comunicado N° 42.538"
-data_publicacao: "2024-12-12"
+data: "2024-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga pedido de cancelamento da autorização para funcionamento da Mundinvest S.A. - Corretora de Câmbio e Valores Mobiliários"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42538"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-12"
 ementa: "Divulga pedido de cancelamento da autorização para funcionamento da Mundinvest S.A. - Corretora de Câmbio e Valores Mobiliários"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42538"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.538
 

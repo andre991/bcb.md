@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-913"
+id: "bcb:ato-do-presidente:913"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "913"
 titulo: "ATO-PRESI N. 000913"
-data_publicacao: "2001-03-13"
+data: "2001-03-13"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar LUIZ CARLOS LEITE das funcoes de liquidante das empresas BANCO INTERUNION S.A. (CNPJ 33.861.907/0001- 02) e INTERUNION S.A. CORRETORA DE TITULOS, VALORES E CAMBIO (CNPJ 29.621.281/0001-81), ambas em Liquidacao Extrajudicial, com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=913"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-13"
 ementa: "I - dispensar LUIZ CARLOS LEITE das funcoes de liquidante das empresas BANCO INTERUNION S.A. (CNPJ 33.861.907/0001- 02) e INTERUNION S.A. CORRETORA DE TITULOS, VALORES E CAMBIO (CNPJ 29.621.281/0001-81), ambas em Liquidacao Extrajudicial, com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=913"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000913
 

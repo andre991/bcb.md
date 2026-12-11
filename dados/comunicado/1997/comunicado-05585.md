@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5585"
+id: "bcb:comunicado:5585"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5585"
 titulo: "COMUNICADO N. 005585"
-data_publicacao: "1997-04-03"
+data: "1997-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "Informa a entrada em circulacao de novas estampas das cedulas de R$ 1,00, R$ 5,00 e R$ 10,00 e divulga suas caracteris- ticas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5585"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-04-03"
 ementa: "Informa a entrada em circulacao de novas estampas das cedulas de R$ 1,00, R$ 5,00 e R$ 10,00 e divulga suas caracteris- ticas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5585"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005585
 

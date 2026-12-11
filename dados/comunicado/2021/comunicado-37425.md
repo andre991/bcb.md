@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37425"
+id: "bcb:comunicado:37425"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37425"
 titulo: "Comunicado N° 37.425"
-data_publicacao: "2021-07-20"
+data: "2021-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 17, 18 e 19 de julho de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37425"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-07-20"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 17, 18 e 19 de julho de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37425"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.425
 

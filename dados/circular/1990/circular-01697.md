@@ -1,15 +1,20 @@
 ---
-id: "circular-1697"
+id: "bcb:circular:1697"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1697"
 titulo: "Circular Nº 1.697"
-data_publicacao: "1990-04-26"
+data: "1990-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - TRANSFERENCIA DE TITULARIDADE - DIVIDAS OBJETO DE CONTRATO JUNTO A INSTITUICOES FINANCEIRAS - NAO EXIGENCIA DE REGISTRO EM CARTORIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1697"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-26"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - TRANSFERENCIA DE TITULARIDADE - DIVIDAS OBJETO DE CONTRATO JUNTO A INSTITUICOES FINANCEIRAS - NAO EXIGENCIA DE REGISTRO EM CARTORIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1697"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.697
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4002"
+id: "bcb:resolucao:4002"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4002"
 titulo: "Resolução Nº 4.002"
-data_publicacao: "2011-08-25"
+data: "2011-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza o Banco Central do Brasil a realizar operação de Redesconto do Banco Central, na modalidade de compra com compromisso de revenda, intradia, com instituições financeiras titulares de Conta de Liquidação e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4002"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-25"
 ementa: "Autoriza o Banco Central do Brasil a realizar operação de Redesconto do Banco Central, na modalidade de compra com compromisso de revenda, intradia, com instituições financeiras titulares de Conta de Liquidação e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4002"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.002
 

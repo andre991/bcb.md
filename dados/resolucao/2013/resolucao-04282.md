@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4282"
+id: "bcb:resolucao:4282"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4282"
 titulo: "Resolução Nº 4.282"
-data_publicacao: "2013-11-04"
+data: "2013-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece as diretrizes que devem ser observadas na regulamentação, na vigilância e na supervisão das instituições de pagamento e dos arranjos de pagamento integrantes do Sistema de Pagamentos Brasileiro (SPB), de que trata a Lei nº 12.865, de 9 de outubro de 2013."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4282"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-11-04"
 ementa: "Estabelece as diretrizes que devem ser observadas na regulamentação, na vigilância e na supervisão das instituições de pagamento e dos arranjos de pagamento integrantes do Sistema de Pagamentos Brasileiro (SPB), de que trata a Lei nº 12.865, de 9 de outubro de 2013."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4282"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.282
 

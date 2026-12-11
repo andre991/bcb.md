@@ -1,15 +1,20 @@
 ---
-id: "circular-3548"
+id: "bcb:circular:3548"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3548"
 titulo: "Circular Nº 3.548"
-data_publicacao: "2011-07-08"
+data: "2011-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine e consolida as regras do recolhimento compulsório sobre posição vendida de câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3548"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-07-08"
 ementa: "Redefine e consolida as regras do recolhimento compulsório sobre posição vendida de câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3548"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.548
 

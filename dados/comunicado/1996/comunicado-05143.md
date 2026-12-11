@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5143"
+id: "bcb:comunicado:5143"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5143"
 titulo: "COMUNICADO N. 005143"
-data_publicacao: "1996-05-28"
+data: "1996-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF referen- tes aos dias 25, 26 e 27 de maio de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5143"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-05-28"
 ementa: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF referen- tes aos dias 25, 26 e 27 de maio de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5143"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005143
 

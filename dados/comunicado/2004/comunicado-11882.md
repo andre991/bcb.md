@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11882"
+id: "bcb:comunicado:11882"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11882"
 titulo: "COMUNICADO N. 011882"
-data_publicacao: "2004-02-11"
+data: "2004-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa a reorganização societária da Múltipla Corretora de Câmbio, Títulos e Valores Mobiliários Ltda. (em transformação para Múltipla Crédito, Financiamento e Investimento S.A.)"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11882"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-02-11"
 ementa: "Divulga Declaração de Propósito relativa a reorganização societária da Múltipla Corretora de Câmbio, Títulos e Valores Mobiliários Ltda. (em transformação para Múltipla Crédito, Financiamento e Investimento S.A.)"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11882"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011882
 

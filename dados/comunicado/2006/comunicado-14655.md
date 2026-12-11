@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14655"
+id: "bcb:comunicado:14655"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14655"
 titulo: "COMUNICADO N. 014655"
-data_publicacao: "2006-07-05"
+data: "2006-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Getúlio Vargas - SICREDI ESTAÇÃO, em transformação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14655"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-07-05"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Getúlio Vargas - SICREDI ESTAÇÃO, em transformação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14655"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014655
 

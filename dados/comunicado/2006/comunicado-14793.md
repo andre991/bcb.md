@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14793"
+id: "bcb:comunicado:14793"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14793"
 titulo: "COMUNICADO N. 014793"
-data_publicacao: "2006-08-21"
+data: "2006-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 18 de agosto de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14793"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-08-21"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 18 de agosto de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14793"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014793
 

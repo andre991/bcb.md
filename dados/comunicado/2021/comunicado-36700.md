@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36700"
+id: "bcb:comunicado:36700"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36700"
 titulo: "Comunicado N° 36.700"
-data_publicacao: "2021-01-29"
+data: "2021-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36700"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-01-29"
 ementa: "Divulga a realização de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36700"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.700
 

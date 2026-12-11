@@ -1,15 +1,20 @@
 ---
-id: "circular-2277"
+id: "bcb:circular:2277"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2277"
 titulo: "Circular Nº 2.277"
-data_publicacao: "1993-02-12"
+data: "1993-02-12"
 orgao: "Banco Central do Brasil"
+resumo: "REVÊ AS DISPOSIÇÕES CONTIDAS NOS PARÁGRAFOS SEGUNDO A QUARTO DO ART. 1º DA CIRCULAR Nº 2.269, DE 20.01.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2277"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-02-12"
 ementa: "REVÊ AS DISPOSIÇÕES CONTIDAS NOS PARÁGRAFOS SEGUNDO A QUARTO DO ART. 1º DA CIRCULAR Nº 2.269, DE 20.01.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2277"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.277
 

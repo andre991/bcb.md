@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12191"
+id: "bcb:comunicado:12191"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12191"
 titulo: "COMUNICADO N. 012191"
-data_publicacao: "2004-05-26"
+data: "2004-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a incidência da indisponibilidade sobre os bens de ex- administradores da Auto América Administradora de Consórcios Ltda. - Em liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12191"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-05-26"
 ementa: "Comunica às instituições financeiras e bolsas de valores a incidência da indisponibilidade sobre os bens de ex- administradores da Auto América Administradora de Consórcios Ltda. - Em liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12191"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012191
 

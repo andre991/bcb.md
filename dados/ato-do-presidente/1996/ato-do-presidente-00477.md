@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-477"
+id: "bcb:ato-do-presidente:477"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "477"
 titulo: "ATO-PRESI N. 000477"
-data_publicacao: "1996-02-07"
+data: "1996-02-07"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, pelo prazo de 06 (seis) meses, o regime de intervencao, decretado por Ato PRESI n. 354, de 11.08.95, publicado no Diario Ofi- cial da Uniao de 15.08.95, na ECONOMICO S.A. CORRETORA DE CAMBIO E VALORES MOBILIARIOS (CGC n. 61.923.504/0001-78), com sede em Sao Pau- lo (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=477"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-07"
 ementa: "prorrogar, pelo prazo de 06 (seis) meses, o regime de intervencao, decretado por Ato PRESI n. 354, de 11.08.95, publicado no Diario Ofi- cial da Uniao de 15.08.95, na ECONOMICO S.A. CORRETORA DE CAMBIO E VALORES MOBILIARIOS (CGC n. 61.923.504/0001-78), com sede em Sao Pau- lo (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=477"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000477
 

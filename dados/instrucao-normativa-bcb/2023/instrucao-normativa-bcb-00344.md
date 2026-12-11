@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-344"
+id: "bcb:instrucao-normativa-bcb:344"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "344"
 titulo: "Instrução Normativa BCB N° 344"
-data_publicacao: "2023-01-23"
+data: "2023-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos para a seleção das instituições credenciadas a operar como dealers com o Departamento de Operações do Mercado Aberto (Demab)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=344"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-01-23"
 ementa: "Estabelece os procedimentos para a seleção das instituições credenciadas a operar como dealers com o Departamento de Operações do Mercado Aberto (Demab)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=344"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 344
 

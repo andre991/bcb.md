@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-582"
+id: "bcb:ato-do-presidente:582"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "582"
 titulo: "ATO-PRESI N. 000582"
-data_publicacao: "1996-10-23"
+data: "1996-10-23"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. PEDRO LUIZ BARROS CARUSO das funcoes de liquidante do BANCO OPEN S.A. (CGC n. 42.466.284/0001- 74) e da OPEN S.A. CORRETORA DE CAMBIO E VALORES MOBILIARIOS (CGC n. 35.902.295/0001-76), ambos em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=582"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-10-23"
 ementa: "I - dispensar o Sr. PEDRO LUIZ BARROS CARUSO das funcoes de liquidante do BANCO OPEN S.A. (CGC n. 42.466.284/0001- 74) e da OPEN S.A. CORRETORA DE CAMBIO E VALORES MOBILIARIOS (CGC n. 35.902.295/0001-76), ambos em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=582"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000582
 

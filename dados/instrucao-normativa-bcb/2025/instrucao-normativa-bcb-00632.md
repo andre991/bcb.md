@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-632"
+id: "bcb:instrucao-normativa-bcb:632"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "632"
 titulo: "Instrução Normativa BCB N° 632"
-data_publicacao: "2025-06-05"
+data: "2025-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 1.6 do Manual de Uso da Marca, que compõe o Regulamento do Pix."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=632"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-05"
 ementa: "Divulga a versão 1.6 do Manual de Uso da Marca, que compõe o Regulamento do Pix."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=632"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 632
 

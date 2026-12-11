@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30717"
+id: "bcb:comunicado:30717"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30717"
 titulo: "Comunicado N° 30.717"
-data_publicacao: "2017-05-08"
+data: "2017-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituição financeira sediada no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30717"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-05-08"
 ementa: "Divulga nome de representante de instituição financeira sediada no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30717"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.717
 

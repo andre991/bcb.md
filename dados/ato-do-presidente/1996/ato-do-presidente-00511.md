@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-511"
+id: "bcb:ato-do-presidente:511"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "511"
 titulo: "ATO-PRESI N. 000511"
-data_publicacao: "1996-04-18"
+data: "1996-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. ANTONIO DE PADUA SEIXAS do Conselho Diretor do BANCO DO ESTADO DE SAO PAULO S.A. (CGC n. 61.411.633/0001-87), ora sob regime de administracao especial tempo- raria, com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=511"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-04-18"
 ementa: "I - dispensar o Sr. ANTONIO DE PADUA SEIXAS do Conselho Diretor do BANCO DO ESTADO DE SAO PAULO S.A. (CGC n. 61.411.633/0001-87), ora sob regime de administracao especial tempo- raria, com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=511"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000511
 

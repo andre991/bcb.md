@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-217"
+id: "bcb:instrucao-normativa-bcb:217"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "217"
 titulo: "Instrução Normativa BCB N° 217"
-data_publicacao: "2021-12-23"
+data: "2021-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 1.8 do Manual das Interfaces de Comunicação, que compõe o Regulamento do Pix."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=217"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-23"
 ementa: "Divulga a versão 1.8 do Manual das Interfaces de Comunicação, que compõe o Regulamento do Pix."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=217"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 217
 

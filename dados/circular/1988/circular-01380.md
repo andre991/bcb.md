@@ -1,15 +1,20 @@
 ---
-id: "circular-1380"
+id: "bcb:circular:1380"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1380"
 titulo: "Circular Nº 1.380"
-data_publicacao: "1988-11-24"
+data: "1988-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Cria a conta \"títulos de renda fixa intermediados\" no plano contábil das instituições do sistema financeiro nacional, para registrar os títulos de renda fixa adquiridos e vendidos no mesmo dia, sem qualquer compromisso de recompra, a qual deverá apresentar saldo médio ao final do dia."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1380"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-11-24"
 ementa: "Cria a conta \"títulos de renda fixa intermediados\" no plano contábil das instituições do sistema financeiro nacional, para registrar os títulos de renda fixa adquiridos e vendidos no mesmo dia, sem qualquer compromisso de recompra, a qual deverá apresentar saldo médio ao final do dia."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1380"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.380
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6483"
+id: "bcb:comunicado:6483"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6483"
 titulo: "COMUNICADO N. 006483"
-data_publicacao: "1998-11-26"
+data: "1998-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "Informa o funcionamento, em regime de plantao, das mesas de operacoes do De- partamento de Operacoes das Reservas In- ternacionais - DEPIN, no feriado distri- tal de 30.11.1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6483"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-11-26"
 ementa: "Informa o funcionamento, em regime de plantao, das mesas de operacoes do De- partamento de Operacoes das Reservas In- ternacionais - DEPIN, no feriado distri- tal de 30.11.1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6483"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006483
 

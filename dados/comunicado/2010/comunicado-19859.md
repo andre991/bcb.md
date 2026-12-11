@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19859"
+id: "bcb:comunicado:19859"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19859"
 titulo: "COMUNICADO N. 019859"
-data_publicacao: "2010-06-24"
+data: "2010-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as datas de desativação de endereço da rede mundial de computa- dores (Internet) de acesso ao servi- ço de Contingência Internet - ambi- entes de homologação e de produção do Sistema de Transferência de Re- servas - STR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19859"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-24"
 ementa: "Comunica as datas de desativação de endereço da rede mundial de computa- dores (Internet) de acesso ao servi- ço de Contingência Internet - ambi- entes de homologação e de produção do Sistema de Transferência de Re- servas - STR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19859"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019859
 

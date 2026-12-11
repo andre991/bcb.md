@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-569"
+id: "bcb:resolucao-bcb:569"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "569"
 titulo: "Resolução BCB N° 569"
-data_publicacao: "2026-05-19"
+data: "2026-05-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 343, de 4 de outubro de 2023, que dispõe sobre as medidas necessárias à execução do compartilhamento de dados e informações sobre indícios de fraudes de que trata a Resolução Conjunta nº 6, de 23 de maio de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=569"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-05-19"
 ementa: "Altera a Resolução BCB nº 343, de 4 de outubro de 2023, que dispõe sobre as medidas necessárias à execução do compartilhamento de dados e informações sobre indícios de fraudes de que trata a Resolução Conjunta nº 6, de 23 de maio de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=569"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 569
 

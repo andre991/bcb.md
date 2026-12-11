@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13346"
+id: "bcb:comunicado:13346"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13346"
 titulo: "COMUNICADO N. 013346"
-data_publicacao: "2005-05-13"
+data: "2005-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente ao cargo de direção no Consórcio Rossi Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13346"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-05-13"
 ementa: "Divulga Declaração de Propósito de pretendente ao cargo de direção no Consórcio Rossi Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13346"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013346
 

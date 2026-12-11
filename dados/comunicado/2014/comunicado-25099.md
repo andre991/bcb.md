@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25099"
+id: "bcb:comunicado:25099"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25099"
 titulo: "Comunicado Nº 25.099"
-data_publicacao: "2014-01-10"
+data: "2014-01-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na RB Capital Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25099"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-01-10"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na RB Capital Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25099"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.099
 

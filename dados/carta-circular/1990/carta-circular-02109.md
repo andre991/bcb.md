@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2109"
+id: "bcb:carta-circular:2109"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2109"
 titulo: "Carta Circular Nº 2.109"
-data_publicacao: "1990-08-29"
+data: "1990-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "Define o termo inicial para a contagem do prazo estabelecido na Circular nº 1.799, de 15.08.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2109"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-29"
 ementa: "Define o termo inicial para a contagem do prazo estabelecido na Circular nº 1.799, de 15.08.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2109"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.109
 

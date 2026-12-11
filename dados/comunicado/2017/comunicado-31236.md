@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31236"
+id: "bcb:comunicado:31236"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31236"
 titulo: "Comunicado N° 31.236"
-data_publicacao: "2017-09-28"
+data: "2017-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Contauto Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31236"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-09-28"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Contauto Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31236"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.236
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2900"
+id: "bcb:comunicado:2900"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2900"
 titulo: "COMUNICADO N. 002900"
-data_publicacao: "1992-07-02"
+data: "1992-07-02"
 orgao: "Banco Central do Brasil"
+resumo: "RESTRICOES CAMBIAIS - HAITI."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2900"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-07-02"
 ementa: "RESTRICOES CAMBIAIS - HAITI."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2900"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002900
 

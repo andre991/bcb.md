@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1873"
+id: "bcb:resolucao:1873"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1873"
 titulo: "Resolução Nº 1.873"
-data_publicacao: "1991-09-25"
+data: "1991-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "AUTORIZA O ENQUADRAMENTO DE ATIVIDADE CONDUZIDA COM RECURSOS PRÓPRIOS NO PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUÁRIA (PROAGRO)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1873"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-09-25"
 ementa: "AUTORIZA O ENQUADRAMENTO DE ATIVIDADE CONDUZIDA COM RECURSOS PRÓPRIOS NO PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUÁRIA (PROAGRO)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1873"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.873
 

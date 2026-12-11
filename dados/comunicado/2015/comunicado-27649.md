@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27649"
+id: "bcb:comunicado:27649"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27649"
 titulo: "Comunicado Nº 27.649"
-data_publicacao: "2015-04-15"
+data: "2015-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito e Investimento de Livre Admissão Nossa Terra - Sicredi Nossa Terra PR-SP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27649"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-15"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito e Investimento de Livre Admissão Nossa Terra - Sicredi Nossa Terra PR-SP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27649"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.649
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3384"
+id: "bcb:carta-circular:3384"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3384"
 titulo: "Carta Circular Nº 3.384"
-data_publicacao: "2009-03-12"
+data: "2009-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos a serem observados para a abertura de conta Reservas Bancárias e de Conta de Liquidação, de que trata a Circular nº 3.438, de 2 de março de 2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3384"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-12"
 ementa: "Divulga procedimentos a serem observados para a abertura de conta Reservas Bancárias e de Conta de Liquidação, de que trata a Circular nº 3.438, de 2 de março de 2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3384"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.384
 

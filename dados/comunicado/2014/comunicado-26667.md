@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26667"
+id: "bcb:comunicado:26667"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26667"
 titulo: "Comunicado Nº 26.667"
-data_publicacao: "2014-10-29"
+data: "2014-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a base de cálculo da Exigibilidade de aplicação em crédito rural dos Recursos Obrigatórios, de que trata o MCR 6-2-2."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26667"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-10-29"
 ementa: "Esclarece sobre a base de cálculo da Exigibilidade de aplicação em crédito rural dos Recursos Obrigatórios, de que trata o MCR 6-2-2."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26667"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.667
 

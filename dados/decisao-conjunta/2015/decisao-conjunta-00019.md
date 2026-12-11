@@ -1,15 +1,20 @@
 ---
-id: "decisao-conjunta-19"
+id: "bcb:decisao-conjunta:19"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Decisão Conjunta"
 numero: "19"
 titulo: "Decisão Conjunta Nº 19"
-data_publicacao: "2015-01-27"
+data: "2015-01-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as instituições dealers do Banco Central do Brasil e da Secretaria do Tesouro Nacional."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Decis%C3%A3o%20Conjunta&numero=19"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-01-27"
 ementa: "Dispõe sobre as instituições dealers do Banco Central do Brasil e da Secretaria do Tesouro Nacional."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Decis%C3%A3o%20Conjunta&numero=19"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Decisão Conjunta Nº 19
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-123"
+id: "bcb:instrucao-normativa-bcb:123"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "123"
 titulo: "Instrução Normativa BCB N° 123"
-data_publicacao: "2021-07-08"
+data: "2021-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a remessa de informações que compõem o Sistema de Informações de Valores a Receber (SVR), relativas a valores a devolver e a valores devolvidos a pessoas naturais e jurídicas; e dispõe sobre a adesão facultativa às condições para devolução consensual dos valores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=123"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-07-08"
 ementa: "Estabelece procedimentos para a remessa de informações que compõem o Sistema de Informações de Valores a Receber (SVR), relativas a valores a devolver e a valores devolvidos a pessoas naturais e jurídicas; e dispõe sobre a adesão facultativa às condições para devolução consensual dos valores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=123"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 123
 

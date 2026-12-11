@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3927"
+id: "bcb:resolucao:3927"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3927"
 titulo: "Resolução Nº 3.927"
-data_publicacao: "2010-11-25"
+data: "2010-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre medidas de apoio aos agricultores familiares dos municípios do estado do Mato Grosso atingidos por queimadas sem controle."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3927"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-25"
 ementa: "Dispõe sobre medidas de apoio aos agricultores familiares dos municípios do estado do Mato Grosso atingidos por queimadas sem controle."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3927"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.927
 

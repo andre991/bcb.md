@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-110"
+id: "bcb:resolucao-bcb:110"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "110"
 titulo: "Resolução BCB N° 110"
-data_publicacao: "2021-07-01"
+data: "2021-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Institui as Linhas Financeiras de Liquidez (LFL) do Banco Central do Brasil e aprova o seu regulamento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=110"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-07-01"
 ementa: "Institui as Linhas Financeiras de Liquidez (LFL) do Banco Central do Brasil e aprova o seu regulamento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=110"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 110
 

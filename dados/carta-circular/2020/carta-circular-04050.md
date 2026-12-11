@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4050"
+id: "bcb:carta-circular:4050"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4050"
 titulo: "Carta Circular N° 4.050"
-data_publicacao: "2020-05-13"
+data: "2020-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Cria rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional para registro dos Depósitos Interfinanceiros a Prazo com Garantia Especial (DPGE), das operações referentes à Linha Temporária Especial de Liquidez (LTEL) e à Linha Temporária Especial de Liquidez para aquisição de Letra Financeira com garantia em ativos financeiros ou valores mobiliários (LTEL-LFG)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4050"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-13"
 ementa: "Cria rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional para registro dos Depósitos Interfinanceiros a Prazo com Garantia Especial (DPGE), das operações referentes à Linha Temporária Especial de Liquidez (LTEL) e à Linha Temporária Especial de Liquidez para aquisição de Letra Financeira com garantia em ativos financeiros ou valores mobiliários (LTEL-LFG)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4050"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.050
 

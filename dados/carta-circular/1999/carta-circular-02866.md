@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2866"
+id: "bcb:carta-circular:2866"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2866"
 titulo: "Carta Circular Nº 2.866"
-data_publicacao: "1999-08-13"
+data: "1999-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga instrucoes relativas ao acompanhamento e ao controle da exposicao em ouro e em ativos e passivos referenciados em variacao cambial, em bases consolidadas, de que trata a Circular no 2.894, de 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2866"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-08-13"
 ementa: "Divulga instrucoes relativas ao acompanhamento e ao controle da exposicao em ouro e em ativos e passivos referenciados em variacao cambial, em bases consolidadas, de que trata a Circular no 2.894, de 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2866"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.866
 

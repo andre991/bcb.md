@@ -1,15 +1,20 @@
 ---
-id: "resolucao-conjunta-17"
+id: "bcb:resolucao-conjunta:17"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução Conjunta"
 numero: "17"
 titulo: "Resolução Conjunta N° 17"
-data_publicacao: "2025-11-28"
+data: "2025-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina a nomenclatura e a forma de apresentação ao público das instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=17"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-11-28"
 ementa: "Disciplina a nomenclatura e a forma de apresentação ao público das instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=17"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Conjunta N° 17
 

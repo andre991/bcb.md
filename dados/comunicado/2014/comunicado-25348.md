@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25348"
+id: "bcb:comunicado:25348"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25348"
 titulo: "Comunicado Nº 25.348"
-data_publicacao: "2014-02-26"
+data: "2014-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à constituição da Nobless Corretora de Câmbio Ltda. e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25348"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-02-26"
 ementa: "Divulga Declaração de Propósito relativa à constituição da Nobless Corretora de Câmbio Ltda. e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25348"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.348
 

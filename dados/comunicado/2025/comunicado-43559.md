@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43559"
+id: "bcb:comunicado:43559"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43559"
 titulo: "Comunicado N° 43.559"
-data_publicacao: "2025-07-24"
+data: "2025-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43559"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-24"
 ementa: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43559"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.559
 

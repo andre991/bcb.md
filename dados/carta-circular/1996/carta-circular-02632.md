@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2632"
+id: "bcb:carta-circular:2632"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2632"
 titulo: "Carta Circular Nº 2.632"
-data_publicacao: "1996-03-07"
+data: "1996-03-07"
 orgao: "Banco Central do Brasil"
+resumo: "Mercado de Cambio de Taxas Flutuantes - Atualizacao no 41."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2632"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-03-07"
 ementa: "Mercado de Cambio de Taxas Flutuantes - Atualizacao no 41."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2632"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.632
 

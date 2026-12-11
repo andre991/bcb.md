@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18892"
+id: "bcb:comunicado:18892"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18892"
 titulo: "COMUNICADO N. 018892"
-data_publicacao: "2009-09-16"
+data: "2009-09-16"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18892"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-09-16"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18892"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018892
 

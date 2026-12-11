@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16390"
+id: "bcb:comunicado:16390"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16390"
 titulo: "COMUNICADO N. 016390"
-data_publicacao: "2007-12-26"
+data: "2007-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco ABN Amro Real S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16390"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-12-26"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco ABN Amro Real S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16390"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016390
 

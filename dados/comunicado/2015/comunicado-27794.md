@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27794"
+id: "bcb:comunicado:27794"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27794"
 titulo: "Comunicado Nº 27.794"
-data_publicacao: "2015-05-05"
+data: "2015-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão do Vale do Machado - CrediSIS JiCred."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27794"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-05"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão do Vale do Machado - CrediSIS JiCred."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27794"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.794
 

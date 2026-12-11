@@ -1,15 +1,20 @@
 ---
-id: "circular-1713"
+id: "bcb:circular:1713"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1713"
 titulo: "Circular Nº 1.713"
-data_publicacao: "1990-05-04"
+data: "1990-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - SUSPENSAO DE CONVERSOES DE CRUZADOS NOVOS PARA CRUZEIROS - SUSPENDE OS PROCEDIMENTOS DE QUE TRATAM AS CIRCULARES 1641, 1649, 1673 (ARTIGO 2) - OS PROCEDIMENTOS ESTABELECIDOS NAS CIRCULARES 1707 E 1710 SOMENTE PODERAO SER ADOTADOS ATE A DATA-LIMITE DE 10/05/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1713"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-04"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - SUSPENSAO DE CONVERSOES DE CRUZADOS NOVOS PARA CRUZEIROS - SUSPENDE OS PROCEDIMENTOS DE QUE TRATAM AS CIRCULARES 1641, 1649, 1673 (ARTIGO 2) - OS PROCEDIMENTOS ESTABELECIDOS NAS CIRCULARES 1707 E 1710 SOMENTE PODERAO SER ADOTADOS ATE A DATA-LIMITE DE 10/05/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1713"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.713
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32248"
+id: "bcb:comunicado:32248"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32248"
 titulo: "Comunicado N° 32.248"
-data_publicacao: "2018-06-28"
+data: "2018-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Cooperativo Sicredi S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32248"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-06-28"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Cooperativo Sicredi S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32248"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.248
 

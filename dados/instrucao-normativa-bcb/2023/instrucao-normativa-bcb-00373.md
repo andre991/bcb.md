@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-373"
+id: "bcb:instrucao-normativa-bcb:373"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "373"
 titulo: "Instrução Normativa BCB N° 373"
-data_publicacao: "2023-04-25"
+data: "2023-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 291, de 29 de julho de 2022, que estabelece os procedimentos necessários para a adesão ao Pix, para ajustar dispositivos referentes à etapa cadastral e à etapa homologatória; para inserir anexos referentes ao questionário de autoavaliação em segurança; bem como para estabelecer disposições transitórias relacionadas ao envio do mencionado questionário."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=373"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-04-25"
 ementa: "Altera a Instrução Normativa BCB nº 291, de 29 de julho de 2022, que estabelece os procedimentos necessários para a adesão ao Pix, para ajustar dispositivos referentes à etapa cadastral e à etapa homologatória; para inserir anexos referentes ao questionário de autoavaliação em segurança; bem como para estabelecer disposições transitórias relacionadas ao envio do mencionado questionário."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=373"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 373
 

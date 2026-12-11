@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21880"
+id: "bcb:comunicado:21880"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21880"
 titulo: "COMUNICADO N. 021880"
-data_publicacao: "2012-01-09"
+data: "2012-01-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à constituição da EURODIVISAS DO BRASIL CORRETORA DE CÂMBIO LTDA. e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21880"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-01-09"
 ementa: "Divulga Declaração de Propósito relativa à constituição da EURODIVISAS DO BRASIL CORRETORA DE CÂMBIO LTDA. e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21880"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021880
 

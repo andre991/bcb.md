@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1098"
+id: "bcb:ato-do-presidente:1098"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1098"
 titulo: "ATO-PRESI N. 001098"
-data_publicacao: "2005-06-24"
+data: "2005-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 710, de 11.08.1997, publicado no Diário Oficial da União de 12.08.1997, a HOT DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. (CNPJ 27.683.465/0001-40), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1098"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-06-24"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 710, de 11.08.1997, publicado no Diário Oficial da União de 12.08.1997, a HOT DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. (CNPJ 27.683.465/0001-40), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1098"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001098
 

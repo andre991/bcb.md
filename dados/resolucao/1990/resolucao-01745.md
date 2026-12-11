@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1745"
+id: "bcb:resolucao:1745"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1745"
 titulo: "Resolução Nº 1.745"
-data_publicacao: "1990-08-30"
+data: "1990-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "ADMITE COMO INTEGRANTES DO SISTEMA NACIONAL DE CRÉDITO RURAL (SNCR) AS SOCIEDADES DE CRÉDITO IMOBILIÁRIO E ESTABELECE SISTEMÁTICA PARA APLICAÇÃO, NO CRÉDITO RURAL, DE RECURSOS CAPTADOS EM DEPÓSITOS DE POUPANÇA PELAS REFERIDAS INSTITUIÇÕES E PELOS BANCOS MÚLTIPLOS COM CARTEIRA DE CRÉDITO IMOBILIÁRIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1745"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-30"
 ementa: "ADMITE COMO INTEGRANTES DO SISTEMA NACIONAL DE CRÉDITO RURAL (SNCR) AS SOCIEDADES DE CRÉDITO IMOBILIÁRIO E ESTABELECE SISTEMÁTICA PARA APLICAÇÃO, NO CRÉDITO RURAL, DE RECURSOS CAPTADOS EM DEPÓSITOS DE POUPANÇA PELAS REFERIDAS INSTITUIÇÕES E PELOS BANCOS MÚLTIPLOS COM CARTEIRA DE CRÉDITO IMOBILIÁRIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1745"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.745
 

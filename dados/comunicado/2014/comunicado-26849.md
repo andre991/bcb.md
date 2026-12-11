@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26849"
+id: "bcb:comunicado:26849"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26849"
 titulo: "Comunicado Nº 26.849"
-data_publicacao: "2014-12-03"
+data: "2014-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no BES Investimento do Brasil S.A. Banco de Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26849"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-03"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no BES Investimento do Brasil S.A. Banco de Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26849"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.849
 

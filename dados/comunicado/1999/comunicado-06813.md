@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6813"
+id: "bcb:comunicado:6813"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6813"
 titulo: "COMUNICADO N. 006813"
-data_publicacao: "1999-06-28"
+data: "1999-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas para compra de Bonus do Banco Central do Brasil (BBC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6813"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-28"
 ementa: "Divulga condicoes para acolhimento de propostas para compra de Bonus do Banco Central do Brasil (BBC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6813"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006813
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5111"
+id: "bcb:comunicado:5111"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5111"
 titulo: "COMUNICADO N. 005111"
-data_publicacao: "1996-05-07"
+data: "1996-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF referen- tes aos dias 04, 05 e 06 de maio de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5111"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-05-07"
 ementa: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF referen- tes aos dias 04, 05 e 06 de maio de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5111"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005111
 

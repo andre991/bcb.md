@@ -1,15 +1,20 @@
 ---
-id: "circular-2775"
+id: "bcb:circular:2775"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2775"
 titulo: "Circular Nº 2.775"
-data_publicacao: "1997-09-05"
+data: "1997-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Sistema de Registro de Operações de Crédito com o Setor Público CADIP altera o art. 1º da Circular nº 2.367, de 23.09.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2775"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-05"
 ementa: "Sistema de Registro de Operações de Crédito com o Setor Público CADIP altera o art. 1º da Circular nº 2.367, de 23.09.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2775"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.775
 

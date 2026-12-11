@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4054"
+id: "bcb:resolucao:4054"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4054"
 titulo: "Resolução Nº 4.054"
-data_publicacao: "2012-02-09"
+data: "2012-02-09"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os percentuais de exigibilidade de aplicação em operações de crédito rural dos recursos obrigatórios de que trata o MCR 6-2-2, a partir do período de cumprimento de julho/2012 a junho/2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4054"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-09"
 ementa: "Altera os percentuais de exigibilidade de aplicação em operações de crédito rural dos recursos obrigatórios de que trata o MCR 6-2-2, a partir do período de cumprimento de julho/2012 a junho/2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4054"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.054
 

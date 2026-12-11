@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2629"
+id: "bcb:carta-circular:2629"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2629"
 titulo: "Carta Circular Nº 2.629"
-data_publicacao: "1996-02-28"
+data: "1996-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera, no COSIF, procedimentos para o registro contábil de financiamentos imobiliários e de imóveis habitacionais não de uso próprio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2629"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-28"
 ementa: "Altera, no COSIF, procedimentos para o registro contábil de financiamentos imobiliários e de imóveis habitacionais não de uso próprio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2629"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.629
 

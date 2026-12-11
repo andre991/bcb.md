@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3611"
+id: "bcb:resolucao:3611"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3611"
 titulo: "Resolução Nº 3.611"
-data_publicacao: "2008-09-29"
+data: "2008-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a concessão de prazo adicional para pagamento de prestações de operações de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3611"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-09-29"
 ementa: "Autoriza a concessão de prazo adicional para pagamento de prestações de operações de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3611"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.611
 

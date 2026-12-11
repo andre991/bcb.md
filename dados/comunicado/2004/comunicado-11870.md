@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11870"
+id: "bcb:comunicado:11870"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11870"
 titulo: "COMUNICADO N. 011870"
-data_publicacao: "2004-02-09"
+data: "2004-02-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de transferência de controle societário e de pretendentes a cargos de direção da Multibroker Distribuidora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11870"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-02-09"
 ementa: "Divulga Declaração de Propósito de transferência de controle societário e de pretendentes a cargos de direção da Multibroker Distribuidora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11870"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011870
 

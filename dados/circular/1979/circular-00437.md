@@ -1,15 +1,20 @@
 ---
-id: "circular-437"
+id: "bcb:circular:437"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "437"
 titulo: "Circular Nº 437"
-data_publicacao: "1979-06-12"
+data: "1979-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "ENDIVIDAMENTO PUBLICO - ESCLARECIMENTOS A RESPEITO DO ITEM IV DA RESOLUCAO 539, DE 16/05/79, QUE TRATA DE EMPRESTIMOS REALIZADOS POR BANCOS COMERCIAIS E DE INVESTIMENTO EM FAVOR DE ENTIDADES PUBLICAS DA ADMINISTRACAO INDIRETA - RENOVACAO DAS OPERACOES NA FORMA DA RESOLUCAO 63, DE 21/08/67."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=437"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-06-12"
 ementa: "ENDIVIDAMENTO PUBLICO - ESCLARECIMENTOS A RESPEITO DO ITEM IV DA RESOLUCAO 539, DE 16/05/79, QUE TRATA DE EMPRESTIMOS REALIZADOS POR BANCOS COMERCIAIS E DE INVESTIMENTO EM FAVOR DE ENTIDADES PUBLICAS DA ADMINISTRACAO INDIRETA - RENOVACAO DAS OPERACOES NA FORMA DA RESOLUCAO 63, DE 21/08/67."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=437"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 437
 

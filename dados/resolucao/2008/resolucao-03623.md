@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3623"
+id: "bcb:resolucao:3623"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3623"
 titulo: "Resolução Nº 3.623"
-data_publicacao: "2008-10-14"
+data: "2008-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "Eleva, para o período de 1° de novembro de 2008 a 30 de junho de 2009, a exigibilidade de aplicação em crédito rural de que trata o MCR 6-2."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3623"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-10-14"
 ementa: "Eleva, para o período de 1° de novembro de 2008 a 30 de junho de 2009, a exigibilidade de aplicação em crédito rural de que trata o MCR 6-2."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3623"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.623
 

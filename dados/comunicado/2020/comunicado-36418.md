@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36418"
+id: "bcb:comunicado:36418"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36418"
 titulo: "Comunicado N° 36.418"
-data_publicacao: "2020-11-19"
+data: "2020-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a decisão do valor do Adicional Contracíclico de Capital Principal relativo ao Brasil (ACCPBrasil) e os aspectos nela considerados, conforme Regulamento anexo à Circular nº 3.927, de 11 de fevereiro de 2019 (\"Regulamento do Comef\")."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36418"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-19"
 ementa: "Divulga a decisão do valor do Adicional Contracíclico de Capital Principal relativo ao Brasil (ACCPBrasil) e os aspectos nela considerados, conforme Regulamento anexo à Circular nº 3.927, de 11 de fevereiro de 2019 (\"Regulamento do Comef\")."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36418"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.418
 

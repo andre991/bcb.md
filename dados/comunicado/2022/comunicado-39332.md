@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39332"
+id: "bcb:comunicado:39332"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39332"
 titulo: "Comunicado N° 39.332"
-data_publicacao: "2022-10-25"
+data: "2022-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de pessoas com interesse em integrar o grupo de controle de Instituição de Pagamento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39332"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-10-25"
 ementa: "Divulga nomes de pessoas com interesse em integrar o grupo de controle de Instituição de Pagamento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39332"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.332
 

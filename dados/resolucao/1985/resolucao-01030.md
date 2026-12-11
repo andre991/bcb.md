@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1030"
+id: "bcb:resolucao:1030"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1030"
 titulo: "Resolução Nº 1.030"
-data_publicacao: "1985-06-28"
+data: "1985-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "REDUCAO GRADUAL DO PERCENTUAL DE RECOLHIMENTO COMPULSORIO INCIDENTE SOBRE OS DEPOSITOS A PRAZO EFETUADOS PELOS BANCOS COMERCIAIS, DE INVESTIMENTO E DE DESENVOLVIMENTO - FIXACAO EM 11% - REVOGACAO DA RESOLUCAO 1005, DE 02/05/85 E DAS CIRCULARES 931, DE 14/05/85 E 937 DE 20/06/85."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1030"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-06-28"
 ementa: "REDUCAO GRADUAL DO PERCENTUAL DE RECOLHIMENTO COMPULSORIO INCIDENTE SOBRE OS DEPOSITOS A PRAZO EFETUADOS PELOS BANCOS COMERCIAIS, DE INVESTIMENTO E DE DESENVOLVIMENTO - FIXACAO EM 11% - REVOGACAO DA RESOLUCAO 1005, DE 02/05/85 E DAS CIRCULARES 931, DE 14/05/85 E 937 DE 20/06/85."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1030"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.030
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30670"
+id: "bcb:comunicado:30670"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30670"
 titulo: "Comunicado N° 30.670"
-data_publicacao: "2017-04-27"
+data: "2017-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Cooperativo do Brasil S.A. Bancoob."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30670"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-04-27"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Cooperativo do Brasil S.A. Bancoob."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30670"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.670
 

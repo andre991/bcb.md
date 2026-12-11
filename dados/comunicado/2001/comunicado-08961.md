@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8961"
+id: "bcb:comunicado:8961"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8961"
 titulo: "COMUNICADO N. 008961"
-data_publicacao: "2001-10-22"
+data: "2001-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas/nomeadas para cargos de orgaos estatutarios de instituicoes financeiras e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8961"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-10-22"
 ementa: "Divulga nomes aprovados de pessoas eleitas/nomeadas para cargos de orgaos estatutarios de instituicoes financeiras e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8961"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008961
 

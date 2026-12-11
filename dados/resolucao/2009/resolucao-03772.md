@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3772"
+id: "bcb:resolucao:3772"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3772"
 titulo: "Resolução Nº 3.772"
-data_publicacao: "2009-08-26"
+data: "2009-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a autorização antecipada para prorrogação de operações de crédito de investimento rural contratadas com recursos do BNDES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3772"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-08-26"
 ementa: "Dispõe sobre a autorização antecipada para prorrogação de operações de crédito de investimento rural contratadas com recursos do BNDES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3772"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.772
 

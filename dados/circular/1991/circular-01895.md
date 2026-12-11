@@ -1,15 +1,20 @@
 ---
-id: "circular-1895"
+id: "bcb:circular:1895"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1895"
 titulo: "Circular Nº 1.895"
-data_publicacao: "1991-02-05"
+data: "1991-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE A APLICAÇÃO DO FATOR DE DEFLAÇÃO PREVISTO NO ARTIGO 26 DA MEDIDA PROVISÓRIA Nº 294, DE 31.01.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1895"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-05"
 ementa: "DISPÕE SOBRE A APLICAÇÃO DO FATOR DE DEFLAÇÃO PREVISTO NO ARTIGO 26 DA MEDIDA PROVISÓRIA Nº 294, DE 31.01.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1895"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.895
 

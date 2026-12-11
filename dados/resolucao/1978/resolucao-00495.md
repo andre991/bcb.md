@@ -1,15 +1,20 @@
 ---
-id: "resolucao-495"
+id: "bcb:resolucao:495"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "495"
 titulo: "Resolução Nº 495"
-data_publicacao: "1978-10-19"
+data: "1978-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "INTERMEDIACAO EM OPERACOES DE CAMBIO - FIXACAO DA CORRETAGEM MINIMA EM 5% DO MVR - AUTORIZACAO DA COBRANCA, A TITULO DE DESPESA DE CORRETAGEM, DE TAXA DE EXPEDIENTE QUE NAO ULTRAPASSE O VALOR DA CORRETAGEM MINIMA - EXIGENCIA DE CADASTRAMENTO PREVIO DOS COMPRADORES E OU VENDEDORES DE MOEDA ESTRANGEIRA PELAS SOCIEDADES CORRETORAS QUE INTERVENHAM NA OPERACAO DE CAMBIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=495"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-10-19"
 ementa: "INTERMEDIACAO EM OPERACOES DE CAMBIO - FIXACAO DA CORRETAGEM MINIMA EM 5% DO MVR - AUTORIZACAO DA COBRANCA, A TITULO DE DESPESA DE CORRETAGEM, DE TAXA DE EXPEDIENTE QUE NAO ULTRAPASSE O VALOR DA CORRETAGEM MINIMA - EXIGENCIA DE CADASTRAMENTO PREVIO DOS COMPRADORES E OU VENDEDORES DE MOEDA ESTRANGEIRA PELAS SOCIEDADES CORRETORAS QUE INTERVENHAM NA OPERACAO DE CAMBIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=495"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 495
 

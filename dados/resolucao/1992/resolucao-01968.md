@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1968"
+id: "bcb:resolucao:1968"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1968"
 titulo: "Resolução Nº 1.968"
-data_publicacao: "1992-09-30"
+data: "1992-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Faculta a realização de investimentos de capitais entre os países signatários do tratado MERCOSUL, através de bolsas de valores e de mercadorias e de futuros."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1968"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-30"
 ementa: "Faculta a realização de investimentos de capitais entre os países signatários do tratado MERCOSUL, através de bolsas de valores e de mercadorias e de futuros."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1968"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.968
 

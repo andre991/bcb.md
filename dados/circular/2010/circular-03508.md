@@ -1,15 +1,20 @@
 ---
-id: "circular-3508"
+id: "bcb:circular:3508"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3508"
 titulo: "Circular Nº 3.508"
-data_publicacao: "2010-10-15"
+data: "2010-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Circulares ns. 3.354, de 27 de junho de 2007, 3.398, de 23 de julho de 2008, e 3.429, de 14 de janeiro de 2009, que dispõem sobre classificação de operações na carteira de negociação, remessa de informações e procedimentos relativos à apuração do Patrimônio de Referência Exigido (PRE), de que trata a Resolução nº 3.490, de 29 de agosto de 2007."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3508"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-10-15"
 ementa: "Altera as Circulares ns. 3.354, de 27 de junho de 2007, 3.398, de 23 de julho de 2008, e 3.429, de 14 de janeiro de 2009, que dispõem sobre classificação de operações na carteira de negociação, remessa de informações e procedimentos relativos à apuração do Patrimônio de Referência Exigido (PRE), de que trata a Resolução nº 3.490, de 29 de agosto de 2007."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3508"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.508
 

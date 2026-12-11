@@ -1,15 +1,20 @@
 ---
-id: "circular-3332"
+id: "bcb:circular:3332"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3332"
 titulo: "Circular Nº 3.332"
-data_publicacao: "2006-12-04"
+data: "2006-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Define forma de apuração do limite para operações de microcrédito produtivo orientado e critérios para aferição do cumprimento da exigibilidade de aplicação dos depósitos à vista em operações de microcrédito e estabelece procedimentos para a remessa de informações relativas às mencionadas operações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3332"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-12-04"
 ementa: "Define forma de apuração do limite para operações de microcrédito produtivo orientado e critérios para aferição do cumprimento da exigibilidade de aplicação dos depósitos à vista em operações de microcrédito e estabelece procedimentos para a remessa de informações relativas às mencionadas operações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3332"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.332
 

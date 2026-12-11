@@ -1,15 +1,20 @@
 ---
-id: "circular-705"
+id: "bcb:circular:705"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "705"
 titulo: "Circular Nº 705"
-data_publicacao: "1982-06-18"
+data: "1982-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a transferência, para a CACEX, de serviços executados pelo Banco Central do Brasil, relacionados com a emissão da guia de embarque a que se refere o Decreto nº 55.864/1965, referentes a exportação de café e suas preparações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=705"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-06-18"
 ementa: "Dispõe sobre a transferência, para a CACEX, de serviços executados pelo Banco Central do Brasil, relacionados com a emissão da guia de embarque a que se refere o Decreto nº 55.864/1965, referentes a exportação de café e suas preparações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=705"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 705
 

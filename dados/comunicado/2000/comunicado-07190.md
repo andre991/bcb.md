@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7190"
+id: "bcb:comunicado:7190"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7190"
 titulo: "COMUNICADO N. 007190"
-data_publicacao: "2000-01-03"
+data: "2000-01-03"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA BASICA FINANCEIRA-TBF, O REDUTOR-R E A TAXA REFERENCIAL-TR RELATIVOS AO DIA 30 DE DEZEMBRO DE 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7190"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-01-03"
 ementa: "DIVULGA A TAXA BASICA FINANCEIRA-TBF, O REDUTOR-R E A TAXA REFERENCIAL-TR RELATIVOS AO DIA 30 DE DEZEMBRO DE 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7190"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007190
 

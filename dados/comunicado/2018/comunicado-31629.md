@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31629"
+id: "bcb:comunicado:31629"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31629"
 titulo: "Comunicado N° 31.629"
-data_publicacao: "2018-02-02"
+data: "2018-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Santander Brasil Administradora de Consórcio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31629"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-02-02"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Santander Brasil Administradora de Consórcio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31629"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.629
 

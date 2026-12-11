@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4380"
+id: "bcb:resolucao:4380"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4380"
 titulo: "Resolução Nº 4.380"
-data_publicacao: "2014-11-06"
+data: "2014-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Resoluções ns. 4.317 e 4.318, de 27 de março de 2014, que instituíram, no âmbito do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), o Programa de Apoio à Renovação e Implantação de Novos Canaviais (ProRenova-Rural e Industrial), destinado aos produtores de cana-de-açúcar."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4380"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-11-06"
 ementa: "Altera as Resoluções ns. 4.317 e 4.318, de 27 de março de 2014, que instituíram, no âmbito do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), o Programa de Apoio à Renovação e Implantação de Novos Canaviais (ProRenova-Rural e Industrial), destinado aos produtores de cana-de-açúcar."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4380"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.380
 

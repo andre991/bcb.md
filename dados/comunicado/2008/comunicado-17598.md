@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17598"
+id: "bcb:comunicado:17598"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17598"
 titulo: "COMUNICADO N. 017598"
-data_publicacao: "2008-10-27"
+data: "2008-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga resultado de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17598"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-10-27"
 ementa: "Divulga resultado de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17598"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017598
 

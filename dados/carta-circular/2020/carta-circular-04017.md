@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4017"
+id: "bcb:carta-circular:4017"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4017"
 titulo: "Carta Circular N° 4.017"
-data_publicacao: "2020-03-20"
+data: "2020-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimento de encaminhamento de documentos para instrução dos pleitos relativos às autorizações cuja análise técnica tenha sido atribuída ao Departamento de Organização do Sistema Financeiro (Deorf), nos termos do Regimento Interno desta Autarquia, por meio do Protocolo Digital do Banco Central."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4017"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-20"
 ementa: "Estabelece procedimento de encaminhamento de documentos para instrução dos pleitos relativos às autorizações cuja análise técnica tenha sido atribuída ao Departamento de Organização do Sistema Financeiro (Deorf), nos termos do Regimento Interno desta Autarquia, por meio do Protocolo Digital do Banco Central."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4017"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.017
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3097"
+id: "bcb:circular:3097"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3097"
 titulo: "Circular Nº 3.097"
-data_publicacao: "2002-03-07"
+data: "2002-03-07"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a remessa de demonstrações financeiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3097"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-07"
 ementa: "Dispõe sobre a remessa de demonstrações financeiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3097"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.097
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6315"
+id: "bcb:comunicado:6315"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6315"
 titulo: "COMUNICADO N. 006315"
-data_publicacao: "1998-08-17"
+data: "1998-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "Informa a disponibilizacao de dados consolidados de clientes da Central de Risco de Credito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6315"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-17"
 ementa: "Informa a disponibilizacao de dados consolidados de clientes da Central de Risco de Credito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6315"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006315
 

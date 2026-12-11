@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2389"
+id: "bcb:comunicado:2389"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2389"
 titulo: "COMUNICADO N. 002389"
-data_publicacao: "1991-05-08"
+data: "1991-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TR PARA O MES DE MAIO DE 1991 E A TRD PARA OS DIAS 09, 10, 13, 14, 15, 16, 17, 20, 21, 22, 23, 24, 27, 28, 29 E 31 DE MAIO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2389"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-08"
 ementa: "FIXA A TR PARA O MES DE MAIO DE 1991 E A TRD PARA OS DIAS 09, 10, 13, 14, 15, 16, 17, 20, 21, 22, 23, 24, 27, 28, 29 E 31 DE MAIO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2389"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002389
 

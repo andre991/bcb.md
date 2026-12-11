@@ -1,15 +1,20 @@
 ---
-id: "circular-2822"
+id: "bcb:circular:2822"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2822"
 titulo: "Circular Nº 2.822"
-data_publicacao: "1998-06-08"
+data: "1998-06-08"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre mecanismo de acompanhamento de recursos captados no mercado externo para aplicação nas finalidades previstas na Resolução nº 2.483, de 26.03.98, alterada pela Resolução nº 2.500, de 28.05.98."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2822"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-06-08"
 ementa: "Dispõe sobre mecanismo de acompanhamento de recursos captados no mercado externo para aplicação nas finalidades previstas na Resolução nº 2.483, de 26.03.98, alterada pela Resolução nº 2.500, de 28.05.98."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2822"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.822
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-324"
+id: "bcb:ato-de-diretor:324"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "324"
 titulo: "ATO-DE-DIRETOR N. 000324"
-data_publicacao: "2006-02-13"
+data: "2006-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 90 (noventa) dias, a contar do dia 15.02.2006, o prazo para conclusão do inquérito procedido na GARANTIA ADMINISTRADORA DE CONSÓRCIO S/C LTDA. - Em liquidação extrajudicial (CNPJ 40.201.931/0001-72), com sede em Criciúma (SC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=324"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-02-13"
 ementa: "prorrogar, por 90 (noventa) dias, a contar do dia 15.02.2006, o prazo para conclusão do inquérito procedido na GARANTIA ADMINISTRADORA DE CONSÓRCIO S/C LTDA. - Em liquidação extrajudicial (CNPJ 40.201.931/0001-72), com sede em Criciúma (SC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=324"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000324
 

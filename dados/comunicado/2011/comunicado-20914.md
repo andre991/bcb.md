@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20914"
+id: "bcb:comunicado:20914"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20914"
 titulo: "COMUNICADO N. 020914"
-data_publicacao: "2011-04-14"
+data: "2011-04-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural do Centro Sul do Paraná - Sicredi Centro Sul PR, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20914"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-14"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural do Centro Sul do Paraná - Sicredi Centro Sul PR, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20914"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020914
 

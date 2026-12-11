@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-935"
+id: "bcb:ato-do-presidente:935"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "935"
 titulo: "ATO-PRESI N. 000935"
-data_publicacao: "2001-08-02"
+data: "2001-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "I _ decretar a liquidacao extrajudicial da MASTER ADMINISTRADORA DE CONSORCIO S/C LTDA. (CNPJ 55.049.043/0001-53), com sede em Diadema (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=935"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-02"
 ementa: "I _ decretar a liquidacao extrajudicial da MASTER ADMINISTRADORA DE CONSORCIO S/C LTDA. (CNPJ 55.049.043/0001-53), com sede em Diadema (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=935"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000935
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22569"
+id: "bcb:comunicado:22569"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22569"
 titulo: "Comunicado Nº 22.569"
-data_publicacao: "2012-05-31"
+data: "2012-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Interbolsa do Brasil Corretora de Câmbio, Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22569"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-31"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Interbolsa do Brasil Corretora de Câmbio, Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22569"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.569
 

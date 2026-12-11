@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24256"
+id: "bcb:comunicado:24256"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24256"
 titulo: "Comunicado Nº 24.256"
-data_publicacao: "2013-07-29"
+data: "2013-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Economia e Crédito de Livre Admissão da Serra da Cantareira - Sicoob Cantareira"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24256"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-07-29"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Economia e Crédito de Livre Admissão da Serra da Cantareira - Sicoob Cantareira"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24256"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.256
 

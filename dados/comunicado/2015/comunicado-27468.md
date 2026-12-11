@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27468"
+id: "bcb:comunicado:27468"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27468"
 titulo: "Comunicado Nº 27.468"
-data_publicacao: "2015-03-19"
+data: "2015-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão do Triângulo Mineiro Ltda., Sicoob Aracoop."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27468"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-19"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão do Triângulo Mineiro Ltda., Sicoob Aracoop."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27468"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.468
 

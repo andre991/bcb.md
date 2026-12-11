@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11317"
+id: "bcb:comunicado:11317"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11317"
 titulo: "COMUNICADO N. 011317"
-data_publicacao: "2003-08-18"
+data: "2003-08-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Walpires S.A. Corretora de Câmbio, Títulos e Valores Mobiliários"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11317"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-08-18"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Walpires S.A. Corretora de Câmbio, Títulos e Valores Mobiliários"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11317"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011317
 

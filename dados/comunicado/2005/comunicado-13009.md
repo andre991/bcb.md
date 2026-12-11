@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13009"
+id: "bcb:comunicado:13009"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13009"
 titulo: "COMUNICADO N. 013009"
-data_publicacao: "2005-02-21"
+data: "2005-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito dos Empresários dos Campos Gerais - SICOOB Campos Gerais"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13009"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-02-21"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito dos Empresários dos Campos Gerais - SICOOB Campos Gerais"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13009"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013009
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2358"
+id: "bcb:resolucao:2358"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2358"
 titulo: "Resolução Nº 2.358"
-data_publicacao: "1997-01-23"
+data: "1997-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece o redutor \"R\" da Taxa Referencial (TR) que vigorará no período que menciona."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2358"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-23"
 ementa: "Estabelece o redutor \"R\" da Taxa Referencial (TR) que vigorará no período que menciona."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2358"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.358
 

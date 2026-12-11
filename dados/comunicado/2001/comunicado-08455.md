@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8455"
+id: "bcb:comunicado:8455"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8455"
 titulo: "COMUNICADO N. 008455"
-data_publicacao: "2001-05-18"
+data: "2001-05-18"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica decisoes do Banco Central do Brasil, relativas a implementacao da Reestruturacao do Sistema de Pa- gamentos Brasileiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8455"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-05-18"
 ementa: "Comunica decisoes do Banco Central do Brasil, relativas a implementacao da Reestruturacao do Sistema de Pa- gamentos Brasileiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8455"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008455
 

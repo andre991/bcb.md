@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18241"
+id: "bcb:comunicado:18241"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18241"
 titulo: "COMUNICADO N. 018241"
-data_publicacao: "2009-03-27"
+data: "2009-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica novo procedimento para desembolso de empréstimos em moeda estrangeira de que tratam as Cir- culares 3.434, de 4 de fevereiro de 2009, e 3.443, de 6 de março de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18241"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-27"
 ementa: "Comunica novo procedimento para desembolso de empréstimos em moeda estrangeira de que tratam as Cir- culares 3.434, de 4 de fevereiro de 2009, e 3.443, de 6 de março de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18241"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018241
 

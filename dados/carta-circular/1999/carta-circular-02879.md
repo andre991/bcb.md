@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2879"
+id: "bcb:carta-circular:2879"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2879"
 titulo: "Carta Circular Nº 2.879"
-data_publicacao: "1999-11-12"
+data: "1999-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "Inclui titulo contabil para informacao na transacao PESP500 do SISBACEN."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2879"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-12"
 ementa: "Inclui titulo contabil para informacao na transacao PESP500 do SISBACEN."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2879"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.879
 

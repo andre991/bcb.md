@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-200"
+id: "bcb:resolucao-bcb:200"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "200"
 titulo: "Resolução BCB N° 200"
-data_publicacao: "2022-03-11"
+data: "2022-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os requerimentos mínimos de Patrimônio de Referência (PR), de Nível I e de Capital Principal e sobre o Adicional de Capital Principal de conglomerado prudencial classificado como Tipo 3."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=200"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-11"
 ementa: "Dispõe sobre os requerimentos mínimos de Patrimônio de Referência (PR), de Nível I e de Capital Principal e sobre o Adicional de Capital Principal de conglomerado prudencial classificado como Tipo 3."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=200"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 200
 

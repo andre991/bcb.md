@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27603"
+id: "bcb:comunicado:27603"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27603"
 titulo: "Comunicado Nº 27.603"
-data_publicacao: "2015-04-07"
+data: "2015-04-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados da Região de Palmeira das Missões - Sicredi Grande Palmeira."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27603"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-07"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados da Região de Palmeira das Missões - Sicredi Grande Palmeira."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27603"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.603
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2004"
+id: "bcb:circular:2004"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2004"
 titulo: "Circular Nº 2.004"
-data_publicacao: "1991-08-08"
+data: "1991-08-08"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a realização de operações compromissadas tendo por objeto notas do Banco Central do Brasil (NBC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2004"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-08"
 ementa: "Autoriza a realização de operações compromissadas tendo por objeto notas do Banco Central do Brasil (NBC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2004"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.004
 

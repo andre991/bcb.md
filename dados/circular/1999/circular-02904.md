@@ -1,15 +1,20 @@
 ---
-id: "circular-2904"
+id: "bcb:circular:2904"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2904"
 titulo: "Circular Nº 2.904"
-data_publicacao: "1999-06-30"
+data: "1999-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a realização de de operações compromissadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2904"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-30"
 ementa: "Dispõe sobre a realização de de operações compromissadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2904"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.904
 

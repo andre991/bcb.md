@@ -1,15 +1,20 @@
 ---
-id: "circular-592"
+id: "bcb:circular:592"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "592"
 titulo: "Circular Nº 592"
-data_publicacao: "1980-12-22"
+data: "1980-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "PLANOS ESTADUAIS DE APLICACOES DE CREDITO RURAL - PESAC - EXTINCAO CRIACAO DO PROGRAMA DE APLICACOES SELETIVAS (PROASE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=592"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-12-22"
 ementa: "PLANOS ESTADUAIS DE APLICACOES DE CREDITO RURAL - PESAC - EXTINCAO CRIACAO DO PROGRAMA DE APLICACOES SELETIVAS (PROASE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=592"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 592
 

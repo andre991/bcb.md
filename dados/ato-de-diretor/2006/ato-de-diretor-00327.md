@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-327"
+id: "bcb:ato-de-diretor:327"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "327"
 titulo: "ATO-DE-DIRETOR N. 000327"
-data_publicacao: "2006-03-30"
+data: "2006-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 60 (sessenta) dias, a contar do dia 03.04.2006, o prazo para conclusão do inquérito procedido na UNYAMA CONSÓRCIO UNIÃO DOS REVENDEDORES DE MOTOCICLETAS LTDA. - Em liquidação extrajudicial (CNPJ 30.902.415/0001-11), com sede no Rio de Janeiro (RJ)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=327"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-30"
 ementa: "prorrogar, por 60 (sessenta) dias, a contar do dia 03.04.2006, o prazo para conclusão do inquérito procedido na UNYAMA CONSÓRCIO UNIÃO DOS REVENDEDORES DE MOTOCICLETAS LTDA. - Em liquidação extrajudicial (CNPJ 30.902.415/0001-11), com sede no Rio de Janeiro (RJ)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=327"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000327
 

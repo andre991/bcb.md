@@ -1,15 +1,20 @@
 ---
-id: "resolucao-362"
+id: "bcb:resolucao:362"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "362"
 titulo: "Resolução Nº 362"
-data_publicacao: "1976-03-12"
+data: "1976-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "ELEVACAO DOS PERCENTUAIS DE REDUCAO DE IMPOSTO PREVISTOS NAS ALINEAS \"B\", \"J\", \"L\" E \"N\" DO ARTIGO SEGUNDO DO DECRETO-LEI 1338, DE 23/03/74."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=362"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-03-12"
 ementa: "ELEVACAO DOS PERCENTUAIS DE REDUCAO DE IMPOSTO PREVISTOS NAS ALINEAS \"B\", \"J\", \"L\" E \"N\" DO ARTIGO SEGUNDO DO DECRETO-LEI 1338, DE 23/03/74."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=362"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 362
 

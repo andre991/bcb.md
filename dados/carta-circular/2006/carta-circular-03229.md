@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3229"
+id: "bcb:carta-circular:3229"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3229"
 titulo: "Carta Circular Nº 3.229"
-data_publicacao: "2006-03-17"
+data: "2006-03-17"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece procedimentos relativos à substituição de títulos públicos federais que constituam patrimônio especial das câmaras e dos prestadores de serviços de compensação e de liquidação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3229"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-17"
 ementa: "Esclarece procedimentos relativos à substituição de títulos públicos federais que constituam patrimônio especial das câmaras e dos prestadores de serviços de compensação e de liquidação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3229"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.229
 

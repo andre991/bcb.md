@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-71"
+id: "bcb:ato-de-diretor:71"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "71"
 titulo: "ATO-DE-DIRETOR N. 000071"
-data_publicacao: "1997-11-28"
+data: "1997-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o INQUERITO a que procedeu na empresa DIVISA FACTORING LTDA. (CGC N. 36.205.193/0001-64), com sede no Rio de Janeiro (RJ)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=71"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-28"
 ementa: "arquivar o INQUERITO a que procedeu na empresa DIVISA FACTORING LTDA. (CGC N. 36.205.193/0001-64), com sede no Rio de Janeiro (RJ)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=71"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000071
 

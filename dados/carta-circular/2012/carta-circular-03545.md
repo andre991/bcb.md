@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3545"
+id: "bcb:carta-circular:3545"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3545"
 titulo: "Carta Circular Nº 3.545"
-data_publicacao: "2012-04-02"
+data: "2012-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos para a remessa dos documentos previstos na Circular nº 3.585, de 15 de março de 2012."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3545"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-02"
 ementa: "Dispõe sobre os procedimentos para a remessa dos documentos previstos na Circular nº 3.585, de 15 de março de 2012."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3545"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.545
 

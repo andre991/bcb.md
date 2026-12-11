@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-9"
+id: "bcb:ato-de-diretor:9"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "9"
 titulo: "ATO-DE-DIRETOR N. 000009"
-data_publicacao: "1996-11-20"
+data: "1996-11-20"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o INQUERITO a que procedeu na ADVANCE - VIGILANCIA E TRANS- PORTE DE VALORES S.A. (CGC n. 11.564.523/0001-87), com sede em Recife (PE)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=9"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-11-20"
 ementa: "arquivar o INQUERITO a que procedeu na ADVANCE - VIGILANCIA E TRANS- PORTE DE VALORES S.A. (CGC n. 11.564.523/0001-87), com sede em Recife (PE)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=9"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000009
 

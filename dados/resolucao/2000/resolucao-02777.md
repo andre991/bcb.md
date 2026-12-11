@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2777"
+id: "bcb:resolucao:2777"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2777"
 titulo: "Resolução Nº 2.777"
-data_publicacao: "2000-10-10"
+data: "2000-10-10"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha de crédito, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ), destinada ao financiamento de despesas de custeio da lavoura cafeeiras no período agrícola 2000/2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2777"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-10-10"
 ementa: "Institui linha de crédito, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ), destinada ao financiamento de despesas de custeio da lavoura cafeeiras no período agrícola 2000/2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2777"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.777
 

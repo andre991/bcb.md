@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-16"
+id: "bcb:resolucao-bcb:16"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "16"
 titulo: "Resolução BCB N° 16"
-data_publicacao: "2020-09-17"
+data: "2020-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.691, de 16 de dezembro de 2013, que dispõe sobre o mercado de câmbio, para aprimorar dispositivos sobre a assinatura eletrônica de contratos de câmbio e sobre a entrega e o recebimento dos reais em aquisições de bens e serviços por meio de empresa facilitadora de pagamentos internacionais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=16"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-09-17"
 ementa: "Altera a Circular nº 3.691, de 16 de dezembro de 2013, que dispõe sobre o mercado de câmbio, para aprimorar dispositivos sobre a assinatura eletrônica de contratos de câmbio e sobre a entrega e o recebimento dos reais em aquisições de bens e serviços por meio de empresa facilitadora de pagamentos internacionais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=16"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 16
 

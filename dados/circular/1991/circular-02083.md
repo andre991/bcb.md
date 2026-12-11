@@ -1,15 +1,20 @@
 ---
-id: "circular-2083"
+id: "bcb:circular:2083"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2083"
 titulo: "Circular Nº 2.083"
-data_publicacao: "1991-11-07"
+data: "1991-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O ITEM IX DA CIRCULAR Nº 180, DE 29.05.72."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2083"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-07"
 ementa: "ALTERA O ITEM IX DA CIRCULAR Nº 180, DE 29.05.72."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2083"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.083
 

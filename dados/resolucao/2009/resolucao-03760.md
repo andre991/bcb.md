@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3760"
+id: "bcb:resolucao:3760"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3760"
 titulo: "Resolução Nº 3.760"
-data_publicacao: "2009-07-29"
+data: "2009-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza o lançamento, no exterior, de Programas de \"Depositary Receipts\" lastreados em ações de emissão de instituições financeiras com sede no País, com ações negociadas em bolsas de valores."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3760"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-29"
 ementa: "Autoriza o lançamento, no exterior, de Programas de \"Depositary Receipts\" lastreados em ações de emissão de instituições financeiras com sede no País, com ações negociadas em bolsas de valores."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3760"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.760
 

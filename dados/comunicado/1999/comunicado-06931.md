@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6931"
+id: "bcb:comunicado:6931"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6931"
 titulo: "COMUNICADO N. 006931"
-data_publicacao: "1999-09-02"
+data: "1999-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa SELIC, a partir de 02 de setembro de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6931"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-09-02"
 ementa: "Divulga a meta para a Taxa SELIC, a partir de 02 de setembro de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6931"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006931
 

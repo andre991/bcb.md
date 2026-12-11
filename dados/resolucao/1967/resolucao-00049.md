@@ -1,15 +1,20 @@
 ---
-id: "resolucao-49"
+id: "bcb:resolucao:49"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "49"
 titulo: "Resolução Nº 49"
-data_publicacao: "1967-03-10"
+data: "1967-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "DECRETO-LEI 157, DE 10/02/67 - SOCIEDADES POR ACOES - ESQUEMA PARA APLICACAO DE RECURSOS ORIUNDOS DO DECRETO-LEI 157 - REGULAMENTACAO DO FUNDO 157."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=49"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-03-10"
 ementa: "DECRETO-LEI 157, DE 10/02/67 - SOCIEDADES POR ACOES - ESQUEMA PARA APLICACAO DE RECURSOS ORIUNDOS DO DECRETO-LEI 157 - REGULAMENTACAO DO FUNDO 157."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=49"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 49
 

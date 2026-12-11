@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23092"
+id: "bcb:comunicado:23092"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23092"
 titulo: "Comunicado Nº 23.092"
-data_publicacao: "2012-11-01"
+data: "2012-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão do Vale do Aço Ltda. - Sicoob Bale do Aço"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23092"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-11-01"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão do Vale do Aço Ltda. - Sicoob Bale do Aço"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23092"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.092
 

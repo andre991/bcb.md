@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16202"
+id: "bcb:comunicado:16202"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16202"
 titulo: "COMUNICADO N. 016202"
-data_publicacao: "2007-10-18"
+data: "2007-10-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco do Estado de Sergipe S/A - Banese"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16202"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-10-18"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco do Estado de Sergipe S/A - Banese"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16202"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016202
 

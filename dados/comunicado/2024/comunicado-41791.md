@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41791"
+id: "bcb:comunicado:41791"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41791"
 titulo: "Comunicado N° 41.791"
-data_publicacao: "2024-06-26"
+data: "2024-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41791"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-06-26"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41791"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.791
 

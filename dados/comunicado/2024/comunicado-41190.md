@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41190"
+id: "bcb:comunicado:41190"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41190"
 titulo: "Comunicado N° 41.190"
-data_publicacao: "2024-01-30"
+data: "2024-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 27, 28 e 29 de janeiro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41190"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-01-30"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 27, 28 e 29 de janeiro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41190"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.190
 

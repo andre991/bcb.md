@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45742"
+id: "bcb:comunicado:45742"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45742"
 titulo: "Comunicado N° 45.742"
-data_publicacao: "2026-08-13"
+data: "2026-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 16 de outubro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45742"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-08-13"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 16 de outubro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45742"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.742
 

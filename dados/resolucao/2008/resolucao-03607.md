@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3607"
+id: "bcb:resolucao:3607"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3607"
 titulo: "Resolução Nº 3.607"
-data_publicacao: "2008-09-11"
+data: "2008-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as exigibilidades de aplicação em crédito rural ao amparo dos recursos obrigatórios (MCR 6-2) e da poupança rural (MCR 6-4) - Recolhimento e transferência dos recursos provenientes das deficiências apuradas no período 2007/2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3607"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-09-11"
 ementa: "Dispõe sobre as exigibilidades de aplicação em crédito rural ao amparo dos recursos obrigatórios (MCR 6-2) e da poupança rural (MCR 6-4) - Recolhimento e transferência dos recursos provenientes das deficiências apuradas no período 2007/2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3607"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.607
 

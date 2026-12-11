@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13742"
+id: "bcb:comunicado:13742"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13742"
 titulo: "COMUNICADO N. 013742"
-data_publicacao: "2005-09-26"
+data: "2005-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes aos cargos de direção na Planner Trustee Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13742"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-26"
 ementa: "Divulga Declaração de Propósito de pretendentes aos cargos de direção na Planner Trustee Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13742"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013742
 

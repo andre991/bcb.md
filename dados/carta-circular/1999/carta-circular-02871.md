@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2871"
+id: "bcb:carta-circular:2871"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2871"
 titulo: "Carta Circular Nº 2.871"
-data_publicacao: "1999-09-02"
+data: "1999-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE A REMESSA DAS INFORMACOES RELATIVAS A CIRCULAR N. 2.912, DE 21 DE JULHO DE 1.999 _ CREDITOS GARANTIDOS PELO FUNDO GARANTIDOR DE CREDITO - FGC."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2871"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-09-02"
 ementa: "ESCLARECE SOBRE A REMESSA DAS INFORMACOES RELATIVAS A CIRCULAR N. 2.912, DE 21 DE JULHO DE 1.999 _ CREDITOS GARANTIDOS PELO FUNDO GARANTIDOR DE CREDITO - FGC."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2871"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.871
 

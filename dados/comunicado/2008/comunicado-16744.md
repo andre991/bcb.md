@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16744"
+id: "bcb:comunicado:16744"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16744"
 titulo: "COMUNICADO N. 016744"
-data_publicacao: "2008-04-04"
+data: "2008-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito dos Empresários da Grande Vitória-ES"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16744"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-04-04"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito dos Empresários da Grande Vitória-ES"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16744"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016744
 

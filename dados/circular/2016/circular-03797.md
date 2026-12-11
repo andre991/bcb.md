@@ -1,15 +1,20 @@
 ---
-id: "circular-3797"
+id: "bcb:circular:3797"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3797"
 titulo: "Circular N° 3.797"
-data_publicacao: "2016-06-16"
+data: "2016-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.761, de 20 de agosto de 2015, que estabelece procedimentos para a remessa de informações sobre o controle da exposição ao risco de liquidez, de que trata a Resolução nº 4.090, de 24 de maio de 2012, e sobre o indicador Liquidez de Curto Prazo (LCR), de que trata a Resolução nº 4.401, de 27 de fevereiro de 2015."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3797"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-06-16"
 ementa: "Altera a Circular nº 3.761, de 20 de agosto de 2015, que estabelece procedimentos para a remessa de informações sobre o controle da exposição ao risco de liquidez, de que trata a Resolução nº 4.090, de 24 de maio de 2012, e sobre o indicador Liquidez de Curto Prazo (LCR), de que trata a Resolução nº 4.401, de 27 de fevereiro de 2015."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3797"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.797
 

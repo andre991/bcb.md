@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-169"
+id: "bcb:instrucao-normativa-bcb:169"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "169"
 titulo: "Instrução Normativa BCB N° 169"
-data_publicacao: "2021-10-08"
+data: "2021-10-08"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o percentual máximo da remuneração da Instituição Custodiante."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=169"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-08"
 ementa: "Altera o percentual máximo da remuneração da Instituição Custodiante."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=169"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 169
 

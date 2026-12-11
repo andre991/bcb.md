@@ -1,15 +1,20 @@
 ---
-id: "circular-73"
+id: "bcb:circular:73"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "73"
 titulo: "Circular Nº 73"
-data_publicacao: "1967-02-09"
+data: "1967-02-09"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUICAO DO CRUZEIRO NOVO COMO UNIDADE DO SISTEMA MONETARIO BRASILEIRO - NORMAS COMPLEMENTARES A RESOLUCAO 47, DE 08/02/67."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=73"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-02-09"
 ementa: "INSTITUICAO DO CRUZEIRO NOVO COMO UNIDADE DO SISTEMA MONETARIO BRASILEIRO - NORMAS COMPLEMENTARES A RESOLUCAO 47, DE 08/02/67."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=73"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 73
 

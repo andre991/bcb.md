@@ -1,15 +1,20 @@
 ---
-id: "circular-2870"
+id: "bcb:circular:2870"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2870"
 titulo: "Circular Nº 2.870"
-data_publicacao: "1999-03-04"
+data: "1999-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os encargos financeiros da Linha Especial de Assistência Financeira do Programa de Estímulo à Reestruturação e ao Fortalecimento do Sistema Financeiro Nacional (PROER) de que trata a Circular nº 2.672, de 06.03.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2870"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-04"
 ementa: "Altera os encargos financeiros da Linha Especial de Assistência Financeira do Programa de Estímulo à Reestruturação e ao Fortalecimento do Sistema Financeiro Nacional (PROER) de que trata a Circular nº 2.672, de 06.03.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2870"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.870
 

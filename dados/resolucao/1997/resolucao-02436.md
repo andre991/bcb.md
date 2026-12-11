@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2436"
+id: "bcb:resolucao:2436"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2436"
 titulo: "Resolução Nº 2.436"
-data_publicacao: "1997-10-21"
+data: "1997-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha especial de crédito destinada a financiamentos de custeio agropecuário ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2436"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-10-21"
 ementa: "Institui linha especial de crédito destinada a financiamentos de custeio agropecuário ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2436"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.436
 

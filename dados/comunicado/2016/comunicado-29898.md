@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29898"
+id: "bcb:comunicado:29898"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29898"
 titulo: "Comunicado N° 29.898"
-data_publicacao: "2016-09-02"
+data: "2016-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Associados Vale do Cerrado Sicredi Vale do Cerrado."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29898"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-09-02"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Associados Vale do Cerrado Sicredi Vale do Cerrado."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29898"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.898
 

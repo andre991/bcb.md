@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3722"
+id: "bcb:resolucao:3722"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3722"
 titulo: "Resolução Nº 3.722"
-data_publicacao: "2009-04-30"
+data: "2009-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as condições do Programa de Garantia da Atividade Agropecuária (Proagro) a partir da safra 2009/2010."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3722"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-30"
 ementa: "Altera as condições do Programa de Garantia da Atividade Agropecuária (Proagro) a partir da safra 2009/2010."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3722"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.722
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2281"
+id: "bcb:carta-circular:2281"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2281"
 titulo: "Carta Circular Nº 2.281"
-data_publicacao: "1992-05-29"
+data: "1992-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS: DIVULGA AS DATAS PARA A OFICIALIZACAO DA COMPENSACAO ELETRONICA NAS PRACAS DE BRASILIA (DF), PORTO ALEGRE (RS), RIBEIRAO PRETO (SP), CURITIBA (PR), BELO HORIZONTE (MG), SALVADOR (BA), RECIFE (PE) E LONDRINA (PR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2281"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-05-29"
 ementa: "SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS: DIVULGA AS DATAS PARA A OFICIALIZACAO DA COMPENSACAO ELETRONICA NAS PRACAS DE BRASILIA (DF), PORTO ALEGRE (RS), RIBEIRAO PRETO (SP), CURITIBA (PR), BELO HORIZONTE (MG), SALVADOR (BA), RECIFE (PE) E LONDRINA (PR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2281"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.281
 

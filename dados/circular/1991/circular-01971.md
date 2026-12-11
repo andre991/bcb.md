@@ -1,15 +1,20 @@
 ---
-id: "circular-1971"
+id: "bcb:circular:1971"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1971"
 titulo: "Circular Nº 1.971"
-data_publicacao: "1991-06-13"
+data: "1991-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "REDEFINE CRITÉRIOS PARA A NEGOCIAÇÃO DE CÂMBIO SOB A MODALIDADE DE \"EXPORTAÇÃO COM PAGAMENTO ANTECIPADO\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1971"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-13"
 ementa: "REDEFINE CRITÉRIOS PARA A NEGOCIAÇÃO DE CÂMBIO SOB A MODALIDADE DE \"EXPORTAÇÃO COM PAGAMENTO ANTECIPADO\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1971"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.971
 

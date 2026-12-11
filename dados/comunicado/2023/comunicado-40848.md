@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40848"
+id: "bcb:comunicado:40848"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40848"
 titulo: "Comunicado N° 40.848"
-data_publicacao: "2023-10-30"
+data: "2023-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40848"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-10-30"
 ementa: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40848"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.848
 

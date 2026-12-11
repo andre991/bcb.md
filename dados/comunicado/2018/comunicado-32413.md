@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32413"
+id: "bcb:comunicado:32413"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32413"
 titulo: "Comunicado N° 32.413"
-data_publicacao: "2018-08-10"
+data: "2018-08-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Guide Investimentos S.A. Corretora de Valores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32413"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-08-10"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Guide Investimentos S.A. Corretora de Valores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32413"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.413
 

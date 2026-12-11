@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15738"
+id: "bcb:comunicado:15738"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15738"
 titulo: "COMUNICADO N. 015738"
-data_publicacao: "2007-05-31"
+data: "2007-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Designa substituto de liquidante, por motivo de afastamento temporário do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15738"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-05-31"
 ementa: "Designa substituto de liquidante, por motivo de afastamento temporário do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15738"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015738
 

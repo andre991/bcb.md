@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-437"
+id: "bcb:instrucao-normativa-bcb:437"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "437"
 titulo: "Instrução Normativa BCB N° 437"
-data_publicacao: "2023-12-07"
+data: "2023-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 331, de 1º de dezembro de 2022, que dispõe sobre os limites de valor para as transações no âmbito do Pix, para inserir dispositivos relacionados aos limites de valor para as transações no âmbito do produto Pix Automático."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=437"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-12-07"
 ementa: "Altera a Instrução Normativa BCB nº 331, de 1º de dezembro de 2022, que dispõe sobre os limites de valor para as transações no âmbito do Pix, para inserir dispositivos relacionados aos limites de valor para as transações no âmbito do produto Pix Automático."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=437"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 437
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-314"
+id: "bcb:resolucao:314"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "314"
 titulo: "Resolução Nº 314"
-data_publicacao: "1974-12-27"
+data: "1974-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE INTEGRACAO SOCIAL (PIS) - RECOLHIMENTO DE CONTRIBUICOES PELA INDUSTRIA E PELO COMERCIO VAREJISTADE CIGARROS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=314"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-12-27"
 ementa: "PROGRAMA DE INTEGRACAO SOCIAL (PIS) - RECOLHIMENTO DE CONTRIBUICOES PELA INDUSTRIA E PELO COMERCIO VAREJISTADE CIGARROS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=314"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 314
 

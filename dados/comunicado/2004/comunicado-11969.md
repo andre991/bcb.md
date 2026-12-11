@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11969"
+id: "bcb:comunicado:11969"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11969"
 titulo: "COMUNICADO N. 011969"
-data_publicacao: "2004-03-16"
+data: "2004-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco do Estado de São Paulo S.A. - Banespa"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11969"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-03-16"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco do Estado de São Paulo S.A. - Banespa"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11969"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011969
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3312"
+id: "bcb:resolucao:3312"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3312"
 titulo: "Resolução Nº 3.312"
-data_publicacao: "2005-08-31"
+data: "2005-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre operações de proteção (hedge) realizadas com instituições financeiras do exterior ou em bolsas estrangeiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3312"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-08-31"
 ementa: "Dispõe sobre operações de proteção (hedge) realizadas com instituições financeiras do exterior ou em bolsas estrangeiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3312"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.312
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2101"
+id: "bcb:comunicado:2101"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2101"
 titulo: "COMUNICADO N. 002101"
-data_publicacao: "1990-05-15"
+data: "1990-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA A OBRIGATORIEDADE DA REMESSA DE DOCUMENTO AO BANCO CENTRAL, CONTENDO CONVERSOES REALIZADAS POR APOSENTADOS E/OU PENSIONISTAS EM CADERNETAS DE POU- PANCA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2101"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-15"
 ementa: "COMUNICA A OBRIGATORIEDADE DA REMESSA DE DOCUMENTO AO BANCO CENTRAL, CONTENDO CONVERSOES REALIZADAS POR APOSENTADOS E/OU PENSIONISTAS EM CADERNETAS DE POU- PANCA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2101"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002101
 

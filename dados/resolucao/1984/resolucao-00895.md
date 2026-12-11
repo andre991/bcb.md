@@ -1,15 +1,20 @@
 ---
-id: "resolucao-895"
+id: "bcb:resolucao:895"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "895"
 titulo: "Resolução Nº 895"
-data_publicacao: "1984-01-30"
+data: "1984-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO, PARA 12,5% (DOZE E MEIO POR CENTO), DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE JUTA EM BRUTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=895"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-01-30"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO, PARA 12,5% (DOZE E MEIO POR CENTO), DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE JUTA EM BRUTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=895"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 895
 

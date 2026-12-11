@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2365"
+id: "bcb:resolucao:2365"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2365"
 titulo: "Resolução Nº 2.365"
-data_publicacao: "1997-02-28"
+data: "1997-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Institui Programa de Incentivo à Redução do Setor Público Estadual na Atividade Bancária (PROES), no âmbito dos mecanismos estabelecidos na Medida Provisória nº 1.556-7, de 13.02.97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2365"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-28"
 ementa: "Institui Programa de Incentivo à Redução do Setor Público Estadual na Atividade Bancária (PROES), no âmbito dos mecanismos estabelecidos na Medida Provisória nº 1.556-7, de 13.02.97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2365"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.365
 

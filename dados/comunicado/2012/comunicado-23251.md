@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23251"
+id: "bcb:comunicado:23251"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23251"
 titulo: "Comunicado Nº 23.251"
-data_publicacao: "2012-12-17"
+data: "2012-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda conjugada com recompra de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23251"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-17"
 ementa: "Divulga a realização de leilão de venda conjugada com recompra de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23251"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.251
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1916"
+id: "bcb:resolucao:1916"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1916"
 titulo: "Resolução Nº 1.916"
-data_publicacao: "1992-03-25"
+data: "1992-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTA A REMUNERAÇÃO DOS AGENTES FINANCEIROS EM OPERAÇÕES DE FINANCIAMENTO COM RECURSOS DO FUNDO DA MARINHA MERCANTE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1916"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-03-25"
 ementa: "REGULAMENTA A REMUNERAÇÃO DOS AGENTES FINANCEIROS EM OPERAÇÕES DE FINANCIAMENTO COM RECURSOS DO FUNDO DA MARINHA MERCANTE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1916"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.916
 

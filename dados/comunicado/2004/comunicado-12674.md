@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12674"
+id: "bcb:comunicado:12674"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12674"
 titulo: "COMUNICADO N. 012674"
-data_publicacao: "2004-11-18"
+data: "2004-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às instituições financeiras e bolsas de valores, determinação de autoridade judiciária referente ao levantamento da indisponibilidade dos bens, objeto do Comunicado 5513, de 21.2.97, relativo à Negocial S.A. Distribuidora de Títulos e Valores Mobiliários (CNPJ 62.269.352/0001-02)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12674"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-11-18"
 ementa: "Transmite às instituições financeiras e bolsas de valores, determinação de autoridade judiciária referente ao levantamento da indisponibilidade dos bens, objeto do Comunicado 5513, de 21.2.97, relativo à Negocial S.A. Distribuidora de Títulos e Valores Mobiliários (CNPJ 62.269.352/0001-02)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12674"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012674
 

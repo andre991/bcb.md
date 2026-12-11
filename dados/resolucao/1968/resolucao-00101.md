@@ -1,15 +1,20 @@
 ---
-id: "resolucao-101"
+id: "bcb:resolucao:101"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "101"
 titulo: "Resolução Nº 101"
-data_publicacao: "1968-11-08"
+data: "1968-11-08"
 orgao: "Banco Central do Brasil"
+resumo: "ENDIVIDAMENTO PUBLICO - EMISSAO DE OBRIGACOES PELOS ESTADOS E MUNICIPIOS - RESOLUCAO 58, DE 23/10/68, DO SENADO FEDERAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=101"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1968-11-08"
 ementa: "ENDIVIDAMENTO PUBLICO - EMISSAO DE OBRIGACOES PELOS ESTADOS E MUNICIPIOS - RESOLUCAO 58, DE 23/10/68, DO SENADO FEDERAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=101"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 101
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-830"
+id: "bcb:circular:830"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "830"
 titulo: "Circular Nº 830"
-data_publicacao: "1983-12-21"
+data: "1983-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS COMERCIAIS - COBAN. DEPOSITOS TRANSITORIOS. LEVANTAMENTO DE BALANCOS. REGISTRO DE TITULOS DE RENDA FIXA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=830"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-12-21"
 ementa: "BANCOS COMERCIAIS - COBAN. DEPOSITOS TRANSITORIOS. LEVANTAMENTO DE BALANCOS. REGISTRO DE TITULOS DE RENDA FIXA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=830"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 830
 

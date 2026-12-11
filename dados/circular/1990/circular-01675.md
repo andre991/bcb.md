@@ -1,15 +1,20 @@
 ---
-id: "circular-1675"
+id: "bcb:circular:1675"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1675"
 titulo: "Circular Nº 1.675"
-data_publicacao: "1990-04-18"
+data: "1990-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - LIBERACAO DAS QUANTIAS RECEBIDAS NA SUBSCRICAO INICIAL E NOS AUMENTOS DE CAPITAL EFETUADOS EM CRUZADOS NOVOS PELAS INSTITUICOES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1675"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-18"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - LIBERACAO DAS QUANTIAS RECEBIDAS NA SUBSCRICAO INICIAL E NOS AUMENTOS DE CAPITAL EFETUADOS EM CRUZADOS NOVOS PELAS INSTITUICOES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1675"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.675
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2355"
+id: "bcb:circular:2355"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2355"
 titulo: "Circular Nº 2.355"
-data_publicacao: "1993-08-11"
+data: "1993-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "CONSOLIDA E ALTERA NORMAS NO MANUAL DE CRÉDITO RURAL (MCR) SOBRE BENEFICIÁRIO E EXIGIBILIDADE DE APLICAÇÃO DE RECURSOS OBRIGATÓRIOS (MCR 6-2)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2355"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-08-11"
 ementa: "CONSOLIDA E ALTERA NORMAS NO MANUAL DE CRÉDITO RURAL (MCR) SOBRE BENEFICIÁRIO E EXIGIBILIDADE DE APLICAÇÃO DE RECURSOS OBRIGATÓRIOS (MCR 6-2)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2355"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.355
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9491"
+id: "bcb:comunicado:9491"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9491"
 titulo: "COMUNICADO N. 009491"
-data_publicacao: "2002-05-08"
+data: "2002-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a nova nomenclatura da Diretoria de Finanças Públicas e Regimes Especiais - Difip e outras alterações."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9491"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-08"
 ementa: "Comunica a nova nomenclatura da Diretoria de Finanças Públicas e Regimes Especiais - Difip e outras alterações."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9491"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009491
 

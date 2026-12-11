@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29096"
+id: "bcb:comunicado:29096"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29096"
 titulo: "Comunicado N° 29.096"
-data_publicacao: "2016-02-11"
+data: "2016-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às cooperativas singulares de crédito o calendário de testes, homologação e entrada em produção dessas instituições no Sistema Bacen Jud 2.0."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29096"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-02-11"
 ementa: "Comunica às cooperativas singulares de crédito o calendário de testes, homologação e entrada em produção dessas instituições no Sistema Bacen Jud 2.0."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29096"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.096
 

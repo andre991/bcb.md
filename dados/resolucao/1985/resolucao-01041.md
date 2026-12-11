@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1041"
+id: "bcb:resolucao:1041"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1041"
 titulo: "Resolução Nº 1.041"
-data_publicacao: "1985-08-15"
+data: "1985-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "TORNA FACULTATIVA AS COOPERATIVAS DE CREDITO, A UTILIZACAO DOS SERVICOS DE AUDITORES INDEPENDENTES EXIGIDA PELA RESOLUCAO 1007, DE 02/05/85."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1041"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-08-15"
 ementa: "TORNA FACULTATIVA AS COOPERATIVAS DE CREDITO, A UTILIZACAO DOS SERVICOS DE AUDITORES INDEPENDENTES EXIGIDA PELA RESOLUCAO 1007, DE 02/05/85."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1041"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.041
 

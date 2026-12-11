@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12472"
+id: "bcb:comunicado:12472"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12472"
 titulo: "COMUNICADO N. 012472"
-data_publicacao: "2004-08-31"
+data: "2004-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargos de direção no Banestes S.A.-Banco do Estado do Espírito Santo, na Banestes Distribuidora de Títulos e Valores Mobiliários S.A. e na Banestes Leasing S.A. - Arrendamento Mercantil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12472"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-08-31"
 ementa: "Divulga Declaração de Propósito de pretendente a cargos de direção no Banestes S.A.-Banco do Estado do Espírito Santo, na Banestes Distribuidora de Títulos e Valores Mobiliários S.A. e na Banestes Leasing S.A. - Arrendamento Mercantil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12472"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012472
 

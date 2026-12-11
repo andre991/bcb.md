@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2042"
+id: "bcb:resolucao:2042"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2042"
 titulo: "Resolução Nº 2.042"
-data_publicacao: "1994-01-13"
+data: "1994-01-13"
 orgao: "Banco Central do Brasil"
+resumo: "AUTORIZA A REALIZAÇÃO, NO MERCADO DE BALCÃO, DE OPERAÇÕES DE \"SWAP\" REFERENCIADAS EM OURO, TAXAS DE CÂMBIO, TAXAS DE JUROS E ÍNDICES DE PREÇOS POR PARTE DAS INSTITUIÇÕES QUE ESPECIFICA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2042"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-01-13"
 ementa: "AUTORIZA A REALIZAÇÃO, NO MERCADO DE BALCÃO, DE OPERAÇÕES DE \"SWAP\" REFERENCIADAS EM OURO, TAXAS DE CÂMBIO, TAXAS DE JUROS E ÍNDICES DE PREÇOS POR PARTE DAS INSTITUIÇÕES QUE ESPECIFICA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2042"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.042
 

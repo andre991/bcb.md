@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5133"
+id: "bcb:comunicado:5133"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5133"
 titulo: "COMUNICADO N. 005133"
-data_publicacao: "1996-05-21"
+data: "1996-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF referen- tes aos dias 18, 19 e 20 de maio de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5133"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-05-21"
 ementa: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF referen- tes aos dias 18, 19 e 20 de maio de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5133"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005133
 

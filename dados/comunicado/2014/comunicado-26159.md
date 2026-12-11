@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26159"
+id: "bcb:comunicado:26159"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26159"
 titulo: "Comunicado Nº 26.159"
-data_publicacao: "2014-07-17"
+data: "2014-07-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/08/2014."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26159"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-07-17"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/08/2014."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26159"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.159
 

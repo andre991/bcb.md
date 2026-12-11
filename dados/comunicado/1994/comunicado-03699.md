@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3699"
+id: "bcb:comunicado:3699"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3699"
 titulo: "COMUNICADO N. 003699"
-data_publicacao: "1994-01-24"
+data: "1994-01-24"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3699"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-01-24"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3699"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003699
 

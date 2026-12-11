@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5609"
+id: "bcb:comunicado:5609"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5609"
 titulo: "COMUNICADO N. 005609"
-data_publicacao: "1997-04-23"
+data: "1997-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA PROCEDIMENTOS A SEREM ADO- TADOS NA DEVOLUCAO DE ADICIONAL DO PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO)"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5609"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-04-23"
 ementa: "DIVULGA PROCEDIMENTOS A SEREM ADO- TADOS NA DEVOLUCAO DE ADICIONAL DO PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO)"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5609"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005609
 

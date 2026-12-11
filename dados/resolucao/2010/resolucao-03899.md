@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3899"
+id: "bcb:resolucao:3899"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3899"
 titulo: "Resolução Nº 3.899"
-data_publicacao: "2010-08-26"
+data: "2010-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a composição de dívidas de crédito rural contratadas com recursos do Fundo Constitucional de Financiamento do Nordeste (FNE) por hortifruticultores e suas cooperativas e por empresas de produção de hortifrutícolas, localizados em municípios do Vale do São Francisco."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3899"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-26"
 ementa: "Autoriza a composição de dívidas de crédito rural contratadas com recursos do Fundo Constitucional de Financiamento do Nordeste (FNE) por hortifruticultores e suas cooperativas e por empresas de produção de hortifrutícolas, localizados em municípios do Vale do São Francisco."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3899"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.899
 

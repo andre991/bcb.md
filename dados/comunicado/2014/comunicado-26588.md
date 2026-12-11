@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26588"
+id: "bcb:comunicado:26588"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26588"
 titulo: "Comunicado Nº 26.588"
-data_publicacao: "2014-10-13"
+data: "2014-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alterações na redação das instruções de preenchimento dos Documentos Balancete Patrimonial Analítico - Conglomerado Prudencial (cód. 4060) e Balanço Patrimonial Analítico - Conglomerado Prudencial (cód. 4066), de que trata a Carta Circular n 3.651, de 25 de abril de 2014."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26588"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-10-13"
 ementa: "Comunica alterações na redação das instruções de preenchimento dos Documentos Balancete Patrimonial Analítico - Conglomerado Prudencial (cód. 4060) e Balanço Patrimonial Analítico - Conglomerado Prudencial (cód. 4066), de que trata a Carta Circular n 3.651, de 25 de abril de 2014."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26588"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.588
 

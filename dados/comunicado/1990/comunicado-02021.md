@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2021"
+id: "bcb:comunicado:2021"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2021"
 titulo: "COMUNICADO N. 002021"
-data_publicacao: "1990-02-13"
+data: "1990-02-13"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2021"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-02-13"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2021"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002021
 

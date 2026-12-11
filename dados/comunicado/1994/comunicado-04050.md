@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4050"
+id: "bcb:comunicado:4050"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4050"
 titulo: "COMUNICADO N. 004050"
-data_publicacao: "1994-07-20"
+data: "1994-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a inclusao da inscricao \"Deus seja louvado\" nas cedulas de Real e in- forma as diferencas entre as estampas A e B."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4050"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-20"
 ementa: "Comunica a inclusao da inscricao \"Deus seja louvado\" nas cedulas de Real e in- forma as diferencas entre as estampas A e B."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4050"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004050
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20190"
+id: "bcb:comunicado:20190"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20190"
 titulo: "COMUNICADO N. 020190"
-data_publicacao: "2010-10-01"
+data: "2010-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituição financeira."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20190"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-10-01"
 ementa: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituição financeira."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20190"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020190
 

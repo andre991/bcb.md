@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8861"
+id: "bcb:comunicado:8861"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8861"
 titulo: "COMUNICADO N. 008861"
-data_publicacao: "2001-09-19"
+data: "2001-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "Designa substituto de Liquidante, por motivo de afastamento tempora- rio do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8861"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-09-19"
 ementa: "Designa substituto de Liquidante, por motivo de afastamento tempora- rio do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8861"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008861
 

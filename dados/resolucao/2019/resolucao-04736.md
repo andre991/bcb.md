@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4736"
+id: "bcb:resolucao:4736"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4736"
 titulo: "Resolução N° 4.736"
-data_publicacao: "2019-07-29"
+data: "2019-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os itens 16 e 17 da Seção 7 do Capítulo 2 do Manual de Crédito Rural (MCR), para dispor sobre a rotina de comunicação a autoridades públicas de irregularidades relativas a operações de crédito rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4736"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-07-29"
 ementa: "Altera os itens 16 e 17 da Seção 7 do Capítulo 2 do Manual de Crédito Rural (MCR), para dispor sobre a rotina de comunicação a autoridades públicas de irregularidades relativas a operações de crédito rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4736"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.736
 

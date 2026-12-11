@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-680"
+id: "bcb:instrucao-normativa-bcb:680"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "680"
 titulo: "Instrução Normativa BCB N° 680"
-data_publicacao: "2025-11-11"
+data: "2025-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a prestação de informações relativas aos recursos à vista captados por confederações de cooperativas centrais de crédito, cooperativas centrais de crédito e cooperativas singulares de crédito, para fins de apuração da base de cálculo da exigibilidade dos Recursos Obrigatórios, de que trata a Seção 2 (Obrigatórios), do Capítulo 6 (Recursos), do Manual do Crédito Rural (MCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=680"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-11-11"
 ementa: "Estabelece procedimentos para a prestação de informações relativas aos recursos à vista captados por confederações de cooperativas centrais de crédito, cooperativas centrais de crédito e cooperativas singulares de crédito, para fins de apuração da base de cálculo da exigibilidade dos Recursos Obrigatórios, de que trata a Seção 2 (Obrigatórios), do Capítulo 6 (Recursos), do Manual do Crédito Rural (MCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=680"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 680
 

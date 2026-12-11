@@ -1,15 +1,20 @@
 ---
-id: "circular-123"
+id: "bcb:circular:123"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "123"
 titulo: "Circular Nº 123"
-data_publicacao: "1968-09-27"
+data: "1968-09-27"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES FINANCEIRAS (IOF), PREVISTO NA CIRCULAR 74, DE 10/02/67 - INCLUSAO ENTRE AS EXCECOES AO PAGAMENTO DOS SEGUROS OBRIGATORIOS PATROCINADOS PELO BANCO NACIONAL DA HABITACAO (BNH), VINCULADOS AS OPERACOES DO SISTEMA FINANCEIRO DA HABITACAO, COMPREENDENDO: A) SEGUROS DE CREDITO INTERNO PARA O BANCO NACIONAL DA HABITACAO; E B) APOLICE COMPREENSIVA ESPECIAL PARA O PLANO NACIONAL DA HABITACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=123"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1968-09-27"
 ementa: "IMPOSTO SOBRE OPERACOES FINANCEIRAS (IOF), PREVISTO NA CIRCULAR 74, DE 10/02/67 - INCLUSAO ENTRE AS EXCECOES AO PAGAMENTO DOS SEGUROS OBRIGATORIOS PATROCINADOS PELO BANCO NACIONAL DA HABITACAO (BNH), VINCULADOS AS OPERACOES DO SISTEMA FINANCEIRO DA HABITACAO, COMPREENDENDO: A) SEGUROS DE CREDITO INTERNO PARA O BANCO NACIONAL DA HABITACAO; E B) APOLICE COMPREENSIVA ESPECIAL PARA O PLANO NACIONAL DA HABITACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=123"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 123
 

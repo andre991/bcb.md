@@ -1,15 +1,20 @@
 ---
-id: "resolucao-509"
+id: "bcb:resolucao:509"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "509"
 titulo: "Resolução Nº 509"
-data_publicacao: "1979-01-24"
+data: "1979-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDO DE FINANCIAMENTO A EXPORTACAO (FINEX) - NOVA SISTEMATICA DE FINANCIAMENTO. EQUALIZACAO DE TAXAS. REVOGACAO DA RESOLUCAO 352, DE 02/12/75. VER VOTOS CMN 276/78 E 339/78. VER VOTOS BCB 414/78 E 548/78."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=509"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-01-24"
 ementa: "FUNDO DE FINANCIAMENTO A EXPORTACAO (FINEX) - NOVA SISTEMATICA DE FINANCIAMENTO. EQUALIZACAO DE TAXAS. REVOGACAO DA RESOLUCAO 352, DE 02/12/75. VER VOTOS CMN 276/78 E 339/78. VER VOTOS BCB 414/78 E 548/78."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=509"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 509
 

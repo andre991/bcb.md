@@ -1,15 +1,20 @@
 ---
-id: "resolucao-681"
+id: "bcb:resolucao:681"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "681"
 titulo: "Resolução Nº 681"
-data_publicacao: "1981-01-22"
+data: "1981-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERACAO NAS ALIQUOTAS INCIDENTES SOBRE OPERACOES DE CAMBIO E ISENCOES SOBRE A PARTE REFERENTE A COMPONENTES IMPORTADOS DO EXTERIOR, EM DECORRENCIA DA POLITICA DE NACIONALIZACAO DA PRODUCAO ADOTADA NA AREA DE JURISDICAO DA SUPERINTENDENCIA DA ZONA FRANCA DE MANAUS (SUFRAMA), INTEGRANTES DO PRODUTO EXPORTADO ATRAVES DA ZONA FRANCA DE MANAUS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=681"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-01-22"
 ementa: "ALTERACAO NAS ALIQUOTAS INCIDENTES SOBRE OPERACOES DE CAMBIO E ISENCOES SOBRE A PARTE REFERENTE A COMPONENTES IMPORTADOS DO EXTERIOR, EM DECORRENCIA DA POLITICA DE NACIONALIZACAO DA PRODUCAO ADOTADA NA AREA DE JURISDICAO DA SUPERINTENDENCIA DA ZONA FRANCA DE MANAUS (SUFRAMA), INTEGRANTES DO PRODUTO EXPORTADO ATRAVES DA ZONA FRANCA DE MANAUS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=681"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 681
 

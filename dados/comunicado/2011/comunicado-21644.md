@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21644"
+id: "bcb:comunicado:21644"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21644"
 titulo: "COMUNICADO N. 021644"
-data_publicacao: "2011-10-31"
+data: "2011-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a manutenção dos documentos 3081 e 3082 nas consultas ao Sistema de Informações de Crédito (SCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21644"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-10-31"
 ementa: "Comunica a manutenção dos documentos 3081 e 3082 nas consultas ao Sistema de Informações de Crédito (SCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21644"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021644
 

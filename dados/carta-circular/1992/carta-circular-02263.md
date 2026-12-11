@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2263"
+id: "bcb:carta-circular:2263"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2263"
 titulo: "Carta Circular Nº 2.263"
-data_publicacao: "1992-02-27"
+data: "1992-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A INCLUSAO DE NUMEROS-CODIGO NO REGISTRO COMUM DE OPERACOES RURAIS (RECOR)"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2263"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-02-27"
 ementa: "DIVULGA A INCLUSAO DE NUMEROS-CODIGO NO REGISTRO COMUM DE OPERACOES RURAIS (RECOR)"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2263"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.263
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33436"
+id: "bcb:comunicado:33436"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33436"
 titulo: "Comunicado N° 33.436"
-data_publicacao: "2019-04-22"
+data: "2019-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a relação dos componentes organizacionais do Departamento de Organização do Sistema Financeiro (Deorf) aos quais devem ser apresentados os documentos e as informações necessários à instrução de pleitos relativos às autorizações que especifica."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33436"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-22"
 ementa: "Divulga a relação dos componentes organizacionais do Departamento de Organização do Sistema Financeiro (Deorf) aos quais devem ser apresentados os documentos e as informações necessários à instrução de pleitos relativos às autorizações que especifica."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33436"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.436
 

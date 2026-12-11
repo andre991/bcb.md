@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34248"
+id: "bcb:comunicado:34248"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34248"
 titulo: "Comunicado N° 34.248"
-data_publicacao: "2019-09-19"
+data: "2019-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a cessação da liquidação extrajudicial da WALPIRES S/A Corretora de Câmbio, Títulos e Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34248"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-09-19"
 ementa: "Comunica a cessação da liquidação extrajudicial da WALPIRES S/A Corretora de Câmbio, Títulos e Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34248"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.248
 

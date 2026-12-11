@@ -1,15 +1,20 @@
 ---
-id: "circular-3188"
+id: "bcb:circular:3188"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3188"
 titulo: "Circular Nº 3.188"
-data_publicacao: "2003-04-23"
+data: "2003-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o prazo da análise da Centralizadora da Compensação de Cheques e Outros Papéis - Compe e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3188"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-04-23"
 ementa: "Altera o prazo da análise da Centralizadora da Compensação de Cheques e Outros Papéis - Compe e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3188"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.188
 

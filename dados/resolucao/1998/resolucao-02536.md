@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2536"
+id: "bcb:resolucao:2536"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2536"
 titulo: "Resolução Nº 2.536"
-data_publicacao: "1998-08-26"
+data: "1998-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a realização de aplicações em fundos de investimento regulamentados pelo Banco Central do Brasil por meio de instituições que estejam atuando por conta e ordem de clientes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2536"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-26"
 ementa: "Dispõe sobre a realização de aplicações em fundos de investimento regulamentados pelo Banco Central do Brasil por meio de instituições que estejam atuando por conta e ordem de clientes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2536"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.536
 

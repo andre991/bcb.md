@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4988"
+id: "bcb:resolucao-cmn:4988"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4988"
 titulo: "Resolução CMN N° 4.988"
-data_publicacao: "2022-03-08"
+data: "2022-03-08"
 orgao: "Conselho Monetário Nacional"
+resumo: "Institui linhas de crédito emergencial com recursos do Fundo Constitucional de Financiamento do Nordeste (FNE) e estabelece condições para prorrogação de operações de crédito de titularidade de empreendedores não rurais cujas atividades tenham sido prejudicadas pelo excesso de chuvas em municípios da área de atuação da Superintendência de Desenvolvimento do Nordeste (Sudene)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4988"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-08"
 ementa: "Institui linhas de crédito emergencial com recursos do Fundo Constitucional de Financiamento do Nordeste (FNE) e estabelece condições para prorrogação de operações de crédito de titularidade de empreendedores não rurais cujas atividades tenham sido prejudicadas pelo excesso de chuvas em municípios da área de atuação da Superintendência de Desenvolvimento do Nordeste (Sudene)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4988"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.988
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41079"
+id: "bcb:comunicado:41079"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41079"
 titulo: "Comunicado N° 41.079"
-data_publicacao: "2023-12-29"
+data: "2023-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de constituir administradora de consórcio, conforme requerimento de autorização para funcionamento de 5 de novembro de 2023 (PE 261458)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41079"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-12-29"
 ementa: "Divulga intenção de constituir administradora de consórcio, conforme requerimento de autorização para funcionamento de 5 de novembro de 2023 (PE 261458)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41079"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.079
 

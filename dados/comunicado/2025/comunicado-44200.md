@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44200"
+id: "bcb:comunicado:44200"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44200"
 titulo: "Comunicado N° 44.200"
-data_publicacao: "2025-11-12"
+data: "2025-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilões de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44200"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-11-12"
 ementa: "Divulga o resultado de leilões de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44200"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.200
 

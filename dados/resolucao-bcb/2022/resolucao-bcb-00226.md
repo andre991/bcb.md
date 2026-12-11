@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-226"
+id: "bcb:resolucao-bcb:226"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "226"
 titulo: "Resolução BCB N° 226"
-data_publicacao: "2022-04-13"
+data: "2022-04-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 47, de 24 de novembro de 2020, e disciplina o retorno gradual das atividades presenciais para os servidores das carreiras do Banco Central do Brasil no âmbito do Programa de Gestão e Desempenho."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=226"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-04-13"
 ementa: "Altera a Resolução BCB nº 47, de 24 de novembro de 2020, e disciplina o retorno gradual das atividades presenciais para os servidores das carreiras do Banco Central do Brasil no âmbito do Programa de Gestão e Desempenho."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=226"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 226
 

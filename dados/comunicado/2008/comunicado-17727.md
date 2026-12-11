@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17727"
+id: "bcb:comunicado:17727"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17727"
 titulo: "COMUNICADO N. 017727"
-data_publicacao: "2008-11-25"
+data: "2008-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap, tendo por objetivo o prosseguimento da rolagem do vencimento do dia 1º de dezembro de 2008."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17727"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-11-25"
 ementa: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap, tendo por objetivo o prosseguimento da rolagem do vencimento do dia 1º de dezembro de 2008."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17727"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017727
 

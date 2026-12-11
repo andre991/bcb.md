@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2967"
+id: "bcb:carta-circular:2967"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2967"
 titulo: "Carta Circular Nº 2.967"
-data_publicacao: "2001-07-17"
+data: "2001-07-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as instruções de preenchimento, processamento e remessa do documento Estatísticas Bancárias Internacionais - EBI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2967"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-17"
 ementa: "Divulga as instruções de preenchimento, processamento e remessa do documento Estatísticas Bancárias Internacionais - EBI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2967"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.967
 

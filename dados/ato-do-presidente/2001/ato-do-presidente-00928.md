@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-928"
+id: "bcb:ato-do-presidente:928"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "928"
 titulo: "ATO-PRESI N. 000928"
-data_publicacao: "2001-04-30"
+data: "2001-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar JOSE RAYMUNDO NARDY das funcoes de liquidante das empresas BANCO HERCULES S.A. (CNPJ 17.204.694/0001-81) e CONSORCIO MERCANTIL S/C LTDA. (CNPJ 19.252.816/0001-30),ambas em liquidacao extrajudicial, com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=928"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-04-30"
 ementa: "I - dispensar JOSE RAYMUNDO NARDY das funcoes de liquidante das empresas BANCO HERCULES S.A. (CNPJ 17.204.694/0001-81) e CONSORCIO MERCANTIL S/C LTDA. (CNPJ 19.252.816/0001-30),ambas em liquidacao extrajudicial, com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=928"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000928
 

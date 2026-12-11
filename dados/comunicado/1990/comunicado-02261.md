@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2261"
+id: "bcb:comunicado:2261"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2261"
 titulo: "COMUNICADO N. 002261"
-data_publicacao: "1990-12-20"
+data: "1990-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA SUSPENSAO DO IMPEDIMENTO PARA PRATICA DE OPERACOES DE CREDITO RURAL E AGROINDUSTRIAL - DETERMINACAO JUDICIAL."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2261"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-20"
 ementa: "COMUNICA SUSPENSAO DO IMPEDIMENTO PARA PRATICA DE OPERACOES DE CREDITO RURAL E AGROINDUSTRIAL - DETERMINACAO JUDICIAL."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2261"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002261
 

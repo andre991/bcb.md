@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2051"
+id: "bcb:carta-circular:2051"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2051"
 titulo: "Carta Circular Nº 2.051"
-data_publicacao: "1990-02-12"
+data: "1990-02-12"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos aplicáveis às operações de arbitragem de ouro contra moeda estrangeira registrada na posição de câmbio do mercado de câmbio de taxas flutuantes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2051"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-02-12"
 ementa: "Estabelece procedimentos aplicáveis às operações de arbitragem de ouro contra moeda estrangeira registrada na posição de câmbio do mercado de câmbio de taxas flutuantes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2051"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.051
 

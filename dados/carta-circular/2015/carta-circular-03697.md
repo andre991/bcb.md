@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3697"
+id: "bcb:carta-circular:3697"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3697"
 titulo: "Carta Circular Nº 3.697"
-data_publicacao: "2015-03-02"
+data: "2015-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Instruções de Preenchimento do documento de código 2061 - Demonstrativo de Limites Operacionais (DLO), para cooperativas de crédito que optarem pela apuração do montante dos ativos ponderados pelo risco na forma simplificada (RWArps), de que tratam a Resolução nº 4.194, de 1º de março de 2013, as Circulares ns. 3.398, de 23 de julho de 2008, e 3.726, de 6 de novembro de 2014, e a Carta Circular nº 3.663, de 27 de junho de 2014."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3697"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-02"
 ementa: "Altera as Instruções de Preenchimento do documento de código 2061 - Demonstrativo de Limites Operacionais (DLO), para cooperativas de crédito que optarem pela apuração do montante dos ativos ponderados pelo risco na forma simplificada (RWArps), de que tratam a Resolução nº 4.194, de 1º de março de 2013, as Circulares ns. 3.398, de 23 de julho de 2008, e 3.726, de 6 de novembro de 2014, e a Carta Circular nº 3.663, de 27 de junho de 2014."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3697"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.697
 

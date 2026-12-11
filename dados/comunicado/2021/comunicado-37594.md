@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37594"
+id: "bcb:comunicado:37594"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37594"
 titulo: "Comunicado N° 37.594"
-data_publicacao: "2021-08-30"
+data: "2021-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em integrar o grupo de controle de a55 Sociedade de Crédito Direto S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37594"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-08-30"
 ementa: "Divulga nome de pessoas com interesse em integrar o grupo de controle de a55 Sociedade de Crédito Direto S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37594"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.594
 

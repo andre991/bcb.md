@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4977"
+id: "bcb:resolucao-cmn:4977"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4977"
 titulo: "Resolução CMN N° 4.977"
-data_publicacao: "2021-12-16"
+data: "2021-12-16"
 orgao: "Conselho Monetário Nacional"
+resumo: "Disciplina as operações de arrendamento mercantil com o tratamento tributário previsto na Lei nº 6.099, de 12 de setembro de 1974."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4977"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-16"
 ementa: "Disciplina as operações de arrendamento mercantil com o tratamento tributário previsto na Lei nº 6.099, de 12 de setembro de 1974."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4977"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.977
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3560"
+id: "bcb:carta-circular:3560"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3560"
 titulo: "Carta Circular Nº 3.560"
-data_publicacao: "2012-06-28"
+data: "2012-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca dos recursos recolhidos ao Banco Central do Brasil, de que trata o art. 18 do Regulamento anexo à Resolução nº 3.932, de 16 de dezembro de 2010, e do valor transferido ao vendedor de imóvel, nas operações de financiamento para aquisição de imóvel, a que se refere o art. 2º da Resolução nº 3.706, de 27 de março de 2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3560"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-28"
 ementa: "Esclarece acerca dos recursos recolhidos ao Banco Central do Brasil, de que trata o art. 18 do Regulamento anexo à Resolução nº 3.932, de 16 de dezembro de 2010, e do valor transferido ao vendedor de imóvel, nas operações de financiamento para aquisição de imóvel, a que se refere o art. 2º da Resolução nº 3.706, de 27 de março de 2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3560"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.560
 

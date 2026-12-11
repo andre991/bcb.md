@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2559"
+id: "bcb:resolucao:2559"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2559"
 titulo: "Resolução Nº 2.559"
-data_publicacao: "1998-11-05"
+data: "1998-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 2.461, de 26.12.97 - Contingenciamento do crédito ao setor público."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2559"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-11-05"
 ementa: "Altera a Resolução nº 2.461, de 26.12.97 - Contingenciamento do crédito ao setor público."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2559"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.559
 

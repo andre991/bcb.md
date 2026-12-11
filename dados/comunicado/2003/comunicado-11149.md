@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11149"
+id: "bcb:comunicado:11149"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11149"
 titulo: "COMUNICADO N. 011149"
-data_publicacao: "2003-06-18"
+data: "2003-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito Mútuo dos Pequenos Empresários, Micro- empresários e Microempreendedores de Apucarana - Sicoob Apucarana"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11149"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-06-18"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito Mútuo dos Pequenos Empresários, Micro- empresários e Microempreendedores de Apucarana - Sicoob Apucarana"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11149"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011149
 

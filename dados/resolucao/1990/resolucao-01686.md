@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1686"
+id: "bcb:resolucao:1686"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1686"
 titulo: "Resolução Nº 1.686"
-data_publicacao: "1990-02-21"
+data: "1990-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "FACULTA A UTILIZAÇÃO DE RECURSOS DA RESOLUÇÃO Nº 63, DE 21.08.67, EM OPERAÇÕES \"LEASE-BACK\" E TORNA OBRIGATÓRIA A TRANSFERÊNCIA DA RESPONSABILIDADE PELO RISCO CAMBIAL NAS OPERAÇÕES DE ARRENDAMENTO MERCANTIL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1686"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-02-21"
 ementa: "FACULTA A UTILIZAÇÃO DE RECURSOS DA RESOLUÇÃO Nº 63, DE 21.08.67, EM OPERAÇÕES \"LEASE-BACK\" E TORNA OBRIGATÓRIA A TRANSFERÊNCIA DA RESPONSABILIDADE PELO RISCO CAMBIAL NAS OPERAÇÕES DE ARRENDAMENTO MERCANTIL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1686"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.686
 

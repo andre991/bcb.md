@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3766"
+id: "bcb:resolucao:3766"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3766"
 titulo: "Resolução Nº 3.766"
-data_publicacao: "2009-07-29"
+data: "2009-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a concessão de prazo adicional para reconhecimento de situação de emergência ou estado de calamidade pública nas regiões atingidas por enchentes ou por seca."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3766"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-29"
 ementa: "Dispõe sobre a concessão de prazo adicional para reconhecimento de situação de emergência ou estado de calamidade pública nas regiões atingidas por enchentes ou por seca."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3766"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.766
 

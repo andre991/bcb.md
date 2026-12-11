@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-626"
+id: "bcb:ato-do-presidente:626"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "626"
 titulo: "ATO-PRESI N. 000626"
-data_publicacao: "1997-02-21"
+data: "1997-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do BANCO VETOR S.A. (CGC n. 33.880.220/0001-06), com sede no Rio de Ja- neiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=626"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-21"
 ementa: "I - decretar a liquidacao extrajudicial do BANCO VETOR S.A. (CGC n. 33.880.220/0001-06), com sede no Rio de Ja- neiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=626"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000626
 

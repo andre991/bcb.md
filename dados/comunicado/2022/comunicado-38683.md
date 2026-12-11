@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38683"
+id: "bcb:comunicado:38683"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38683"
 titulo: "Comunicado N° 38.683"
-data_publicacao: "2022-05-23"
+data: "2022-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a atualização de certificados digitais do Banco Central do Brasil para uso exclusivo nas mensagerias dos domínios MES e SPB, nos ambientes de homologação e de produção, na Rede do Sistema Financeiro Nacional (RSFN)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38683"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-05-23"
 ementa: "Comunica a atualização de certificados digitais do Banco Central do Brasil para uso exclusivo nas mensagerias dos domínios MES e SPB, nos ambientes de homologação e de produção, na Rede do Sistema Financeiro Nacional (RSFN)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38683"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.683
 

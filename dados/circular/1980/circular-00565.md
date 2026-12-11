@@ -1,15 +1,20 @@
 ---
-id: "circular-565"
+id: "bcb:circular:565"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "565"
 titulo: "Circular Nº 565"
-data_publicacao: "1980-09-02"
+data: "1980-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO CONTABIL DOS FUNDOS MUTUOS DE INVESTIMENTO (COMIN) - PROJETO DEFINITIVO. IMPLANTACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=565"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-09-02"
 ementa: "PLANO CONTABIL DOS FUNDOS MUTUOS DE INVESTIMENTO (COMIN) - PROJETO DEFINITIVO. IMPLANTACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=565"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 565
 

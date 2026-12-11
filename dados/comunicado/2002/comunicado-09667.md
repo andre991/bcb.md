@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9667"
+id: "bcb:comunicado:9667"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9667"
 titulo: "COMUNICADO N. 009667"
-data_publicacao: "2002-06-25"
+data: "2002-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 22, 23 e 24 de junho de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9667"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-25"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 22, 23 e 24 de junho de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9667"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009667
 

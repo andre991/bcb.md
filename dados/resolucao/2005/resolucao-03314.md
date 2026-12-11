@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3314"
+id: "bcb:resolucao:3314"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3314"
 titulo: "Resolução Nº 3.314"
-data_publicacao: "2005-09-08"
+data: "2005-09-08"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de prazo para pagamento de parcelas vencidas ou vincendas de financiamentos de custeio, safra 2004/2005."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3314"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-08"
 ementa: "Dispõe sobre concessão de prazo para pagamento de parcelas vencidas ou vincendas de financiamentos de custeio, safra 2004/2005."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3314"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.314
 

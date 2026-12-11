@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15214"
+id: "bcb:comunicado:15214"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15214"
 titulo: "COMUNICADO N. 015214"
-data_publicacao: "2007-01-08"
+data: "2007-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 05 de janeiro de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15214"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-01-08"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 05 de janeiro de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15214"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015214
 

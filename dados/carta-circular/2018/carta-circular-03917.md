@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3917"
+id: "bcb:carta-circular:3917"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3917"
 titulo: "Carta Circular N° 3.917"
-data_publicacao: "2018-11-20"
+data: "2018-11-20"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece a forma de acompanhamento dos limites máximos para a tarifa de intercâmbio nos arranjos de pagamento domésticos, de compra e de conta de depósito à vista estabelecidos pela Circular nº 3.887, de 26 de março de 2018."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3917"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-11-20"
 ementa: "Estabelece a forma de acompanhamento dos limites máximos para a tarifa de intercâmbio nos arranjos de pagamento domésticos, de compra e de conta de depósito à vista estabelecidos pela Circular nº 3.887, de 26 de março de 2018."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3917"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.917
 

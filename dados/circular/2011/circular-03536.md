@@ -1,15 +1,20 @@
 ---
-id: "circular-3536"
+id: "bcb:circular:3536"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3536"
 titulo: "Circular Nº 3.536"
-data_publicacao: "2011-05-19"
+data: "2011-05-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o regulamento do Comitê de Política Monetária (Copom), anexo à Circular nº 3.297, de 31 de outubro de 2005."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3536"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-05-19"
 ementa: "Altera o regulamento do Comitê de Política Monetária (Copom), anexo à Circular nº 3.297, de 31 de outubro de 2005."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3536"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.536
 

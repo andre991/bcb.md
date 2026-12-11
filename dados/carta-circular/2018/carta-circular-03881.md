@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3881"
+id: "bcb:carta-circular:3881"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3881"
 titulo: "Carta Circular N° 3.881"
-data_publicacao: "2018-05-17"
+data: "2018-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Define o conteúdo e a forma de divulgação do Demonstrativo da Carteira de Ativos - Administração Especial (DCA-AE)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3881"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-17"
 ementa: "Define o conteúdo e a forma de divulgação do Demonstrativo da Carteira de Ativos - Administração Especial (DCA-AE)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3881"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.881
 

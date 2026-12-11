@@ -1,15 +1,20 @@
 ---
-id: "circular-826"
+id: "bcb:circular:826"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "826"
 titulo: "Circular Nº 826"
-data_publicacao: "1983-11-08"
+data: "1983-11-08"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o crescimento acumulado do saldo das operações das Instituições Financeiras e Sociedades de Arrendamento Mercantil, classificáveis nas contas discriminadas no anexo da Resolução nº 831/1983, em relação ao mês de novembro/1983."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=826"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-11-08"
 ementa: "Dispõe sobre o crescimento acumulado do saldo das operações das Instituições Financeiras e Sociedades de Arrendamento Mercantil, classificáveis nas contas discriminadas no anexo da Resolução nº 831/1983, em relação ao mês de novembro/1983."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=826"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 826
 

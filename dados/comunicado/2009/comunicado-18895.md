@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18895"
+id: "bcb:comunicado:18895"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18895"
 titulo: "COMUNICADO N. 018895"
-data_publicacao: "2009-09-16"
+data: "2009-09-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na GazinCred S.A. Sociedade de Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18895"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-09-16"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na GazinCred S.A. Sociedade de Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18895"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018895
 

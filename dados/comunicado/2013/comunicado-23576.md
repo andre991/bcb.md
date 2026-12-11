@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23576"
+id: "bcb:comunicado:23576"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23576"
 titulo: "Comunicado Nº 23.576"
-data_publicacao: "2013-03-08"
+data: "2013-03-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco CNH Capital S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23576"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-08"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco CNH Capital S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23576"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.576
 

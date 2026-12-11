@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-414"
+id: "bcb:ato-de-diretor:414"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "414"
 titulo: "ATO-DE-DIRETOR N. 000414"
-data_publicacao: "2010-11-03"
+data: "2010-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, por motivo de férias, o servidor Cezar Luiz Barrozo de Faria (matrícula 2.005.501-3) da função de Presidente da Comissão que procede a Inquérito no Consórcio Fiorelli Administração de Bens Ltda. - Em liquidação extrajudicial (CNPJ 45.793.684/0001- 64), com sede em Poá (SP), para a qual foi nomeado pelo Ato de Diretor 406, de 12.5.2010, publicado no Diário Oficial da União de 13.5.2010, no período de 3.11.2010 a 27.11.2010;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=414"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-03"
 ementa: "I - dispensar, por motivo de férias, o servidor Cezar Luiz Barrozo de Faria (matrícula 2.005.501-3) da função de Presidente da Comissão que procede a Inquérito no Consórcio Fiorelli Administração de Bens Ltda. - Em liquidação extrajudicial (CNPJ 45.793.684/0001- 64), com sede em Poá (SP), para a qual foi nomeado pelo Ato de Diretor 406, de 12.5.2010, publicado no Diário Oficial da União de 13.5.2010, no período de 3.11.2010 a 27.11.2010;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=414"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000414
 

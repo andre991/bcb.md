@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-642"
+id: "bcb:ato-do-presidente:642"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "642"
 titulo: "ATO-PRESI N. 000642"
-data_publicacao: "1997-03-11"
+data: "1997-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. NELSON RODRIGUES DE OLI- VEIRA das funcoes de liquidante do BANCO DO ESTADO DO RIO GRANDE DO NORTE S.A. (CGC n. 08.321.952/0001-19), da BANDERN CREDITO, FINANCIA- MENTO E INVESTIMENTO S.A. (CGC n. 08.337.263/0001-00) e da BANDERN CREDITO IMOBILIARIO S.A. (CGC n. 08.529.190/0001-40), todas em liqui- dacao extrajudicial, com sede em Natal (RN);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=642"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-03-11"
 ementa: "I - dispensar o Sr. NELSON RODRIGUES DE OLI- VEIRA das funcoes de liquidante do BANCO DO ESTADO DO RIO GRANDE DO NORTE S.A. (CGC n. 08.321.952/0001-19), da BANDERN CREDITO, FINANCIA- MENTO E INVESTIMENTO S.A. (CGC n. 08.337.263/0001-00) e da BANDERN CREDITO IMOBILIARIO S.A. (CGC n. 08.529.190/0001-40), todas em liqui- dacao extrajudicial, com sede em Natal (RN);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=642"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000642
 

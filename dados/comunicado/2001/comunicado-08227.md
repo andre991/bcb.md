@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8227"
+id: "bcb:comunicado:8227"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8227"
 titulo: "COMUNICADO N. 008227"
-data_publicacao: "2001-02-22"
+data: "2001-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as instituicoes financeiras e bolsas de valores solicitacao de autoridade judiciaria referente a ex- administrador do Banco do Estado do Piaui S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8227"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-02-22"
 ementa: "Transmite as instituicoes financeiras e bolsas de valores solicitacao de autoridade judiciaria referente a ex- administrador do Banco do Estado do Piaui S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8227"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008227
 

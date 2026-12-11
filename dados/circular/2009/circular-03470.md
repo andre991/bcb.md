@@ -1,15 +1,20 @@
 ---
-id: "circular-3470"
+id: "bcb:circular:3470"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3470"
 titulo: "Circular Nº 3.470"
-data_publicacao: "2009-10-01"
+data: "2009-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento anexo à Circular nº 3.192, de 5 de junho de 2003, que dispõe sobre a prestação de serviços de auditoria independente para as administradoras de consórcio e respectivos grupos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3470"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-10-01"
 ementa: "Altera o Regulamento anexo à Circular nº 3.192, de 5 de junho de 2003, que dispõe sobre a prestação de serviços de auditoria independente para as administradoras de consórcio e respectivos grupos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3470"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.470
 

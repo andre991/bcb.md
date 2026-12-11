@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3128"
+id: "bcb:carta-circular:3128"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3128"
 titulo: "Carta Circular Nº 3.128"
-data_publicacao: "2004-03-24"
+data: "2004-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Define a data limite para as instituicoes financeiras efetuarem a troca das moedas de R$1,00 (um real), cunhadas em aco inoxidavel, chamadas a recolhimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3128"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-03-24"
 ementa: "Define a data limite para as instituicoes financeiras efetuarem a troca das moedas de R$1,00 (um real), cunhadas em aco inoxidavel, chamadas a recolhimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3128"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.128
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4959"
+id: "bcb:resolucao-cmn:4959"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4959"
 titulo: "Resolução CMN N° 4.959"
-data_publicacao: "2021-10-21"
+data: "2021-10-21"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera normas da Seção 1 (Disposições Gerais) do Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura Familiar - Pronaf) do Manual de Crédito Rural (MCR) relativas às exigências para contratação do crédito de investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4959"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-21"
 ementa: "Altera normas da Seção 1 (Disposições Gerais) do Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura Familiar - Pronaf) do Manual de Crédito Rural (MCR) relativas às exigências para contratação do crédito de investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4959"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.959
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-406"
+id: "bcb:ato-de-diretor:406"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "406"
 titulo: "ATO-DE-DIRETOR N. 000406"
-data_publicacao: "2010-05-12"
+data: "2010-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "I - designar, para proceder a INQUÉRITO no CONSÓRCIO FIORELLI ADMINISTRAÇÃO DE BENS LTDA. (CNPJ 45.793.684/0001-64), em liquidação extrajudicial, com sede em Poá (SP), COMISSÃO composta por CEZAR LUIZ BARROZO DE FARIA (Matrícula 2.005.501-3), na função de Presidente, DILSON CARVALHO DA CUNHA FILHO (Matrícula 2.429.104-8), na função de Relator, e DANIEL MENDES LOPES (Matrícula 2.256.133-1), na função de Secretário, todos servidores do Banco Central do Brasil;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=406"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-12"
 ementa: "I - designar, para proceder a INQUÉRITO no CONSÓRCIO FIORELLI ADMINISTRAÇÃO DE BENS LTDA. (CNPJ 45.793.684/0001-64), em liquidação extrajudicial, com sede em Poá (SP), COMISSÃO composta por CEZAR LUIZ BARROZO DE FARIA (Matrícula 2.005.501-3), na função de Presidente, DILSON CARVALHO DA CUNHA FILHO (Matrícula 2.429.104-8), na função de Relator, e DANIEL MENDES LOPES (Matrícula 2.256.133-1), na função de Secretário, todos servidores do Banco Central do Brasil;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=406"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000406
 

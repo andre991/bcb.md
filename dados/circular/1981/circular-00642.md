@@ -1,15 +1,20 @@
 ---
-id: "circular-642"
+id: "bcb:circular:642"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "642"
 titulo: "Circular Nº 642"
-data_publicacao: "1981-06-17"
+data: "1981-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ELEVACAO DA EXIGIBILIDADE DE APLICACOES RURAIS DURANTE CICLOS DE CUSTEIO PARA 25% NOS DEPOSITOS LIQUIDOS E REDUCAO PARA 15% NAS DEMAIS EPOCAS - ALTERACAO NO MCR 18-1-1 - AMPLIACAO DA PARTICIPACAO RELATIVA DOS BANCOS PRIVADOS E ESTADUAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=642"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-06-17"
 ementa: "CREDITO RURAL - ELEVACAO DA EXIGIBILIDADE DE APLICACOES RURAIS DURANTE CICLOS DE CUSTEIO PARA 25% NOS DEPOSITOS LIQUIDOS E REDUCAO PARA 15% NAS DEMAIS EPOCAS - ALTERACAO NO MCR 18-1-1 - AMPLIACAO DA PARTICIPACAO RELATIVA DOS BANCOS PRIVADOS E ESTADUAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=642"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 642
 

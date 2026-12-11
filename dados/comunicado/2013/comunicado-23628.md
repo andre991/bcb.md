@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23628"
+id: "bcb:comunicado:23628"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23628"
 titulo: "Comunicado Nº 23.628"
-data_publicacao: "2013-03-20"
+data: "2013-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga às instituições financeiras e às bolsas de valores a exclusão de membros do Conselho de Administração do Banco BVA S.A. do rol das pessoas alcançadas pela indisponibilidade de bens."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23628"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-20"
 ementa: "Divulga às instituições financeiras e às bolsas de valores a exclusão de membros do Conselho de Administração do Banco BVA S.A. do rol das pessoas alcançadas pela indisponibilidade de bens."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23628"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.628
 

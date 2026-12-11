@@ -1,15 +1,20 @@
 ---
-id: "resolucao-619"
+id: "bcb:resolucao:619"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "619"
 titulo: "Resolução Nº 619"
-data_publicacao: "1980-05-29"
+data: "1980-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "APROVA O REGULAMENTO DO IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=619"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-05-29"
 ementa: "APROVA O REGULAMENTO DO IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=619"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 619
 

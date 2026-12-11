@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-292"
+id: "bcb:instrucao-normativa-bcb:292"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "292"
 titulo: "Instrução Normativa BCB N° 292"
-data_publicacao: "2022-08-01"
+data: "2022-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos, documentos e informações necessários à instrução dos pedidos de autorização para que instrumentos componham o Capital Principal, o Capital Complementar e o Nível II do Patrimônio de Referência (PR), de recompra e de resgate dos referidos instrumentos e de aditamento, alteração e revogação de seus núcleos de subordinação, de que trata a Resolução CMN nº 4.955, de 21 de outubro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=292"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-08-01"
 ementa: "Divulga procedimentos, documentos e informações necessários à instrução dos pedidos de autorização para que instrumentos componham o Capital Principal, o Capital Complementar e o Nível II do Patrimônio de Referência (PR), de recompra e de resgate dos referidos instrumentos e de aditamento, alteração e revogação de seus núcleos de subordinação, de que trata a Resolução CMN nº 4.955, de 21 de outubro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=292"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 292
 

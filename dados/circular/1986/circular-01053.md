@@ -1,15 +1,20 @@
 ---
-id: "circular-1053"
+id: "bcb:circular:1053"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1053"
 titulo: "Circular Nº 1.053"
-data_publicacao: "1986-08-06"
+data: "1986-08-06"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE RENDA NA FONTE (IR) - REDUCAO DE ALIQUOTA INCIDENTE SOBRE RENDIMENTOS PRODUZIDOS POR TITULOS, OBRIGACOES E APLICACOES COM JUROS NOMINAIS PREFIXADOS OU FLUTUANTES NOS CASOS DE TITULOS NOMINATIVOS E INTRANSFERIVEIS E DEPOSITO A PRAZO EM QUE HA APENAS EMISSAO DE RECIBO - A PROPOSTA ESTENDE AOS TITULOS NOMINATIVOS SOB A FORMA ESCRITURAL E OS REGISTROS NEGOCIADOS NO SELIC E NA CETIP."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1053"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-08-06"
 ementa: "IMPOSTO DE RENDA NA FONTE (IR) - REDUCAO DE ALIQUOTA INCIDENTE SOBRE RENDIMENTOS PRODUZIDOS POR TITULOS, OBRIGACOES E APLICACOES COM JUROS NOMINAIS PREFIXADOS OU FLUTUANTES NOS CASOS DE TITULOS NOMINATIVOS E INTRANSFERIVEIS E DEPOSITO A PRAZO EM QUE HA APENAS EMISSAO DE RECIBO - A PROPOSTA ESTENDE AOS TITULOS NOMINATIVOS SOB A FORMA ESCRITURAL E OS REGISTROS NEGOCIADOS NO SELIC E NA CETIP."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1053"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.053
 

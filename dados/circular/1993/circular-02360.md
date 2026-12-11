@@ -1,15 +1,20 @@
 ---
-id: "circular-2360"
+id: "bcb:circular:2360"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2360"
 titulo: "Circular Nº 2.360"
-data_publicacao: "1993-08-27"
+data: "1993-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA DECISÃO DA DIRETORIA RELACIONADA COM A NÃO REMISSIBILIDADE DE VALORES DEVIDOS A INSTITUIÇÕES INTEGRANTES DO \"CLUBE DE PARIS\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2360"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-08-27"
 ementa: "DIVULGA DECISÃO DA DIRETORIA RELACIONADA COM A NÃO REMISSIBILIDADE DE VALORES DEVIDOS A INSTITUIÇÕES INTEGRANTES DO \"CLUBE DE PARIS\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2360"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.360
 

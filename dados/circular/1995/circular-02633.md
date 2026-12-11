@@ -1,15 +1,20 @@
 ---
-id: "circular-2633"
+id: "bcb:circular:2633"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2633"
 titulo: "Circular Nº 2.633"
-data_publicacao: "1995-11-16"
+data: "1995-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Define condições de acesso ao Programa de Estímulo à Reestruturação e ao Fortalecimento do Sistema Financeiro Nacional (PROER)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2633"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-11-16"
 ementa: "Define condições de acesso ao Programa de Estímulo à Reestruturação e ao Fortalecimento do Sistema Financeiro Nacional (PROER)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2633"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.633
 

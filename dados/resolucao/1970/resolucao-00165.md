@@ -1,15 +1,20 @@
 ---
-id: "resolucao-165"
+id: "bcb:resolucao:165"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "165"
 titulo: "Resolução Nº 165"
-data_publicacao: "1970-11-24"
+data: "1970-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera normas relativas a garantia em financiamento de compra contratado diretamente com o consumidor ou usuário final."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=165"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-11-24"
 ementa: "Altera normas relativas a garantia em financiamento de compra contratado diretamente com o consumidor ou usuário final."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=165"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 165
 

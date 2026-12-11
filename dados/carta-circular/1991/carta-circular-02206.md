@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2206"
+id: "bcb:carta-circular:2206"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2206"
 titulo: "Carta Circular Nº 2.206"
-data_publicacao: "1991-08-26"
+data: "1991-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTACAO. DISPOE SOBRE O PRAZO DE VALIDADE DE CERTIFICADOS E ESQUEMAS DE PAGAMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2206"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-26"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTACAO. DISPOE SOBRE O PRAZO DE VALIDADE DE CERTIFICADOS E ESQUEMAS DE PAGAMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2206"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.206
 

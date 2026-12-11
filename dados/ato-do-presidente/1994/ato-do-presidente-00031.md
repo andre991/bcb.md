@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-31"
+id: "bcb:ato-do-presidente:31"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "31"
 titulo: "ATO-PRESI N. 000031"
-data_publicacao: "1994-06-16"
+data: "1994-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da S/C ADMI- NISTRADORA PAULISTA DE CONSORCIO LTDA., CGC n. 43.725.373/0001-32, com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=31"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-16"
 ementa: "I - decretar a liquidacao extrajudicial da S/C ADMI- NISTRADORA PAULISTA DE CONSORCIO LTDA., CGC n. 43.725.373/0001-32, com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=31"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000031
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1467"
+id: "bcb:circular:1467"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1467"
 titulo: "Circular Nº 1.467"
-data_publicacao: "1989-03-31"
+data: "1989-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa o valor da UPC, para vigorar no período de 01 de abril a 30 de junho de 1989, em NCz$ 11,57 (onze cruzados novos e cinqüenta e sete centavos)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1467"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-03-31"
 ementa: "Fixa o valor da UPC, para vigorar no período de 01 de abril a 30 de junho de 1989, em NCz$ 11,57 (onze cruzados novos e cinqüenta e sete centavos)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1467"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.467
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3912"
+id: "bcb:circular:3912"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3912"
 titulo: "Circular N° 3.912"
-data_publicacao: "2018-09-05"
+data: "2018-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.743, de 8 de janeiro de 2015, e o seu Regulamento anexo, disciplinando a constituição de ônus e gravames sobre ativos financeiros registrados em entidades registradoras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3912"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-09-05"
 ementa: "Altera a Circular nº 3.743, de 8 de janeiro de 2015, e o seu Regulamento anexo, disciplinando a constituição de ônus e gravames sobre ativos financeiros registrados em entidades registradoras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3912"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.912
 

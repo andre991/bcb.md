@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14427"
+id: "bcb:comunicado:14427"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14427"
 titulo: "COMUNICADO N. 014427"
-data_publicacao: "2006-04-25"
+data: "2006-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Caruana S/A Sociedade de Crédito, Financiamento e Investimento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14427"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-04-25"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Caruana S/A Sociedade de Crédito, Financiamento e Investimento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14427"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014427
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4579"
+id: "bcb:resolucao:4579"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4579"
 titulo: "Resolução N° 4.579"
-data_publicacao: "2017-06-07"
+data: "2017-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "Reduz o percentual de direcionamento para aplicação em crédito rural dos recursos captados na forma de Poupança Rural (MCR 6-4) de 74% para 65% e eleva o percentual do encaixe obrigatório de 15,5% para 21%."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4579"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-06-07"
 ementa: "Reduz o percentual de direcionamento para aplicação em crédito rural dos recursos captados na forma de Poupança Rural (MCR 6-4) de 74% para 65% e eleva o percentual do encaixe obrigatório de 15,5% para 21%."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4579"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.579
 

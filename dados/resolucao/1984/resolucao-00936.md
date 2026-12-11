@@ -1,15 +1,20 @@
 ---
-id: "resolucao-936"
+id: "bcb:resolucao:936"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "936"
 titulo: "Resolução Nº 936"
-data_publicacao: "1984-08-01"
+data: "1984-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "RESOLUCAO 366, DE 09/04/76 - PROPOSTA DE ALTERACAO DO ARTIGO 10, INCISO II, AUTORIZACAO PARA QUE O LIMITE ADICIONAL DE 10% RESERVADO EXCLUSIVAMENTE PARA ACORDOS DE RECOMPRA LASTREADOS EM LTN POSSAM SER PREENCHIDOS, ALTERNATIVAMENTE, POR ACORDOS COM ORTN DE ATE 2 ANOS DE PRAZO A VENCER, TENDO EM VISTA QUE AS LTN NAO ENCONTRAM BOA RECEPTIVIDADE JUNTO AOS TOMADORES PELAS INCERTEZAS DO COMPORTAMENTO INFLACIONARIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=936"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-08-01"
 ementa: "RESOLUCAO 366, DE 09/04/76 - PROPOSTA DE ALTERACAO DO ARTIGO 10, INCISO II, AUTORIZACAO PARA QUE O LIMITE ADICIONAL DE 10% RESERVADO EXCLUSIVAMENTE PARA ACORDOS DE RECOMPRA LASTREADOS EM LTN POSSAM SER PREENCHIDOS, ALTERNATIVAMENTE, POR ACORDOS COM ORTN DE ATE 2 ANOS DE PRAZO A VENCER, TENDO EM VISTA QUE AS LTN NAO ENCONTRAM BOA RECEPTIVIDADE JUNTO AOS TOMADORES PELAS INCERTEZAS DO COMPORTAMENTO INFLACIONARIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=936"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 936
 

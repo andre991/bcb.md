@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24250"
+id: "bcb:comunicado:24250"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24250"
 titulo: "Comunicado Nº 24.250"
-data_publicacao: "2013-07-26"
+data: "2013-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Panamericano S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24250"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-07-26"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Panamericano S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24250"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.250
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-456"
+id: "bcb:circular:456"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "456"
 titulo: "Circular Nº 456"
-data_publicacao: "1979-09-05"
+data: "1979-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - OPERACOES COM COOPERATIVAS ALTERACOES NAS TAXAS DE JUROS DETERMINADAS PELA RESOLUCAO 547, DE 23/05/79 - RESTABELECIMENTO DAS BASES FIXADAS NA RESOLUCAO 416, DE 26/01/77."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=456"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-09-05"
 ementa: "CREDITO RURAL - OPERACOES COM COOPERATIVAS ALTERACOES NAS TAXAS DE JUROS DETERMINADAS PELA RESOLUCAO 547, DE 23/05/79 - RESTABELECIMENTO DAS BASES FIXADAS NA RESOLUCAO 416, DE 26/01/77."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=456"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 456
 

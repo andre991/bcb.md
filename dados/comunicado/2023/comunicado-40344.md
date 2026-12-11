@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40344"
+id: "bcb:comunicado:40344"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40344"
 titulo: "Comunicado N° 40.344"
-data_publicacao: "2023-06-29"
+data: "2023-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar Mista de Inquérito criada pelo Requerimento CN nº 1, de 2023, do Congresso Nacional, destinada a investigar os atos de ação e omissão ocorridos em 8 de janeiro de 2023, nas Sedes dos Três Poderes da República, em Brasília – “CPMI 8 de Janeiro”."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40344"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-06-29"
 ementa: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar Mista de Inquérito criada pelo Requerimento CN nº 1, de 2023, do Congresso Nacional, destinada a investigar os atos de ação e omissão ocorridos em 8 de janeiro de 2023, nas Sedes dos Três Poderes da República, em Brasília – “CPMI 8 de Janeiro”."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40344"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.344
 

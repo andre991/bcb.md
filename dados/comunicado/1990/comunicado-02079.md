@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2079"
+id: "bcb:comunicado:2079"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2079"
 titulo: "COMUNICADO N. 002079"
-data_publicacao: "1990-04-20"
+data: "1990-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE A REMESSA, AO BANCO CEN- TRAL DO BRASIL, DA DECLARACAO A QUE SE REFEREM O ARTIGO 1., 2., DA PORTARIA N. 072, DE 29.03.90, DA MINISTRA DE ES- TADO DA ECONOMIA, FAZENDA E PLANEJAMEN- TO, E O ARTIGO 3. DA CIRCULAR N. 1.648, DE 03.04.90."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2079"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-20"
 ementa: "ESCLARECE SOBRE A REMESSA, AO BANCO CEN- TRAL DO BRASIL, DA DECLARACAO A QUE SE REFEREM O ARTIGO 1., 2., DA PORTARIA N. 072, DE 29.03.90, DA MINISTRA DE ES- TADO DA ECONOMIA, FAZENDA E PLANEJAMEN- TO, E O ARTIGO 3. DA CIRCULAR N. 1.648, DE 03.04.90."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2079"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002079
 

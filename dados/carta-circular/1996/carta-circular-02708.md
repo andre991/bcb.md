@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2708"
+id: "bcb:carta-circular:2708"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2708"
 titulo: "Carta Circular Nº 2.708"
-data_publicacao: "1996-12-23"
+data: "1996-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo previsto no item 1 da Carta-Circular no 2.703, de 02.12.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2708"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-23"
 ementa: "Prorroga o prazo previsto no item 1 da Carta-Circular no 2.703, de 02.12.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2708"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.708
 

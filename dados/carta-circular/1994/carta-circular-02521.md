@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2521"
+id: "bcb:carta-circular:2521"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2521"
 titulo: "Carta Circular Nº 2.521"
-data_publicacao: "1994-12-26"
+data: "1994-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Documento n. 24 do Manual de Credito Rural (MCR) e suas instrucoes de preenchimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2521"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-26"
 ementa: "Documento n. 24 do Manual de Credito Rural (MCR) e suas instrucoes de preenchimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2521"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.521
 

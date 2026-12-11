@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8440"
+id: "bcb:comunicado:8440"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8440"
 titulo: "COMUNICADO N. 008440"
-data_publicacao: "2001-05-16"
+data: "2001-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na BANESPA S.A. Corretora de Cambio e Titulos"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8440"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-05-16"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na BANESPA S.A. Corretora de Cambio e Titulos"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8440"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008440
 

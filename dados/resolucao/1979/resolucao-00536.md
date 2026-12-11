@@ -1,15 +1,20 @@
 ---
-id: "resolucao-536"
+id: "bcb:resolucao:536"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "536"
 titulo: "Resolução Nº 536"
-data_publicacao: "1979-05-16"
+data: "1979-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "REAJUSTE DAS TAXAS DE CORRETAGENS PARA OPERACOES DE INTERMEDIACAO EM BOLSAS DE VALORES - AUTORIZACAO A COMISSAO DE VALORES MOBILIARIOS (CVM), PARA REAJUSTAR ANUALMENTE OS VALORES DA TABELA DE CORRETAGEM ADOTADA PELOS MEMBROS DAS BOLSAS DE VALORES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=536"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-05-16"
 ementa: "REAJUSTE DAS TAXAS DE CORRETAGENS PARA OPERACOES DE INTERMEDIACAO EM BOLSAS DE VALORES - AUTORIZACAO A COMISSAO DE VALORES MOBILIARIOS (CVM), PARA REAJUSTAR ANUALMENTE OS VALORES DA TABELA DE CORRETAGEM ADOTADA PELOS MEMBROS DAS BOLSAS DE VALORES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=536"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 536
 

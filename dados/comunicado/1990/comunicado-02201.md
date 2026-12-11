@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2201"
+id: "bcb:comunicado:2201"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2201"
 titulo: "COMUNICADO N. 002201"
-data_publicacao: "1990-09-26"
+data: "1990-09-26"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2201"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-26"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2201"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002201
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-781"
+id: "bcb:ato-do-presidente:781"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "781"
 titulo: "ATO-PRESI N. 000781"
-data_publicacao: "1998-02-13"
+data: "1998-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, pelo prazo de 07 (sete) dias, o regime de administracao especial temporaria, decretado pelo Ato PRESI N. 216, de 20.02.95, publicado no D.O.U. de 21.02.95, e prorrogado pelos Atos PRESI n.s 487, de 15.02.96 (D.O.U. de 16.02.96), 622, de 20.02.97, (D.O.U. de 21.02.97), 662, de 04.04.97 (D.O.U. de 07.04.97), 681, de 21.05.97 (D.O.U. de 22.05.97), 701, de 04.07.97 (D.O.U. de 07.07.97), 722, de 19.08.97 (D.O.U. de 21.08.97), 748, de 02.10.97 (D.O.U. de 06.10.97), 758, de 17.11.97 (D.O.U. de 19.11.97) e 776, de 30.12.97 (D.O.U. de 0 2 . 0 1 . 98), no BANCO DO ESTADO DE RONDONIA S.A. (CGC n. 04.797.262/0001-80), com sede em Porto Velho (RO)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=781"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-02-13"
 ementa: "prorrogar, pelo prazo de 07 (sete) dias, o regime de administracao especial temporaria, decretado pelo Ato PRESI N. 216, de 20.02.95, publicado no D.O.U. de 21.02.95, e prorrogado pelos Atos PRESI n.s 487, de 15.02.96 (D.O.U. de 16.02.96), 622, de 20.02.97, (D.O.U. de 21.02.97), 662, de 04.04.97 (D.O.U. de 07.04.97), 681, de 21.05.97 (D.O.U. de 22.05.97), 701, de 04.07.97 (D.O.U. de 07.07.97), 722, de 19.08.97 (D.O.U. de 21.08.97), 748, de 02.10.97 (D.O.U. de 06.10.97), 758, de 17.11.97 (D.O.U. de 19.11.97) e 776, de 30.12.97 (D.O.U. de 0 2 . 0 1 . 98), no BANCO DO ESTADO DE RONDONIA S.A. (CGC n. 04.797.262/0001-80), com sede em Porto Velho (RO)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=781"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000781
 

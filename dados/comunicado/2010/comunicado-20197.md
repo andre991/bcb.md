@@ -1,14 +1,18 @@
 ---
-id: "comunicado-20197"
+id: "bcb:comunicado:20197"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20197"
 titulo: "COMUNICADO N. 020197"
-data_publicacao: "2010-10-05"
+data: "2010-10-05"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20197"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-10-05"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20197"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020197
 

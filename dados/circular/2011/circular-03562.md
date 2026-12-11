@@ -1,15 +1,20 @@
 ---
-id: "circular-3562"
+id: "bcb:circular:3562"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3562"
 titulo: "Circular Nº 3.562"
-data_publicacao: "2011-10-31"
+data: "2011-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o termo final do prazo para entrega da declaração do Censo de Capitais Estrangeiros no País 2011, referente à data-base de 31 de dezembro de 2010."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3562"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-10-31"
 ementa: "Prorroga o termo final do prazo para entrega da declaração do Censo de Capitais Estrangeiros no País 2011, referente à data-base de 31 de dezembro de 2010."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3562"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.562
 

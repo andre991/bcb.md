@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29278"
+id: "bcb:comunicado:29278"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29278"
 titulo: "Comunicado N° 29.278"
-data_publicacao: "2016-03-29"
+data: "2016-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 25, 26, 27 e 28 de março de 2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29278"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-03-29"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 25, 26, 27 e 28 de março de 2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29278"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.278
 

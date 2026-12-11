@@ -1,15 +1,20 @@
 ---
-id: "circular-3662"
+id: "bcb:circular:3662"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3662"
 titulo: "Circular Nº 3.662"
-data_publicacao: "2013-07-11"
+data: "2013-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivos da Circular nº 3.389, de 25 de junho de 2008, que estabelece os procedimentos para o cálculo da parcela do Patrimônio de Referência Exigido (PRE) referente ao risco das exposições em ouro, em moeda estrangeira e em ativos e passivos sujeitos à variação cambial (Pcam), e da Circular nº 3.641, de 4 de março de 2013, que estabelece os procedimentos para o cálculo da parcela dos ativos ponderados pelo risco (RWA) referente às exposições em ouro, em moeda estrangeira e em ativos sujeitos à variação cambial cujo requerimento de capital é calculado mediante abordagem padronizada (RWAcam)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3662"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-07-11"
 ementa: "Altera dispositivos da Circular nº 3.389, de 25 de junho de 2008, que estabelece os procedimentos para o cálculo da parcela do Patrimônio de Referência Exigido (PRE) referente ao risco das exposições em ouro, em moeda estrangeira e em ativos e passivos sujeitos à variação cambial (Pcam), e da Circular nº 3.641, de 4 de março de 2013, que estabelece os procedimentos para o cálculo da parcela dos ativos ponderados pelo risco (RWA) referente às exposições em ouro, em moeda estrangeira e em ativos sujeitos à variação cambial cujo requerimento de capital é calculado mediante abordagem padronizada (RWAcam)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3662"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.662
 

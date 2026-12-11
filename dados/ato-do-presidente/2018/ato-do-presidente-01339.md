@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1339"
+id: "bcb:ato-do-presidente:1339"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1339"
 titulo: "Ato do Presidente N° 1.339"
-data_publicacao: "2018-09-05"
+data: "2018-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta a liquidação extrajudicial da Cooperativa de Crédito Rural Cazola - Sicoob Credicazola."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1339"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-09-05"
 ementa: "Decreta a liquidação extrajudicial da Cooperativa de Crédito Rural Cazola - Sicoob Credicazola."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1339"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.339
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5333"
+id: "bcb:comunicado:5333"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5333"
 titulo: "COMUNICADO N. 005333"
-data_publicacao: "1996-10-17"
+data: "1996-10-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteracoes na relacao de agencias de turismo e meios de hospedagem de turismo credenciados a operar no Mercado de Cambio de Taxas Flutuantes."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5333"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-10-17"
 ementa: "Divulga alteracoes na relacao de agencias de turismo e meios de hospedagem de turismo credenciados a operar no Mercado de Cambio de Taxas Flutuantes."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5333"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005333
 

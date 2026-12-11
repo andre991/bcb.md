@@ -1,15 +1,20 @@
 ---
-id: "circular-2145"
+id: "bcb:circular:2145"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2145"
 titulo: "Circular Nº 2.145"
-data_publicacao: "1992-03-19"
+data: "1992-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE REMUNERAÇÃO DE DESPESAS COM MEDIÇÃO DE LAVOURAS OU PASTAGENS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2145"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-03-19"
 ementa: "DISPÕE SOBRE REMUNERAÇÃO DE DESPESAS COM MEDIÇÃO DE LAVOURAS OU PASTAGENS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2145"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.145
 

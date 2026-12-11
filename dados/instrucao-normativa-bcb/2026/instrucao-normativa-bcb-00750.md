@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-750"
+id: "bcb:instrucao-normativa-bcb:750"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "750"
 titulo: "Instrução Normativa BCB N° 750"
-data_publicacao: "2026-06-19"
+data: "2026-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 81 de 23 de fevereiro de 2021, que consolida os procedimentos para a remessa das informações relativas às apurações de limites e padrões regulamentares de que trata o art. 1º da Resolução BCB nº 69, de 10 de fevereiro de 2021, bem como as Instruções de preenchimento e o Leiaute do documento de código 2061 - Demonstrativo de Limites Operacionais – DLO, de que trata a referida Instrução Normativa."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=750"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-19"
 ementa: "Altera a Instrução Normativa BCB nº 81 de 23 de fevereiro de 2021, que consolida os procedimentos para a remessa das informações relativas às apurações de limites e padrões regulamentares de que trata o art. 1º da Resolução BCB nº 69, de 10 de fevereiro de 2021, bem como as Instruções de preenchimento e o Leiaute do documento de código 2061 - Demonstrativo de Limites Operacionais – DLO, de que trata a referida Instrução Normativa."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=750"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 750
 

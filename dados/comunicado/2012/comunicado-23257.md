@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23257"
+id: "bcb:comunicado:23257"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23257"
 titulo: "Comunicado Nº 23.257"
-data_publicacao: "2012-12-17"
+data: "2012-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Paraná Banco S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23257"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-17"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Paraná Banco S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23257"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.257
 

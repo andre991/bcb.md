@@ -1,15 +1,20 @@
 ---
-id: "resolucao-745"
+id: "bcb:resolucao:745"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "745"
 titulo: "Resolução Nº 745"
-data_publicacao: "1982-06-30"
+data: "1982-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - OPERACOES SEM COMPROVACAO DE DIRECIONAMENTO DO CREDITO - EXCLUSAO DE SUAS APLICACOES DO TETO DE CRESCIMENTO EM 1982 E REDUCAO DO LIMITE PARA DISPENSA DA COMPROVACAO DO DIRECIONAMENTO DO CREDITO - ALTERACAO DA RESOLUCAO 716 E DA RESOLUCAO 717, AMBAS DE 22/12/81 E REVOGACAO DA RESOLUCAO 703, DE 28/04/82."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=745"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-06-30"
 ementa: "SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - OPERACOES SEM COMPROVACAO DE DIRECIONAMENTO DO CREDITO - EXCLUSAO DE SUAS APLICACOES DO TETO DE CRESCIMENTO EM 1982 E REDUCAO DO LIMITE PARA DISPENSA DA COMPROVACAO DO DIRECIONAMENTO DO CREDITO - ALTERACAO DA RESOLUCAO 716 E DA RESOLUCAO 717, AMBAS DE 22/12/81 E REVOGACAO DA RESOLUCAO 703, DE 28/04/82."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=745"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 745
 

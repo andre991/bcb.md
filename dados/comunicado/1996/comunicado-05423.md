@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5423"
+id: "bcb:comunicado:5423"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5423"
 titulo: "COMUNICADO N. 005423"
-data_publicacao: "1996-12-20"
+data: "1996-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece cronograma de divulgacao das taxas referenciais - TR e das taxas basicas financeiras - TBF para as datas-bases 21, 22, 23, 28, 29, 30 e 31.12.96 e prorroga os prazos para prestacao das informacoes relativas aos dias 23 e 30.12.96."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5423"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-20"
 ementa: "Estabelece cronograma de divulgacao das taxas referenciais - TR e das taxas basicas financeiras - TBF para as datas-bases 21, 22, 23, 28, 29, 30 e 31.12.96 e prorroga os prazos para prestacao das informacoes relativas aos dias 23 e 30.12.96."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5423"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005423
 

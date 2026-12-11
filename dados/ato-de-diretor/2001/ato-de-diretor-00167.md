@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-167"
+id: "bcb:ato-de-diretor:167"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "167"
 titulo: "ATO-DE-DIRETOR N. 000167"
-data_publicacao: "2001-07-09"
+data: "2001-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido na empresa MULTPLAN ADMINISTRADORA NACIONAL DE CONSORCIOS S/C LTDA. - Em liquidacao extrajudicial - (CNPJ 79.448.098/0001-02), com sede em Curitiba (PR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=167"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-09"
 ementa: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido na empresa MULTPLAN ADMINISTRADORA NACIONAL DE CONSORCIOS S/C LTDA. - Em liquidacao extrajudicial - (CNPJ 79.448.098/0001-02), com sede em Curitiba (PR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=167"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000167
 

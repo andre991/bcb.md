@@ -1,15 +1,20 @@
 ---
-id: "resolucao-288"
+id: "bcb:resolucao:288"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "288"
 titulo: "Resolução Nº 288"
-data_publicacao: "1974-05-31"
+data: "1974-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "DECRETO-LEI 157, DE 10/02/67 E LEGISLACAO POSTERIOR - APLICACAO DOS RECURSOS ARRECADADOS. ALTERACAO NO REGULAMENTO DE 25% PARA 40% DA PARCELA MAXIMA DO VALOR GLOBAL DO FUNDO QUE PODE SER APLICADA EM ACOES OU DEBENTURES CONVERSIVEIS EM ACOES DE SOCIEDADES ANONIMAS DE CAPITAL ABERTO EM BOLSA DE VALORES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=288"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-05-31"
 ementa: "DECRETO-LEI 157, DE 10/02/67 E LEGISLACAO POSTERIOR - APLICACAO DOS RECURSOS ARRECADADOS. ALTERACAO NO REGULAMENTO DE 25% PARA 40% DA PARCELA MAXIMA DO VALOR GLOBAL DO FUNDO QUE PODE SER APLICADA EM ACOES OU DEBENTURES CONVERSIVEIS EM ACOES DE SOCIEDADES ANONIMAS DE CAPITAL ABERTO EM BOLSA DE VALORES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=288"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 288
 

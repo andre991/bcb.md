@@ -1,15 +1,20 @@
 ---
-id: "circular-1082"
+id: "bcb:circular:1082"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1082"
 titulo: "Circular Nº 1.082"
-data_publicacao: "1986-10-30"
+data: "1986-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE ESTABILIZACAO ECONOMICA - CONVERSAO MONETARIA DAS OPERACOES COM OU SEM CLAUSULA DE REAJUSTE MONETARIO - ADIAMENTO DO PRAZO PREVISTO NA CIRCULAR 1009, DE 19/03/86 - EXTENSAO DA FACULDADE AS CAIXAS ECONOMICAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1082"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-10-30"
 ementa: "PROGRAMA DE ESTABILIZACAO ECONOMICA - CONVERSAO MONETARIA DAS OPERACOES COM OU SEM CLAUSULA DE REAJUSTE MONETARIO - ADIAMENTO DO PRAZO PREVISTO NA CIRCULAR 1009, DE 19/03/86 - EXTENSAO DA FACULDADE AS CAIXAS ECONOMICAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1082"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.082
 

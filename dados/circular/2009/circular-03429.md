@@ -1,15 +1,20 @@
 ---
-id: "circular-3429"
+id: "bcb:circular:3429"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3429"
 titulo: "Circular Nº 3.429"
-data_publicacao: "2009-01-14"
+data: "2009-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a remessa de informações relativas às exposições ao risco de mercado e à apuração das respectivas parcelas no cálculo dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I e de Capital Principal."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3429"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-01-14"
 ementa: "Estabelece procedimentos para a remessa de informações relativas às exposições ao risco de mercado e à apuração das respectivas parcelas no cálculo dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I e de Capital Principal."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3429"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.429
 

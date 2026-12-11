@@ -1,15 +1,20 @@
 ---
-id: "circular-3719"
+id: "bcb:circular:3719"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3719"
 titulo: "Circular Nº 3.719"
-data_publicacao: "2014-09-11"
+data: "2014-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga os §§ 1º e 2º do art. 1º da Circular nº 1.832, de 31 de outubro de 1990."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3719"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-09-11"
 ementa: "Revoga os §§ 1º e 2º do art. 1º da Circular nº 1.832, de 31 de outubro de 1990."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3719"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.719
 

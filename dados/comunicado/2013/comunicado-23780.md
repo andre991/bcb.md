@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23780"
+id: "bcb:comunicado:23780"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23780"
 titulo: "Comunicado Nº 23.780"
-data_publicacao: "2013-04-18"
+data: "2013-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão do Triângulo Mineiro Ltda. - Sicoob Aracoop"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23780"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-18"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão do Triângulo Mineiro Ltda. - Sicoob Aracoop"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23780"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.780
 

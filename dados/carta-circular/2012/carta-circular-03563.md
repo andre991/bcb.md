@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3563"
+id: "bcb:carta-circular:3563"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3563"
 titulo: "Carta Circular Nº 3.563"
-data_publicacao: "2012-08-24"
+data: "2012-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 13 da Carta Circular 3.540, de 23 de fevereiro de 2012, que trata do prazo de remessa do documento de código 2211 – Dados Agregados de Operações de Crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3563"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-24"
 ementa: "Altera o art. 13 da Carta Circular 3.540, de 23 de fevereiro de 2012, que trata do prazo de remessa do documento de código 2211 – Dados Agregados de Operações de Crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3563"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.563
 

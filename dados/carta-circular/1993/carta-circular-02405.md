@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2405"
+id: "bcb:carta-circular:2405"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2405"
 titulo: "Carta Circular Nº 2.405"
-data_publicacao: "1993-09-21"
+data: "1993-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE O TRANSITO NO SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS (SCCOP) DO DOCUMENTO DE CREDITO (DOC \"D\") E DO CHEQUE PARA TRANSFERENCIA BANCARIA (TB)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2405"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-09-21"
 ementa: "ESCLARECE SOBRE O TRANSITO NO SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS (SCCOP) DO DOCUMENTO DE CREDITO (DOC \"D\") E DO CHEQUE PARA TRANSFERENCIA BANCARIA (TB)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2405"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.405
 

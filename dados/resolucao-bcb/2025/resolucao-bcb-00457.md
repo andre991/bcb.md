@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-457"
+id: "bcb:resolucao-bcb:457"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "457"
 titulo: "Resolução BCB N° 457"
-data_publicacao: "2025-03-06"
+data: "2025-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o regulamento anexo à Resolução BCB nº 1, de 12 de agosto de 2020, que institui o arranjo de pagamentos Pix e aprova o seu regulamento, para aprimorar mecanismos de segurança do Pix."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=457"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-03-06"
 ementa: "Altera o regulamento anexo à Resolução BCB nº 1, de 12 de agosto de 2020, que institui o arranjo de pagamentos Pix e aprova o seu regulamento, para aprimorar mecanismos de segurança do Pix."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=457"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 457
 

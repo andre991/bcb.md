@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12746"
+id: "bcb:comunicado:12746"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12746"
 titulo: "COMUNICADO N. 012746"
-data_publicacao: "2004-12-09"
+data: "2004-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica os procedimentos para a implementação da nova estrutura de capital - Basiléia II."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12746"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-09"
 ementa: "Comunica os procedimentos para a implementação da nova estrutura de capital - Basiléia II."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12746"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012746
 

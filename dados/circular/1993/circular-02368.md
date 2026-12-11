@@ -1,15 +1,20 @@
 ---
-id: "circular-2368"
+id: "bcb:circular:2368"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2368"
 titulo: "Circular Nº 2.368"
-data_publicacao: "1993-09-24"
+data: "1993-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga decisão da Diretoria no sentido de permitir a remissibilidade de valores devidos a instituições integrantes do \"Clube de Paris\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2368"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-09-24"
 ementa: "Divulga decisão da Diretoria no sentido de permitir a remissibilidade de valores devidos a instituições integrantes do \"Clube de Paris\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2368"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.368
 

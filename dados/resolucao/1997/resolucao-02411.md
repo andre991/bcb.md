@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2411"
+id: "bcb:resolucao:2411"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2411"
 titulo: "Resolução Nº 2.411"
-data_publicacao: "1997-07-31"
+data: "1997-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Veda a transferência automática de recursos de depósitos à vista para qualquer modalidade de investimento sem a prévia e expressa autorização do correntista."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2411"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-07-31"
 ementa: "Veda a transferência automática de recursos de depósitos à vista para qualquer modalidade de investimento sem a prévia e expressa autorização do correntista."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2411"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.411
 

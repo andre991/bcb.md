@@ -1,15 +1,20 @@
 ---
-id: "circular-3094"
+id: "bcb:circular:3094"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3094"
 titulo: "Circular Nº 3.094"
-data_publicacao: "2002-03-04"
+data: "2002-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine as regras da cobrança de custo financeiro sobre insuficiência no saldo da conta Reservas Bancárias e sobre deficiência no cumprimento de exigibilidade de recolhimento de valores ao Banco Central do Brasil relativa a recolhimento compulsório, a encaixe obrigatório ou ao direcionamento obrigatório de recursos de depósitos de poupança."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3094"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-04"
 ementa: "Redefine as regras da cobrança de custo financeiro sobre insuficiência no saldo da conta Reservas Bancárias e sobre deficiência no cumprimento de exigibilidade de recolhimento de valores ao Banco Central do Brasil relativa a recolhimento compulsório, a encaixe obrigatório ou ao direcionamento obrigatório de recursos de depósitos de poupança."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3094"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.094
 

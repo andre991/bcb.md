@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1415"
+id: "bcb:resolucao:1415"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1415"
 titulo: "Resolução Nº 1.415"
-data_publicacao: "1987-11-17"
+data: "1987-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "AGENCIA ESPECIAL DE FINANCIAMENTO INDUSTRIAL - FINAME - CRITERIOS PARA APLICACAO DAS RESOLUCOES 1389, DE 27/08/87, 1399, DE 22/09/87 E 1400, DE 22/09/87 DO CONSELHO MONETARIO NACIONAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1415"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-11-17"
 ementa: "AGENCIA ESPECIAL DE FINANCIAMENTO INDUSTRIAL - FINAME - CRITERIOS PARA APLICACAO DAS RESOLUCOES 1389, DE 27/08/87, 1399, DE 22/09/87 E 1400, DE 22/09/87 DO CONSELHO MONETARIO NACIONAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1415"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.415
 

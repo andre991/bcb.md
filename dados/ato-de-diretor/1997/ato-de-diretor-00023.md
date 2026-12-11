@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-23"
+id: "bcb:ato-de-diretor:23"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "23"
 titulo: "ATO-DE-DIRETOR N. 000023"
-data_publicacao: "1997-02-28"
+data: "1997-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. FELIPE DA COSTA CAMELO, a partir de 24.02.97, da Comissao nomeada para proceder a INQUERITO na empresa CONSORCIO NACIONAL TAPAJOS LTDA. (CGC n. 25.459.272/0001- 85), em liquidacao extrajudicial, com sede em Goiania (GO);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=23"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-28"
 ementa: "I - dispensar o Sr. FELIPE DA COSTA CAMELO, a partir de 24.02.97, da Comissao nomeada para proceder a INQUERITO na empresa CONSORCIO NACIONAL TAPAJOS LTDA. (CGC n. 25.459.272/0001- 85), em liquidacao extrajudicial, com sede em Goiania (GO);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=23"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000023
 

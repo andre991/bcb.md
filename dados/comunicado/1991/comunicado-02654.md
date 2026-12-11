@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2654"
+id: "bcb:comunicado:2654"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2654"
 titulo: "COMUNICADO N. 002654"
-data_publicacao: "1991-12-30"
+data: "1991-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE QUE O DIA 31 DE DEZEMBRO E CONSIDERADO DIA UTIL, INCLUSIVE PARA FINS DE INCIDENCIA DO IOF."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2654"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-30"
 ementa: "ESCLARECE QUE O DIA 31 DE DEZEMBRO E CONSIDERADO DIA UTIL, INCLUSIVE PARA FINS DE INCIDENCIA DO IOF."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2654"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002654
 

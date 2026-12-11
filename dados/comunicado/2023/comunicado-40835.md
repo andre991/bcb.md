@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40835"
+id: "bcb:comunicado:40835"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40835"
 titulo: "Comunicado N° 40.835"
-data_publicacao: "2023-10-26"
+data: "2023-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de instituição de pagamento, conforme consta do pedido de autorização para funcionamento de 13 de março de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40835"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-10-26"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de instituição de pagamento, conforme consta do pedido de autorização para funcionamento de 13 de março de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40835"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.835
 

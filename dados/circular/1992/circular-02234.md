@@ -1,15 +1,20 @@
 ---
-id: "circular-2234"
+id: "bcb:circular:2234"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2234"
 titulo: "Circular Nº 2.234"
-data_publicacao: "1992-09-30"
+data: "1992-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "ADOTA PRODUTIVIDADES REFERENCIAIS PARA OPÇÃO ENTRE VALOR BÁSICO DE CUSTEIO E ORÇAMENTO PRÓPRIO NAS OPERAÇÕES DE CUSTEIO DA SAFRA 1992/1993."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2234"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-30"
 ementa: "ADOTA PRODUTIVIDADES REFERENCIAIS PARA OPÇÃO ENTRE VALOR BÁSICO DE CUSTEIO E ORÇAMENTO PRÓPRIO NAS OPERAÇÕES DE CUSTEIO DA SAFRA 1992/1993."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2234"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.234
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2057"
+id: "bcb:carta-circular:2057"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2057"
 titulo: "Carta Circular Nº 2.057"
-data_publicacao: "1990-03-21"
+data: "1990-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta os depósitos em moeda estrangeira junto ao Banco Central, de que trata a Circular n° 1.612, desta data."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2057"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-21"
 ementa: "Regulamenta os depósitos em moeda estrangeira junto ao Banco Central, de que trata a Circular n° 1.612, desta data."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2057"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.057
 

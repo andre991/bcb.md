@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4942"
+id: "bcb:resolucao-cmn:4942"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4942"
 titulo: "Resolução CMN N° 4.942"
-data_publicacao: "2021-09-09"
+data: "2021-09-09"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 3.568, de 29 de maio de 2008, que dispõe sobre o mercado de câmbio, e a Resolução nº 4.033, de 30 de novembro de 2011, que dispõe sobre a aplicação no exterior das disponibilidades em moeda estrangeira dos bancos autorizados a operar no mercado de câmbio e sobre a captação de recursos externos para as finalidades que especifica, para aprimorar dispositivos considerando as inovações tecnológicas e os novos modelos de negócio relacionados a pagamentos e transferências internacionais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4942"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-09"
 ementa: "Altera a Resolução nº 3.568, de 29 de maio de 2008, que dispõe sobre o mercado de câmbio, e a Resolução nº 4.033, de 30 de novembro de 2011, que dispõe sobre a aplicação no exterior das disponibilidades em moeda estrangeira dos bancos autorizados a operar no mercado de câmbio e sobre a captação de recursos externos para as finalidades que especifica, para aprimorar dispositivos considerando as inovações tecnológicas e os novos modelos de negócio relacionados a pagamentos e transferências internacionais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4942"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.942
 

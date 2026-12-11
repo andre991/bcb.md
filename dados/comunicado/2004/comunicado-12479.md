@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12479"
+id: "bcb:comunicado:12479"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12479"
 titulo: "COMUNICADO N. 012479"
-data_publicacao: "2004-09-01"
+data: "2004-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito da Cooperativa de Crédito Rural de Arcos Ltda. - CREDIARCOS em transformação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12479"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-09-01"
 ementa: "Divulga Declaração de Propósito da Cooperativa de Crédito Rural de Arcos Ltda. - CREDIARCOS em transformação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12479"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012479
 

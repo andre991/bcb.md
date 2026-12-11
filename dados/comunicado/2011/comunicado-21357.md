@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21357"
+id: "bcb:comunicado:21357"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21357"
 titulo: "COMUNICADO N. 021357"
-data_publicacao: "2011-08-11"
+data: "2011-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Finamax S/A - Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21357"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-11"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Finamax S/A - Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21357"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021357
 

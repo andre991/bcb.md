@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36437"
+id: "bcb:comunicado:36437"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36437"
 titulo: "Comunicado N° 36.437"
-data_publicacao: "2020-11-25"
+data: "2020-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 24 de novembro de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36437"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-25"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 24 de novembro de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36437"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.437
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11706"
+id: "bcb:comunicado:11706"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11706"
 titulo: "COMUNICADO N. 011706"
-data_publicacao: "2003-12-22"
+data: "2003-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Golcred - Distribuidora de Títulos e Valores Mobiliários Ltda"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11706"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-12-22"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Golcred - Distribuidora de Títulos e Valores Mobiliários Ltda"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11706"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011706
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-conjunta-10"
+id: "bcb:resolucao-conjunta:10"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução Conjunta"
 numero: "10"
 titulo: "Resolução Conjunta N° 10"
-data_publicacao: "2024-07-04"
+data: "2024-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução Conjunta nº 1, de 4 de maio de 2020, que dispõe sobre a implementação do Open Finance."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=10"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-07-04"
 ementa: "Altera a Resolução Conjunta nº 1, de 4 de maio de 2020, que dispõe sobre a implementação do Open Finance."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=10"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Conjunta N° 10
 

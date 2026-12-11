@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-6"
+id: "bcb:ato-do-presidente:6"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "6"
 titulo: "ATO-PRESI N. 000006"
-data_publicacao: "1994-03-03"
+data: "1994-03-03"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. AMADEU JOAO CAPARROZ das funcoes de liquidante do REUNIDAS ADMINISTRADORA DE CONSORCIO S/C LTDA. - Em Liquidacao Extrajudicial, com sede na cidade de Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=6"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-03"
 ementa: "I - dispensar o Sr. AMADEU JOAO CAPARROZ das funcoes de liquidante do REUNIDAS ADMINISTRADORA DE CONSORCIO S/C LTDA. - Em Liquidacao Extrajudicial, com sede na cidade de Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=6"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000006
 

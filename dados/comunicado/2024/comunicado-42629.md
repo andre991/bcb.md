@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42629"
+id: "bcb:comunicado:42629"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42629"
 titulo: "Comunicado N° 42.629"
-data_publicacao: "2024-12-27"
+data: "2024-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga decisões de indeferimento de pedidos de autorização para funcionamento e de extensão de prazo para cessação das atividades da MK Digital Bank Instituição de Pagamento S.A. PE 254569"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42629"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-27"
 ementa: "Divulga decisões de indeferimento de pedidos de autorização para funcionamento e de extensão de prazo para cessação das atividades da MK Digital Bank Instituição de Pagamento S.A. PE 254569"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42629"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.629
 

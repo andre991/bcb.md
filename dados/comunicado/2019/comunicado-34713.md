@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34713"
+id: "bcb:comunicado:34713"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34713"
 titulo: "Comunicado N° 34.713"
-data_publicacao: "2019-11-19"
+data: "2019-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Intesa Sanpaolo Brasil S.A. Banco Múltiplo"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34713"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-19"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Intesa Sanpaolo Brasil S.A. Banco Múltiplo"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34713"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.713
 

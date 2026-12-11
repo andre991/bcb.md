@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2582"
+id: "bcb:comunicado:2582"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2582"
 titulo: "COMUNICADO N. 002582"
-data_publicacao: "1991-11-05"
+data: "1991-11-05"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2582"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-05"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2582"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002582
 

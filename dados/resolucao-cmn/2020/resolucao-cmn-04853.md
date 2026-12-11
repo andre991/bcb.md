@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4853"
+id: "bcb:resolucao-cmn:4853"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4853"
 titulo: "Resolução CMN N° 4.853"
-data_publicacao: "2020-09-24"
+data: "2020-09-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 4.734, de 27 de junho de 2019, que estabelece condições e procedimentos para a realização de operações de desconto de recebíveis de arranjo de pagamento integrante do Sistema de Pagamentos Brasileiro baseado em conta pós-paga e de depósito à vista e de operações de crédito garantidas por esses recebíveis, por parte das instituições financeiras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4853"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-09-24"
 ementa: "Altera a Resolução nº 4.734, de 27 de junho de 2019, que estabelece condições e procedimentos para a realização de operações de desconto de recebíveis de arranjo de pagamento integrante do Sistema de Pagamentos Brasileiro baseado em conta pós-paga e de depósito à vista e de operações de crédito garantidas por esses recebíveis, por parte das instituições financeiras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4853"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.853
 

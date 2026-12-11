@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24928"
+id: "bcb:comunicado:24928"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24928"
 titulo: "Comunicado Nº 24.928"
-data_publicacao: "2013-12-04"
+data: "2013-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Titur Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24928"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-04"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Titur Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24928"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.928
 

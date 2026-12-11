@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23117"
+id: "bcb:comunicado:23117"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23117"
 titulo: "Comunicado Nº 23.117"
-data_publicacao: "2012-11-09"
+data: "2012-11-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga orientação sobre os procedimentos de cálculo dos valores diários das parcelas do Patrimônio de Referência Exigido (PRE) referentes ao risco de mercado, de que trata a Carta-Circular n 3.350, de 12 de novembro de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23117"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-11-09"
 ementa: "Divulga orientação sobre os procedimentos de cálculo dos valores diários das parcelas do Patrimônio de Referência Exigido (PRE) referentes ao risco de mercado, de que trata a Carta-Circular n 3.350, de 12 de novembro de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23117"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.117
 

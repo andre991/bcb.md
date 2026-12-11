@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3159"
+id: "bcb:comunicado:3159"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3159"
 titulo: "COMUNICADO N. 003159"
-data_publicacao: "1993-01-20"
+data: "1993-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O IMPEDIMENTO PARA A PRATICA DE OPERACOES DE CREDITO RURAL E AGROIN- DUSTRIAL, NA FORMA DO MCR 1-6-6-A E MCA 1-4-10-A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3159"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-01-20"
 ementa: "COMUNICA O IMPEDIMENTO PARA A PRATICA DE OPERACOES DE CREDITO RURAL E AGROIN- DUSTRIAL, NA FORMA DO MCR 1-6-6-A E MCA 1-4-10-A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3159"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003159
 

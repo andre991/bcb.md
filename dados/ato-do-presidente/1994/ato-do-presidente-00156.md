@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-156"
+id: "bcb:ato-do-presidente:156"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "156"
 titulo: "ATO-PRESI N. 000156"
-data_publicacao: "1994-12-15"
+data: "1994-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da TRANSVEL ADMINISTRADORA DE CONSORCIOS S/C LTDA. (CGC n. 50.643.626/0001-94), com sede em Sao Paulo (SP); II - nomear liquidante, com amplos poderes de admi- nistracao, o Sr. WILSON JANUARIO IENO, carteira de identidade RG n. 1.146.809 - SSP/SP e CPF n. 000.887.738-68; III - indicar como termo legal da liquidacao extrajudi- cial o dia 17 de outubro de 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=156"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-15"
 ementa: "I - decretar a liquidacao extrajudicial da TRANSVEL ADMINISTRADORA DE CONSORCIOS S/C LTDA. (CGC n. 50.643.626/0001-94), com sede em Sao Paulo (SP); II - nomear liquidante, com amplos poderes de admi- nistracao, o Sr. WILSON JANUARIO IENO, carteira de identidade RG n. 1.146.809 - SSP/SP e CPF n. 000.887.738-68; III - indicar como termo legal da liquidacao extrajudi- cial o dia 17 de outubro de 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=156"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000156
 

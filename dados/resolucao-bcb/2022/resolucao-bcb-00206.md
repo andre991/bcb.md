@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-206"
+id: "bcb:resolucao-bcb:206"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "206"
 titulo: "Resolução BCB N° 206"
-data_publicacao: "2022-03-22"
+data: "2022-03-22"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os requisitos técnicos e operacionais do serviço de encaminhamento de proposta de operação de crédito no Sistema Financeiro Aberto (Open Banking)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=206"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-22"
 ementa: "Estabelece os requisitos técnicos e operacionais do serviço de encaminhamento de proposta de operação de crédito no Sistema Financeiro Aberto (Open Banking)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=206"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 206
 

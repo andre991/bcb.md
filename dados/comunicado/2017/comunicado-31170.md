@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31170"
+id: "bcb:comunicado:31170"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31170"
 titulo: "Comunicado N° 31.170"
-data_publicacao: "2017-09-08"
+data: "2017-09-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o valor da Unidade Padrão de Capital - UPC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31170"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-09-08"
 ementa: "Divulga o valor da Unidade Padrão de Capital - UPC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31170"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.170
 

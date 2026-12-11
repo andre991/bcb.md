@@ -1,15 +1,20 @@
 ---
-id: "circular-410"
+id: "bcb:circular:410"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "410"
 titulo: "Circular Nº 410"
-data_publicacao: "1978-12-11"
+data: "1978-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDO DE GARANTIA DO TEMPO DE SERVICO - FIXACAO DE PRAZO PARA ATENDIMENTO DE SAQUES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=410"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-12-11"
 ementa: "FUNDO DE GARANTIA DO TEMPO DE SERVICO - FIXACAO DE PRAZO PARA ATENDIMENTO DE SAQUES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=410"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 410
 

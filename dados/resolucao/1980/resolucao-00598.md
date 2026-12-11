@@ -1,15 +1,20 @@
 ---
-id: "resolucao-598"
+id: "bcb:resolucao:598"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "598"
 titulo: "Resolução Nº 598"
-data_publicacao: "1980-01-16"
+data: "1980-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "EMPRESTIMOS DE CAPITAL DE GIRO A PEQUENAS E MEDIAS EMPRESAS INDUSTRIAIS, COMERCIAIS E DE PRESTACAO DE SERVICOS - RESOLUCAO 388, DE 15/09/76 E RESOLUCAO 591, DE 07/12/79."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=598"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-01-16"
 ementa: "EMPRESTIMOS DE CAPITAL DE GIRO A PEQUENAS E MEDIAS EMPRESAS INDUSTRIAIS, COMERCIAIS E DE PRESTACAO DE SERVICOS - RESOLUCAO 388, DE 15/09/76 E RESOLUCAO 591, DE 07/12/79."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=598"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 598
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12626"
+id: "bcb:comunicado:12626"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12626"
 titulo: "COMUNICADO N. 012626"
-data_publicacao: "2004-10-28"
+data: "2004-10-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga oferta de venda, conjugada a compra, de Letras do Tesouro Nacio- nal (LTN)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12626"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-10-28"
 ementa: "Divulga oferta de venda, conjugada a compra, de Letras do Tesouro Nacio- nal (LTN)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12626"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012626
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2692"
+id: "bcb:resolucao:2692"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2692"
 titulo: "Resolução Nº 2.692"
-data_publicacao: "2000-02-24"
+data: "2000-02-24"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critério para apuração do Patrimônio Líquido Exigido (PLE) para cobertura do risco decorrente da exposição das operações registradas nos demonstrativos contábeis à variação das taxas de juros praticadas no mercado, para as instituições referidas no Regulamento Anexo IV à Resolução nº 2.099, de 1994."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2692"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-02-24"
 ementa: "Estabelece critério para apuração do Patrimônio Líquido Exigido (PLE) para cobertura do risco decorrente da exposição das operações registradas nos demonstrativos contábeis à variação das taxas de juros praticadas no mercado, para as instituições referidas no Regulamento Anexo IV à Resolução nº 2.099, de 1994."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2692"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.692
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-745"
+id: "bcb:circular:745"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "745"
 titulo: "Circular Nº 745"
-data_publicacao: "1982-11-11"
+data: "1982-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica procedimentos que devem ser adotados na condução das operações de crédito rural referentes à cafeicultura, no Estado da Bahia."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=745"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-11-11"
 ementa: "Comunica procedimentos que devem ser adotados na condução das operações de crédito rural referentes à cafeicultura, no Estado da Bahia."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=745"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 745
 

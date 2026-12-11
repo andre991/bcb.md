@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29245"
+id: "bcb:comunicado:29245"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29245"
 titulo: "Comunicado N° 29.245"
-data_publicacao: "2016-03-18"
+data: "2016-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da UBS Brasil Corretora de Câmbio, Títulos e Valores Mobiliários S.A. e no UBS Brasil Banco de Investimento S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29245"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-03-18"
 ementa: "Divulga Declaração de Propósito de responsabilidade da UBS Brasil Corretora de Câmbio, Títulos e Valores Mobiliários S.A. e no UBS Brasil Banco de Investimento S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29245"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.245
 

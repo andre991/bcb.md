@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23077"
+id: "bcb:comunicado:23077"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23077"
 titulo: "Comunicado Nº 23.077"
-data_publicacao: "2012-10-29"
+data: "2012-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 26 de novembro de 2012, a autorização para operar no mercado de câmbio detida pela Gávea-Tour Turismo e Viagens Ltda. perderá a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23077"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-10-29"
 ementa: "Divulga que, em 26 de novembro de 2012, a autorização para operar no mercado de câmbio detida pela Gávea-Tour Turismo e Viagens Ltda. perderá a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23077"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.077
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2786"
+id: "bcb:resolucao:2786"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2786"
 titulo: "Resolução Nº 2.786"
-data_publicacao: "2000-10-18"
+data: "2000-10-18"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre aplicações de investidor não-residente no mercado acionário."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2786"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-10-18"
 ementa: "Dispõe sobre aplicações de investidor não-residente no mercado acionário."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2786"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.786
 

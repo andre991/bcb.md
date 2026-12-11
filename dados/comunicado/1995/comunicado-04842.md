@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4842"
+id: "bcb:comunicado:4842"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4842"
 titulo: "COMUNICADO N. 004842"
-data_publicacao: "1995-10-20"
+data: "1995-10-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 19 de outubro de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4842"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-10-20"
 ementa: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 19 de outubro de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4842"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004842
 

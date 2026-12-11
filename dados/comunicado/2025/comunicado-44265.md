@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44265"
+id: "bcb:comunicado:44265"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44265"
 titulo: "Comunicado N° 44.265"
-data_publicacao: "2025-11-21"
+data: "2025-11-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic, para fins de rolagem do vencimento de 5/1/2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44265"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-11-21"
 ementa: "Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic, para fins de rolagem do vencimento de 5/1/2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44265"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.265
 

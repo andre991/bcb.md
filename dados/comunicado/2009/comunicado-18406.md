@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18406"
+id: "bcb:comunicado:18406"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18406"
 titulo: "COMUNICADO N. 018406"
-data_publicacao: "2009-05-04"
+data: "2009-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no BRB - Banco de Brasília S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18406"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-05-04"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no BRB - Banco de Brasília S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18406"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018406
 

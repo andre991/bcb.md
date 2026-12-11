@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3503"
+id: "bcb:comunicado:3503"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3503"
 titulo: "COMUNICADO N. 003503"
-data_publicacao: "1993-09-10"
+data: "1993-09-10"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 07 E 08 DE SETEMBRO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3503"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-09-10"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 07 E 08 DE SETEMBRO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3503"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003503
 

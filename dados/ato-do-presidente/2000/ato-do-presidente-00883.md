@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-883"
+id: "bcb:ato-do-presidente:883"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "883"
 titulo: "ATO-PRESI N. 000883"
-data_publicacao: "2000-01-20"
+data: "2000-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "I _ declarar cessada a liquidacao extrajudicial a que foi submetido por Ato de 20.09.90, publicado no Diario Oficial da Uniao de 24.09.90, o BANCO DO ESTADO DO RIO GRANDE DO NORTE S.A. (CNPJ n. 08.321.952/0001-19), com sede em Natal (RN);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=883"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-01-20"
 ementa: "I _ declarar cessada a liquidacao extrajudicial a que foi submetido por Ato de 20.09.90, publicado no Diario Oficial da Uniao de 24.09.90, o BANCO DO ESTADO DO RIO GRANDE DO NORTE S.A. (CNPJ n. 08.321.952/0001-19), com sede em Natal (RN);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=883"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000883
 

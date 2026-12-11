@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34116"
+id: "bcb:comunicado:34116"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34116"
 titulo: "Comunicado N° 34.116"
-data_publicacao: "2019-09-02"
+data: "2019-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alterações nas Críticas de Pós-Processamento do documento de código 2060 - Demonstrativo de Risco de Mercado (DRM), em função da Circular 3.947, de 25 de junho de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34116"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-09-02"
 ementa: "Comunica alterações nas Críticas de Pós-Processamento do documento de código 2060 - Demonstrativo de Risco de Mercado (DRM), em função da Circular 3.947, de 25 de junho de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34116"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.116
 

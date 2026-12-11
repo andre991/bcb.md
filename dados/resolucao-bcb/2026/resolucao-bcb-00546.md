@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-546"
+id: "bcb:resolucao-bcb:546"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "546"
 titulo: "Resolução BCB N° 546"
-data_publicacao: "2026-01-22"
+data: "2026-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o regulamento anexo à Resolução BCB nº 1, de 12 de agosto de 2020, que institui o arranjo de pagamentos Pix e aprova o seu regulamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=546"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-01-22"
 ementa: "Altera o regulamento anexo à Resolução BCB nº 1, de 12 de agosto de 2020, que institui o arranjo de pagamentos Pix e aprova o seu regulamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=546"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 546
 

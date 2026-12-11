@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12395"
+id: "bcb:comunicado:12395"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12395"
 titulo: "COMUNICADO N. 012395"
-data_publicacao: "2004-07-30"
+data: "2004-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco American Express S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12395"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-07-30"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco American Express S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12395"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012395
 

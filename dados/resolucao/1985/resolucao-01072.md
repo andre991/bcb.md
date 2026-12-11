@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1072"
+id: "bcb:resolucao:1072"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1072"
 titulo: "Resolução Nº 1.072"
-data_publicacao: "1985-12-19"
+data: "1985-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - REDUCAO A ZERO DA ALIQUOTA DO IOF INCIDENTE NA IMPORTACAO DE SEBO FUNDIDO, DA ESPECIE BOVINA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1072"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-12-19"
 ementa: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - REDUCAO A ZERO DA ALIQUOTA DO IOF INCIDENTE NA IMPORTACAO DE SEBO FUNDIDO, DA ESPECIE BOVINA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1072"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.072
 

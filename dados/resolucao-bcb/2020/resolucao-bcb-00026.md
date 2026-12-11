@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-26"
+id: "bcb:resolucao-bcb:26"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "26"
 titulo: "Resolução BCB N° 26"
-data_publicacao: "2020-10-23"
+data: "2020-10-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 4.022, de 3 de junho de 2020, que dispõe sobre procedimentos para autorização e cancelamento de autorização de débitos em conta de pagamentos pré-paga."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=26"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-23"
 ementa: "Altera a Circular nº 4.022, de 3 de junho de 2020, que dispõe sobre procedimentos para autorização e cancelamento de autorização de débitos em conta de pagamentos pré-paga."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=26"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 26
 

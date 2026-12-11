@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5476"
+id: "bcb:comunicado:5476"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5476"
 titulo: "COMUNICADO N. 005476"
-data_publicacao: "1997-01-28"
+data: "1997-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financei- ras e Bolsas de Valores a inciden- cia de indisponibilidade sobre os bens de ex-administradores do BFI - BANCO DE FINANCIAMENTO INTERNA- CIONAL S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5476"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-28"
 ementa: "Comunica as Instituicoes Financei- ras e Bolsas de Valores a inciden- cia de indisponibilidade sobre os bens de ex-administradores do BFI - BANCO DE FINANCIAMENTO INTERNA- CIONAL S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5476"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005476
 

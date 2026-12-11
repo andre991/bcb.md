@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1448"
+id: "bcb:resolucao:1448"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1448"
 titulo: "Resolução Nº 1.448"
-data_publicacao: "1988-01-05"
+data: "1988-01-05"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA FINANCEIRO DA HABITACAO (SFH) - DESCONTO DE 25% NA AMORTIZACAO E NA TRANSFERENCIA DE SALDO DEVEDOR DE FINANCIAMENTO COM COBERTURA DO FUNDO DE COMPENSACAO DE VARIACOES SALARIAIS (FCVS) - REVOGACAO DAS RESOLUCOES 1218, DE 24/11/86, 1241, DE 30/12/86 E 1420, DE 21/11/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1448"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-01-05"
 ementa: "SISTEMA FINANCEIRO DA HABITACAO (SFH) - DESCONTO DE 25% NA AMORTIZACAO E NA TRANSFERENCIA DE SALDO DEVEDOR DE FINANCIAMENTO COM COBERTURA DO FUNDO DE COMPENSACAO DE VARIACOES SALARIAIS (FCVS) - REVOGACAO DAS RESOLUCOES 1218, DE 24/11/86, 1241, DE 30/12/86 E 1420, DE 21/11/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1448"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.448
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29411"
+id: "bcb:comunicado:29411"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29411"
 titulo: "Comunicado N° 29.411"
-data_publicacao: "2016-04-26"
+data: "2016-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do BANCO FORD S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29411"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-04-26"
 ementa: "Divulga Declaração de Propósito de responsabilidade do BANCO FORD S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29411"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.411
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17117"
+id: "bcb:comunicado:17117"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17117"
 titulo: "COMUNICADO N. 017117"
-data_publicacao: "2008-07-16"
+data: "2008-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração nas empresas Banco Citibank S.A., Citibank Leasing S.A. - Arrendamento Mercantil, Citibank Companhia Hipotecária e Citibank Distribuidora de Títulos e Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17117"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-16"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração nas empresas Banco Citibank S.A., Citibank Leasing S.A. - Arrendamento Mercantil, Citibank Companhia Hipotecária e Citibank Distribuidora de Títulos e Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17117"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017117
 

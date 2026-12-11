@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11841"
+id: "bcb:comunicado:11841"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11841"
 titulo: "COMUNICADO N. 011841"
-data_publicacao: "2004-01-30"
+data: "2004-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Pernambucanas Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11841"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-01-30"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Pernambucanas Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11841"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011841
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2556"
+id: "bcb:circular:2556"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2556"
 titulo: "Circular Nº 2.556"
-data_publicacao: "1995-04-20"
+data: "1995-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "Dá nova redação ao art. 4º da Circular nº 2.452, de 21.07.94, que define os documentos a serem arquivados quando da abertura de contas de depósito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2556"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-04-20"
 ementa: "Dá nova redação ao art. 4º da Circular nº 2.452, de 21.07.94, que define os documentos a serem arquivados quando da abertura de contas de depósito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2556"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.556
 

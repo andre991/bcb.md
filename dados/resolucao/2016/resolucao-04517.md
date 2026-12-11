@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4517"
+id: "bcb:resolucao:4517"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4517"
 titulo: "Resolução N° 4.517"
-data_publicacao: "2016-08-24"
+data: "2016-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.280, de 31 de outubro de 2013, que dispõe sobre a elaboração, a divulgação e a remessa de demonstrações contábeis consolidadas do conglomerado prudencial ao Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4517"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-08-24"
 ementa: "Altera a Resolução nº 4.280, de 31 de outubro de 2013, que dispõe sobre a elaboração, a divulgação e a remessa de demonstrações contábeis consolidadas do conglomerado prudencial ao Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4517"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.517
 

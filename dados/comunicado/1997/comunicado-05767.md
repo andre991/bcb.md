@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5767"
+id: "bcb:comunicado:5767"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5767"
 titulo: "COMUNICADO N. 005767"
-data_publicacao: "1997-08-22"
+data: "1997-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas para compra de Bonus do Banco Central do Brasil (BBC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5767"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-08-22"
 ementa: "Divulga condicoes para acolhimento de propostas para compra de Bonus do Banco Central do Brasil (BBC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5767"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005767
 

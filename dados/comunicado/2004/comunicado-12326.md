@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12326"
+id: "bcb:comunicado:12326"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12326"
 titulo: "COMUNICADO N. 012326"
-data_publicacao: "2004-07-08"
+data: "2004-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a integrar o grupo de controle societário do Consórcio Nacional Líder S/C Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12326"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-07-08"
 ementa: "Divulga Declaração de Propósito de pretendentes a integrar o grupo de controle societário do Consórcio Nacional Líder S/C Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12326"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012326
 

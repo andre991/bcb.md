@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2148"
+id: "bcb:carta-circular:2148"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2148"
 titulo: "Carta Circular Nº 2.148"
-data_publicacao: "1991-02-26"
+data: "1991-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS PROCEDIMENTOS PARA A REALIZACAO DE INVESTIMENTO-PONTE EM ANTECIPACAO A FUTURAS CONVERSOES DE DIVIDA EM INVESTIMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2148"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-26"
 ementa: "DIVULGA OS PROCEDIMENTOS PARA A REALIZACAO DE INVESTIMENTO-PONTE EM ANTECIPACAO A FUTURAS CONVERSOES DE DIVIDA EM INVESTIMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2148"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.148
 

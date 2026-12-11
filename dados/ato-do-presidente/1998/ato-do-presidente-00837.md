@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-837"
+id: "bcb:ato-do-presidente:837"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "837"
 titulo: "ATO-PRESI N. 000837"
-data_publicacao: "1998-10-30"
+data: "1998-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "I - DECRETAR A INTERVENCAO NO BANCO MARTINELLI S.A. (CGC N. 61.083.697/0001-04), COM SEDE EM SAO PAULO (SP), E"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=837"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-10-30"
 ementa: "I - DECRETAR A INTERVENCAO NO BANCO MARTINELLI S.A. (CGC N. 61.083.697/0001-04), COM SEDE EM SAO PAULO (SP), E"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=837"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000837
 

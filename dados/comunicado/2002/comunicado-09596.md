@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9596"
+id: "bcb:comunicado:9596"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9596"
 titulo: "COMUNICADO N. 009596"
-data_publicacao: "2002-06-11"
+data: "2002-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 08, 09 e 10 de junho de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9596"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-11"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 08, 09 e 10 de junho de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9596"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009596
 

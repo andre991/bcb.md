@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-686"
+id: "bcb:instrucao-normativa-bcb:686"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "686"
 titulo: "Instrução Normativa BCB N° 686"
-data_publicacao: "2025-12-08"
+data: "2025-12-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os modelos dos relatórios do Processo Interno de Avaliação da Adequação de Capital (Icaap) e do Processo Interno Simplificado de Avaliação da Adequação de Capital (IcaapSimp), de que trata a Circular nº 3.846, de 13 de setembro de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=686"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-08"
 ementa: "Divulga os modelos dos relatórios do Processo Interno de Avaliação da Adequação de Capital (Icaap) e do Processo Interno Simplificado de Avaliação da Adequação de Capital (IcaapSimp), de que trata a Circular nº 3.846, de 13 de setembro de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=686"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 686
 

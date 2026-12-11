@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-331"
+id: "bcb:ato-de-diretor:331"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "331"
 titulo: "ATO-DE-DIRETOR N. 000331"
-data_publicacao: "2006-06-05"
+data: "2006-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "I - designar, para proceder a INQUÉRITO na empresa FLORISA ADMINISTRADORA DE CONSÓRCIOS SC LTDA. - Em liquidação extrajudicial (CNPJ 80.670.136/0001-48), com sede em Florianópolis (SC), COMISSÃO composta por LUIS FERNANDO TRASEL (Matrícula 6.365.475-x), na função de Presidente, LEANDRO MATTEI (Matrícula 6.172.750-4), na função de Relator e ROBERTO JANOVIK (Matrícula 8.658.928-8), para a função de Secretário, todos servidores do Banco Central do Brasil;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=331"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-06-05"
 ementa: "I - designar, para proceder a INQUÉRITO na empresa FLORISA ADMINISTRADORA DE CONSÓRCIOS SC LTDA. - Em liquidação extrajudicial (CNPJ 80.670.136/0001-48), com sede em Florianópolis (SC), COMISSÃO composta por LUIS FERNANDO TRASEL (Matrícula 6.365.475-x), na função de Presidente, LEANDRO MATTEI (Matrícula 6.172.750-4), na função de Relator e ROBERTO JANOVIK (Matrícula 8.658.928-8), para a função de Secretário, todos servidores do Banco Central do Brasil;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=331"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000331
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31910"
+id: "bcb:comunicado:31910"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31910"
 titulo: "Comunicado N° 31.910"
-data_publicacao: "2018-04-18"
+data: "2018-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Um Investimentos S.A. Corretora de Títulos e Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31910"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-04-18"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Um Investimentos S.A. Corretora de Títulos e Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31910"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.910
 

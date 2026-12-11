@@ -1,15 +1,20 @@
 ---
-id: "circular-868"
+id: "bcb:circular:868"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "868"
 titulo: "Circular Nº 868"
-data_publicacao: "1984-07-19"
+data: "1984-07-19"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTO DO FUNCHEQUE - FUNDO PARA PROMOCAO DAS OPERACOES BANCARIAS E USO ADEQUADO DO CHEQUE (FUNCHEQUE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=868"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-07-19"
 ementa: "REGULAMENTO DO FUNCHEQUE - FUNDO PARA PROMOCAO DAS OPERACOES BANCARIAS E USO ADEQUADO DO CHEQUE (FUNCHEQUE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=868"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 868
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-101"
+id: "bcb:resolucao-bcb:101"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "101"
 titulo: "Resolução BCB N° 101"
-data_publicacao: "2021-06-02"
+data: "2021-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 74, de 23 de fevereiro de 2021, que estabelece procedimentos para a remessa de informações relativas a ativos, passivos e fluxos financeiros do setor público pelas instituições financeiras e demais instituições autorizadas pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=101"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-02"
 ementa: "Altera a Resolução BCB nº 74, de 23 de fevereiro de 2021, que estabelece procedimentos para a remessa de informações relativas a ativos, passivos e fluxos financeiros do setor público pelas instituições financeiras e demais instituições autorizadas pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=101"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 101
 

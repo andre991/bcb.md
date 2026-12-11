@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2892"
+id: "bcb:carta-circular:2892"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2892"
 titulo: "Carta Circular Nº 2.892"
-data_publicacao: "2000-01-12"
+data: "2000-01-12"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a autorizacao e o registro de operacoes de emprestimo externo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2892"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-01-12"
 ementa: "Esclarece sobre a autorizacao e o registro de operacoes de emprestimo externo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2892"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.892
 

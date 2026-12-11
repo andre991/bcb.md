@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22171"
+id: "bcb:comunicado:22171"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22171"
 titulo: "Comunicado Nº 22.171"
-data_publicacao: "2012-03-23"
+data: "2012-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banif Banco de Investimento (Brasil) S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22171"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-23"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banif Banco de Investimento (Brasil) S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22171"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.171
 

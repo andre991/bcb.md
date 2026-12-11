@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2246"
+id: "bcb:resolucao:2246"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2246"
 titulo: "Resolução Nº 2.246"
-data_publicacao: "1996-02-08"
+data: "1996-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "Altera disposições dos Regulamentos Anexos I, II, III e IV à Resolução nº 1.289, de 20.03.87, e da Resolução nº 2.034, de 17.12.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2246"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-08"
 ementa: "Altera disposições dos Regulamentos Anexos I, II, III e IV à Resolução nº 1.289, de 20.03.87, e da Resolução nº 2.034, de 17.12.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2246"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.246
 

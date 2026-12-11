@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18890"
+id: "bcb:comunicado:18890"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18890"
 titulo: "COMUNICADO N. 018890"
-data_publicacao: "2009-09-14"
+data: "2009-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a integrar o grupo de controle societário do Banco Fibra S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18890"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-09-14"
 ementa: "Divulga Declaração de Propósito de pretendentes a integrar o grupo de controle societário do Banco Fibra S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18890"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018890
 

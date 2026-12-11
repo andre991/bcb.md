@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21342"
+id: "bcb:comunicado:21342"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21342"
 titulo: "COMUNICADO N. 021342"
-data_publicacao: "2011-08-05"
+data: "2011-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco de Tokyo-Mitsubishi UFJ Brasil S/A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21342"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-05"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco de Tokyo-Mitsubishi UFJ Brasil S/A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21342"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021342
 

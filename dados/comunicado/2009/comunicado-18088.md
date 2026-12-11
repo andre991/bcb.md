@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18088"
+id: "bcb:comunicado:18088"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18088"
 titulo: "COMUNICADO N. 018088"
-data_publicacao: "2009-02-18"
+data: "2009-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a disponibilização de novos leiautes para a remessa do Demonstrativo de Risco de Mercado (DRM), de que trata a Carta- Circular nº 3.376, de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18088"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-18"
 ementa: "Comunica a disponibilização de novos leiautes para a remessa do Demonstrativo de Risco de Mercado (DRM), de que trata a Carta- Circular nº 3.376, de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18088"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018088
 

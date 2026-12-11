@@ -1,15 +1,20 @@
 ---
-id: "circular-1149"
+id: "bcb:circular:1149"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1149"
 titulo: "Circular Nº 1.149"
-data_publicacao: "1987-03-20"
+data: "1987-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "OTN - OBRIGACOES DO TESOURO NACIONAL. PROPOE A DIVULGACAO DO COEFICIENTE DE ATUALIZACAO MENSAL, CONFORME DETERMINA A RESOLUCAO 1216 DO CONSELHO MONETARIO NACIONAL, DE 24/11/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1149"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-20"
 ementa: "OTN - OBRIGACOES DO TESOURO NACIONAL. PROPOE A DIVULGACAO DO COEFICIENTE DE ATUALIZACAO MENSAL, CONFORME DETERMINA A RESOLUCAO 1216 DO CONSELHO MONETARIO NACIONAL, DE 24/11/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1149"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.149
 

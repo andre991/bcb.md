@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37154"
+id: "bcb:comunicado:37154"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37154"
 titulo: "Comunicado N° 37.154"
-data_publicacao: "2021-05-18"
+data: "2021-05-18"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa e designa titulares de funções comissionadas."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37154"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-05-18"
 ementa: "Dispensa e designa titulares de funções comissionadas."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37154"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.154
 

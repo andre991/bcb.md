@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3146"
+id: "bcb:carta-circular:3146"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3146"
 titulo: "Carta Circular Nº 3.146"
-data_publicacao: "2004-09-28"
+data: "2004-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os procedimentos contábeis aplicáveis aos recursos recebidos pelos grupos de consórcio em formação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3146"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-09-28"
 ementa: "Altera os procedimentos contábeis aplicáveis aos recursos recebidos pelos grupos de consórcio em formação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3146"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.146
 

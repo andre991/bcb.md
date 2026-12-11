@@ -1,15 +1,20 @@
 ---
-id: "circular-1886"
+id: "bcb:circular:1886"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1886"
 titulo: "Circular Nº 1.886"
-data_publicacao: "1991-01-31"
+data: "1991-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "DETERMINA FERIADO BANCARIO EM TODO O TERRITORIO NACIONAL, NO DIA 01/02/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1886"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-01-31"
 ementa: "DETERMINA FERIADO BANCARIO EM TODO O TERRITORIO NACIONAL, NO DIA 01/02/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1886"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.886
 

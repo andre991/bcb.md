@@ -1,15 +1,20 @@
 ---
-id: "circular-3509"
+id: "bcb:circular:3509"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3509"
 titulo: "Circular Nº 3.509"
-data_publicacao: "2010-10-19"
+data: "2010-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos para o cálculo da parcela simplificada do Patrimônio de Referência Exigido (PRE) referente às exposições ponderadas por fator de risco (PSPR), de que trata a Resolução nº 3.490, de 29 de agosto de 2007."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3509"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-10-19"
 ementa: "Estabelece os procedimentos para o cálculo da parcela simplificada do Patrimônio de Referência Exigido (PRE) referente às exposições ponderadas por fator de risco (PSPR), de que trata a Resolução nº 3.490, de 29 de agosto de 2007."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3509"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.509
 

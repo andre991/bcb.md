@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35922"
+id: "bcb:comunicado:35922"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35922"
 titulo: "Comunicado N° 35.922"
-data_publicacao: "2020-07-10"
+data: "2020-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as associações e grupos de associações eleitos para indicarem representantes para o Conselho Deliberativo da estrutura inicial responsável pela governança do processo de implementação no País do Sistema Financeiro Aberto (Open Banking)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35922"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-07-10"
 ementa: "Divulga as associações e grupos de associações eleitos para indicarem representantes para o Conselho Deliberativo da estrutura inicial responsável pela governança do processo de implementação no País do Sistema Financeiro Aberto (Open Banking)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35922"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.922
 

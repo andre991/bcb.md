@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12920"
+id: "bcb:comunicado:12920"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12920"
 titulo: "COMUNICADO N. 012920"
-data_publicacao: "2005-01-26"
+data: "2005-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operação de venda de títulos da carteira do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12920"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-01-26"
 ementa: "Divulga condições para a realização de operação de venda de títulos da carteira do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12920"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012920
 

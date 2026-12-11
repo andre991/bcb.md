@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43450"
+id: "bcb:comunicado:43450"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43450"
 titulo: "Comunicado N° 43.450"
-data_publicacao: "2025-07-07"
+data: "2025-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43450"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-07"
 ementa: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43450"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.450
 

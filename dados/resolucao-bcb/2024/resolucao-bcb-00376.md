@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-376"
+id: "bcb:resolucao-bcb:376"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "376"
 titulo: "Resolução BCB N° 376"
-data_publicacao: "2024-04-30"
+data: "2024-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina o Cadastro de Responsáveis por Regimes de Resolução (Caresp) e a designação dos interventores e dos liquidantes de que trata a Lei nº 6.024, de 13 de março de 1974, e dos membros do conselho diretor de que trata o Decreto-Lei nº 2.321, de 25 de fevereiro de 1987, e revoga a Portaria nº 94.854, de 13 de setembro de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=376"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-04-30"
 ementa: "Disciplina o Cadastro de Responsáveis por Regimes de Resolução (Caresp) e a designação dos interventores e dos liquidantes de que trata a Lei nº 6.024, de 13 de março de 1974, e dos membros do conselho diretor de que trata o Decreto-Lei nº 2.321, de 25 de fevereiro de 1987, e revoga a Portaria nº 94.854, de 13 de setembro de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=376"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 376
 

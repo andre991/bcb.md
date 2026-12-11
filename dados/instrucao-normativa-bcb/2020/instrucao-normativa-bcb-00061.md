@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-61"
+id: "bcb:instrucao-normativa-bcb:61"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "61"
 titulo: "Instrução Normativa BCB N° 61"
-data_publicacao: "2020-12-21"
+data: "2020-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida os procedimentos para o registro de instrumentos financeiros representativos de operações de crédito e de arrendamento mercantil, incluindo aqueles objetos de cessão de crédito, alienação fiduciária e portabilidade e na forma de direitos creditórios, em sistemas de registro e liquidação financeira de ativos autorizados pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=61"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-21"
 ementa: "Altera e consolida os procedimentos para o registro de instrumentos financeiros representativos de operações de crédito e de arrendamento mercantil, incluindo aqueles objetos de cessão de crédito, alienação fiduciária e portabilidade e na forma de direitos creditórios, em sistemas de registro e liquidação financeira de ativos autorizados pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=61"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 61
 

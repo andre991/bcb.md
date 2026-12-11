@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15935"
+id: "bcb:comunicado:15935"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15935"
 titulo: "COMUNICADO N. 015935"
-data_publicacao: "2007-07-27"
+data: "2007-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituição financeira ou assemelhada sediada no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15935"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-07-27"
 ementa: "Divulga nome de representante de instituição financeira ou assemelhada sediada no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15935"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015935
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1985"
+id: "bcb:resolucao:1985"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1985"
 titulo: "Resolução Nº 1.985"
-data_publicacao: "1993-06-28"
+data: "1993-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE A APLICAÇÃO DE RECURSOS DAS ENTIDADES FECHADAS DE PREVIDÊNCIA PRIVADA EM CERTIFICADOS DE DEPÓSITO DE AÇÕES EMITIDAS POR COMPANHIAS COM SEDE NOS PAÍSES SIGNATÁRIOS DO TRATADO DE ASSUNÇÃO - MERCOSUL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1985"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-06-28"
 ementa: "DISPÕE SOBRE A APLICAÇÃO DE RECURSOS DAS ENTIDADES FECHADAS DE PREVIDÊNCIA PRIVADA EM CERTIFICADOS DE DEPÓSITO DE AÇÕES EMITIDAS POR COMPANHIAS COM SEDE NOS PAÍSES SIGNATÁRIOS DO TRATADO DE ASSUNÇÃO - MERCOSUL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1985"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.985
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18962"
+id: "bcb:comunicado:18962"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18962"
 titulo: "COMUNICADO N. 018962"
-data_publicacao: "2009-10-07"
+data: "2009-10-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituições financeiras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18962"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-10-07"
 ementa: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituições financeiras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18962"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018962
 

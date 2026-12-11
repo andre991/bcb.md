@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5114"
+id: "bcb:comunicado:5114"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5114"
 titulo: "COMUNICADO N. 005114"
-data_publicacao: "1996-05-14"
+data: "1996-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "Sistema de Registro de Operacoes de Credito com o Setor Publico - CADIP - Informa a liberacao do acesso a transacao PDIP600, do SISBACEN"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5114"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-05-14"
 ementa: "Sistema de Registro de Operacoes de Credito com o Setor Publico - CADIP - Informa a liberacao do acesso a transacao PDIP600, do SISBACEN"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5114"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005114
 

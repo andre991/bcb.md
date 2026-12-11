@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22281"
+id: "bcb:comunicado:22281"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22281"
 titulo: "Comunicado Nº 22.281"
-data_publicacao: "2012-04-11"
+data: "2012-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de va-lores o levantamento da indisponibilidade de bens dos ex-administradores do Banco Bamerindus do Brasil S.A., Bamerindus S.A. Participações Empre-endimentos, Bastec Tecnologia e Serviços Ltda. e Fundação Bamerindus de Assistência Social, todas submetidas ao regime de liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22281"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-11"
 ementa: "Comunica às instituições financeiras e bolsas de va-lores o levantamento da indisponibilidade de bens dos ex-administradores do Banco Bamerindus do Brasil S.A., Bamerindus S.A. Participações Empre-endimentos, Bastec Tecnologia e Serviços Ltda. e Fundação Bamerindus de Assistência Social, todas submetidas ao regime de liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22281"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.281
 

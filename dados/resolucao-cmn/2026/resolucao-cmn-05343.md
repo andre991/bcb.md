@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5343"
+id: "bcb:resolucao-cmn:5343"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5343"
 titulo: "Resolução CMN N° 5.343"
-data_publicacao: "2026-09-24"
+data: "2026-09-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 2.907, de 29 de novembro de 2001, que autoriza a constituição e o funcionamento de fundos de investimento em direitos creditórios e de fundos de investimento em cotas de fundos de investimento em direitos creditórios."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5343"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-09-24"
 ementa: "Altera a Resolução nº 2.907, de 29 de novembro de 2001, que autoriza a constituição e o funcionamento de fundos de investimento em direitos creditórios e de fundos de investimento em cotas de fundos de investimento em direitos creditórios."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5343"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.343
 

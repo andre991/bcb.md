@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36388"
+id: "bcb:comunicado:36388"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36388"
 titulo: "Comunicado N° 36.388"
-data_publicacao: "2020-11-13"
+data: "2020-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica atualização na versão 5.01 do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36388"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-13"
 ementa: "Comunica atualização na versão 5.01 do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36388"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.388
 

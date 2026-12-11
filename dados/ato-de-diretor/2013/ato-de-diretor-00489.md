@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-489"
+id: "bcb:ato-de-diretor:489"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "489"
 titulo: "Ato de Diretor Nº 489"
-data_publicacao: "2013-06-20"
+data: "2013-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga prazo para conclusão de inquérito e dispensa membro da Comissão de Inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=489"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-20"
 ementa: "Prorroga prazo para conclusão de inquérito e dispensa membro da Comissão de Inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=489"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor Nº 489
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46140"
+id: "bcb:comunicado:46140"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46140"
 titulo: "Comunicado N° 46.140"
-data_publicacao: "2026-10-19"
+data: "2026-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilões de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46140"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-10-19"
 ementa: "Divulga o resultado de leilões de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46140"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.140
 

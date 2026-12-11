@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-584"
+id: "bcb:instrucao-normativa-bcb:584"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "584"
 titulo: "Instrução Normativa BCB N° 584"
-data_publicacao: "2025-01-28"
+data: "2025-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Detalha as rubricas contábeis a serem utilizadas na apuração dos requerimentos mínimos de Patrimônio de Referência Simplificado – PRS5 e de Patrimônio de Referência de Instituição de Pagamento – PRIP; e dos montantes dos ativos ponderados pelo risco na forma simplificada – RWAS5 e dos ativos ponderados pelo risco para instituição de pagamento – RWAIP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=584"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-01-28"
 ementa: "Detalha as rubricas contábeis a serem utilizadas na apuração dos requerimentos mínimos de Patrimônio de Referência Simplificado – PRS5 e de Patrimônio de Referência de Instituição de Pagamento – PRIP; e dos montantes dos ativos ponderados pelo risco na forma simplificada – RWAS5 e dos ativos ponderados pelo risco para instituição de pagamento – RWAIP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=584"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 584
 

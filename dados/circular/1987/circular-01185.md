@@ -1,15 +1,20 @@
 ---
-id: "circular-1185"
+id: "bcb:circular:1185"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1185"
 titulo: "Circular Nº 1.185"
-data_publicacao: "1987-06-10"
+data: "1987-06-10"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - OPERACOES COM PESSOAS FISICAS - CIRCULAR 1120, DE 30/01/87 - PROPOE QUE, PARA CALCULO DOS LIMITES DE OPERACOES COM PESSOAS FISICAS PELAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO, SEJA UTILIZADO COMO BASE O PATRIMONIO LIQUIDO DO PROPRIO MES DE VERIFICACAO OU DE JANEIRO DE 1987, O QUE FOR MAIOR - NORMAS COMPLEMENTARES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1185"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-06-10"
 ementa: "SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - OPERACOES COM PESSOAS FISICAS - CIRCULAR 1120, DE 30/01/87 - PROPOE QUE, PARA CALCULO DOS LIMITES DE OPERACOES COM PESSOAS FISICAS PELAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO, SEJA UTILIZADO COMO BASE O PATRIMONIO LIQUIDO DO PROPRIO MES DE VERIFICACAO OU DE JANEIRO DE 1987, O QUE FOR MAIOR - NORMAS COMPLEMENTARES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1185"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.185
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-29"
+id: "bcb:circular:29"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "29"
 titulo: "Circular Nº 29"
-data_publicacao: "1966-03-28"
+data: "1966-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas reguladoras de aceite e da prestação de fiança e aval, a serem observadas pelos bancos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=29"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-03-28"
 ementa: "Baixa normas reguladoras de aceite e da prestação de fiança e aval, a serem observadas pelos bancos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=29"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 29
 

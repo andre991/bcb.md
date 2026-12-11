@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3624"
+id: "bcb:resolucao:3624"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3624"
 titulo: "Resolução Nº 3.624"
-data_publicacao: "2008-10-16"
+data: "2008-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os arts. 1º e 2º da Resolução nº 3.622, de 9 de outubro de 2008, que dispõe sobre as operações de redesconto e de empréstimo em moeda estrangeira."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3624"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-10-16"
 ementa: "Altera os arts. 1º e 2º da Resolução nº 3.622, de 9 de outubro de 2008, que dispõe sobre as operações de redesconto e de empréstimo em moeda estrangeira."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3624"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.624
 

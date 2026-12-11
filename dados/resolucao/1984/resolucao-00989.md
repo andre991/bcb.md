@@ -1,15 +1,20 @@
 ---
-id: "resolucao-989"
+id: "bcb:resolucao:989"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "989"
 titulo: "Resolução Nº 989"
-data_publicacao: "1984-12-13"
+data: "1984-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL E AGROINDUSTRIAL - REVISAO DOS ENCARGOS E SANCOES APLICAVEIS EM CASOS DE INADIMPLEMENTO DE OBRIGACOES DE CREDITO RURAL E AGROINDUSTRIAL, DE MUTUARIOS E AGENTES FINANCEIROS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=989"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-12-13"
 ementa: "CREDITO RURAL E AGROINDUSTRIAL - REVISAO DOS ENCARGOS E SANCOES APLICAVEIS EM CASOS DE INADIMPLEMENTO DE OBRIGACOES DE CREDITO RURAL E AGROINDUSTRIAL, DE MUTUARIOS E AGENTES FINANCEIROS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=989"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 989
 

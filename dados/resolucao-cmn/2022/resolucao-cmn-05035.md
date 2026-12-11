@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5035"
+id: "bcb:resolucao-cmn:5035"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5035"
 titulo: "Resolução CMN N° 5.035"
-data_publicacao: "2022-07-26"
+data: "2022-07-26"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera as Resoluções CMN ns. 4.987 e 4.988, ambas de 8 de março de 2022, que instituíram linhas de crédito emergencial com recursos do Fundo Constitucional de Financiamento do Nordeste (FNE) e estabeleceram condições para prorrogação de operações de crédito de titularidade de empreendedores cujas atividades tenham sido prejudicadas pelo excesso de chuvas em municípios da área de atuação da Superintendência de Desenvolvimento do Nordeste (Sudene)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5035"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-07-26"
 ementa: "Altera as Resoluções CMN ns. 4.987 e 4.988, ambas de 8 de março de 2022, que instituíram linhas de crédito emergencial com recursos do Fundo Constitucional de Financiamento do Nordeste (FNE) e estabeleceram condições para prorrogação de operações de crédito de titularidade de empreendedores cujas atividades tenham sido prejudicadas pelo excesso de chuvas em municípios da área de atuação da Superintendência de Desenvolvimento do Nordeste (Sudene)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5035"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.035
 

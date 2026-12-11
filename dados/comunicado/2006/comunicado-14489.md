@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14489"
+id: "bcb:comunicado:14489"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14489"
 titulo: "COMUNICADO N. 014489"
-data_publicacao: "2006-05-12"
+data: "2006-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de representantes de instituições financeiras ou assemelhadas sediadas no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14489"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-05-12"
 ementa: "Divulga nomes de representantes de instituições financeiras ou assemelhadas sediadas no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14489"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014489
 

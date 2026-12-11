@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20237"
+id: "bcb:comunicado:20237"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20237"
 titulo: "COMUNICADO N. 020237"
-data_publicacao: "2010-10-21"
+data: "2010-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas nomeadas para cargos de administração em administradora de consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20237"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-10-21"
 ementa: "Divulga nomes aprovados de pessoas nomeadas para cargos de administração em administradora de consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20237"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020237
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2495"
+id: "bcb:resolucao:2495"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2495"
 titulo: "Resolução Nº 2.495"
-data_publicacao: "1998-05-07"
+data: "1998-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre inclusão do evento chuva, ocorrido na fase de colheita da lavoura de trigo, entre as causas de cobertura do Programa de Garantia da Atividade Agropecuário (PROAGRO), e implementação de Banco de Dados mais eficiente e outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2495"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-05-07"
 ementa: "Dispõe sobre inclusão do evento chuva, ocorrido na fase de colheita da lavoura de trigo, entre as causas de cobertura do Programa de Garantia da Atividade Agropecuário (PROAGRO), e implementação de Banco de Dados mais eficiente e outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2495"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.495
 

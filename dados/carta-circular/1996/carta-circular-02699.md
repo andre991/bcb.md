@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2699"
+id: "bcb:carta-circular:2699"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2699"
 titulo: "Carta Circular Nº 2.699"
-data_publicacao: "1996-11-22"
+data: "1996-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "Define data para a teletransmissão dos dados relativos aos cheques abaixo do valor limite estabelecido para as sessões de troca específica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2699"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-11-22"
 ementa: "Define data para a teletransmissão dos dados relativos aos cheques abaixo do valor limite estabelecido para as sessões de troca específica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2699"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.699
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23368"
+id: "bcb:comunicado:23368"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23368"
 titulo: "Comunicado Nº 23.368"
-data_publicacao: "2013-01-15"
+data: "2013-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar a autorização para funcionamento da Cooperativa de Crédito de Barbalha Ltda., em consonância com o disposto nos incisos I e III e parágrafo único do artigo 40 da Resolução nº 3.859, de 27 de maio de 2010."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23368"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-15"
 ementa: "Divulga intenção de cancelar a autorização para funcionamento da Cooperativa de Crédito de Barbalha Ltda., em consonância com o disposto nos incisos I e III e parágrafo único do artigo 40 da Resolução nº 3.859, de 27 de maio de 2010."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23368"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.368
 

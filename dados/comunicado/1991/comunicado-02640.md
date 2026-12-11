@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2640"
+id: "bcb:comunicado:2640"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2640"
 titulo: "COMUNICADO N. 002640"
-data_publicacao: "1991-12-12"
+data: "1991-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "LANCAMENTO DE MOEDA DE PRATA CO- MEMORATIVA"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2640"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-12"
 ementa: "LANCAMENTO DE MOEDA DE PRATA CO- MEMORATIVA"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2640"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002640
 

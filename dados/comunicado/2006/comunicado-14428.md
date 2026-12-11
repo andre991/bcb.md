@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14428"
+id: "bcb:comunicado:14428"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14428"
 titulo: "COMUNICADO N. 014428"
-data_publicacao: "2006-04-25"
+data: "2006-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente ao cargo de direção no Banco Nossa Caixa S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14428"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-04-25"
 ementa: "Divulga Declaração de Propósito de pretendente ao cargo de direção no Banco Nossa Caixa S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14428"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014428
 

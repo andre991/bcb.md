@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-56"
+id: "bcb:ato-de-diretor:56"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "56"
 titulo: "ATO-DE-DIRETOR N. 000056"
-data_publicacao: "1997-09-17"
+data: "1997-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido na empresa QUINAN ADMINISTRADORA DE CONSORCIOS LTDA. (CGC n. 33.637.547/0001-51), em liquidacao extrajudicial, com sede em Goiania (GO)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=56"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-17"
 ementa: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido na empresa QUINAN ADMINISTRADORA DE CONSORCIOS LTDA. (CGC n. 33.637.547/0001-51), em liquidacao extrajudicial, com sede em Goiania (GO)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=56"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000056
 

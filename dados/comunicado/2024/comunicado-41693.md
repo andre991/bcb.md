@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41693"
+id: "bcb:comunicado:41693"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41693"
 titulo: "Comunicado N° 41.693"
-data_publicacao: "2024-06-03"
+data: "2024-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controlador(es) de sociedade corretora de títulos e valores mobiliários, conforme consta do pedido de alteração de controle de 16 de abril de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41693"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-06-03"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controlador(es) de sociedade corretora de títulos e valores mobiliários, conforme consta do pedido de alteração de controle de 16 de abril de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41693"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.693
 

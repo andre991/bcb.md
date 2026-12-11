@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4663"
+id: "bcb:comunicado:4663"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4663"
 titulo: "COMUNICADO N. 004663"
-data_publicacao: "1995-07-05"
+data: "1995-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece a documentacao necessaria a instrucao de processos relativos as operacoes de credito por antecipacao de receita orcamentaria e por divida fundada, nos termos do disposto nos arts. 2. e 18, da Resolucao n. 11/94, do Senado Federal."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4663"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-07-05"
 ementa: "Esclarece a documentacao necessaria a instrucao de processos relativos as operacoes de credito por antecipacao de receita orcamentaria e por divida fundada, nos termos do disposto nos arts. 2. e 18, da Resolucao n. 11/94, do Senado Federal."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4663"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004663
 

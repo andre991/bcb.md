@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2541"
+id: "bcb:carta-circular:2541"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2541"
 titulo: "Carta Circular Nº 2.541"
-data_publicacao: "1995-05-05"
+data: "1995-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Cria contas no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2541"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-05"
 ementa: "Cria contas no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2541"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.541
 

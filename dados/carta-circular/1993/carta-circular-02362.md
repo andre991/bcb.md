@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2362"
+id: "bcb:carta-circular:2362"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2362"
 titulo: "Carta Circular Nº 2.362"
-data_publicacao: "1993-04-29"
+data: "1993-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE SOBRE A DIVULGACAO DAS TAXAS OFERECIDAS PELAS INSTITUICOES \"DEALERS\" NOS LEILOES ELETRONICOS DE MOEDAS ESTRANGEIRAS REALIZADOS NOS MERCADOS DE CAMBIO DE TAXAS LIVRES E DE TAXAS FLUTUANTES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2362"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-04-29"
 ementa: "DISPOE SOBRE A DIVULGACAO DAS TAXAS OFERECIDAS PELAS INSTITUICOES \"DEALERS\" NOS LEILOES ELETRONICOS DE MOEDAS ESTRANGEIRAS REALIZADOS NOS MERCADOS DE CAMBIO DE TAXAS LIVRES E DE TAXAS FLUTUANTES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2362"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.362
 

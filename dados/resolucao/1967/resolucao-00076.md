@@ -1,15 +1,20 @@
 ---
-id: "resolucao-76"
+id: "bcb:resolucao:76"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "76"
 titulo: "Resolução Nº 76"
-data_publicacao: "1967-11-22"
+data: "1967-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES DISTRIBUIDORAS DE TITULOS E VALORES MOBILIARIOS - REGULAMENTACAO - REGISTRO E FUNCIONAMENTO - REVOGACAO DA RESOLUCAO 48, DE 10/03/67."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=76"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-11-22"
 ementa: "SOCIEDADES DISTRIBUIDORAS DE TITULOS E VALORES MOBILIARIOS - REGULAMENTACAO - REGISTRO E FUNCIONAMENTO - REVOGACAO DA RESOLUCAO 48, DE 10/03/67."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=76"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 76
 

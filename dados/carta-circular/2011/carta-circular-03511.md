@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3511"
+id: "bcb:carta-circular:3511"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3511"
 titulo: "Carta Circular Nº 3.511"
-data_publicacao: "2011-06-14"
+data: "2011-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "Informa procedimento de comunicação da dispensa de remessa do documento 5151 referente às atividades de ouvidoria pelas cooperativas centrais de crédito e confederações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3511"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-14"
 ementa: "Informa procedimento de comunicação da dispensa de remessa do documento 5151 referente às atividades de ouvidoria pelas cooperativas centrais de crédito e confederações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3511"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.511
 

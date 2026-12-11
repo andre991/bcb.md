@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2347"
+id: "bcb:comunicado:2347"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2347"
 titulo: "COMUNICADO N. 002347"
-data_publicacao: "1991-03-27"
+data: "1991-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS FATORES DE DEFLACAO DIARIOS APLICAVEIS AS OBRIGACOES E AOS TITULOS COM VENCIMENTO ENTRE 28 DE MARCO E 30 DE ABRIL DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2347"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-03-27"
 ementa: "DIVULGA OS FATORES DE DEFLACAO DIARIOS APLICAVEIS AS OBRIGACOES E AOS TITULOS COM VENCIMENTO ENTRE 28 DE MARCO E 30 DE ABRIL DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2347"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002347
 

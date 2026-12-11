@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11684"
+id: "bcb:comunicado:11684"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11684"
 titulo: "COMUNICADO N. 011684"
-data_publicacao: "2003-12-15"
+data: "2003-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de de membro do conselho de administração no Banco Indusval S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11684"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-12-15"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de de membro do conselho de administração no Banco Indusval S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11684"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011684
 

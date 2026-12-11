@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2538"
+id: "bcb:comunicado:2538"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2538"
 titulo: "COMUNICADO N. 002538"
-data_publicacao: "1991-10-01"
+data: "1991-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA OS DIAS 01, 02, 03 E 04 DE OUTUBRO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2538"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-01"
 ementa: "FIXA A TRD PARA OS DIAS 01, 02, 03 E 04 DE OUTUBRO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2538"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002538
 

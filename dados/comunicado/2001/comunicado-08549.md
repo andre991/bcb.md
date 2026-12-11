@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8549"
+id: "bcb:comunicado:8549"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8549"
 titulo: "COMUNICADO N. 008549"
-data_publicacao: "2001-06-19"
+data: "2001-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nova estrutura do Departamento de Supervisao Direta - DESUP"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8549"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-19"
 ementa: "Divulga nova estrutura do Departamento de Supervisao Direta - DESUP"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8549"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008549
 

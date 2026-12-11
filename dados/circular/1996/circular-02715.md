@@ -1,15 +1,20 @@
 ---
-id: "circular-2715"
+id: "bcb:circular:2715"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2715"
 titulo: "Circular Nº 2.715"
-data_publicacao: "1996-08-28"
+data: "1996-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre operações de crédito com empresas cujo objeto social seja a prática de compra de faturamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2715"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-08-28"
 ementa: "Dispõe sobre operações de crédito com empresas cujo objeto social seja a prática de compra de faturamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2715"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.715
 

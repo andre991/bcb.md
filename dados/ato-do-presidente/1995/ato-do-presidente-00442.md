@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-442"
+id: "bcb:ato-do-presidente:442"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "442"
 titulo: "ATO-PRESI N. 000442"
-data_publicacao: "1995-12-29"
+data: "1995-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. NADIR BARUZZI das funcoes de liquidante da DINIZ ADMINISTRADORA DE CONSORCIOS LTDA. (CGC n. 24.906.679/0001-40), em liquidacao extrajudicial e com sede em Brasi- lia (DF);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=442"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-12-29"
 ementa: "I - dispensar o Sr. NADIR BARUZZI das funcoes de liquidante da DINIZ ADMINISTRADORA DE CONSORCIOS LTDA. (CGC n. 24.906.679/0001-40), em liquidacao extrajudicial e com sede em Brasi- lia (DF);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=442"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000442
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44224"
+id: "bcb:comunicado:44224"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44224"
 titulo: "Comunicado N° 44.224"
-data_publicacao: "2025-11-17"
+data: "2025-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44224"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-11-17"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44224"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.224
 

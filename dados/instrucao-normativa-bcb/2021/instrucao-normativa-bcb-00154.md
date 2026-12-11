@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-154"
+id: "bcb:instrucao-normativa-bcb:154"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "154"
 titulo: "Instrução Normativa BCB N° 154"
-data_publicacao: "2021-09-22"
+data: "2021-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Cria e altera subtítulos contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional(Cosif)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=154"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-22"
 ementa: "Cria e altera subtítulos contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional(Cosif)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=154"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 154
 

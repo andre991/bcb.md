@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21023"
+id: "bcb:comunicado:21023"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21023"
 titulo: "COMUNICADO N. 021023"
-data_publicacao: "2011-05-09"
+data: "2011-05-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão União do Centro Oeste de Minas Ltda. - SICOOB CREDESP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21023"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-05-09"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão União do Centro Oeste de Minas Ltda. - SICOOB CREDESP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21023"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021023
 

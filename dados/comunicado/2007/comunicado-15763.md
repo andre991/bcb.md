@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15763"
+id: "bcb:comunicado:15763"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15763"
 titulo: "COMUNICADO N. 015763"
-data_publicacao: "2007-06-11"
+data: "2007-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 07 e 08 de junho de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15763"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-06-11"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 07 e 08 de junho de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15763"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015763
 

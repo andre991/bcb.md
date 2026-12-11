@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-99"
+id: "bcb:ato-do-presidente:99"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "99"
 titulo: "ATO-PRESI N. 000099"
-data_publicacao: "1994-10-11"
+data: "1994-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da COMMAN- DER - ADMINISTRADORA DE INVESTIMENTOS S/C LTDA. (CGC n. 62.570.700/0001-79), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=99"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-11"
 ementa: "I - decretar a liquidacao extrajudicial da COMMAN- DER - ADMINISTRADORA DE INVESTIMENTOS S/C LTDA. (CGC n. 62.570.700/0001-79), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=99"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000099
 

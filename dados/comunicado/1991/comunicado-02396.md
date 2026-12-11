@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2396"
+id: "bcb:comunicado:2396"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2396"
 titulo: "COMUNICADO N. 002396"
-data_publicacao: "1991-05-28"
+data: "1991-05-28"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2396"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-28"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2396"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002396
 

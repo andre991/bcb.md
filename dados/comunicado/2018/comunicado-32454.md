@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32454"
+id: "bcb:comunicado:32454"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32454"
 titulo: "Comunicado N° 32.454"
-data_publicacao: "2018-08-23"
+data: "2018-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do BRB-Banco de Brasília S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32454"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-08-23"
 ementa: "Divulga Declaração de Propósito de responsabilidade do BRB-Banco de Brasília S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32454"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.454
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-86"
+id: "bcb:circular:86"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "86"
 titulo: "Circular Nº 86"
-data_publicacao: "1967-04-11"
+data: "1967-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "ADMINISTRACAO DO MEIO CIRCULANTE (MECIR) - RECOLHIMENTO DAS CEDULAS DE CR$5,00, (CINCO CRUZEIROS) CR$2,00 (DOIS CRUZEIROS) E CR$1,00 CRUZEIRO QUE DEIXARAO DE CIRCULAR APOS 13/05/67 - SERAO RECOLHIDOS PELAS INSTITUCOES FINANCEIRAS, NOS TERMOS DA RESOLUCAO 47, DE 08/02/67 - SUBSTITUICAO PELAS CEDULAS E MOEDAS DE CRUZEIRO NOVO, INSTITUIDO PELA CIRCULAR 73, DE 09/02/67."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=86"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-04-11"
 ementa: "ADMINISTRACAO DO MEIO CIRCULANTE (MECIR) - RECOLHIMENTO DAS CEDULAS DE CR$5,00, (CINCO CRUZEIROS) CR$2,00 (DOIS CRUZEIROS) E CR$1,00 CRUZEIRO QUE DEIXARAO DE CIRCULAR APOS 13/05/67 - SERAO RECOLHIDOS PELAS INSTITUCOES FINANCEIRAS, NOS TERMOS DA RESOLUCAO 47, DE 08/02/67 - SUBSTITUICAO PELAS CEDULAS E MOEDAS DE CRUZEIRO NOVO, INSTITUIDO PELA CIRCULAR 73, DE 09/02/67."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=86"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 86
 

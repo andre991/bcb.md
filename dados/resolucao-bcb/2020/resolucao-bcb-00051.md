@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-51"
+id: "bcb:resolucao-bcb:51"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "51"
 titulo: "Resolução BCB N° 51"
-data_publicacao: "2020-12-16"
+data: "2020-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para autorização e cancelamento de autorização de débitos em conta."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=51"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-16"
 ementa: "Estabelece procedimentos para autorização e cancelamento de autorização de débitos em conta."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=51"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 51
 

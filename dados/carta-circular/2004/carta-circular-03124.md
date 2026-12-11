@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3124"
+id: "bcb:carta-circular:3124"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3124"
 titulo: "Carta Circular Nº 3.124"
-data_publicacao: "2004-03-15"
+data: "2004-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga instruções para o registro de operações e enquadramento de protocolos de intenções no Sistema de Registro de Operações com o Setor Público - Cadip, com base no disposto no art. 9º-C, da Resolução 2.827, de 2001, incluído pela Resolução 3.173, de 2004."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3124"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-03-15"
 ementa: "Divulga instruções para o registro de operações e enquadramento de protocolos de intenções no Sistema de Registro de Operações com o Setor Público - Cadip, com base no disposto no art. 9º-C, da Resolução 2.827, de 2001, incluído pela Resolução 3.173, de 2004."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3124"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.124
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1639"
+id: "bcb:resolucao:1639"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1639"
 titulo: "Resolução Nº 1.639"
-data_publicacao: "1989-09-08"
+data: "1989-09-08"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DA SAFRA CAFEEIRA 1989 1990 - APROVA OS VALORES BASICOS DE CUSTEIO (VBC), CONVERTIDOS EM BONUS DO TESOURO NACIONAL (BTN), BEM COMO O CALENDARIO DE LIBERACOES, A SER LIBERADO EM TRES PARCELAS E QUE PERMITA NA SEGUINTE SAFRA, FINANCIAMENTOS DE ESTOCAGEM DE CAFE, AO AMPARO DOS RECURSOS OBRIGATORIOS (MCR 6-2), RECURSOS LIVRES (MCR 3) E DA CADERNETA DE POUPANCA RURAL (MCR 6-4) - REVOGACAO DA RESOLUCAO 1497, DE 21/07/88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1639"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-09-08"
 ementa: "PLANO DA SAFRA CAFEEIRA 1989 1990 - APROVA OS VALORES BASICOS DE CUSTEIO (VBC), CONVERTIDOS EM BONUS DO TESOURO NACIONAL (BTN), BEM COMO O CALENDARIO DE LIBERACOES, A SER LIBERADO EM TRES PARCELAS E QUE PERMITA NA SEGUINTE SAFRA, FINANCIAMENTOS DE ESTOCAGEM DE CAFE, AO AMPARO DOS RECURSOS OBRIGATORIOS (MCR 6-2), RECURSOS LIVRES (MCR 3) E DA CADERNETA DE POUPANCA RURAL (MCR 6-4) - REVOGACAO DA RESOLUCAO 1497, DE 21/07/88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1639"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.639
 

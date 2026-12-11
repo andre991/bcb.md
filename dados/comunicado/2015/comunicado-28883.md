@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28883"
+id: "bcb:comunicado:28883"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28883"
 titulo: "Comunicado N° 28.883"
-data_publicacao: "2015-12-14"
+data: "2015-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28883"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-14"
 ementa: "Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28883"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.883
 

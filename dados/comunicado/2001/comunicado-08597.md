@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8597"
+id: "bcb:comunicado:8597"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8597"
 titulo: "COMUNICADO N. 008597"
-data_publicacao: "2001-07-03"
+data: "2001-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos a serem observados para realizacao de viagens de treinamento no ambito do PROAT."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8597"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-03"
 ementa: "Estabelece procedimentos a serem observados para realizacao de viagens de treinamento no ambito do PROAT."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8597"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008597
 

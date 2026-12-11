@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10036"
+id: "bcb:comunicado:10036"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10036"
 titulo: "COMUNICADO N. 010036"
-data_publicacao: "2002-09-06"
+data: "2002-09-06"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA NOMES APROVADOS DE PESSOAS ELEITAS PARA CARGOS DE ÓRGÃOS ESTATUTÁRIOS DE INSTITUICÕES FINANCEIRAS E DEMAIS SOCIEDADES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL DO BRASIL."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10036"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-06"
 ementa: "DIVULGA NOMES APROVADOS DE PESSOAS ELEITAS PARA CARGOS DE ÓRGÃOS ESTATUTÁRIOS DE INSTITUICÕES FINANCEIRAS E DEMAIS SOCIEDADES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL DO BRASIL."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10036"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010036
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43612"
+id: "bcb:comunicado:43612"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43612"
 titulo: "Comunicado N° 43.612"
-data_publicacao: "2025-08-05"
+data: "2025-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica atualização na versão 5.10 do Catálogo de Serviços do SFN, alterações no Dicionário de Domínios e na Relação de Códigos de Erro e disponibilização do domínio de sistema MES02 para testes de conectividade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43612"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-08-05"
 ementa: "Comunica atualização na versão 5.10 do Catálogo de Serviços do SFN, alterações no Dicionário de Domínios e na Relação de Códigos de Erro e disponibilização do domínio de sistema MES02 para testes de conectividade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43612"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.612
 

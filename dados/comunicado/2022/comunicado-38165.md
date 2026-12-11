@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38165"
+id: "bcb:comunicado:38165"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38165"
 titulo: "Comunicado N° 38.165"
-data_publicacao: "2022-01-10"
+data: "2022-01-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 7 de janeiro de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38165"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-01-10"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 7 de janeiro de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38165"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.165
 

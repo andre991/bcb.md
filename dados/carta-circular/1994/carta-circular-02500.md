@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2500"
+id: "bcb:carta-circular:2500"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2500"
 titulo: "Carta Circular Nº 2.500"
-data_publicacao: "1994-09-30"
+data: "1994-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Admite a utilizacao de indice alternativo para a apuracao das despesas a apropriar sobre depositos a prazo, para fins do preenchimento do demonstrativo de que trata a Carta-Circular n. 2.497, de 12.09.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2500"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-30"
 ementa: "Admite a utilizacao de indice alternativo para a apuracao das despesas a apropriar sobre depositos a prazo, para fins do preenchimento do demonstrativo de que trata a Carta-Circular n. 2.497, de 12.09.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2500"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.500
 

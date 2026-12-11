@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4771"
+id: "bcb:comunicado:4771"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4771"
 titulo: "COMUNICADO N. 004771"
-data_publicacao: "1995-09-13"
+data: "1995-09-13"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4771"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-13"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4771"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004771
 

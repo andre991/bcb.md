@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32676"
+id: "bcb:comunicado:32676"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32676"
 titulo: "Comunicado N° 32.676"
-data_publicacao: "2018-10-16"
+data: "2018-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32676"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-10-16"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32676"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.676
 

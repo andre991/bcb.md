@@ -1,15 +1,20 @@
 ---
-id: "resolucao-674"
+id: "bcb:resolucao:674"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "674"
 titulo: "Resolução Nº 674"
-data_publicacao: "1981-01-22"
+data: "1981-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO (PRODUEX)- REFORMULACAO - REVOGACAO DA RESOLUCAO 602, DE 05/03/80, 641, DE 22/10/80 E DO ITEM III DA RESOLUCAO 330, DE 16/07/75, BEM COMO DOS CUSTOS A QUE ALUDE O ITEM I-D-1 DA RESOLUCAO 671, DE 17/12/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=674"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-01-22"
 ementa: "PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO (PRODUEX)- REFORMULACAO - REVOGACAO DA RESOLUCAO 602, DE 05/03/80, 641, DE 22/10/80 E DO ITEM III DA RESOLUCAO 330, DE 16/07/75, BEM COMO DOS CUSTOS A QUE ALUDE O ITEM I-D-1 DA RESOLUCAO 671, DE 17/12/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=674"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 674
 

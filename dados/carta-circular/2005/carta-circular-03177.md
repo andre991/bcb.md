@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3177"
+id: "bcb:carta-circular:3177"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3177"
 titulo: "Carta Circular Nº 3.177"
-data_publicacao: "2005-03-23"
+data: "2005-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga recomendação referente a operações ou propostas envolvendo países não cooperantes quanto à prevenção e lavagem de dinheiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3177"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-23"
 ementa: "Divulga recomendação referente a operações ou propostas envolvendo países não cooperantes quanto à prevenção e lavagem de dinheiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3177"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.177
 

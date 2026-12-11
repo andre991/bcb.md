@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37223"
+id: "bcb:comunicado:37223"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37223"
 titulo: "Comunicado N° 37.223"
-data_publicacao: "2021-06-02"
+data: "2021-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para conclusão de inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37223"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-02"
 ementa: "Prorroga o prazo para conclusão de inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37223"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.223
 

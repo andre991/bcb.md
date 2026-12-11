@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18484"
+id: "bcb:comunicado:18484"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18484"
 titulo: "COMUNICADO N. 018484"
-data_publicacao: "2009-05-20"
+data: "2009-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Ética Corretora de Câmbio Ltda. e de pretendente a cargo na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18484"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-05-20"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Ética Corretora de Câmbio Ltda. e de pretendente a cargo na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18484"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018484
 

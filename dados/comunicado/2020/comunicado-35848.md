@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35848"
+id: "bcb:comunicado:35848"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35848"
 titulo: "Comunicado N° 35.848"
-data_publicacao: "2020-06-25"
+data: "2020-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35848"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-25"
 ementa: "Divulga o resultado de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35848"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.848
 

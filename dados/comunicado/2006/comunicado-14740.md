@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14740"
+id: "bcb:comunicado:14740"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14740"
 titulo: "COMUNICADO N. 014740"
-data_publicacao: "2006-08-03"
+data: "2006-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Fidis de Investimento S/A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14740"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-08-03"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Fidis de Investimento S/A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14740"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014740
 

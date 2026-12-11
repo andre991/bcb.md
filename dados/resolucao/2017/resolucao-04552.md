@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4552"
+id: "bcb:resolucao:4552"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4552"
 titulo: "Resolução N° 4.552"
-data_publicacao: "2017-01-26"
+data: "2017-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina a utilização de repasse interfinanceiro para fins de cumprimento das exigibilidades do crédito rural e altera condições para a realização de Depósito Interfinanceiro Vinculado ao Crédito Rural (DIR) entre instituições financeiras integrantes de sistemas cooperativos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4552"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-01-26"
 ementa: "Disciplina a utilização de repasse interfinanceiro para fins de cumprimento das exigibilidades do crédito rural e altera condições para a realização de Depósito Interfinanceiro Vinculado ao Crédito Rural (DIR) entre instituições financeiras integrantes de sistemas cooperativos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4552"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.552
 

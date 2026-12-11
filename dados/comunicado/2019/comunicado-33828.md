@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33828"
+id: "bcb:comunicado:33828"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33828"
 titulo: "Comunicado N° 33.828"
-data_publicacao: "2019-07-08"
+data: "2019-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco GMAC S.A. e da GMAC Administradora de Consórcios Ltda."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33828"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-07-08"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco GMAC S.A. e da GMAC Administradora de Consórcios Ltda."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33828"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.828
 

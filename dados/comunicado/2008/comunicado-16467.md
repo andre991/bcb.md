@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16467"
+id: "bcb:comunicado:16467"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16467"
 titulo: "COMUNICADO N. 016467"
-data_publicacao: "2008-01-25"
+data: "2008-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Recomenda às administradoras de consórcio a observância de controles e procedimentos para o pagamento de recursos não procurados a consorciados ou participantes excluídos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16467"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-01-25"
 ementa: "Recomenda às administradoras de consórcio a observância de controles e procedimentos para o pagamento de recursos não procurados a consorciados ou participantes excluídos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16467"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016467
 

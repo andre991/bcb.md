@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-537"
+id: "bcb:resolucao-bcb:537"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "537"
 titulo: "Resolução BCB N° 537"
-data_publicacao: "2025-12-16"
+data: "2025-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Constitui o Subcomitê de Diversidade, Equidade e Inclusão – Codei do Banco Central do Brasil e aprova seu regulamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=537"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-16"
 ementa: "Constitui o Subcomitê de Diversidade, Equidade e Inclusão – Codei do Banco Central do Brasil e aprova seu regulamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=537"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 537
 

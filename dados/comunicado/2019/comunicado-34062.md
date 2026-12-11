@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34062"
+id: "bcb:comunicado:34062"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34062"
 titulo: "Comunicado N° 34.062"
-data_publicacao: "2019-08-26"
+data: "2019-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o lançamento de moeda comemorativa bimetálica, em alusão aos 25 Anos do Real."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34062"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-26"
 ementa: "Divulga o lançamento de moeda comemorativa bimetálica, em alusão aos 25 Anos do Real."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34062"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.062
 

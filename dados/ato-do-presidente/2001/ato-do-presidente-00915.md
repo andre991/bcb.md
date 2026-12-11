@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-915"
+id: "bcb:ato-do-presidente:915"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "915"
 titulo: "ATO-PRESI N. 000915"
-data_publicacao: "2001-03-28"
+data: "2001-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "I _ decretar, por extensao, a liquidacao extrajudicial da ARAUCARIA CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS S.A. (CNPJ 81.742.017/0001-16), com sede em Curitiba (PR);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=915"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-28"
 ementa: "I _ decretar, por extensao, a liquidacao extrajudicial da ARAUCARIA CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS S.A. (CNPJ 81.742.017/0001-16), com sede em Curitiba (PR);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=915"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000915
 

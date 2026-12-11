@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6453"
+id: "bcb:comunicado:6453"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6453"
 titulo: "COMUNICADO N. 006453"
-data_publicacao: "1998-11-06"
+data: "1998-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Comunicado no. 3853, de 26.04.94."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6453"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-11-06"
 ementa: "Altera o Comunicado no. 3853, de 26.04.94."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6453"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006453
 

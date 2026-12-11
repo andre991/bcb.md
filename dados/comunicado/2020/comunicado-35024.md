@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35024"
+id: "bcb:comunicado:35024"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35024"
 titulo: "Comunicado N° 35.024"
-data_publicacao: "2020-01-13"
+data: "2020-01-13"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a publicação do documento FAQ - Perguntas frequentes, referente à Central de Demonstrações Financeiras do Sistema Financeiro Nacional, de que tratam a Circular nº 3.964, de 25 de setembro de 2019 e a Carta Circular nº 3.981, de 25 de outubro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35024"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-01-13"
 ementa: "Comunica a publicação do documento FAQ - Perguntas frequentes, referente à Central de Demonstrações Financeiras do Sistema Financeiro Nacional, de que tratam a Circular nº 3.964, de 25 de setembro de 2019 e a Carta Circular nº 3.981, de 25 de outubro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35024"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.024
 

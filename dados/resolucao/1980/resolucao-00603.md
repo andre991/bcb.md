@@ -1,15 +1,20 @@
 ---
-id: "resolucao-603"
+id: "bcb:resolucao:603"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "603"
 titulo: "Resolução Nº 603"
-data_publicacao: "1980-03-05"
+data: "1980-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO SOBRE MATERIAS TEXTEIS E SUAS OBRAS, OBRAS DE COURO, BORRACHA, PLASTICO E OUTRAS E SOBRE ROUPAS DE COURO PARA HOMENS E MENINOS, EXPORTADAS PARA OS ESTADOS UNIDOS DA AMERICA - REDUCAO DA ALIQUOTA - ALTERACAO DO ITEM I DA RESOLUCAO 599, DE 24/01/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=603"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-03-05"
 ementa: "IMPOSTO DE EXPORTACAO SOBRE MATERIAS TEXTEIS E SUAS OBRAS, OBRAS DE COURO, BORRACHA, PLASTICO E OUTRAS E SOBRE ROUPAS DE COURO PARA HOMENS E MENINOS, EXPORTADAS PARA OS ESTADOS UNIDOS DA AMERICA - REDUCAO DA ALIQUOTA - ALTERACAO DO ITEM I DA RESOLUCAO 599, DE 24/01/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=603"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 603
 

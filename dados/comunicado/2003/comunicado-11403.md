@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11403"
+id: "bcb:comunicado:11403"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11403"
 titulo: "COMUNICADO N. 011403"
-data_publicacao: "2003-09-10"
+data: "2003-09-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteração na relação de agências de turismo e meios de hospedagem de turismo credenciados a operar no mercado de câmbio de taxas flutuantes."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11403"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-09-10"
 ementa: "Divulga alteração na relação de agências de turismo e meios de hospedagem de turismo credenciados a operar no mercado de câmbio de taxas flutuantes."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11403"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011403
 

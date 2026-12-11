@@ -1,15 +1,20 @@
 ---
-id: "circular-46"
+id: "bcb:circular:46"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "46"
 titulo: "Circular Nº 46"
-data_publicacao: "1966-07-11"
+data: "1966-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas sobre a liberação dos recolhimentos compulsórios a que os bancos comerciais estão sujeitos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=46"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-07-11"
 ementa: "Baixa normas sobre a liberação dos recolhimentos compulsórios a que os bancos comerciais estão sujeitos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=46"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 46
 

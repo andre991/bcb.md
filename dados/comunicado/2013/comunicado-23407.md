@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23407"
+id: "bcb:comunicado:23407"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23407"
 titulo: "Comunicado Nº 23.407"
-data_publicacao: "2013-01-25"
+data: "2013-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 21 de fevereiro de 2013, a autorização para operar no mercado de câmbio detida pela Jaguarão Turismo e Câmbio Ltda. perderá a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23407"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-25"
 ementa: "Divulga que, em 21 de fevereiro de 2013, a autorização para operar no mercado de câmbio detida pela Jaguarão Turismo e Câmbio Ltda. perderá a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23407"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.407
 

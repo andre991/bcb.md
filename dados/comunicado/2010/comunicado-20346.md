@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20346"
+id: "bcb:comunicado:20346"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20346"
 titulo: "COMUNICADO N. 020346"
-data_publicacao: "2010-11-26"
+data: "2010-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a integrar o grupo de controle societário do BANCO FICSA S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20346"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-26"
 ementa: "Divulga Declaração de Propósito de pretendente a integrar o grupo de controle societário do BANCO FICSA S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20346"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020346
 

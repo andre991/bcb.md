@@ -1,15 +1,20 @@
 ---
-id: "circular-4003"
+id: "bcb:circular:4003"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "4003"
 titulo: "Circular N° 4.003"
-data_publicacao: "2020-04-16"
+data: "2020-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.930, de 14 de fevereiro de 2019, que dispõe sobre a divulgação do Relatório de Pilar 3."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4003"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-16"
 ementa: "Altera a Circular nº 3.930, de 14 de fevereiro de 2019, que dispõe sobre a divulgação do Relatório de Pilar 3."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4003"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 4.003
 

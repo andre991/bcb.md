@@ -1,15 +1,20 @@
 ---
-id: "resolucao-756"
+id: "bcb:resolucao:756"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "756"
 titulo: "Resolução Nº 756"
-data_publicacao: "1982-08-12"
+data: "1982-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS DE INVESTIMENTO E BANCOS COMERCIAIS - LIMITACAO DA APLICACAO EM DEBENTURES CONVERSIVEIS OU NAO EM ACOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=756"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-08-12"
 ementa: "BANCOS DE INVESTIMENTO E BANCOS COMERCIAIS - LIMITACAO DA APLICACAO EM DEBENTURES CONVERSIVEIS OU NAO EM ACOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=756"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 756
 

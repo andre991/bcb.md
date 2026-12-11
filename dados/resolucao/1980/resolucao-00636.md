@@ -1,15 +1,20 @@
 ---
-id: "resolucao-636"
+id: "bcb:resolucao:636"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "636"
 titulo: "Resolução Nº 636"
-data_publicacao: "1980-08-27"
+data: "1980-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - ALIQUOTAS - SUBSTITUI A RELACAO ANEXA A DIVULGADA PELA RESOLUCAO 631, DE 23/07/80. A PARTIR DA VIGENCIA DA PRESENTE RESOLUCAO APLICAR-SE-A AS NOVAS ALIQUOTAS PARA AS EXPORTACOES AO AMPARO DE GUIAS EMITIDAS PELA CACEX APOS ESTA DATA - REVOGACAO DA RESOLUCAO 631, DE 23/07/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=636"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-08-27"
 ementa: "IMPOSTO DE EXPORTACAO - ALIQUOTAS - SUBSTITUI A RELACAO ANEXA A DIVULGADA PELA RESOLUCAO 631, DE 23/07/80. A PARTIR DA VIGENCIA DA PRESENTE RESOLUCAO APLICAR-SE-A AS NOVAS ALIQUOTAS PARA AS EXPORTACOES AO AMPARO DE GUIAS EMITIDAS PELA CACEX APOS ESTA DATA - REVOGACAO DA RESOLUCAO 631, DE 23/07/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=636"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 636
 

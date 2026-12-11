@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25845"
+id: "bcb:comunicado:25845"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25845"
 titulo: "Comunicado Nº 25.845"
-data_publicacao: "2014-05-14"
+data: "2014-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Opportunity de Investimento S.A. e Opportunity Distribuidora de Títulos e Valores mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25845"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-05-14"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Opportunity de Investimento S.A. e Opportunity Distribuidora de Títulos e Valores mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25845"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.845
 

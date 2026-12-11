@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5347"
+id: "bcb:comunicado:5347"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5347"
 titulo: "COMUNICADO N. 005347"
-data_publicacao: "1996-10-25"
+data: "1996-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 24 de outubro de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5347"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-10-25"
 ementa: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 24 de outubro de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5347"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005347
 

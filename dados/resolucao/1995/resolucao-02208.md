@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2208"
+id: "bcb:resolucao:2208"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2208"
 titulo: "Resolução Nº 2.208"
-data_publicacao: "1995-11-03"
+data: "1995-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Institui Programa de Estímulo à Reestruturação e ao Fortalecimento do Sistema Financeiro Nacional (PROER)"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2208"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-11-03"
 ementa: "Institui Programa de Estímulo à Reestruturação e ao Fortalecimento do Sistema Financeiro Nacional (PROER)"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2208"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.208
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2968"
+id: "bcb:carta-circular:2968"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2968"
 titulo: "Carta Circular Nº 2.968"
-data_publicacao: "2001-07-26"
+data: "2001-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a remessa das informações relativas à Circular nº 2.466, de 18.08.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2968"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-26"
 ementa: "Esclarece sobre a remessa das informações relativas à Circular nº 2.466, de 18.08.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2968"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.968
 

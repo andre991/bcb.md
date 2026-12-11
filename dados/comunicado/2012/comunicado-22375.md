@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22375"
+id: "bcb:comunicado:22375"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22375"
 titulo: "Comunicado Nº 22.375"
-data_publicacao: "2012-04-30"
+data: "2012-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 28 de maio de 2012, a autorização para operar no mercado de câmbio detida pela Party Tour 1 - Câmbio e Turismo Ltda. perderá a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22375"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-30"
 ementa: "Divulga que, em 28 de maio de 2012, a autorização para operar no mercado de câmbio detida pela Party Tour 1 - Câmbio e Turismo Ltda. perderá a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22375"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.375
 

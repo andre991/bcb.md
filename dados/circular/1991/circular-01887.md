@@ -1,15 +1,20 @@
 ---
-id: "circular-1887"
+id: "bcb:circular:1887"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1887"
 titulo: "Circular Nº 1.887"
-data_publicacao: "1991-02-02"
+data: "1991-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "ASSISTENCIA FINANCEIRA - ALTERACAO DOS CUSTOS DO EMPRESTIMO DE RECUPERACAO FINANCEIRA QUE PASSARAO A SER CALCULADOS COM BASE NA TAXA REFERENCIAL DE TITULOS FEDERAIS (TRTF), ACRESCIDOS DE TAXA DE JUROS PROGRESSIVA, DE ACORDO COM O PRAZO DE UTILIZACAO DO EMPRESTIMO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1887"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-02"
 ementa: "ASSISTENCIA FINANCEIRA - ALTERACAO DOS CUSTOS DO EMPRESTIMO DE RECUPERACAO FINANCEIRA QUE PASSARAO A SER CALCULADOS COM BASE NA TAXA REFERENCIAL DE TITULOS FEDERAIS (TRTF), ACRESCIDOS DE TAXA DE JUROS PROGRESSIVA, DE ACORDO COM O PRAZO DE UTILIZACAO DO EMPRESTIMO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1887"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.887
 

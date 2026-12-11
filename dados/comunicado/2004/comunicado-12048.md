@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12048"
+id: "bcb:comunicado:12048"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12048"
 titulo: "COMUNICADO N. 012048"
-data_publicacao: "2004-04-16"
+data: "2004-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Banespa S.A. Corretora de Câmbio e Títulos e Santander Brasil S.A. Corretora de Câmbio e Valores Mobiliários"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12048"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-04-16"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Banespa S.A. Corretora de Câmbio e Títulos e Santander Brasil S.A. Corretora de Câmbio e Valores Mobiliários"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12048"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012048
 

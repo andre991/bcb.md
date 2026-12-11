@@ -1,15 +1,20 @@
 ---
-id: "circular-2746"
+id: "bcb:circular:2746"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2746"
 titulo: "Circular Nº 2.746"
-data_publicacao: "1997-03-20"
+data: "1997-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para o reconhecimento e para o registro contábil de créditos tributários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2746"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-03-20"
 ementa: "Estabelece procedimentos para o reconhecimento e para o registro contábil de créditos tributários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2746"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.746
 

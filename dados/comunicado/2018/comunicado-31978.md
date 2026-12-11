@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31978"
+id: "bcb:comunicado:31978"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31978"
 titulo: "Comunicado N° 31.978"
-data_publicacao: "2018-05-04"
+data: "2018-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Pentágono S.A. Distribuidora de Títulos e Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31978"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-04"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Pentágono S.A. Distribuidora de Títulos e Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31978"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.978
 

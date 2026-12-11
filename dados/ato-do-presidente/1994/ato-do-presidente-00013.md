@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-13"
+id: "bcb:ato-do-presidente:13"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "13"
 titulo: "ATO-PRESI N. 000013"
-data_publicacao: "1994-03-22"
+data: "1994-03-22"
 orgao: "Banco Central do Brasil"
+resumo: "dispensar o Sr. NICOLINO RODRIGUES DOS SANTOS FILHO das funcoes de liquidante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=13"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-22"
 ementa: "dispensar o Sr. NICOLINO RODRIGUES DOS SANTOS FILHO das funcoes de liquidante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=13"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000013
 

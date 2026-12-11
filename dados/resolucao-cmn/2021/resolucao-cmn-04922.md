@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4922"
+id: "bcb:resolucao-cmn:4922"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4922"
 titulo: "Resolução CMN N° 4.922"
-data_publicacao: "2021-06-24"
+data: "2021-06-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta os preços de referência de produtos agrícolas, da pesca e da aquicultura."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4922"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-24"
 ementa: "Ajusta os preços de referência de produtos agrícolas, da pesca e da aquicultura."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4922"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.922
 

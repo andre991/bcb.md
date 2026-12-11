@@ -1,15 +1,20 @@
 ---
-id: "circular-3557"
+id: "bcb:circular:3557"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3557"
 titulo: "Circular Nº 3.557"
-data_publicacao: "2011-09-01"
+data: "2011-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivos relativos ao Redesconto do Banco Central presentes no regulamento anexo à Circular nº 3.105, de 5 de abril de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3557"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-01"
 ementa: "Altera dispositivos relativos ao Redesconto do Banco Central presentes no regulamento anexo à Circular nº 3.105, de 5 de abril de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3557"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.557
 

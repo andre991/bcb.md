@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35629"
+id: "bcb:comunicado:35629"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35629"
 titulo: "Comunicado N° 35.629"
-data_publicacao: "2020-05-05"
+data: "2020-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 1, 2, 3 e 4 de maio de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35629"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-05"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 1, 2, 3 e 4 de maio de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35629"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.629
 

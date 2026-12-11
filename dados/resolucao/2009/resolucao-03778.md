@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3778"
+id: "bcb:resolucao:3778"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3778"
 titulo: "Resolução Nº 3.778"
-data_publicacao: "2009-08-26"
+data: "2009-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Acrescenta § 7º ao art. 9º-J da Resolução nº 2.827, de 30 de março de 2001, que estabelece linha de financiamento do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), para contratação de operações de crédito no âmbito do Programa Caminho da Escola."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3778"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-08-26"
 ementa: "Acrescenta § 7º ao art. 9º-J da Resolução nº 2.827, de 30 de março de 2001, que estabelece linha de financiamento do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), para contratação de operações de crédito no âmbito do Programa Caminho da Escola."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3778"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.778
 

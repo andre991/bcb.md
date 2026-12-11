@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33580"
+id: "bcb:comunicado:33580"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33580"
 titulo: "Comunicado N° 33.580"
-data_publicacao: "2019-05-17"
+data: "2019-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic, para fins de rolagem do vencimento de 4/6/2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33580"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-05-17"
 ementa: "Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic, para fins de rolagem do vencimento de 4/6/2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33580"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.580
 

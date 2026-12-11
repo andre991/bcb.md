@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29126"
+id: "bcb:comunicado:29126"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29126"
 titulo: "Comunicado N° 29.126"
-data_publicacao: "2016-02-22"
+data: "2016-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Citibank S.A. e Citibank Leasing S.A. - Arrendamento Mercantil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29126"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-02-22"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Citibank S.A. e Citibank Leasing S.A. - Arrendamento Mercantil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29126"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.126
 

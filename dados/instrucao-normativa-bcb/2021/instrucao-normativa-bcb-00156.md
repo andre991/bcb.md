@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-156"
+id: "bcb:instrucao-normativa-bcb:156"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "156"
 titulo: "Instrução Normativa BCB N° 156"
-data_publicacao: "2021-09-29"
+data: "2021-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 114, de 15 de junho de 2021, que estabelece os procedimentos operacionais necessários, quanto à forma e ao prazo, de remessa das informações de que trata o art. 1º da Resolução BCB nº 74, de 23 de fevereiro de 2021, com a redação dada pela Resolução BCB nº 101, de 2 de junho de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=156"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-29"
 ementa: "Altera a Instrução Normativa BCB nº 114, de 15 de junho de 2021, que estabelece os procedimentos operacionais necessários, quanto à forma e ao prazo, de remessa das informações de que trata o art. 1º da Resolução BCB nº 74, de 23 de fevereiro de 2021, com a redação dada pela Resolução BCB nº 101, de 2 de junho de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=156"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 156
 

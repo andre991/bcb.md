@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14402"
+id: "bcb:comunicado:14402"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14402"
 titulo: "COMUNICADO N. 014402"
-data_publicacao: "2006-04-19"
+data: "2006-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Cooperativo Sicredi S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14402"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-04-19"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Cooperativo Sicredi S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14402"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014402
 

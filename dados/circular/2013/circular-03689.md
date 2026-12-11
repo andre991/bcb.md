@@ -1,15 +1,20 @@
 ---
-id: "circular-3689"
+id: "bcb:circular:3689"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3689"
 titulo: "Circular Nº 3.689"
-data_publicacao: "2013-12-16"
+data: "2013-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta, no âmbito do Banco Central do Brasil, as disposições sobre o capital estrangeiro no País e sobre o capital brasileiro no exterior."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3689"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-16"
 ementa: "Regulamenta, no âmbito do Banco Central do Brasil, as disposições sobre o capital estrangeiro no País e sobre o capital brasileiro no exterior."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3689"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.689
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24732"
+id: "bcb:comunicado:24732"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24732"
 titulo: "Comunicado Nº 24.732"
-data_publicacao: "2013-10-25"
+data: "2013-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 14 de novembro de 2013, a autorização para operar no mercado de câmbio detida pela Golden Tour International Turismo e Câmbio Ltda. perderá a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24732"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-10-25"
 ementa: "Divulga que, em 14 de novembro de 2013, a autorização para operar no mercado de câmbio detida pela Golden Tour International Turismo e Câmbio Ltda. perderá a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24732"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.732
 

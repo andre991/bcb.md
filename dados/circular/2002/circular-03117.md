@@ -1,15 +1,20 @@
 ---
-id: "circular-3117"
+id: "bcb:circular:3117"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3117"
 titulo: "Circular Nº 3.117"
-data_publicacao: "2002-04-18"
+data: "2002-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece a possibilidade de o Banco Central do Brasil conceder prazo adicional, a câmara ou a prestador de serviços de compensação e de liquidação já em funcionamento, para adequação aos princípios estabelecidos pela Resolução 2.882, de 2001, ou para comprovação de capacitação tecnológica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3117"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-18"
 ementa: "Estabelece a possibilidade de o Banco Central do Brasil conceder prazo adicional, a câmara ou a prestador de serviços de compensação e de liquidação já em funcionamento, para adequação aos princípios estabelecidos pela Resolução 2.882, de 2001, ou para comprovação de capacitação tecnológica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3117"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.117
 

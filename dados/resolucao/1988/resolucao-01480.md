@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1480"
+id: "bcb:resolucao:1480"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1480"
 titulo: "Resolução Nº 1.480"
-data_publicacao: "1988-05-10"
+data: "1988-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre medidas de apoio destinadas a contemplar os produtores rurais prejudicados pela estiagem, em microrregiões dos Estados da Região Sul do País, na safra de 1987/1988."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1480"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-05-10"
 ementa: "Dispõe sobre medidas de apoio destinadas a contemplar os produtores rurais prejudicados pela estiagem, em microrregiões dos Estados da Região Sul do País, na safra de 1987/1988."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1480"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.480
 

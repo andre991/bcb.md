@@ -1,15 +1,20 @@
 ---
-id: "circular-761"
+id: "bcb:circular:761"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "761"
 titulo: "Circular Nº 761"
-data_publicacao: "1983-01-26"
+data: "1983-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA A CONSTITUICAO DE \"GRUPO DE TRABALHO\" COM A PARTICIPACAO DO BCB, BANCO DO BRASIL, BANCO NACIONAL DE CREDITO COOPERATIVO E INCRA, PARA EXAMINAR A SITUACAO DE ENDIVIDAMENTO DE COOPERATIVAS DE PRODUTORES RURAIS E PROPOR AS MEDIDAS NECESSARIAS A SUA RECUPERACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=761"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-01-26"
 ementa: "COMUNICA A CONSTITUICAO DE \"GRUPO DE TRABALHO\" COM A PARTICIPACAO DO BCB, BANCO DO BRASIL, BANCO NACIONAL DE CREDITO COOPERATIVO E INCRA, PARA EXAMINAR A SITUACAO DE ENDIVIDAMENTO DE COOPERATIVAS DE PRODUTORES RURAIS E PROPOR AS MEDIDAS NECESSARIAS A SUA RECUPERACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=761"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 761
 

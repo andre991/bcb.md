@@ -1,15 +1,20 @@
 ---
-id: "circular-2519"
+id: "bcb:circular:2519"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2519"
 titulo: "Circular Nº 2.519"
-data_publicacao: "1994-12-15"
+data: "1994-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivos dos Regulamentos anexos às Circulares nºs 2.209, de 05.08.92, e 2.420, de 29.04.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2519"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-15"
 ementa: "Altera dispositivos dos Regulamentos anexos às Circulares nºs 2.209, de 05.08.92, e 2.420, de 29.04.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2519"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.519
 

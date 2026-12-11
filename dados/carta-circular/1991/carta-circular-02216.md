@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2216"
+id: "bcb:carta-circular:2216"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2216"
 titulo: "Carta Circular Nº 2.216"
-data_publicacao: "1991-09-05"
+data: "1991-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PROCEDIMENTOS PARA A CONTRATACAO DE CAMBIO DE IMPORTACAO NA FORMA DA CIRCULAR N. 2.033, DE 05.09.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2216"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-09-05"
 ementa: "ESTABELECE PROCEDIMENTOS PARA A CONTRATACAO DE CAMBIO DE IMPORTACAO NA FORMA DA CIRCULAR N. 2.033, DE 05.09.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2216"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.216
 

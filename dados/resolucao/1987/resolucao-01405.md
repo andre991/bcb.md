@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1405"
+id: "bcb:resolucao:1405"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1405"
 titulo: "Resolução Nº 1.405"
-data_publicacao: "1987-10-29"
+data: "1987-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "MEDIDAS EMERGENCIAIS DE AMPARO A LAVOURA CACAUEIRA - DETERMINA A PRORROGACAO DOS SALDOS DEVEDORES DE CREDITO RURAL DE CUSTEIO (SAFRA 1987 / 1988) E INVESTIMENTO RELATIVOS AS LAVOURAS DE CANA DOS ESTADOS DA BAHIA E DO ESPIRITO SANTO ATINGIDAS PELA ESTIAGEM, MEDIANTE EXAME DE CADA CASO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1405"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-10-29"
 ementa: "MEDIDAS EMERGENCIAIS DE AMPARO A LAVOURA CACAUEIRA - DETERMINA A PRORROGACAO DOS SALDOS DEVEDORES DE CREDITO RURAL DE CUSTEIO (SAFRA 1987 / 1988) E INVESTIMENTO RELATIVOS AS LAVOURAS DE CANA DOS ESTADOS DA BAHIA E DO ESPIRITO SANTO ATINGIDAS PELA ESTIAGEM, MEDIANTE EXAME DE CADA CASO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1405"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.405
 

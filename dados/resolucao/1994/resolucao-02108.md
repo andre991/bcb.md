@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2108"
+id: "bcb:resolucao:2108"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2108"
 titulo: "Resolução Nº 2.108"
-data_publicacao: "1994-09-12"
+data: "1994-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a aplicação de disponibilidades das entidades da Administração Federal Indireta e das fundações supervisionadas pela União."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2108"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-12"
 ementa: "Dispõe sobre a aplicação de disponibilidades das entidades da Administração Federal Indireta e das fundações supervisionadas pela União."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2108"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.108
 

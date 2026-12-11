@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41087"
+id: "bcb:comunicado:41087"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41087"
 titulo: "Comunicado N° 41.087"
-data_publicacao: "2024-01-03"
+data: "2024-01-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 30 e 31 de dezembro de 2023 e 1 e 2 de janeiro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41087"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-01-03"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 30 e 31 de dezembro de 2023 e 1 e 2 de janeiro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41087"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.087
 

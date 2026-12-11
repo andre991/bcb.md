@@ -1,15 +1,20 @@
 ---
-id: "circular-3709"
+id: "bcb:circular:3709"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3709"
 titulo: "Circular Nº 3.709"
-data_publicacao: "2014-07-18"
+data: "2014-07-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.282, de 28 de abril de 2005, que estabelece prazo para o registro de títulos e valores mobiliários e dispõe sobre a remessa de informações pelos sistemas de registro e de liquidação financeira, nos termos previstos na Resolução nº 3.272, de 24 de março de 2005."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3709"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-07-18"
 ementa: "Altera a Circular nº 3.282, de 28 de abril de 2005, que estabelece prazo para o registro de títulos e valores mobiliários e dispõe sobre a remessa de informações pelos sistemas de registro e de liquidação financeira, nos termos previstos na Resolução nº 3.272, de 24 de março de 2005."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3709"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.709
 

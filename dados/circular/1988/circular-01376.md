@@ -1,15 +1,20 @@
 ---
-id: "circular-1376"
+id: "bcb:circular:1376"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1376"
 titulo: "Circular Nº 1.376"
-data_publicacao: "1988-11-11"
+data: "1988-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "Altera Circular nº 1.342/1988, item 1, alínea “c”, que trata da reavaliação de bens do ativo de instituição financeira e demais entidades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1376"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-11-11"
 ementa: "Altera Circular nº 1.342/1988, item 1, alínea “c”, que trata da reavaliação de bens do ativo de instituição financeira e demais entidades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1376"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.376
 

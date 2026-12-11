@@ -1,14 +1,18 @@
 ---
-id: "comunicado-21482"
+id: "bcb:comunicado:21482"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21482"
 titulo: "COMUNICADO N. 021482"
-data_publicacao: "2011-09-14"
+data: "2011-09-14"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21482"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-14"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21482"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021482
 

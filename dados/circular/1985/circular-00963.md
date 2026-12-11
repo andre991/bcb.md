@@ -1,15 +1,20 @@
 ---
-id: "circular-963"
+id: "bcb:circular:963"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "963"
 titulo: "Circular Nº 963"
-data_publicacao: "1985-10-02"
+data: "1985-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "PROCEDIMENTOS DE CONTROLE INTERNO DE TITULOS DE RENDA FIXA - DISPOSICAO DA RESOLUCAO 981, DE 13/12/84."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=963"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-10-02"
 ementa: "PROCEDIMENTOS DE CONTROLE INTERNO DE TITULOS DE RENDA FIXA - DISPOSICAO DA RESOLUCAO 981, DE 13/12/84."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=963"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 963
 

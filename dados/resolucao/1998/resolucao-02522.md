@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2522"
+id: "bcb:resolucao:2522"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2522"
 titulo: "Resolução Nº 2.522"
-data_publicacao: "1998-07-16"
+data: "1998-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a participação das instituições e dos investidores institucionais que especifica em processos de privatização da União."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2522"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-07-16"
 ementa: "Dispõe sobre a participação das instituições e dos investidores institucionais que especifica em processos de privatização da União."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2522"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.522
 

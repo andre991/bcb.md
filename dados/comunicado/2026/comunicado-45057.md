@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45057"
+id: "bcb:comunicado:45057"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45057"
 titulo: "Comunicado N° 45.057"
-data_publicacao: "2026-04-13"
+data: "2026-04-13"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica procedimentos e prazos para a versão 5.13, ordinária, do Catálogo de Serviços do SFN."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45057"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-13"
 ementa: "Comunica procedimentos e prazos para a versão 5.13, ordinária, do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45057"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.057
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-493"
+id: "bcb:ato-de-diretor:493"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "493"
 titulo: "Ato de Diretor Nº 493"
-data_publicacao: "2013-07-04"
+data: "2013-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "Substitui função e nomeia membro da Comissão de Inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=493"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-07-04"
 ementa: "Substitui função e nomeia membro da Comissão de Inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=493"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor Nº 493
 

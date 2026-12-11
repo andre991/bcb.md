@@ -1,15 +1,20 @@
 ---
-id: "circular-2170"
+id: "bcb:circular:2170"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2170"
 titulo: "Circular Nº 2.170"
-data_publicacao: "1992-04-30"
+data: "1992-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90 - DEFINE OS PAGAMENTOS E RECEBIMENTOS EM MOEDA ESTRANGEIRA PASSÍVEIS DE PROTEÇÃO CONTRA O RISCO DE VARIAÇÃO DE TAXAS DE JUROS E AS MODALIDADES DAS OPERAÇÕES DESTINADAS A ESSA PROTEÇÃO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2170"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-04-30"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90 - DEFINE OS PAGAMENTOS E RECEBIMENTOS EM MOEDA ESTRANGEIRA PASSÍVEIS DE PROTEÇÃO CONTRA O RISCO DE VARIAÇÃO DE TAXAS DE JUROS E AS MODALIDADES DAS OPERAÇÕES DESTINADAS A ESSA PROTEÇÃO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2170"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.170
 

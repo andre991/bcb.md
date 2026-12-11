@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2262"
+id: "bcb:comunicado:2262"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2262"
 titulo: "COMUNICADO N. 002262"
-data_publicacao: "1990-12-20"
+data: "1990-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "PRESTA ESCLARECIMENTOS SOBRE O LIMITE DE RISCO PREVISTO NO MCR 7-2-7."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2262"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-20"
 ementa: "PRESTA ESCLARECIMENTOS SOBRE O LIMITE DE RISCO PREVISTO NO MCR 7-2-7."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2262"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002262
 

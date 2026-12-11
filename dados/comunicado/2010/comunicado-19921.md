@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19921"
+id: "bcb:comunicado:19921"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19921"
 titulo: "COMUNICADO N. 019921"
-data_publicacao: "2010-07-15"
+data: "2010-07-15"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19921"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-15"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19921"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019921
 

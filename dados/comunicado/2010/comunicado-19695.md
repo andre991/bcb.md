@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19695"
+id: "bcb:comunicado:19695"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19695"
 titulo: "COMUNICADO N. 019695"
-data_publicacao: "2010-05-10"
+data: "2010-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Pine Investimentos Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19695"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-10"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Pine Investimentos Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19695"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019695
 

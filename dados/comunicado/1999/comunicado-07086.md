@@ -1,14 +1,18 @@
 ---
-id: "comunicado-7086"
+id: "bcb:comunicado:7086"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7086"
 titulo: "COMUNICADO N. 007086"
-data_publicacao: "1999-11-25"
+data: "1999-11-25"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7086"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-25"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7086"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007086
 

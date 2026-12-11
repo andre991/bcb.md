@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3733"
+id: "bcb:resolucao:3733"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3733"
 titulo: "Resolução Nº 3.733"
-data_publicacao: "2009-06-17"
+data: "2009-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a prorrogação e a renegociação de parcelas de custeio e investimento para produtores rurais atingidos pelo excesso de chuvas em Santa Catarina em 2008."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3733"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-17"
 ementa: "Autoriza a prorrogação e a renegociação de parcelas de custeio e investimento para produtores rurais atingidos pelo excesso de chuvas em Santa Catarina em 2008."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3733"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.733
 

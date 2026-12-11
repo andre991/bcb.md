@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2388"
+id: "bcb:resolucao:2388"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2388"
 titulo: "Resolução Nº 2.388"
-data_publicacao: "1997-05-22"
+data: "1997-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera inciso X do art. 4º da Resolução nº 2.008, de 28.07.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2388"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-22"
 ementa: "Altera inciso X do art. 4º da Resolução nº 2.008, de 28.07.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2388"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.388
 

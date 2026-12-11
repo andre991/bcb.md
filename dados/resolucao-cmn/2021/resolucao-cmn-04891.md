@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4891"
+id: "bcb:resolucao-cmn:4891"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4891"
 titulo: "Resolução CMN N° 4.891"
-data_publicacao: "2021-02-26"
+data: "2021-02-26"
 orgao: "Conselho Monetário Nacional"
+resumo: "Define limite global anual para contratação de operações de crédito com os órgãos e entidades do setor público em 2021, a ser observado pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4891"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-02-26"
 ementa: "Define limite global anual para contratação de operações de crédito com os órgãos e entidades do setor público em 2021, a ser observado pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4891"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.891
 

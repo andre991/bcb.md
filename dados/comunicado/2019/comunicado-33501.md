@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33501"
+id: "bcb:comunicado:33501"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33501"
 titulo: "Comunicado N° 33.501"
-data_publicacao: "2019-05-03"
+data: "2019-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Novo Mundo Corretora de Câmbio S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33501"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-05-03"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Novo Mundo Corretora de Câmbio S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33501"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.501
 

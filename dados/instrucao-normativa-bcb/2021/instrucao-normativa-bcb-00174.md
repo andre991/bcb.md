@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-174"
+id: "bcb:instrucao-normativa-bcb:174"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "174"
 titulo: "Instrução Normativa BCB N° 174"
-data_publicacao: "2021-10-15"
+data: "2021-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 32, de 26 de outubro de 2020, que estabelece o formato, a periodicidade e as informações a serem prestadas pelos participantes do Pix."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=174"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-15"
 ementa: "Altera a Instrução Normativa BCB nº 32, de 26 de outubro de 2020, que estabelece o formato, a periodicidade e as informações a serem prestadas pelos participantes do Pix."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=174"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 174
 

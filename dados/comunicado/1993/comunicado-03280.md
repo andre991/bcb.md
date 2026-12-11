@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3280"
+id: "bcb:comunicado:3280"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3280"
 titulo: "COMUNICADO N. 003280"
-data_publicacao: "1993-04-13"
+data: "1993-04-13"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA O DIA 14 DE ABRIL DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3280"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-04-13"
 ementa: "FIXA A TRD PARA O DIA 14 DE ABRIL DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3280"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003280
 

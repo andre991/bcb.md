@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29624"
+id: "bcb:comunicado:29624"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29624"
 titulo: "Comunicado N° 29.624"
-data_publicacao: "2016-06-21"
+data: "2016-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Cooperativo Sicredi S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29624"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-06-21"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Cooperativo Sicredi S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29624"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.624
 

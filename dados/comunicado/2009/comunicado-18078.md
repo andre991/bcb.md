@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18078"
+id: "bcb:comunicado:18078"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18078"
 titulo: "COMUNICADO N. 018078"
-data_publicacao: "2009-02-16"
+data: "2009-02-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Itaú S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18078"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-16"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Itaú S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18078"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018078
 

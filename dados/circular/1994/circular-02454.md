@@ -1,15 +1,20 @@
 ---
-id: "circular-2454"
+id: "bcb:circular:2454"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2454"
 titulo: "Circular Nº 2.454"
-data_publicacao: "1994-07-27"
+data: "1994-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as aplicações de disponibilidades financeiras de recursos coletados de consórcios."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2454"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-27"
 ementa: "Dispõe sobre as aplicações de disponibilidades financeiras de recursos coletados de consórcios."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2454"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.454
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24117"
+id: "bcb:comunicado:24117"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24117"
 titulo: "Comunicado Nº 24.117"
-data_publicacao: "2013-06-25"
+data: "2013-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 22, 23 e 24 de junho de 2013."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24117"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-25"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 22, 23 e 24 de junho de 2013."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24117"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.117
 

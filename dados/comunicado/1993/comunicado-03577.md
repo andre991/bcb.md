@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3577"
+id: "bcb:comunicado:3577"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3577"
 titulo: "COMUNICADO N. 003577"
-data_publicacao: "1993-11-09"
+data: "1993-11-09"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3577"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-11-09"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3577"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003577
 

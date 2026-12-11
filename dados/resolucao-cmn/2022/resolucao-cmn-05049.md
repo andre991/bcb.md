@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5049"
+id: "bcb:resolucao-cmn:5049"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5049"
 titulo: "Resolução CMN N° 5.049"
-data_publicacao: "2022-11-25"
+data: "2022-11-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera as Resoluções ns. 4.282, de 4 de novembro de 2013, 4.553, de 30 de janeiro de 2017, 4.606, de 19 de outubro de 2017, 4.677, de 31 de julho de 2018, e as Resoluções CMN ns. 4.955, de 21 de outubro de 2021, e 4.958, de 21 de outubro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5049"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-25"
 ementa: "Altera as Resoluções ns. 4.282, de 4 de novembro de 2013, 4.553, de 30 de janeiro de 2017, 4.606, de 19 de outubro de 2017, 4.677, de 31 de julho de 2018, e as Resoluções CMN ns. 4.955, de 21 de outubro de 2021, e 4.958, de 21 de outubro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5049"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.049
 

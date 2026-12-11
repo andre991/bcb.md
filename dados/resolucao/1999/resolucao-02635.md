@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2635"
+id: "bcb:resolucao:2635"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2635"
 titulo: "Resolução Nº 2.635"
-data_publicacao: "1999-08-24"
+data: "1999-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre critérios e condições aplicáveis às operações amparadas por recursos do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ), renegociadas sob as condições estabelecidas na Resolução nº 2.416/97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2635"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-08-24"
 ementa: "Dispõe sobre critérios e condições aplicáveis às operações amparadas por recursos do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ), renegociadas sob as condições estabelecidas na Resolução nº 2.416/97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2635"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.635
 

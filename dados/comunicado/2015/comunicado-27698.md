@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27698"
+id: "bcb:comunicado:27698"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27698"
 titulo: "Comunicado Nº 27.698"
-data_publicacao: "2015-04-23"
+data: "2015-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na BV Financeira S.A. - Crédito, Financiamento e Investimento e na BV Leasing - Arrendamento Mercantil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27698"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-23"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na BV Financeira S.A. - Crédito, Financiamento e Investimento e na BV Leasing - Arrendamento Mercantil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27698"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.698
 

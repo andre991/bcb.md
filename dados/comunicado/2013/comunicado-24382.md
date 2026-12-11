@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24382"
+id: "bcb:comunicado:24382"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24382"
 titulo: "Comunicado Nº 24.382"
-data_publicacao: "2013-08-26"
+data: "2013-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às instituições financeiras e bolsas de valores determinação de autoridade judiciária referente ao levantamento da indisponibilidade de bens de controlador do BFI BANCO DE FINANCIAMENTO INTERNACIONAL S.A. (CNPJ 31.136.708/0001-06)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24382"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-08-26"
 ementa: "Transmite às instituições financeiras e bolsas de valores determinação de autoridade judiciária referente ao levantamento da indisponibilidade de bens de controlador do BFI BANCO DE FINANCIAMENTO INTERNACIONAL S.A. (CNPJ 31.136.708/0001-06)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24382"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.382
 

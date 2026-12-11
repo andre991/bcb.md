@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-526"
+id: "bcb:instrucao-normativa-bcb:526"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "526"
 titulo: "Instrução Normativa BCB N° 526"
-data_publicacao: "2024-09-20"
+data: "2024-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Leiaute e as Instruções de Preenchimento do documento 2080 - Posição de Cotas e de Grupos das Operações de Consórcio - Bens Imóveis e Móveis, de que tratam a Resolução BCB nº 285, de 19 de janeiro de 2023, e a Instrução Normativa BCB nº 525, de 19 de setembro de 2024 ."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=526"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-20"
 ementa: "Altera o Leiaute e as Instruções de Preenchimento do documento 2080 - Posição de Cotas e de Grupos das Operações de Consórcio - Bens Imóveis e Móveis, de que tratam a Resolução BCB nº 285, de 19 de janeiro de 2023, e a Instrução Normativa BCB nº 525, de 19 de setembro de 2024 ."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=526"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 526
 

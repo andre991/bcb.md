@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1245"
+id: "bcb:ato-do-presidente:1245"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1245"
 titulo: "Ato do Presidente Nº 1.245"
-data_publicacao: "2013-04-17"
+data: "2013-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga a duração do regime de intervenção a que está submetido o Banco BVA S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1245"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-17"
 ementa: "Prorroga a duração do regime de intervenção a que está submetido o Banco BVA S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1245"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente Nº 1.245
 

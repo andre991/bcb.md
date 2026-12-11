@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-454"
+id: "bcb:resolucao-bcb:454"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "454"
 titulo: "Resolução BCB N° 454"
-data_publicacao: "2025-01-30"
+data: "2025-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a Estratégia de Uso de Software e de Serviços de Computação em Nuvem do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=454"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-01-30"
 ementa: "Dispõe sobre a Estratégia de Uso de Software e de Serviços de Computação em Nuvem do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=454"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 454
 

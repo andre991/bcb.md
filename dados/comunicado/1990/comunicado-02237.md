@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2237"
+id: "bcb:comunicado:2237"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2237"
 titulo: "COMUNICADO N. 002237"
-data_publicacao: "1990-11-29"
+data: "1990-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS FATORES DE ATUALIZACAO DOS SALDOS DAS CONTAS DE POUPANCA E O VALOR REFERENCIAL DE FINANCIAMENTO (VRF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2237"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-29"
 ementa: "DIVULGA OS FATORES DE ATUALIZACAO DOS SALDOS DAS CONTAS DE POUPANCA E O VALOR REFERENCIAL DE FINANCIAMENTO (VRF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2237"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002237
 

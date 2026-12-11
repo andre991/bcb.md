@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25199"
+id: "bcb:comunicado:25199"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25199"
 titulo: "Comunicado Nº 25.199"
-data_publicacao: "2014-01-30"
+data: "2014-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Guide Investimentos S.A. Corretora de Valores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25199"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-01-30"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Guide Investimentos S.A. Corretora de Valores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25199"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.199
 

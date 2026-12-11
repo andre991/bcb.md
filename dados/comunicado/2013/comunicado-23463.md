@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23463"
+id: "bcb:comunicado:23463"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23463"
 titulo: "Comunicado Nº 23.463"
-data_publicacao: "2013-02-07"
+data: "2013-02-07"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alterações nas instruções de preenchimento do Demonstrativo Diário de Acompanhamento das Parcelas de Requerimento de Capital (DDR), de que tratam a Circular nº 3.399, de 23 de julho de 2008 e a Carta-Circular nº 3.331 de 23 de julho de 2008."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23463"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-02-07"
 ementa: "Comunica alterações nas instruções de preenchimento do Demonstrativo Diário de Acompanhamento das Parcelas de Requerimento de Capital (DDR), de que tratam a Circular nº 3.399, de 23 de julho de 2008 e a Carta-Circular nº 3.331 de 23 de julho de 2008."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23463"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.463
 

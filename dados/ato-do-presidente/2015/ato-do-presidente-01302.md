@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1302"
+id: "bcb:ato-do-presidente:1302"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1302"
 titulo: "Ato do Presidente N° 1.302"
-data_publicacao: "2015-09-03"
+data: "2015-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Declara cessada a liquidação extrajudicial do Banco Cruzeiro do Sul S.A., da Cruzeiro do Sul Holding Financeira S.A., da Cruzeiro do Sul S.A. Corretora de Valores e Mercadorias, da Cruzeiro do Sul S.A. Distribuidora de Títulos e Valores Mobiliários e da Cruzeiro do Sul S.A. Companhia Securitizadora de Créditos Financeiros."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1302"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-09-03"
 ementa: "Declara cessada a liquidação extrajudicial do Banco Cruzeiro do Sul S.A., da Cruzeiro do Sul Holding Financeira S.A., da Cruzeiro do Sul S.A. Corretora de Valores e Mercadorias, da Cruzeiro do Sul S.A. Distribuidora de Títulos e Valores Mobiliários e da Cruzeiro do Sul S.A. Companhia Securitizadora de Créditos Financeiros."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1302"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.302
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37281"
+id: "bcb:comunicado:37281"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37281"
 titulo: "Comunicado N° 37.281"
-data_publicacao: "2021-06-16"
+data: "2021-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/09/2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37281"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-16"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/09/2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37281"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.281
 

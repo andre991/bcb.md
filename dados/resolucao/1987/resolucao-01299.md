@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1299"
+id: "bcb:resolucao:1299"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1299"
 titulo: "Resolução Nº 1.299"
-data_publicacao: "1987-03-27"
+data: "1987-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera normas referentes ao rendimento de depósitos de poupança livre de pessoa jurídica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1299"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-27"
 ementa: "Altera normas referentes ao rendimento de depósitos de poupança livre de pessoa jurídica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1299"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.299
 

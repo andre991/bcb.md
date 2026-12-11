@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9877"
+id: "bcb:comunicado:9877"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9877"
 titulo: "COMUNICADO N. 009877"
-data_publicacao: "2002-08-08"
+data: "2002-08-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Intra S/A Corretora de Cambio e Valores"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9877"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-08"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Intra S/A Corretora de Cambio e Valores"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9877"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009877
 

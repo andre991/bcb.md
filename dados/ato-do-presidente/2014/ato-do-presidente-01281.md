@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1281"
+id: "bcb:ato-do-presidente:1281"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1281"
 titulo: "Ato do Presidente Nº 1.281"
-data_publicacao: "2014-10-30"
+data: "2014-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Declara cessada a liquidação extrajudicial da Cooperativa de Economia e Crédito Mútuo dos Trabalhadores Metro-Ferroviários e Aeroviários de Porto Alegre e Região (COOPTRANS)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1281"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-10-30"
 ementa: "Declara cessada a liquidação extrajudicial da Cooperativa de Economia e Crédito Mútuo dos Trabalhadores Metro-Ferroviários e Aeroviários de Porto Alegre e Região (COOPTRANS)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1281"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente Nº 1.281
 

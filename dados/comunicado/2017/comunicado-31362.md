@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31362"
+id: "bcb:comunicado:31362"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31362"
 titulo: "Comunicado N° 31.362"
-data_publicacao: "2017-11-09"
+data: "2017-11-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira, o Redutor-R e a Taxa Referencial-TR relativos ao dia 08 de novembro de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31362"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-11-09"
 ementa: "Divulga a Taxa Básica Financeira, o Redutor-R e a Taxa Referencial-TR relativos ao dia 08 de novembro de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31362"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.362
 

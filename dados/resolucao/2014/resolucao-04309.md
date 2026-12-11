@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4309"
+id: "bcb:resolucao:4309"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4309"
 titulo: "Resolução Nº 4.309"
-data_publicacao: "2014-02-10"
+data: "2014-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os prazos de contratação da composição de dívidas ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), de que trata a Resolução nº 4.028, de 18 de novembro de 2011, e revoga o art. 9º dessa Resolução."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4309"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-02-10"
 ementa: "Altera os prazos de contratação da composição de dívidas ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), de que trata a Resolução nº 4.028, de 18 de novembro de 2011, e revoga o art. 9º dessa Resolução."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4309"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.309
 

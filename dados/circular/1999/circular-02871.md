@@ -1,15 +1,20 @@
 ---
-id: "circular-2871"
+id: "bcb:circular:2871"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2871"
 titulo: "Circular Nº 2.871"
-data_publicacao: "1999-03-04"
+data: "1999-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os encargos financeiros da linha especial de assistência, no bojo do Programa de Incentivo à Redução do Setor Público Estadual na Atividade Bancária (PROES), de que trata a Circular nº 2.745, de 18.03.97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2871"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-04"
 ementa: "Altera os encargos financeiros da linha especial de assistência, no bojo do Programa de Incentivo à Redução do Setor Público Estadual na Atividade Bancária (PROES), de que trata a Circular nº 2.745, de 18.03.97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2871"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.871
 

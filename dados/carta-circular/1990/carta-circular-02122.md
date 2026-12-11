@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2122"
+id: "bcb:carta-circular:2122"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2122"
 titulo: "Carta Circular Nº 2.122"
-data_publicacao: "1990-11-21"
+data: "1990-11-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alterações introduzidas na transação PREN 500 do Sistema de Informações Banco Central - SISBACEN - Circular nº 1.842, de 12.11.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2122"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-21"
 ementa: "Divulga alterações introduzidas na transação PREN 500 do Sistema de Informações Banco Central - SISBACEN - Circular nº 1.842, de 12.11.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2122"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.122
 

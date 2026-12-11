@@ -1,15 +1,20 @@
 ---
-id: "circular-2850"
+id: "bcb:circular:2850"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2850"
 titulo: "Circular Nº 2.850"
-data_publicacao: "1998-11-30"
+data: "1998-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece prazos mínimos para a contratação, renovação e prorrogação de operações de empréstimo externo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2850"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-11-30"
 ementa: "Estabelece prazos mínimos para a contratação, renovação e prorrogação de operações de empréstimo externo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2850"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.850
 

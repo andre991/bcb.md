@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9716"
+id: "bcb:comunicado:9716"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9716"
 titulo: "COMUNICADO N. 009716"
-data_publicacao: "2002-07-05"
+data: "2002-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às instituições financeiras e bolsas de valores solicitação da Agência Nacional de Saúde Suplementar, referente a indisponibilidade de bens de administradores da Acmed Assistência Médica Ltda. - Sob regime de direção fiscal."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9716"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-05"
 ementa: "Transmite às instituições financeiras e bolsas de valores solicitação da Agência Nacional de Saúde Suplementar, referente a indisponibilidade de bens de administradores da Acmed Assistência Médica Ltda. - Sob regime de direção fiscal."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9716"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009716
 

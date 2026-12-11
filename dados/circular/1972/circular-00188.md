@@ -1,15 +1,20 @@
 ---
-id: "circular-188"
+id: "bcb:circular:188"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "188"
 titulo: "Circular Nº 188"
-data_publicacao: "1972-09-01"
+data: "1972-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS DE INVESTIMENTO - DISPENSA PELA GERENCIA DE MERCADO DE CAPITAIS (GEMEC), DO EXAME PREVIO PARA GARANTIA AOS EMPRESTIMOS EXTERNOS PREVISTOS NA RESOLUCAO 18, DE 8/02/66."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=188"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-09-01"
 ementa: "BANCOS DE INVESTIMENTO - DISPENSA PELA GERENCIA DE MERCADO DE CAPITAIS (GEMEC), DO EXAME PREVIO PARA GARANTIA AOS EMPRESTIMOS EXTERNOS PREVISTOS NA RESOLUCAO 18, DE 8/02/66."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=188"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 188
 

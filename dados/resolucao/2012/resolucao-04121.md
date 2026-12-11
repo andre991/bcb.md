@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4121"
+id: "bcb:resolucao:4121"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4121"
 titulo: "Resolução Nº 4.121"
-data_publicacao: "2012-08-02"
+data: "2012-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Admite enquadramento facultativo no Programa de Garantia da Atividade Agropecuária (Proagro) ou em modalidade de seguro rural de empreendimentos vinculados ao Programa Nacional de Apoio ao Médio Produtor Rural (Pronamp), de que trata a Resolução nº 4.111, de 10 de julho de 2012."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4121"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-02"
 ementa: "Admite enquadramento facultativo no Programa de Garantia da Atividade Agropecuária (Proagro) ou em modalidade de seguro rural de empreendimentos vinculados ao Programa Nacional de Apoio ao Médio Produtor Rural (Pronamp), de que trata a Resolução nº 4.111, de 10 de julho de 2012."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4121"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.121
 

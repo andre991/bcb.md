@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1104"
+id: "bcb:ato-do-presidente:1104"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1104"
 titulo: "ATO-PRESI N. 001104"
-data_publicacao: "2005-09-28"
+data: "2005-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetido, pelo Ato PRESI 1.095, de 4.5.2005, publicado no Diário Oficial da União de 6.5.2005, o BANCO SANTOS S.A. (CNPJ 58.257.619/0001-66), com sede em São Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1104"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-28"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetido, pelo Ato PRESI 1.095, de 4.5.2005, publicado no Diário Oficial da União de 6.5.2005, o BANCO SANTOS S.A. (CNPJ 58.257.619/0001-66), com sede em São Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1104"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001104
 

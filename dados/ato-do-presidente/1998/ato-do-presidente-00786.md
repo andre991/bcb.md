@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-786"
+id: "bcb:ato-do-presidente:786"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "786"
 titulo: "ATO-PRESI N. 000786"
-data_publicacao: "1998-02-16"
+data: "1998-02-16"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do BANCO APLICAP S.A. (CGC n. 33.861.840/0001-06), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=786"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-02-16"
 ementa: "I - decretar a liquidacao extrajudicial do BANCO APLICAP S.A. (CGC n. 33.861.840/0001-06), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=786"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000786
 

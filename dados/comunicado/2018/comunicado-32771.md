@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32771"
+id: "bcb:comunicado:32771"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32771"
 titulo: "Comunicado N° 32.771"
-data_publicacao: "2018-11-13"
+data: "2018-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 10, 11 e 12 de novembro de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32771"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-11-13"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 10, 11 e 12 de novembro de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32771"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.771
 

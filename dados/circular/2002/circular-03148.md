@@ -1,15 +1,20 @@
 ---
-id: "circular-3148"
+id: "bcb:circular:3148"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3148"
 titulo: "Circular Nº 3.148"
-data_publicacao: "2002-09-04"
+data: "2002-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo previsto na Circular 3.136, de 2002, que disciplina a utilização do termo \"diretor\" pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3148"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-04"
 ementa: "Prorroga o prazo previsto na Circular 3.136, de 2002, que disciplina a utilização do termo \"diretor\" pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3148"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.148
 

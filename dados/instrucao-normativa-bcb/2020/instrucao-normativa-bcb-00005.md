@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-5"
+id: "bcb:instrucao-normativa-bcb:5"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "5"
 titulo: "Instrução Normativa BCB N° 5"
-data_publicacao: "2020-08-19"
+data: "2020-08-19"
 orgao: "Banco Central do Brasil"
+resumo: "Define os limites máximos de tempo para validação e para liquidação das ordens de pagamentos instantâneos que cursam no Sistema de Pagamentos Instantâneos (SPI)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=5"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-19"
 ementa: "Define os limites máximos de tempo para validação e para liquidação das ordens de pagamentos instantâneos que cursam no Sistema de Pagamentos Instantâneos (SPI)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=5"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 5
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3634"
+id: "bcb:resolucao:3634"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3634"
 titulo: "Resolução Nº 3.634"
-data_publicacao: "2008-11-13"
+data: "2008-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o cumprimento da exigibilidade de encaixe obrigatório adicional sobre recursos de depósitos de poupança rural e no âmbito do SBPE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3634"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-11-13"
 ementa: "Dispõe sobre o cumprimento da exigibilidade de encaixe obrigatório adicional sobre recursos de depósitos de poupança rural e no âmbito do SBPE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3634"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.634
 

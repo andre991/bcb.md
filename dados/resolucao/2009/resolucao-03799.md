@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3799"
+id: "bcb:resolucao:3799"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3799"
 titulo: "Resolução Nº 3.799"
-data_publicacao: "2009-10-16"
+data: "2009-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece prazos e disposições complementares para a efetivação do contido nos arts. 1º, 2º, 5º, 6º, 7º, 18 e 29 da Lei nº 11.775, de 17 de setembro de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3799"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-10-16"
 ementa: "Estabelece prazos e disposições complementares para a efetivação do contido nos arts. 1º, 2º, 5º, 6º, 7º, 18 e 29 da Lei nº 11.775, de 17 de setembro de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3799"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.799
 

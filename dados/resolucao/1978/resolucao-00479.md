@@ -1,15 +1,20 @@
 ---
-id: "resolucao-479"
+id: "bcb:resolucao:479"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "479"
 titulo: "Resolução Nº 479"
-data_publicacao: "1978-06-20"
+data: "1978-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "EMPRESTIMOS EXTERNOS - RETENCAO DO CONTRAVALOR EM CRUZEIROS, A PARTIR DE 21/06/78, TRANSITORIAMENTE DESTINADO A SIMULTANEA CONSTITUICAO DE DEPOSITO, EM MOEDA ESTRANGEIRA, NA FORMA DA RESOLUCAO 432, DE 23/06/77."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=479"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-06-20"
 ementa: "EMPRESTIMOS EXTERNOS - RETENCAO DO CONTRAVALOR EM CRUZEIROS, A PARTIR DE 21/06/78, TRANSITORIAMENTE DESTINADO A SIMULTANEA CONSTITUICAO DE DEPOSITO, EM MOEDA ESTRANGEIRA, NA FORMA DA RESOLUCAO 432, DE 23/06/77."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=479"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 479
 

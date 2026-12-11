@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3065"
+id: "bcb:comunicado:3065"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3065"
 titulo: "COMUNICADO N. 003065"
-data_publicacao: "1992-10-30"
+data: "1992-10-30"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3065"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-10-30"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3065"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003065
 

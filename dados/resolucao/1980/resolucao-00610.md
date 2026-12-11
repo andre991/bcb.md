@@ -1,15 +1,20 @@
 ---
-id: "resolucao-610"
+id: "bcb:resolucao:610"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "610"
 titulo: "Resolução Nº 610"
-data_publicacao: "1980-04-18"
+data: "1980-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Imposto sobre Operações de Câmbio e Seguros sobre Operações Relativas a Títulos e Valores Mobiliários - Decreto-Lei nº 1.783, de 18/04/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=610"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-04-18"
 ementa: "Imposto sobre Operações de Câmbio e Seguros sobre Operações Relativas a Títulos e Valores Mobiliários - Decreto-Lei nº 1.783, de 18/04/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=610"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 610
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6817"
+id: "bcb:comunicado:6817"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6817"
 titulo: "COMUNICADO N. 006817"
-data_publicacao: "1999-06-29"
+data: "1999-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Define procedimentos para o cadastramento de novo tipo de conta de subcustodia no Subsistema de Livre Movimentacao do SELIC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6817"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-29"
 ementa: "Define procedimentos para o cadastramento de novo tipo de conta de subcustodia no Subsistema de Livre Movimentacao do SELIC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6817"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006817
 

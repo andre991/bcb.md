@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14052"
+id: "bcb:comunicado:14052"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14052"
 titulo: "COMUNICADO N. 014052"
-data_publicacao: "2006-01-10"
+data: "2006-01-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 07, 08 e 09 de janeiro de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14052"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-01-10"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 07, 08 e 09 de janeiro de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14052"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014052
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2086"
+id: "bcb:carta-circular:2086"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2086"
 titulo: "Carta Circular Nº 2.086"
-data_publicacao: "1990-05-14"
+data: "1990-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre o disposto nos artigos 9º e 10 da Circular n° 1.724, de 11.05.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2086"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-14"
 ementa: "Esclarece sobre o disposto nos artigos 9º e 10 da Circular n° 1.724, de 11.05.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2086"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.086
 

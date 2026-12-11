@@ -1,15 +1,20 @@
 ---
-id: "circular-2303"
+id: "bcb:circular:2303"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2303"
 titulo: "Circular Nº 2.303"
-data_publicacao: "1993-05-04"
+data: "1993-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE A REMUNERAÇÃO DE CONTAS DE DEPÓSITOS ESPECIAIS REMUNERADOS - DER NA HIPÓTESE DE SAQUE INTEGRAL DOS CORRESPONDENTES RECURSOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2303"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-05-04"
 ementa: "DISPÕE SOBRE A REMUNERAÇÃO DE CONTAS DE DEPÓSITOS ESPECIAIS REMUNERADOS - DER NA HIPÓTESE DE SAQUE INTEGRAL DOS CORRESPONDENTES RECURSOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2303"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.303
 

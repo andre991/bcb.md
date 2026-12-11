@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-377"
+id: "bcb:resolucao-bcb:377"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "377"
 titulo: "Resolução BCB N° 377"
-data_publicacao: "2024-05-09"
+data: "2024-05-09"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 102, de 7 de junho de 2021, para estabelecer os procedimentos relativos à apuração e ao registro do montante a ser alocado em títulos públicos federais (MATPF) e atualizar os procedimentos relativos ao recolhimento das contribuições das instituições associadas ao Fundo Garantidor de Créditos (FGC) e ao envio de informações ao FGC referentes aos instrumentos financeiros objeto de garantia."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=377"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-05-09"
 ementa: "Altera a Resolução BCB nº 102, de 7 de junho de 2021, para estabelecer os procedimentos relativos à apuração e ao registro do montante a ser alocado em títulos públicos federais (MATPF) e atualizar os procedimentos relativos ao recolhimento das contribuições das instituições associadas ao Fundo Garantidor de Créditos (FGC) e ao envio de informações ao FGC referentes aos instrumentos financeiros objeto de garantia."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=377"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 377
 

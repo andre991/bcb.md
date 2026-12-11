@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4973"
+id: "bcb:comunicado:4973"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4973"
 titulo: "COMUNICADO N. 004973"
-data_publicacao: "1996-01-19"
+data: "1996-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "Cadastramento de operacoes no RECOR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4973"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-19"
 ementa: "Cadastramento de operacoes no RECOR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4973"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004973
 

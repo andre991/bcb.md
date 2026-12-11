@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-58"
+id: "bcb:ato-do-presidente:58"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "58"
 titulo: "ATO-PRESI N. 000058"
-data_publicacao: "1994-08-02"
+data: "1994-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. IRINEU DARIO STAUB das funcoes de liquidante do BANCO DE DESENVOLVIMENTO DO PARANA S.A. - BADEP - Em Liquidacao Extrajudicial, com sede em Curitiba (PR);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=58"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-02"
 ementa: "I - dispensar o Sr. IRINEU DARIO STAUB das funcoes de liquidante do BANCO DE DESENVOLVIMENTO DO PARANA S.A. - BADEP - Em Liquidacao Extrajudicial, com sede em Curitiba (PR);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=58"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000058
 

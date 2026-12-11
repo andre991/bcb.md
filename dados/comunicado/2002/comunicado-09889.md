@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9889"
+id: "bcb:comunicado:9889"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9889"
 titulo: "COMUNICADO N. 009889"
-data_publicacao: "2002-08-09"
+data: "2002-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Multi Commercial Bank Distribuidora de Titulos e Valores Mobiliarios Ltda. _ em constituicao"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9889"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-09"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Multi Commercial Bank Distribuidora de Titulos e Valores Mobiliarios Ltda. _ em constituicao"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9889"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009889
 

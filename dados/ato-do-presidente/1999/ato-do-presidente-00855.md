@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-855"
+id: "bcb:ato-do-presidente:855"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "855"
 titulo: "ATO-PRESI N. 000855"
-data_publicacao: "1999-05-10"
+data: "1999-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar, por extensao, a liquidacao extrajudicial da GIROBANK DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 62.279.682/0001-70), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=855"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-05-10"
 ementa: "I - decretar, por extensao, a liquidacao extrajudicial da GIROBANK DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 62.279.682/0001-70), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=855"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000855
 

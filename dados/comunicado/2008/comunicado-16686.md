@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16686"
+id: "bcb:comunicado:16686"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16686"
 titulo: "COMUNICADO N. 016686"
-data_publicacao: "2008-03-25"
+data: "2008-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito Rural do Leste de Minas Ltda. - SICOOB LESTE"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16686"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-03-25"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito Rural do Leste de Minas Ltda. - SICOOB LESTE"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16686"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016686
 

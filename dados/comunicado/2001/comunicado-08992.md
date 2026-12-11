@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8992"
+id: "bcb:comunicado:8992"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8992"
 titulo: "COMUNICADO N. 008992"
-data_publicacao: "2001-11-01"
+data: "2001-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na ABC Brasil Corretora de Valores Mobiliarios S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8992"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-11-01"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na ABC Brasil Corretora de Valores Mobiliarios S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8992"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008992
 

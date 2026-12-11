@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1407"
+id: "bcb:resolucao:1407"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1407"
 titulo: "Resolução Nº 1.407"
-data_publicacao: "1987-10-29"
+data: "1987-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a movimentação de contas de poupança mediante o uso de cartão magnetizado padronizado."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1407"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-10-29"
 ementa: "Autoriza a movimentação de contas de poupança mediante o uso de cartão magnetizado padronizado."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1407"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.407
 

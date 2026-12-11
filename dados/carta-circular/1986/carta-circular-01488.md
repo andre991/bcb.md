@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1488"
+id: "bcb:carta-circular:1488"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1488"
 titulo: "Carta Circular Nº 1.488"
-data_publicacao: "1986-10-15"
+data: "1986-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "BAIXA NORMAS COMPLEMENTARES A RES CMN 1022/85, QUE APROVA O REGULAMENTO QUE MODIFICA E CONSOLIDA AS NORMAS CONCERNENTES A CONSTITUICAO E AO FUNCIONAMENTO DOS FUNDOS MUTUOS DE INVESTIMENTO, SOB A FORMA DE CONDOMINIO ABERTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1488"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-10-15"
 ementa: "BAIXA NORMAS COMPLEMENTARES A RES CMN 1022/85, QUE APROVA O REGULAMENTO QUE MODIFICA E CONSOLIDA AS NORMAS CONCERNENTES A CONSTITUICAO E AO FUNCIONAMENTO DOS FUNDOS MUTUOS DE INVESTIMENTO, SOB A FORMA DE CONDOMINIO ABERTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1488"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.488
 

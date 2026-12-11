@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-313"
+id: "bcb:resolucao-bcb:313"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "313"
 titulo: "Resolução BCB N° 313"
-data_publicacao: "2023-04-26"
+data: "2023-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos para o cálculo diário, mediante abordagem padronizada, da parcela dos ativos ponderados pelo risco (RWA) relativa ao cálculo do capital requerido para as exposições ao risco de crédito dos instrumentos financeiros classificados na carteira de negociação (RWADRC), de que tratam a Resolução CMN nº 4.958, de 21 de outubro de 2021, e a Resolução BCB nº 200, de 11 de março de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=313"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-04-26"
 ementa: "Estabelece os procedimentos para o cálculo diário, mediante abordagem padronizada, da parcela dos ativos ponderados pelo risco (RWA) relativa ao cálculo do capital requerido para as exposições ao risco de crédito dos instrumentos financeiros classificados na carteira de negociação (RWADRC), de que tratam a Resolução CMN nº 4.958, de 21 de outubro de 2021, e a Resolução BCB nº 200, de 11 de março de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=313"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 313
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-972"
+id: "bcb:resolucao:972"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "972"
 titulo: "Resolução Nº 972"
-data_publicacao: "1984-12-07"
+data: "1984-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS(IOF) - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE ATE 200 MIL TONELADAS DE MILHO EM GRAO, COM CASCA (NBM 10-05-02-02-), DESTINADA A CFP, ATRAVES DE LICITACAO PUBLICA, COM PAGAMENTO EM MOEDA NACIONAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=972"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-12-07"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS(IOF) - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE ATE 200 MIL TONELADAS DE MILHO EM GRAO, COM CASCA (NBM 10-05-02-02-), DESTINADA A CFP, ATRAVES DE LICITACAO PUBLICA, COM PAGAMENTO EM MOEDA NACIONAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=972"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 972
 

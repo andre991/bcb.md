@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-442"
+id: "bcb:instrucao-normativa-bcb:442"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "442"
 titulo: "Instrução Normativa BCB N° 442"
-data_publicacao: "2023-12-20"
+data: "2023-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Instruções Normativas BCB ns. 268, 270, 271, 273 e 275, todas de 1º de abril de 2022, e a Instrução Normativa BCB nº 315, de 27 de outubro de 2022, para criar rubricas contábeis do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif) para registro de direitos creditórios oriundos de processos judiciais, bem como para linhas financeiras de liquidez."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=442"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-12-20"
 ementa: "Altera as Instruções Normativas BCB ns. 268, 270, 271, 273 e 275, todas de 1º de abril de 2022, e a Instrução Normativa BCB nº 315, de 27 de outubro de 2022, para criar rubricas contábeis do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif) para registro de direitos creditórios oriundos de processos judiciais, bem como para linhas financeiras de liquidez."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=442"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 442
 

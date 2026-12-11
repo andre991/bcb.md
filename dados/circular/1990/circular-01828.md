@@ -1,15 +1,20 @@
 ---
-id: "circular-1828"
+id: "bcb:circular:1828"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1828"
 titulo: "Circular Nº 1.828"
-data_publicacao: "1990-10-25"
+data: "1990-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "NOVO VALOR LIMITE PARA CHEQUES TROCADOS NAS SESSOES ESPECIFICAS DO DO SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS, DE 100 BTN PARA 400 BTN, ARREDONDADO PARA A DEZENA DE MILHAR DE CRUZEIROS MAIS PROXIMA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1828"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-10-25"
 ementa: "NOVO VALOR LIMITE PARA CHEQUES TROCADOS NAS SESSOES ESPECIFICAS DO DO SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS, DE 100 BTN PARA 400 BTN, ARREDONDADO PARA A DEZENA DE MILHAR DE CRUZEIROS MAIS PROXIMA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1828"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.828
 

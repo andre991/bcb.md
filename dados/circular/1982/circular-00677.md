@@ -1,15 +1,20 @@
 ---
-id: "circular-677"
+id: "bcb:circular:677"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "677"
 titulo: "Circular Nº 677"
-data_publicacao: "1982-02-10"
+data: "1982-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica que o CMN não alterou as condições dos créditos industriais e agroindustriais, inclusive dos respectivos segmentos de programas especiais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=677"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-02-10"
 ementa: "Comunica que o CMN não alterou as condições dos créditos industriais e agroindustriais, inclusive dos respectivos segmentos de programas especiais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=677"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 677
 

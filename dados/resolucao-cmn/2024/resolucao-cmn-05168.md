@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5168"
+id: "bcb:resolucao-cmn:5168"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5168"
 titulo: "Resolução CMN N° 5.168"
-data_publicacao: "2024-08-22"
+data: "2024-08-22"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 4.410, de 28 de maio de 2015, que dispõe sobre a Letra de Crédito Imobiliário – LCI."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5168"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-08-22"
 ementa: "Altera a Resolução nº 4.410, de 28 de maio de 2015, que dispõe sobre a Letra de Crédito Imobiliário – LCI."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5168"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.168
 

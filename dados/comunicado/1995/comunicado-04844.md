@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4844"
+id: "bcb:comunicado:4844"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4844"
 titulo: "COMUNICADO N. 004844"
-data_publicacao: "1995-10-24"
+data: "1995-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteracao do prazo para renegociacao de dividas decor- rentes de financiamentos ru- rais, de que trata a Resolucao nç 2.164, de 19.06.95."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4844"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-10-24"
 ementa: "Divulga alteracao do prazo para renegociacao de dividas decor- rentes de financiamentos ru- rais, de que trata a Resolucao nç 2.164, de 19.06.95."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4844"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004844
 

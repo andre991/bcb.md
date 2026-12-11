@@ -1,15 +1,20 @@
 ---
-id: "circular-3901"
+id: "bcb:circular:3901"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3901"
 titulo: "Circular N° 3.901"
-data_publicacao: "2018-05-22"
+data: "2018-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios e condições para a divulgação, em notas explicativas, de informações sobre partes relacionadas pelas administradoras de consórcio e instituições de pagamento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3901"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-22"
 ementa: "Estabelece critérios e condições para a divulgação, em notas explicativas, de informações sobre partes relacionadas pelas administradoras de consórcio e instituições de pagamento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3901"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.901
 

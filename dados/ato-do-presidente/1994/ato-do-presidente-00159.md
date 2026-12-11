@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-159"
+id: "bcb:ato-do-presidente:159"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "159"
 titulo: "ATO-PRESI N. 000159"
-data_publicacao: "1994-12-15"
+data: "1994-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "nomear o Sr PAULO GARCIA DE ANDRADE (matricula n. 8.107.180-9), em substituicao a Sr. ELIANA CONTI DOS SANTOS, na funcao de presidente da comissao que procede a INQUERITO na GARAVELO & CIA. - Em Liquidacao Extrajudicial, com sede em Sao Paulo (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=159"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-15"
 ementa: "nomear o Sr PAULO GARCIA DE ANDRADE (matricula n. 8.107.180-9), em substituicao a Sr. ELIANA CONTI DOS SANTOS, na funcao de presidente da comissao que procede a INQUERITO na GARAVELO & CIA. - Em Liquidacao Extrajudicial, com sede em Sao Paulo (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=159"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000159
 

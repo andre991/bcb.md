@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2772"
+id: "bcb:resolucao:2772"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2772"
 titulo: "Resolução Nº 2.772"
-data_publicacao: "2000-08-30"
+data: "2000-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa as instituições que menciona do cumprimento dos limites mínimos de capital realizado e patrimônio líquido e de patrimônio líquido exigido."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2772"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-08-30"
 ementa: "Dispensa as instituições que menciona do cumprimento dos limites mínimos de capital realizado e patrimônio líquido e de patrimônio líquido exigido."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2772"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.772
 

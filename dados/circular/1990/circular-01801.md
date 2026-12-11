@@ -1,15 +1,20 @@
 ---
-id: "circular-1801"
+id: "bcb:circular:1801"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1801"
 titulo: "Circular Nº 1.801"
-data_publicacao: "1990-08-16"
+data: "1990-08-16"
 orgao: "Banco Central do Brasil"
+resumo: "EXCLUSAO DAS LIMITACOES ESTABELECIDAS PELA RESOLUCAO 1715, DE 29/05/90, AS OPERACOES DE CREDITO RURAL E AS ENQUADRAVEIS NO MANUAL DE CREDITO AGROINDUSTRIAL (MCA)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1801"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-16"
 ementa: "EXCLUSAO DAS LIMITACOES ESTABELECIDAS PELA RESOLUCAO 1715, DE 29/05/90, AS OPERACOES DE CREDITO RURAL E AS ENQUADRAVEIS NO MANUAL DE CREDITO AGROINDUSTRIAL (MCA)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1801"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.801
 

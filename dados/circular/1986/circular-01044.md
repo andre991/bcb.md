@@ -1,15 +1,20 @@
 ---
-id: "circular-1044"
+id: "bcb:circular:1044"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1044"
 titulo: "Circular Nº 1.044"
-data_publicacao: "1986-06-30"
+data: "1986-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "CORRECAO MONETARIA DO ATIVO PERMANENTE E DO PARTRIMONIO LIQUIDO E AJUSTES DO PROGRAMA DE ESTABILIZACAO ECONOMICA - DECRETO-LEI 2284, DE 10/05/82."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1044"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-06-30"
 ementa: "CORRECAO MONETARIA DO ATIVO PERMANENTE E DO PARTRIMONIO LIQUIDO E AJUSTES DO PROGRAMA DE ESTABILIZACAO ECONOMICA - DECRETO-LEI 2284, DE 10/05/82."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1044"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.044
 

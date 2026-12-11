@@ -1,15 +1,20 @@
 ---
-id: "circular-3494"
+id: "bcb:circular:3494"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3494"
 titulo: "Circular Nº 3.494"
-data_publicacao: "2010-05-03"
+data: "2010-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga a Circular nº 3.346, de 28 de março de 2007."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3494"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-03"
 ementa: "Revoga a Circular nº 3.346, de 28 de março de 2007."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3494"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.494
 

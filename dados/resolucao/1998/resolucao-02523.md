@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2523"
+id: "bcb:resolucao:2523"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2523"
 titulo: "Resolução Nº 2.523"
-data_publicacao: "1998-07-30"
+data: "1998-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza as sociedades de arrendamento mercantil e os bancos múltiplos com carteira de arrendamento mercantil a contratarem operações para fins de arrendamento de bens produzidos no País."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2523"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-07-30"
 ementa: "Autoriza as sociedades de arrendamento mercantil e os bancos múltiplos com carteira de arrendamento mercantil a contratarem operações para fins de arrendamento de bens produzidos no País."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2523"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.523
 

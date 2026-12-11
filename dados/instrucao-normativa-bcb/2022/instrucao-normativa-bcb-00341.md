@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-341"
+id: "bcb:instrucao-normativa-bcb:341"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "341"
 titulo: "Instrução Normativa BCB N° 341"
-data_publicacao: "2022-12-30"
+data: "2022-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prazo de implementação de dispositivos previstos na Instrução Normativa BCB nº 331, de 1º de dezembro de 2022, que dispõe sobre os limites de valor para as transações no âmbito do Pix."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=341"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-12-30"
 ementa: "Dispõe sobre prazo de implementação de dispositivos previstos na Instrução Normativa BCB nº 331, de 1º de dezembro de 2022, que dispõe sobre os limites de valor para as transações no âmbito do Pix."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=341"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 341
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-421"
+id: "bcb:instrucao-normativa-bcb:421"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "421"
 titulo: "Instrução Normativa BCB N° 421"
-data_publicacao: "2023-11-23"
+data: "2023-11-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 311, de 19 de outubro de 2022, que estabelece os procedimentos para remessa do Relatório do Conglomerado Prudencial de que tratam a Resolução CMN nº 4.911, de 27 de maio de 2021, e a Resolução BCB nº 146, de 28 de setembro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=421"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-11-23"
 ementa: "Altera a Instrução Normativa BCB nº 311, de 19 de outubro de 2022, que estabelece os procedimentos para remessa do Relatório do Conglomerado Prudencial de que tratam a Resolução CMN nº 4.911, de 27 de maio de 2021, e a Resolução BCB nº 146, de 28 de setembro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=421"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 421
 

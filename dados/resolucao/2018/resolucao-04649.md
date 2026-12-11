@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4649"
+id: "bcb:resolucao:4649"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4649"
 titulo: "Resolução N° 4.649"
-data_publicacao: "2018-03-28"
+data: "2018-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a prestação de serviços por parte de instituições financeiras a instituições de pagamento e a outras instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4649"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-28"
 ementa: "Dispõe sobre a prestação de serviços por parte de instituições financeiras a instituições de pagamento e a outras instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4649"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.649
 

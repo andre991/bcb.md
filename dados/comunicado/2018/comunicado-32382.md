@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32382"
+id: "bcb:comunicado:32382"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32382"
 titulo: "Comunicado N° 32.382"
-data_publicacao: "2018-08-02"
+data: "2018-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 1 de agosto de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32382"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-08-02"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 1 de agosto de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32382"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.382
 

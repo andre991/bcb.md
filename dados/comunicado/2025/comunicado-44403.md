@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44403"
+id: "bcb:comunicado:44403"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44403"
 titulo: "Comunicado N° 44.403"
-data_publicacao: "2025-12-17"
+data: "2025-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a cessação da liquidação extrajudicial da VKN Administradora de Consórcio Ltda. - Em liquidação extrajudicial e a dispensa do liquidante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44403"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-17"
 ementa: "Comunica a cessação da liquidação extrajudicial da VKN Administradora de Consórcio Ltda. - Em liquidação extrajudicial e a dispensa do liquidante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44403"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.403
 

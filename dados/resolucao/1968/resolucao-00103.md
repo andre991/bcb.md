@@ -1,15 +1,20 @@
 ---
-id: "resolucao-103"
+id: "bcb:resolucao:103"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "103"
 titulo: "Resolução Nº 103"
-data_publicacao: "1968-12-10"
+data: "1968-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera - para as Sociedades de Crédito, Financiamento e as de tipo misto - os limites operacionais para aplicação em crédito ao consumidor ou usuário final e condiciona a concessão de aceites em títulos cambiários referentes a operações de prestação de serviços."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=103"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1968-12-10"
 ementa: "Altera - para as Sociedades de Crédito, Financiamento e as de tipo misto - os limites operacionais para aplicação em crédito ao consumidor ou usuário final e condiciona a concessão de aceites em títulos cambiários referentes a operações de prestação de serviços."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=103"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 103
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4836"
+id: "bcb:resolucao:4836"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4836"
 titulo: "Resolução N° 4.836"
-data_publicacao: "2020-06-25"
+data: "2020-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta alíquotas de adicional relativas ao Programa de Garantia da Atividade Agropecuária (Proagro)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4836"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-25"
 ementa: "Ajusta alíquotas de adicional relativas ao Programa de Garantia da Atividade Agropecuária (Proagro)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4836"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.836
 

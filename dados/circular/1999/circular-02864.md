@@ -1,15 +1,20 @@
 ---
-id: "circular-2864"
+id: "bcb:circular:2864"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2864"
 titulo: "Circular Nº 2.864"
-data_publicacao: "1999-02-25"
+data: "1999-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o regulamento que rege o pagamento das importações brasileiras a prazo de até 360 dias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2864"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-02-25"
 ementa: "Altera o regulamento que rege o pagamento das importações brasileiras a prazo de até 360 dias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2864"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.864
 

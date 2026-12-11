@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17321"
+id: "bcb:comunicado:17321"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17321"
 titulo: "COMUNICADO N. 017321"
-data_publicacao: "2008-08-26"
+data: "2008-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 23, 24 e 25 de agosto de 2008."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17321"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-08-26"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 23, 24 e 25 de agosto de 2008."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17321"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017321
 

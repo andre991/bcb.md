@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2068"
+id: "bcb:comunicado:2068"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2068"
 titulo: "COMUNICADO N. 002068"
-data_publicacao: "1990-03-31"
+data: "1990-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITO SOB A CIRCULAR N. 1.644, DE 30.03.90. CLUBE DE PARIS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2068"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-31"
 ementa: "DEPOSITO SOB A CIRCULAR N. 1.644, DE 30.03.90. CLUBE DE PARIS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2068"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002068
 

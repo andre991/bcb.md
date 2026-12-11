@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-227"
+id: "bcb:ato-de-diretor:227"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "227"
 titulo: "ATO-DE-DIRETOR N. 000227"
-data_publicacao: "2002-12-27"
+data: "2002-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 60 (sessenta) dias, o prazo para conclusão do inquérito procedido na AUTOBENS ADMINISTRAÇÃO DE CONSÓRCIOS S/C LTDA. - Em liquidação extrajudicial - (CNPJ 80.507.114/0001-61), com sede em Recife (PE)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=227"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-27"
 ementa: "prorrogar, por 60 (sessenta) dias, o prazo para conclusão do inquérito procedido na AUTOBENS ADMINISTRAÇÃO DE CONSÓRCIOS S/C LTDA. - Em liquidação extrajudicial - (CNPJ 80.507.114/0001-61), com sede em Recife (PE)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=227"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000227
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4618"
+id: "bcb:resolucao:4618"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4618"
 titulo: "Resolução N° 4.618"
-data_publicacao: "2017-12-21"
+data: "2017-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Define a Taxa de Juros de Longo Prazo (TJLP) para o primeiro trimestre de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4618"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-21"
 ementa: "Define a Taxa de Juros de Longo Prazo (TJLP) para o primeiro trimestre de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4618"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.618
 

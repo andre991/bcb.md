@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22405"
+id: "bcb:comunicado:22405"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22405"
 titulo: "Comunicado Nº 22.405"
-data_publicacao: "2012-05-04"
+data: "2012-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco GMAC S.A. e na GMAC Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22405"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-04"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco GMAC S.A. e na GMAC Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22405"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.405
 

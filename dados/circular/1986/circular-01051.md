@@ -1,15 +1,20 @@
 ---
-id: "circular-1051"
+id: "bcb:circular:1051"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1051"
 titulo: "Circular Nº 1.051"
-data_publicacao: "1986-07-24"
+data: "1986-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUICOES FINANCEIRAS - EMPRESTIMOS DE LIQUIDEZ A BANCOS COMERCIAIS E CAIXAS ECONOMICAS - ALTERACAO DO PERCENTUAL DE CALCULO DO LIMITE OPERACIONAL - REVOGACAO DA CIRCULAR 1006, DE 06/03/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1051"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-07-24"
 ementa: "INSTITUICOES FINANCEIRAS - EMPRESTIMOS DE LIQUIDEZ A BANCOS COMERCIAIS E CAIXAS ECONOMICAS - ALTERACAO DO PERCENTUAL DE CALCULO DO LIMITE OPERACIONAL - REVOGACAO DA CIRCULAR 1006, DE 06/03/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1051"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.051
 

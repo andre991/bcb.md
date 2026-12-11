@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2944"
+id: "bcb:carta-circular:2944"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2944"
 titulo: "Carta Circular Nº 2.944"
-data_publicacao: "2000-11-29"
+data: "2000-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Permite a contratação de câmbio para pagamento de valores devidos em operação registrada na forma da Circular n. 2.731, de 13 de dezembro de 1996, por não-titular do respectivo Registro de Operação Financeira (ROF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2944"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-11-29"
 ementa: "Permite a contratação de câmbio para pagamento de valores devidos em operação registrada na forma da Circular n. 2.731, de 13 de dezembro de 1996, por não-titular do respectivo Registro de Operação Financeira (ROF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2944"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.944
 

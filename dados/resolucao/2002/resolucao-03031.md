@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3031"
+id: "bcb:resolucao:3031"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3031"
 titulo: "Resolução Nº 3.031"
-data_publicacao: "2002-10-29"
+data: "2002-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prazos e encargos financeiros no âmbito do Programa de Revitalização de Cooperativas de Produção Agropecuária Recoop."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3031"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-29"
 ementa: "Dispõe sobre prazos e encargos financeiros no âmbito do Programa de Revitalização de Cooperativas de Produção Agropecuária Recoop."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3031"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.031
 

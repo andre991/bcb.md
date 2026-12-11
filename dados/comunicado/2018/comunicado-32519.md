@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32519"
+id: "bcb:comunicado:32519"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32519"
 titulo: "Comunicado N° 32.519"
-data_publicacao: "2018-09-05"
+data: "2018-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a decretação da liquidação extrajudicial da Cooperativa de Crédito Rural Cazola - Sicoob Credicazola, a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32519"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-09-05"
 ementa: "Comunica a decretação da liquidação extrajudicial da Cooperativa de Crédito Rural Cazola - Sicoob Credicazola, a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32519"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.519
 

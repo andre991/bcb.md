@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2169"
+id: "bcb:comunicado:2169"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2169"
 titulo: "COMUNICADO N. 002169"
-data_publicacao: "1990-08-28"
+data: "1990-08-28"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2169"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-28"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2169"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002169
 

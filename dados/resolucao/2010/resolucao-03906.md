@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3906"
+id: "bcb:resolucao:3906"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3906"
 titulo: "Resolução Nº 3.906"
-data_publicacao: "2010-09-30"
+data: "2010-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Institui fator de ponderação para fins de cumprimento da exigibilidade do MCR 6-4."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3906"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-09-30"
 ementa: "Institui fator de ponderação para fins de cumprimento da exigibilidade do MCR 6-4."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3906"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.906
 

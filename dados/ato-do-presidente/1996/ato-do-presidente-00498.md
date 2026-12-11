@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-498"
+id: "bcb:ato-do-presidente:498"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "498"
 titulo: "ATO-PRESI N. 000498"
-data_publicacao: "1996-03-25"
+data: "1996-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. MARCO ANTONIO BELEM DA SILVA das funcoes de interventor na ECONOMICO S.A. ARRENDAMENTO MER- CANTIL - ECONLEASING (CGC n. 15.102.080/0001-63), com sede em Sao Caetano do Sul (SP) e na ECONOMICO S.A. CORRETORA DE CAMBIO E VALORES MOBILIARIOS (CGC n. 61.923.504/0001-78), com sede em Sao Paulo (SP), ambas sob intervencao;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=498"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-03-25"
 ementa: "I - dispensar o Sr. MARCO ANTONIO BELEM DA SILVA das funcoes de interventor na ECONOMICO S.A. ARRENDAMENTO MER- CANTIL - ECONLEASING (CGC n. 15.102.080/0001-63), com sede em Sao Caetano do Sul (SP) e na ECONOMICO S.A. CORRETORA DE CAMBIO E VALORES MOBILIARIOS (CGC n. 61.923.504/0001-78), com sede em Sao Paulo (SP), ambas sob intervencao;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=498"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000498
 

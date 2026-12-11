@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3588"
+id: "bcb:comunicado:3588"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3588"
 titulo: "COMUNICADO N. 003588"
-data_publicacao: "1993-11-12"
+data: "1993-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "Sistema de Registro de Operacoes de Credito com o Setor Publico - Circular 2.367, de 23.09.93 - transacao PDIP500 do SISBACEN - Alteracoes das normas para o fornecimento das informacoes"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3588"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-11-12"
 ementa: "Sistema de Registro de Operacoes de Credito com o Setor Publico - Circular 2.367, de 23.09.93 - transacao PDIP500 do SISBACEN - Alteracoes das normas para o fornecimento das informacoes"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3588"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003588
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7342"
+id: "bcb:comunicado:7342"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7342"
 titulo: "COMUNICADO N. 007342"
-data_publicacao: "2000-03-09"
+data: "2000-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basicas Financeiras-TBF, os Redutores-R e a Taxas Referenciais-TR relativos aos dias 04, 05, 06, 07 e 08 de marco de 2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7342"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-03-09"
 ementa: "Divulga as Taxas Basicas Financeiras-TBF, os Redutores-R e a Taxas Referenciais-TR relativos aos dias 04, 05, 06, 07 e 08 de marco de 2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7342"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007342
 

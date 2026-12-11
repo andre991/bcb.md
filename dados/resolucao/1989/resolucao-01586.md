@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1586"
+id: "bcb:resolucao:1586"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1586"
 titulo: "Resolução Nº 1.586"
-data_publicacao: "1989-03-02"
+data: "1989-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "AUTORIZACAO AO SISTEMA FINANCEIRO PARA ANTECIPAR OS FINANCIAMENTOS PARA AQUISICAO DE INSUMOS AGRICOLAS, DESCONTANDO-SE OS MESMOS QUANDO DA EPOCA DE CONTRATACAO DO VBC."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1586"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-03-02"
 ementa: "AUTORIZACAO AO SISTEMA FINANCEIRO PARA ANTECIPAR OS FINANCIAMENTOS PARA AQUISICAO DE INSUMOS AGRICOLAS, DESCONTANDO-SE OS MESMOS QUANDO DA EPOCA DE CONTRATACAO DO VBC."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1586"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.586
 

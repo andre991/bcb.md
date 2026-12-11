@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-107"
+id: "bcb:instrucao-normativa-bcb:107"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "107"
 titulo: "Instrução Normativa BCB N° 107"
-data_publicacao: "2021-05-17"
+data: "2021-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida os procedimentos para remessa de informações sobre o detalhamento de cálculo do Indicador Liquidez de Longo Prazo (NSFR), de que tratam a Resolução nº 4.616, de 30 de novembro de 2017, e a Circular nº 3.869, de 19 de dezembro de 2017, por meio do documento 2170 - Demonstrativo do Indicador de Liquidez de Longo Prazo (DLP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=107"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-05-17"
 ementa: "Consolida os procedimentos para remessa de informações sobre o detalhamento de cálculo do Indicador Liquidez de Longo Prazo (NSFR), de que tratam a Resolução nº 4.616, de 30 de novembro de 2017, e a Circular nº 3.869, de 19 de dezembro de 2017, por meio do documento 2170 - Demonstrativo do Indicador de Liquidez de Longo Prazo (DLP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=107"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 107
 

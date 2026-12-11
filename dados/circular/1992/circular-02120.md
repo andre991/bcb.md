@@ -1,15 +1,20 @@
 ---
-id: "circular-2120"
+id: "bcb:circular:2120"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2120"
 titulo: "Circular Nº 2.120"
-data_publicacao: "1992-01-09"
+data: "1992-01-09"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA A COMPOSIÇÃO DE SALDOS CONTÁBEIS PARA EFEITO DE COMPROVAÇÃO DA APLICAÇÃO DE RECURSOS OBTIDOS NO EXTERIOR NO FINANCIAMENTO DE EXPORTAÇÕES BRASILEIRAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2120"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-09"
 ementa: "ALTERA A COMPOSIÇÃO DE SALDOS CONTÁBEIS PARA EFEITO DE COMPROVAÇÃO DA APLICAÇÃO DE RECURSOS OBTIDOS NO EXTERIOR NO FINANCIAMENTO DE EXPORTAÇÕES BRASILEIRAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2120"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.120
 

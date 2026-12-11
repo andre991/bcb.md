@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2609"
+id: "bcb:resolucao:2609"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2609"
 titulo: "Resolução Nº 2.609"
-data_publicacao: "1999-06-01"
+data: "1999-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre ampliação do prazo de reembolso dos financiamentos de investimento ao amparo do Programa de Cooperação Nipo-Brasileira para o Desenvolvimento dos Cerrados 3ª Fase (PRODECER III)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2609"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-01"
 ementa: "Dispõe sobre ampliação do prazo de reembolso dos financiamentos de investimento ao amparo do Programa de Cooperação Nipo-Brasileira para o Desenvolvimento dos Cerrados 3ª Fase (PRODECER III)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2609"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.609
 

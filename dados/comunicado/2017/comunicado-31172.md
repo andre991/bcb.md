@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31172"
+id: "bcb:comunicado:31172"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31172"
 titulo: "Comunicado N° 31.172"
-data_publicacao: "2017-09-11"
+data: "2017-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa Central de Crédito, Poupança e Investimento do Centro Norte do Brasil - Central Sicredi Centro Norte."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31172"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-09-11"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa Central de Crédito, Poupança e Investimento do Centro Norte do Brasil - Central Sicredi Centro Norte."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31172"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.172
 

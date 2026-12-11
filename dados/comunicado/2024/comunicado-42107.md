@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42107"
+id: "bcb:comunicado:42107"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42107"
 titulo: "Comunicado N° 42.107"
-data_publicacao: "2024-09-09"
+data: "2024-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42107"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-09"
 ementa: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42107"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.107
 

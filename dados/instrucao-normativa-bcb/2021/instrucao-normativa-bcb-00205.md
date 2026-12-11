@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-205"
+id: "bcb:instrucao-normativa-bcb:205"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "205"
 titulo: "Instrução Normativa BCB N° 205"
-data_publicacao: "2021-12-10"
+data: "2021-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga prazos para o lançamento escalonado e eficiente das interfaces dedicadas ao compartilhamento de dados sobre produtos e serviços disponíveis à contratação por meio dos canais de atendimento, inclusive correspondentes no País, das instituições participantes do Open Banking."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=205"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-10"
 ementa: "Divulga prazos para o lançamento escalonado e eficiente das interfaces dedicadas ao compartilhamento de dados sobre produtos e serviços disponíveis à contratação por meio dos canais de atendimento, inclusive correspondentes no País, das instituições participantes do Open Banking."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=205"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 205
 

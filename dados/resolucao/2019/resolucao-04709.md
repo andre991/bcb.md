@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4709"
+id: "bcb:resolucao:4709"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4709"
 titulo: "Resolução N° 4.709"
-data_publicacao: "2019-01-31"
+data: "2019-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Institui exigibilidades adicionais de aplicação em crédito rural dos Recursos Obrigatórios e da Poupança Rural para o período de 1º de fevereiro a 30 de junho de 2019; ajusta condições do direcionamento dos recursos captados por meio de emissão de Letras de Crédito do Agronegócio (MCR 6-7) destinado ao financiamento de operações de crédito rural; e altera os fatores de ponderação incidentes sobre as operações lastreadas com Recursos Obrigatórios (MCR 6-2) ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) a partir de 1º de julho de 2019."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4709"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-01-31"
 ementa: "Institui exigibilidades adicionais de aplicação em crédito rural dos Recursos Obrigatórios e da Poupança Rural para o período de 1º de fevereiro a 30 de junho de 2019; ajusta condições do direcionamento dos recursos captados por meio de emissão de Letras de Crédito do Agronegócio (MCR 6-7) destinado ao financiamento de operações de crédito rural; e altera os fatores de ponderação incidentes sobre as operações lastreadas com Recursos Obrigatórios (MCR 6-2) ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) a partir de 1º de julho de 2019."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4709"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.709
 

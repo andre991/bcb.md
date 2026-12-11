@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4967"
+id: "bcb:comunicado:4967"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4967"
 titulo: "COMUNICADO N. 004967"
-data_publicacao: "1996-01-15"
+data: "1996-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica, as Instituicoes Financeiras e Bolsas de Valores, decretacao da inter- vencao nas empresas IEP - ITAPIRACEM EMPREEND. E PART. SA. e ARATU EMPREEND. E CORRETAG. DE SEGUROS LTDA., nomeacao do respectivo interventor e incidencia de indisponibilidade sobre os bens dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4967"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-15"
 ementa: "Comunica, as Instituicoes Financeiras e Bolsas de Valores, decretacao da inter- vencao nas empresas IEP - ITAPIRACEM EMPREEND. E PART. SA. e ARATU EMPREEND. E CORRETAG. DE SEGUROS LTDA., nomeacao do respectivo interventor e incidencia de indisponibilidade sobre os bens dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4967"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004967
 

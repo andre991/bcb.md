@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35225"
+id: "bcb:comunicado:35225"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35225"
 titulo: "Comunicado N° 35.225"
-data_publicacao: "2020-02-26"
+data: "2020-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35225"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-02-26"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35225"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.225
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6004"
+id: "bcb:comunicado:6004"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6004"
 titulo: "COMUNICADO N. 006004"
-data_publicacao: "1998-01-21"
+data: "1998-01-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 20 de janeiro de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6004"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-01-21"
 ementa: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 20 de janeiro de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6004"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006004
 

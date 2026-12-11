@@ -1,15 +1,20 @@
 ---
-id: "circular-949"
+id: "bcb:circular:949"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "949"
 titulo: "Circular Nº 949"
-data_publicacao: "1985-07-25"
+data: "1985-07-25"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUICOES DA AREA DE MERCADO DE CAPITAIS - FIXACAO DE PRAZO PARA PUBLICACAO DAS DEMONSTRACOES FINANCEIRAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=949"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-07-25"
 ementa: "INSTITUICOES DA AREA DE MERCADO DE CAPITAIS - FIXACAO DE PRAZO PARA PUBLICACAO DAS DEMONSTRACOES FINANCEIRAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=949"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 949
 

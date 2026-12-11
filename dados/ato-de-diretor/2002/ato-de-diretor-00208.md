@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-208"
+id: "bcb:ato-de-diretor:208"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "208"
 titulo: "ATO-DE-DIRETOR N. 000208"
-data_publicacao: "2002-07-24"
+data: "2002-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o INQUÉRITO a que procedeu na empresa CORRETORA DE CÂMBIO E VALORES MOBILIÁRIOS CESAR SANTOS NEVES S.A. - Em liquidação extrajudicial - (CNPJ 36.348.324/0001-62), com sede em Vitória (ES)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=208"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-24"
 ementa: "arquivar o INQUÉRITO a que procedeu na empresa CORRETORA DE CÂMBIO E VALORES MOBILIÁRIOS CESAR SANTOS NEVES S.A. - Em liquidação extrajudicial - (CNPJ 36.348.324/0001-62), com sede em Vitória (ES)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=208"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000208
 

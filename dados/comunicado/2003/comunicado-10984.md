@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10984"
+id: "bcb:comunicado:10984"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10984"
 titulo: "COMUNICADO N. 010984"
-data_publicacao: "2003-04-30"
+data: "2003-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 29 de abril de 2003."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10984"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-04-30"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 29 de abril de 2003."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10984"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010984
 

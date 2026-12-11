@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2543"
+id: "bcb:carta-circular:2543"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2543"
 titulo: "Carta Circular Nº 2.543"
-data_publicacao: "1995-05-12"
+data: "1995-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES DE CONSORCIOS - INSTITUI NOVO MODELO A SER PREENCHIDO EM SUBSTITUICAO AO ANEXO A CARTA/CIRCULAR 2517, DE 15/12/94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2543"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-12"
 ementa: "OPERACOES DE CONSORCIOS - INSTITUI NOVO MODELO A SER PREENCHIDO EM SUBSTITUICAO AO ANEXO A CARTA/CIRCULAR 2517, DE 15/12/94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2543"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.543
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25111"
+id: "bcb:comunicado:25111"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25111"
 titulo: "Comunicado Nº 25.111"
-data_publicacao: "2014-01-14"
+data: "2014-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 11, 12 e 13 de janeiro de 2014."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25111"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-01-14"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 11, 12 e 13 de janeiro de 2014."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25111"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.111
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2572"
+id: "bcb:comunicado:2572"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2572"
 titulo: "COMUNICADO N. 002572"
-data_publicacao: "1991-11-01"
+data: "1991-11-01"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2572"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-01"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2572"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002572
 

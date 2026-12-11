@@ -1,15 +1,20 @@
 ---
-id: "circular-3591"
+id: "bcb:circular:3591"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3591"
 titulo: "Circular Nº 3.591"
-data_publicacao: "2012-05-02"
+data: "2012-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3591"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-02"
 ementa: "Altera o Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3591"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.591
 

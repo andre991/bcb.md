@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29847"
+id: "bcb:comunicado:29847"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29847"
 titulo: "Comunicado N° 29.847"
-data_publicacao: "2016-08-22"
+data: "2016-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29847"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-08-22"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29847"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.847
 

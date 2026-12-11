@@ -1,15 +1,20 @@
 ---
-id: "circular-3750"
+id: "bcb:circular:3750"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3750"
 titulo: "Circular Nº 3.750"
-data_publicacao: "2015-03-11"
+data: "2015-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.691, de 16 de dezembro de 2013, que regulamenta o mercado de câmbio, para dispor sobre cadastramento e movimentação de contas de depósito em moeda nacional tituladas por residentes, domiciliados ou com sede no exterior, em virtude da modernização do Sistema de Transferências Internacionais em Reais (TIR), e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3750"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-11"
 ementa: "Altera a Circular nº 3.691, de 16 de dezembro de 2013, que regulamenta o mercado de câmbio, para dispor sobre cadastramento e movimentação de contas de depósito em moeda nacional tituladas por residentes, domiciliados ou com sede no exterior, em virtude da modernização do Sistema de Transferências Internacionais em Reais (TIR), e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3750"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.750
 

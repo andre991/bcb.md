@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3972"
+id: "bcb:resolucao:3972"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3972"
 titulo: "Resolução Nº 3.972"
-data_publicacao: "2011-04-28"
+data: "2011-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre cheques, devolução e oposição ao seu pagamento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3972"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-28"
 ementa: "Dispõe sobre cheques, devolução e oposição ao seu pagamento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3972"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.972
 

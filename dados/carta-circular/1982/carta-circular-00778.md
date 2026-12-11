@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-778"
+id: "bcb:carta-circular:778"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "778"
 titulo: "Carta Circular Nº 778"
-data_publicacao: "1982-07-15"
+data: "1982-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza o MNI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=778"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-07-15"
 ementa: "Atualiza o MNI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=778"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 778
 

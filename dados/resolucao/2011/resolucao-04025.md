@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4025"
+id: "bcb:resolucao:4025"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4025"
 titulo: "Resolução Nº 4.025"
-data_publicacao: "2011-10-27"
+data: "2011-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as condições do Programa de Capitalização de Cooperativas Agropecuárias (Procap-Agro) e do Programa de Desenvolvimento Cooperativo para Agregação de Valor à Produção Agropecuária (Prodecoop)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4025"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-10-27"
 ementa: "Altera as condições do Programa de Capitalização de Cooperativas Agropecuárias (Procap-Agro) e do Programa de Desenvolvimento Cooperativo para Agregação de Valor à Produção Agropecuária (Prodecoop)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4025"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.025
 

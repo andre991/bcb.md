@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4148"
+id: "bcb:resolucao:4148"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4148"
 titulo: "Resolução Nº 4.148"
-data_publicacao: "2012-10-25"
+data: "2012-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 9º-U da Resolução nº 2.827, de 30 de março de 2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4148"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-10-25"
 ementa: "Altera o art. 9º-U da Resolução nº 2.827, de 30 de março de 2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4148"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.148
 

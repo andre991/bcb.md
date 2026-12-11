@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19075"
+id: "bcb:comunicado:19075"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19075"
 titulo: "COMUNICADO N. 019075"
-data_publicacao: "2009-11-18"
+data: "2009-11-18"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19075"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-11-18"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19075"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019075
 

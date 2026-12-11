@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22633"
+id: "bcb:comunicado:22633"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22633"
 titulo: "Comunicado Nº 22.633"
-data_publicacao: "2012-06-19"
+data: "2012-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Novinvest Corretora de Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22633"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-19"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Novinvest Corretora de Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22633"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.633
 

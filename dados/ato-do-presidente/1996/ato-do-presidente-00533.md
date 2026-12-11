@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-533"
+id: "bcb:ato-do-presidente:533"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "533"
 titulo: "ATO-PRESI N. 000533"
-data_publicacao: "1996-05-24"
+data: "1996-05-24"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a intervencao na ADVANCE - VIGILANCIA E TRANSPORTE DE VALORES S.A. (CGC no 11.564.523/0001-87), com sede em Recife (PE);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=533"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-05-24"
 ementa: "I - decretar a intervencao na ADVANCE - VIGILANCIA E TRANSPORTE DE VALORES S.A. (CGC no 11.564.523/0001-87), com sede em Recife (PE);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=533"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000533
 

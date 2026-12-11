@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22140"
+id: "bcb:comunicado:22140"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22140"
 titulo: "Comunicado Nº 22.140"
-data_publicacao: "2012-03-19"
+data: "2012-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento do Estado de Mato Grosso S/A - MT Fomento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22140"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-19"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento do Estado de Mato Grosso S/A - MT Fomento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22140"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.140
 

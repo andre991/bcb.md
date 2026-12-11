@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1280"
+id: "bcb:resolucao:1280"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1280"
 titulo: "Resolução Nº 1.280"
-data_publicacao: "1987-03-20"
+data: "1987-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "APROVA O REGULAMENTO QUE DISCIPLINA A ADMINISTRACAO E O FUNCIONAMENTO DOS FUNDOS MUTUOS DE ACOES, SOB A FORMA DE CONDOMINIO ABERTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1280"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-20"
 ementa: "APROVA O REGULAMENTO QUE DISCIPLINA A ADMINISTRACAO E O FUNCIONAMENTO DOS FUNDOS MUTUOS DE ACOES, SOB A FORMA DE CONDOMINIO ABERTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1280"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.280
 

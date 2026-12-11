@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2655"
+id: "bcb:carta-circular:2655"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2655"
 titulo: "Carta Circular Nº 2.655"
-data_publicacao: "1996-06-11"
+data: "1996-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "Institui documento para encaminhamento de cedulas para exame de autenticidade."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2655"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-11"
 ementa: "Institui documento para encaminhamento de cedulas para exame de autenticidade."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2655"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.655
 

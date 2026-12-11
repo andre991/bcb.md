@@ -1,15 +1,20 @@
 ---
-id: "circular-840"
+id: "bcb:circular:840"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "840"
 titulo: "Circular Nº 840"
-data_publicacao: "1984-01-04"
+data: "1984-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO A EXPORTACAO - RESOLUCAO 882, DE 21/12/83, 883, DE 21/12/83 E 884, DE 21/12/83 - NORMAS COMPLEMENTARES - PROGRAMA DE FINANCIAMENTO AS EMPRESAS COMERCIAIS EXPORTADORAS NACIONAIS (PROECEX) - REFINANCIAMENTO - CUSTOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=840"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-01-04"
 ementa: "CREDITO A EXPORTACAO - RESOLUCAO 882, DE 21/12/83, 883, DE 21/12/83 E 884, DE 21/12/83 - NORMAS COMPLEMENTARES - PROGRAMA DE FINANCIAMENTO AS EMPRESAS COMERCIAIS EXPORTADORAS NACIONAIS (PROECEX) - REFINANCIAMENTO - CUSTOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=840"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 840
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4935"
+id: "bcb:resolucao-cmn:4935"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4935"
 titulo: "Resolução CMN N° 4.935"
-data_publicacao: "2021-07-29"
+data: "2021-07-29"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a contratação de correspondentes no País pelas instituições financeiras e pelas demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4935"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-07-29"
 ementa: "Dispõe sobre a contratação de correspondentes no País pelas instituições financeiras e pelas demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4935"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.935
 

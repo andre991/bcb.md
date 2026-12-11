@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6764"
+id: "bcb:comunicado:6764"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6764"
 titulo: "COMUNICADO N. 006764"
-data_publicacao: "1999-05-28"
+data: "1999-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 27 de maio de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6764"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-05-28"
 ementa: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 27 de maio de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6764"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006764
 

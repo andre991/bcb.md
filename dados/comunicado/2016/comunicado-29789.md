@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29789"
+id: "bcb:comunicado:29789"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29789"
 titulo: "Comunicado N° 29.789"
-data_publicacao: "2016-08-05"
+data: "2016-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a declaração retificadora da declaração de bens e capitais no exterior, de que trata o art. 4º, § 2º, inciso II, da Lei nº 13.254, de 13 de janeiro de 2016, para fins de adesão ao Regime Especial de Regularização Cambial e Tributária (RERCT)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29789"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-08-05"
 ementa: "Esclarece sobre a declaração retificadora da declaração de bens e capitais no exterior, de que trata o art. 4º, § 2º, inciso II, da Lei nº 13.254, de 13 de janeiro de 2016, para fins de adesão ao Regime Especial de Regularização Cambial e Tributária (RERCT)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29789"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.789
 

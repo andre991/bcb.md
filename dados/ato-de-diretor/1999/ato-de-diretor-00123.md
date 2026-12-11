@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-123"
+id: "bcb:ato-de-diretor:123"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "123"
 titulo: "ATO-DE-DIRETOR N. 000123"
-data_publicacao: "1999-06-10"
+data: "1999-06-10"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO na empresa CAMPANHOLI DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.(CGC n. 82.668.781/0001-51), em liquidacao extrajudicial, com sede em Curitiba (PR),COMISSAO composta por MARCIA REGINA FERREIRA (matricula n. 6.772.139-7), na funcao de Presidente, GILMAR JOSE BOCALON (matricula n. 3.787.242-7) e TYRSO MEIRELES NETO (matricula n. 9.377.629-2), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=123"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-10"
 ementa: "nomear, para proceder a INQUERITO na empresa CAMPANHOLI DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.(CGC n. 82.668.781/0001-51), em liquidacao extrajudicial, com sede em Curitiba (PR),COMISSAO composta por MARCIA REGINA FERREIRA (matricula n. 6.772.139-7), na funcao de Presidente, GILMAR JOSE BOCALON (matricula n. 3.787.242-7) e TYRSO MEIRELES NETO (matricula n. 9.377.629-2), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=123"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000123
 

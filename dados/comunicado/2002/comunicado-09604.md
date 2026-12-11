@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9604"
+id: "bcb:comunicado:9604"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9604"
 titulo: "COMUNICADO N. 009604"
-data_publicacao: "2002-06-12"
+data: "2002-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na BMG Asset Management Distribuidora de Titulos e Valores Mobiliarios S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9604"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-12"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na BMG Asset Management Distribuidora de Titulos e Valores Mobiliarios S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9604"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009604
 

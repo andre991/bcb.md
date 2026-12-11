@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8504"
+id: "bcb:comunicado:8504"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8504"
 titulo: "COMUNICADO N. 008504"
-data_publicacao: "2001-06-01"
+data: "2001-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alteracao nos horarios para registro e confirmacao das operacoes de cambio no Sisbacen."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8504"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-01"
 ementa: "Comunica alteracao nos horarios para registro e confirmacao das operacoes de cambio no Sisbacen."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8504"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008504
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2531"
+id: "bcb:comunicado:2531"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2531"
 titulo: "COMUNICADO N. 002531"
-data_publicacao: "1991-09-09"
+data: "1991-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA A SE- REM APLICADOS NO PERIODO DE 11 A 28 DE SETEMBRO DE 1991 E NO DIA 01 DE OUTUBRO DE 1991, E O VALOR DA UNIDADE PADRAO DE CAPITAL (UPC) PARA O PERIODO OUTUBRO A DEZEMBRO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2531"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-09-09"
 ementa: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA A SE- REM APLICADOS NO PERIODO DE 11 A 28 DE SETEMBRO DE 1991 E NO DIA 01 DE OUTUBRO DE 1991, E O VALOR DA UNIDADE PADRAO DE CAPITAL (UPC) PARA O PERIODO OUTUBRO A DEZEMBRO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2531"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002531
 

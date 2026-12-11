@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4007"
+id: "bcb:resolucao:4007"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4007"
 titulo: "Resolução Nº 4.007"
-data_publicacao: "2011-08-25"
+data: "2011-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre registro contábil e evidenciação de políticas contábeis, mudança de estimativa e retificações de erros."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4007"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-25"
 ementa: "Dispõe sobre registro contábil e evidenciação de políticas contábeis, mudança de estimativa e retificações de erros."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4007"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.007
 

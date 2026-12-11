@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18687"
+id: "bcb:comunicado:18687"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18687"
 titulo: "COMUNICADO N. 018687"
-data_publicacao: "2009-07-10"
+data: "2009-07-10"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18687"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-10"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18687"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018687
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15096"
+id: "bcb:comunicado:15096"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15096"
 titulo: "COMUNICADO N. 015096"
-data_publicacao: "2006-11-28"
+data: "2006-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na HP Financial Services Arrendamento Mercantil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15096"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-11-28"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na HP Financial Services Arrendamento Mercantil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15096"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015096
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2822"
+id: "bcb:comunicado:2822"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2822"
 titulo: "COMUNICADO N. 002822"
-data_publicacao: "1992-05-08"
+data: "1992-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA O DIA 11 DE MAIO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2822"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-05-08"
 ementa: "FIXA A TRD PARA O DIA 11 DE MAIO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2822"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002822
 

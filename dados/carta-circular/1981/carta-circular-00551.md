@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-551"
+id: "bcb:carta-circular:551"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "551"
 titulo: "Carta Circular Nº 551"
-data_publicacao: "1981-01-15"
+data: "1981-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "ALtera o MNI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=551"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-01-15"
 ementa: "ALtera o MNI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=551"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 551
 

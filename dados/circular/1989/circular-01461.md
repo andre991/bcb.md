@@ -1,15 +1,20 @@
 ---
-id: "circular-1461"
+id: "bcb:circular:1461"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1461"
 titulo: "Circular Nº 1.461"
-data_publicacao: "1989-03-16"
+data: "1989-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as condições para o exame de pedido de cobertura do PROAGRO, referente a lavoura de arroz irrigado da safra 1988/89, no Estado do Rio Grande do Sul, cuja fonte de captação de água tenha sido prejudicada pela estiagem."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1461"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-03-16"
 ementa: "Dispõe sobre as condições para o exame de pedido de cobertura do PROAGRO, referente a lavoura de arroz irrigado da safra 1988/89, no Estado do Rio Grande do Sul, cuja fonte de captação de água tenha sido prejudicada pela estiagem."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1461"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.461
 

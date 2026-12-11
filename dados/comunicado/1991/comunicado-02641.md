@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2641"
+id: "bcb:comunicado:2641"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2641"
 titulo: "COMUNICADO N. 002641"
-data_publicacao: "1991-12-13"
+data: "1991-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "PRESTA ESCLARECIMENTOS ACERCA DOS PEDIDOS DE CONVERSOES DE CRUZADOS NOVOS PARA CRUZEIROS, POR DETERMINACAO JUDICIAL, DE QUE TRATAM A CIRCULAR N. 1.868, DE 19.12.90 E O COMUNICA- DO N. 2.508, DE 14.08.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2641"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-13"
 ementa: "PRESTA ESCLARECIMENTOS ACERCA DOS PEDIDOS DE CONVERSOES DE CRUZADOS NOVOS PARA CRUZEIROS, POR DETERMINACAO JUDICIAL, DE QUE TRATAM A CIRCULAR N. 1.868, DE 19.12.90 E O COMUNICA- DO N. 2.508, DE 14.08.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2641"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002641
 

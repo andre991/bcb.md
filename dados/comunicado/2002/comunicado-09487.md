@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9487"
+id: "bcb:comunicado:9487"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9487"
 titulo: "COMUNICADO N. 009487"
-data_publicacao: "2002-05-07"
+data: "2002-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao no Banco Itau S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9487"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-07"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao no Banco Itau S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9487"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009487
 

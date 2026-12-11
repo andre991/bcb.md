@@ -1,15 +1,20 @@
 ---
-id: "circular-1776"
+id: "bcb:circular:1776"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1776"
 titulo: "Circular Nº 1.776"
-data_publicacao: "1990-07-12"
+data: "1990-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos relativos a aquisição dos certificados de privatização de que trata a Lei nº 8.018, de 11/04/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1776"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-12"
 ementa: "Estabelece procedimentos relativos a aquisição dos certificados de privatização de que trata a Lei nº 8.018, de 11/04/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1776"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.776
 

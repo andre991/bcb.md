@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-297"
+id: "bcb:instrucao-normativa-bcb:297"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "297"
 titulo: "Instrução Normativa BCB N° 297"
-data_publicacao: "2022-08-23"
+data: "2022-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida procedimentos a serem observados na remessa de informações sobre relacionamentos de cooperativa, de que trata a Resolução BCB nº 221, de 30 de março de 2022, e informa sobre a inclusão de informações no Cadastro de Clientes do Sistema Financeiro Nacional (CCS), de que trata a Resolução BCB nº 179, de 19 de janeiro de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=297"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-08-23"
 ementa: "Consolida procedimentos a serem observados na remessa de informações sobre relacionamentos de cooperativa, de que trata a Resolução BCB nº 221, de 30 de março de 2022, e informa sobre a inclusão de informações no Cadastro de Clientes do Sistema Financeiro Nacional (CCS), de que trata a Resolução BCB nº 179, de 19 de janeiro de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=297"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 297
 

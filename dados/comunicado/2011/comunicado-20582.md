@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20582"
+id: "bcb:comunicado:20582"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20582"
 titulo: "COMUNICADO N. 020582"
-data_publicacao: "2011-02-08"
+data: "2011-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à transferência de controle societário do NBC Brasil Bank S.A. Banco Múltiplo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20582"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-08"
 ementa: "Divulga Declaração de Propósito relativa à transferência de controle societário do NBC Brasil Bank S.A. Banco Múltiplo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20582"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020582
 

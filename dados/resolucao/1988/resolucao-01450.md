@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1450"
+id: "bcb:resolucao:1450"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1450"
 titulo: "Resolução Nº 1.450"
-data_publicacao: "1988-01-15"
+data: "1988-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "PRECOS MINIMOS - REAJUSTE DOS PRECOS MINIMOS DE AVEIA, CENTEIO E CEVADA CERVEJEIRA - SAFRA 1987 1988, DIVULGADOS PELA RESOLUCAO 1388, DE 27/08/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1450"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-01-15"
 ementa: "PRECOS MINIMOS - REAJUSTE DOS PRECOS MINIMOS DE AVEIA, CENTEIO E CEVADA CERVEJEIRA - SAFRA 1987 1988, DIVULGADOS PELA RESOLUCAO 1388, DE 27/08/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1450"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.450
 

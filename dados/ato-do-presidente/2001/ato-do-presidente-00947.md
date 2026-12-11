@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-947"
+id: "bcb:ato-do-presidente:947"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "947"
 titulo: "ATO-PRESI N. 000947"
-data_publicacao: "2001-10-25"
+data: "2001-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "I - com base no art. 16 da Lei 6.024, de 13.3.74, dispensar RENATO SOBROSA CORDEIRO das funções de liquidante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=947"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-10-25"
 ementa: "I - com base no art. 16 da Lei 6.024, de 13.3.74, dispensar RENATO SOBROSA CORDEIRO das funções de liquidante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=947"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000947
 

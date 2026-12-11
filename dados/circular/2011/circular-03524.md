@@ -1,15 +1,20 @@
 ---
-id: "circular-3524"
+id: "bcb:circular:3524"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3524"
 titulo: "Circular Nº 3.524"
-data_publicacao: "2011-02-03"
+data: "2011-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os limites de alavancagem e de imobilização para as administradoras de consórcio, e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3524"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-03"
 ementa: "Dispõe sobre os limites de alavancagem e de imobilização para as administradoras de consórcio, e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3524"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.524
 

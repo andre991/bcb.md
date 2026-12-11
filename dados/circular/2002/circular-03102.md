@@ -1,15 +1,20 @@
 ---
-id: "circular-3102"
+id: "bcb:circular:3102"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3102"
 titulo: "Circular Nº 3.102"
-data_publicacao: "2002-03-28"
+data: "2002-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece nova sistemática para a liquidação financeira dos resultados apurados na Centralizadora da Compensação de Cheques e Outros Papéis - Compe e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3102"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-28"
 ementa: "Estabelece nova sistemática para a liquidação financeira dos resultados apurados na Centralizadora da Compensação de Cheques e Outros Papéis - Compe e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3102"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.102
 

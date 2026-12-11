@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3138"
+id: "bcb:carta-circular:3138"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3138"
 titulo: "Carta Circular Nº 3.138"
-data_publicacao: "2004-06-09"
+data: "2004-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a remessa das informações relativas à Resolução nº 2.303, de 1996 - Serviços Tarifados e respectivos valores."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3138"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-06-09"
 ementa: "Esclarece sobre a remessa das informações relativas à Resolução nº 2.303, de 1996 - Serviços Tarifados e respectivos valores."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3138"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.138
 

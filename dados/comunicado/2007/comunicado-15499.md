@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15499"
+id: "bcb:comunicado:15499"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15499"
 titulo: "COMUNICADO N. 015499"
-data_publicacao: "2007-03-27"
+data: "2007-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de Administração na Cooperativa de Crédito de Livre Admissão de Associados de Serro Azul - Sicredi Serro Azul"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15499"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-03-27"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de Administração na Cooperativa de Crédito de Livre Admissão de Associados de Serro Azul - Sicredi Serro Azul"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15499"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015499
 

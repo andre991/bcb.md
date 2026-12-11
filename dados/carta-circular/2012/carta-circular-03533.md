@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3533"
+id: "bcb:carta-circular:3533"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3533"
 titulo: "Carta Circular Nº 3.533"
-data_publicacao: "2012-01-27"
+data: "2012-01-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para a remessa de informações relativas às operações de que trata a Circular nº 3.573, de 23 de janeiro de 2012."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3533"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-01-27"
 ementa: "Divulga procedimentos para a remessa de informações relativas às operações de que trata a Circular nº 3.573, de 23 de janeiro de 2012."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3533"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.533
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1131"
+id: "bcb:ato-do-presidente:1131"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1131"
 titulo: "ATO-PRESI N. 001131"
-data_publicacao: "2007-07-11"
+data: "2007-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da CONTEMPLA CONSÓRCIO NACIONAL S/C LTDA. (CNPJ 55.753.958/0001-45), com sede em Birigui (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1131"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-07-11"
 ementa: "I - decretar a liquidação extrajudicial da CONTEMPLA CONSÓRCIO NACIONAL S/C LTDA. (CNPJ 55.753.958/0001-45), com sede em Birigui (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1131"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001131
 

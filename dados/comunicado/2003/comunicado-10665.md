@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10665"
+id: "bcb:comunicado:10665"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10665"
 titulo: "COMUNICADO N. 010665"
-data_publicacao: "2003-01-24"
+data: "2003-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banestes S.A. Banco do Estado do Espírito Santo"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10665"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-01-24"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banestes S.A. Banco do Estado do Espírito Santo"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10665"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010665
 

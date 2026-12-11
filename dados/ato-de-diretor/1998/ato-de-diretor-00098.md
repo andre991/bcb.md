@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-98"
+id: "bcb:ato-de-diretor:98"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "98"
 titulo: "ATO-DE-DIRETOR N. 000098"
-data_publicacao: "1998-05-25"
+data: "1998-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO nas empresas BANCO BRASILEIRO CO- MERCIAL S.A. (CGC n. 13.004.577/0001-13), com sede em Goiania (GO), BBC DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 62.214.648/0001-18), com sede em Sao Paulo (SP), e BBC LEASING - AR- RENDAMENTO MERCANTIL S.A. (CGC n. 37.623.907/0001-17), com sede em Aparecida de Goiania (GO), todas em liquidacao extrajudicial, COMIS- SAO composta por RICARDO WAGNER BOYNARD DE VASCONCELOS (matricula n. 8.612.588-5), na funcao de Presidente, ELBEM CESAR NOGUEIRA AMARAL (matricula n. 2.790.282-X) e LEONARDO MENDES GUIMARAES (matricula n. 6.210.439-X), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=98"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-05-25"
 ementa: "nomear, para proceder a INQUERITO nas empresas BANCO BRASILEIRO CO- MERCIAL S.A. (CGC n. 13.004.577/0001-13), com sede em Goiania (GO), BBC DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 62.214.648/0001-18), com sede em Sao Paulo (SP), e BBC LEASING - AR- RENDAMENTO MERCANTIL S.A. (CGC n. 37.623.907/0001-17), com sede em Aparecida de Goiania (GO), todas em liquidacao extrajudicial, COMIS- SAO composta por RICARDO WAGNER BOYNARD DE VASCONCELOS (matricula n. 8.612.588-5), na funcao de Presidente, ELBEM CESAR NOGUEIRA AMARAL (matricula n. 2.790.282-X) e LEONARDO MENDES GUIMARAES (matricula n. 6.210.439-X), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=98"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000098
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20070"
+id: "bcb:comunicado:20070"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20070"
 titulo: "COMUNICADO N. 020070"
-data_publicacao: "2010-08-25"
+data: "2010-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores daCooperativa de Economia e Crédito Mútuo dos Profissionais da Saúde de Araras e Região - Unicred Anhanguera em transformação para cooperativa de crédito de empresários"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20070"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-25"
 ementa: "Divulga Declaração de Propósito dos administradores daCooperativa de Economia e Crédito Mútuo dos Profissionais da Saúde de Araras e Região - Unicred Anhanguera em transformação para cooperativa de crédito de empresários"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20070"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020070
 

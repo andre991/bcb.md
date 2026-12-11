@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5164"
+id: "bcb:comunicado:5164"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5164"
 titulo: "COMUNICADO N. 005164"
-data_publicacao: "1996-06-12"
+data: "1996-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite, as Instituicoes Finan- ceiras e Bolsas de Valores, comu- nicacao de autoridade judiciaria."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5164"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-12"
 ementa: "Transmite, as Instituicoes Finan- ceiras e Bolsas de Valores, comu- nicacao de autoridade judiciaria."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5164"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005164
 

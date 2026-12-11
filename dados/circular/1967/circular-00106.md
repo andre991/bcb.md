@@ -1,15 +1,20 @@
 ---
-id: "circular-106"
+id: "bcb:circular:106"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "106"
 titulo: "Circular Nº 106"
-data_publicacao: "1967-12-08"
+data: "1967-12-08"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece normas que permitem aos bancos melhores condições de implantação da “PADRONIZAÇÃO DA CONTABILIDADE DOS ESTABELECIMENTOS BANCÁRIOS”, de que trata a Circular nº 93/1967."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=106"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-12-08"
 ementa: "Estabelece normas que permitem aos bancos melhores condições de implantação da “PADRONIZAÇÃO DA CONTABILIDADE DOS ESTABELECIMENTOS BANCÁRIOS”, de que trata a Circular nº 93/1967."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=106"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 106
 

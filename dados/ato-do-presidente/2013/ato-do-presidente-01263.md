@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1263"
+id: "bcb:ato-do-presidente:1263"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1263"
 titulo: "Ato do Presidente Nº 1.263"
-data_publicacao: "2013-12-06"
+data: "2013-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Declara cessada a intervenção a que foi submetida a Cooperativa de Crédito Rural do Litoral Vale do Itajaí e Norte Catarinense (Credialves)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1263"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-06"
 ementa: "Declara cessada a intervenção a que foi submetida a Cooperativa de Crédito Rural do Litoral Vale do Itajaí e Norte Catarinense (Credialves)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1263"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente Nº 1.263
 

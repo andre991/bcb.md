@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4501"
+id: "bcb:resolucao:4501"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4501"
 titulo: "Resolução N° 4.501"
-data_publicacao: "2016-06-30"
+data: "2016-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta as normas do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) e do Programa de Garantia de Preços para a Agricultura Familiar (PGPAF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4501"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-06-30"
 ementa: "Ajusta as normas do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) e do Programa de Garantia de Preços para a Agricultura Familiar (PGPAF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4501"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.501
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24425"
+id: "bcb:comunicado:24425"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24425"
 titulo: "Comunicado Nº 24.425"
-data_publicacao: "2013-09-02"
+data: "2013-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 26 de setembro de 2013, a autorização para operar no mercado de câmbio detida pela Alfa Turismo Ltda. - ME perderá a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24425"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-09-02"
 ementa: "Divulga que, em 26 de setembro de 2013, a autorização para operar no mercado de câmbio detida pela Alfa Turismo Ltda. - ME perderá a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24425"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.425
 

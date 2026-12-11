@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-757"
+id: "bcb:ato-do-presidente:757"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "757"
 titulo: "ATO-PRESI N. 000757"
-data_publicacao: "1997-11-13"
+data: "1997-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o INQUERITO a que procedeu na empresa CORRETORA BANFORT DE CAMBIO E VALORES S.A. (CGC n. 05.452.073/0001-38), em liquidacao ex- trajudicial, com sede no Rio de Janeiro (RJ)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=757"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-13"
 ementa: "arquivar o INQUERITO a que procedeu na empresa CORRETORA BANFORT DE CAMBIO E VALORES S.A. (CGC n. 05.452.073/0001-38), em liquidacao ex- trajudicial, com sede no Rio de Janeiro (RJ)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=757"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000757
 

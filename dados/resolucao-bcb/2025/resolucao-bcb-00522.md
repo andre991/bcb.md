@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-522"
+id: "bcb:resolucao-bcb:522"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "522"
 titulo: "Resolução BCB N° 522"
-data_publicacao: "2025-11-10"
+data: "2025-11-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 150, de 6 de outubro de 2021, que disciplina a prestação de serviço de pagamento no âmbito dos arranjos de pagamento integrantes do Sistema de Pagamentos Brasileiro – SPB, e seu Anexo I, para estabelecer regras para aprimorar as estruturas de gerenciamento centralizado de riscos nos arranjos integrantes do SPB, e dá outras providências."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=522"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-11-10"
 ementa: "Altera a Resolução BCB nº 150, de 6 de outubro de 2021, que disciplina a prestação de serviço de pagamento no âmbito dos arranjos de pagamento integrantes do Sistema de Pagamentos Brasileiro – SPB, e seu Anexo I, para estabelecer regras para aprimorar as estruturas de gerenciamento centralizado de riscos nos arranjos integrantes do SPB, e dá outras providências."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=522"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 522
 

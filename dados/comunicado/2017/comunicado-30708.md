@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30708"
+id: "bcb:comunicado:30708"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30708"
 titulo: "Comunicado N° 30.708"
-data_publicacao: "2017-05-08"
+data: "2017-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito, Poupança e Investimento Centro Serra Sicredi Centro Serra RS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30708"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-05-08"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito, Poupança e Investimento Centro Serra Sicredi Centro Serra RS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30708"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.708
 

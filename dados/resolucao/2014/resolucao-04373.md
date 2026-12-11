@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4373"
+id: "bcb:resolucao:4373"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4373"
 titulo: "Resolução Nº 4.373"
-data_publicacao: "2014-09-29"
+data: "2014-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre aplicações de investidor não residente no Brasil nos mercados financeiro e de capitais no País e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4373"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-09-29"
 ementa: "Dispõe sobre aplicações de investidor não residente no Brasil nos mercados financeiro e de capitais no País e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4373"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.373
 

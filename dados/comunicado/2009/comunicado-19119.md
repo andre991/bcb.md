@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19119"
+id: "bcb:comunicado:19119"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19119"
 titulo: "COMUNICADO N. 019119"
-data_publicacao: "2009-11-30"
+data: "2009-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Lisboa Corretora de Câmbio Ltda. e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19119"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-11-30"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Lisboa Corretora de Câmbio Ltda. e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19119"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019119
 

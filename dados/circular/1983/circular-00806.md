@@ -1,15 +1,20 @@
 ---
-id: "circular-806"
+id: "bcb:circular:806"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "806"
 titulo: "Circular Nº 806"
-data_publicacao: "1983-08-05"
+data: "1983-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITO EM MOEDA ESTRANGEIRA NO BANCO CENTRAL - RESOLUCAO 851, DE 29/07/83 E CIRCULAR 804, DE 29/07/83 E 806, 05/08/83 - LIQUIDACAO DE VENDAS DE CAMBIO CELEBRADAS A PARTIR DE 01/08/83 - INCLUSAO DE OPERACOES NAO SUJEITAS A OBRIGATORIEDADE DO DEPOSITO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=806"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-08-05"
 ementa: "DEPOSITO EM MOEDA ESTRANGEIRA NO BANCO CENTRAL - RESOLUCAO 851, DE 29/07/83 E CIRCULAR 804, DE 29/07/83 E 806, 05/08/83 - LIQUIDACAO DE VENDAS DE CAMBIO CELEBRADAS A PARTIR DE 01/08/83 - INCLUSAO DE OPERACOES NAO SUJEITAS A OBRIGATORIEDADE DO DEPOSITO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=806"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 806
 

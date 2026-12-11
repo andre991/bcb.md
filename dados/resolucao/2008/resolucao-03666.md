@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3666"
+id: "bcb:resolucao:3666"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3666"
 titulo: "Resolução Nº 3.666"
-data_publicacao: "2008-12-17"
+data: "2008-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivos das Resoluções ns. 3.575, de 29 de maio de 2008, e 3.639, de 26 de novembro de 2008."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3666"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-17"
 ementa: "Altera dispositivos das Resoluções ns. 3.575, de 29 de maio de 2008, e 3.639, de 26 de novembro de 2008."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3666"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.666
 

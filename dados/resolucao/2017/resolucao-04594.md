@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4594"
+id: "bcb:resolucao:4594"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4594"
 titulo: "Resolução N° 4.594"
-data_publicacao: "2017-08-28"
+data: "2017-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga disposições relacionadas ao credenciamento e autorização, pelo Banco Central do Brasil, de operações de crédito externo de órgãos e entidades da Administração Federal, dos Estados, do Distrito Federal e dos Municípios, e à captação de recursos externos por bancos estaduais e agências de fomento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4594"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-08-28"
 ementa: "Revoga disposições relacionadas ao credenciamento e autorização, pelo Banco Central do Brasil, de operações de crédito externo de órgãos e entidades da Administração Federal, dos Estados, do Distrito Federal e dos Municípios, e à captação de recursos externos por bancos estaduais e agências de fomento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4594"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.594
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-61"
+id: "bcb:circular:61"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "61"
 titulo: "Circular Nº 61"
-data_publicacao: "1966-12-09"
+data: "1966-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "BALANCETES E BALANCOS - SUBSTITUICAO DO LIVRO DIARIO PELO DE BALANCETE DIARIO E BALANCO - REGULAMENTACAO EM FACE DO DISPOSTO NO ARTIGO 10, DA LEI 4843, DE 19/11/65 - CONCLUSOES DA COBAN."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=61"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-12-09"
 ementa: "BALANCETES E BALANCOS - SUBSTITUICAO DO LIVRO DIARIO PELO DE BALANCETE DIARIO E BALANCO - REGULAMENTACAO EM FACE DO DISPOSTO NO ARTIGO 10, DA LEI 4843, DE 19/11/65 - CONCLUSOES DA COBAN."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=61"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 61
 

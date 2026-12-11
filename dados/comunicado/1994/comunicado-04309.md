@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4309"
+id: "bcb:comunicado:4309"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4309"
 titulo: "COMUNICADO N. 004309"
-data_publicacao: "1994-11-29"
+data: "1994-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o fator de remuneracao das con- tas \"Depositos Especiais Remunerados- DER\"."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4309"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-29"
 ementa: "Divulga o fator de remuneracao das con- tas \"Depositos Especiais Remunerados- DER\"."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4309"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004309
 

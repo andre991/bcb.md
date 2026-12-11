@@ -1,15 +1,20 @@
 ---
-id: "circular-509"
+id: "bcb:circular:509"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "509"
 titulo: "Circular Nº 509"
-data_publicacao: "1980-03-06"
+data: "1980-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "ASSISTENCIA FINANCEIRA ESPECIAL - ESTIAGEM EM DIVERSAS AREAS DA REGIAO NORDESTE - RECURSOS POR CONTA DO ORCAMENTO MONETARIO PARA 1980 - REGULAMENTO ANEXO A CIRCULAR 433 - FORMALIZACAO DAS PRORROGACOES E CONCESSAO DOS CREDITOS PARA OBRAS DE INFRA-ESTRUTURA RURAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=509"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-03-06"
 ementa: "ASSISTENCIA FINANCEIRA ESPECIAL - ESTIAGEM EM DIVERSAS AREAS DA REGIAO NORDESTE - RECURSOS POR CONTA DO ORCAMENTO MONETARIO PARA 1980 - REGULAMENTO ANEXO A CIRCULAR 433 - FORMALIZACAO DAS PRORROGACOES E CONCESSAO DOS CREDITOS PARA OBRAS DE INFRA-ESTRUTURA RURAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=509"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 509
 

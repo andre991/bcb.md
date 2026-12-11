@@ -1,15 +1,20 @@
 ---
-id: "circular-1151"
+id: "bcb:circular:1151"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1151"
 titulo: "Circular Nº 1.151"
-data_publicacao: "1987-03-24"
+data: "1987-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA FINANCEIRO DA HABITACAO - ESTABELECE QUE OS CONTRATOS DE FINANCIAMENTO, FIRMADOS NO AMBITO DO SFH, TERAO SUAS PRESTACOES MENSAIS REAJUSTADAS EM 01/03/87 - FIXACAO DE LIMITES: A) VINCULADOS AO VALOR NOMINAL DAS OBRIGACOES DO TESOURO NACIONAL (OTN); B) AO SALARIO MINIMO E AO PLANO DE EQUIVALENCIA SALARIAL POR CATEGORIA PROFISSIONAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1151"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-24"
 ementa: "SISTEMA FINANCEIRO DA HABITACAO - ESTABELECE QUE OS CONTRATOS DE FINANCIAMENTO, FIRMADOS NO AMBITO DO SFH, TERAO SUAS PRESTACOES MENSAIS REAJUSTADAS EM 01/03/87 - FIXACAO DE LIMITES: A) VINCULADOS AO VALOR NOMINAL DAS OBRIGACOES DO TESOURO NACIONAL (OTN); B) AO SALARIO MINIMO E AO PLANO DE EQUIVALENCIA SALARIAL POR CATEGORIA PROFISSIONAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1151"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.151
 

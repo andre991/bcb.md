@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2570"
+id: "bcb:carta-circular:2570"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2570"
 titulo: "Carta Circular Nº 2.570"
-data_publicacao: "1995-08-23"
+data: "1995-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece criterios para o pagamento de indenizacoes referentes a Seguro de Responsabilidade Civil do Proprietario e/ou Condutor de Veiculos Terrestres no ambito do MERCOSUL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2570"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-23"
 ementa: "Estabelece criterios para o pagamento de indenizacoes referentes a Seguro de Responsabilidade Civil do Proprietario e/ou Condutor de Veiculos Terrestres no ambito do MERCOSUL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2570"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.570
 

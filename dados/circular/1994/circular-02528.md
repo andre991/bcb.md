@@ -1,15 +1,20 @@
 ---
-id: "circular-2528"
+id: "bcb:circular:2528"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2528"
 titulo: "Circular Nº 2.528"
-data_publicacao: "1994-12-28"
+data: "1994-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a remessa de informações ao Banco Central do Brasil relativamente aos fundos mútuos de investimento que especifica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2528"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-28"
 ementa: "Dispõe sobre a remessa de informações ao Banco Central do Brasil relativamente aos fundos mútuos de investimento que especifica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2528"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.528
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2165"
+id: "bcb:comunicado:2165"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2165"
 titulo: "COMUNICADO N. 002165"
-data_publicacao: "1990-08-14"
+data: "1990-08-14"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2165"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-14"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2165"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002165
 

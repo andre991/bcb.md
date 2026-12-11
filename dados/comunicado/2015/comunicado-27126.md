@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27126"
+id: "bcb:comunicado:27126"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27126"
 titulo: "Comunicado Nº 27.126"
-data_publicacao: "2015-01-21"
+data: "2015-01-21"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a decretação da liquidação extrajudicial da DN Administradora de Consórcios Ltda., a nomeação do respectivo liquidante e a indisponibilidade dos bens do controlador e ex-administrador."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27126"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-01-21"
 ementa: "Comunica a decretação da liquidação extrajudicial da DN Administradora de Consórcios Ltda., a nomeação do respectivo liquidante e a indisponibilidade dos bens do controlador e ex-administrador."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27126"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.126
 

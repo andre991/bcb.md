@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-41"
+id: "bcb:ato-de-diretor:41"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "41"
 titulo: "ATO-DE-DIRETOR N. 000041"
-data_publicacao: "1997-06-13"
+data: "1997-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. WILSON LUIZ ARAUJO DOS SANTOS da Comissao nomeada para proceder a INQUERITO nas empresas BANCO MAXI-DIVISA S.A. (CGC n. 62.158.126/0001-46), DIVISA FACTORING LTDA. (CGC n. 36.205.193/0001-64), MAXI-DIVISA S.A. DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS (CGC n. 33.798.794/0001-30) e SHECK C O R R E TORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 00.120.177/0001-21), todas em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=41"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-13"
 ementa: "I - dispensar o Sr. WILSON LUIZ ARAUJO DOS SANTOS da Comissao nomeada para proceder a INQUERITO nas empresas BANCO MAXI-DIVISA S.A. (CGC n. 62.158.126/0001-46), DIVISA FACTORING LTDA. (CGC n. 36.205.193/0001-64), MAXI-DIVISA S.A. DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS (CGC n. 33.798.794/0001-30) e SHECK C O R R E TORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 00.120.177/0001-21), todas em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=41"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000041
 

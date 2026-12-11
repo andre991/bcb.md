@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1227"
+id: "bcb:ato-do-presidente:1227"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1227"
 titulo: "Ato-Presi Nº 1.227"
-data_publicacao: "2012-07-27"
+data: "2012-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "Declara cessada a liquidação extrajudicial da Tevecar Administração Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1227"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-07-27"
 ementa: "Declara cessada a liquidação extrajudicial da Tevecar Administração Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1227"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato-Presi Nº 1.227
 

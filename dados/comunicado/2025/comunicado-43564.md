@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43564"
+id: "bcb:comunicado:43564"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43564"
 titulo: "Comunicado N° 43.564"
-data_publicacao: "2025-07-25"
+data: "2025-07-25"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às entidades mencionadas no art. 91 da Resolução BCB nº 340, de 21 de setembro de 2023, os meios considerados válidos e eficazes para a transmissão de determinações e de instruções pelo Departamento de Supervisão de Cooperativas e de Instituições Não Bancárias (Desuc)"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43564"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-25"
 ementa: "Comunica às entidades mencionadas no art. 91 da Resolução BCB nº 340, de 21 de setembro de 2023, os meios considerados válidos e eficazes para a transmissão de determinações e de instruções pelo Departamento de Supervisão de Cooperativas e de Instituições Não Bancárias (Desuc)"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43564"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.564
 

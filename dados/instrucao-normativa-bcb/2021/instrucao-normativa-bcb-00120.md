@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-120"
+id: "bcb:instrucao-normativa-bcb:120"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "120"
 titulo: "Instrução Normativa BCB N° 120"
-data_publicacao: "2021-06-25"
+data: "2021-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga limites operacionais e prazos para o lançamento escalonado e eficiente das interfaces dedicadas ao compartilhamento de dados no Open Banking."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=120"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-25"
 ementa: "Divulga limites operacionais e prazos para o lançamento escalonado e eficiente das interfaces dedicadas ao compartilhamento de dados no Open Banking."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=120"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 120
 

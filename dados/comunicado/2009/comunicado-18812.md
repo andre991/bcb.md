@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18812"
+id: "bcb:comunicado:18812"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18812"
 titulo: "COMUNICADO N. 018812"
-data_publicacao: "2009-08-17"
+data: "2009-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Médicos e demais Profissionais da Saúde e de Contabilistas da Foz do Rio Itajaí Açu Ltda.- Unicred Litoral, em transformação para cooperativa de crédito de empresários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18812"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-08-17"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Médicos e demais Profissionais da Saúde e de Contabilistas da Foz do Rio Itajaí Açu Ltda.- Unicred Litoral, em transformação para cooperativa de crédito de empresários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18812"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018812
 

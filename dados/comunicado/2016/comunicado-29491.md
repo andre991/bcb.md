@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29491"
+id: "bcb:comunicado:29491"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29491"
 titulo: "Comunicado N° 29.491"
-data_publicacao: "2016-05-12"
+data: "2016-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão do Alto Paranaíba, Noroeste e Oeste de Minas Ltda Unicred Integração de Minas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29491"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-05-12"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão do Alto Paranaíba, Noroeste e Oeste de Minas Ltda Unicred Integração de Minas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29491"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.491
 

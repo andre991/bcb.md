@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25949"
+id: "bcb:comunicado:25949"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25949"
 titulo: "Comunicado Nº 25.949"
-data_publicacao: "2014-06-03"
+data: "2014-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Médicos e Demais Profissionais de Nível Superior da Saúde de Rio Branco Ltda., em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25949"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-06-03"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Médicos e Demais Profissionais de Nível Superior da Saúde de Rio Branco Ltda., em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25949"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.949
 

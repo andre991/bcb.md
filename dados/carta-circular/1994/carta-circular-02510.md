@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2510"
+id: "bcb:carta-circular:2510"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2510"
 titulo: "Carta Circular Nº 2.510"
-data_publicacao: "1994-11-17"
+data: "1994-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga novo Demonstrativo do Saldo Exigivel - Recursos de Depositos e de Garantias Realizadas de que tratam as Circulares n.s 2.476, 2.498 e 2.507, de 08.09.94, 20.10.94 e 11.11.94, respectivamente, e presta outros esclarecimentos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2510"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-17"
 ementa: "Divulga novo Demonstrativo do Saldo Exigivel - Recursos de Depositos e de Garantias Realizadas de que tratam as Circulares n.s 2.476, 2.498 e 2.507, de 08.09.94, 20.10.94 e 11.11.94, respectivamente, e presta outros esclarecimentos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2510"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.510
 

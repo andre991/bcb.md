@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33644"
+id: "bcb:comunicado:33644"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33644"
 titulo: "Comunicado N° 33.644"
-data_publicacao: "2019-05-30"
+data: "2019-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da E D e F MAN Capital Markets DTVM LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33644"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-05-30"
 ementa: "Divulga Declaração de Propósito de responsabilidade da E D e F MAN Capital Markets DTVM LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33644"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.644
 

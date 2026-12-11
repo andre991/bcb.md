@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-273"
+id: "bcb:resolucao-bcb:273"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "273"
 titulo: "Resolução BCB N° 273"
-data_publicacao: "2022-12-12"
+data: "2022-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Constitui o Grupo de Trabalho Interdepartamental “GTI Tokenização”, no âmbito do Banco Central do Brasil, para realizar estudo sobre as atividades de registro, custódia, negociação e liquidação de ativos financeiros em infraestruturas de registro distribuído (Distributed Ledger Technologies – DLTs)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=273"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-12-12"
 ementa: "Constitui o Grupo de Trabalho Interdepartamental “GTI Tokenização”, no âmbito do Banco Central do Brasil, para realizar estudo sobre as atividades de registro, custódia, negociação e liquidação de ativos financeiros em infraestruturas de registro distribuído (Distributed Ledger Technologies – DLTs)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=273"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 273
 

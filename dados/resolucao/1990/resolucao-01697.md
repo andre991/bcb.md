@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1697"
+id: "bcb:resolucao:1697"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1697"
 titulo: "Resolução Nº 1.697"
-data_publicacao: "1990-03-30"
+data: "1990-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "AUTORIZA A REALIZAÇÃO DE OPERAÇÕES DE CRÉDITO DESTINADAS A PAGAMENTO DE FOLHAS DE SALÁRIOS, EXTRALIMITES DE CONTINGENCIAMENTO DE CRÉDITO E DE CONCENTRAÇÃO DE RISCO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1697"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-30"
 ementa: "AUTORIZA A REALIZAÇÃO DE OPERAÇÕES DE CRÉDITO DESTINADAS A PAGAMENTO DE FOLHAS DE SALÁRIOS, EXTRALIMITES DE CONTINGENCIAMENTO DE CRÉDITO E DE CONCENTRAÇÃO DE RISCO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1697"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.697
 

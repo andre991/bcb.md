@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39047"
+id: "bcb:comunicado:39047"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39047"
 titulo: "Comunicado N° 39.047"
-data_publicacao: "2022-08-22"
+data: "2022-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 03/10/2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39047"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-08-22"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 03/10/2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39047"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.047
 

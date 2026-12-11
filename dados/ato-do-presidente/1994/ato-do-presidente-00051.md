@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-51"
+id: "bcb:ato-do-presidente:51"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "51"
 titulo: "ATO-PRESI N. 000051"
-data_publicacao: "1994-07-28"
+data: "1994-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da EXACTA AD- MINISTRADORA LTDA., CGC n. 61.418.976/0001-73, com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=51"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-28"
 ementa: "I - decretar a liquidacao extrajudicial da EXACTA AD- MINISTRADORA LTDA., CGC n. 61.418.976/0001-73, com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=51"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000051
 

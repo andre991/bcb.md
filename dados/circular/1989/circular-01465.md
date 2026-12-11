@@ -1,15 +1,20 @@
 ---
-id: "circular-1465"
+id: "bcb:circular:1465"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1465"
 titulo: "Circular Nº 1.465"
-data_publicacao: "1989-03-28"
+data: "1989-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe que os saldos das operações contingenciadas, pelas instituições financeiras, relativas à data de 31/12/88, bem como aquela sob apuração, deverão ser deduzidos de suas respectivas rendas a apropriar."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1465"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-03-28"
 ementa: "Dispõe que os saldos das operações contingenciadas, pelas instituições financeiras, relativas à data de 31/12/88, bem como aquela sob apuração, deverão ser deduzidos de suas respectivas rendas a apropriar."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1465"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.465
 

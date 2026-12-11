@@ -1,15 +1,20 @@
 ---
-id: "circular-2329"
+id: "bcb:circular:2329"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2329"
 titulo: "Circular Nº 2.329"
-data_publicacao: "1993-07-07"
+data: "1993-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE A ATUALIZAÇÃO MONETÁRIA DAS APLICAÇÕES EM TÍTULOS DE RENDA VARIÁVEL E ALTERA O COSIF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2329"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-07"
 ementa: "ESTABELECE A ATUALIZAÇÃO MONETÁRIA DAS APLICAÇÕES EM TÍTULOS DE RENDA VARIÁVEL E ALTERA O COSIF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2329"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.329
 

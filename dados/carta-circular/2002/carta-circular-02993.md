@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2993"
+id: "bcb:carta-circular:2993"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2993"
 titulo: "Carta Circular Nº 2.993"
-data_publicacao: "2002-01-14"
+data: "2002-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a cessão de créditos a pessoas não integrantes do Sistema Financeiro Nacional."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2993"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-14"
 ementa: "Esclarece sobre a cessão de créditos a pessoas não integrantes do Sistema Financeiro Nacional."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2993"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.993
 

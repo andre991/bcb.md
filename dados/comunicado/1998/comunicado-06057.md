@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6057"
+id: "bcb:comunicado:6057"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6057"
 titulo: "COMUNICADO N. 006057"
-data_publicacao: "1998-03-03"
+data: "1998-03-03"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financei- ras e Bolsas de Valores solicitacao de autoridade judiciaria, referente a ex-administradores da Arjel Dis- tribuidora de Titulos e Valores Mo- biliarios Ltda., em liquidacao ex- trajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6057"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-03-03"
 ementa: "Transmite as Instituicoes Financei- ras e Bolsas de Valores solicitacao de autoridade judiciaria, referente a ex-administradores da Arjel Dis- tribuidora de Titulos e Valores Mo- biliarios Ltda., em liquidacao ex- trajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6057"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006057
 

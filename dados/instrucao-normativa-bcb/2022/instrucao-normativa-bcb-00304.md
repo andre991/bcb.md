@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-304"
+id: "bcb:instrucao-normativa-bcb:304"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "304"
 titulo: "Instrução Normativa BCB N° 304"
-data_publicacao: "2022-09-14"
+data: "2022-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Instruções de preenchimento e o Leiaute do documento de código 2030 - Documento de Risco Social, Ambiental e Climático (DRSAC), de que trata a Instrução Normativa BCB nº 222, de 28 de dezembro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=304"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-09-14"
 ementa: "Altera as Instruções de preenchimento e o Leiaute do documento de código 2030 - Documento de Risco Social, Ambiental e Climático (DRSAC), de que trata a Instrução Normativa BCB nº 222, de 28 de dezembro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=304"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 304
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1536"
+id: "bcb:circular:1536"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1536"
 titulo: "Circular Nº 1.536"
-data_publicacao: "1989-10-03"
+data: "1989-10-03"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o MCR, dispondo sobre o Sistema Nacional de Crédito Rural - SNCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1536"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-10-03"
 ementa: "Altera o MCR, dispondo sobre o Sistema Nacional de Crédito Rural - SNCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1536"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.536
 

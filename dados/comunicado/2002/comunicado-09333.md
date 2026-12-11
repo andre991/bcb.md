@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9333"
+id: "bcb:comunicado:9333"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9333"
 titulo: "COMUNICADO N. 009333"
-data_publicacao: "2002-03-20"
+data: "2002-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Mercantil do Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9333"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-20"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Mercantil do Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9333"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009333
 

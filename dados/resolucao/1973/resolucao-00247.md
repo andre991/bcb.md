@@ -1,15 +1,20 @@
 ---
-id: "resolucao-247"
+id: "bcb:resolucao:247"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "247"
 titulo: "Resolução Nº 247"
-data_publicacao: "1973-02-12"
+data: "1973-02-12"
 orgao: "Banco Central do Brasil"
+resumo: "EXPORTACAO DE PRODUTOS AGRICOLAS - SUBMETE AO REGIME DE LICENCA PREVIA DE EXPORTACAO SOJA, MILHO, TORTA E FARELO DE ALGODAO, FARELO DE TRIGO, TORTA E FARELO DE BABACU E FARINHA DE PEIXE - MATERIA-PRIMA DAS RACOES PARA ANIMAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=247"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-02-12"
 ementa: "EXPORTACAO DE PRODUTOS AGRICOLAS - SUBMETE AO REGIME DE LICENCA PREVIA DE EXPORTACAO SOJA, MILHO, TORTA E FARELO DE ALGODAO, FARELO DE TRIGO, TORTA E FARELO DE BABACU E FARINHA DE PEIXE - MATERIA-PRIMA DAS RACOES PARA ANIMAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=247"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 247
 

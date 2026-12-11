@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22268"
+id: "bcb:comunicado:22268"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22268"
 titulo: "Comunicado Nº 22.268"
-data_publicacao: "2012-04-09"
+data: "2012-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados de Espumoso - Sicredi Espumoso RS"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22268"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-09"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados de Espumoso - Sicredi Espumoso RS"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22268"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.268
 

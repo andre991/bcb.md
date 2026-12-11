@@ -1,15 +1,20 @@
 ---
-id: "circular-2301"
+id: "bcb:circular:2301"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2301"
 titulo: "Circular Nº 2.301"
-data_publicacao: "1993-05-04"
+data: "1993-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE O CÁLCULO E ATUALIZAÇÃO DOS ENCARGOS FINANCEIROS POR DEFICIÊNCIAS NO RECOLHIMENTO COMPULSÓRIO/ENCAIXE OBRIGATÓRIO DE QUE TRATAM AS CIRCULARES NºS 2.140, DE 26.02.92, 2.168, DE 29.04.92, 2.209, DE 05.08.92, 2.269, DE 20.01.93, 2.280, DE 16.02.93, E 2.293, DE 24.03.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2301"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-05-04"
 ementa: "DISPÕE SOBRE O CÁLCULO E ATUALIZAÇÃO DOS ENCARGOS FINANCEIROS POR DEFICIÊNCIAS NO RECOLHIMENTO COMPULSÓRIO/ENCAIXE OBRIGATÓRIO DE QUE TRATAM AS CIRCULARES NºS 2.140, DE 26.02.92, 2.168, DE 29.04.92, 2.209, DE 05.08.92, 2.269, DE 20.01.93, 2.280, DE 16.02.93, E 2.293, DE 24.03.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2301"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.301
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-278"
+id: "bcb:instrucao-normativa-bcb:278"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "278"
 titulo: "Instrução Normativa BCB N° 278"
-data_publicacao: "2022-04-13"
+data: "2022-04-13"
 orgao: "Banco Central do Brasil"
+resumo: "Suspende, temporariamente, o decurso dos prazos aos quais se sujeitam os requerentes nos processos de abertura de conta Reservas Bancárias, de Conta de Liquidação e de Conta Pagamentos Instantâneos (Conta PI), e para participação direta no Sistema de Transferência de Reservas (STR) e no Sistema de Pagamentos Instantâneos (SPI), de que tratam as Instruções Normativas BCB no 170, de 8 de outubro de 2021, e no 243, de 16 de março de 2022."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=278"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-04-13"
 ementa: "Suspende, temporariamente, o decurso dos prazos aos quais se sujeitam os requerentes nos processos de abertura de conta Reservas Bancárias, de Conta de Liquidação e de Conta Pagamentos Instantâneos (Conta PI), e para participação direta no Sistema de Transferência de Reservas (STR) e no Sistema de Pagamentos Instantâneos (SPI), de que tratam as Instruções Normativas BCB no 170, de 8 de outubro de 2021, e no 243, de 16 de março de 2022."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=278"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 278
 

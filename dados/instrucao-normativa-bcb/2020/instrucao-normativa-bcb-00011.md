@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-11"
+id: "bcb:instrucao-normativa-bcb:11"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "11"
 titulo: "Instrução Normativa BCB N° 11"
-data_publicacao: "2020-08-25"
+data: "2020-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos e os modelos de requerimento para instrução dos processos de autorização para instalação de agências, no País, das instituições financeiras e das demais instituições autorizadas a funcionar pelo Banco Central do Brasil, nos termos da Resolução BCB nº 3, de 12 de agosto de 2020."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=11"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-25"
 ementa: "Divulga procedimentos e os modelos de requerimento para instrução dos processos de autorização para instalação de agências, no País, das instituições financeiras e das demais instituições autorizadas a funcionar pelo Banco Central do Brasil, nos termos da Resolução BCB nº 3, de 12 de agosto de 2020."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=11"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 11
 

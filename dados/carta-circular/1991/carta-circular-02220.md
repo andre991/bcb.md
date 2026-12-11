@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2220"
+id: "bcb:carta-circular:2220"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2220"
 titulo: "Carta Circular Nº 2.220"
-data_publicacao: "1991-10-02"
+data: "1991-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS - DIVULGA ALTERACAO NO GRUPO CONSULTIVO PARA ASSUNTOS DE COMPENSACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2220"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-02"
 ementa: "SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS - DIVULGA ALTERACAO NO GRUPO CONSULTIVO PARA ASSUNTOS DE COMPENSACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2220"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.220
 

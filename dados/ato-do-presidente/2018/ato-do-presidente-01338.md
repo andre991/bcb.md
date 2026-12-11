@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1338"
+id: "bcb:ato-do-presidente:1338"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1338"
 titulo: "Ato do Presidente N° 1.338"
-data_publicacao: "2018-05-22"
+data: "2018-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta a liquidação extrajudicial da Domus Companhia Hipotecária."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1338"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-22"
 ementa: "Decreta a liquidação extrajudicial da Domus Companhia Hipotecária."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1338"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.338
 

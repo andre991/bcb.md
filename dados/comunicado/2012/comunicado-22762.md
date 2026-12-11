@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22762"
+id: "bcb:comunicado:22762"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22762"
 titulo: "Comunicado Nº 22.762"
-data_publicacao: "2012-07-25"
+data: "2012-07-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados Pérola do Vale -SICOOB/SC CREDIPÉROLA"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22762"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-07-25"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados Pérola do Vale -SICOOB/SC CREDIPÉROLA"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22762"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.762
 

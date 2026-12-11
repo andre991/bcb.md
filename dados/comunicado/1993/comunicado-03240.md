@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3240"
+id: "bcb:comunicado:3240"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3240"
 titulo: "COMUNICADO N. 003240"
-data_publicacao: "1993-03-10"
+data: "1993-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA E O VALOR DA UNIDADE PADRAO DE CAPITAL (UPC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3240"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-03-10"
 ementa: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA E O VALOR DA UNIDADE PADRAO DE CAPITAL (UPC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3240"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003240
 

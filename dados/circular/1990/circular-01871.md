@@ -1,15 +1,20 @@
 ---
-id: "circular-1871"
+id: "bcb:circular:1871"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1871"
 titulo: "Circular Nº 1.871"
-data_publicacao: "1990-12-27"
+data: "1990-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTA A RESOLUÇÃO Nº 1.781, DE 26.12.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1871"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-27"
 ementa: "REGULAMENTA A RESOLUÇÃO Nº 1.781, DE 26.12.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1871"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.871
 

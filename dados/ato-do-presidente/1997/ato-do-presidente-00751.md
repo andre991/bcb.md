@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-751"
+id: "bcb:ato-do-presidente:751"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "751"
 titulo: "ATO-PRESI N. 000751"
-data_publicacao: "1997-10-17"
+data: "1997-10-17"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a partir de 20.10.97, o Sr. FABIO MENEZES DE SA das funcoes de liquidante da empresa BANCO DE DESENVOLVIMENTO DO RIO GRANDE DO NORTE S.A. (CGC n. 08.328.247/0001- 43), em liquidacao extrajudicial, com sede em Natal (RN);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=751"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-10-17"
 ementa: "I - dispensar, a partir de 20.10.97, o Sr. FABIO MENEZES DE SA das funcoes de liquidante da empresa BANCO DE DESENVOLVIMENTO DO RIO GRANDE DO NORTE S.A. (CGC n. 08.328.247/0001- 43), em liquidacao extrajudicial, com sede em Natal (RN);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=751"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000751
 

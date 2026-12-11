@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4932"
+id: "bcb:resolucao-cmn:4932"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4932"
 titulo: "Resolução CMN N° 4.932"
-data_publicacao: "2021-07-29"
+data: "2021-07-29"
 orgao: "Conselho Monetário Nacional"
+resumo: "Consolida os atos normativos que definem a remuneração das instituições financeiras pelos serviços de análise de viabilidade econômico-financeira dos projetos de financiamentos contratadas com recursos dos Fundos Constitucionais de Financiamento do Centro-Oeste, do Nordeste e do Norte, e revoga expressamente resoluções já tacitamente revogadas, em atendimento ao Decreto nº 10.139, de 28 de novembro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4932"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-07-29"
 ementa: "Consolida os atos normativos que definem a remuneração das instituições financeiras pelos serviços de análise de viabilidade econômico-financeira dos projetos de financiamentos contratadas com recursos dos Fundos Constitucionais de Financiamento do Centro-Oeste, do Nordeste e do Norte, e revoga expressamente resoluções já tacitamente revogadas, em atendimento ao Decreto nº 10.139, de 28 de novembro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4932"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.932
 

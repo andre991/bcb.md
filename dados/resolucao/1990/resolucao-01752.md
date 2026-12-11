@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1752"
+id: "bcb:resolucao:1752"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1752"
 titulo: "Resolução Nº 1.752"
-data_publicacao: "1990-09-21"
+data: "1990-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA NORMAS REFERENTES AO FINANCIAMENTO DE ESTOCAGEM DA PRODUÇÃO NACIONAL DE TRIGO E TRITICALE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1752"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-21"
 ementa: "DIVULGA NORMAS REFERENTES AO FINANCIAMENTO DE ESTOCAGEM DA PRODUÇÃO NACIONAL DE TRIGO E TRITICALE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1752"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.752
 

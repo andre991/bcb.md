@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4378"
+id: "bcb:comunicado:4378"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4378"
 titulo: "COMUNICADO N. 004378"
-data_publicacao: "1995-01-05"
+data: "1995-01-05"
 orgao: "Banco Central do Brasil"
+resumo: "TAXA REFERENCIAL - TR. Retifica valores divulgados atraves do Comunicado n. 004373, de 03/01/95."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4378"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-05"
 ementa: "TAXA REFERENCIAL - TR. Retifica valores divulgados atraves do Comunicado n. 004373, de 03/01/95."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4378"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004378
 

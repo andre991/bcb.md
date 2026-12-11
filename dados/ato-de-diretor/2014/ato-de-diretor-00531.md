@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-531"
+id: "bcb:ato-de-diretor:531"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "531"
 titulo: "Ato de Diretor Nº 531"
-data_publicacao: "2014-09-30"
+data: "2014-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa e nomeia liquidante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=531"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-09-30"
 ementa: "Dispensa e nomeia liquidante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=531"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor Nº 531
 

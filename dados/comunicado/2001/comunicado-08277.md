@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8277"
+id: "bcb:comunicado:8277"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8277"
 titulo: "COMUNICADO N. 008277"
-data_publicacao: "2001-03-15"
+data: "2001-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Informa sobre o encerramento do prazo para a regularizacao dos dados no Registro Declaratorio Eletronico - modulo Investimento Externo Direto - RDE/IED."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8277"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-15"
 ementa: "Informa sobre o encerramento do prazo para a regularizacao dos dados no Registro Declaratorio Eletronico - modulo Investimento Externo Direto - RDE/IED."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8277"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008277
 

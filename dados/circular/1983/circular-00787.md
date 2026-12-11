@@ -1,15 +1,20 @@
 ---
-id: "circular-787"
+id: "bcb:circular:787"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "787"
 titulo: "Circular Nº 787"
-data_publicacao: "1983-06-22"
+data: "1983-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADE DE CREDITO FINANCIAMENTO E INVESTIMENTO - VEDACAO DA CONCESSAO DE FINANCIAMENTO DE BENS DE ORIGEM ESTRANGEIRA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=787"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-06-22"
 ementa: "SOCIEDADE DE CREDITO FINANCIAMENTO E INVESTIMENTO - VEDACAO DA CONCESSAO DE FINANCIAMENTO DE BENS DE ORIGEM ESTRANGEIRA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=787"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 787
 

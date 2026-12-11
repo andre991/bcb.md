@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3920"
+id: "bcb:resolucao:3920"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3920"
 titulo: "Resolução Nº 3.920"
-data_publicacao: "2010-11-25"
+data: "2010-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina a consulta a informações relativas a operações realizadas no mercado de câmbio pelas instituições financeiras e pelas demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3920"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-25"
 ementa: "Disciplina a consulta a informações relativas a operações realizadas no mercado de câmbio pelas instituições financeiras e pelas demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3920"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.920
 

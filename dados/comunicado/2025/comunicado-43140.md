@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43140"
+id: "bcb:comunicado:43140"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43140"
 titulo: "Comunicado N° 43.140"
-data_publicacao: "2025-05-05"
+data: "2025-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 1 e 2 de maio de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43140"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-05-05"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 1 e 2 de maio de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43140"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.140
 

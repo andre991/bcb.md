@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25486"
+id: "bcb:comunicado:25486"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25486"
 titulo: "Comunicado Nº 25.486"
-data_publicacao: "2014-03-21"
+data: "2014-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão do Sertão de Minas Gerais Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25486"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-03-21"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão do Sertão de Minas Gerais Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25486"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.486
 

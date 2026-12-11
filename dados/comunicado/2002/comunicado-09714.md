@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9714"
+id: "bcb:comunicado:9714"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9714"
 titulo: "COMUNICADO N. 009714"
-data_publicacao: "2002-07-05"
+data: "2002-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alteração no Dicionário de Domínios associado ao Catálogo de Mensagens do Sistema de Pagamentos Brasileiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9714"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-05"
 ementa: "Comunica alteração no Dicionário de Domínios associado ao Catálogo de Mensagens do Sistema de Pagamentos Brasileiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9714"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009714
 

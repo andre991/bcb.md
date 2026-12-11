@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-867"
+id: "bcb:ato-do-presidente:867"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "867"
 titulo: "ATO-PRESI N. 000867"
-data_publicacao: "1999-07-06"
+data: "1999-07-06"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar CARLOS ANTONIO DUARTE das funcoes de liquidante da GERAES ADMINISTRADORA DE CONSORCIOS LTDA.(CGC n. 25.463.506/0001-68), com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=867"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-07-06"
 ementa: "I - dispensar CARLOS ANTONIO DUARTE das funcoes de liquidante da GERAES ADMINISTRADORA DE CONSORCIOS LTDA.(CGC n. 25.463.506/0001-68), com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=867"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000867
 

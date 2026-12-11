@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4404"
+id: "bcb:resolucao:4404"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4404"
 titulo: "Resolução Nº 4.404"
-data_publicacao: "2015-03-26"
+data: "2015-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Define a Taxa de Juros de Longo Prazo (TJLP) para o segundo trimestre de 2015."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4404"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-26"
 ementa: "Define a Taxa de Juros de Longo Prazo (TJLP) para o segundo trimestre de 2015."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4404"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.404
 

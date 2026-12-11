@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17948"
+id: "bcb:comunicado:17948"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17948"
 titulo: "COMUNICADO N. 017948"
-data_publicacao: "2009-01-21"
+data: "2009-01-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a taxa Selic, a partir de 22 de janeiro de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17948"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-01-21"
 ementa: "Divulga a meta para a taxa Selic, a partir de 22 de janeiro de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17948"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017948
 

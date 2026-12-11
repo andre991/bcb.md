@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2836"
+id: "bcb:carta-circular:2836"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2836"
 titulo: "Carta Circular Nº 2.836"
-data_publicacao: "1999-02-10"
+data: "1999-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "Define cronograma para implantação da devolução eletrônica de documentos no Serviço de Compensação de Cheques e Outros Papéis (SCCOP)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2836"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-02-10"
 ementa: "Define cronograma para implantação da devolução eletrônica de documentos no Serviço de Compensação de Cheques e Outros Papéis (SCCOP)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2836"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.836
 

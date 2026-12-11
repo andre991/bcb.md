@@ -1,15 +1,20 @@
 ---
-id: "circular-576"
+id: "bcb:circular:576"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "576"
 titulo: "Circular Nº 576"
-data_publicacao: "1980-10-29"
+data: "1980-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO). MEDICAO DE LAVOURAS. FIXACAO DE CRITERIOS E CORRECAO DE TARIFAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=576"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-10-29"
 ementa: "CREDITO RURAL - PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO). MEDICAO DE LAVOURAS. FIXACAO DE CRITERIOS E CORRECAO DE TARIFAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=576"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 576
 

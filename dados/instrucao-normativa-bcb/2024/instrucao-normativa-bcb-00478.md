@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-478"
+id: "bcb:instrucao-normativa-bcb:478"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "478"
 titulo: "Instrução Normativa BCB N° 478"
-data_publicacao: "2024-06-11"
+data: "2024-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "Faculta o encaminhamento, pelo prazo de 90 (noventa) dias, de cédulas e de moedas metálicas retidas no estado do Rio Grande do Sul, para exame de legitimidade e para exame de danos produzidos por dispositivo antifurto, na representação regional do Departamento do Meio Circulante (Mecir) em São Paulo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=478"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-06-11"
 ementa: "Faculta o encaminhamento, pelo prazo de 90 (noventa) dias, de cédulas e de moedas metálicas retidas no estado do Rio Grande do Sul, para exame de legitimidade e para exame de danos produzidos por dispositivo antifurto, na representação regional do Departamento do Meio Circulante (Mecir) em São Paulo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=478"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 478
 

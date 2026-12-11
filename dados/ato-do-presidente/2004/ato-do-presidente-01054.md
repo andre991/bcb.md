@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1054"
+id: "bcb:ato-do-presidente:1054"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1054"
 titulo: "ATO-PRESI N. 001054"
-data_publicacao: "2004-03-18"
+data: "2004-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 1.003, de 16.01.2003, publicado no Diário Oficial da União de 17.01.2003, a GERAL RECORD EMPREENDIMENTOS LTDA. (CNPJ 54.707.914/0001-16), com sede em Tupã (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1054"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-03-18"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 1.003, de 16.01.2003, publicado no Diário Oficial da União de 17.01.2003, a GERAL RECORD EMPREENDIMENTOS LTDA. (CNPJ 54.707.914/0001-16), com sede em Tupã (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1054"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001054
 

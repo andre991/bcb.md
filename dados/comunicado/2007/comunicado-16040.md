@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16040"
+id: "bcb:comunicado:16040"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16040"
 titulo: "COMUNICADO N. 016040"
-data_publicacao: "2007-08-30"
+data: "2007-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa nomeada para cargo de administração de Administradora de Consórcio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16040"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-08-30"
 ementa: "Divulga nome aprovado de pessoa nomeada para cargo de administração de Administradora de Consórcio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16040"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016040
 

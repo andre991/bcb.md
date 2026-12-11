@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4088"
+id: "bcb:resolucao:4088"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4088"
 titulo: "Resolução Nº 4.088"
-data_publicacao: "2012-05-24"
+data: "2012-05-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o registro, em sistema de registro e de liquidação financeira de ativos, das garantias constituídas sobre veículos automotores ou imóveis relativas a operações de crédito, bem como das informações sobre a propriedade de veículos automotores objeto de operações de arrendamento mercantil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4088"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-24"
 ementa: "Dispõe sobre o registro, em sistema de registro e de liquidação financeira de ativos, das garantias constituídas sobre veículos automotores ou imóveis relativas a operações de crédito, bem como das informações sobre a propriedade de veículos automotores objeto de operações de arrendamento mercantil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4088"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.088
 

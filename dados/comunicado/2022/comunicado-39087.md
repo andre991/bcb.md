@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39087"
+id: "bcb:comunicado:39087"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39087"
 titulo: "Comunicado N° 39.087"
-data_publicacao: "2022-08-31"
+data: "2022-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Sociedade de Crédito Direto"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39087"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-08-31"
 ementa: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Sociedade de Crédito Direto"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39087"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.087
 

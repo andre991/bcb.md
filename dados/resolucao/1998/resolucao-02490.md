@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2490"
+id: "bcb:resolucao:2490"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2490"
 titulo: "Resolução Nº 2.490"
-data_publicacao: "1998-04-30"
+data: "1998-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Permite que o valor das exportações amparadas pelo Programa de Financiamento às Exportações (PROEX)seja financiado com utilização conjunta das modalidades previstas nas Resoluções nºs 2.380, de 25.4.97, 2.224, de 20.12.95, e 2.381, de 25.4.97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2490"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-04-30"
 ementa: "Permite que o valor das exportações amparadas pelo Programa de Financiamento às Exportações (PROEX)seja financiado com utilização conjunta das modalidades previstas nas Resoluções nºs 2.380, de 25.4.97, 2.224, de 20.12.95, e 2.381, de 25.4.97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2490"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.490
 

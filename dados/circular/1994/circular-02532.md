@@ -1,15 +1,20 @@
 ---
-id: "circular-2532"
+id: "bcb:circular:2532"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2532"
 titulo: "Circular Nº 2.532"
-data_publicacao: "1994-12-29"
+data: "1994-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine alíquota do recolhimento compulsório/encaixe obrigatório sobre depósitos a prazo, recursos de aceites cambiais e de cédulas pignoratícias de debêntures de que trata a Circular nº 2.447, de 13.07.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2532"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-29"
 ementa: "Redefine alíquota do recolhimento compulsório/encaixe obrigatório sobre depósitos a prazo, recursos de aceites cambiais e de cédulas pignoratícias de debêntures de que trata a Circular nº 2.447, de 13.07.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2532"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.532
 

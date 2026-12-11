@@ -1,15 +1,20 @@
 ---
-id: "circular-2813"
+id: "bcb:circular:2813"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2813"
 titulo: "Circular Nº 2.813"
-data_publicacao: "1998-03-18"
+data: "1998-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Faculta a aplicação de recursos resgatados de fundos de investimento financeiro, cujas quotas sejam de titularidade de investidores estrangeiros representando interesses coletivos, em fundos de renda fixa capital estrangeiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2813"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-03-18"
 ementa: "Faculta a aplicação de recursos resgatados de fundos de investimento financeiro, cujas quotas sejam de titularidade de investidores estrangeiros representando interesses coletivos, em fundos de renda fixa capital estrangeiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2813"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.813
 

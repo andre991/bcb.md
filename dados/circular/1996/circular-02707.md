@@ -1,15 +1,20 @@
 ---
-id: "circular-2707"
+id: "bcb:circular:2707"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2707"
 titulo: "Circular Nº 2.707"
-data_publicacao: "1996-07-31"
+data: "1996-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Faculta o diferimento de gastos relativos ao redimensionamento de recursos humanos, materiais e tecnológicos e da rede de dependências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2707"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-07-31"
 ementa: "Faculta o diferimento de gastos relativos ao redimensionamento de recursos humanos, materiais e tecnológicos e da rede de dependências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2707"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.707
 

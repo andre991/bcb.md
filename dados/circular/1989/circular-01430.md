@@ -1,15 +1,20 @@
 ---
-id: "circular-1430"
+id: "bcb:circular:1430"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1430"
 titulo: "Circular Nº 1.430"
-data_publicacao: "1989-01-20"
+data: "1989-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Decide não computar, para efeito dos limites operacionais das instituições habilitadas a realizar operações compromissadas, os compromissos de recompra de títulos objeto de operações com clientes próprios que tenham servido de lastro a acordos de revenda para a mesma data de liquidação futura."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1430"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-01-20"
 ementa: "Decide não computar, para efeito dos limites operacionais das instituições habilitadas a realizar operações compromissadas, os compromissos de recompra de títulos objeto de operações com clientes próprios que tenham servido de lastro a acordos de revenda para a mesma data de liquidação futura."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1430"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.430
 

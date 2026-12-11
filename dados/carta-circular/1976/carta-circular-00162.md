@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-162"
+id: "bcb:carta-circular:162"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "162"
 titulo: "Carta Circular Nº 162"
-data_publicacao: "1976-01-26"
+data: "1976-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA OS INDICES DE NACIONALIZACAO PRATICADOS PELAS EMPRESAS QUE RELACIONA, EM SEUS MODELOS DE COLHEITADEIRAS AUTOMOTRIZES, PARA EFEITO DO QUE DETERMINA A CIRC BCB 282/1975."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=162"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-01-26"
 ementa: "COMUNICA OS INDICES DE NACIONALIZACAO PRATICADOS PELAS EMPRESAS QUE RELACIONA, EM SEUS MODELOS DE COLHEITADEIRAS AUTOMOTRIZES, PARA EFEITO DO QUE DETERMINA A CIRC BCB 282/1975."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=162"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 162
 

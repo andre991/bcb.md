@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3061"
+id: "bcb:resolucao:3061"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3061"
 titulo: "Resolução Nº 3.061"
-data_publicacao: "2003-01-30"
+data: "2003-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre bônus a ser concedido em operações renegociadas ao amparo da Resolução 3.032, de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3061"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-01-30"
 ementa: "Dispõe sobre bônus a ser concedido em operações renegociadas ao amparo da Resolução 3.032, de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3061"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.061
 

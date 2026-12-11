@@ -1,15 +1,20 @@
 ---
-id: "circular-1573"
+id: "bcb:circular:1573"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1573"
 titulo: "Circular Nº 1.573"
-data_publicacao: "1990-02-01"
+data: "1990-02-01"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTA A RESOLUÇÃO Nº 1.679, DE 31.01.90. INTERMEDIAÇÃO NAS OPERAÇÕES DE CÂMBIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1573"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-02-01"
 ementa: "REGULAMENTA A RESOLUÇÃO Nº 1.679, DE 31.01.90. INTERMEDIAÇÃO NAS OPERAÇÕES DE CÂMBIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1573"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.573
 

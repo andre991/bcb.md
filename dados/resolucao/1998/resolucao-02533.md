@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2533"
+id: "bcb:resolucao:2533"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2533"
 titulo: "Resolução Nº 2.533"
-data_publicacao: "1998-08-17"
+data: "1998-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições para financiamento da nova fase do Programa de Recuperação da Lavoura Cacaueira Baiana, a partir de 1998, destinado à recomposição da lavoura com vistas ao combate à doença \"vassoura-de-bruxa\"."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2533"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-17"
 ementa: "Estabelece condições para financiamento da nova fase do Programa de Recuperação da Lavoura Cacaueira Baiana, a partir de 1998, destinado à recomposição da lavoura com vistas ao combate à doença \"vassoura-de-bruxa\"."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2533"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.533
 

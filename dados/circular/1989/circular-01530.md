@@ -1,15 +1,20 @@
 ---
-id: "circular-1530"
+id: "bcb:circular:1530"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1530"
 titulo: "Circular Nº 1.530"
-data_publicacao: "1989-08-30"
+data: "1989-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Permite as instituições financeiras realizarem operações compromissadas tendo por objeto o BTN cambial para troca voluntária por bônus da dívida externa brasileira, com prazo de resgate de até 25 anos, limitadas a 1 (uma) vez a base de cálculo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1530"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-08-30"
 ementa: "Permite as instituições financeiras realizarem operações compromissadas tendo por objeto o BTN cambial para troca voluntária por bônus da dívida externa brasileira, com prazo de resgate de até 25 anos, limitadas a 1 (uma) vez a base de cálculo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1530"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.530
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40592"
+id: "bcb:comunicado:40592"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40592"
 titulo: "Comunicado N° 40.592"
-data_publicacao: "2023-08-28"
+data: "2023-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) PLUG FINANCEIRA S.A. Sociedade de Crédito Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40592"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-08-28"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) PLUG FINANCEIRA S.A. Sociedade de Crédito Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40592"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.592
 

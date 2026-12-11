@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12260"
+id: "bcb:comunicado:12260"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12260"
 titulo: "COMUNICADO N. 012260"
-data_publicacao: "2004-06-17"
+data: "2004-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Itaúna Administradora de Consórcio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12260"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-06-17"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Itaúna Administradora de Consórcio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12260"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012260
 

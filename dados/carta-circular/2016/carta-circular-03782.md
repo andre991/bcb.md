@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3782"
+id: "bcb:carta-circular:3782"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3782"
 titulo: "Carta Circular N° 3.782"
-data_publicacao: "2016-09-19"
+data: "2016-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "Cria, exclui e altera rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif), para registro de provisões passivas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3782"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-09-19"
 ementa: "Cria, exclui e altera rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif), para registro de provisões passivas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3782"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.782
 

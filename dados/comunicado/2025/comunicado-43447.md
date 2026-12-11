@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43447"
+id: "bcb:comunicado:43447"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43447"
 titulo: "Comunicado N° 43.447"
-data_publicacao: "2025-07-04"
+data: "2025-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43447"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-04"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43447"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.447
 

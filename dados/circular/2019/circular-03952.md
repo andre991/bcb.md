@@ -1,15 +1,20 @@
 ---
-id: "circular-3952"
+id: "bcb:circular:3952"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3952"
 titulo: "Circular N° 3.952"
-data_publicacao: "2019-06-27"
+data: "2019-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o registro de recebíveis decorrentes de transações no âmbito de arranjo de pagamento baseado em conta pós-paga e de depósito à vista integrante do Sistema de Pagamentos Brasileiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3952"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-06-27"
 ementa: "Dispõe sobre o registro de recebíveis decorrentes de transações no âmbito de arranjo de pagamento baseado em conta pós-paga e de depósito à vista integrante do Sistema de Pagamentos Brasileiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3952"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.952
 

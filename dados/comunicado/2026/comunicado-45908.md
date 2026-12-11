@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45908"
+id: "bcb:comunicado:45908"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45908"
 titulo: "Comunicado N° 45.908"
-data_publicacao: "2026-09-10"
+data: "2026-09-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45908"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-09-10"
 ementa: "Divulga o resultado de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45908"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.908
 

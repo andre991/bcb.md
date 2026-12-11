@@ -1,15 +1,20 @@
 ---
-id: "circular-198"
+id: "bcb:circular:198"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "198"
 titulo: "Circular Nº 198"
-data_publicacao: "1973-01-24"
+data: "1973-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "EXPORT IMPORT BANK OF THE UNITED STATES OF AMERICA (EXIMBANK) - REVISAO DO PROGRAMA \"FACILIDADE DE FINANCIAMENTO COOPERATIVO\" - PROPOE MODIFICACOES RELATIVAS AO SISTEMA DE FINANCIAMENTO COOPERATIVO, SEGUNDO AS QUAIS PASSARIA A SUPRIR 100% DOS RECURSOS DESTINADOS A REPASSE AOS IMPORTADORES BRASILEIROS - ALTERACAO DA CIRCULAR 167, DE 04/11/71."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=198"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-01-24"
 ementa: "EXPORT IMPORT BANK OF THE UNITED STATES OF AMERICA (EXIMBANK) - REVISAO DO PROGRAMA \"FACILIDADE DE FINANCIAMENTO COOPERATIVO\" - PROPOE MODIFICACOES RELATIVAS AO SISTEMA DE FINANCIAMENTO COOPERATIVO, SEGUNDO AS QUAIS PASSARIA A SUPRIR 100% DOS RECURSOS DESTINADOS A REPASSE AOS IMPORTADORES BRASILEIROS - ALTERACAO DA CIRCULAR 167, DE 04/11/71."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=198"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 198
 

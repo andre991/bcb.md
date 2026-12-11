@@ -1,15 +1,20 @@
 ---
-id: "circular-2657"
+id: "bcb:circular:2657"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2657"
 titulo: "Circular Nº 2.657"
-data_publicacao: "1996-01-17"
+data: "1996-01-17"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece a base de cálculo para a determinação das contribuições das participantes do Fundo Garantidor de Créditos - FGC e os procedimentos para seu recolhimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2657"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-17"
 ementa: "Estabelece a base de cálculo para a determinação das contribuições das participantes do Fundo Garantidor de Créditos - FGC e os procedimentos para seu recolhimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2657"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.657
 

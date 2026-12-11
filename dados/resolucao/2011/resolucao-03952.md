@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3952"
+id: "bcb:resolucao:3952"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3952"
 titulo: "Resolução Nº 3.952"
-data_publicacao: "2011-02-24"
+data: "2011-02-24"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a prorrogação dos prazos de vencimento das operações de EGF de arroz."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3952"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-24"
 ementa: "Autoriza a prorrogação dos prazos de vencimento das operações de EGF de arroz."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3952"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.952
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2924"
+id: "bcb:circular:2924"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2924"
 titulo: "Circular Nº 2.924"
-data_publicacao: "1999-08-30"
+data: "1999-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 7º da Circular nº 2.900, de 24 de junho de 1999, que trata do Comitê de Política Monetária (COPOM)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2924"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-08-30"
 ementa: "Altera o art. 7º da Circular nº 2.900, de 24 de junho de 1999, que trata do Comitê de Política Monetária (COPOM)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2924"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.924
 

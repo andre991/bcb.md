@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9071"
+id: "bcb:comunicado:9071"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9071"
 titulo: "COMUNICADO N. 009071"
-data_publicacao: "2001-12-05"
+data: "2001-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as instituicoes financeiras e bolsas de valores solicitacao da Agencia Nacional de Saude Suplementar, referente a levantamento de indisponibilidade de bens de ex-administradores da Adress Ad- ministracao, Representacao de Sistemas de Saude Ltda. - Em liquidacao extraju- dicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9071"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-12-05"
 ementa: "Transmite as instituicoes financeiras e bolsas de valores solicitacao da Agencia Nacional de Saude Suplementar, referente a levantamento de indisponibilidade de bens de ex-administradores da Adress Ad- ministracao, Representacao de Sistemas de Saude Ltda. - Em liquidacao extraju- dicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9071"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009071
 

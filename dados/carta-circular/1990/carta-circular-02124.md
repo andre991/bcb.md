@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2124"
+id: "bcb:carta-circular:2124"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2124"
 titulo: "Carta Circular Nº 2.124"
-data_publicacao: "1990-11-29"
+data: "1990-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Cria subtítulos no COSIF, para segregação da carteira de valores mobiliários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2124"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-29"
 ementa: "Cria subtítulos no COSIF, para segregação da carteira de valores mobiliários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2124"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.124
 

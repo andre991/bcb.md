@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18731"
+id: "bcb:comunicado:18731"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18731"
 titulo: "COMUNICADO N. 018731"
-data_publicacao: "2009-07-22"
+data: "2009-07-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Credivisa, Crédito, Financiamento e Investimento S.A. e de pretendentes a cargos de diretores na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18731"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-22"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Credivisa, Crédito, Financiamento e Investimento S.A. e de pretendentes a cargos de diretores na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18731"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018731
 

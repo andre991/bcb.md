@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33151"
+id: "bcb:comunicado:33151"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33151"
 titulo: "Comunicado N° 33.151"
-data_publicacao: "2019-02-13"
+data: "2019-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Multimoney Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33151"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-02-13"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Multimoney Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33151"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.151
 

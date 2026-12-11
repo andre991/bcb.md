@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-216"
+id: "bcb:instrucao-normativa-bcb:216"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "216"
 titulo: "Instrução Normativa BCB N° 216"
-data_publicacao: "2021-12-23"
+data: "2021-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 3.4 do Manual de Segurança do Pix, que compõe o Regulamento do Pix."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=216"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-23"
 ementa: "Divulga a versão 3.4 do Manual de Segurança do Pix, que compõe o Regulamento do Pix."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=216"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 216
 

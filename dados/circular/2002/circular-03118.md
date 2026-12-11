@@ -1,15 +1,20 @@
 ---
-id: "circular-3118"
+id: "bcb:circular:3118"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3118"
 titulo: "Circular Nº 3.118"
-data_publicacao: "2002-04-18"
+data: "2002-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera procedimentos no âmbito da Centralizadora da Compensação de Cheques e Outros Papéis - Compe."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3118"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-18"
 ementa: "Altera procedimentos no âmbito da Centralizadora da Compensação de Cheques e Outros Papéis - Compe."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3118"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.118
 

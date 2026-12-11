@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25940"
+id: "bcb:comunicado:25940"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25940"
 titulo: "Comunicado Nº 25.940"
-data_publicacao: "2014-06-02"
+data: "2014-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a desativação da transação PTAX800 do Sisbacen e divulga alternativas de acesso do seu conteúdo no sítio Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25940"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-06-02"
 ementa: "Comunica a desativação da transação PTAX800 do Sisbacen e divulga alternativas de acesso do seu conteúdo no sítio Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25940"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.940
 

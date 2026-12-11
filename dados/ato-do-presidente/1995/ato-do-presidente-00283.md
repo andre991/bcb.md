@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-283"
+id: "bcb:ato-do-presidente:283"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "283"
 titulo: "ATO-PRESI N. 000283"
-data_publicacao: "1995-05-24"
+data: "1995-05-24"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da SF CON- SULTORIA E EMPREENDIMENTOS LTDA. (CGC n. 20.436.713/0001-00), com se- de em Juiz de Fora (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=283"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-24"
 ementa: "I - decretar a liquidacao extrajudicial da SF CON- SULTORIA E EMPREENDIMENTOS LTDA. (CGC n. 20.436.713/0001-00), com se- de em Juiz de Fora (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=283"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000283
 

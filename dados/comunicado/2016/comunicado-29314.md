@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29314"
+id: "bcb:comunicado:29314"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29314"
 titulo: "Comunicado N° 29.314"
-data_publicacao: "2016-04-05"
+data: "2016-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 02, 03 e 04 de abril de 2016"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29314"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-04-05"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 02, 03 e 04 de abril de 2016"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29314"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.314
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-587"
+id: "bcb:ato-do-presidente:587"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "587"
 titulo: "ATO-PRESI N. 000587"
-data_publicacao: "1996-11-14"
+data: "1996-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, pelo prazo de 12 (doze) meses, o regime de administracao especial temporaria, decretado pelo Ato PRESI N. 407, de 18.11.95, publicado no Diario Oficial da Uniao de 21.11.95, na SINAL S.A. SO- CIEDADE CORRETORA DE VALORES (CGC n. 33.747.221/0001-87), com sede no Rio de Janeiro (RJ)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=587"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-11-14"
 ementa: "prorrogar, pelo prazo de 12 (doze) meses, o regime de administracao especial temporaria, decretado pelo Ato PRESI N. 407, de 18.11.95, publicado no Diario Oficial da Uniao de 21.11.95, na SINAL S.A. SO- CIEDADE CORRETORA DE VALORES (CGC n. 33.747.221/0001-87), com sede no Rio de Janeiro (RJ)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=587"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000587
 

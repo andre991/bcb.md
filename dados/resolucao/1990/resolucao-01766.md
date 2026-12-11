@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1766"
+id: "bcb:resolucao:1766"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1766"
 titulo: "Resolução Nº 1.766"
-data_publicacao: "1990-10-31"
+data: "1990-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90 SUPRIME A NECESSIDADE DE PRÉVIA HABILITAÇÃO JUNTO AO BANCO CENTRAL DO BRASIL PARA A REALIZAÇÃO DAS OPERAÇÕES COMPROMISSADAS, DE QUE TRATA O REGULAMENTO ANEXO À RESOLUÇÃO Nº 1.088, DE 30.01.86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1766"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-10-31"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90 SUPRIME A NECESSIDADE DE PRÉVIA HABILITAÇÃO JUNTO AO BANCO CENTRAL DO BRASIL PARA A REALIZAÇÃO DAS OPERAÇÕES COMPROMISSADAS, DE QUE TRATA O REGULAMENTO ANEXO À RESOLUÇÃO Nº 1.088, DE 30.01.86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1766"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.766
 

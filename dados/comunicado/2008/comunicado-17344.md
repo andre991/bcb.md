@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17344"
+id: "bcb:comunicado:17344"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17344"
 titulo: "COMUNICADO N. 017344"
-data_publicacao: "2008-09-01"
+data: "2008-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Banrisul S.A. Administradora de Consórcios."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17344"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-09-01"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Banrisul S.A. Administradora de Consórcios."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17344"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017344
 

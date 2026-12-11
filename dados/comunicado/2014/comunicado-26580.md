@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26580"
+id: "bcb:comunicado:26580"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26580"
 titulo: "Comunicado Nº 26.580"
-data_publicacao: "2014-10-10"
+data: "2014-10-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteração de Grade Horária da mensagem STR0026- IF requisita Transferência para liquidação de documento com código de barras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26580"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-10-10"
 ementa: "Divulga alteração de Grade Horária da mensagem STR0026- IF requisita Transferência para liquidação de documento com código de barras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26580"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.580
 

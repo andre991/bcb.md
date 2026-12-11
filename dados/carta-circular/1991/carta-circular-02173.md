@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2173"
+id: "bcb:carta-circular:2173"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2173"
 titulo: "Carta Circular Nº 2.173"
-data_publicacao: "1991-05-31"
+data: "1991-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PROCEDIMENTOS A SEREM ADOTADOS NO EXAME E REGISTRO DE IMPORTACOES FINANCIADAS"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2173"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-31"
 ementa: "ESTABELECE PROCEDIMENTOS A SEREM ADOTADOS NO EXAME E REGISTRO DE IMPORTACOES FINANCIADAS"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2173"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.173
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28566"
+id: "bcb:comunicado:28566"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28566"
 titulo: "Comunicado N° 28.566"
-data_publicacao: "2015-10-02"
+data: "2015-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos ao dia 01 de outubro de 2015."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28566"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-02"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos ao dia 01 de outubro de 2015."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28566"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.566
 

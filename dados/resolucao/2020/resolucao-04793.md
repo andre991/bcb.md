@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4793"
+id: "bcb:resolucao:4793"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4793"
 titulo: "Resolução N° 4.793"
-data_publicacao: "2020-04-02"
+data: "2020-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a data da entrada em vigor da Resolução nº 4.762, de 27 de novembro de 2019, que altera a Resolução nº 4.292, de 20 de dezembro de 2013, que dispõe sobre a portabilidade de operações de crédito realizadas com pessoas naturais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4793"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-02"
 ementa: "Altera a data da entrada em vigor da Resolução nº 4.762, de 27 de novembro de 2019, que altera a Resolução nº 4.292, de 20 de dezembro de 2013, que dispõe sobre a portabilidade de operações de crédito realizadas com pessoas naturais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4793"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.793
 

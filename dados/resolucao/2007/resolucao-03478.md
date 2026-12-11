@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3478"
+id: "bcb:resolucao:3478"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3478"
 titulo: "Resolução Nº 3.478"
-data_publicacao: "2007-07-26"
+data: "2007-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as condições do Programa de Garantia da Atividade Agropecuária (Proagro) a partir da safra 2007/2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3478"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-07-26"
 ementa: "Altera as condições do Programa de Garantia da Atividade Agropecuária (Proagro) a partir da safra 2007/2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3478"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.478
 

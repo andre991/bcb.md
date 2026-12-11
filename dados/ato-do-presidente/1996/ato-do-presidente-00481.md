@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-481"
+id: "bcb:ato-do-presidente:481"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "481"
 titulo: "ATO-PRESI N. 000481"
-data_publicacao: "1996-02-07"
+data: "1996-02-07"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, pelo prazo de 06 (seis) meses, o regime de intervencao, decretado por Ato PRESI n. 358, de 11.08.95, publicado no Diario Ofi- cial da Uniao de 15.08.95, no BANCO COMERCIAL DE SAO PAULO S.A. (CGC n. 71.705.719/0001-76), com sede em Sao Paulo (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=481"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-07"
 ementa: "prorrogar, pelo prazo de 06 (seis) meses, o regime de intervencao, decretado por Ato PRESI n. 358, de 11.08.95, publicado no Diario Ofi- cial da Uniao de 15.08.95, no BANCO COMERCIAL DE SAO PAULO S.A. (CGC n. 71.705.719/0001-76), com sede em Sao Paulo (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=481"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000481
 

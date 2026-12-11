@@ -1,15 +1,20 @@
 ---
-id: "circular-238"
+id: "bcb:circular:238"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "238"
 titulo: "Circular Nº 238"
-data_publicacao: "1974-11-19"
+data: "1974-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova o regulamento do serviço de compensação de cheques e outros papéis."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=238"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-11-19"
 ementa: "Aprova o regulamento do serviço de compensação de cheques e outros papéis."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=238"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 238
 

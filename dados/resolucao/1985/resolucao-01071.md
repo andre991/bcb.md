@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1071"
+id: "bcb:resolucao:1071"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1071"
 titulo: "Resolução Nº 1.071"
-data_publicacao: "1985-12-19"
+data: "1985-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "IOF - REDUCAO PARA ZERO DA ALIQUOTA NAS IMPORTACOES DE MATERIAL DESTINADO A FABRICACAO DE AERONAVES - (APARELHOS, MOTORES, REATORES, PARTES, PECAS E ACESSORIOS, EQUIPAMENTOS, MAQUINAS, FERRAMENTAS ESPECIAIS E MATERIAIS ESPECIFICOS)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1071"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-12-19"
 ementa: "IOF - REDUCAO PARA ZERO DA ALIQUOTA NAS IMPORTACOES DE MATERIAL DESTINADO A FABRICACAO DE AERONAVES - (APARELHOS, MOTORES, REATORES, PARTES, PECAS E ACESSORIOS, EQUIPAMENTOS, MAQUINAS, FERRAMENTAS ESPECIAIS E MATERIAIS ESPECIFICOS)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1071"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.071
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33799"
+id: "bcb:comunicado:33799"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33799"
 titulo: "Comunicado N° 33.799"
-data_publicacao: "2019-07-01"
+data: "2019-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Portocred S.A. Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33799"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-07-01"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Portocred S.A. Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33799"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.799
 

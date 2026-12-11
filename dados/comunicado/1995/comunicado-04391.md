@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4391"
+id: "bcb:comunicado:4391"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4391"
 titulo: "COMUNICADO N. 004391"
-data_publicacao: "1995-01-11"
+data: "1995-01-11"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo de entrega do DEMONS- TRATIVO DO SALDO DE OPERACOES ATIVAS E PASSIVAS - MODELO B, de que trata a Carta-Circular n. 2.515, de 09.12.94."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4391"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-11"
 ementa: "Prorroga o prazo de entrega do DEMONS- TRATIVO DO SALDO DE OPERACOES ATIVAS E PASSIVAS - MODELO B, de que trata a Carta-Circular n. 2.515, de 09.12.94."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4391"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004391
 

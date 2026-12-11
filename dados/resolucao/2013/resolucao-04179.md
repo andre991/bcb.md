@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4179"
+id: "bcb:resolucao:4179"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4179"
 titulo: "Resolução Nº 4.179"
-data_publicacao: "2013-01-07"
+data: "2013-01-07"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.112, de 10 de julho de 2012, para ampliar o volume e incluir nova fonte de recursos para aplicação na linha especial de crédito de investimento no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), para agricultores familiares de municípios da Região Sul afetados por seca ou estiagem."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4179"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-07"
 ementa: "Altera a Resolução nº 4.112, de 10 de julho de 2012, para ampliar o volume e incluir nova fonte de recursos para aplicação na linha especial de crédito de investimento no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), para agricultores familiares de municípios da Região Sul afetados por seca ou estiagem."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4179"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.179
 

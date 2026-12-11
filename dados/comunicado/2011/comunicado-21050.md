@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21050"
+id: "bcb:comunicado:21050"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21050"
 titulo: "COMUNICADO N. 021050"
-data_publicacao: "2011-05-13"
+data: "2011-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Economia e Crédito Mútuo dos Comerciantes de Confecções do Vestuário da Costa Oeste do Estado do Paraná - Sicoob Credioeste PR, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21050"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-05-13"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Economia e Crédito Mútuo dos Comerciantes de Confecções do Vestuário da Costa Oeste do Estado do Paraná - Sicoob Credioeste PR, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21050"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021050
 

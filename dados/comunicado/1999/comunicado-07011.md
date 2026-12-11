@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7011"
+id: "bcb:comunicado:7011"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7011"
 titulo: "COMUNICADO N. 007011"
-data_publicacao: "1999-10-26"
+data: "1999-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica o desimpedimento para prestar servicos para o Programa de Garantia da Atividade Agropecuaria _ PROAGRO, na forma do MCR 7-9-13."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7011"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-26"
 ementa: "Comunica o desimpedimento para prestar servicos para o Programa de Garantia da Atividade Agropecuaria _ PROAGRO, na forma do MCR 7-9-13."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7011"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007011
 

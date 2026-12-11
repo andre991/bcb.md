@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2551"
+id: "bcb:comunicado:2551"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2551"
 titulo: "COMUNICADO N. 002551"
-data_publicacao: "1991-10-07"
+data: "1991-10-07"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TR PARA O MES DE OUTUBRO DE 1991 E A TRD PARA OS DIAS 8, 9, 10, 11, 14, 15, 16, 17, 18, 21, 22, 23, 24, 25, 28, 29, 30 E 31 DE OUTUBRO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2551"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-07"
 ementa: "FIXA A TR PARA O MES DE OUTUBRO DE 1991 E A TRD PARA OS DIAS 8, 9, 10, 11, 14, 15, 16, 17, 18, 21, 22, 23, 24, 25, 28, 29, 30 E 31 DE OUTUBRO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2551"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002551
 

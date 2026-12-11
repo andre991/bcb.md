@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2245"
+id: "bcb:carta-circular:2245"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2245"
 titulo: "Carta Circular Nº 2.245"
-data_publicacao: "1992-01-08"
+data: "1992-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTACAO. ESTABELECE O REGIME CAMBIAL APLICAVEL AO FORNECIMENTO DE COMBUSTIVEIS E LUBRIFICANTES E DE PRODUTOS PARA USO E CONSUMO DE BORDO DE VEICULOS DE BANDEIRA ESTRANGEIRA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2245"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-08"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTACAO. ESTABELECE O REGIME CAMBIAL APLICAVEL AO FORNECIMENTO DE COMBUSTIVEIS E LUBRIFICANTES E DE PRODUTOS PARA USO E CONSUMO DE BORDO DE VEICULOS DE BANDEIRA ESTRANGEIRA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2245"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.245
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2533"
+id: "bcb:carta-circular:2533"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2533"
 titulo: "Carta Circular Nº 2.533"
-data_publicacao: "1995-03-15"
+data: "1995-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre os procedimentos para as renovacoes ou prorrogacoes de operacoes de credito externo mediante lancamento de titulos no exterior de que trata a Circular n. 2.547, de 09.03.95."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2533"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-15"
 ementa: "Esclarece sobre os procedimentos para as renovacoes ou prorrogacoes de operacoes de credito externo mediante lancamento de titulos no exterior de que trata a Circular n. 2.547, de 09.03.95."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2533"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.533
 

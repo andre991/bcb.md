@@ -1,15 +1,20 @@
 ---
-id: "circular-1399"
+id: "bcb:circular:1399"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1399"
 titulo: "Circular Nº 1.399"
-data_publicacao: "1988-12-27"
+data: "1988-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "CRITERIOS PARA CAPITALIZACAO - RESOLUCAO 1523, DE 21/09/88 - NORMAS COMPLEMENTARES DISPONDO SOBRE A APURACAO EMNSAL DO CAPITAL REALIZADO E PARTRIMONIO LIQUIDO MINIMOS DOS BANCOS COMERCIAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1399"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-12-27"
 ementa: "CRITERIOS PARA CAPITALIZACAO - RESOLUCAO 1523, DE 21/09/88 - NORMAS COMPLEMENTARES DISPONDO SOBRE A APURACAO EMNSAL DO CAPITAL REALIZADO E PARTRIMONIO LIQUIDO MINIMOS DOS BANCOS COMERCIAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1399"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.399
 

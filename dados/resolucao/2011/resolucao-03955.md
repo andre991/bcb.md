@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3955"
+id: "bcb:resolucao:3955"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3955"
 titulo: "Resolução Nº 3.955"
-data_publicacao: "2011-03-10"
+data: "2011-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Amplia o limite, altera a distribuição de recursos e modifica condições para a concessão de financiamentos descritos na Resolução nº 3.759, de 9 de julho de 2009, que estabelece condições para a concessão de financiamentos passíveis de subvenção econômica pela União, destinados à aquisição e produção de bens de capital e à inovação tecnológica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3955"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-10"
 ementa: "Amplia o limite, altera a distribuição de recursos e modifica condições para a concessão de financiamentos descritos na Resolução nº 3.759, de 9 de julho de 2009, que estabelece condições para a concessão de financiamentos passíveis de subvenção econômica pela União, destinados à aquisição e produção de bens de capital e à inovação tecnológica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3955"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.955
 

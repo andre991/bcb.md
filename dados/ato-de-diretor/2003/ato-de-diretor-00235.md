@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-235"
+id: "bcb:ato-de-diretor:235"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "235"
 titulo: "ATO-DE-DIRETOR N. 000235"
-data_publicacao: "2003-02-12"
+data: "2003-02-12"
 orgao: "Banco Central do Brasil"
+resumo: "I - nomear, para proceder a INQUÉRITO na empresa GERAL RECORD EMPREENDIMENTOS LTDA. - Em liquidação extrajudicial - (CNPJ 54.707.914/0001-16), com sede em Tupã (SP), COMISSÃO composta por EDUARDO USSUI (matrícula 2.754.664-0), na função de Presidente, VALTER GUEDES DO SANTOS (matrícula 9.450.600-0), na função de Relator, e ARTHUR COX VILELLA (matrícula 1.362.840-2), como Secretário, todos funcionários do Banco Central do Brasil;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=235"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-02-12"
 ementa: "I - nomear, para proceder a INQUÉRITO na empresa GERAL RECORD EMPREENDIMENTOS LTDA. - Em liquidação extrajudicial - (CNPJ 54.707.914/0001-16), com sede em Tupã (SP), COMISSÃO composta por EDUARDO USSUI (matrícula 2.754.664-0), na função de Presidente, VALTER GUEDES DO SANTOS (matrícula 9.450.600-0), na função de Relator, e ARTHUR COX VILELLA (matrícula 1.362.840-2), como Secretário, todos funcionários do Banco Central do Brasil;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=235"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000235
 

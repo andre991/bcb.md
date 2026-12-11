@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-395"
+id: "bcb:instrucao-normativa-bcb:395"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "395"
 titulo: "Instrução Normativa BCB N° 395"
-data_publicacao: "2023-06-23"
+data: "2023-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa nº 118, de 24 de junho de 2021, que consolida os procedimentos para a remessa das informações diárias relativas ao total de exposição em ouro, em moeda estrangeira e em operações sujeitas à variação cambial e à apuração dos Ativos Ponderados pelo Risco (RWA) para o risco de mercado, utilizados para fins de cálculo dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I, de Capital Principal e do Adicional de Capital Principal, e altera as Instruções de preenchimento e o leiaute do documento de código 2011 - Demonstrativo Diário de Acompanhamento das Parcelas de Requerimento de Capital e dos Limites Operacionais (DDR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=395"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-06-23"
 ementa: "Altera a Instrução Normativa nº 118, de 24 de junho de 2021, que consolida os procedimentos para a remessa das informações diárias relativas ao total de exposição em ouro, em moeda estrangeira e em operações sujeitas à variação cambial e à apuração dos Ativos Ponderados pelo Risco (RWA) para o risco de mercado, utilizados para fins de cálculo dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I, de Capital Principal e do Adicional de Capital Principal, e altera as Instruções de preenchimento e o leiaute do documento de código 2011 - Demonstrativo Diário de Acompanhamento das Parcelas de Requerimento de Capital e dos Limites Operacionais (DDR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=395"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 395
 

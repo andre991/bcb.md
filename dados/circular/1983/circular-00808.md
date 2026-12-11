@@ -1,15 +1,20 @@
 ---
-id: "circular-808"
+id: "bcb:circular:808"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "808"
 titulo: "Circular Nº 808"
-data_publicacao: "1983-08-09"
+data: "1983-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "ESTIAGEM - CONSOLIDACAO DE DIVIDAS. CREDITOS DE CUSTEIO E INVESTIMENTO DESTINADOS A AVICULTURA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=808"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-08-09"
 ementa: "ESTIAGEM - CONSOLIDACAO DE DIVIDAS. CREDITOS DE CUSTEIO E INVESTIMENTO DESTINADOS A AVICULTURA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=808"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 808
 

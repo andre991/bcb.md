@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29897"
+id: "bcb:comunicado:29897"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29897"
 titulo: "Comunicado N° 29.897"
-data_publicacao: "2016-09-02"
+data: "2016-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Barclays S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29897"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-09-02"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Barclays S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29897"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.897
 

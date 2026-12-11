@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4056"
+id: "bcb:resolucao:4056"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4056"
 titulo: "Resolução Nº 4.056"
-data_publicacao: "2012-02-29"
+data: "2012-02-29"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta as normas do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) e altera a Resolução nº 4.047, de 26 de janeiro de 2012."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4056"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-29"
 ementa: "Ajusta as normas do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) e altera a Resolução nº 4.047, de 26 de janeiro de 2012."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4056"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.056
 

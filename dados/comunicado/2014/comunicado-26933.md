@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26933"
+id: "bcb:comunicado:26933"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26933"
 titulo: "Comunicado Nº 26.933"
-data_publicacao: "2014-12-15"
+data: "2014-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26933"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-15"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26933"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.933
 

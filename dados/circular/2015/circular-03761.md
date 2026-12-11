@@ -1,15 +1,20 @@
 ---
-id: "circular-3761"
+id: "bcb:circular:3761"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3761"
 titulo: "Circular Nº 3.761"
-data_publicacao: "2015-08-20"
+data: "2015-08-20"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a remessa de informações sobre o controle da exposição ao risco de liquidez, de que trata a Resolução nº 4.090, de 24 de maio de 2012, e sobre o indicador Liquidez de Curto Prazo (LCR), de que trata a Resolução nº 4.401, de 27 de fevereiro de 2015."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3761"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-08-20"
 ementa: "Estabelece procedimentos para a remessa de informações sobre o controle da exposição ao risco de liquidez, de que trata a Resolução nº 4.090, de 24 de maio de 2012, e sobre o indicador Liquidez de Curto Prazo (LCR), de que trata a Resolução nº 4.401, de 27 de fevereiro de 2015."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3761"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.761
 

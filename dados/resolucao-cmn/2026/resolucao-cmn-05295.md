@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5295"
+id: "bcb:resolucao-cmn:5295"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5295"
 titulo: "Resolução CMN N° 5.295"
-data_publicacao: "2026-04-23"
+data: "2026-04-23"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 4.222, de 23 de maio de 2013, que dispõe sobre as contribuições a serem pagas pelas instituições associadas, as condições para dispor da garantia especial, os tipos de instituições associadas e o estatuto e o regulamento do Fundo Garantidor de Créditos – FGC, para estabelecer novas regras relativas à contribuição adicional e às condições em que as instituições associadas ao FGC devem manter montante alocado em títulos públicos federais."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5295"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-23"
 ementa: "Altera a Resolução nº 4.222, de 23 de maio de 2013, que dispõe sobre as contribuições a serem pagas pelas instituições associadas, as condições para dispor da garantia especial, os tipos de instituições associadas e o estatuto e o regulamento do Fundo Garantidor de Créditos – FGC, para estabelecer novas regras relativas à contribuição adicional e às condições em que as instituições associadas ao FGC devem manter montante alocado em títulos públicos federais."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5295"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.295
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2042"
+id: "bcb:comunicado:2042"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2042"
 titulo: "COMUNICADO N. 002042"
-data_publicacao: "1990-03-06"
+data: "1990-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O BLOQUEIO DAS CONTAS CORREN- TES, DO DESCONTO DE TITULOS CONSTITUTI- VOS DE DIVIDAS ATIVAS E DOS INVESTIMEN- TOS MOBILIARIOS, PELA FALENCIA DA FIRMA ROKA'S ARTEFATOS DE PLASTICOS INDUSTRIA E COMERCIO LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2042"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-06"
 ementa: "COMUNICA O BLOQUEIO DAS CONTAS CORREN- TES, DO DESCONTO DE TITULOS CONSTITUTI- VOS DE DIVIDAS ATIVAS E DOS INVESTIMEN- TOS MOBILIARIOS, PELA FALENCIA DA FIRMA ROKA'S ARTEFATOS DE PLASTICOS INDUSTRIA E COMERCIO LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2042"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002042
 

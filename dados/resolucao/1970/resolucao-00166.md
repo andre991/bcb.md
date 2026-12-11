@@ -1,15 +1,20 @@
 ---
-id: "resolucao-166"
+id: "bcb:resolucao:166"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "166"
 titulo: "Resolução Nº 166"
-data_publicacao: "1970-11-24"
+data: "1970-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "COMISSAO CONSULTIVA DE MERCADO DE CAPITAIS (COMEC) - INCLUSAO DE REPRESENTANTE DAS ENTIDADES DE CREDITO IMOBILIARIO E POUPANCA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=166"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-11-24"
 ementa: "COMISSAO CONSULTIVA DE MERCADO DE CAPITAIS (COMEC) - INCLUSAO DE REPRESENTANTE DAS ENTIDADES DE CREDITO IMOBILIARIO E POUPANCA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=166"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 166
 

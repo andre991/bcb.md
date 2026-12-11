@@ -1,15 +1,20 @@
 ---
-id: "circular-966"
+id: "bcb:circular:966"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "966"
 titulo: "Circular Nº 966"
-data_publicacao: "1985-10-17"
+data: "1985-10-17"
 orgao: "Banco Central do Brasil"
+resumo: "FACULDADE DE ADOCAO DO LIVRO BALANCETES DIARIOS E BALANCOS PELAS SOCIEDADES DE CREDITO IMOBILIARIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=966"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-10-17"
 ementa: "FACULDADE DE ADOCAO DO LIVRO BALANCETES DIARIOS E BALANCOS PELAS SOCIEDADES DE CREDITO IMOBILIARIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=966"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 966
 

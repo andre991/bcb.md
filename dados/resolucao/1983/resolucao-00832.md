@@ -1,15 +1,20 @@
 ---
-id: "resolucao-832"
+id: "bcb:resolucao:832"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "832"
 titulo: "Resolução Nº 832"
-data_publicacao: "1983-06-09"
+data: "1983-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO (PRODUEX) - AS OPERACOES REALIZADAS ATE 31/12/83 FICARAO SUJEITAS AO CUSTO TOTAL DE ATE 60% AO ANO, IRREAJUSTAVEL, NO CURSO DA OPERACAO - REVOGACAO DOS ITENS VIII E XI DA RESOLUCAO 674, DE 22/01/81."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=832"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-06-09"
 ementa: "PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO (PRODUEX) - AS OPERACOES REALIZADAS ATE 31/12/83 FICARAO SUJEITAS AO CUSTO TOTAL DE ATE 60% AO ANO, IRREAJUSTAVEL, NO CURSO DA OPERACAO - REVOGACAO DOS ITENS VIII E XI DA RESOLUCAO 674, DE 22/01/81."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=832"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 832
 

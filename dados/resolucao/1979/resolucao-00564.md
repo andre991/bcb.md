@@ -1,15 +1,20 @@
 ---
-id: "resolucao-564"
+id: "bcb:resolucao:564"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "564"
 titulo: "Resolução Nº 564"
-data_publicacao: "1979-09-20"
+data: "1979-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES COM LTN NO MERCADO ABERTO - APERFEICOAMENTO DO SISTEMA DE LIQUIDACOES - REGULAMENTACAO DO \"CLEARING\" REVOGACAO DAS RESOLUCOES 150, DE 22/07/70 E 499, DE 22/11/78."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=564"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-09-20"
 ementa: "OPERACOES COM LTN NO MERCADO ABERTO - APERFEICOAMENTO DO SISTEMA DE LIQUIDACOES - REGULAMENTACAO DO \"CLEARING\" REVOGACAO DAS RESOLUCOES 150, DE 22/07/70 E 499, DE 22/11/78."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=564"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 564
 

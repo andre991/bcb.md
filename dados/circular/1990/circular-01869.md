@@ -1,15 +1,20 @@
 ---
-id: "circular-1869"
+id: "bcb:circular:1869"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1869"
 titulo: "Circular Nº 1.869"
-data_publicacao: "1990-12-19"
+data: "1990-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS DE ENTIDADES PUBLICAS EM INSTITUICOES FINANCEIRAS PRIVADAS - ARTIGO 164, PARAGRAFO 3, DA CONSTITUICAO FEDERAL - PRORROGA O PRAZO DE VIGENCIA DA CIRCULAR 1861, DE 14/12/90, PARA 21/01/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1869"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-19"
 ementa: "DEPOSITOS DE ENTIDADES PUBLICAS EM INSTITUICOES FINANCEIRAS PRIVADAS - ARTIGO 164, PARAGRAFO 3, DA CONSTITUICAO FEDERAL - PRORROGA O PRAZO DE VIGENCIA DA CIRCULAR 1861, DE 14/12/90, PARA 21/01/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1869"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.869
 

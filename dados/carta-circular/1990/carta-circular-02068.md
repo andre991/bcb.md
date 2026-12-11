@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2068"
+id: "bcb:carta-circular:2068"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2068"
 titulo: "Carta Circular Nº 2.068"
-data_publicacao: "1990-04-19"
+data: "1990-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os documentos “CADERNETA DE POUPANÇA – CENSO NACIONAL” e “RECURSOS DO PÚBLICO – DADOS MENSAIS”."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2068"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-19"
 ementa: "Altera os documentos “CADERNETA DE POUPANÇA – CENSO NACIONAL” e “RECURSOS DO PÚBLICO – DADOS MENSAIS”."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2068"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.068
 

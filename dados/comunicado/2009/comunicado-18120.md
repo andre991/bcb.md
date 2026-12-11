@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18120"
+id: "bcb:comunicado:18120"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18120"
 titulo: "COMUNICADO N. 018120"
-data_publicacao: "2009-03-02"
+data: "2009-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração na Cooperativa de Crédito de Lajeado - SICREDI Vale do Taquari RS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18120"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-02"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração na Cooperativa de Crédito de Lajeado - SICREDI Vale do Taquari RS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18120"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018120
 

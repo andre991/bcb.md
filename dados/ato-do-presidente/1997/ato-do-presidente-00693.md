@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-693"
+id: "bcb:ato-do-presidente:693"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "693"
 titulo: "ATO-PRESI N. 000693"
-data_publicacao: "1997-06-17"
+data: "1997-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 28.07.94, publicado no Diario Oficial da Uniao de 29.07.94, a EXACTA ADMINISTRADORA LTDA. (CGC n. 61.418.976/0001-73), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=693"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-17"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 28.07.94, publicado no Diario Oficial da Uniao de 29.07.94, a EXACTA ADMINISTRADORA LTDA. (CGC n. 61.418.976/0001-73), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=693"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000693
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21002"
+id: "bcb:comunicado:21002"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21002"
 titulo: "COMUNICADO N. 021002"
-data_publicacao: "2011-05-04"
+data: "2011-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados Vale do Rio do Peixe - SICOOB Credirio/SC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21002"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-05-04"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados Vale do Rio do Peixe - SICOOB Credirio/SC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21002"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021002
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5289"
+id: "bcb:resolucao-cmn:5289"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5289"
 titulo: "Resolução CMN N° 5.289"
-data_publicacao: "2026-03-26"
+data: "2026-03-26"
 orgao: "Conselho Monetário Nacional"
+resumo: "Define os recursos para os financiamentos ao amparo do Fundo de Defesa da Economia Cafeeira – Funcafé."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5289"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-26"
 ementa: "Define os recursos para os financiamentos ao amparo do Fundo de Defesa da Economia Cafeeira – Funcafé."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5289"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.289
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-825"
+id: "bcb:circular:825"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "825"
 titulo: "Circular Nº 825"
-data_publicacao: "1983-10-26"
+data: "1983-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - CONSOLIDACAO DE DEBITOS DOS PRODUTORES RURAIS PREJUDICADOS PELA ESTIAGEM - MEDIDAS COMPLEMENTARES A CIRCULAR 477, DE 05/12/79."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=825"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-10-26"
 ementa: "CREDITO RURAL - CONSOLIDACAO DE DEBITOS DOS PRODUTORES RURAIS PREJUDICADOS PELA ESTIAGEM - MEDIDAS COMPLEMENTARES A CIRCULAR 477, DE 05/12/79."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=825"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 825
 

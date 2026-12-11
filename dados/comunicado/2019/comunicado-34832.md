@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34832"
+id: "bcb:comunicado:34832"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34832"
 titulo: "Comunicado N° 34.832"
-data_publicacao: "2019-12-06"
+data: "2019-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Solidus S.A. Corretora de Câmbio e Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34832"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-06"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Solidus S.A. Corretora de Câmbio e Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34832"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.832
 

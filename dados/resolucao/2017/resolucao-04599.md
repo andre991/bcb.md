@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4599"
+id: "bcb:resolucao:4599"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4599"
 titulo: "Resolução N° 4.599"
-data_publicacao: "2017-09-13"
+data: "2017-09-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.596, de 28 de agosto de 2017, que dispõe sobre empréstimos ou adiantamentos vedados às instituições financeiras e às demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4599"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-09-13"
 ementa: "Altera a Resolução nº 4.596, de 28 de agosto de 2017, que dispõe sobre empréstimos ou adiantamentos vedados às instituições financeiras e às demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4599"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.599
 

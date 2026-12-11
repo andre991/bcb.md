@@ -1,15 +1,20 @@
 ---
-id: "resolucao-278"
+id: "bcb:resolucao:278"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "278"
 titulo: "Resolução Nº 278"
-data_publicacao: "1974-02-05"
+data: "1974-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "RESERVAS TECNICAS DAS SOCIEDADES SEGURADORAS - ALTERACAO NO ELENCO DE INVESTIMENTOS ESTABELECIDOS NA RESOLUCAO 192, DE 28/07/71 - REINCLUSAO DE TITULOS DA DIVIDA PUBLICA INTERNA E ESTADUAL, BEM COMO EM TITULOS QUE GOZEM DA GARANTIA DA UNIAO E DOS ESTADOS E DE ACOES DE SOCIEDADES DE CAPITAL FECHADO E AS ACOES NOVAS OU ACRESCIMOS DE VALOR NOMINAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=278"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-02-05"
 ementa: "RESERVAS TECNICAS DAS SOCIEDADES SEGURADORAS - ALTERACAO NO ELENCO DE INVESTIMENTOS ESTABELECIDOS NA RESOLUCAO 192, DE 28/07/71 - REINCLUSAO DE TITULOS DA DIVIDA PUBLICA INTERNA E ESTADUAL, BEM COMO EM TITULOS QUE GOZEM DA GARANTIA DA UNIAO E DOS ESTADOS E DE ACOES DE SOCIEDADES DE CAPITAL FECHADO E AS ACOES NOVAS OU ACRESCIMOS DE VALOR NOMINAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=278"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 278
 

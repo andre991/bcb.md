@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3356"
+id: "bcb:comunicado:3356"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3356"
 titulo: "COMUNICADO N. 003356"
-data_publicacao: "1993-06-09"
+data: "1993-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RE- LATIVAS AOS DIAS 05, 06 E 07 DE JUNHO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3356"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-06-09"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RE- LATIVAS AOS DIAS 05, 06 E 07 DE JUNHO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3356"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003356
 

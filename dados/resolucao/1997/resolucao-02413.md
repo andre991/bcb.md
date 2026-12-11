@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2413"
+id: "bcb:resolucao:2413"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2413"
 titulo: "Resolução Nº 2.413"
-data_publicacao: "1997-08-11"
+data: "1997-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a concessão de prazo para operações de crédito rural e para renegociação de valor excedente a R$200.000,00, de que trata o art. 1º, inciso IX, da Resolução nº 2.238, de 31.01.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2413"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-08-11"
 ementa: "Dispõe sobre a concessão de prazo para operações de crédito rural e para renegociação de valor excedente a R$200.000,00, de que trata o art. 1º, inciso IX, da Resolução nº 2.238, de 31.01.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2413"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.413
 

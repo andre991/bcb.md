@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23157"
+id: "bcb:comunicado:23157"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23157"
 titulo: "Comunicado Nº 23.157"
-data_publicacao: "2012-11-23"
+data: "2012-11-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 26 de dezembro de 2012, a autorização para operar no mercado de câmbio detida pela Belle Tours Viagens Ltda. perderá a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23157"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-11-23"
 ementa: "Divulga que, em 26 de dezembro de 2012, a autorização para operar no mercado de câmbio detida pela Belle Tours Viagens Ltda. perderá a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23157"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.157
 

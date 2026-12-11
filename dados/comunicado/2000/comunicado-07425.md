@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7425"
+id: "bcb:comunicado:7425"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7425"
 titulo: "COMUNICADO N. 007425"
-data_publicacao: "2000-04-05"
+data: "2000-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "INFORMA A ALTERACAO NOS NUMEROS DE TELE- FONES DO BANCO CENTRAL DO BRASIL NO RIO DE JANEIRO"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7425"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-04-05"
 ementa: "INFORMA A ALTERACAO NOS NUMEROS DE TELE- FONES DO BANCO CENTRAL DO BRASIL NO RIO DE JANEIRO"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7425"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007425
 

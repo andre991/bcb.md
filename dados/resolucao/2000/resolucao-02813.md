@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2813"
+id: "bcb:resolucao:2813"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2813"
 titulo: "Resolução Nº 2.813"
-data_publicacao: "2000-12-28"
+data: "2000-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de crédito no âmbito do Programa de Revitalização de Cooperativas de Produção Agropecuária - RECOOP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2813"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-28"
 ementa: "Dispõe sobre concessão de crédito no âmbito do Programa de Revitalização de Cooperativas de Produção Agropecuária - RECOOP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2813"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.813
 

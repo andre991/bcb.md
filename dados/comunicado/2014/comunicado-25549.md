@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25549"
+id: "bcb:comunicado:25549"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25549"
 titulo: "Comunicado Nº 25.549"
-data_publicacao: "2014-04-01"
+data: "2014-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 29, 30 e 31 de março de 2014"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25549"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-01"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 29, 30 e 31 de março de 2014"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25549"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.549
 

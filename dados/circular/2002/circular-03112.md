@@ -1,15 +1,20 @@
 ---
-id: "circular-3112"
+id: "bcb:circular:3112"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3112"
 titulo: "Circular Nº 3.112"
-data_publicacao: "2002-04-17"
+data: "2002-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para adequação ao Sistema de Pagamentos Brasileiro das movimentações financeiras relativas ao Programa de Garantia da Atividade Agropecuária (Proagro)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3112"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-17"
 ementa: "Estabelece procedimentos para adequação ao Sistema de Pagamentos Brasileiro das movimentações financeiras relativas ao Programa de Garantia da Atividade Agropecuária (Proagro)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3112"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.112
 

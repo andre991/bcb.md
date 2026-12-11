@@ -1,15 +1,20 @@
 ---
-id: "circular-3974"
+id: "bcb:circular:3974"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3974"
 titulo: "Circular N° 3.974"
-data_publicacao: "2019-12-18"
+data: "2019-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.885, de 26 de março de 2018, que dispõe sobre a autorização para funcionamento e para prestação de serviços de pagamento por instituições de pagamento, instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3974"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-18"
 ementa: "Altera a Circular nº 3.885, de 26 de março de 2018, que dispõe sobre a autorização para funcionamento e para prestação de serviços de pagamento por instituições de pagamento, instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3974"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.974
 

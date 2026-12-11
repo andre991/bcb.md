@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3684"
+id: "bcb:carta-circular:3684"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3684"
 titulo: "Carta Circular Nº 3.684"
-data_publicacao: "2014-12-19"
+data: "2014-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece a forma de prestação de informações de arranjos de pagamento não integrantes do SPB."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3684"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-19"
 ementa: "Estabelece a forma de prestação de informações de arranjos de pagamento não integrantes do SPB."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3684"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.684
 

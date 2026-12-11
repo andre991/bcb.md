@@ -1,15 +1,20 @@
 ---
-id: "circular-1251"
+id: "bcb:circular:1251"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1251"
 titulo: "Circular Nº 1.251"
-data_publicacao: "1987-11-05"
+data: "1987-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "Suprime a exigência de apresentação de certidão de expresso teor do Fisco, de que trata o MCR 2-2-20-a, para efeito de suspensão de impedimento de operar em crédito rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1251"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-11-05"
 ementa: "Suprime a exigência de apresentação de certidão de expresso teor do Fisco, de que trata o MCR 2-2-20-a, para efeito de suspensão de impedimento de operar em crédito rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1251"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.251
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3950"
+id: "bcb:circular:3950"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3950"
 titulo: "Circular N° 3.950"
-data_publicacao: "2019-06-25"
+data: "2019-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os critérios gerais para elaboração e divulgação de demonstrações financeiras pelas administradoras de consórcio e instituições de pagamento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3950"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-06-25"
 ementa: "Dispõe sobre os critérios gerais para elaboração e divulgação de demonstrações financeiras pelas administradoras de consórcio e instituições de pagamento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3950"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.950
 

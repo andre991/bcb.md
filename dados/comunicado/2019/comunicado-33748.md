@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33748"
+id: "bcb:comunicado:33748"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33748"
 titulo: "Comunicado N° 33.748"
-data_publicacao: "2019-06-19"
+data: "2019-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento do Estado do Rio de Janeiro S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33748"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-06-19"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento do Estado do Rio de Janeiro S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33748"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.748
 

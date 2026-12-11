@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32916"
+id: "bcb:comunicado:32916"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32916"
 titulo: "Comunicado N° 32.916"
-data_publicacao: "2018-12-20"
+data: "2018-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da ADMINISTRADORA DE CONSÓRCIO UNICOOB LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32916"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-12-20"
 ementa: "Divulga Declaração de Propósito de responsabilidade da ADMINISTRADORA DE CONSÓRCIO UNICOOB LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32916"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.916
 

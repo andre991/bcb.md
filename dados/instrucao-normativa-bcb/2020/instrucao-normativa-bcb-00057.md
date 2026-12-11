@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-57"
+id: "bcb:instrucao-normativa-bcb:57"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "57"
 titulo: "Instrução Normativa BCB N° 57"
-data_publicacao: "2020-12-10"
+data: "2020-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa nº 16, que dispõe sobre a integralização e a manutenção de capital pelas instituições de pagamento não sujeitas à autorização de funcionamento ou em processo de autorização de funcionamento pelo Banco Central do Brasil, como requisito necessário para participar do Pix."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=57"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-10"
 ementa: "Altera a Instrução Normativa nº 16, que dispõe sobre a integralização e a manutenção de capital pelas instituições de pagamento não sujeitas à autorização de funcionamento ou em processo de autorização de funcionamento pelo Banco Central do Brasil, como requisito necessário para participar do Pix."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=57"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 57
 

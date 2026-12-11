@@ -1,15 +1,20 @@
 ---
-id: "circular-3031"
+id: "bcb:circular:3031"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3031"
 titulo: "Circular Nº 3.031"
-data_publicacao: "2001-05-11"
+data: "2001-05-11"
 orgao: "Banco Central do Brasil"
+resumo: "Altera fator de ponderação de risco constante da Tabela de Classificação dos Ativos do Regulamento Anexo IV à Resolução nº 2.099, de 1994, alterada pela Circular nº 2.568, de 1995, e alterações posteriores."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3031"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-05-11"
 ementa: "Altera fator de ponderação de risco constante da Tabela de Classificação dos Ativos do Regulamento Anexo IV à Resolução nº 2.099, de 1994, alterada pela Circular nº 2.568, de 1995, e alterações posteriores."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3031"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.031
 

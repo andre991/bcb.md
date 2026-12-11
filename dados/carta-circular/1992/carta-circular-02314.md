@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2314"
+id: "bcb:carta-circular:2314"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2314"
 titulo: "Carta Circular Nº 2.314"
-data_publicacao: "1992-09-02"
+data: "1992-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Cria subtítulos no COSIF para efeito do cálculo dos limites de endividamento e de diversificação de risco."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2314"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-02"
 ementa: "Cria subtítulos no COSIF para efeito do cálculo dos limites de endividamento e de diversificação de risco."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2314"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.314
 

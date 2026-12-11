@@ -1,15 +1,20 @@
 ---
-id: "circular-2958"
+id: "bcb:circular:2958"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2958"
 titulo: "Circular Nº 2.958"
-data_publicacao: "2000-01-07"
+data: "2000-01-07"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a aplicação de recursos de fundos de investimento financeiro e de fundos de aplicação em quotas de investimento, bem como estabelece normas a serem observadas pelas instituições administradoras desses fundos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2958"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-01-07"
 ementa: "Dispõe sobre a aplicação de recursos de fundos de investimento financeiro e de fundos de aplicação em quotas de investimento, bem como estabelece normas a serem observadas pelas instituições administradoras desses fundos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2958"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.958
 

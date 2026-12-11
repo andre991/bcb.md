@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3121"
+id: "bcb:carta-circular:3121"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3121"
 titulo: "Carta Circular Nº 3.121"
-data_publicacao: "2004-02-19"
+data: "2004-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento sobre Contrato de Câmbio e Classificação de Operações do Mercado de Câmbio de Taxas Livres."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3121"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-02-19"
 ementa: "Altera o Regulamento sobre Contrato de Câmbio e Classificação de Operações do Mercado de Câmbio de Taxas Livres."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3121"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.121
 

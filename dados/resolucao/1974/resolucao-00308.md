@@ -1,15 +1,20 @@
 ---
-id: "resolucao-308"
+id: "bcb:resolucao:308"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "308"
 titulo: "Resolução Nº 308"
-data_publicacao: "1974-10-25"
+data: "1974-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERACAO DO LIMITE PARA DISPENSA DE ALIENACAO FIDUCIARIA, DE QUE TRATA O ITEM I DA RESOLUCAO 198, DE 30/11/71 - REVOGACAO DA RESOLUCAO 273, DE 10/01/74."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=308"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-10-25"
 ementa: "ALTERACAO DO LIMITE PARA DISPENSA DE ALIENACAO FIDUCIARIA, DE QUE TRATA O ITEM I DA RESOLUCAO 198, DE 30/11/71 - REVOGACAO DA RESOLUCAO 273, DE 10/01/74."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=308"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 308
 

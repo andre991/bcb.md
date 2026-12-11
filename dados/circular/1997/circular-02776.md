@@ -1,15 +1,20 @@
 ---
-id: "circular-2776"
+id: "bcb:circular:2776"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2776"
 titulo: "Circular Nº 2.776"
-data_publicacao: "1997-09-10"
+data: "1997-09-10"
 orgao: "Banco Central do Brasil"
+resumo: "Veda a cobrança de tarifa para manutenção de contas não recadastradas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2776"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-10"
 ementa: "Veda a cobrança de tarifa para manutenção de contas não recadastradas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2776"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.776
 

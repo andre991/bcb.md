@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18181"
+id: "bcb:comunicado:18181"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18181"
 titulo: "COMUNICADO N. 018181"
-data_publicacao: "2009-03-16"
+data: "2009-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa a cancelamento da autorização para administrar grupos de consórcios da Ouroplan Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18181"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-16"
 ementa: "Divulga Declaração de Propósito relativa a cancelamento da autorização para administrar grupos de consórcios da Ouroplan Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18181"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018181
 

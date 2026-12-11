@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-526"
+id: "bcb:resolucao-bcb:526"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "526"
 titulo: "Resolução BCB N° 526"
-data_publicacao: "2025-12-03"
+data: "2025-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 4.015, de 4 de maio de 2020, que dispõe sobre o escopo de dados e serviços do Open Finance, e a Resolução BCB nº 32, de 29 de outubro de 2020, que estabelece os requisitos técnicos e os procedimentos operacionais para a implementação no País do Open Finance."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=526"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-03"
 ementa: "Altera a Circular nº 4.015, de 4 de maio de 2020, que dispõe sobre o escopo de dados e serviços do Open Finance, e a Resolução BCB nº 32, de 29 de outubro de 2020, que estabelece os requisitos técnicos e os procedimentos operacionais para a implementação no País do Open Finance."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=526"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 526
 

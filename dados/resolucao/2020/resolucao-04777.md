@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4777"
+id: "bcb:resolucao:4777"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4777"
 titulo: "Resolução N° 4.777"
-data_publicacao: "2020-01-29"
+data: "2020-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 2.723, de 31 de maio de 2000, que estabelece normas, condições e procedimentos para a instalação de dependências, no exterior, e para a participação societária, direta ou indireta, no País e no exterior, por parte de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil; e revoga o § 2º do art. 9º do Anexo II da Resolução nº 4.373, de 29 de setembro de 2014, que dispõe sobre aplicações de investidor não residente no Brasil nos mercados financeiro e de capitais no País."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4777"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-01-29"
 ementa: "Altera a Resolução nº 2.723, de 31 de maio de 2000, que estabelece normas, condições e procedimentos para a instalação de dependências, no exterior, e para a participação societária, direta ou indireta, no País e no exterior, por parte de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil; e revoga o § 2º do art. 9º do Anexo II da Resolução nº 4.373, de 29 de setembro de 2014, que dispõe sobre aplicações de investidor não residente no Brasil nos mercados financeiro e de capitais no País."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4777"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.777
 

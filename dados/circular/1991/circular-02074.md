@@ -1,15 +1,20 @@
 ---
-id: "circular-2074"
+id: "bcb:circular:2074"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2074"
 titulo: "Circular Nº 2.074"
-data_publicacao: "1991-10-31"
+data: "1991-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUI A ASSEMBLEIA GERAL EXTRAORDINARIA E A OBRIGATORIEDADE DE AUDITORIA INDEPENDENTE PARA AS DEMONSTRACOES FINANCEIRAS DAS ADMINISTRADORAS DE CONSORCIO E DOS RESPECTIVOS GRUPOS, - REVOGACAO DA CIRCULAR 2042, DE 20/09/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2074"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-31"
 ementa: "INSTITUI A ASSEMBLEIA GERAL EXTRAORDINARIA E A OBRIGATORIEDADE DE AUDITORIA INDEPENDENTE PARA AS DEMONSTRACOES FINANCEIRAS DAS ADMINISTRADORAS DE CONSORCIO E DOS RESPECTIVOS GRUPOS, - REVOGACAO DA CIRCULAR 2042, DE 20/09/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2074"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.074
 

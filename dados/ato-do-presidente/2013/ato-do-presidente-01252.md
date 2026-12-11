@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1252"
+id: "bcb:ato-do-presidente:1252"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1252"
 titulo: "Ato do Presidente Nº 1.252"
-data_publicacao: "2013-06-19"
+data: "2013-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Declara cessada a liquidação extrajudicial do Banco Interior de São Paulo S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1252"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-19"
 ementa: "Declara cessada a liquidação extrajudicial do Banco Interior de São Paulo S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1252"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente Nº 1.252
 

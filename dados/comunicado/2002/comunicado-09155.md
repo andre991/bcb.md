@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9155"
+id: "bcb:comunicado:9155"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9155"
 titulo: "COMUNICADO N. 009155"
-data_publicacao: "2002-01-08"
+data: "2002-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Agencia de Fomento de Goias S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9155"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-08"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Agencia de Fomento de Goias S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9155"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009155
 

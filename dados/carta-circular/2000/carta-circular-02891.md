@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2891"
+id: "bcb:carta-circular:2891"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2891"
 titulo: "Carta Circular Nº 2.891"
-data_publicacao: "2000-01-03"
+data: "2000-01-03"
 orgao: "Banco Central do Brasil"
+resumo: "Cria títulos no COSIF para efeito de registro dos valores correspondentes ao capital realizado e patrimônio líquido mínimos fixados para as instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, de que participem instituições da espécie, bem como elimina títulos daquele Plano Contábil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2891"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-01-03"
 ementa: "Cria títulos no COSIF para efeito de registro dos valores correspondentes ao capital realizado e patrimônio líquido mínimos fixados para as instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, de que participem instituições da espécie, bem como elimina títulos daquele Plano Contábil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2891"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.891
 

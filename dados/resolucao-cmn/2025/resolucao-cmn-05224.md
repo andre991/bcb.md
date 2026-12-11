@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5224"
+id: "bcb:resolucao-cmn:5224"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5224"
 titulo: "Resolução CMN N° 5.224"
-data_publicacao: "2025-06-06"
+data: "2025-06-06"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta regras aplicáveis ao enquadramento, ao limite de indenização, às alíquotas de adicional e à remuneração do responsável pela comprovação de perdas, no âmbito do Programa de Garantia da Atividade Agropecuária – Proagro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5224"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-06"
 ementa: "Ajusta regras aplicáveis ao enquadramento, ao limite de indenização, às alíquotas de adicional e à remuneração do responsável pela comprovação de perdas, no âmbito do Programa de Garantia da Atividade Agropecuária – Proagro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5224"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.224
 

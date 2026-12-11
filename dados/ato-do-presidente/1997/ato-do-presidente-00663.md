@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-663"
+id: "bcb:ato-do-presidente:663"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "663"
 titulo: "ATO-PRESI N. 000663"
-data_publicacao: "1997-04-15"
+data: "1997-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. HANS STIBICH NETO das funcoes de liquidante do BANCO ATLANTIS S.A. (CGC n. 42.465.872/0001- 25), em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=663"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-04-15"
 ementa: "I - dispensar o Sr. HANS STIBICH NETO das funcoes de liquidante do BANCO ATLANTIS S.A. (CGC n. 42.465.872/0001- 25), em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=663"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000663
 

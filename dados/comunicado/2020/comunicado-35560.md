@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35560"
+id: "bcb:comunicado:35560"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35560"
 titulo: "Comunicado N° 35.560"
-data_publicacao: "2020-04-23"
+data: "2020-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic, para fins de rolagem do vencimento de 5/5/2020"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35560"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-23"
 ementa: "Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic, para fins de rolagem do vencimento de 5/5/2020"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35560"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.560
 

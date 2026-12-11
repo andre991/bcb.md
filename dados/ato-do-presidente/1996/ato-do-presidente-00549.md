@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-549"
+id: "bcb:ato-do-presidente:549"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "549"
 titulo: "ATO-PRESI N. 000549"
-data_publicacao: "1996-06-27"
+data: "1996-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. ALTINO ALMEIDA DE SOUZA do Conselho Diretor do BANCO DO ESTADO DE RONDONIA S.A.(CGC n. 0 4 . 7 9 7.262/0001-80) e da RONDONIA CREDITO IMOBILIARIO S.A. (04.924.130/0001-71), ambos sob regime de administracao especial tem- poraria e com sede em Porto Velho (RO)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=549"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-27"
 ementa: "I - dispensar o Sr. ALTINO ALMEIDA DE SOUZA do Conselho Diretor do BANCO DO ESTADO DE RONDONIA S.A.(CGC n. 0 4 . 7 9 7.262/0001-80) e da RONDONIA CREDITO IMOBILIARIO S.A. (04.924.130/0001-71), ambos sob regime de administracao especial tem- poraria e com sede em Porto Velho (RO)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=549"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000549
 

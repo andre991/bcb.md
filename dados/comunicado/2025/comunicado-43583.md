@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43583"
+id: "bcb:comunicado:43583"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43583"
 titulo: "Comunicado N° 43.583"
-data_publicacao: "2025-07-30"
+data: "2025-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controlador de sociedade distribuidora de títulos e valores mobiliários, conforme consta do pedido de autorização para alteração de controle societário, de 27 de dezembro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43583"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-30"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controlador de sociedade distribuidora de títulos e valores mobiliários, conforme consta do pedido de autorização para alteração de controle societário, de 27 de dezembro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43583"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.583
 

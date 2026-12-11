@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3775"
+id: "bcb:carta-circular:3775"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3775"
 titulo: "Carta Circular N° 3.775"
-data_publicacao: "2016-07-14"
+data: "2016-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida os procedimentos para remessa de informações sobre o indicador Liquidez de Curto Prazo (LCR), de que trata a Resolução nº 4.401, de 27 de fevereiro de 2015, e de informações sobre o controle da exposição ao risco de liquidez, de que trata a Resolução nº 4.090, de 24 de maio de 2012, por meio do documento 2160 - Demonstrativo de Risco de Liquidez (DRL)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3775"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-07-14"
 ementa: "Altera e consolida os procedimentos para remessa de informações sobre o indicador Liquidez de Curto Prazo (LCR), de que trata a Resolução nº 4.401, de 27 de fevereiro de 2015, e de informações sobre o controle da exposição ao risco de liquidez, de que trata a Resolução nº 4.090, de 24 de maio de 2012, por meio do documento 2160 - Demonstrativo de Risco de Liquidez (DRL)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3775"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.775
 

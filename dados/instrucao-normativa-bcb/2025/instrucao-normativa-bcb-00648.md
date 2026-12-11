@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-648"
+id: "bcb:instrucao-normativa-bcb:648"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "648"
 titulo: "Instrução Normativa BCB N° 648"
-data_publicacao: "2025-08-12"
+data: "2025-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o MCR Documento 9, que especifica a forma de cálculo do índice de perdas e do risco apurado de beneficiários e imóveis rurais enquadrados no Programa de Garantia da Atividade Agropecuária (Proagro), em decorrência das disposições contidas no MCR 12-2-16-“h”-II, do MCR 12-5-10-E-“b” e do MCR 12-10-2-A-“b”."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=648"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-08-12"
 ementa: "Institui o MCR Documento 9, que especifica a forma de cálculo do índice de perdas e do risco apurado de beneficiários e imóveis rurais enquadrados no Programa de Garantia da Atividade Agropecuária (Proagro), em decorrência das disposições contidas no MCR 12-2-16-“h”-II, do MCR 12-5-10-E-“b” e do MCR 12-10-2-A-“b”."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=648"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 648
 

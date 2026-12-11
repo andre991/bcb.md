@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4697"
+id: "bcb:resolucao:4697"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4697"
 titulo: "Resolução N° 4.697"
-data_publicacao: "2018-11-27"
+data: "2018-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.480, de 25 de abril de 2016, que dispõe sobre a abertura e o encerramento de contas de depósitos por meio eletrônico."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4697"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-11-27"
 ementa: "Altera a Resolução nº 4.480, de 25 de abril de 2016, que dispõe sobre a abertura e o encerramento de contas de depósitos por meio eletrônico."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4697"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.697
 

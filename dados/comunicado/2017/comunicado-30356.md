@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30356"
+id: "bcb:comunicado:30356"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30356"
 titulo: "Comunicado N° 30.356"
-data_publicacao: "2017-01-23"
+data: "2017-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "Define os procedimentos a serem observados no dia 1º de março de 2017 (quarta-feira de cinzas), relativamente à apuração da taxa de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30356"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-01-23"
 ementa: "Define os procedimentos a serem observados no dia 1º de março de 2017 (quarta-feira de cinzas), relativamente à apuração da taxa de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30356"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.356
 

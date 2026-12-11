@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-604"
+id: "bcb:ato-do-presidente:604"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "604"
 titulo: "ATO-PRESI N. 000604"
-data_publicacao: "1996-12-30"
+data: "1996-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do BANCO DO ESTADO DO RIO DE JANEIRO S.A. (CGC n. 33.147.315/0001-15), com sede no Rio de Janeiro (RJ), ora sob regime de administracao es- pecial temporaria, determinado pelo Ato PRESI N. 164, de 30.12.94, publicado no D.O.U. de 02.01.95, e prorrogado pelo Ato PRESI N. 438, de 28.12.95, publicado no D.O.U. de 29.12.95;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=604"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-30"
 ementa: "I - decretar a liquidacao extrajudicial do BANCO DO ESTADO DO RIO DE JANEIRO S.A. (CGC n. 33.147.315/0001-15), com sede no Rio de Janeiro (RJ), ora sob regime de administracao es- pecial temporaria, determinado pelo Ato PRESI N. 164, de 30.12.94, publicado no D.O.U. de 02.01.95, e prorrogado pelo Ato PRESI N. 438, de 28.12.95, publicado no D.O.U. de 29.12.95;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=604"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000604
 

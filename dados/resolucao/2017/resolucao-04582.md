@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4582"
+id: "bcb:resolucao:4582"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4582"
 titulo: "Resolução N° 4.582"
-data_publicacao: "2017-06-29"
+data: "2017-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa a meta para a inflação e seu intervalo de tolerância para os anos de 2019 e 2020."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4582"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-06-29"
 ementa: "Fixa a meta para a inflação e seu intervalo de tolerância para os anos de 2019 e 2020."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4582"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.582
 

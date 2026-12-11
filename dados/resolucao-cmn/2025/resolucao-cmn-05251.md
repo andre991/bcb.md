@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5251"
+id: "bcb:resolucao-cmn:5251"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5251"
 titulo: "Resolução CMN N° 5.251"
-data_publicacao: "2025-09-25"
+data: "2025-09-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 4.790, de 26 de março de 2020, que dispõe sobre procedimentos para autorização e cancelamento de autorização de débitos em conta de depósitos e em conta-salário."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5251"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-09-25"
 ementa: "Altera a Resolução nº 4.790, de 26 de março de 2020, que dispõe sobre procedimentos para autorização e cancelamento de autorização de débitos em conta de depósitos e em conta-salário."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5251"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.251
 

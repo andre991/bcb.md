@@ -1,15 +1,20 @@
 ---
-id: "circular-1523"
+id: "bcb:circular:1523"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1523"
 titulo: "Circular Nº 1.523"
-data_publicacao: "1989-08-10"
+data: "1989-08-10"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre remuneração de perito na cobertura do PROAGRO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1523"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-08-10"
 ementa: "Dispõe sobre remuneração de perito na cobertura do PROAGRO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1523"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.523
 

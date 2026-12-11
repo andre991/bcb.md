@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3604"
+id: "bcb:carta-circular:3604"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3604"
 titulo: "Carta Circular Nº 3.604"
-data_publicacao: "2013-07-02"
+data: "2013-07-02"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a alteração no leiaute do documento de código 2116 – Censo sobre Créditos Garantidos – Informações por Produto – FGC – Dados Semestrais, de que trata a Circular nº 2.912, de 21 de julho de 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3604"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-07-02"
 ementa: "Esclarece sobre a alteração no leiaute do documento de código 2116 – Censo sobre Créditos Garantidos – Informações por Produto – FGC – Dados Semestrais, de que trata a Circular nº 2.912, de 21 de julho de 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3604"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.604
 

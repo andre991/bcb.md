@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21997"
+id: "bcb:comunicado:21997"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21997"
 titulo: "Comunicado Nº 21.997"
-data_publicacao: "2012-02-13"
+data: "2012-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa Central de Economia e Crédito Mútuo dos Profissionais da Saúde de Nível Superior e Outros Segmentos de Crédito do Estado de Minas Gerais Ltda. - UNICRED CENTRAL MG."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21997"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-13"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa Central de Economia e Crédito Mútuo dos Profissionais da Saúde de Nível Superior e Outros Segmentos de Crédito do Estado de Minas Gerais Ltda. - UNICRED CENTRAL MG."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21997"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 21.997
 

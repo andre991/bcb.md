@@ -1,15 +1,20 @@
 ---
-id: "resolucao-132"
+id: "bcb:resolucao:132"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "132"
 titulo: "Resolução Nº 132"
-data_publicacao: "1970-01-29"
+data: "1970-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Inclui, entre os bens que podem ser objeto de penhor cedular, títulos e valores mobiliários emitidos e negociáveis nos termos da legislação em vigor."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=132"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-01-29"
 ementa: "Inclui, entre os bens que podem ser objeto de penhor cedular, títulos e valores mobiliários emitidos e negociáveis nos termos da legislação em vigor."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=132"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 132
 

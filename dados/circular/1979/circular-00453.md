@@ -1,15 +1,20 @@
 ---
-id: "circular-453"
+id: "bcb:circular:453"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "453"
 titulo: "Circular Nº 453"
-data_publicacao: "1979-09-05"
+data: "1979-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO) - ESTIMULOS ESPECIAIS A CULTURA DE FEIJAO E MANDIOCA - REFORCO DE ABASTECIMENTO A REGIAO NORDESTE AFETADA PELA SECA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=453"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-09-05"
 ementa: "PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO) - ESTIMULOS ESPECIAIS A CULTURA DE FEIJAO E MANDIOCA - REFORCO DE ABASTECIMENTO A REGIAO NORDESTE AFETADA PELA SECA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=453"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 453
 

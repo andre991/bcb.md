@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3647"
+id: "bcb:resolucao:3647"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3647"
 titulo: "Resolução Nº 3.647"
-data_publicacao: "2008-11-26"
+data: "2008-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "Exclui da aplicação da Resolução nº 2.827, de 30 de março de 2001, as empresas que especifica e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3647"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-11-26"
 ementa: "Exclui da aplicação da Resolução nº 2.827, de 30 de março de 2001, as empresas que especifica e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3647"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.647
 

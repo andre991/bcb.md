@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2104"
+id: "bcb:carta-circular:2104"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2104"
 titulo: "Carta Circular Nº 2.104"
-data_publicacao: "1990-07-04"
+data: "1990-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "Cria conta para registro de recolhimento obrigatório sobre depósitos de poupança e atualiza o COSIF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2104"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-04"
 ementa: "Cria conta para registro de recolhimento obrigatório sobre depósitos de poupança e atualiza o COSIF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2104"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.104
 

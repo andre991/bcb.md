@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38229"
+id: "bcb:comunicado:38229"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38229"
 titulo: "Comunicado N° 38.229"
-data_publicacao: "2022-01-24"
+data: "2022-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38229"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-01-24"
 ementa: "Divulga o resultado de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38229"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.229
 

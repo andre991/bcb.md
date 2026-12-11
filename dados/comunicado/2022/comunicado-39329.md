@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39329"
+id: "bcb:comunicado:39329"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39329"
 titulo: "Comunicado N° 39.329"
-data_publicacao: "2022-10-25"
+data: "2022-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 22, 23 e 24 de outubro de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39329"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-10-25"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 22, 23 e 24 de outubro de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39329"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.329
 

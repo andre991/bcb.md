@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22309"
+id: "bcb:comunicado:22309"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22309"
 titulo: "Comunicado Nº 22.309"
-data_publicacao: "2012-04-16"
+data: "2012-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Administradora de Consórcio Nacional Honda Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22309"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-16"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Administradora de Consórcio Nacional Honda Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22309"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.309
 

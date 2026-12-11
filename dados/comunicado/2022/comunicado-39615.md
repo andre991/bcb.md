@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39615"
+id: "bcb:comunicado:39615"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39615"
 titulo: "Comunicado N° 39.615"
-data_publicacao: "2022-12-30"
+data: "2022-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a5\" vigentes em janeiro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39615"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-12-30"
 ementa: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a5\" vigentes em janeiro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39615"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.615
 

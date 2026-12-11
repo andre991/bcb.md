@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2428"
+id: "bcb:comunicado:2428"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2428"
 titulo: "COMUNICADO N. 002428"
-data_publicacao: "1991-06-21"
+data: "1991-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "INFORMA A LIBERACAO DA TRANSACAO PCFJ501 PARA INSTITUICOES FINANCEIRAS E SUAS AS- SOCIACOES DE CLASSE E BOLSAS DE VALORES."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2428"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-21"
 ementa: "INFORMA A LIBERACAO DA TRANSACAO PCFJ501 PARA INSTITUICOES FINANCEIRAS E SUAS AS- SOCIACOES DE CLASSE E BOLSAS DE VALORES."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2428"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002428
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-689"
+id: "bcb:instrucao-normativa-bcb:689"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "689"
 titulo: "Instrução Normativa BCB N° 689"
-data_publicacao: "2025-12-11"
+data: "2025-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 7.3 do documento “Requisitos Mínimos para a Experiência do Usuário”, que compõe o Regulamento do Pix."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=689"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-11"
 ementa: "Divulga a versão 7.3 do documento “Requisitos Mínimos para a Experiência do Usuário”, que compõe o Regulamento do Pix."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=689"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 689
 

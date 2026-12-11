@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5021"
+id: "bcb:resolucao-cmn:5021"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5021"
 titulo: "Resolução CMN N° 5.021"
-data_publicacao: "2022-06-29"
+data: "2022-06-29"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta normas gerais do crédito rural e de financiamentos ao amparo do Fundo de Defesa da Economia Cafeeira (Funcafé) a serem aplicadas a partir de 1º de julho de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5021"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-06-29"
 ementa: "Ajusta normas gerais do crédito rural e de financiamentos ao amparo do Fundo de Defesa da Economia Cafeeira (Funcafé) a serem aplicadas a partir de 1º de julho de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5021"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.021
 

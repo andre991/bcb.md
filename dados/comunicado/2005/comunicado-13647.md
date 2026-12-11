@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13647"
+id: "bcb:comunicado:13647"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13647"
 titulo: "COMUNICADO N. 013647"
-data_publicacao: "2005-08-23"
+data: "2005-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Credito Rural de São Gonçalo do Pará Ltda - Sicoob Credisãogonçalo em transformação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13647"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-08-23"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Credito Rural de São Gonçalo do Pará Ltda - Sicoob Credisãogonçalo em transformação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13647"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013647
 

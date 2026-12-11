@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-349"
+id: "bcb:instrucao-normativa-bcb:349"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "349"
 titulo: "Instrução Normativa BCB N° 349"
-data_publicacao: "2023-02-10"
+data: "2023-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os percentuais incidentes sobre saques, depósitos e troca de numerário para remuneração da instituição Custodiante Banco do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=349"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-02-10"
 ementa: "Estabelece os percentuais incidentes sobre saques, depósitos e troca de numerário para remuneração da instituição Custodiante Banco do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=349"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 349
 

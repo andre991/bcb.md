@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3632"
+id: "bcb:carta-circular:3632"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3632"
 titulo: "Carta Circular Nº 3.632"
-data_publicacao: "2014-02-03"
+data: "2014-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os horários e os prazos referidos no Regulamento do Sistema Especial de Liquidação e de Custódia (Selic)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3632"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-02-03"
 ementa: "Estabelece os horários e os prazos referidos no Regulamento do Sistema Especial de Liquidação e de Custódia (Selic)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3632"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.632
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4403"
+id: "bcb:resolucao:4403"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4403"
 titulo: "Resolução Nº 4.403"
-data_publicacao: "2015-03-26"
+data: "2015-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa a elaboração e a remessa de demonstrações contábeis consolidadas do Consolidado Econômico-Financeiro (Conef) ao Banco Central do Brasil, altera as Resoluções ns. 2.723, de 31 de maio de 2000, 2.827, de 30 de março de 2001, e 3.198, de 27 de maio de 2004, e revoga a Resolução nº 2.743, de 28 de junho de 2000."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4403"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-26"
 ementa: "Dispensa a elaboração e a remessa de demonstrações contábeis consolidadas do Consolidado Econômico-Financeiro (Conef) ao Banco Central do Brasil, altera as Resoluções ns. 2.723, de 31 de maio de 2000, 2.827, de 30 de março de 2001, e 3.198, de 27 de maio de 2004, e revoga a Resolução nº 2.743, de 28 de junho de 2000."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4403"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.403
 

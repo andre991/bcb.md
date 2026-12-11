@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5498"
+id: "bcb:comunicado:5498"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5498"
 titulo: "COMUNICADO N. 005498"
-data_publicacao: "1997-02-13"
+data: "1997-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referen- tes aos dias 08, 09, 10, 11 e 12 de fevereiro de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5498"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-13"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referen- tes aos dias 08, 09, 10, 11 e 12 de fevereiro de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5498"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005498
 

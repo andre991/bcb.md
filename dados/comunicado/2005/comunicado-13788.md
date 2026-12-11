@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13788"
+id: "bcb:comunicado:13788"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13788"
 titulo: "COMUNICADO N. 013788"
-data_publicacao: "2005-10-18"
+data: "2005-10-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa a autorização inicial para administrar grupos de consórcios da Itavema Administradora de Consórcio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13788"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-10-18"
 ementa: "Divulga Declaração de Propósito relativa a autorização inicial para administrar grupos de consórcios da Itavema Administradora de Consórcio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13788"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013788
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-628"
+id: "bcb:instrucao-normativa-bcb:628"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "628"
 titulo: "Instrução Normativa BCB N° 628"
-data_publicacao: "2025-06-03"
+data: "2025-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "Define regras complementares para o PGD, relativas aos servidores em estágio probatório"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=628"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-03"
 ementa: "Define regras complementares para o PGD, relativas aos servidores em estágio probatório"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=628"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 628
 

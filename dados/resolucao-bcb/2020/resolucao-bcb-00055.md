@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-55"
+id: "bcb:resolucao-bcb:55"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "55"
 titulo: "Resolução BCB N° 55"
-data_publicacao: "2020-12-16"
+data: "2020-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova o Regulamento do Sistema Especial de Liquidação e de Custódia (Selic)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=55"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-16"
 ementa: "Aprova o Regulamento do Sistema Especial de Liquidação e de Custódia (Selic)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=55"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 55
 

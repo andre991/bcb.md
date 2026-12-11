@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2946"
+id: "bcb:comunicado:2946"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2946"
 titulo: "COMUNICADO N. 002946"
-data_publicacao: "1992-07-31"
+data: "1992-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGACAO DE PRAZOS DE PERDA DE PODER LIBERATORIO, RECOLHIMENTO E RESGATE DE CEDULAS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2946"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-07-31"
 ementa: "DIVULGACAO DE PRAZOS DE PERDA DE PODER LIBERATORIO, RECOLHIMENTO E RESGATE DE CEDULAS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2946"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002946
 

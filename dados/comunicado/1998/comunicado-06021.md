@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6021"
+id: "bcb:comunicado:6021"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6021"
 titulo: "COMUNICADO N. 006021"
-data_publicacao: "1998-02-03"
+data: "1998-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Redutor \"R\", da Taxa Referencial - TR, para o mes de fevereiro de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6021"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-02-03"
 ementa: "Divulga o Redutor \"R\", da Taxa Referencial - TR, para o mes de fevereiro de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6021"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006021
 

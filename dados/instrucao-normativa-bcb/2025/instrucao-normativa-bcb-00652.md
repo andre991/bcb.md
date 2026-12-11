@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-652"
+id: "bcb:instrucao-normativa-bcb:652"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "652"
 titulo: "Instrução Normativa BCB N° 652"
-data_publicacao: "2025-08-27"
+data: "2025-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca dos limites de cota de crédito aplicáveis às operações de crédito imobiliário e das condições a serem observadas na contratação de operações de crédito imobiliário que compartilhem o mesmo imóvel como garantia."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=652"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-08-27"
 ementa: "Esclarece acerca dos limites de cota de crédito aplicáveis às operações de crédito imobiliário e das condições a serem observadas na contratação de operações de crédito imobiliário que compartilhem o mesmo imóvel como garantia."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=652"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 652
 

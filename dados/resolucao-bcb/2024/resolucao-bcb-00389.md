@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-389"
+id: "bcb:resolucao-bcb:389"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "389"
 titulo: "Resolução BCB N° 389"
-data_publicacao: "2024-06-05"
+data: "2024-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o novo Regulamento do Comitê de Responsabilidade Social, Ambiental e Climática Organizacional – CRSO do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=389"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-06-05"
 ementa: "Institui o novo Regulamento do Comitê de Responsabilidade Social, Ambiental e Climática Organizacional – CRSO do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=389"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 389
 

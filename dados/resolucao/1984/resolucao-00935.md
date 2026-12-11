@@ -1,15 +1,20 @@
 ---
-id: "resolucao-935"
+id: "bcb:resolucao:935"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "935"
 titulo: "Resolução Nº 935"
-data_publicacao: "1984-08-01"
+data: "1984-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES DISTRIBUIDORAS LIGADAS A BANCOS COMERCIAIS - REVOGA O IMPEDIMENTO DE INSTALACAO OU TRANSFERENCIA DE SUAS DEPENDENCIAS PARA O RIO DE JANEIRO E REGIAO METROPOLITANA DE SAO PAULO - REVOGACAO DO ITEM 5 DA RESOLUCAO 661, 17/12/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=935"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-08-01"
 ementa: "SOCIEDADES DISTRIBUIDORAS LIGADAS A BANCOS COMERCIAIS - REVOGA O IMPEDIMENTO DE INSTALACAO OU TRANSFERENCIA DE SUAS DEPENDENCIAS PARA O RIO DE JANEIRO E REGIAO METROPOLITANA DE SAO PAULO - REVOGACAO DO ITEM 5 DA RESOLUCAO 661, 17/12/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=935"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 935
 

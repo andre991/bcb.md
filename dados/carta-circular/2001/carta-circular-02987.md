@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2987"
+id: "bcb:carta-circular:2987"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2987"
 titulo: "Carta Circular Nº 2.987"
-data_publicacao: "2001-12-04"
+data: "2001-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre o funcionamento de dependências de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2987"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-12-04"
 ementa: "Esclarece sobre o funcionamento de dependências de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2987"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.987
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-236"
+id: "bcb:resolucao-bcb:236"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "236"
 titulo: "Resolução BCB N° 236"
-data_publicacao: "2022-07-27"
+data: "2022-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Política de Conformidade (Compliance) do Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=236"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-07-27"
 ementa: "Divulga a Política de Conformidade (Compliance) do Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=236"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 236
 

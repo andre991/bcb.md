@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1902"
+id: "bcb:resolucao:1902"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1902"
 titulo: "Resolução Nº 1.902"
-data_publicacao: "1992-01-29"
+data: "1992-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90 AUTORIZA A REALIZAÇÃO DE OPERAÇÕES DESTINADAS À PROTEÇÃO CONTRA O RISCO DE VARIAÇÃO DE TAXAS DE JUROS NO MERCADO INTERNACIONAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1902"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-29"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90 AUTORIZA A REALIZAÇÃO DE OPERAÇÕES DESTINADAS À PROTEÇÃO CONTRA O RISCO DE VARIAÇÃO DE TAXAS DE JUROS NO MERCADO INTERNACIONAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1902"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.902
 

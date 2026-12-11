@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39049"
+id: "bcb:comunicado:39049"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39049"
 titulo: "Comunicado N° 39.049"
-data_publicacao: "2022-08-23"
+data: "2022-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 20, 21 e 22 de agosto de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39049"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-08-23"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 20, 21 e 22 de agosto de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39049"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.049
 

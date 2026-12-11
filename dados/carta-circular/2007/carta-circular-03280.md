@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3280"
+id: "bcb:carta-circular:3280"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3280"
 titulo: "Carta Circular Nº 3.280"
-data_publicacao: "2007-07-10"
+data: "2007-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a remessa das informações relativas à exposição em ouro, em moedas estrangeiras e em ativos e passivos sujeitos à variação cambial, em bases consolidadas, de que tratam a Circular 2.894, de 1999, e a Circular 3.351, de 2007."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3280"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-07-10"
 ementa: "Estabelece procedimentos para a remessa das informações relativas à exposição em ouro, em moedas estrangeiras e em ativos e passivos sujeitos à variação cambial, em bases consolidadas, de que tratam a Circular 2.894, de 1999, e a Circular 3.351, de 2007."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3280"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.280
 

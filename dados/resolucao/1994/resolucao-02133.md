@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2133"
+id: "bcb:resolucao:2133"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2133"
 titulo: "Resolução Nº 2.133"
-data_publicacao: "1994-12-26"
+data: "1994-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre remuneração financeira em financiamento rural a miniprodutor ou pequeno produtor, destinado a investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2133"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-26"
 ementa: "Dispõe sobre remuneração financeira em financiamento rural a miniprodutor ou pequeno produtor, destinado a investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2133"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.133
 

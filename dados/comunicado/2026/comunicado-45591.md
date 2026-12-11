@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45591"
+id: "bcb:comunicado:45591"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45591"
 titulo: "Comunicado N° 45.591"
-data_publicacao: "2026-07-17"
+data: "2026-07-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilões de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45591"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-17"
 ementa: "Divulga o resultado de leilões de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45591"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.591
 

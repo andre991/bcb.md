@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7727"
+id: "bcb:comunicado:7727"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7727"
 titulo: "COMUNICADO N. 007727"
-data_publicacao: "2000-07-26"
+data: "2000-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na BBV Corretora de Cambio e Valores Mobiliarios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7727"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-07-26"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na BBV Corretora de Cambio e Valores Mobiliarios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7727"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007727
 

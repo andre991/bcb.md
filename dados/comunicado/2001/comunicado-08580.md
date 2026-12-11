@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8580"
+id: "bcb:comunicado:8580"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8580"
 titulo: "COMUNICADO N. 008580"
-data_publicacao: "2001-06-26"
+data: "2001-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispoe sobre a realizacao de testes de sistemas no ambito da implementacao da Reestruturacao do Sistema de Pagamen- tos Brasileiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8580"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-26"
 ementa: "Dispoe sobre a realizacao de testes de sistemas no ambito da implementacao da Reestruturacao do Sistema de Pagamen- tos Brasileiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8580"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008580
 

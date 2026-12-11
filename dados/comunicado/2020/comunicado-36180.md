@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36180"
+id: "bcb:comunicado:36180"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36180"
 titulo: "Comunicado N° 36.180"
-data_publicacao: "2020-09-16"
+data: "2020-09-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 17 de setembro de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36180"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-09-16"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 17 de setembro de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36180"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.180
 

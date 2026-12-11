@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32537"
+id: "bcb:comunicado:32537"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32537"
 titulo: "Comunicado N° 32.537"
-data_publicacao: "2018-09-11"
+data: "2018-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 7, 8, 9 e 10 de setembro de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32537"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-09-11"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 7, 8, 9 e 10 de setembro de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32537"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.537
 

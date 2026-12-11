@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2335"
+id: "bcb:carta-circular:2335"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2335"
 titulo: "Carta Circular Nº 2.335"
-data_publicacao: "1992-11-12"
+data: "1992-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE ACERCA DO RESGATE DE QUOTAS DE FUNDOS DE INVESTIMENTO EM \"COMMODITIES\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2335"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-11-12"
 ementa: "ESCLARECE ACERCA DO RESGATE DE QUOTAS DE FUNDOS DE INVESTIMENTO EM \"COMMODITIES\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2335"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.335
 

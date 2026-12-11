@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2063"
+id: "bcb:comunicado:2063"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2063"
 titulo: "COMUNICADO N. 002063"
-data_publicacao: "1990-03-28"
+data: "1990-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE RECUPERACAO ECONOMICA - ESCLA- RECIMENTOS SOBRE A CIRCULAR N. 1.625, DE 26.03.90 - NOTAS DE FRETE E RECIBOS DE FRETE PARA TRANSPORTADORES DE CARGA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2063"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-28"
 ementa: "PLANO DE RECUPERACAO ECONOMICA - ESCLA- RECIMENTOS SOBRE A CIRCULAR N. 1.625, DE 26.03.90 - NOTAS DE FRETE E RECIBOS DE FRETE PARA TRANSPORTADORES DE CARGA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2063"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002063
 

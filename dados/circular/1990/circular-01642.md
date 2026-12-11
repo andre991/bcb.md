@@ -1,15 +1,20 @@
 ---
-id: "circular-1642"
+id: "bcb:circular:1642"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1642"
 titulo: "Circular Nº 1.642"
-data_publicacao: "1990-03-30"
+data: "1990-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZAÇÃO ECONÔMICA - MEDIDA PROVISÓRIA Nº 168, DE 15/03/90 - NORMAS COMPLEMENTARES APLICÁVEIS AO SISTEMA ESPECIAL DE LIQUIDAÇÃO E DE CUSTÓDIA - SELIC."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1642"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-30"
 ementa: "PLANO DE ESTABILIZAÇÃO ECONÔMICA - MEDIDA PROVISÓRIA Nº 168, DE 15/03/90 - NORMAS COMPLEMENTARES APLICÁVEIS AO SISTEMA ESPECIAL DE LIQUIDAÇÃO E DE CUSTÓDIA - SELIC."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1642"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.642
 

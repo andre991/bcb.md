@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30022"
+id: "bcb:comunicado:30022"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30022"
 titulo: "Comunicado N° 30.022"
-data_publicacao: "2016-10-07"
+data: "2016-10-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a nova estrutura do Departamento de Assuntos Internacionais (Derin)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30022"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-10-07"
 ementa: "Divulga a nova estrutura do Departamento de Assuntos Internacionais (Derin)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30022"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.022
 

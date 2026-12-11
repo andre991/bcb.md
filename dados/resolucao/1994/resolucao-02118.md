@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2118"
+id: "bcb:resolucao:2118"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2118"
 titulo: "Resolução Nº 2.118"
-data_publicacao: "1994-10-19"
+data: "1994-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa prazo máximo para operações de adiantamento, empréstimo e financiamento e veda o financiamento de capital de giro as administradoras de cartões de crédito e às empresas cujo objeto social, exclusivo ou não, seja a prática de compra de faturamento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2118"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-19"
 ementa: "Fixa prazo máximo para operações de adiantamento, empréstimo e financiamento e veda o financiamento de capital de giro as administradoras de cartões de crédito e às empresas cujo objeto social, exclusivo ou não, seja a prática de compra de faturamento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2118"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.118
 

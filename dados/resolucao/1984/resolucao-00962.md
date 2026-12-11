@@ -1,15 +1,20 @@
 ---
-id: "resolucao-962"
+id: "bcb:resolucao:962"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "962"
 titulo: "Resolução Nº 962"
-data_publicacao: "1984-09-12"
+data: "1984-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "RESOLUCAO 366, DE 09/04/76 - LIMITE PARA OPERACOES LASTREADAS COM PAPEIS PRIVADOS OU COM OUTROS TITULOS QUE NAO ORTN E LTN - APERFEICOAMENTO DE NORMAS OPERACIONAIS, REVOGACAO DA RESOLUCAO 693, DE 17/06/81, 893, DE 13/01/84, E DO ITEM II DA RESOLUCAO 740, DE 16/06/82."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=962"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-09-12"
 ementa: "RESOLUCAO 366, DE 09/04/76 - LIMITE PARA OPERACOES LASTREADAS COM PAPEIS PRIVADOS OU COM OUTROS TITULOS QUE NAO ORTN E LTN - APERFEICOAMENTO DE NORMAS OPERACIONAIS, REVOGACAO DA RESOLUCAO 693, DE 17/06/81, 893, DE 13/01/84, E DO ITEM II DA RESOLUCAO 740, DE 16/06/82."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=962"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 962
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2287"
+id: "bcb:carta-circular:2287"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2287"
 titulo: "Carta Circular Nº 2.287"
-data_publicacao: "1992-06-16"
+data: "1992-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PROCEDIMENTOS OPERACIONAIS RELATIVOS A EXPORTACOES FINANCIADAS AO AMPARO DO PROGRAMA FINAMEX FINANCIAMENTO A EXPORTACAO (MODALIDADE \"POS EMBARQUE\")."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2287"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-06-16"
 ementa: "ESTABELECE PROCEDIMENTOS OPERACIONAIS RELATIVOS A EXPORTACOES FINANCIADAS AO AMPARO DO PROGRAMA FINAMEX FINANCIAMENTO A EXPORTACAO (MODALIDADE \"POS EMBARQUE\")."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2287"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.287
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-571"
+id: "bcb:ato-de-diretor:571"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "571"
 titulo: "Ato de Diretor N° 571"
-data_publicacao: "2015-11-04"
+data: "2015-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "Nomeia Comissão de Inquérito"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=571"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-11-04"
 ementa: "Nomeia Comissão de Inquérito"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=571"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 571
 

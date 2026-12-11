@@ -1,15 +1,20 @@
 ---
-id: "circular-345"
+id: "bcb:circular:345"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "345"
 titulo: "Circular Nº 345"
-data_publicacao: "1977-05-12"
+data: "1977-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "PLANEJAMENTO ORGANIZACIONAL - DESMEMBRAMENTO DO DEPARTAMENTO DE OPERACOES DE CAMBIO (DECAM) - DEPIN. ESTE VOTO DEU ORIGEM A CIRCULAR 345, DE 12/05/77."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=345"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-05-12"
 ementa: "PLANEJAMENTO ORGANIZACIONAL - DESMEMBRAMENTO DO DEPARTAMENTO DE OPERACOES DE CAMBIO (DECAM) - DEPIN. ESTE VOTO DEU ORIGEM A CIRCULAR 345, DE 12/05/77."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=345"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 345
 

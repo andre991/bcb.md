@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4755"
+id: "bcb:resolucao:4755"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4755"
 titulo: "Resolução N° 4.755"
-data_publicacao: "2019-10-15"
+data: "2019-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a composição de dívidas decorrentes de operações de crédito rural contratadas por produtores rurais ou suas cooperativas de produção."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4755"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-15"
 ementa: "Autoriza a composição de dívidas decorrentes de operações de crédito rural contratadas por produtores rurais ou suas cooperativas de produção."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4755"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.755
 

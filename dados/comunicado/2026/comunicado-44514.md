@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44514"
+id: "bcb:comunicado:44514"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44514"
 titulo: "Comunicado N° 44.514"
-data_publicacao: "2026-01-12"
+data: "2026-01-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44514"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-01-12"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44514"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.514
 

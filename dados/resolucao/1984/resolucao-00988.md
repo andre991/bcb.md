@@ -1,15 +1,20 @@
 ---
-id: "resolucao-988"
+id: "bcb:resolucao:988"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "988"
 titulo: "Resolução Nº 988"
-data_publicacao: "1984-12-13"
+data: "1984-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "AUTORIZA AS SOCIEDADES DISTRIBUIDORAS DE TITULOS E VALORES MOBILIARIOS A ADMINISTRAR BENS DE TERCEIROS PARA FINS DE EXERCICIO DA FUNCAO DE AGENTE FIDUCIARIO DE DEBENTURISTAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=988"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-12-13"
 ementa: "AUTORIZA AS SOCIEDADES DISTRIBUIDORAS DE TITULOS E VALORES MOBILIARIOS A ADMINISTRAR BENS DE TERCEIROS PARA FINS DE EXERCICIO DA FUNCAO DE AGENTE FIDUCIARIO DE DEBENTURISTAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=988"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 988
 

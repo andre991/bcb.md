@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1438"
+id: "bcb:carta-circular:1438"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1438"
 titulo: "Carta Circular Nº 1.438"
-data_publicacao: "1986-07-11"
+data: "1986-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE QUE AS OPERACOES DE EMPRESTIMO E DE FINANCIAMENTO, REALIZADAS POR INSTITUICOES FINANCEIRAS, PARA IMPORTACAO DE BENS E SERVICOS, SUJEITAM-SE AS CONDICOES DE REESTRUTURACAO DA DIVIDA EXTERNA BRASILEIRA, CASO OCORRA A MUDANCA DE CREDOR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1438"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-07-11"
 ementa: "DISPOE QUE AS OPERACOES DE EMPRESTIMO E DE FINANCIAMENTO, REALIZADAS POR INSTITUICOES FINANCEIRAS, PARA IMPORTACAO DE BENS E SERVICOS, SUJEITAM-SE AS CONDICOES DE REESTRUTURACAO DA DIVIDA EXTERNA BRASILEIRA, CASO OCORRA A MUDANCA DE CREDOR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1438"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.438
 

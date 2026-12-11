@@ -1,15 +1,20 @@
 ---
-id: "circular-3555"
+id: "bcb:circular:3555"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3555"
 titulo: "Circular Nº 3.555"
-data_publicacao: "2011-08-10"
+data: "2011-08-10"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta a troca eletrônica de informações por meio da Rede do Sistema Financeiro Nacional (RSFN)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3555"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-10"
 ementa: "Regulamenta a troca eletrônica de informações por meio da Rede do Sistema Financeiro Nacional (RSFN)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3555"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.555
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27733"
+id: "bcb:comunicado:27733"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27733"
 titulo: "Comunicado Nº 27.733"
-data_publicacao: "2015-04-28"
+data: "2015-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 25, 26 e 27 de abril de 2015"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27733"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-28"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 25, 26 e 27 de abril de 2015"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27733"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.733
 

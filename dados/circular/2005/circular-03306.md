@@ -1,15 +1,20 @@
 ---
-id: "circular-3306"
+id: "bcb:circular:3306"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3306"
 titulo: "Circular Nº 3.306"
-data_publicacao: "2005-12-29"
+data: "2005-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o prazo de adequação das instituições financeiras às disposições da Circular 3.226, de 2004."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3306"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-12-29"
 ementa: "Dispõe sobre o prazo de adequação das instituições financeiras às disposições da Circular 3.226, de 2004."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3306"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.306
 

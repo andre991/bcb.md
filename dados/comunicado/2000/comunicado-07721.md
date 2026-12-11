@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7721"
+id: "bcb:comunicado:7721"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7721"
 titulo: "COMUNICADO N. 007721"
-data_publicacao: "2000-07-25"
+data: "2000-07-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 22, 23 e 24 de julho de 2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7721"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-07-25"
 ementa: "Divulga as Taxas Basicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 22, 23 e 24 de julho de 2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7721"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007721
 

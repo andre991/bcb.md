@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40875"
+id: "bcb:comunicado:40875"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40875"
 titulo: "Comunicado N° 40.875"
-data_publicacao: "2023-11-06"
+data: "2023-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/01/2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40875"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-11-06"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/01/2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40875"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.875
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-165"
+id: "bcb:ato-do-presidente:165"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "165"
 titulo: "ATO-PRESI N. 000165"
-data_publicacao: "1994-12-30"
+data: "1994-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar regime de administracao especial tempora- ria, pelo prazo de 12 (doze) meses, no BANCO DO ESTADO DE SAO PAULO S/A (CGC n. 61.411.633), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=165"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-30"
 ementa: "I - decretar regime de administracao especial tempora- ria, pelo prazo de 12 (doze) meses, no BANCO DO ESTADO DE SAO PAULO S/A (CGC n. 61.411.633), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=165"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000165
 

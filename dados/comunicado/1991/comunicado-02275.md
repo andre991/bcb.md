@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2275"
+id: "bcb:comunicado:2275"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2275"
 titulo: "COMUNICADO N. 002275"
-data_publicacao: "1991-01-09"
+data: "1991-01-09"
 orgao: "Banco Central do Brasil"
+resumo: "PRESTA ESCLARECIMENTOS SOBRE A CONVER- SAO DE CRUZADOS NOVOS PARA CRUZEIROS POR DETERMINACAO JUDICIAL, DE QUE TRATA A CIRCULAR N. 1.868, DE 19.12.90."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2275"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-01-09"
 ementa: "PRESTA ESCLARECIMENTOS SOBRE A CONVER- SAO DE CRUZADOS NOVOS PARA CRUZEIROS POR DETERMINACAO JUDICIAL, DE QUE TRATA A CIRCULAR N. 1.868, DE 19.12.90."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2275"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002275
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-63"
+id: "bcb:ato-de-diretor:63"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "63"
 titulo: "ATO-DE-DIRETOR N. 000063"
-data_publicacao: "1997-11-12"
+data: "1997-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO nas empresas ANDORFATO ASSESSORIA FINANCEIRA LTDA. (CGC n. 44.423.333/0001-07) e AUTO PLAN LAR EMPREEN- D I MENTOS PARTICIPACOES NEGOCIOS S/C LTDA. (CGC n. 53.339.313/0001-35), ambas em liquidacao extrajudicial, com sede em Aracatuba (SP), COMISSAO composta pelo Sr. RENE TEOFILO WARTCHOW (ma- tricula n. 8.581.888-7), na funcao de Presidente, e pelos Srs. FLAVIO ANTONIO GARRIDO (matricula n. 3.298.304-2) e MARCIA DE ANDRADE CORREA DO CARMO (matricula n. 6.771.925-2), todos funcionarios do Banco Cen- tral do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=63"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-12"
 ementa: "nomear, para proceder a INQUERITO nas empresas ANDORFATO ASSESSORIA FINANCEIRA LTDA. (CGC n. 44.423.333/0001-07) e AUTO PLAN LAR EMPREEN- D I MENTOS PARTICIPACOES NEGOCIOS S/C LTDA. (CGC n. 53.339.313/0001-35), ambas em liquidacao extrajudicial, com sede em Aracatuba (SP), COMISSAO composta pelo Sr. RENE TEOFILO WARTCHOW (ma- tricula n. 8.581.888-7), na funcao de Presidente, e pelos Srs. FLAVIO ANTONIO GARRIDO (matricula n. 3.298.304-2) e MARCIA DE ANDRADE CORREA DO CARMO (matricula n. 6.771.925-2), todos funcionarios do Banco Cen- tral do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=63"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000063
 

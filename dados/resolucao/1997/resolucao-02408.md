@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2408"
+id: "bcb:resolucao:2408"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2408"
 titulo: "Resolução Nº 2.408"
-data_publicacao: "1997-07-31"
+data: "1997-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a data limite para assinatura dos contratos relativos à aquisição, pela Caixa Econômica Federal, de operações de crédito de responsabilidade de estados, ao amparo da Resolução nº 2.366, de 17.03.97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2408"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-07-31"
 ementa: "Altera a data limite para assinatura dos contratos relativos à aquisição, pela Caixa Econômica Federal, de operações de crédito de responsabilidade de estados, ao amparo da Resolução nº 2.366, de 17.03.97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2408"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.408
 

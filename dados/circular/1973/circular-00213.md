@@ -1,15 +1,20 @@
 ---
-id: "circular-213"
+id: "bcb:circular:213"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "213"
 titulo: "Circular Nº 213"
-data_publicacao: "1973-08-23"
+data: "1973-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "PADRONIZACAO DA CONTABILIDADE DOS ESTABELECIMENTOS BANCARIOS (PACEB) - CRIACAO DE CONTAS DESTINADAS A REGISTRO DAS ARRECADACOES EM FAVOR DE INSTITUICOES PREVIDENCIARIAS FEDERAIS E ESTADUAIS, NO SUBGRUPO \"05. OBRIGACOES (ESPECIAIS)\". A CIRCULAR ORIGINADA NESTE ENTRARA EM VIGOR A PARTIR DE 01/09/73."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=213"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-08-23"
 ementa: "PADRONIZACAO DA CONTABILIDADE DOS ESTABELECIMENTOS BANCARIOS (PACEB) - CRIACAO DE CONTAS DESTINADAS A REGISTRO DAS ARRECADACOES EM FAVOR DE INSTITUICOES PREVIDENCIARIAS FEDERAIS E ESTADUAIS, NO SUBGRUPO \"05. OBRIGACOES (ESPECIAIS)\". A CIRCULAR ORIGINADA NESTE ENTRARA EM VIGOR A PARTIR DE 01/09/73."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=213"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 213
 

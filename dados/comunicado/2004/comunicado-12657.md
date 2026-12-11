@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12657"
+id: "bcb:comunicado:12657"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12657"
 titulo: "COMUNICADO N. 012657"
-data_publicacao: "2004-11-11"
+data: "2004-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco do Estado de Sergipe S/A - Banese"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12657"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-11-11"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco do Estado de Sergipe S/A - Banese"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12657"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012657
 

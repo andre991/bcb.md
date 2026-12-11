@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3565"
+id: "bcb:comunicado:3565"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3565"
 titulo: "COMUNICADO N. 003565"
-data_publicacao: "1993-10-27"
+data: "1993-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 23, 24 E 25 DE OUTUBRO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3565"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-10-27"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 23, 24 E 25 DE OUTUBRO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3565"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003565
 

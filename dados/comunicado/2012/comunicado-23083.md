@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23083"
+id: "bcb:comunicado:23083"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23083"
 titulo: "Comunicado Nº 23.083"
-data_publicacao: "2012-10-30"
+data: "2012-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operação de venda de títulos da carteira do Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23083"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-10-30"
 ementa: "Divulga condições para a realização de operação de venda de títulos da carteira do Banco Central do Brasil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23083"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.083
 

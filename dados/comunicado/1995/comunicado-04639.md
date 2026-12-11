@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4639"
+id: "bcb:comunicado:4639"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4639"
 titulo: "COMUNICADO N. 004639"
-data_publicacao: "1995-06-21"
+data: "1995-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o fator de remuneracao das con- tas \"Depositos Especiais Remunera dos - DER\"."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4639"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-21"
 ementa: "Divulga o fator de remuneracao das con- tas \"Depositos Especiais Remunera dos - DER\"."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4639"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004639
 

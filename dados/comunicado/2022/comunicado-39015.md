@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39015"
+id: "bcb:comunicado:39015"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39015"
 titulo: "Comunicado N° 39.015"
-data_publicacao: "2022-08-15"
+data: "2022-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de pessoas com interesse em exercer o controle de Sociedade de Crédito Direto."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39015"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-08-15"
 ementa: "Divulga nomes de pessoas com interesse em exercer o controle de Sociedade de Crédito Direto."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39015"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.015
 

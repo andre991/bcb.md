@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2857"
+id: "bcb:carta-circular:2857"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2857"
 titulo: "Carta Circular Nº 2.857"
-data_publicacao: "1999-06-16"
+data: "1999-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a adoção de procedimento informatizado a ser utilizado para o registro de solicitação de autiorização para instalar agência no país e para prestação de informações sobre dependências bancárias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2857"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-16"
 ementa: "Comunica a adoção de procedimento informatizado a ser utilizado para o registro de solicitação de autiorização para instalar agência no país e para prestação de informações sobre dependências bancárias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2857"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.857
 

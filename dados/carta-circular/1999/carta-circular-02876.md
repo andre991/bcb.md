@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2876"
+id: "bcb:carta-circular:2876"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2876"
 titulo: "Carta Circular Nº 2.876"
-data_publicacao: "1999-10-21"
+data: "1999-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos a serem observados, no Serviço de Compensação de Cheques e Outros Papeis (SCCOP), com relação ao dia 24 de dezembro, a Quarta-feira de Cinzas e aos penúltimo e último dias úteis do ano."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2876"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-21"
 ementa: "Estabelece procedimentos a serem observados, no Serviço de Compensação de Cheques e Outros Papeis (SCCOP), com relação ao dia 24 de dezembro, a Quarta-feira de Cinzas e aos penúltimo e último dias úteis do ano."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2876"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.876
 

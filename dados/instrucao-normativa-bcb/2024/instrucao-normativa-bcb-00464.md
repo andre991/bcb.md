@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-464"
+id: "bcb:instrucao-normativa-bcb:464"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "464"
 titulo: "Instrução Normativa BCB N° 464"
-data_publicacao: "2024-04-11"
+data: "2024-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece os critérios a serem observados na estimação dos parâmetros para mensuração da perda esperada associada ao risco de crédito de que tratam a Resolução CMN nº 4.966, de 25 de novembro de 2021, e a Resolução BCB nº 352, de 23 de novembro de 2023."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=464"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-04-11"
 ementa: "Esclarece os critérios a serem observados na estimação dos parâmetros para mensuração da perda esperada associada ao risco de crédito de que tratam a Resolução CMN nº 4.966, de 25 de novembro de 2021, e a Resolução BCB nº 352, de 23 de novembro de 2023."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=464"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 464
 

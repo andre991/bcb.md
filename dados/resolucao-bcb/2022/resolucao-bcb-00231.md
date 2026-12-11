@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-231"
+id: "bcb:resolucao-bcb:231"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "231"
 titulo: "Resolução BCB N° 231"
-data_publicacao: "2022-07-27"
+data: "2022-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 137, de 9 de setembro de 2021, que aprimora dispositivos considerando as inovações tecnológicas e os novos modelos de negócio relacionados a pagamentos e transferências internacionais, para postergar a entrada em vigor da possibilidade de instituições de pagamento serem autorizadas a operar no mercado de câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=231"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-07-27"
 ementa: "Altera a Resolução BCB nº 137, de 9 de setembro de 2021, que aprimora dispositivos considerando as inovações tecnológicas e os novos modelos de negócio relacionados a pagamentos e transferências internacionais, para postergar a entrada em vigor da possibilidade de instituições de pagamento serem autorizadas a operar no mercado de câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=231"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 231
 

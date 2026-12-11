@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3286"
+id: "bcb:comunicado:3286"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3286"
 titulo: "COMUNICADO N. 003286"
-data_publicacao: "1993-04-14"
+data: "1993-04-14"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA O VALOR DA UNIDADE DE REFERENCIA RURAL E AGROINDUSTRIAL (UREF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3286"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-04-14"
 ementa: "FIXA O VALOR DA UNIDADE DE REFERENCIA RURAL E AGROINDUSTRIAL (UREF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3286"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003286
 

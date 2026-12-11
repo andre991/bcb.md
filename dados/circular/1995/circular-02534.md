@@ -1,15 +1,20 @@
 ---
-id: "circular-2534"
+id: "bcb:circular:2534"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2534"
 titulo: "Circular Nº 2.534"
-data_publicacao: "1995-01-12"
+data: "1995-01-12"
 orgao: "Banco Central do Brasil"
+resumo: "Exclui as operações de adiantamento sobre contratos de câmbio da base de cálculo de recolhimento compulsório/encaixe obrigatório sobre operações de adiantamento, empréstimo, financiamento e de crédito, de que trata a Circular nº 2.499, de 20.10.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2534"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-12"
 ementa: "Exclui as operações de adiantamento sobre contratos de câmbio da base de cálculo de recolhimento compulsório/encaixe obrigatório sobre operações de adiantamento, empréstimo, financiamento e de crédito, de que trata a Circular nº 2.499, de 20.10.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2534"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.534
 

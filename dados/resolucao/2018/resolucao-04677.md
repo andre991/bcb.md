@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4677"
+id: "bcb:resolucao:4677"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4677"
 titulo: "Resolução N° 4.677"
-data_publicacao: "2018-07-31"
+data: "2018-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece limites máximos de exposição por cliente e limite máximo de exposições concentradas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4677"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-07-31"
 ementa: "Estabelece limites máximos de exposição por cliente e limite máximo de exposições concentradas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4677"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.677
 

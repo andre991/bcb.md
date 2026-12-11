@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11852"
+id: "bcb:comunicado:11852"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11852"
 titulo: "COMUNICADO N. 011852"
-data_publicacao: "2004-02-03"
+data: "2004-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção nas seguintes instituições: Banco J.P. Morgan S.A., J.P. Morgan S.A. Distribuidora de Títulos e Valores Mobiliários e J.P. Morgan Corretora de Câmbio e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11852"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-02-03"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção nas seguintes instituições: Banco J.P. Morgan S.A., J.P. Morgan S.A. Distribuidora de Títulos e Valores Mobiliários e J.P. Morgan Corretora de Câmbio e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11852"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011852
 

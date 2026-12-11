@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25171"
+id: "bcb:comunicado:25171"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25171"
 titulo: "Comunicado Nº 25.171"
-data_publicacao: "2014-01-24"
+data: "2014-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Goldman Sachs do Brasil Corretora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25171"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-01-24"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Goldman Sachs do Brasil Corretora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25171"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.171
 

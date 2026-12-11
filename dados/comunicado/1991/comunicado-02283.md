@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2283"
+id: "bcb:comunicado:2283"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2283"
 titulo: "COMUNICADO N. 002283"
-data_publicacao: "1991-01-22"
+data: "1991-01-22"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2283"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-01-22"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2283"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002283
 

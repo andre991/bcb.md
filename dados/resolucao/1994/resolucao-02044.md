@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2044"
+id: "bcb:resolucao:2044"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2044"
 titulo: "Resolução Nº 2.044"
-data_publicacao: "1994-01-19"
+data: "1994-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece diretrizes para a cobrança e distribuição das contribuições pagas às Bolsas de Valores pelas companhias emissoras dos valores mobiliários nelas admitidos à negociação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2044"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-01-19"
 ementa: "Estabelece diretrizes para a cobrança e distribuição das contribuições pagas às Bolsas de Valores pelas companhias emissoras dos valores mobiliários nelas admitidos à negociação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2044"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.044
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21954"
+id: "bcb:comunicado:21954"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21954"
 titulo: "Comunicado Nº 21.954"
-data_publicacao: "2012-02-02"
+data: "2012-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a incidência da indisponibilidade sobre os bens de ex-administradores da Bancom Sociedade Corretora de Câmbio S.A.- Em liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21954"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-02"
 ementa: "Comunica às instituições financeiras e bolsas de valores a incidência da indisponibilidade sobre os bens de ex-administradores da Bancom Sociedade Corretora de Câmbio S.A.- Em liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21954"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 21.954
 

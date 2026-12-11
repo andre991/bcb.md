@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1127"
+id: "bcb:ato-do-presidente:1127"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1127"
 titulo: "ATO-PRESI N. 001127"
-data_publicacao: "2007-02-08"
+data: "2007-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da Caravello S.A. - Corretora de Câmbio (CNPJ 03.136.334/0001-85), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1127"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-02-08"
 ementa: "I - decretar a liquidação extrajudicial da Caravello S.A. - Corretora de Câmbio (CNPJ 03.136.334/0001-85), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1127"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001127
 

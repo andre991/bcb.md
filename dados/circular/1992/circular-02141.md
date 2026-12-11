@@ -1,15 +1,20 @@
 ---
-id: "circular-2141"
+id: "bcb:circular:2141"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2141"
 titulo: "Circular Nº 2.141"
-data_publicacao: "1992-03-12"
+data: "1992-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA ENCARGOS FINANCEIROS INCIDENTES EM OPERAÇÕES DE EMPRÉSTIMO DO GOVERNO FEDERAL (EGF) FORMALIZADAS COM RECURSOS DOS DEPÓSITOS ESPECIAIS REMUNERADOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2141"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-03-12"
 ementa: "ALTERA ENCARGOS FINANCEIROS INCIDENTES EM OPERAÇÕES DE EMPRÉSTIMO DO GOVERNO FEDERAL (EGF) FORMALIZADAS COM RECURSOS DOS DEPÓSITOS ESPECIAIS REMUNERADOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2141"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.141
 

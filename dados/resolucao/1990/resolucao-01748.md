@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1748"
+id: "bcb:resolucao:1748"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1748"
 titulo: "Resolução Nº 1.748"
-data_publicacao: "1990-08-30"
+data: "1990-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA E CONSOLIDA CRITÉRIOS PARA INSCRIÇÃO DE VALORES NAS CONTAS DE CRÉDITOS EM LIQUIDAÇÃO E PROVISÃO PARA CRÉDITOS DE LIQUIDAÇÃO DUVIDOSA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1748"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-30"
 ementa: "ALTERA E CONSOLIDA CRITÉRIOS PARA INSCRIÇÃO DE VALORES NAS CONTAS DE CRÉDITOS EM LIQUIDAÇÃO E PROVISÃO PARA CRÉDITOS DE LIQUIDAÇÃO DUVIDOSA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1748"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.748
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3321"
+id: "bcb:resolucao:3321"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3321"
 titulo: "Resolução Nº 3.321"
-data_publicacao: "2005-09-30"
+data: "2005-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a constituição, a autorização para funcionamento, o funcionamento, alterações estatutárias e o cancelamento de autorização de cooperativa de crédito e sobre a realização de auditoria externa em cooperativa singular de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3321"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-30"
 ementa: "Dispõe sobre a constituição, a autorização para funcionamento, o funcionamento, alterações estatutárias e o cancelamento de autorização de cooperativa de crédito e sobre a realização de auditoria externa em cooperativa singular de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3321"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.321
 

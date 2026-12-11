@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20381"
+id: "bcb:comunicado:20381"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20381"
 titulo: "COMUNICADO N. 020381"
-data_publicacao: "2010-12-08"
+data: "2010-12-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 9 de dezembro de 2010."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20381"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-08"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 9 de dezembro de 2010."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20381"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020381
 

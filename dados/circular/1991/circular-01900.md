@@ -1,15 +1,20 @@
 ---
-id: "circular-1900"
+id: "bcb:circular:1900"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1900"
 titulo: "Circular Nº 1.900"
-data_publicacao: "1991-02-22"
+data: "1991-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "PERMITE A CONTRATAÇÃO DE CÂMBIO DE IMPORTAÇÃO PARA LIQUIDAÇÃO EM ATÉ 360 DIAS, NOS CASOS QUE MENCIONA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1900"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-22"
 ementa: "PERMITE A CONTRATAÇÃO DE CÂMBIO DE IMPORTAÇÃO PARA LIQUIDAÇÃO EM ATÉ 360 DIAS, NOS CASOS QUE MENCIONA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1900"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.900
 

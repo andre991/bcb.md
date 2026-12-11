@@ -1,15 +1,20 @@
 ---
-id: "circular-805"
+id: "bcb:circular:805"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "805"
 titulo: "Circular Nº 805"
-data_publicacao: "1983-08-01"
+data: "1983-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa para as instituições financeiras e sociedades de arrendamento mercantil tetos para a expansão de operações classificáveis nas contas descritas no anexo da Resolução nº 831/1983."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=805"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-08-01"
 ementa: "Fixa para as instituições financeiras e sociedades de arrendamento mercantil tetos para a expansão de operações classificáveis nas contas descritas no anexo da Resolução nº 831/1983."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=805"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 805
 

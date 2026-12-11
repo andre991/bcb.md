@@ -1,15 +1,20 @@
 ---
-id: "resolucao-813"
+id: "bcb:resolucao:813"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "813"
 titulo: "Resolução Nº 813"
-data_publicacao: "1983-04-06"
+data: "1983-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "EMPRESTIMOS EXTERNOS - MOEDA ESTRANGEIRA. MANUTENCAO EM DEPOSITOS EM CONTAS ABERTAS PELO BANCO CENTRAL DOS RECURSOS DESEMBOLSADOS POR INSTITUICOES FINANCEIRAS E INGRESSADOS NO PAIS SEM A SIMULTANEA VINCULACAO A MUTUARIOS PREVIAMENTE IDENTIFICADOS. VER VOTO CMN 510/82, VOTO BCB 148/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=813"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-04-06"
 ementa: "EMPRESTIMOS EXTERNOS - MOEDA ESTRANGEIRA. MANUTENCAO EM DEPOSITOS EM CONTAS ABERTAS PELO BANCO CENTRAL DOS RECURSOS DESEMBOLSADOS POR INSTITUICOES FINANCEIRAS E INGRESSADOS NO PAIS SEM A SIMULTANEA VINCULACAO A MUTUARIOS PREVIAMENTE IDENTIFICADOS. VER VOTO CMN 510/82, VOTO BCB 148/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=813"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 813
 

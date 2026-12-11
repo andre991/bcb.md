@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23184"
+id: "bcb:comunicado:23184"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23184"
 titulo: "Comunicado Nº 23.184"
-data_publicacao: "2012-12-03"
+data: "2012-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23184"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-03"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23184"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.184
 

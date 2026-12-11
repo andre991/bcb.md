@@ -1,15 +1,20 @@
 ---
-id: "resolucao-570"
+id: "bcb:resolucao:570"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "570"
 titulo: "Resolução Nº 570"
-data_publicacao: "1979-09-20"
+data: "1979-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "MEDIDAS PARA INTENSIFICACAO DO PROGRAMA DE APROVEITAMENTO DE RECURSOS HIDRICOS DO NORDESTE (PROHIDRO) - INSTITUICAO DE LINHA ESPECIAL DE CREDITO DESTINADA AO FINANCIAMENTO DE INVESTIMENTOS EM PROPRIEDADES RURAIS DO NORDESTE SEMI ARIDO - PROHIDRO - CRIACAO - REGULAMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=570"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-09-20"
 ementa: "MEDIDAS PARA INTENSIFICACAO DO PROGRAMA DE APROVEITAMENTO DE RECURSOS HIDRICOS DO NORDESTE (PROHIDRO) - INSTITUICAO DE LINHA ESPECIAL DE CREDITO DESTINADA AO FINANCIAMENTO DE INVESTIMENTOS EM PROPRIEDADES RURAIS DO NORDESTE SEMI ARIDO - PROHIDRO - CRIACAO - REGULAMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=570"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 570
 

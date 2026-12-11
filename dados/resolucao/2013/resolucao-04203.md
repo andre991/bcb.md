@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4203"
+id: "bcb:resolucao:4203"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4203"
 titulo: "Resolução Nº 4.203"
-data_publicacao: "2013-03-28"
+data: "2013-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a redação do caput e do inciso II do § 1º do art. 9º-J da Resolução nº 2.827, de 30 de março de 2001, para definir novo prazo para contratações de operações de crédito no âmbito do Programa Caminho da Escola e alterar a taxa de juros dos financiamentos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4203"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-28"
 ementa: "Altera a redação do caput e do inciso II do § 1º do art. 9º-J da Resolução nº 2.827, de 30 de março de 2001, para definir novo prazo para contratações de operações de crédito no âmbito do Programa Caminho da Escola e alterar a taxa de juros dos financiamentos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4203"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.203
 

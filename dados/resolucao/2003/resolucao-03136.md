@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3136"
+id: "bcb:resolucao:3136"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3136"
 titulo: "Resolução Nº 3.136"
-data_publicacao: "2003-10-31"
+data: "2003-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Institui Linha Especial de Comercialização (LEC) para o trigo, ao amparo dos Recursos Obrigatórios (MCR 6-2)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3136"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-10-31"
 ementa: "Institui Linha Especial de Comercialização (LEC) para o trigo, ao amparo dos Recursos Obrigatórios (MCR 6-2)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3136"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.136
 

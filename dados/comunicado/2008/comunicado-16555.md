@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16555"
+id: "bcb:comunicado:16555"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16555"
 titulo: "COMUNICADO N. 016555"
-data_publicacao: "2008-02-26"
+data: "2008-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados de Ibiraiaras - SICREDI Ibiraiaras RS"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16555"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-02-26"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados de Ibiraiaras - SICREDI Ibiraiaras RS"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16555"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016555
 

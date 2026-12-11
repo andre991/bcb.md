@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22686"
+id: "bcb:comunicado:22686"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22686"
 titulo: "Comunicado Nº 22.686"
-data_publicacao: "2012-07-03"
+data: "2012-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Confederação Nacional das Cooperativas Centrais Unicreds - Unicred do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22686"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-07-03"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Confederação Nacional das Cooperativas Centrais Unicreds - Unicred do Brasil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22686"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.686
 

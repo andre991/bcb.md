@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21016"
+id: "bcb:comunicado:21016"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21016"
 titulo: "COMUNICADO N. 021016"
-data_publicacao: "2011-05-06"
+data: "2011-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados do Noroeste do Estado de São Paulo - Sicredi Noroeste SP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21016"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-05-06"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados do Noroeste do Estado de São Paulo - Sicredi Noroeste SP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21016"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021016
 

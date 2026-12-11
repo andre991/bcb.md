@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1465"
+id: "bcb:resolucao:1465"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1465"
 titulo: "Resolução Nº 1.465"
-data_publicacao: "1988-02-26"
+data: "1988-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "MCR 18 - APLICACOES COM RECURSOS OBRIGATORIOS DAS INSTITUICOES FINANCEIRAS - AJUSTE DE POSICAO - PETICAO DO BANEB - BANCO DO ESTADO DA BAHIA S/A, DA FEBRABAN E OUTRAS INSTITUICOES FINANCEIRAS - PRORROGACAO, PARA 31/03/88, DO PRAZO PARA O AJUSTE DAS POSICOES DO MCR 18, NA PRIMEIRA REGIAO, REFERENTES A JANEIRO DE 1988."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1465"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-02-26"
 ementa: "MCR 18 - APLICACOES COM RECURSOS OBRIGATORIOS DAS INSTITUICOES FINANCEIRAS - AJUSTE DE POSICAO - PETICAO DO BANEB - BANCO DO ESTADO DA BAHIA S/A, DA FEBRABAN E OUTRAS INSTITUICOES FINANCEIRAS - PRORROGACAO, PARA 31/03/88, DO PRAZO PARA O AJUSTE DAS POSICOES DO MCR 18, NA PRIMEIRA REGIAO, REFERENTES A JANEIRO DE 1988."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1465"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.465
 

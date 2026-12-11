@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3123"
+id: "bcb:carta-circular:3123"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3123"
 titulo: "Carta Circular Nº 3.123"
-data_publicacao: "2004-03-08"
+data: "2004-03-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Manual do Declarante de Capitais Brasileiros no Exterior"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3123"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-03-08"
 ementa: "Divulga o Manual do Declarante de Capitais Brasileiros no Exterior"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3123"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.123
 

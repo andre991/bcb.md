@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13035"
+id: "bcb:comunicado:13035"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13035"
 titulo: "COMUNICADO N. 013035"
-data_publicacao: "2005-02-25"
+data: "2005-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a realização de testes de carga do Sistema de Informações de Crédito do Banco Central - SCR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13035"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-02-25"
 ementa: "Comunica a realização de testes de carga do Sistema de Informações de Crédito do Banco Central - SCR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13035"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013035
 

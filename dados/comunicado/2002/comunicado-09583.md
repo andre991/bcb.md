@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9583"
+id: "bcb:comunicado:9583"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9583"
 titulo: "COMUNICADO N. 009583"
-data_publicacao: "2002-06-05"
+data: "2002-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Sul Financeira S.A.-Credito, Financiamentos e Investimentos"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9583"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-05"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Sul Financeira S.A.-Credito, Financiamentos e Investimentos"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9583"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009583
 

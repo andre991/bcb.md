@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2255"
+id: "bcb:carta-circular:2255"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2255"
 titulo: "Carta Circular Nº 2.255"
-data_publicacao: "1992-02-18"
+data: "1992-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS ENCARGOS FINANCEIROS APLICAVEIS AOS FINANCIAMENTOS DO PRONAGRI NO PERIODO DE 01.01.92 A 30.06.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2255"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-02-18"
 ementa: "DIVULGA OS ENCARGOS FINANCEIROS APLICAVEIS AOS FINANCIAMENTOS DO PRONAGRI NO PERIODO DE 01.01.92 A 30.06.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2255"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.255
 

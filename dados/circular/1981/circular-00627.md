@@ -1,15 +1,20 @@
 ---
-id: "circular-627"
+id: "bcb:circular:627"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "627"
 titulo: "Circular Nº 627"
-data_publicacao: "1981-04-08"
+data: "1981-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "Determina que as instituições financeiras e as demais instituições autorizadas a funcionar pelo Banco Central do Brasil deverão adotar o procedimento de comprovação de ocorrência de homonímia, a que se refere o Decreto 85.708/81."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=627"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-04-08"
 ementa: "Determina que as instituições financeiras e as demais instituições autorizadas a funcionar pelo Banco Central do Brasil deverão adotar o procedimento de comprovação de ocorrência de homonímia, a que se refere o Decreto 85.708/81."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=627"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 627
 

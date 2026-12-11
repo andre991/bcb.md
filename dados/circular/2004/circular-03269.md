@@ -1,15 +1,20 @@
 ---
-id: "circular-3269"
+id: "bcb:circular:3269"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3269"
 titulo: "Circular Nº 3.269"
-data_publicacao: "2004-12-21"
+data: "2004-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera disposição regulamentar relativa ao modelo padrão do cheque."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3269"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-21"
 ementa: "Altera disposição regulamentar relativa ao modelo padrão do cheque."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3269"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.269
 

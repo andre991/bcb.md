@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27876"
+id: "bcb:comunicado:27876"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27876"
 titulo: "Comunicado Nº 27.876"
-data_publicacao: "2015-05-15"
+data: "2015-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Associados do Vale do Itajaí e Litoral Catarinense - Sicredi Vale Litoral S.C."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27876"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-15"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Associados do Vale do Itajaí e Litoral Catarinense - Sicredi Vale Litoral S.C."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27876"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.876
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3199"
+id: "bcb:comunicado:3199"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3199"
 titulo: "COMUNICADO N. 003199"
-data_publicacao: "1993-02-10"
+data: "1993-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA O VALOR DA UNIDADE DE REFERENCIA RURAL E AGROINDUSTRIAL (UREF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3199"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-02-10"
 ementa: "FIXA O VALOR DA UNIDADE DE REFERENCIA RURAL E AGROINDUSTRIAL (UREF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3199"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003199
 

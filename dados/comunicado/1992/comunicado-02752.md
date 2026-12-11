@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2752"
+id: "bcb:comunicado:2752"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2752"
 titulo: "COMUNICADO N. 002752"
-data_publicacao: "1992-03-13"
+data: "1992-03-13"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA TRANSACAO DO SISBACEN SOBRE TA- XAS DE CAMBIO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2752"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-03-13"
 ementa: "DIVULGA TRANSACAO DO SISBACEN SOBRE TA- XAS DE CAMBIO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2752"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002752
 

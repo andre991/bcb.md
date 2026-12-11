@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37779"
+id: "bcb:comunicado:37779"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37779"
 titulo: "Comunicado N° 37.779"
-data_publicacao: "2021-10-07"
+data: "2021-10-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Sociedade de Crédito Direto"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37779"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-07"
 ementa: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Sociedade de Crédito Direto"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37779"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.779
 

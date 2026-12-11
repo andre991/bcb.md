@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2742"
+id: "bcb:carta-circular:2742"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2742"
 titulo: "Carta Circular Nº 2.742"
-data_publicacao: "1997-06-18"
+data: "1997-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para o funcionamento de camara de compensacao em dia de feriado estadual ou municipal na praca centralizadora de Sistema Integrado Regional de Compensacao (SIRC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2742"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-18"
 ementa: "Estabelece procedimentos para o funcionamento de camara de compensacao em dia de feriado estadual ou municipal na praca centralizadora de Sistema Integrado Regional de Compensacao (SIRC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2742"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.742
 

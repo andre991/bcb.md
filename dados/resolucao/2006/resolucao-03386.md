@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3386"
+id: "bcb:resolucao:3386"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3386"
 titulo: "Resolução Nº 3.386"
-data_publicacao: "2006-07-04"
+data: "2006-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a data constante do art. 1º, § 1º, da Resolução 3.345, de 2006, que reprograma o pagamento das dívidas de financiamentos ao amparo do Programa de Recuperação da Lavoura Cacaueira Baiana."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3386"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-07-04"
 ementa: "Altera a data constante do art. 1º, § 1º, da Resolução 3.345, de 2006, que reprograma o pagamento das dívidas de financiamentos ao amparo do Programa de Recuperação da Lavoura Cacaueira Baiana."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3386"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.386
 

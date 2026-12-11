@@ -1,15 +1,20 @@
 ---
-id: "circular-3209"
+id: "bcb:circular:3209"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3209"
 titulo: "Circular Nº 3.209"
-data_publicacao: "2003-11-03"
+data: "2003-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os prazos de liquidação de operações de câmbio de natureza financeira em que o cliente seja a Secretaria do Tesouro Nacional."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3209"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-11-03"
 ementa: "Altera os prazos de liquidação de operações de câmbio de natureza financeira em que o cliente seja a Secretaria do Tesouro Nacional."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3209"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.209
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22904"
+id: "bcb:comunicado:22904"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22904"
 titulo: "Comunicado Nº 22.904"
-data_publicacao: "2012-09-03"
+data: "2012-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente s a cargos na administração da Cooperativa de Economia e Crédito de Livre Admissão da Serra da Cantareira"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22904"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-09-03"
 ementa: "Divulga Declaração de Propósito de pretendente s a cargos na administração da Cooperativa de Economia e Crédito de Livre Admissão da Serra da Cantareira"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22904"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.904
 

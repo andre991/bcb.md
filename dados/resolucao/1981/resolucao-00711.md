@@ -1,15 +1,20 @@
 ---
-id: "resolucao-711"
+id: "bcb:resolucao:711"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "711"
 titulo: "Resolução Nº 711"
-data_publicacao: "1981-12-04"
+data: "1981-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS COMERCIAIS - ULTRAPASSAGEM DO PERCENTUAL MAXIMO FIXADO PARA AS OPERACOES SOB CONTROLE - RESTRICOES E PENALIDADE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=711"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-12-04"
 ementa: "BANCOS COMERCIAIS - ULTRAPASSAGEM DO PERCENTUAL MAXIMO FIXADO PARA AS OPERACOES SOB CONTROLE - RESTRICOES E PENALIDADE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=711"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 711
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-448"
+id: "bcb:resolucao:448"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "448"
 titulo: "Resolução Nº 448"
-data_publicacao: "1977-10-25"
+data: "1977-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "RESOLUCAO 443, DE 14/09/77 - DISPENSA DO DEPOSITO RESTITUIVEL PARA A IMPORTACAO DE ATE 50000 TONELADAS DE CARNE BOVINA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=448"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-10-25"
 ementa: "RESOLUCAO 443, DE 14/09/77 - DISPENSA DO DEPOSITO RESTITUIVEL PARA A IMPORTACAO DE ATE 50000 TONELADAS DE CARNE BOVINA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=448"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 448
 

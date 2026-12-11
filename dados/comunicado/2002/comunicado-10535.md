@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10535"
+id: "bcb:comunicado:10535"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10535"
 titulo: "COMUNICADO N. 010535"
-data_publicacao: "2002-12-17"
+data: "2002-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas elei- tas para cargos de orgaos estatutarios de instituicoes financeiras e demais so- ciedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10535"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-17"
 ementa: "Divulga nomes aprovados de pessoas elei- tas para cargos de orgaos estatutarios de instituicoes financeiras e demais so- ciedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10535"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010535
 

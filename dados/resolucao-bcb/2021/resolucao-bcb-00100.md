@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-100"
+id: "bcb:resolucao-bcb:100"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "100"
 titulo: "Resolução BCB N° 100"
-data_publicacao: "2021-06-02"
+data: "2021-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida os procedimentos para a remessa de informações diárias referentes ao total de exposição em ouro, em moeda estrangeira e em operações sujeitas à variação cambial e às parcelas relativas ao risco de mercado dos ativos ponderados pelo risco (RWA)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=100"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-02"
 ementa: "Consolida os procedimentos para a remessa de informações diárias referentes ao total de exposição em ouro, em moeda estrangeira e em operações sujeitas à variação cambial e às parcelas relativas ao risco de mercado dos ativos ponderados pelo risco (RWA)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=100"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 100
 

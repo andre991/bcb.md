@@ -1,15 +1,20 @@
 ---
-id: "circular-875"
+id: "bcb:circular:875"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "875"
 titulo: "Circular Nº 875"
-data_publicacao: "1984-08-13"
+data: "1984-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ENCARGOS FINANCEIROS PARA OPERACOES AMPARADAS POR RECURSOS PROPRIOS LIVRES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=875"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-08-13"
 ementa: "CREDITO RURAL - ENCARGOS FINANCEIROS PARA OPERACOES AMPARADAS POR RECURSOS PROPRIOS LIVRES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=875"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 875
 

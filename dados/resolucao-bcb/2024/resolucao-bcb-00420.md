@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-420"
+id: "bcb:resolucao-bcb:420"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "420"
 titulo: "Resolução BCB N° 420"
-data_publicacao: "2024-10-03"
+data: "2024-10-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o regime de sobreaviso para preservar o funcionamento e a segurança das infraestruturas críticas controladas pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=420"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-10-03"
 ementa: "Dispõe sobre o regime de sobreaviso para preservar o funcionamento e a segurança das infraestruturas críticas controladas pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=420"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 420
 

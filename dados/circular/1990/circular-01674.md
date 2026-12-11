@@ -1,15 +1,20 @@
 ---
-id: "circular-1674"
+id: "bcb:circular:1674"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1674"
 titulo: "Circular Nº 1.674"
-data_publicacao: "1990-04-18"
+data: "1990-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "ELEVA O PRAZO MÁXIMO PARA FINANCIAMENTO DE AUTOMÓVEIS USADOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1674"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-18"
 ementa: "ELEVA O PRAZO MÁXIMO PARA FINANCIAMENTO DE AUTOMÓVEIS USADOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1674"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.674
 

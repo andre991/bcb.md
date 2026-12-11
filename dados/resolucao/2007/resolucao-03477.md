@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3477"
+id: "bcb:resolucao:3477"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3477"
 titulo: "Resolução Nº 3.477"
-data_publicacao: "2007-07-26"
+data: "2007-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a instituição de componente organizacional de ouvidoria pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3477"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-07-26"
 ementa: "Dispõe sobre a instituição de componente organizacional de ouvidoria pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3477"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.477
 

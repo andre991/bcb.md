@@ -1,15 +1,20 @@
 ---
-id: "circular-1836"
+id: "bcb:circular:1836"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1836"
 titulo: "Circular Nº 1.836"
-data_publicacao: "1990-11-09"
+data: "1990-11-09"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE CRITÉRIOS DE ATUALIZAÇÃO E REMUNERAÇÃO DOS SALDOS EM CRUZADOS NOVOS TRANSFERIDOS AO BANCO CENTRAL DO BRASIL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1836"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-09"
 ementa: "ESTABELECE CRITÉRIOS DE ATUALIZAÇÃO E REMUNERAÇÃO DOS SALDOS EM CRUZADOS NOVOS TRANSFERIDOS AO BANCO CENTRAL DO BRASIL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1836"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.836
 

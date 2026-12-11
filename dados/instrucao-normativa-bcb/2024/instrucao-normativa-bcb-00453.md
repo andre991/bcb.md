@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-453"
+id: "bcb:instrucao-normativa-bcb:453"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "453"
 titulo: "Instrução Normativa BCB N° 453"
-data_publicacao: "2024-01-30"
+data: "2024-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos, documentos, prazos e informações necessários à instrução dos pedidos de autorização previstos no art. 3º, incisos V, VII, XI e XIII, da Resolução CMN nº 4.970, de 25 de novembro de 2021, formulados por cooperativa singular de crédito filiada a cooperativa central de crédito, e altera a Instrução Normativa BCB nº 299, de 30 de agosto de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=453"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-01-30"
 ementa: "Divulga procedimentos, documentos, prazos e informações necessários à instrução dos pedidos de autorização previstos no art. 3º, incisos V, VII, XI e XIII, da Resolução CMN nº 4.970, de 25 de novembro de 2021, formulados por cooperativa singular de crédito filiada a cooperativa central de crédito, e altera a Instrução Normativa BCB nº 299, de 30 de agosto de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=453"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 453
 

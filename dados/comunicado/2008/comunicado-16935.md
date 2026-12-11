@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16935"
+id: "bcb:comunicado:16935"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16935"
 titulo: "COMUNICADO N. 016935"
-data_publicacao: "2008-05-23"
+data: "2008-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco de Desenvolvimento de Minas Gerais S.A. - BDMG"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16935"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-23"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco de Desenvolvimento de Minas Gerais S.A. - BDMG"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16935"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016935
 

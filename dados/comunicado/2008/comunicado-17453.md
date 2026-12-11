@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17453"
+id: "bcb:comunicado:17453"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17453"
 titulo: "COMUNICADO N. 017453"
-data_publicacao: "2008-09-30"
+data: "2008-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a disponibilidade de domínios no âmbito das informações adicionais da Central de Risco de Crédito, de que trata a Circular nº 3.098, de 2002, a partir da data-base de outubro de 2008."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17453"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-09-30"
 ementa: "Comunica a disponibilidade de domínios no âmbito das informações adicionais da Central de Risco de Crédito, de que trata a Circular nº 3.098, de 2002, a partir da data-base de outubro de 2008."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17453"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017453
 

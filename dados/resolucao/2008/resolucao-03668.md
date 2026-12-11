@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3668"
+id: "bcb:resolucao:3668"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3668"
 titulo: "Resolução Nº 3.668"
-data_publicacao: "2008-12-17"
+data: "2008-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o inciso X do § 1º do art. 9º da Resolução nº 2.827, de 30 de março de 2001, e revoga a Resolução nº 3.511, de 30 de novembro de 2007."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3668"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-17"
 ementa: "Altera o inciso X do § 1º do art. 9º da Resolução nº 2.827, de 30 de março de 2001, e revoga a Resolução nº 3.511, de 30 de novembro de 2007."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3668"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.668
 

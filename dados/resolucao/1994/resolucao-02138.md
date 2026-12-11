@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2138"
+id: "bcb:resolucao:2138"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2138"
 titulo: "Resolução Nº 2.138"
-data_publicacao: "1994-12-29"
+data: "1994-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a realização, no mercado de balcão, de operações de \"swap\" e de opções sobre \"swap\", referenciadas em ouro, taxas de câmbio, taxas de juros e índices de preços por parte das instituições que especifica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2138"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-29"
 ementa: "Autoriza a realização, no mercado de balcão, de operações de \"swap\" e de opções sobre \"swap\", referenciadas em ouro, taxas de câmbio, taxas de juros e índices de preços por parte das instituições que especifica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2138"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.138
 

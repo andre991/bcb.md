@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2870"
+id: "bcb:resolucao:2870"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2870"
 titulo: "Resolução Nº 2.870"
-data_publicacao: "2001-07-03"
+data: "2001-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha de crédito, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ), destinada ao financiamento de despesas de colheita de café do período agrícola 2001/2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2870"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-03"
 ementa: "Institui linha de crédito, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ), destinada ao financiamento de despesas de colheita de café do período agrícola 2001/2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2870"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.870
 

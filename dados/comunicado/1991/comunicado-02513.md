@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2513"
+id: "bcb:comunicado:2513"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2513"
 titulo: "COMUNICADO N. 002513"
-data_publicacao: "1991-08-27"
+data: "1991-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA A DESCENTRALIZACAO DOS SERVI- COS DE AUTORIZACAO PREVIA E DE REGISTRO DE OPERACOES DE EMPRESTIMOS EXTERNOS NA MODALIDADE DE \"COMMERCIAL PAPER\"."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2513"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-27"
 ementa: "COMUNICA A DESCENTRALIZACAO DOS SERVI- COS DE AUTORIZACAO PREVIA E DE REGISTRO DE OPERACOES DE EMPRESTIMOS EXTERNOS NA MODALIDADE DE \"COMMERCIAL PAPER\"."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2513"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002513
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15747"
+id: "bcb:comunicado:15747"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15747"
 titulo: "COMUNICADO N. 015747"
-data_publicacao: "2007-05-31"
+data: "2007-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da administradores da Cooperativa de Crédito Rural da Região de Iturama Ltda. - Sicoob Credirama, em transformação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15747"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-05-31"
 ementa: "Divulga Declaração de Propósito dos administradores da administradores da Cooperativa de Crédito Rural da Região de Iturama Ltda. - Sicoob Credirama, em transformação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15747"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015747
 

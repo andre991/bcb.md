@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2076"
+id: "bcb:resolucao:2076"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2076"
 titulo: "Resolução Nº 2.076"
-data_publicacao: "1994-06-01"
+data: "1994-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre expediente especial para atendimento ao público nos dias 01, 02 e 03.07.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2076"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-01"
 ementa: "Dispõe sobre expediente especial para atendimento ao público nos dias 01, 02 e 03.07.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2076"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.076
 

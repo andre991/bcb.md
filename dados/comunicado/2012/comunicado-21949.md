@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21949"
+id: "bcb:comunicado:21949"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21949"
 titulo: "Comunicado Nº 21.949"
-data_publicacao: "2012-02-01"
+data: "2012-02-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na BV Financeira S.A. Crédito, Financiamento e Investimento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21949"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-01"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na BV Financeira S.A. Crédito, Financiamento e Investimento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21949"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 21.949
 

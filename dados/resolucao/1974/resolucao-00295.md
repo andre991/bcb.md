@@ -1,15 +1,20 @@
 ---
-id: "resolucao-295"
+id: "bcb:resolucao:295"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "295"
 titulo: "Resolução Nº 295"
-data_publicacao: "1974-07-23"
+data: "1974-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "LIBERACAO DO DEPOSITO COMPULSORIO. ELEVACAO DO PERCENTUAL E EXTENSAO AO COMERCIO DOS BENEFICIOS PREVISTOS NA RESOLUCAO 130, DE 28/01/70. FICAM REVOGADA AS RESOLUCAO 130, DE 28/01/79, A RESOLUCAO 241, DE DE 16/01/73 EA RESOLUCAO 282, DE 28/02/74."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=295"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-07-23"
 ementa: "LIBERACAO DO DEPOSITO COMPULSORIO. ELEVACAO DO PERCENTUAL E EXTENSAO AO COMERCIO DOS BENEFICIOS PREVISTOS NA RESOLUCAO 130, DE 28/01/70. FICAM REVOGADA AS RESOLUCAO 130, DE 28/01/79, A RESOLUCAO 241, DE DE 16/01/73 EA RESOLUCAO 282, DE 28/02/74."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=295"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 295
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-4033"
+id: "bcb:circular:4033"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "4033"
 titulo: "Circular N° 4.033"
-data_publicacao: "2020-06-24"
+data: "2020-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.975, de 8 de janeiro de 2020, que institui o recolhimento compulsório sobre recursos de depósitos de poupança, para estabelecer deduções de exigibilidade de saldo de operações de crédito para financiamento de capital de giro e de saldo de aplicações em Depósitos a Prazo com Garantia Especial (DPGE) de instituições não pertencentes ao mesmo conglomerado."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4033"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-24"
 ementa: "Altera a Circular nº 3.975, de 8 de janeiro de 2020, que institui o recolhimento compulsório sobre recursos de depósitos de poupança, para estabelecer deduções de exigibilidade de saldo de operações de crédito para financiamento de capital de giro e de saldo de aplicações em Depósitos a Prazo com Garantia Especial (DPGE) de instituições não pertencentes ao mesmo conglomerado."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4033"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 4.033
 

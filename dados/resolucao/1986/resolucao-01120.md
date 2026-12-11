@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1120"
+id: "bcb:resolucao:1120"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1120"
 titulo: "Resolução Nº 1.120"
-data_publicacao: "1986-04-04"
+data: "1986-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "Aperfeiçoamento e consolidação das normas que disciplinam a constituição, a organização e o funcionamento das Sociedades Distribuidoras de Títulos e Valores Mobiliários (DTVM)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1120"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-04-04"
 ementa: "Aperfeiçoamento e consolidação das normas que disciplinam a constituição, a organização e o funcionamento das Sociedades Distribuidoras de Títulos e Valores Mobiliários (DTVM)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1120"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.120
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3738"
+id: "bcb:comunicado:3738"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3738"
 titulo: "COMUNICADO N. 003738"
-data_publicacao: "1994-02-24"
+data: "1994-02-24"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 22 DE FEVEREIRO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3738"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-02-24"
 ementa: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 22 DE FEVEREIRO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3738"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003738
 

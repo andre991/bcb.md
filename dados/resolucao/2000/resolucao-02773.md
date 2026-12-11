@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2773"
+id: "bcb:resolucao:2773"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2773"
 titulo: "Resolução Nº 2.773"
-data_publicacao: "2000-08-30"
+data: "2000-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Concede prazo ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES), para enquadramento no limite de aplicação de recursos no Ativo Permanente."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2773"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-08-30"
 ementa: "Concede prazo ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES), para enquadramento no limite de aplicação de recursos no Ativo Permanente."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2773"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.773
 

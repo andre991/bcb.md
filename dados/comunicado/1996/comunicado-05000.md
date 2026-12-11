@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5000"
+id: "bcb:comunicado:5000"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5000"
 titulo: "COMUNICADO N. 005000"
-data_publicacao: "1996-02-09"
+data: "1996-02-09"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica, as Instituicoes Financei- ras e Bolsas de Valores, a decreta- cao da liquidacao extrajudicial da LASTRO S.A. DISTRIBUIDORA DE VALORES MOBILIARIOS, nomeacao do respectivo liquidante e incidencia de indispo- nibilidade sobre os bens dos ex-ad- ministradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5000"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-09"
 ementa: "Comunica, as Instituicoes Financei- ras e Bolsas de Valores, a decreta- cao da liquidacao extrajudicial da LASTRO S.A. DISTRIBUIDORA DE VALORES MOBILIARIOS, nomeacao do respectivo liquidante e incidencia de indispo- nibilidade sobre os bens dos ex-ad- ministradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5000"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005000
 

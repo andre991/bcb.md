@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-79"
+id: "bcb:instrucao-normativa-bcb:79"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "79"
 titulo: "Instrução Normativa BCB N° 79"
-data_publicacao: "2021-02-22"
+data: "2021-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Instruções de preenchimento do documento de código 2011 - Demonstrativo Diário de Acompanhamento das Parcelas de Requerimento de Capital e dos Limites Operacionais (DDR), de que tratam a Circular nº 3.742, de 8 de janeiro de 2015, e a Carta Circular nº 3.989, de 6 de dezembro de 2019."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=79"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-02-22"
 ementa: "Altera as Instruções de preenchimento do documento de código 2011 - Demonstrativo Diário de Acompanhamento das Parcelas de Requerimento de Capital e dos Limites Operacionais (DDR), de que tratam a Circular nº 3.742, de 8 de janeiro de 2015, e a Carta Circular nº 3.989, de 6 de dezembro de 2019."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=79"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 79
 

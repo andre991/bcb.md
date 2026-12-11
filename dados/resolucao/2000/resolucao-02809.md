@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2809"
+id: "bcb:resolucao:2809"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2809"
 titulo: "Resolução Nº 2.809"
-data_publicacao: "2000-12-21"
+data: "2000-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida as normas relativas à metodologia de cálculo da Taxa Básica Financeira - TBF e da Taxa Referencial - TR, bem como dispõe sobre o fornecimento de informações para essa finalidade."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2809"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-21"
 ementa: "Altera e consolida as normas relativas à metodologia de cálculo da Taxa Básica Financeira - TBF e da Taxa Referencial - TR, bem como dispõe sobre o fornecimento de informações para essa finalidade."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2809"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.809
 

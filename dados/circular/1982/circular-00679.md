@@ -1,15 +1,20 @@
 ---
-id: "circular-679"
+id: "bcb:circular:679"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "679"
 titulo: "Circular Nº 679"
-data_publicacao: "1982-02-12"
+data: "1982-02-12"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica modificações no regulamento do Programa Nacional de Aproveitamento de Várzeas Irrigáveis (Provárzeas)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=679"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-02-12"
 ementa: "Comunica modificações no regulamento do Programa Nacional de Aproveitamento de Várzeas Irrigáveis (Provárzeas)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=679"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 679
 

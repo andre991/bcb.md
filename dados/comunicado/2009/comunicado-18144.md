@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18144"
+id: "bcb:comunicado:18144"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18144"
 titulo: "COMUNICADO N. 018144"
-data_publicacao: "2009-03-06"
+data: "2009-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios e da relação de mensagens associadas às grades de horários do Sistema de Pagamentos Brasileiro - SPB."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18144"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-06"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios e da relação de mensagens associadas às grades de horários do Sistema de Pagamentos Brasileiro - SPB."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18144"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018144
 

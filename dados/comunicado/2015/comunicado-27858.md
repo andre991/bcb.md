@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27858"
+id: "bcb:comunicado:27858"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27858"
 titulo: "Comunicado Nº 27.858"
-data_publicacao: "2015-05-13"
+data: "2015-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Parapeba Ltda. - Sicoob Crediparapeba."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27858"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-13"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Parapeba Ltda. - Sicoob Crediparapeba."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27858"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.858
 

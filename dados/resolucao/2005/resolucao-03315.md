@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3315"
+id: "bcb:resolucao:3315"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3315"
 titulo: "Resolução Nº 3.315"
-data_publicacao: "2005-09-08"
+data: "2005-09-08"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre alterações na linha de crédito destinada ao financiamento da estocagem de café do período agrícola 2004/2005, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé), e na Linha Especial de Crédito (LEC) destinada à comercialização dos cafés arábica e robusta da safra 2004/2005."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3315"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-08"
 ementa: "Dispõe sobre alterações na linha de crédito destinada ao financiamento da estocagem de café do período agrícola 2004/2005, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé), e na Linha Especial de Crédito (LEC) destinada à comercialização dos cafés arábica e robusta da safra 2004/2005."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3315"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.315
 

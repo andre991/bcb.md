@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1059"
+id: "bcb:resolucao:1059"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1059"
 titulo: "Resolução Nº 1.059"
-data_publicacao: "1985-11-12"
+data: "1985-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "REDUCAO A ALIQUOTA ZERO DO IOF INCIDENTE SOBRE OPERACOES DE CAMBIO RELATIVAS A IMPORTACOES DE MAQUINAS, EQUIPAMENTOS, PECAS E COMPONENTES, SEM SIMILAR NACIONAL E DESTINADOS A PRODUCAO DE CAPSULAS GELATINOSAS PARA USO FARMACEUTICO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1059"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-11-12"
 ementa: "REDUCAO A ALIQUOTA ZERO DO IOF INCIDENTE SOBRE OPERACOES DE CAMBIO RELATIVAS A IMPORTACOES DE MAQUINAS, EQUIPAMENTOS, PECAS E COMPONENTES, SEM SIMILAR NACIONAL E DESTINADOS A PRODUCAO DE CAPSULAS GELATINOSAS PARA USO FARMACEUTICO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1059"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.059
 

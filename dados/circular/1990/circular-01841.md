@@ -1,15 +1,20 @@
 ---
-id: "circular-1841"
+id: "bcb:circular:1841"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1841"
 titulo: "Circular Nº 1.841"
-data_publicacao: "1990-11-12"
+data: "1990-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERACAO DO DEMONSTRATIVO PARA APURACAO DO LIMITE DE DEFICIENCIA EM CRUZADOS NOVOS - CIRCULAR 1663, DE 11/10/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1841"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-12"
 ementa: "ALTERACAO DO DEMONSTRATIVO PARA APURACAO DO LIMITE DE DEFICIENCIA EM CRUZADOS NOVOS - CIRCULAR 1663, DE 11/10/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1841"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.841
 

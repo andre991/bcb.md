@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39002"
+id: "bcb:comunicado:39002"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39002"
 titulo: "Comunicado N° 39.002"
-data_publicacao: "2022-08-11"
+data: "2022-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) Cooperativa de Crédito, Poupança e Investimento Vale do Piquiri Abcd – Sicredi Vale do Piquiri Abcd PR/SP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39002"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-08-11"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) Cooperativa de Crédito, Poupança e Investimento Vale do Piquiri Abcd – Sicredi Vale do Piquiri Abcd PR/SP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39002"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.002
 

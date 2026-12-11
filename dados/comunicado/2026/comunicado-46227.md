@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46227"
+id: "bcb:comunicado:46227"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46227"
 titulo: "Comunicado N° 46.227"
-data_publicacao: "2026-11-04"
+data: "2026-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga orientação aos auditores independentes sobre aspectos que requerem especial atenção na auditoria de demonstrações financeiras de instituições financeiras e entidades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46227"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-11-04"
 ementa: "Divulga orientação aos auditores independentes sobre aspectos que requerem especial atenção na auditoria de demonstrações financeiras de instituições financeiras e entidades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46227"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.227
 

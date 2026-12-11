@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19472"
+id: "bcb:comunicado:19472"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19472"
 titulo: "COMUNICADO N. 019472"
-data_publicacao: "2010-03-22"
+data: "2010-03-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga esclarecimento acerca do valor da exigibilidade adicional sobre depósitos disponibilizado em 20 de março de 2010."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19472"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-22"
 ementa: "Divulga esclarecimento acerca do valor da exigibilidade adicional sobre depósitos disponibilizado em 20 de março de 2010."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19472"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019472
 

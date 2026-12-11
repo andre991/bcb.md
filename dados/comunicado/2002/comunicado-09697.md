@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9697"
+id: "bcb:comunicado:9697"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9697"
 titulo: "COMUNICADO N. 009697"
-data_publicacao: "2002-07-03"
+data: "2002-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da realização e do registro contábil de operações compromissadas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9697"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-03"
 ementa: "Esclarece acerca da realização e do registro contábil de operações compromissadas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9697"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009697
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4248"
+id: "bcb:comunicado:4248"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4248"
 titulo: "COMUNICADO N. 004248"
-data_publicacao: "1994-10-26"
+data: "1994-10-26"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4248"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-26"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4248"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004248
 

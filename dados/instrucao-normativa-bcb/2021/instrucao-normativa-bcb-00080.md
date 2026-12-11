@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-80"
+id: "bcb:instrucao-normativa-bcb:80"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "80"
 titulo: "Instrução Normativa BCB N° 80"
-data_publicacao: "2021-02-23"
+data: "2021-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o leiaute do documento de código 1501 - Informações referentes às garantias constituídas sobre imóveis relativas a operações de crédito (ACNV1501), de que trata o art. 2º da Carta Circular nº 3.730, de 8 de outubro de 2015."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=80"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-02-23"
 ementa: "Altera o leiaute do documento de código 1501 - Informações referentes às garantias constituídas sobre imóveis relativas a operações de crédito (ACNV1501), de que trata o art. 2º da Carta Circular nº 3.730, de 8 de outubro de 2015."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=80"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 80
 

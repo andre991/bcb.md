@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25306"
+id: "bcb:comunicado:25306"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25306"
 titulo: "Comunicado Nº 25.306"
-data_publicacao: "2014-02-19"
+data: "2014-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre os riscos decorrentes da aquisição das chamadas \"moedas virtuais\" ou \"moedas criptografadas\" e da realização de transações com elas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25306"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-02-19"
 ementa: "Esclarece sobre os riscos decorrentes da aquisição das chamadas \"moedas virtuais\" ou \"moedas criptografadas\" e da realização de transações com elas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25306"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.306
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22760"
+id: "bcb:comunicado:22760"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22760"
 titulo: "Comunicado Nº 22.760"
-data_publicacao: "2012-07-25"
+data: "2012-07-25"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca do preenchimento do documento de código 2080 - Posição de Cotas e de Grupos de Operações de Consórcio - Bens Imovéis e Imóveis, de que tratam a Circular no. 3.394, de 9 de julho de 2008 e a Carta Circular no. 3.335, de 1o de agosto de 2008."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22760"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-07-25"
 ementa: "Esclarece acerca do preenchimento do documento de código 2080 - Posição de Cotas e de Grupos de Operações de Consórcio - Bens Imovéis e Imóveis, de que tratam a Circular no. 3.394, de 9 de julho de 2008 e a Carta Circular no. 3.335, de 1o de agosto de 2008."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22760"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.760
 

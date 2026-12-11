@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-365"
+id: "bcb:instrucao-normativa-bcb:365"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "365"
 titulo: "Instrução Normativa BCB N° 365"
-data_publicacao: "2023-03-28"
+data: "2023-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos para submissão ao Banco Central do Brasil de plano de adequação às obrigações para o exercício das modalidades de participação no Open Finance e para comunicação no caso de seu não cumprimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=365"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-03-28"
 ementa: "Estabelece os procedimentos para submissão ao Banco Central do Brasil de plano de adequação às obrigações para o exercício das modalidades de participação no Open Finance e para comunicação no caso de seu não cumprimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=365"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 365
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-614"
+id: "bcb:resolucao:614"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "614"
 titulo: "Resolução Nº 614"
-data_publicacao: "1980-05-08"
+data: "1980-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "ENCARGOS FINANCEIROS - VARIACAO DA TAXA DE CORRECAO MONETARIA DO CREDITO RURAL NAS OPERACOES DE INVESTIMENTO - ESTABELECE QUE, NOS CREDITOS DE INVESTIMENTOS, SOMENTE SE EFETUE O REAJUSTE DA TAXA DE CORRECAO MONETARIA, QUANDO HOUVER REDUCAO, LIBERANDO-SE O MUTUARIO DO RISCO DE ELEVACOES, A FIM DE LHE PERMITIR O PLANEJAMENTO DE SUAS ATIVIDADES, SEM O RECEIO DE ONUS INSUPORTAVEIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=614"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-05-08"
 ementa: "ENCARGOS FINANCEIROS - VARIACAO DA TAXA DE CORRECAO MONETARIA DO CREDITO RURAL NAS OPERACOES DE INVESTIMENTO - ESTABELECE QUE, NOS CREDITOS DE INVESTIMENTOS, SOMENTE SE EFETUE O REAJUSTE DA TAXA DE CORRECAO MONETARIA, QUANDO HOUVER REDUCAO, LIBERANDO-SE O MUTUARIO DO RISCO DE ELEVACOES, A FIM DE LHE PERMITIR O PLANEJAMENTO DE SUAS ATIVIDADES, SEM O RECEIO DE ONUS INSUPORTAVEIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=614"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 614
 

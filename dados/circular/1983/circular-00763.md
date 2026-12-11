@@ -1,15 +1,20 @@
 ---
-id: "circular-763"
+id: "bcb:circular:763"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "763"
 titulo: "Circular Nº 763"
-data_publicacao: "1983-02-28"
+data: "1983-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES DE INVESTIMENTO - CAPITAL ESTRANGEIRO - APLICACAO DAS NORMAS DE CONTABILIDADE INSTITUIDAS PELAS CIRCULARES 263, DE PELAS CIRCULARES 263, 10/07/75, 272, DE 30/09/75, 556, DE 23/07/80 E 623, DE 31/03/81 - NORMAS COMPLEMENTARES A RESOLUCAO 790, DE 11/01/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=763"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-02-28"
 ementa: "SOCIEDADES DE INVESTIMENTO - CAPITAL ESTRANGEIRO - APLICACAO DAS NORMAS DE CONTABILIDADE INSTITUIDAS PELAS CIRCULARES 263, DE PELAS CIRCULARES 263, 10/07/75, 272, DE 30/09/75, 556, DE 23/07/80 E 623, DE 31/03/81 - NORMAS COMPLEMENTARES A RESOLUCAO 790, DE 11/01/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=763"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 763
 

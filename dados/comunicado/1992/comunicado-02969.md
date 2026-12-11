@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2969"
+id: "bcb:comunicado:2969"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2969"
 titulo: "COMUNICADO N. 002969"
-data_publicacao: "1992-08-12"
+data: "1992-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TR PARA O MES DE AGOSTO DE 1992 E A TRD PARA OS DIAS 13, 14, 17, 18, 19, 20, 21, 24, 25, 26, 27, 28 E 31 DE AGOSTO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2969"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-08-12"
 ementa: "FIXA A TR PARA O MES DE AGOSTO DE 1992 E A TRD PARA OS DIAS 13, 14, 17, 18, 19, 20, 21, 24, 25, 26, 27, 28 E 31 DE AGOSTO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2969"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002969
 

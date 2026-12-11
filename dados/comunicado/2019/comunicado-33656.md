@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33656"
+id: "bcb:comunicado:33656"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33656"
 titulo: "Comunicado N° 33.656"
-data_publicacao: "2019-05-31"
+data: "2019-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as instituicoes participantes do sistema Bacen Jud 2.0 o calendario para homologacao da versao 1.10 do Layout dos arquivos trocados com as instituicoes participantes, com participação do Judiciario, e a data de implantacao em producao, em complemento ao Comunicado 33.481, de 29 de abril de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33656"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-05-31"
 ementa: "Divulga as instituicoes participantes do sistema Bacen Jud 2.0 o calendario para homologacao da versao 1.10 do Layout dos arquivos trocados com as instituicoes participantes, com participação do Judiciario, e a data de implantacao em producao, em complemento ao Comunicado 33.481, de 29 de abril de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33656"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.656
 

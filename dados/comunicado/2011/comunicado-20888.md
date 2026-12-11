@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20888"
+id: "bcb:comunicado:20888"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20888"
 titulo: "COMUNICADO N. 020888"
-data_publicacao: "2011-04-11"
+data: "2011-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados de Buritis - Sicoob Buritis."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20888"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-11"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados de Buritis - Sicoob Buritis."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20888"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020888
 

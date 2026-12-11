@@ -1,15 +1,20 @@
 ---
-id: "circular-1479"
+id: "bcb:circular:1479"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1479"
 titulo: "Circular Nº 1.479"
-data_publicacao: "1989-05-09"
+data: "1989-05-09"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas sobre concessão de financiamento habitacional por agentes financeiros do SFH."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1479"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-05-09"
 ementa: "Baixa normas sobre concessão de financiamento habitacional por agentes financeiros do SFH."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1479"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.479
 

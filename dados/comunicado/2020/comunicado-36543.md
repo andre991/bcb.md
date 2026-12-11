@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36543"
+id: "bcb:comunicado:36543"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36543"
 titulo: "Comunicado N° 36.543"
-data_publicacao: "2020-12-18"
+data: "2020-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as instituições financeiras sobre o funcionamento do Sistema de Operações de Crédito Rural e do Proagro no período de preparação para elaboração das Demonstrações Financeiras do Programa de Garantia da Atividade Agropecuária."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36543"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-18"
 ementa: "Comunica as instituições financeiras sobre o funcionamento do Sistema de Operações de Crédito Rural e do Proagro no período de preparação para elaboração das Demonstrações Financeiras do Programa de Garantia da Atividade Agropecuária."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36543"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.543
 

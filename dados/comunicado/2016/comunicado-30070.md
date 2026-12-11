@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30070"
+id: "bcb:comunicado:30070"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30070"
 titulo: "Comunicado N° 30.070"
-data_publicacao: "2016-10-25"
+data: "2016-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 22, 23 e 24 de outubro de 2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30070"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-10-25"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 22, 23 e 24 de outubro de 2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30070"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.070
 

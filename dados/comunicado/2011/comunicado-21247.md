@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21247"
+id: "bcb:comunicado:21247"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21247"
 titulo: "COMUNICADO N. 021247"
-data_publicacao: "2011-07-08"
+data: "2011-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Economia e Crédito Mútuo dos Comerciantes de Confecções do Vestuário da Costa Oeste do Estado do Paraná - Sicoob Credioeste PR (em transformação para Cooperativa de Crédito de Livre Admissão)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21247"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-07-08"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Economia e Crédito Mútuo dos Comerciantes de Confecções do Vestuário da Costa Oeste do Estado do Paraná - Sicoob Credioeste PR (em transformação para Cooperativa de Crédito de Livre Admissão)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21247"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021247
 

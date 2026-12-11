@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7327"
+id: "bcb:comunicado:7327"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7327"
 titulo: "COMUNICADO N. 007327"
-data_publicacao: "2000-02-29"
+data: "2000-02-29"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao de au- toridade judiciaria referente a ex- administrador do Banco do Estado do Amapa S.A. _ Em Liquidacao Ordinaria."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7327"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-02-29"
 ementa: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao de au- toridade judiciaria referente a ex- administrador do Banco do Estado do Amapa S.A. _ Em Liquidacao Ordinaria."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7327"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007327
 

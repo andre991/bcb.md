@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29615"
+id: "bcb:comunicado:29615"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29615"
 titulo: "Comunicado N° 29.615"
-data_publicacao: "2016-06-20"
+data: "2016-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Ubs Brasil Corretora de Câmbio, Títulos e Valores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29615"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-06-20"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Ubs Brasil Corretora de Câmbio, Títulos e Valores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29615"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.615
 

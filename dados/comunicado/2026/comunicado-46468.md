@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46468"
+id: "bcb:comunicado:46468"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46468"
 titulo: "Comunicado N° 46.468"
-data_publicacao: "2026-12-09"
+data: "2026-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a atualização do Sistema Gerenciador de Séries Temporais (SGS), com novo serviço de dados no padrão OData e desativação do serviço web SOAP"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46468"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-12-09"
 ementa: "Comunica a atualização do Sistema Gerenciador de Séries Temporais (SGS), com novo serviço de dados no padrão OData e desativação do serviço web SOAP"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46468"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.468
 

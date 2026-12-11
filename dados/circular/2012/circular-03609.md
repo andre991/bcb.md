@@ -1,15 +1,20 @@
 ---
-id: "circular-3609"
+id: "bcb:circular:3609"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3609"
 titulo: "Circular Nº 3.609"
-data_publicacao: "2012-09-14"
+data: "2012-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.144, 14 de agosto de 2002, que trata da exigibilidade adicional sobre depósitos, e a Circular nº 3.569, de 22 de dezembro de 2011, que redefine e consolida as regras do recolhimento compulsório sobre recursos a prazo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3609"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-09-14"
 ementa: "Altera a Circular nº 3.144, 14 de agosto de 2002, que trata da exigibilidade adicional sobre depósitos, e a Circular nº 3.569, de 22 de dezembro de 2011, que redefine e consolida as regras do recolhimento compulsório sobre recursos a prazo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3609"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.609
 

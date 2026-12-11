@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25281"
+id: "bcb:comunicado:25281"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25281"
 titulo: "Comunicado Nº 25.281"
-data_publicacao: "2014-02-14"
+data: "2014-02-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Citibank S.A., Citibank Leasing S.A. - Arrendamento Mercantil, Citibank Distribuidora de Títulos e Valores Mobiliários S.A. e Citigroup Global Markets Brasil, Corretora de Câmbio, Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25281"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-02-14"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Citibank S.A., Citibank Leasing S.A. - Arrendamento Mercantil, Citibank Distribuidora de Títulos e Valores Mobiliários S.A. e Citigroup Global Markets Brasil, Corretora de Câmbio, Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25281"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.281
 

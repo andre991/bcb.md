@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24284"
+id: "bcb:comunicado:24284"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24284"
 titulo: "Comunicado Nº 24.284"
-data_publicacao: "2013-08-02"
+data: "2013-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e às bolsas de valores a decretação de liquidação extrajudicial das instituições Banco Rural S.A., Banco Rural de Investimentos S.A., Banco Mais S.A., Rural Distribuidora de Títulos e Valores Mobiliários S.A. e Banco Simples S.A. ; a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e ex-administradores (diretores e membros do conselho de administração)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24284"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-08-02"
 ementa: "Comunica às instituições financeiras e às bolsas de valores a decretação de liquidação extrajudicial das instituições Banco Rural S.A., Banco Rural de Investimentos S.A., Banco Mais S.A., Rural Distribuidora de Títulos e Valores Mobiliários S.A. e Banco Simples S.A. ; a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e ex-administradores (diretores e membros do conselho de administração)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24284"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.284
 

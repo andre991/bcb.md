@@ -1,15 +1,20 @@
 ---
-id: "resolucao-653"
+id: "bcb:resolucao:653"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "653"
 titulo: "Resolução Nº 653"
-data_publicacao: "1980-12-17"
+data: "1980-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "AGENCIAS BANCARIAS - REGULAMENTACAO DA INSTALACAO E TRANSFERENCIA - REFORMULACAO DAS NORMAS EM VIGOR - ALTERACAO DO MINI - REVOGACAO DA RESOLUCAO 430, DE 23/07/77 E 490, DE 14/09/78."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=653"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-12-17"
 ementa: "AGENCIAS BANCARIAS - REGULAMENTACAO DA INSTALACAO E TRANSFERENCIA - REFORMULACAO DAS NORMAS EM VIGOR - ALTERACAO DO MINI - REVOGACAO DA RESOLUCAO 430, DE 23/07/77 E 490, DE 14/09/78."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=653"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 653
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22604"
+id: "bcb:comunicado:22604"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22604"
 titulo: "Comunicado Nº 22.604"
-data_publicacao: "2012-06-11"
+data: "2012-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o valor da Unidade Padrão de Capital (UPC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22604"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-11"
 ementa: "Divulga o valor da Unidade Padrão de Capital (UPC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22604"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.604
 

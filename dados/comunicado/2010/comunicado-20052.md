@@ -1,14 +1,18 @@
 ---
-id: "comunicado-20052"
+id: "bcb:comunicado:20052"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20052"
 titulo: "COMUNICADO N. 020052"
-data_publicacao: "2010-08-23"
+data: "2010-08-23"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20052"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-23"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20052"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020052
 

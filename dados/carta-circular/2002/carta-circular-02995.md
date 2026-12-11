@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2995"
+id: "bcb:carta-circular:2995"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2995"
 titulo: "Carta Circular Nº 2.995"
-data_publicacao: "2002-01-22"
+data: "2002-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca dos procedimentos a serem observados para a informacao dos saldos das contas de resultado na elaboracao do Consolidado Economico-Financeiro - Conef."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2995"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-22"
 ementa: "Esclarece acerca dos procedimentos a serem observados para a informacao dos saldos das contas de resultado na elaboracao do Consolidado Economico-Financeiro - Conef."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2995"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.995
 

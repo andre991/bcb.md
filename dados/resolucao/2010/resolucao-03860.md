@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3860"
+id: "bcb:resolucao:3860"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3860"
 titulo: "Resolução Nº 3.860"
-data_publicacao: "2010-05-27"
+data: "2010-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a inclusão das parcelas das operações de crédito de investimento efetuadas com recursos do FAT/BNDES vencidas entre 1º de julho de 2009 e 1º de março de 2010 entre as passíveis de prorrogação nas condições estabelecidas pela Resolução nº 3.772, de 26 de agosto de 2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3860"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-27"
 ementa: "Autoriza a inclusão das parcelas das operações de crédito de investimento efetuadas com recursos do FAT/BNDES vencidas entre 1º de julho de 2009 e 1º de março de 2010 entre as passíveis de prorrogação nas condições estabelecidas pela Resolução nº 3.772, de 26 de agosto de 2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3860"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.860
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3016"
+id: "bcb:comunicado:3016"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3016"
 titulo: "COMUNICADO N. 003016"
-data_publicacao: "1992-09-15"
+data: "1992-09-15"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3016"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-15"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3016"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003016
 

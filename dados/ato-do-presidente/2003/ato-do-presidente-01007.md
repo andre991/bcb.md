@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1007"
+id: "bcb:ato-do-presidente:1007"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1007"
 titulo: "ATO-PRESI N. 001007"
-data_publicacao: "2003-02-27"
+data: "2003-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da empresa ADMINISTRADORA DE CONSÓRCIO ELDORADO LTDA. (CNPJ 29.225.166/0001-98), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1007"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-02-27"
 ementa: "I - decretar a liquidação extrajudicial da empresa ADMINISTRADORA DE CONSÓRCIO ELDORADO LTDA. (CNPJ 29.225.166/0001-98), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1007"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001007
 

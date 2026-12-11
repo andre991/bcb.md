@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1935"
+id: "bcb:resolucao:1935"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1935"
 titulo: "Resolução Nº 1.935"
-data_publicacao: "1992-06-30"
+data: "1992-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "AUTORIZA AS SOCIEDADES, OS FUNDOS E AS CARTEIRAS DE INVESTIMENTO REGULAMENTADOS PELAS RESOLUÇÕES NºS 1.289, DE 20.03.87, E 1.832, DE 31.05.91, A REALIZAREM OPERAÇÕES NOS MERCADOS DE OPÇÕES E FUTUROS REFERENCIADOS EM VALORES MOBILIÁRIOS, TAXAS DE JUROS E CÂMBIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1935"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-06-30"
 ementa: "AUTORIZA AS SOCIEDADES, OS FUNDOS E AS CARTEIRAS DE INVESTIMENTO REGULAMENTADOS PELAS RESOLUÇÕES NºS 1.289, DE 20.03.87, E 1.832, DE 31.05.91, A REALIZAREM OPERAÇÕES NOS MERCADOS DE OPÇÕES E FUTUROS REFERENCIADOS EM VALORES MOBILIÁRIOS, TAXAS DE JUROS E CÂMBIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1935"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.935
 

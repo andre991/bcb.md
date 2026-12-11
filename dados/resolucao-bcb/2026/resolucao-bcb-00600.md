@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-600"
+id: "bcb:resolucao-bcb:600"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "600"
 titulo: "Resolução BCB N° 600"
-data_publicacao: "2026-10-14"
+data: "2026-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga a Resolução BCB nº 297, de 2 de março de 2023, que dispõe sobre a transferência de fundos por meio de Documento de Crédito – DOC e de Transferência Especial de Crédito – TEC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=600"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-10-14"
 ementa: "Revoga a Resolução BCB nº 297, de 2 de março de 2023, que dispõe sobre a transferência de fundos por meio de Documento de Crédito – DOC e de Transferência Especial de Crédito – TEC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=600"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 600
 

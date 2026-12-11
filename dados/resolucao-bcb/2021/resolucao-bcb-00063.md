@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-63"
+id: "bcb:resolucao-bcb:63"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "63"
 titulo: "Resolução BCB N° 63"
-data_publicacao: "2021-01-21"
+data: "2021-01-21"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece o procedimento de consulta ao Banco Central do Brasil, pelas instituições financeiras, de dados relativos ao valor total agregado de recebíveis de arranjos de pagamento liquidados de forma centralizada."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=63"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-01-21"
 ementa: "Estabelece o procedimento de consulta ao Banco Central do Brasil, pelas instituições financeiras, de dados relativos ao valor total agregado de recebíveis de arranjos de pagamento liquidados de forma centralizada."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=63"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 63
 

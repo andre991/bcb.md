@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-80"
+id: "bcb:ato-de-diretor:80"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "80"
 titulo: "ATO-DE-DIRETOR N. 000080"
-data_publicacao: "1998-01-19"
+data: "1998-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido na ANDORFATO ASSESSORIA FINANCEIRA LTDA. (CGC n. 44.423.333/0001-07), em liquidacao extrajudicial, com sede em Araca- tuba (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=80"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-01-19"
 ementa: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido na ANDORFATO ASSESSORIA FINANCEIRA LTDA. (CGC n. 44.423.333/0001-07), em liquidacao extrajudicial, com sede em Araca- tuba (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=80"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000080
 

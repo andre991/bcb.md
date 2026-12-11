@@ -1,15 +1,20 @@
 ---
-id: "resolucao-875"
+id: "bcb:resolucao:875"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "875"
 titulo: "Resolução Nº 875"
-data_publicacao: "1983-12-20"
+data: "1983-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "MEIO CIRCULANTE - RECOLHIMENTO DAS CEDULAS E MOEDAS - PERDA DO PODER LIBERATORIO DAS CEDULAS, A PARTIR DE 01/07/84, DA LINHA EM EXTINCAO, DOS VALORES DE CR$1,00 (UM CRUZEIRO), CR$5,00 (CINCO CRUZEIROS), CR$10,00 (DEZ CRUZEIROS) E CR$50,00 (CINQUENTA CRUZEIROS)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=875"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-12-20"
 ementa: "MEIO CIRCULANTE - RECOLHIMENTO DAS CEDULAS E MOEDAS - PERDA DO PODER LIBERATORIO DAS CEDULAS, A PARTIR DE 01/07/84, DA LINHA EM EXTINCAO, DOS VALORES DE CR$1,00 (UM CRUZEIRO), CR$5,00 (CINCO CRUZEIROS), CR$10,00 (DEZ CRUZEIROS) E CR$50,00 (CINQUENTA CRUZEIROS)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=875"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 875
 

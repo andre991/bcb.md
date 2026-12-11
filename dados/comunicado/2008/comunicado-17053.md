@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17053"
+id: "bcb:comunicado:17053"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17053"
 titulo: "COMUNICADO N. 017053"
-data_publicacao: "2008-06-26"
+data: "2008-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica o endereço eletrônico para consulta das séries associadas aos parâmetros utilizados nos cálculos da parcela referente ao risco das operações sujeitas à variação de taxas de juros PJUR (Resolução 3.490/07)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17053"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-06-26"
 ementa: "Comunica o endereço eletrônico para consulta das séries associadas aos parâmetros utilizados nos cálculos da parcela referente ao risco das operações sujeitas à variação de taxas de juros PJUR (Resolução 3.490/07)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17053"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017053
 

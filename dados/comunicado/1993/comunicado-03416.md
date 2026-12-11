@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3416"
+id: "bcb:comunicado:3416"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3416"
 titulo: "COMUNICADO N. 003416"
-data_publicacao: "1993-07-20"
+data: "1993-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "RESTABELECE A POSSIBILIDADE DE CURSO SOB O SISTEMA DE CONVENIOS DE PAGAMEN- TOS E CREDITOS RECIPROCOS DOS INSTRU- MENTOS DE PAGAMENTO EMITIDOS PELA REPU- BLICA DOMINICANA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3416"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-20"
 ementa: "RESTABELECE A POSSIBILIDADE DE CURSO SOB O SISTEMA DE CONVENIOS DE PAGAMEN- TOS E CREDITOS RECIPROCOS DOS INSTRU- MENTOS DE PAGAMENTO EMITIDOS PELA REPU- BLICA DOMINICANA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3416"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003416
 

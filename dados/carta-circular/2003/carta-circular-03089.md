@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3089"
+id: "bcb:carta-circular:3089"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3089"
 titulo: "Carta Circular Nº 3.089"
-data_publicacao: "2003-02-28"
+data: "2003-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Libera módulos do Sistema de Informações sobre Entidades de Interesse do Banco Central Unicad."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3089"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-02-28"
 ementa: "Libera módulos do Sistema de Informações sobre Entidades de Interesse do Banco Central Unicad."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3089"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.089
 

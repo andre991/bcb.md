@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46228"
+id: "bcb:comunicado:46228"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46228"
 titulo: "Comunicado N° 46.228"
-data_publicacao: "2026-11-04"
+data: "2026-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/12/2026"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46228"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-11-04"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/12/2026"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46228"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.228
 

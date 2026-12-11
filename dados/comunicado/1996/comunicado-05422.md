@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5422"
+id: "bcb:comunicado:5422"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5422"
 titulo: "COMUNICADO N. 005422"
-data_publicacao: "1996-12-19"
+data: "1996-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Designa substituto de Liquidante, por motivo de ferias regulamenta- res."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5422"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-19"
 ementa: "Designa substituto de Liquidante, por motivo de ferias regulamenta- res."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5422"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005422
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40171"
+id: "bcb:comunicado:40171"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40171"
 titulo: "Comunicado N° 40.171"
-data_publicacao: "2023-05-16"
+data: "2023-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40171"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-05-16"
 ementa: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40171"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.171
 

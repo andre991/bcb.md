@@ -1,15 +1,20 @@
 ---
-id: "circular-959"
+id: "bcb:circular:959"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "959"
 titulo: "Circular Nº 959"
-data_publicacao: "1985-09-26"
+data: "1985-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO CONTABIL DOS BANCOS DE INVESTIMENTO (COBIN) - REEDICAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=959"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-09-26"
 ementa: "PLANO CONTABIL DOS BANCOS DE INVESTIMENTO (COBIN) - REEDICAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=959"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 959
 

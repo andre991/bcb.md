@@ -1,15 +1,20 @@
 ---
-id: "resolucao-683"
+id: "bcb:resolucao:683"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "683"
 titulo: "Resolução Nº 683"
-data_publicacao: "1981-03-05"
+data: "1981-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO CAMBIO E SEGURO SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF), NO QUE DIZ RESPEITO AS OPERACOES DE CAMBIO REFERENTES AO PAGAMENTO DE IMPORTACOES DE MERCADORIAS SOB A EGIDE DA ALALC ALADI - REDUCAO DE ALIQUOTA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=683"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-03-05"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO CAMBIO E SEGURO SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF), NO QUE DIZ RESPEITO AS OPERACOES DE CAMBIO REFERENTES AO PAGAMENTO DE IMPORTACOES DE MERCADORIAS SOB A EGIDE DA ALALC ALADI - REDUCAO DE ALIQUOTA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=683"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 683
 

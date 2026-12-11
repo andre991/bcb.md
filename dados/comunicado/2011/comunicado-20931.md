@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20931"
+id: "bcb:comunicado:20931"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20931"
 titulo: "COMUNICADO N. 020931"
-data_publicacao: "2011-04-19"
+data: "2011-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Mercantil do Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20931"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-19"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Mercantil do Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20931"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020931
 

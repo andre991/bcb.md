@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-629"
+id: "bcb:ato-de-diretor:629"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "629"
 titulo: "Ato de Diretor N° 629"
-data_publicacao: "2018-04-16"
+data: "2018-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta o encerramento da liquidação extrajudicial da Lojicred Financeira S/A Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=629"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-04-16"
 ementa: "Decreta o encerramento da liquidação extrajudicial da Lojicred Financeira S/A Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=629"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 629
 

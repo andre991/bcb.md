@@ -1,15 +1,20 @@
 ---
-id: "circular-1807"
+id: "bcb:circular:1807"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1807"
 titulo: "Circular Nº 1.807"
-data_publicacao: "1990-09-03"
+data: "1990-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "CONTINGENCIAMENTO DO CREDITO AO CONSUMIDOR E DE CREDITO PESSOAL, INCLUSIVE SOB A FORMA DE CREDITO ROTATIVO, PRATICADO COM PESSOA FISICA - NORMAS COMPLEMENTARES A RESOLUCAO 1715, DE 29/05/90 - AMPLIACAO DOS LIMITES DE UMA VEZ E MEIA PARA DUAS VEZES E DE 50% PARA UMA VEZ O PATRIMONIO LIQUIDO AJUSTADO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1807"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-03"
 ementa: "CONTINGENCIAMENTO DO CREDITO AO CONSUMIDOR E DE CREDITO PESSOAL, INCLUSIVE SOB A FORMA DE CREDITO ROTATIVO, PRATICADO COM PESSOA FISICA - NORMAS COMPLEMENTARES A RESOLUCAO 1715, DE 29/05/90 - AMPLIACAO DOS LIMITES DE UMA VEZ E MEIA PARA DUAS VEZES E DE 50% PARA UMA VEZ O PATRIMONIO LIQUIDO AJUSTADO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1807"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.807
 

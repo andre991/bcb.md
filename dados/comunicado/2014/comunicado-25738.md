@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25738"
+id: "bcb:comunicado:25738"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25738"
 titulo: "Comunicado Nº 25.738"
-data_publicacao: "2014-04-30"
+data: "2014-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Société Générale Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25738"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-30"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Société Générale Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25738"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.738
 

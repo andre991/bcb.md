@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3706"
+id: "bcb:carta-circular:3706"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3706"
 titulo: "Carta Circular Nº 3.706"
-data_publicacao: "2015-05-05"
+data: "2015-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos para a remessa de informações sobre a apuração da Razão de Alavancagem (RA), de que trata a Circular nº 3.748, de 27 de fevereiro de 2015, e altera as Instruções de preenchimento do documento de código 2061 - Demonstrativo de Limites Operacionais (DLO) e a Carta Circular nº 3.663, de 27 de junho de 2014."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3706"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-05"
 ementa: "Dispõe sobre os procedimentos para a remessa de informações sobre a apuração da Razão de Alavancagem (RA), de que trata a Circular nº 3.748, de 27 de fevereiro de 2015, e altera as Instruções de preenchimento do documento de código 2061 - Demonstrativo de Limites Operacionais (DLO) e a Carta Circular nº 3.663, de 27 de junho de 2014."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3706"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.706
 

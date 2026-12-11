@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25382"
+id: "bcb:comunicado:25382"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25382"
 titulo: "Comunicado Nº 25.382"
-data_publicacao: "2014-03-06"
+data: "2014-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados Sul Catarinense - SICOOB Credisulca SC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25382"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-03-06"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados Sul Catarinense - SICOOB Credisulca SC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25382"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.382
 

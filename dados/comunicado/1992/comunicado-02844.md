@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2844"
+id: "bcb:comunicado:2844"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2844"
 titulo: "COMUNICADO N. 002844"
-data_publicacao: "1992-05-28"
+data: "1992-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "LANCAMENTO E COMERCIALIZACAO DE MOEDA COMEMORATIVA (\"MEIO AMBIENTE E DESENVOLVIMENTO\") __________________________________"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2844"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-05-28"
 ementa: "LANCAMENTO E COMERCIALIZACAO DE MOEDA COMEMORATIVA (\"MEIO AMBIENTE E DESENVOLVIMENTO\") __________________________________"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2844"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002844
 

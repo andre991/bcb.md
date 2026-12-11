@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2413"
+id: "bcb:carta-circular:2413"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2413"
 titulo: "Carta Circular Nº 2.413"
-data_publicacao: "1993-10-01"
+data: "1993-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da utilizacao de operacoes de financiamento habitacional como lastro dos Depositos Especiais Remunerados."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2413"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-10-01"
 ementa: "Esclarece acerca da utilizacao de operacoes de financiamento habitacional como lastro dos Depositos Especiais Remunerados."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2413"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.413
 

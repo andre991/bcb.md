@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2488"
+id: "bcb:resolucao:2488"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2488"
 titulo: "Resolução Nº 2.488"
-data_publicacao: "1998-04-30"
+data: "1998-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre operações vedadas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2488"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-04-30"
 ementa: "Dispõe sobre operações vedadas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2488"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.488
 

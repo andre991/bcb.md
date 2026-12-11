@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1022"
+id: "bcb:resolucao:1022"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1022"
 titulo: "Resolução Nº 1.022"
-data_publicacao: "1985-06-05"
+data: "1985-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDOS MUTUOS DE INVESTIMENTO - FLEXIBILIZACAO DAS NORMAS EM VIGOR. CONSTITUICAO E FUNCIONAMENTO DOS FUNDOS MUTUOS DE INVESTIMENTO SOB A FORMA DE CONDOMINIO ABERTO. O VOTO BCB 313/85 FOI ALTERADO PELA COBAN E PELA COMEC E ANEXADO AO BCB 331/85. ESTE VOTO SUBSTITUIU O CMN 084/85 E O CMN 145/85 - REVOGACAO DAS RESOLUCOES 961, DE 12/09/84 E 966, DE 17/09/84."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1022"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-06-05"
 ementa: "FUNDOS MUTUOS DE INVESTIMENTO - FLEXIBILIZACAO DAS NORMAS EM VIGOR. CONSTITUICAO E FUNCIONAMENTO DOS FUNDOS MUTUOS DE INVESTIMENTO SOB A FORMA DE CONDOMINIO ABERTO. O VOTO BCB 313/85 FOI ALTERADO PELA COBAN E PELA COMEC E ANEXADO AO BCB 331/85. ESTE VOTO SUBSTITUIU O CMN 084/85 E O CMN 145/85 - REVOGACAO DAS RESOLUCOES 961, DE 12/09/84 E 966, DE 17/09/84."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1022"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.022
 

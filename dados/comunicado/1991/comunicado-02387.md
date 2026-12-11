@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2387"
+id: "bcb:comunicado:2387"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2387"
 titulo: "COMUNICADO N. 002387"
-data_publicacao: "1991-05-07"
+data: "1991-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "RESTRICOES CAMBIAIS - CONFLITO IRA- QUE/KWAITE - LEVANTAMENTO DE SANCOES CONTRA O KWAITE."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2387"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-07"
 ementa: "RESTRICOES CAMBIAIS - CONFLITO IRA- QUE/KWAITE - LEVANTAMENTO DE SANCOES CONTRA O KWAITE."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2387"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002387
 

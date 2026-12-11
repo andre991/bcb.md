@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2627"
+id: "bcb:carta-circular:2627"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2627"
 titulo: "Carta Circular Nº 2.627"
-data_publicacao: "1996-02-28"
+data: "1996-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca de procedimentos relativos a investimentos estrangeiros realizados ao amparo do Regulamento Anexo V a Resolucao n. 1.289, de 20.03.87 \"Depositary Receipts\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2627"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-28"
 ementa: "Esclarece acerca de procedimentos relativos a investimentos estrangeiros realizados ao amparo do Regulamento Anexo V a Resolucao n. 1.289, de 20.03.87 \"Depositary Receipts\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2627"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.627
 

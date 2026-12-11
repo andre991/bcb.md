@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-978"
+id: "bcb:ato-do-presidente:978"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "978"
 titulo: "ATO-PRESI N. 000978"
-data_publicacao: "2002-08-01"
+data: "2002-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da RODOLAR ADMINISTRADORA DE CONSÓRCIO LTDA. (CNPJ 88.231.444/0001-89), com sede em Santa Cruz do Sul (RS);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=978"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-01"
 ementa: "I - decretar a liquidação extrajudicial da RODOLAR ADMINISTRADORA DE CONSÓRCIO LTDA. (CNPJ 88.231.444/0001-89), com sede em Santa Cruz do Sul (RS);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=978"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000978
 

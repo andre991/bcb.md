@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2362"
+id: "bcb:comunicado:2362"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2362"
 titulo: "COMUNICADO N. 002362"
-data_publicacao: "1991-04-12"
+data: "1991-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE AS OPERACOES DE TRANS- FERENCIA DOS DEPOSITOS INTERFINANCEIROS DE QUE TRATA A CIRCULAR N. 1.906, DE 27.02.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2362"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-12"
 ementa: "ESCLARECE SOBRE AS OPERACOES DE TRANS- FERENCIA DOS DEPOSITOS INTERFINANCEIROS DE QUE TRATA A CIRCULAR N. 1.906, DE 27.02.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2362"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002362
 

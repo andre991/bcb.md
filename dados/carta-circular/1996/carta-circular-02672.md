@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2672"
+id: "bcb:carta-circular:2672"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2672"
 titulo: "Carta Circular Nº 2.672"
-data_publicacao: "1996-07-23"
+data: "1996-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca do disposto no art. 2. da Resolucao n. 2.097, de 27.07.94, e no art. 2. da Resolucao n. 2.171, de 30.06.95 - taxa media dos CDB/RDB para fins de calculo da TR e da TBF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2672"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-07-23"
 ementa: "Esclarece acerca do disposto no art. 2. da Resolucao n. 2.097, de 27.07.94, e no art. 2. da Resolucao n. 2.171, de 30.06.95 - taxa media dos CDB/RDB para fins de calculo da TR e da TBF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2672"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.672
 

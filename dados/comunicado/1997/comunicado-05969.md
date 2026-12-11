@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5969"
+id: "bcb:comunicado:5969"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5969"
 titulo: "COMUNICADO N. 005969"
-data_publicacao: "1997-12-24"
+data: "1997-12-24"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financei- ras e Bolsas de Valores a decreta- cao da liquidacao extrajudicial da COOPERATIVA DE CREDITO RURAL DE ARACAJU LTDA., a nomeacao do res- pectivo liquidante e a incidencia do gravame de indisponibilidade sobre os bens dos ex-administrado- res."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5969"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-24"
 ementa: "Comunica as Instituicoes Financei- ras e Bolsas de Valores a decreta- cao da liquidacao extrajudicial da COOPERATIVA DE CREDITO RURAL DE ARACAJU LTDA., a nomeacao do res- pectivo liquidante e a incidencia do gravame de indisponibilidade sobre os bens dos ex-administrado- res."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5969"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005969
 

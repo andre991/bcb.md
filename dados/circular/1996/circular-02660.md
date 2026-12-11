@@ -1,15 +1,20 @@
 ---
-id: "circular-2660"
+id: "bcb:circular:2660"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2660"
 titulo: "Circular Nº 2.660"
-data_publicacao: "1996-02-08"
+data: "1996-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece as modalidades de aplicação de recursos captados ao amparo da Resolução nº 63/67."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2660"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-08"
 ementa: "Estabelece as modalidades de aplicação de recursos captados ao amparo da Resolução nº 63/67."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2660"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.660
 

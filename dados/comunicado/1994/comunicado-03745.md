@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3745"
+id: "bcb:comunicado:3745"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3745"
 titulo: "COMUNICADO N. 003745"
-data_publicacao: "1994-03-02"
+data: "1994-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 26, 27 E 28 DE FEVEREIRO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3745"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-02"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 26, 27 E 28 DE FEVEREIRO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3745"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003745
 

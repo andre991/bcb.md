@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23908"
+id: "bcb:comunicado:23908"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23908"
 titulo: "Comunicado Nº 23.908"
-data_publicacao: "2013-05-08"
+data: "2013-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração na Cooperativa de Economia e Crédito Mútuo dos Comerciantes de Confecções de Montes Claros Ltda. - Sicoob Credimontes."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23908"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-08"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração na Cooperativa de Economia e Crédito Mútuo dos Comerciantes de Confecções de Montes Claros Ltda. - Sicoob Credimontes."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23908"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.908
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44640"
+id: "bcb:comunicado:44640"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44640"
 titulo: "Comunicado N° 44.640"
-data_publicacao: "2026-01-30"
+data: "2026-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga designação de substituto de liquidante e de administrador especial, por motivo de afastamento temporário do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44640"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-01-30"
 ementa: "Divulga designação de substituto de liquidante e de administrador especial, por motivo de afastamento temporário do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44640"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.640
 

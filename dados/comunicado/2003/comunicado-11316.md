@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11316"
+id: "bcb:comunicado:11316"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11316"
 titulo: "COMUNICADO N. 011316"
-data_publicacao: "2003-08-18"
+data: "2003-08-18"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a incidência da indisponibilidade sobre os bens de ex- administradora da Acauã Administradora de Consórcio S/C Ltda. - Em liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11316"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-08-18"
 ementa: "Comunica às instituições financeiras e bolsas de valores a incidência da indisponibilidade sobre os bens de ex- administradora da Acauã Administradora de Consórcio S/C Ltda. - Em liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11316"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011316
 

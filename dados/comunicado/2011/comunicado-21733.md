@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21733"
+id: "bcb:comunicado:21733"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21733"
 titulo: "COMUNICADO N. 021733"
-data_publicacao: "2011-11-28"
+data: "2011-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Mútuo dos Confeccionistas do Vestuário da Região Sul Catarinense - Sicredi Extremo Sul SC, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21733"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-11-28"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Mútuo dos Confeccionistas do Vestuário da Região Sul Catarinense - Sicredi Extremo Sul SC, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21733"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021733
 

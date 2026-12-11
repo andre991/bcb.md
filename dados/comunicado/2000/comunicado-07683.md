@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7683"
+id: "bcb:comunicado:7683"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7683"
 titulo: "COMUNICADO N. 007683"
-data_publicacao: "2000-07-11"
+data: "2000-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 08, 09 e 10 de julho de 2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7683"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-07-11"
 ementa: "Divulga as Taxas Basicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 08, 09 e 10 de julho de 2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7683"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007683
 

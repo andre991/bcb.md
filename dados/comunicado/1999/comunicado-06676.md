@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6676"
+id: "bcb:comunicado:6676"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6676"
 titulo: "COMUNICADO N. 006676"
-data_publicacao: "1999-03-31"
+data: "1999-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao de autoridade judiciaria referente a ex- administradores da Comind Financeira S.A. _ Credito Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6676"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-31"
 ementa: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao de autoridade judiciaria referente a ex- administradores da Comind Financeira S.A. _ Credito Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6676"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006676
 

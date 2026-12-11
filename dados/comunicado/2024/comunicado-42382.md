@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42382"
+id: "bcb:comunicado:42382"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42382"
 titulo: "Comunicado N° 42.382"
-data_publicacao: "2024-11-07"
+data: "2024-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica atualização na versão 5.09 do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42382"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-11-07"
 ementa: "Comunica atualização na versão 5.09 do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42382"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.382
 

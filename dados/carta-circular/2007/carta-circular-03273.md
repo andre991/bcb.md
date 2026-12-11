@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3273"
+id: "bcb:carta-circular:3273"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3273"
 titulo: "Carta Circular Nº 3.273"
-data_publicacao: "2007-04-24"
+data: "2007-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "Cria rubricas no Cosif para registro de informações sobre o cálculo de limites operacionais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3273"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-04-24"
 ementa: "Cria rubricas no Cosif para registro de informações sobre o cálculo de limites operacionais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3273"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.273
 

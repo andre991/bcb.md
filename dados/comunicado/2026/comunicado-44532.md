@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44532"
+id: "bcb:comunicado:44532"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44532"
 titulo: "Comunicado N° 44.532"
-data_publicacao: "2026-01-14"
+data: "2026-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44532"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-01-14"
 ementa: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44532"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.532
 

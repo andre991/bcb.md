@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3500"
+id: "bcb:comunicado:3500"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3500"
 titulo: "COMUNICADO N. 003500"
-data_publicacao: "1993-09-09"
+data: "1993-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a suspensao do impedimento pa- ra a pratica de operacoes de credito rural e agroindustrial, na forma do MCR 1-6-12 e MCA 1-4-12."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3500"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-09-09"
 ementa: "Comunica a suspensao do impedimento pa- ra a pratica de operacoes de credito rural e agroindustrial, na forma do MCR 1-6-12 e MCA 1-4-12."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3500"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003500
 

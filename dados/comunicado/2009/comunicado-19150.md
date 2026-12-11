@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19150"
+id: "bcb:comunicado:19150"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19150"
 titulo: "COMUNICADO N. 019150"
-data_publicacao: "2009-12-07"
+data: "2009-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Itaú Corretora de Valores S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19150"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-07"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Itaú Corretora de Valores S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19150"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019150
 

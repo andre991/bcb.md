@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20174"
+id: "bcb:comunicado:20174"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20174"
 titulo: "COMUNICADO N. 020174"
-data_publicacao: "2010-09-28"
+data: "2010-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco do Estado do Pará S.A. (BANPARÁ)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20174"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-09-28"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco do Estado do Pará S.A. (BANPARÁ)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20174"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020174
 

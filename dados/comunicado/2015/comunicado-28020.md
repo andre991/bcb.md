@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28020"
+id: "bcb:comunicado:28020"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28020"
 titulo: "Comunicado Nº 28.020"
-data_publicacao: "2015-06-15"
+data: "2015-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 23 de junho de 2015, a autorização para operar no mercado de câmbio detida pela Martinelli e Godinho Viagens e Turismo Eireli - ME perderá a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28020"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-06-15"
 ementa: "Divulga que, em 23 de junho de 2015, a autorização para operar no mercado de câmbio detida pela Martinelli e Godinho Viagens e Turismo Eireli - ME perderá a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28020"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.020
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3503"
+id: "bcb:carta-circular:3503"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3503"
 titulo: "Carta Circular Nº 3.503"
-data_publicacao: "2011-04-29"
+data: "2011-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga e presta esclarecimentos sobre códigos de operações de transferência de títulos, sem contrapartida financeira, no Sistema Especial de Liquidação e de Custódia - Selic."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3503"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-29"
 ementa: "Divulga e presta esclarecimentos sobre códigos de operações de transferência de títulos, sem contrapartida financeira, no Sistema Especial de Liquidação e de Custódia - Selic."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3503"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.503
 

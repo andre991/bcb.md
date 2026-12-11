@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2474"
+id: "bcb:carta-circular:2474"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2474"
 titulo: "Carta Circular Nº 2.474"
-data_publicacao: "1994-07-08"
+data: "1994-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo de vigencia do valorlimite extraordinario dos cheques trocados nas sessoes especificas do Servico de Compensacao de Cheques e Outros Papeis (SCCOP)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2474"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-08"
 ementa: "Prorroga o prazo de vigencia do valorlimite extraordinario dos cheques trocados nas sessoes especificas do Servico de Compensacao de Cheques e Outros Papeis (SCCOP)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2474"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.474
 

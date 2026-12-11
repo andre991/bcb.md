@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2416"
+id: "bcb:carta-circular:2416"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2416"
 titulo: "Carta Circular Nº 2.416"
-data_publicacao: "1993-10-28"
+data: "1993-10-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera Valores Basicos de Custeio (VBC) da safra 1992 e dispoe sobre medidas complementares decorrentes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2416"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-10-28"
 ementa: "Altera Valores Basicos de Custeio (VBC) da safra 1992 e dispoe sobre medidas complementares decorrentes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2416"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.416
 

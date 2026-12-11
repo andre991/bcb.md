@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45754"
+id: "bcb:comunicado:45754"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45754"
 titulo: "Comunicado N° 45.754"
-data_publicacao: "2026-08-14"
+data: "2026-08-14"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica publicação de nova versão do Manual de Redes do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45754"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-08-14"
 ementa: "Comunica publicação de nova versão do Manual de Redes do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45754"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.754
 

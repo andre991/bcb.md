@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9519"
+id: "bcb:comunicado:9519"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9519"
 titulo: "COMUNICADO N. 009519"
-data_publicacao: "2002-05-16"
+data: "2002-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as instituicoes financeiras e bolsas de valores a decretacao da liquidacao extrajudicial da Buri Administradora de Consorcios S/C Ltda., a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens dos controladores e ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9519"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-16"
 ementa: "Comunica as instituicoes financeiras e bolsas de valores a decretacao da liquidacao extrajudicial da Buri Administradora de Consorcios S/C Ltda., a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens dos controladores e ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9519"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009519
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35695"
+id: "bcb:comunicado:35695"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35695"
 titulo: "Comunicado N° 35.695"
-data_publicacao: "2020-05-19"
+data: "2020-05-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/07/2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35695"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-19"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/07/2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35695"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.695
 

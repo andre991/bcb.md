@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-26"
+id: "bcb:instrucao-normativa-bcb:26"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "26"
 titulo: "Instrução Normativa BCB N° 26"
-data_publicacao: "2020-10-13"
+data: "2020-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos a serem observados para a operação de participante em regime de contingência no Sistema de Transferência de Reservas (STR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=26"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-13"
 ementa: "Divulga procedimentos a serem observados para a operação de participante em regime de contingência no Sistema de Transferência de Reservas (STR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=26"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 26
 

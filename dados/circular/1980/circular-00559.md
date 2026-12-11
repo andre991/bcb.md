@@ -1,15 +1,20 @@
 ---
-id: "circular-559"
+id: "bcb:circular:559"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "559"
 titulo: "Circular Nº 559"
-data_publicacao: "1980-07-29"
+data: "1980-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA AS NORMAS QUE DISCIPLINAM A ABERTURA, MANUTENCAO E O ENCERRAMENTO DE CONTA DE DEPOSITO A VISTA MOVIMENTADA POR CHEQUE. REVOGACAO CIRCULAR 162, DE 26/08/71 E DA CARTA-CIRCULAR 50, 68 E 96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=559"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-07-29"
 ementa: "ALTERA AS NORMAS QUE DISCIPLINAM A ABERTURA, MANUTENCAO E O ENCERRAMENTO DE CONTA DE DEPOSITO A VISTA MOVIMENTADA POR CHEQUE. REVOGACAO CIRCULAR 162, DE 26/08/71 E DA CARTA-CIRCULAR 50, 68 E 96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=559"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 559
 

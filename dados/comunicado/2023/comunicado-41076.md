@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41076"
+id: "bcb:comunicado:41076"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41076"
 titulo: "Comunicado N° 41.076"
-data_publicacao: "2023-12-29"
+data: "2023-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a5\" vigentes em janeiro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41076"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-12-29"
 ementa: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a5\" vigentes em janeiro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41076"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.076
 

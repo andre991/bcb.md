@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19622"
+id: "bcb:comunicado:19622"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19622"
 titulo: "COMUNICADO N. 019622"
-data_publicacao: "2010-04-22"
+data: "2010-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Elite Corretora de Câmbio e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19622"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-22"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Elite Corretora de Câmbio e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19622"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019622
 

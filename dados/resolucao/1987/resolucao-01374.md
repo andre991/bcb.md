@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1374"
+id: "bcb:resolucao:1374"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1374"
 titulo: "Resolução Nº 1.374"
-data_publicacao: "1987-08-13"
+data: "1987-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "AGENTES FINANCEIROS DO SISTEMA FINANCEIRO DA HABITACAO - PROPOE REDUZIR A REMUNERACAO DOS DEPOSITOS VOLUNTARIOS PARA 7% AA, DE FORMA A INDUZIR MAIOR DIRECIONAMENTO DOS RECURSOS, APLICADA AOS INDICES DE REAJUSTE QUE FOREM FIXADOS PARA OS DEPOSITOS DE POUPANCA LIVRE - RESOLUCAO 1253, DE 28/01/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1374"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-08-13"
 ementa: "AGENTES FINANCEIROS DO SISTEMA FINANCEIRO DA HABITACAO - PROPOE REDUZIR A REMUNERACAO DOS DEPOSITOS VOLUNTARIOS PARA 7% AA, DE FORMA A INDUZIR MAIOR DIRECIONAMENTO DOS RECURSOS, APLICADA AOS INDICES DE REAJUSTE QUE FOREM FIXADOS PARA OS DEPOSITOS DE POUPANCA LIVRE - RESOLUCAO 1253, DE 28/01/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1374"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.374
 

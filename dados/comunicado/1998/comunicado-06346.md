@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6346"
+id: "bcb:comunicado:6346"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6346"
 titulo: "COMUNICADO N. 006346"
-data_publicacao: "1998-09-01"
+data: "1998-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 29, 30 e 31 de agosto de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6346"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-09-01"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 29, 30 e 31 de agosto de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6346"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006346
 

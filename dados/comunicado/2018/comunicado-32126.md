@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32126"
+id: "bcb:comunicado:32126"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32126"
 titulo: "Comunicado N° 32.126"
-data_publicacao: "2018-06-05"
+data: "2018-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito, Poupança e Investimento Pantanal do Mato Grosso do Sul Sicredi Pantanal MS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32126"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-06-05"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito, Poupança e Investimento Pantanal do Mato Grosso do Sul Sicredi Pantanal MS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32126"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.126
 

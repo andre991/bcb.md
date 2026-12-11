@@ -1,15 +1,20 @@
 ---
-id: "circular-760"
+id: "bcb:circular:760"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "760"
 titulo: "Circular Nº 760"
-data_publicacao: "1983-01-26"
+data: "1983-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "IOF - EXTENSAO DE BENEFICIO - REDUCAO DA ALIQUOTA INCIDENTE SOBRE OPERACOES CONTRATADAS ANTERIORMENTE A RESOLUCAO 787, DE 11/01/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=760"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-01-26"
 ementa: "IOF - EXTENSAO DE BENEFICIO - REDUCAO DA ALIQUOTA INCIDENTE SOBRE OPERACOES CONTRATADAS ANTERIORMENTE A RESOLUCAO 787, DE 11/01/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=760"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 760
 

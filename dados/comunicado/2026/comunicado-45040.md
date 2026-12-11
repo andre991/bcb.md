@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45040"
+id: "bcb:comunicado:45040"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45040"
 titulo: "Comunicado N° 45.040"
-data_publicacao: "2026-04-09"
+data: "2026-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Diulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45040"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-09"
 ementa: "Diulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45040"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.040
 

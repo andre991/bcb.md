@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-539"
+id: "bcb:ato-de-diretor:539"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "539"
 titulo: "Ato de Diretor Nº 539"
-data_publicacao: "2015-01-07"
+data: "2015-01-07"
 orgao: "Banco Central do Brasil"
+resumo: "Designa novo Presidente para comissão de inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=539"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-01-07"
 ementa: "Designa novo Presidente para comissão de inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=539"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor Nº 539
 

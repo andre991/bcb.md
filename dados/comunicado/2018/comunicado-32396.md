@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32396"
+id: "bcb:comunicado:32396"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32396"
 titulo: "Comunicado N° 32.396"
-data_publicacao: "2018-08-07"
+data: "2018-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 4, 5 e 6 de agosto de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32396"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-08-07"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 4, 5 e 6 de agosto de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32396"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.396
 

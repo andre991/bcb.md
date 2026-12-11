@@ -1,15 +1,20 @@
 ---
-id: "circular-1709"
+id: "bcb:circular:1709"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1709"
 titulo: "Circular Nº 1.709"
-data_publicacao: "1990-05-03"
+data: "1990-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "PAGAMENTO DE IMPOSTOS, TAXAS E MULTAS EM CRUZADOS NOVOS - VEDAÇÕES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1709"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-03"
 ementa: "PAGAMENTO DE IMPOSTOS, TAXAS E MULTAS EM CRUZADOS NOVOS - VEDAÇÕES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1709"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.709
 

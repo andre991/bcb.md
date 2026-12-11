@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3908"
+id: "bcb:comunicado:3908"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3908"
 titulo: "COMUNICADO N. 003908"
-data_publicacao: "1994-05-20"
+data: "1994-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas de instituicoes financeiras para compra de Bonus do Banco Central - B B C."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3908"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-05-20"
 ementa: "Divulga condicoes para acolhimento de propostas de instituicoes financeiras para compra de Bonus do Banco Central - B B C."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3908"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003908
 

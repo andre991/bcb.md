@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1327"
+id: "bcb:resolucao:1327"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1327"
 titulo: "Resolução Nº 1.327"
-data_publicacao: "1987-05-28"
+data: "1987-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - FIXACAO DE ENCARGOS FINANCEIROS - SAFRA 1987 - PROPOE QUE O BENEFICIO DO ITEM V DA RESOLUCAO 1266, DE 27/02/87, SEJA ESTENDIDO A TODAS AS LAVOURAS DA SAFRA 1987 NAS REGIOES DA SUDAM, SUDENE, VALE DO JEQUITINHONHA E ESPIRITO SANTO, COM EXCECAO DAS DE CAFE, CACAU, CANA-DE-ACUCAR E SERINGA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1327"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-05-28"
 ementa: "CREDITO RURAL - FIXACAO DE ENCARGOS FINANCEIROS - SAFRA 1987 - PROPOE QUE O BENEFICIO DO ITEM V DA RESOLUCAO 1266, DE 27/02/87, SEJA ESTENDIDO A TODAS AS LAVOURAS DA SAFRA 1987 NAS REGIOES DA SUDAM, SUDENE, VALE DO JEQUITINHONHA E ESPIRITO SANTO, COM EXCECAO DAS DE CAFE, CACAU, CANA-DE-ACUCAR E SERINGA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1327"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.327
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40249"
+id: "bcb:comunicado:40249"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40249"
 titulo: "Comunicado N° 40.249"
-data_publicacao: "2023-06-05"
+data: "2023-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a relação de entidades registradoras aptas a participar do processo de elaboração da convenção de recebíveis imobiliários de que trata a Resolução BCB nº 308, de 28 de março de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40249"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-06-05"
 ementa: "Divulga a relação de entidades registradoras aptas a participar do processo de elaboração da convenção de recebíveis imobiliários de que trata a Resolução BCB nº 308, de 28 de março de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40249"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.249
 

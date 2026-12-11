@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29078"
+id: "bcb:comunicado:29078"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29078"
 titulo: "Comunicado N° 29.078"
-data_publicacao: "2016-02-04"
+data: "2016-02-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os sistemas em funcionamento no âmbito do Sistema de Pagamentos Brasileiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29078"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-02-04"
 ementa: "Divulga os sistemas em funcionamento no âmbito do Sistema de Pagamentos Brasileiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29078"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.078
 

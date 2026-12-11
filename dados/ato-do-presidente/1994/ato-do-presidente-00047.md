@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-47"
+id: "bcb:ato-do-presidente:47"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "47"
 titulo: "ATO-PRESI N. 000047"
-data_publicacao: "1994-07-20"
+data: "1994-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da GAVE - CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS S.A., CGC n. 55.547.061, com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=47"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-20"
 ementa: "I - decretar a liquidacao extrajudicial da GAVE - CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS S.A., CGC n. 55.547.061, com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=47"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000047
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41896"
+id: "bcb:comunicado:41896"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41896"
 titulo: "Comunicado N° 41.896"
-data_publicacao: "2024-07-22"
+data: "2024-07-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41896"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-07-22"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41896"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.896
 

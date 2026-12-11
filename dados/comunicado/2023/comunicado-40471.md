@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40471"
+id: "bcb:comunicado:40471"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40471"
 titulo: "Comunicado N° 40.471"
-data_publicacao: "2023-07-31"
+data: "2023-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para conclusão de inquérito."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40471"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-07-31"
 ementa: "Prorroga o prazo para conclusão de inquérito."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40471"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.471
 

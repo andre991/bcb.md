@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4765"
+id: "bcb:resolucao:4765"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4765"
 titulo: "Resolução N° 4.765"
-data_publicacao: "2019-11-27"
+data: "2019-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o cheque especial concedido por instituições financeiras em conta de depósitos à vista titulada por pessoas naturais e por microempreendedores individuais (MEI)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4765"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-27"
 ementa: "Dispõe sobre o cheque especial concedido por instituições financeiras em conta de depósitos à vista titulada por pessoas naturais e por microempreendedores individuais (MEI)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4765"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.765
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23337"
+id: "bcb:comunicado:23337"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23337"
 titulo: "Comunicado Nº 23.337"
-data_publicacao: "2013-01-04"
+data: "2013-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito dos Pequenos Empresários, Microempresários e Microempreendedores do Norte de Minas Ltda. - Sicoob Credinosso."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23337"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-04"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito dos Pequenos Empresários, Microempresários e Microempreendedores do Norte de Minas Ltda. - Sicoob Credinosso."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23337"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.337
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2982"
+id: "bcb:circular:2982"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2982"
 titulo: "Circular Nº 2.982"
-data_publicacao: "2000-05-10"
+data: "2000-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento sobre o Convênio de Pagamentos e Créditos Recíprocos - CCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2982"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-05-10"
 ementa: "Altera o Regulamento sobre o Convênio de Pagamentos e Créditos Recíprocos - CCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2982"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.982
 

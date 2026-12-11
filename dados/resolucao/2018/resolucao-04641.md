@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4641"
+id: "bcb:resolucao:4641"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4641"
 titulo: "Resolução N° 4.641"
-data_publicacao: "2018-02-22"
+data: "2018-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza as regras aplicáveis à fiscalização das operações de crédito rural pelas instituições financeiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4641"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-02-22"
 ementa: "Atualiza as regras aplicáveis à fiscalização das operações de crédito rural pelas instituições financeiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4641"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.641
 

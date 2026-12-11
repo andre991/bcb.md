@@ -1,15 +1,20 @@
 ---
-id: "circular-2703"
+id: "bcb:circular:2703"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2703"
 titulo: "Circular Nº 2.703"
-data_publicacao: "1996-07-04"
+data: "1996-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a alíquota do depósito obrigatório no Banco Central incidente sobre o Patrimônio Líquido do Fundo de Investimento Financeiro-Curto Prazo, de que trata a Circular nº 2.595, de 21.07.95."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2703"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-07-04"
 ementa: "Altera a alíquota do depósito obrigatório no Banco Central incidente sobre o Patrimônio Líquido do Fundo de Investimento Financeiro-Curto Prazo, de que trata a Circular nº 2.595, de 21.07.95."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2703"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.703
 

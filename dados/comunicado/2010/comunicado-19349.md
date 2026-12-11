@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19349"
+id: "bcb:comunicado:19349"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19349"
 titulo: "COMUNICADO N. 019349"
-data_publicacao: "2010-02-11"
+data: "2010-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Profissionais da Área da Saúde e dos Pequenos Empresários, Microempresários e Microempreendedores da Região da Alta Paulista - SICREDI Alta Paulista SP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19349"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-02-11"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Profissionais da Área da Saúde e dos Pequenos Empresários, Microempresários e Microempreendedores da Região da Alta Paulista - SICREDI Alta Paulista SP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19349"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019349
 

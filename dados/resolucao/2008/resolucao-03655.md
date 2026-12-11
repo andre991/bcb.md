@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3655"
+id: "bcb:resolucao:3655"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3655"
 titulo: "Resolução Nº 3.655"
-data_publicacao: "2008-12-17"
+data: "2008-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.059, de 2002, que dispõe sobre o registro contábil de créditos tributários das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3655"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-17"
 ementa: "Altera a Resolução nº 3.059, de 2002, que dispõe sobre o registro contábil de créditos tributários das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3655"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.655
 

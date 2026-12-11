@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3180"
+id: "bcb:carta-circular:3180"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3180"
 titulo: "Carta Circular Nº 3.180"
-data_publicacao: "2005-04-12"
+data: "2005-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o documento simplificado \"Proagro Mais - Comunicação de Perdas (COP), Solicitação de Comprovação de Perdas (SCP) e Laudo Pericial de Comprovação de Perdas Único (LPCPU)\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3180"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-04-12"
 ementa: "Divulga o documento simplificado \"Proagro Mais - Comunicação de Perdas (COP), Solicitação de Comprovação de Perdas (SCP) e Laudo Pericial de Comprovação de Perdas Único (LPCPU)\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3180"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.180
 

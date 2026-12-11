@@ -1,15 +1,20 @@
 ---
-id: "resolucao-379"
+id: "bcb:resolucao:379"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "379"
 titulo: "Resolução Nº 379"
-data_publicacao: "1976-05-27"
+data: "1976-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "PROPOE A REVOGACAO DA RESOLUCAO 67, DE 21/09/67 (CONSORCIOS, FUNDOS MUTUOS E OUTRAS FORMAS ASSOCIATIVAS ASSEMELHADAS), EM VISTA DE ENTENDIMENTO FIRMADO SOBRE A LEI 5768, DE 20/12/71, REGULAMENTADA PELO DECRETO 70951, DE 09/08/72."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=379"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-05-27"
 ementa: "PROPOE A REVOGACAO DA RESOLUCAO 67, DE 21/09/67 (CONSORCIOS, FUNDOS MUTUOS E OUTRAS FORMAS ASSOCIATIVAS ASSEMELHADAS), EM VISTA DE ENTENDIMENTO FIRMADO SOBRE A LEI 5768, DE 20/12/71, REGULAMENTADA PELO DECRETO 70951, DE 09/08/72."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=379"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 379
 

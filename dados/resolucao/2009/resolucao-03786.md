@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3786"
+id: "bcb:resolucao:3786"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3786"
 titulo: "Resolução Nº 3.786"
-data_publicacao: "2009-09-24"
+data: "2009-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a elaboração e a divulgação de demonstrações contábeis consolidadas com base no padrão contábil internacional emitido pelo International Accounting Standards Board (IASB)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3786"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-09-24"
 ementa: "Dispõe sobre a elaboração e a divulgação de demonstrações contábeis consolidadas com base no padrão contábil internacional emitido pelo International Accounting Standards Board (IASB)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3786"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.786
 

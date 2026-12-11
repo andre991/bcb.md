@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3564"
+id: "bcb:comunicado:3564"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3564"
 titulo: "COMUNICADO N. 003564"
-data_publicacao: "1993-10-26"
+data: "1993-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA REFERENCIAL - TR RELATI- VA AO DIA 22 DE OUTUBRO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3564"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-10-26"
 ementa: "DIVULGA A TAXA REFERENCIAL - TR RELATI- VA AO DIA 22 DE OUTUBRO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3564"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003564
 

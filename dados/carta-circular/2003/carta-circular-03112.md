@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3112"
+id: "bcb:carta-circular:3112"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3112"
 titulo: "Carta Circular Nº 3.112"
-data_publicacao: "2003-12-22"
+data: "2003-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para o cadastramento de medidas judiciais no Sistema de Informações de Crédito do Banco Central - SCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3112"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-12-22"
 ementa: "Prorroga o prazo para o cadastramento de medidas judiciais no Sistema de Informações de Crédito do Banco Central - SCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3112"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.112
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4274"
+id: "bcb:resolucao:4274"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4274"
 titulo: "Resolução Nº 4.274"
-data_publicacao: "2013-10-31"
+data: "2013-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.170, de 20 de dezembro de 2012, que estabelece as condições para a contratação dos financiamentos passíveis de subvenção econômica de que tratam as Leis ns. 12.096, de 24 de novembro de 2009, e 12.409, de 25 de maio de 2011."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4274"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-10-31"
 ementa: "Altera a Resolução nº 4.170, de 20 de dezembro de 2012, que estabelece as condições para a contratação dos financiamentos passíveis de subvenção econômica de que tratam as Leis ns. 12.096, de 24 de novembro de 2009, e 12.409, de 25 de maio de 2011."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4274"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.274
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2292"
+id: "bcb:circular:2292"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2292"
 titulo: "Circular Nº 2.292"
-data_publicacao: "1993-03-26"
+data: "1993-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE A REMESSA DE INFORMAÇÕES DIÁRIAS AO BANCO CENTRAL DO BRASIL - TAXAS E VOLUMES MÉDIOS DE APLICAÇÃO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2292"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-03-26"
 ementa: "DISPÕE SOBRE A REMESSA DE INFORMAÇÕES DIÁRIAS AO BANCO CENTRAL DO BRASIL - TAXAS E VOLUMES MÉDIOS DE APLICAÇÃO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2292"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.292
 

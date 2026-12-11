@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20425"
+id: "bcb:comunicado:20425"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20425"
 titulo: "COMUNICADO N. 020425"
-data_publicacao: "2010-12-21"
+data: "2010-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento do Estado de Santa Catarina S.A. - BADESC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20425"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-21"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento do Estado de Santa Catarina S.A. - BADESC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20425"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020425
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5137"
+id: "bcb:resolucao-cmn:5137"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5137"
 titulo: "Resolução CMN N° 5.137"
-data_publicacao: "2024-05-23"
+data: "2024-05-23"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre os critérios para constituição, até 31 de dezembro de 2024, de provisão para perdas prováveis nas operações de crédito realizadas no âmbito dos programas federais destinados ao enfrentamento das consequências econômicas derivadas de eventos climáticos no estado do Rio Grande do Sul."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5137"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-05-23"
 ementa: "Dispõe sobre os critérios para constituição, até 31 de dezembro de 2024, de provisão para perdas prováveis nas operações de crédito realizadas no âmbito dos programas federais destinados ao enfrentamento das consequências econômicas derivadas de eventos climáticos no estado do Rio Grande do Sul."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5137"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.137
 

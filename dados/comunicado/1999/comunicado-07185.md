@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7185"
+id: "bcb:comunicado:7185"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7185"
 titulo: "COMUNICADO N. 007185"
-data_publicacao: "1999-12-29"
+data: "1999-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de administracao no Banco do Estado de Pernambuco S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7185"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-29"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de administracao no Banco do Estado de Pernambuco S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7185"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007185
 

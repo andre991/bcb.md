@@ -1,15 +1,20 @@
 ---
-id: "circular-55"
+id: "bcb:circular:55"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "55"
 titulo: "Circular Nº 55"
-data_publicacao: "1966-10-06"
+data: "1966-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova modelo de guia especial para os depósitos de constituição ou aumento de capital de instituições financeiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=55"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-10-06"
 ementa: "Aprova modelo de guia especial para os depósitos de constituição ou aumento de capital de instituições financeiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=55"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 55
 

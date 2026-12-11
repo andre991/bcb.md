@@ -1,15 +1,20 @@
 ---
-id: "circular-2549"
+id: "bcb:circular:2549"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2549"
 titulo: "Circular Nº 2.549"
-data_publicacao: "1995-03-10"
+data: "1995-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece novos limites para a posição de câmbio comprada, altera a taxa de juros pela falta de depósitos e mantém as demais disposições em vigor."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2549"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-10"
 ementa: "Estabelece novos limites para a posição de câmbio comprada, altera a taxa de juros pela falta de depósitos e mantém as demais disposições em vigor."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2549"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.549
 

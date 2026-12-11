@@ -1,15 +1,20 @@
 ---
-id: "resolucao-122"
+id: "bcb:resolucao:122"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "122"
 titulo: "Resolução Nº 122"
-data_publicacao: "1969-08-18"
+data: "1969-08-18"
 orgao: "Banco Central do Brasil"
+resumo: "ELEVACAO DE 20% PARA 30% DA MARGEM DE REDESCONTO PARA EXPORTACAO DE PRODUTOS MANUFATURADOS REFERENTES AO REFINANCIAMENTO DE CONTRATOS VINCULADOS A FABRICACAO DESSES PRODUTOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=122"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1969-08-18"
 ementa: "ELEVACAO DE 20% PARA 30% DA MARGEM DE REDESCONTO PARA EXPORTACAO DE PRODUTOS MANUFATURADOS REFERENTES AO REFINANCIAMENTO DE CONTRATOS VINCULADOS A FABRICACAO DESSES PRODUTOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=122"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 122
 

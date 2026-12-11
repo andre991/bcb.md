@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-309"
+id: "bcb:resolucao-bcb:309"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "309"
 titulo: "Resolução BCB N° 309"
-data_publicacao: "2023-03-28"
+data: "2023-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos contábeis sobre a definição de fluxos de caixas de ativo financeiro como somente pagamento de principal e juros; a aplicação da metodologia para apuração da taxa de juros efetiva de instrumentos financeiros; a constituição de provisão para perdas associadas ao risco de crédito; e a evidenciação de informações relativas a instrumentos financeiros em notas explicativas a serem observados pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=309"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-03-28"
 ementa: "Estabelece procedimentos contábeis sobre a definição de fluxos de caixas de ativo financeiro como somente pagamento de principal e juros; a aplicação da metodologia para apuração da taxa de juros efetiva de instrumentos financeiros; a constituição de provisão para perdas associadas ao risco de crédito; e a evidenciação de informações relativas a instrumentos financeiros em notas explicativas a serem observados pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=309"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 309
 

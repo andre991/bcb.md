@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3065"
+id: "bcb:resolucao:3065"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3065"
 titulo: "Resolução Nº 3.065"
-data_publicacao: "2003-02-19"
+data: "2003-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre medidas especiais de apoio à produção e à comercialização de milho e sorgo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3065"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-02-19"
 ementa: "Dispõe sobre medidas especiais de apoio à produção e à comercialização de milho e sorgo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3065"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.065
 

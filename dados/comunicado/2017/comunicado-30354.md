@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30354"
+id: "bcb:comunicado:30354"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30354"
 titulo: "Comunicado N° 30.354"
-data_publicacao: "2017-01-23"
+data: "2017-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30354"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-01-23"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30354"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.354
 

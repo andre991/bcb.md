@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15077"
+id: "bcb:comunicado:15077"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15077"
 titulo: "COMUNICADO N. 015077"
-data_publicacao: "2006-11-23"
+data: "2006-11-23"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca dos prazos de guarda e conservação de documentos por parte das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15077"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-11-23"
 ementa: "Esclarece acerca dos prazos de guarda e conservação de documentos por parte das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15077"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015077
 

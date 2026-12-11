@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-787"
+id: "bcb:ato-do-presidente:787"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "787"
 titulo: "ATO-PRESI N. 000787"
-data_publicacao: "1998-02-16"
+data: "1998-02-16"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar, por extensao, a liquidacao ex- trajudicial da APLICAP S.A. CORRETORA DE VALORES MOBILIARIOS (CGC n. 36.210.052/0001-30), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=787"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-02-16"
 ementa: "I - decretar, por extensao, a liquidacao ex- trajudicial da APLICAP S.A. CORRETORA DE VALORES MOBILIARIOS (CGC n. 36.210.052/0001-30), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=787"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000787
 

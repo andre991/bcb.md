@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-154"
+id: "bcb:ato-do-presidente:154"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "154"
 titulo: "ATO-PRESI N. 000154"
-data_publicacao: "1994-12-08"
+data: "1994-12-08"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada, a partir desta data, a liquida- cao extrajudicial a que foi submetida, por Ato de 18.07.91, publicado no Diario Oficial da Uniao de 19.07.91, FACILITY ADMINISTRACAO E PAR- TICIPACOES LTDA., com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=154"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-08"
 ementa: "I - declarar cessada, a partir desta data, a liquida- cao extrajudicial a que foi submetida, por Ato de 18.07.91, publicado no Diario Oficial da Uniao de 19.07.91, FACILITY ADMINISTRACAO E PAR- TICIPACOES LTDA., com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=154"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000154
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3918"
+id: "bcb:resolucao:3918"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3918"
 titulo: "Resolução Nº 3.918"
-data_publicacao: "2010-10-28"
+data: "2010-10-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as condições para enquadramento de prestação de crédito rural de investimento no Programa de Garantia da Atividade Agropecuária da Agricultura Familiar (Proagro Mais)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3918"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-10-28"
 ementa: "Altera as condições para enquadramento de prestação de crédito rural de investimento no Programa de Garantia da Atividade Agropecuária da Agricultura Familiar (Proagro Mais)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3918"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.918
 

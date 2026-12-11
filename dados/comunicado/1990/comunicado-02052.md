@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2052"
+id: "bcb:comunicado:2052"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2052"
 titulo: "COMUNICADO N. 002052"
-data_publicacao: "1990-03-08"
+data: "1990-03-08"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2052"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-08"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2052"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002052
 

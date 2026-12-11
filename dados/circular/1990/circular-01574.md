@@ -1,15 +1,20 @@
 ---
-id: "circular-1574"
+id: "bcb:circular:1574"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1574"
 titulo: "Circular Nº 1.574"
-data_publicacao: "1990-02-06"
+data: "1990-02-06"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA DECISÃO DA DIRETORIA, RELACIONADA COM A CONCESSÃO DE AUTORIZAÇÕES PARA A PRÁTICA DE OPERAÇÕES DE CÂMBIO NO MERCADO DE TAXAS ADMINISTRADAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1574"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-02-06"
 ementa: "DIVULGA DECISÃO DA DIRETORIA, RELACIONADA COM A CONCESSÃO DE AUTORIZAÇÕES PARA A PRÁTICA DE OPERAÇÕES DE CÂMBIO NO MERCADO DE TAXAS ADMINISTRADAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1574"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.574
 

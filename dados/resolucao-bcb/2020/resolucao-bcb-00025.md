@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-25"
+id: "bcb:resolucao-bcb:25"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "25"
 titulo: "Resolução BCB N° 25"
-data_publicacao: "2020-10-22"
+data: "2020-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.681, de 4 de novembro de 2013, que dispõe sobre o gerenciamento de riscos, os requerimentos mínimos de patrimônio, a governança de instituições de pagamento, a preservação do valor e da liquidez dos saldos em contas de pagamento, e dá outras providências."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=25"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-22"
 ementa: "Altera a Circular nº 3.681, de 4 de novembro de 2013, que dispõe sobre o gerenciamento de riscos, os requerimentos mínimos de patrimônio, a governança de instituições de pagamento, a preservação do valor e da liquidez dos saldos em contas de pagamento, e dá outras providências."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=25"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 25
 

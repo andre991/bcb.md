@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2589"
+id: "bcb:resolucao:2589"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2589"
 titulo: "Resolução Nº 2.589"
-data_publicacao: "1999-01-28"
+data: "1999-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prazo de renegociação de dívidas originárias do crédito rural, de que tratam o art. 5º, Parágrafo 6º, da Lei nº 9.138, de 29.11.95, a Resolução nº 2.238, de 31.01.96, e a Resolução nº 2.471, de 26.02.98."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2589"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-01-28"
 ementa: "Dispõe sobre prazo de renegociação de dívidas originárias do crédito rural, de que tratam o art. 5º, Parágrafo 6º, da Lei nº 9.138, de 29.11.95, a Resolução nº 2.238, de 31.01.96, e a Resolução nº 2.471, de 26.02.98."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2589"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.589
 

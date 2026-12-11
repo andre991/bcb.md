@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4845"
+id: "bcb:resolucao-cmn:4845"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4845"
 titulo: "Resolução CMN N° 4.845"
-data_publicacao: "2020-08-24"
+data: "2020-08-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera o limite global anual para contratação de operações de crédito com os órgãos e entidades do setor público em 2020, a ser observado pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, por meio da alteração desse limite no Anexo à Resolução nº 4.589, de 29 de junho de 2017."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4845"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-24"
 ementa: "Altera o limite global anual para contratação de operações de crédito com os órgãos e entidades do setor público em 2020, a ser observado pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, por meio da alteração desse limite no Anexo à Resolução nº 4.589, de 29 de junho de 2017."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4845"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.845
 

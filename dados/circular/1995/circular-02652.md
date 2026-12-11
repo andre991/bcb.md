@@ -1,15 +1,20 @@
 ---
-id: "circular-2652"
+id: "bcb:circular:2652"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2652"
 titulo: "Circular Nº 2.652"
-data_publicacao: "1995-12-27"
+data: "1995-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o Documento de Crédito - DOC \"E\" e define regras para o processamento eletrônico de transferência de créditos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2652"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-12-27"
 ementa: "Institui o Documento de Crédito - DOC \"E\" e define regras para o processamento eletrônico de transferência de créditos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2652"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.652
 

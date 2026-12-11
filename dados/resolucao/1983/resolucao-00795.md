@@ -1,15 +1,20 @@
 ---
-id: "resolucao-795"
+id: "bcb:resolucao:795"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "795"
 titulo: "Resolução Nº 795"
-data_publicacao: "1983-01-11"
+data: "1983-01-11"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS COMERCIAIS - OPERACOES SOB CONTROLE - ELEVACAO DOS LIMITES DE EXPANSAO DAS OPERACOES DE CREDITO NO PRIMEIRO TRIMESTRE DE 1983 - MANUTENCAO DO CONTROLE QUANTITATIVO DE CREDITO E FIXACAO DE PERCENTUAIS PARA PEQUENOS, MEDIOS E GRANDES BANCOS AUTORIZADOS OU NAO A OPERAR EM CAMBIO - RESOLUCAO 779, DE 16/12/82."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=795"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-01-11"
 ementa: "BANCOS COMERCIAIS - OPERACOES SOB CONTROLE - ELEVACAO DOS LIMITES DE EXPANSAO DAS OPERACOES DE CREDITO NO PRIMEIRO TRIMESTRE DE 1983 - MANUTENCAO DO CONTROLE QUANTITATIVO DE CREDITO E FIXACAO DE PERCENTUAIS PARA PEQUENOS, MEDIOS E GRANDES BANCOS AUTORIZADOS OU NAO A OPERAR EM CAMBIO - RESOLUCAO 779, DE 16/12/82."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=795"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 795
 

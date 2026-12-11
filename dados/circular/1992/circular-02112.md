@@ -1,15 +1,20 @@
 ---
-id: "circular-2112"
+id: "bcb:circular:2112"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2112"
 titulo: "Circular Nº 2.112"
-data_publicacao: "1992-01-03"
+data: "1992-01-03"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE NORMAS COMPLEMENTARES A CIRCULAR 1278, DE 05/01/88, RELATIVAMENTE A CONCESSAO DE FINANCIAMENTOS HABITACIONAIS - POSSIBILITA A CONCESSAO DE FINANCIAMENTO IMOBILIARIO A PRETENDENTES QUE DETENHAM A PROPRIEDADE DE FRACAO IDEAL INFERIOR A 15% DE IMOVEL ANTERIORMENTE ADQUIRIDO OU POSSUIDO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2112"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-03"
 ementa: "ESTABELECE NORMAS COMPLEMENTARES A CIRCULAR 1278, DE 05/01/88, RELATIVAMENTE A CONCESSAO DE FINANCIAMENTOS HABITACIONAIS - POSSIBILITA A CONCESSAO DE FINANCIAMENTO IMOBILIARIO A PRETENDENTES QUE DETENHAM A PROPRIEDADE DE FRACAO IDEAL INFERIOR A 15% DE IMOVEL ANTERIORMENTE ADQUIRIDO OU POSSUIDO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2112"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.112
 

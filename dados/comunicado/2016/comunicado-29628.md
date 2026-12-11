@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29628"
+id: "bcb:comunicado:29628"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29628"
 titulo: "Comunicado N° 29.628"
-data_publicacao: "2016-06-22"
+data: "2016-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29628"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-06-22"
 ementa: "Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29628"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.628
 

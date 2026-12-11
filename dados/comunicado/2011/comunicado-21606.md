@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21606"
+id: "bcb:comunicado:21606"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21606"
 titulo: "COMUNICADO N. 021606"
-data_publicacao: "2011-10-20"
+data: "2011-10-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito Rural e dos Pequenos Empreendedores do Vale do Mogi Guaçu - Sicoob Crediguaçu."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21606"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-10-20"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito Rural e dos Pequenos Empreendedores do Vale do Mogi Guaçu - Sicoob Crediguaçu."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21606"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021606
 

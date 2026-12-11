@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17271"
+id: "bcb:comunicado:17271"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17271"
 titulo: "COMUNICADO N. 017271"
-data_publicacao: "2008-08-13"
+data: "2008-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às instituições financeiras e bolsas de valores, determinação de autoridade judiciária referente ao levantamento da indisponibilidade de bens de ex-administra-dores da DEPAC - Distribuidora de Títulos e Valores Mobiliá rios S.A. (CNPJ 33.902.172/000100)"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17271"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-08-13"
 ementa: "Transmite às instituições financeiras e bolsas de valores, determinação de autoridade judiciária referente ao levantamento da indisponibilidade de bens de ex-administra-dores da DEPAC - Distribuidora de Títulos e Valores Mobiliá rios S.A. (CNPJ 33.902.172/000100)"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17271"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017271
 

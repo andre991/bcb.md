@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34419"
+id: "bcb:comunicado:34419"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34419"
 titulo: "Comunicado N° 34.419"
-data_publicacao: "2019-10-11"
+data: "2019-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Bari de Investimentos e Financiamentos S.A. e da Barigui Companhia Hipotecária."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34419"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-11"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Bari de Investimentos e Financiamentos S.A. e da Barigui Companhia Hipotecária."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34419"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.419
 

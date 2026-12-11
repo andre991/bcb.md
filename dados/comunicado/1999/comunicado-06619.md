@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6619"
+id: "bcb:comunicado:6619"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6619"
 titulo: "COMUNICADO N. 006619"
-data_publicacao: "1999-03-01"
+data: "1999-03-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a data da Reuniao Ordinaria do Comite de Politica Monetaria (COPOM) para o mes de marco de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6619"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-01"
 ementa: "Altera a data da Reuniao Ordinaria do Comite de Politica Monetaria (COPOM) para o mes de marco de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6619"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006619
 

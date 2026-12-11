@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13110"
+id: "bcb:comunicado:13110"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13110"
 titulo: "COMUNICADO N. 013110"
-data_publicacao: "2005-03-15"
+data: "2005-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Araranguaense Administradora de Consórcios S/C Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e/ou ex- administrador."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13110"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-15"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Araranguaense Administradora de Consórcios S/C Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e/ou ex- administrador."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13110"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013110
 

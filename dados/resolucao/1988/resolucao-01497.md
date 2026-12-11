@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1497"
+id: "bcb:resolucao:1497"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1497"
 titulo: "Resolução Nº 1.497"
-data_publicacao: "1988-07-21"
+data: "1988-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova os valores básicos de custeio (VBC), convertidos em Obrigações do Tesouro Nacional (OTN), para a cultura de café safra 1988/1989, bem como calendário de liberações conforme indica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1497"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-07-21"
 ementa: "Aprova os valores básicos de custeio (VBC), convertidos em Obrigações do Tesouro Nacional (OTN), para a cultura de café safra 1988/1989, bem como calendário de liberações conforme indica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1497"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.497
 

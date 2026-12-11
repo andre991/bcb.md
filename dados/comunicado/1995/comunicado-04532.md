@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4532"
+id: "bcb:comunicado:4532"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4532"
 titulo: "COMUNICADO N. 004532"
-data_publicacao: "1995-04-04"
+data: "1995-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais - TR relativas aos dias 01, 02 e 03 de abril de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4532"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-04-04"
 ementa: "Divulga as taxas referenciais - TR relativas aos dias 01, 02 e 03 de abril de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4532"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004532
 

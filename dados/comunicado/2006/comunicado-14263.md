@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14263"
+id: "bcb:comunicado:14263"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14263"
 titulo: "COMUNICADO N. 014263"
-data_publicacao: "2006-03-10"
+data: "2006-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente ao cargo de direção no Banco PSA Finance Brasil S/A. e PSA Finance Arrendamento Mercantil S/A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14263"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-10"
 ementa: "Divulga Declaração de Propósito de pretendente ao cargo de direção no Banco PSA Finance Brasil S/A. e PSA Finance Arrendamento Mercantil S/A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14263"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014263
 

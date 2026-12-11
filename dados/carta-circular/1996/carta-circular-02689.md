@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2689"
+id: "bcb:carta-circular:2689"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2689"
 titulo: "Carta Circular Nº 2.689"
-data_publicacao: "1996-10-16"
+data: "1996-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece criterio de calculo dos indices e percentuais de remuneracao dos depositos de poupanca."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2689"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-10-16"
 ementa: "Estabelece criterio de calculo dos indices e percentuais de remuneracao dos depositos de poupanca."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2689"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.689
 

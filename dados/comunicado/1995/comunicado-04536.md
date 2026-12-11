@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4536"
+id: "bcb:comunicado:4536"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4536"
 titulo: "COMUNICADO N. 004536"
-data_publicacao: "1995-04-05"
+data: "1995-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga taxa de juros para calculo dos encargos financeiros das operacoes ao amparo da Linha de Credito de Liquidez - Circulares n. 2.455 e 2.464, de 27.07 e 17.08.94."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4536"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-04-05"
 ementa: "Divulga taxa de juros para calculo dos encargos financeiros das operacoes ao amparo da Linha de Credito de Liquidez - Circulares n. 2.455 e 2.464, de 27.07 e 17.08.94."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4536"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004536
 

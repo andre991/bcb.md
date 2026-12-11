@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21686"
+id: "bcb:comunicado:21686"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21686"
 titulo: "COMUNICADO N. 021686"
-data_publicacao: "2011-11-11"
+data: "2011-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à constituição da Conexão Corretora de Câmbio Ltda. e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21686"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-11-11"
 ementa: "Divulga Declaração de Propósito relativa à constituição da Conexão Corretora de Câmbio Ltda. e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21686"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021686
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-253"
+id: "bcb:resolucao:253"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "253"
 titulo: "Resolução Nº 253"
-data_publicacao: "1973-03-15"
+data: "1973-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES FINANCEIRAS - (IOF) - ISENTA AS OPERACOES QUE INDICA, REFERENTES A CREDITO A EXPORTACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=253"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-03-15"
 ementa: "IMPOSTO SOBRE OPERACOES FINANCEIRAS - (IOF) - ISENTA AS OPERACOES QUE INDICA, REFERENTES A CREDITO A EXPORTACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=253"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 253
 

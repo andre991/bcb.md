@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-307"
+id: "bcb:instrucao-normativa-bcb:307"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "307"
 titulo: "Instrução Normativa BCB N° 307"
-data_publicacao: "2022-09-21"
+data: "2022-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos operacionais relacionados ao Sistema de Transferência de Reservas (STR), à conta Reservas Bancárias e à Conta de Liquidação, de que trata o Regulamento anexo à Resolução BCB nº 105, de 9 de junho de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=307"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-09-21"
 ementa: "Divulga procedimentos operacionais relacionados ao Sistema de Transferência de Reservas (STR), à conta Reservas Bancárias e à Conta de Liquidação, de que trata o Regulamento anexo à Resolução BCB nº 105, de 9 de junho de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=307"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 307
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12124"
+id: "bcb:comunicado:12124"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12124"
 titulo: "COMUNICADO N. 012124"
-data_publicacao: "2004-05-07"
+data: "2004-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa a autorização inicial para administrar grupos de consórcios da Fácil Administradora de Consórcios Ltda"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12124"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-05-07"
 ementa: "Divulga Declaração de Propósito relativa a autorização inicial para administrar grupos de consórcios da Fácil Administradora de Consórcios Ltda"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12124"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012124
 

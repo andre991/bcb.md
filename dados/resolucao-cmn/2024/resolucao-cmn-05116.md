@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5116"
+id: "bcb:resolucao-cmn:5116"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5116"
 titulo: "Resolução CMN N° 5.116"
-data_publicacao: "2024-01-25"
+data: "2024-01-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera as Resoluções ns. 3.823, de 16 de dezembro de 2009; 3.989, de 30 de junho de 2011; 4.516, de 24 de agosto de 2016; 4.534, de 24 de novembro de 2016; 4.535, de 24 de novembro de 2016; 4.747, de 29 de agosto de 2019; 4.817, de 29 de maio de 2020; e 4.818, de 29 de maio de 2020; e as Resoluções CMN ns. 4.842, de 30 de julho de 2020; 4.858, de 23 de outubro de 2020; 4.872, de 27 de novembro de 2020; 4.877, de 23 de dezembro de 2020; 4.910, de 27 de maio de 2021; 4.911, de 27 de maio de 2021; 4.924, de 24 de junho de 2021; 4.950, de 30 de setembro de 2021; e 4.967, de 25 de novembro de 2021, para excluir de seus escopos de aplicação as sociedades corretoras de títulos e valores mobiliários, as sociedades distribuidoras de títulos e valores mobiliários e as sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5116"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-01-25"
 ementa: "Altera as Resoluções ns. 3.823, de 16 de dezembro de 2009; 3.989, de 30 de junho de 2011; 4.516, de 24 de agosto de 2016; 4.534, de 24 de novembro de 2016; 4.535, de 24 de novembro de 2016; 4.747, de 29 de agosto de 2019; 4.817, de 29 de maio de 2020; e 4.818, de 29 de maio de 2020; e as Resoluções CMN ns. 4.842, de 30 de julho de 2020; 4.858, de 23 de outubro de 2020; 4.872, de 27 de novembro de 2020; 4.877, de 23 de dezembro de 2020; 4.910, de 27 de maio de 2021; 4.911, de 27 de maio de 2021; 4.924, de 24 de junho de 2021; 4.950, de 30 de setembro de 2021; e 4.967, de 25 de novembro de 2021, para excluir de seus escopos de aplicação as sociedades corretoras de títulos e valores mobiliários, as sociedades distribuidoras de títulos e valores mobiliários e as sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5116"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.116
 

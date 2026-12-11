@@ -1,15 +1,20 @@
 ---
-id: "circular-3049"
+id: "bcb:circular:3049"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3049"
 titulo: "Circular Nº 3.049"
-data_publicacao: "2001-07-19"
+data: "2001-07-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os fundos de investimento financeiro e os fundos de aplicação em quotas de fundos de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3049"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-19"
 ementa: "Dispõe sobre os fundos de investimento financeiro e os fundos de aplicação em quotas de fundos de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3049"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.049
 

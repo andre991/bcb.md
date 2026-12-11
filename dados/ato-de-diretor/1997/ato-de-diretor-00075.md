@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-75"
+id: "bcb:ato-de-diretor:75"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "75"
 titulo: "ATO-DE-DIRETOR N. 000075"
-data_publicacao: "1997-12-09"
+data: "1997-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do i n q u e r i to procedido no BANCO PORTO SEGURO S.A. (CGC n. 62.153.721/0001-99), em liquidacao extrajudicial, com sede em Sao Paulo (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=75"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-09"
 ementa: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do i n q u e r i to procedido no BANCO PORTO SEGURO S.A. (CGC n. 62.153.721/0001-99), em liquidacao extrajudicial, com sede em Sao Paulo (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=75"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000075
 

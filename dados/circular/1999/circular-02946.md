@@ -1,15 +1,20 @@
 ---
-id: "circular-2946"
+id: "bcb:circular:2946"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2946"
 titulo: "Circular Nº 2.946"
-data_publicacao: "1999-10-27"
+data: "1999-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera prazos para remessa de demonstrações financeiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2946"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-27"
 ementa: "Altera prazos para remessa de demonstrações financeiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2946"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.946
 

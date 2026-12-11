@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3070"
+id: "bcb:resolucao:3070"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3070"
 titulo: "Resolução Nº 3.070"
-data_publicacao: "2003-03-27"
+data: "2003-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de prazo adicional para pagamento da primeira parcela de juros das operações renegociadas na forma da Resolução 3.003, de 2002, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3070"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-03-27"
 ementa: "Dispõe sobre concessão de prazo adicional para pagamento da primeira parcela de juros das operações renegociadas na forma da Resolução 3.003, de 2002, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3070"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.070
 

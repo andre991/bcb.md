@@ -1,15 +1,20 @@
 ---
-id: "circular-501"
+id: "bcb:circular:501"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "501"
 titulo: "Circular Nº 501"
-data_publicacao: "1980-02-07"
+data: "1980-02-07"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza o MCR, em decorrência das normas que indica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=501"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-02-07"
 ementa: "Atualiza o MCR, em decorrência das normas que indica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=501"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 501
 

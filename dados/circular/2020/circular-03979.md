@@ -1,15 +1,20 @@
 ---
-id: "circular-3979"
+id: "bcb:circular:3979"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3979"
 titulo: "Circular N° 3.979"
-data_publicacao: "2020-01-30"
+data: "2020-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a constituição e a atualização da base de dados de risco operacional e a remessa ao Banco Central do Brasil de informações relativas a eventos de risco operacional."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3979"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-01-30"
 ementa: "Dispõe sobre a constituição e a atualização da base de dados de risco operacional e a remessa ao Banco Central do Brasil de informações relativas a eventos de risco operacional."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3979"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.979
 

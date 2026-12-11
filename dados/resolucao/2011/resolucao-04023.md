@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4023"
+id: "bcb:resolucao:4023"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4023"
 titulo: "Resolução Nº 4.023"
-data_publicacao: "2011-10-27"
+data: "2011-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 2.828, de 30 de março de 2001, que dispõe sobre a constituição e o funcionamento de agências de fomento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4023"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-10-27"
 ementa: "Altera a Resolução nº 2.828, de 30 de março de 2001, que dispõe sobre a constituição e o funcionamento de agências de fomento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4023"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.023
 

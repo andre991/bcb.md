@@ -1,15 +1,20 @@
 ---
-id: "circular-2445"
+id: "bcb:circular:2445"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2445"
 titulo: "Circular Nº 2.445"
-data_publicacao: "1994-07-06"
+data: "1994-07-06"
 orgao: "Banco Central do Brasil"
+resumo: "Veda a constituição de grupos de consórcio com prestações e crédito vinculado a índices de preços."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2445"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-06"
 ementa: "Veda a constituição de grupos de consórcio com prestações e crédito vinculado a índices de preços."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2445"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.445
 

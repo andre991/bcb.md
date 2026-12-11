@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25142"
+id: "bcb:comunicado:25142"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25142"
 titulo: "Comunicado Nº 25.142"
-data_publicacao: "2014-01-20"
+data: "2014-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica nova disponibilidade de arquivo contendo a base de dados do antigo Sistema Câmbio - ajustes de dados disponibilizados pelo Comunicado 24.184."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25142"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-01-20"
 ementa: "Comunica nova disponibilidade de arquivo contendo a base de dados do antigo Sistema Câmbio - ajustes de dados disponibilizados pelo Comunicado 24.184."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25142"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.142
 

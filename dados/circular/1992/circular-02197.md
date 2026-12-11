@@ -1,15 +1,20 @@
 ---
-id: "circular-2197"
+id: "bcb:circular:2197"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2197"
 titulo: "Circular Nº 2.197"
-data_publicacao: "1992-06-30"
+data: "1992-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "EXTINGUE O CONTINGENCIAMENTO DE CRÉDITO AO CONSUMIDOR E DE CRÉDITO PESSOAL, DE QUE TRATA A RESOLUÇÃO Nº 1.715, DE 29.05.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2197"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-06-30"
 ementa: "EXTINGUE O CONTINGENCIAMENTO DE CRÉDITO AO CONSUMIDOR E DE CRÉDITO PESSOAL, DE QUE TRATA A RESOLUÇÃO Nº 1.715, DE 29.05.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2197"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.197
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-507"
+id: "bcb:circular:507"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "507"
 titulo: "Circular Nº 507"
-data_publicacao: "1980-03-04"
+data: "1980-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o regulamento do programa nacional do calcário agrícola."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=507"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-03-04"
 ementa: "Altera o regulamento do programa nacional do calcário agrícola."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=507"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 507
 

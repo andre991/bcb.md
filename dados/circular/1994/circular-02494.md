@@ -1,15 +1,20 @@
 ---
-id: "circular-2494"
+id: "bcb:circular:2494"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2494"
 titulo: "Circular Nº 2.494"
-data_publicacao: "1994-10-19"
+data: "1994-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Mercado de Câmbio de Taxas Flutuantes Atualização nº 37."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2494"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-19"
 ementa: "Mercado de Câmbio de Taxas Flutuantes Atualização nº 37."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2494"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.494
 

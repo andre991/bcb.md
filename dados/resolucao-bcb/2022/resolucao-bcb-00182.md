@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-182"
+id: "bcb:resolucao-bcb:182"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "182"
 titulo: "Resolução BCB N° 182"
-data_publicacao: "2022-01-25"
+data: "2022-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a data de entrada em vigor da Resolução BCB nº 155, de 14 de outubro de 2021, que dispõe sobre princípios e procedimentos a serem adotados no relacionamento com clientes e usuários de produtos e de serviços pelas administradoras de consórcio e pelas instituições de pagamento autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=182"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-01-25"
 ementa: "Altera a data de entrada em vigor da Resolução BCB nº 155, de 14 de outubro de 2021, que dispõe sobre princípios e procedimentos a serem adotados no relacionamento com clientes e usuários de produtos e de serviços pelas administradoras de consórcio e pelas instituições de pagamento autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=182"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 182
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1008"
+id: "bcb:ato-do-presidente:1008"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1008"
 titulo: "ATO-PRESI N. 001008"
-data_publicacao: "2003-03-05"
+data: "2003-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetido, pelo Ato PRESI 890, de 13.04.2000, publicado no Diário Oficial da União de 14.04.2000, o BANCO LAVRA S.A. (CNPJ 57.950.982/0001-08), com sede em São Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1008"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-03-05"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetido, pelo Ato PRESI 890, de 13.04.2000, publicado no Diário Oficial da União de 14.04.2000, o BANCO LAVRA S.A. (CNPJ 57.950.982/0001-08), com sede em São Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1008"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001008
 

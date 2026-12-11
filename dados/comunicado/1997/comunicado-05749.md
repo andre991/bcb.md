@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5749"
+id: "bcb:comunicado:5749"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5749"
 titulo: "COMUNICADO N. 005749"
-data_publicacao: "1997-08-12"
+data: "1997-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relacao de novos codigos de empreendimentos e de fonte de recursos para registro de operacoes de credito rural."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5749"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-08-12"
 ementa: "Divulga relacao de novos codigos de empreendimentos e de fonte de recursos para registro de operacoes de credito rural."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5749"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005749
 

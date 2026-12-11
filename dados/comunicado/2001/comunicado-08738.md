@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8738"
+id: "bcb:comunicado:8738"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8738"
 titulo: "COMUNICADO N. 008738"
-data_publicacao: "2001-08-10"
+data: "2001-08-10"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica mensagens para teste no Sistema de Pagamentos Brasileiro no período de 13/08 a 17/08/2001"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8738"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-10"
 ementa: "Comunica mensagens para teste no Sistema de Pagamentos Brasileiro no período de 13/08 a 17/08/2001"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8738"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008738
 

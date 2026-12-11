@@ -1,15 +1,20 @@
 ---
-id: "resolucao-515"
+id: "bcb:resolucao:515"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "515"
 titulo: "Resolução Nº 515"
-data_publicacao: "1979-02-08"
+data: "1979-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO - ALTERACAO NO ESQUEMA INSTITUIDO PELA RESOLUCAO 398 DE 22/12/76 - NORMAS GERAIS - ALTERA A SISTEMATICA DE EMISSAO DOS CERTIFICADOS DE HABILITACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=515"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-02-08"
 ementa: "PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO - ALTERACAO NO ESQUEMA INSTITUIDO PELA RESOLUCAO 398 DE 22/12/76 - NORMAS GERAIS - ALTERA A SISTEMATICA DE EMISSAO DOS CERTIFICADOS DE HABILITACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=515"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 515
 

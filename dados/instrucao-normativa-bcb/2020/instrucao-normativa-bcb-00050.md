@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-50"
+id: "bcb:instrucao-normativa-bcb:50"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "50"
 titulo: "Instrução Normativa BCB N° 50"
-data_publicacao: "2020-11-30"
+data: "2020-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga a data-limite para a remessa ao Banco Central do Brasil do documento 3040 - Dados de Risco de Crédito, de que trata a Carta Circular nº 3.869, de 19 de março de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=50"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-30"
 ementa: "Prorroga a data-limite para a remessa ao Banco Central do Brasil do documento 3040 - Dados de Risco de Crédito, de que trata a Carta Circular nº 3.869, de 19 de março de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=50"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 50
 

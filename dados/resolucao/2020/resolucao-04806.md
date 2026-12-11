@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4806"
+id: "bcb:resolucao:4806"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4806"
 titulo: "Resolução N° 4.806"
-data_publicacao: "2020-04-30"
+data: "2020-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o prazo para contratação da linha de crédito com recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES) destinada a empresas cerealistas para financiamento de investimento em obras civis e na aquisição de máquinas e equipamentos necessários à construção de armazéns e à expansão da capacidade de armazenagem de grãos, de que trata a Resolução nº 4.760, de 27 de novembro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4806"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-30"
 ementa: "Altera o prazo para contratação da linha de crédito com recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES) destinada a empresas cerealistas para financiamento de investimento em obras civis e na aquisição de máquinas e equipamentos necessários à construção de armazéns e à expansão da capacidade de armazenagem de grãos, de que trata a Resolução nº 4.760, de 27 de novembro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4806"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.806
 

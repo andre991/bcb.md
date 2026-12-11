@@ -1,15 +1,20 @@
 ---
-id: "resolucao-928"
+id: "bcb:resolucao:928"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "928"
 titulo: "Resolução Nº 928"
-data_publicacao: "1984-06-28"
+data: "1984-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL E AGROINDUSTRIAL - FIXACAO DOS ENCARGOS PARA OPERACOES CONTRATADAS AO AMPARO DA RESOLUCAO 782, DE 16/12/82."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=928"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-06-28"
 ementa: "CREDITO RURAL E AGROINDUSTRIAL - FIXACAO DOS ENCARGOS PARA OPERACOES CONTRATADAS AO AMPARO DA RESOLUCAO 782, DE 16/12/82."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=928"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 928
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25452"
+id: "bcb:comunicado:25452"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25452"
 titulo: "Comunicado Nº 25.452"
-data_publicacao: "2014-03-18"
+data: "2014-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para administrar grupos de consórcios da Administradora de Consórcios Borba Gato Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25452"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-03-18"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para administrar grupos de consórcios da Administradora de Consórcios Borba Gato Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25452"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.452
 

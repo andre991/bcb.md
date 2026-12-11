@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4864"
+id: "bcb:resolucao-cmn:4864"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4864"
 titulo: "Resolução CMN N° 4.864"
-data_publicacao: "2020-10-23"
+data: "2020-10-23"
 orgao: "Conselho Monetário Nacional"
+resumo: "Estabelece regulamentação específica sobre desclassificação e reclassificação de operação de crédito rural a ser observada pelas instituições financeiras integrantes do Sistema Nacional de Crédito Rural (SNCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4864"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-23"
 ementa: "Estabelece regulamentação específica sobre desclassificação e reclassificação de operação de crédito rural a ser observada pelas instituições financeiras integrantes do Sistema Nacional de Crédito Rural (SNCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4864"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.864
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3809"
+id: "bcb:comunicado:3809"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3809"
 titulo: "COMUNICADO N. 003809"
-data_publicacao: "1994-03-30"
+data: "1994-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica o impedimento para prestar servicos para o Programa de Garantia da Atividade Agropecuaria-PROAGRO, na forma do MCR 1-6-2."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3809"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-30"
 ementa: "Comunica o impedimento para prestar servicos para o Programa de Garantia da Atividade Agropecuaria-PROAGRO, na forma do MCR 1-6-2."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3809"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003809
 

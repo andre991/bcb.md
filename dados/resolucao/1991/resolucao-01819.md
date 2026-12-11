@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1819"
+id: "bcb:resolucao:1819"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1819"
 titulo: "Resolução Nº 1.819"
-data_publicacao: "1991-04-24"
+data: "1991-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA OS REGULAMENTOS ANEXOS À RESOLUÇÃO Nº 1.289, DE 20.03.87, QUE TRATAM DA CONSTITUIÇÃO, FUNCIONAMENTO E ADMINISTRAÇÃO DE SOCIEDADE DE INVESTIMENTO CAPITAL ESTRANGEIRO, FUNDO DE INVESTIMENTO - CAPITAL ESTRANGEIRO E CARTEIRA DE TÍTULOS E VALORES MOBILIÁRIOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1819"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-24"
 ementa: "ALTERA OS REGULAMENTOS ANEXOS À RESOLUÇÃO Nº 1.289, DE 20.03.87, QUE TRATAM DA CONSTITUIÇÃO, FUNCIONAMENTO E ADMINISTRAÇÃO DE SOCIEDADE DE INVESTIMENTO CAPITAL ESTRANGEIRO, FUNDO DE INVESTIMENTO - CAPITAL ESTRANGEIRO E CARTEIRA DE TÍTULOS E VALORES MOBILIÁRIOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1819"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.819
 

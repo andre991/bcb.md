@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27852"
+id: "bcb:comunicado:27852"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27852"
 titulo: "Comunicado Nº 27.852"
-data_publicacao: "2015-05-13"
+data: "2015-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Standard Chartered Bank (Brasil) S.A. - Banco de Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27852"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-13"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Standard Chartered Bank (Brasil) S.A. - Banco de Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27852"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.852
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9144"
+id: "bcb:comunicado:9144"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9144"
 titulo: "COMUNICADO N. 009144"
-data_publicacao: "2002-01-03"
+data: "2002-01-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pre- tendente a cargo de direcao na Hewlett Packard Arrendamento Mercantil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9144"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-03"
 ementa: "Divulga Declaracao de Proposito de pre- tendente a cargo de direcao na Hewlett Packard Arrendamento Mercantil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9144"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009144
 

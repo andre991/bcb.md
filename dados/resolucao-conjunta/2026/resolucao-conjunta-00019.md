@@ -1,15 +1,20 @@
 ---
-id: "resolucao-conjunta-19"
+id: "bcb:resolucao-conjunta:19"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução Conjunta"
 numero: "19"
 titulo: "Resolução Conjunta N° 19"
-data_publicacao: "2026-04-23"
+data: "2026-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução Conjunta nº 14, de 3 de novembro de 2025, que dispõe sobre a metodologia de apuração do limite mínimo de capital social integralizado e de patrimônio líquido das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=19"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-23"
 ementa: "Altera a Resolução Conjunta nº 14, de 3 de novembro de 2025, que dispõe sobre a metodologia de apuração do limite mínimo de capital social integralizado e de patrimônio líquido das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=19"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Conjunta N° 19
 

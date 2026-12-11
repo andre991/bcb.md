@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22903"
+id: "bcb:comunicado:22903"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22903"
 titulo: "Comunicado Nº 22.903"
-data_publicacao: "2012-09-03"
+data: "2012-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no BANCO MERCANTIL DO BRASIL. S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22903"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-09-03"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no BANCO MERCANTIL DO BRASIL. S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22903"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.903
 

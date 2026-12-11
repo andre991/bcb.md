@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15794"
+id: "bcb:comunicado:15794"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15794"
 titulo: "COMUNICADO N. 015794"
-data_publicacao: "2007-06-18"
+data: "2007-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na diretoria da Brascan Cia. Hipotecária"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15794"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-06-18"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na diretoria da Brascan Cia. Hipotecária"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15794"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015794
 

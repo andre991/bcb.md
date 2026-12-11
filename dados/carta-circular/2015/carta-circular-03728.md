@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3728"
+id: "bcb:carta-circular:3728"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3728"
 titulo: "Carta Circular N° 3.728"
-data_publicacao: "2015-09-24"
+data: "2015-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Anexo I à Carta Circular nº 3.636, de 6 de março 2014, que divulga os títulos e subtítulos do Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif), utilizados como base de cálculo das contribuições ordinárias das instituições associadas ao Fundo Garantidor do Cooperativismo de Crédito (FGCoop)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3728"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-09-24"
 ementa: "Altera o Anexo I à Carta Circular nº 3.636, de 6 de março 2014, que divulga os títulos e subtítulos do Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif), utilizados como base de cálculo das contribuições ordinárias das instituições associadas ao Fundo Garantidor do Cooperativismo de Crédito (FGCoop)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3728"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.728
 

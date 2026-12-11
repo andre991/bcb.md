@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-351"
+id: "bcb:carta-circular:351"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "351"
 titulo: "Carta Circular Nº 351"
-data_publicacao: "1979-09-20"
+data: "1979-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "ATRIBUI A COMISSAO EXECUTIVA DO PLANO DA LAVOURA CACAUEIRA - CEPLAC COMPETENCIA PARA DEFINIR NOVOS POLOS DE PRODUCAO E PARTICIPAR OBRIGATORIAMENTE DAS ATIVIDADES DE PESQUISAS E ASSISTENCIA TECNICA LIGADAS A CACAUICULTURA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=351"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-09-20"
 ementa: "ATRIBUI A COMISSAO EXECUTIVA DO PLANO DA LAVOURA CACAUEIRA - CEPLAC COMPETENCIA PARA DEFINIR NOVOS POLOS DE PRODUCAO E PARTICIPAR OBRIGATORIAMENTE DAS ATIVIDADES DE PESQUISAS E ASSISTENCIA TECNICA LIGADAS A CACAUICULTURA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=351"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 351
 

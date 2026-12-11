@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2323"
+id: "bcb:comunicado:2323"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2323"
 titulo: "COMUNICADO N. 002323"
-data_publicacao: "1991-02-27"
+data: "1991-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS FATORES DE DEFLACAO DIARIOS APLICAVEIS AS OBRIGACOES E AOS TITULOS COM VENCIMENTO NO MES DE MARCO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2323"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-27"
 ementa: "DIVULGA OS FATORES DE DEFLACAO DIARIOS APLICAVEIS AS OBRIGACOES E AOS TITULOS COM VENCIMENTO NO MES DE MARCO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2323"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002323
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34961"
+id: "bcb:comunicado:34961"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34961"
 titulo: "Comunicado N° 34.961"
-data_publicacao: "2019-12-23"
+data: "2019-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIÁRIOS LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34961"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-23"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIÁRIOS LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34961"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.961
 

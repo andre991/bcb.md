@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6377"
+id: "bcb:comunicado:6377"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6377"
 titulo: "COMUNICADO N. 006377"
-data_publicacao: "1998-09-17"
+data: "1998-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 16 de setembro de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6377"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-09-17"
 ementa: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 16 de setembro de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6377"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006377
 

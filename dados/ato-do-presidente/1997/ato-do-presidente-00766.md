@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-766"
+id: "bcb:ato-do-presidente:766"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "766"
 titulo: "ATO-PRESI N. 000766"
-data_publicacao: "1997-11-28"
+data: "1997-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida pelo Ato PRESI N. 628, de 21.02.97, publica- do no Diario Oficial da Uniao de 24.02.97, a TIBAGI DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 33.849.266/0001-62), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=766"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-28"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida pelo Ato PRESI N. 628, de 21.02.97, publica- do no Diario Oficial da Uniao de 24.02.97, a TIBAGI DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 33.849.266/0001-62), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=766"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000766
 

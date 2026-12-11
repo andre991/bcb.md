@@ -1,15 +1,20 @@
 ---
-id: "circular-2200"
+id: "bcb:circular:2200"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2200"
 titulo: "Circular Nº 2.200"
-data_publicacao: "1992-07-17"
+data: "1992-07-17"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PROCEDIMENTOS PARA PUBLICAÇÃO DAS DEMONSTRAÇÕES FINANCEIRAS DE 30.06."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2200"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-07-17"
 ementa: "ESTABELECE PROCEDIMENTOS PARA PUBLICAÇÃO DAS DEMONSTRAÇÕES FINANCEIRAS DE 30.06."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2200"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.200
 

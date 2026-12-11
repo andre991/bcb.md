@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39239"
+id: "bcb:comunicado:39239"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39239"
 titulo: "Comunicado N° 39.239"
-data_publicacao: "2022-10-06"
+data: "2022-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 5 de outubro de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39239"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-10-06"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 5 de outubro de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39239"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.239
 

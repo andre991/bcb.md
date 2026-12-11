@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-248"
+id: "bcb:instrucao-normativa-bcb:248"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "248"
 titulo: "Instrução Normativa BCB N° 248"
-data_publicacao: "2022-03-28"
+data: "2022-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida atos normativos referentes à remessa de informações relativas às operações de consórcio ao Banco Central do Brasil"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=248"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-28"
 ementa: "Altera e consolida atos normativos referentes à remessa de informações relativas às operações de consórcio ao Banco Central do Brasil"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=248"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 248
 

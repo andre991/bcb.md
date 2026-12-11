@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6560"
+id: "bcb:comunicado:6560"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6560"
 titulo: "COMUNICADO N. 006560"
-data_publicacao: "1999-01-13"
+data: "1999-01-13"
 orgao: "Banco Central do Brasil"
+resumo: "Dispoe sobre a sistematica de interven- cao do Banco Central do Brasil no merca- do interbancario de cambio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6560"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-01-13"
 ementa: "Dispoe sobre a sistematica de interven- cao do Banco Central do Brasil no merca- do interbancario de cambio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6560"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006560
 

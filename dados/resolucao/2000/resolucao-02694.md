@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2694"
+id: "bcb:resolucao:2694"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2694"
 titulo: "Resolução Nº 2.694"
-data_publicacao: "2000-02-24"
+data: "2000-02-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre abertura e movimentação de contas em moeda estrangeira tituladas por sociedade seguradora, ressegurador local, ressegurador admitido ou corretora de resseguro, e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2694"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-02-24"
 ementa: "Dispõe sobre abertura e movimentação de contas em moeda estrangeira tituladas por sociedade seguradora, ressegurador local, ressegurador admitido ou corretora de resseguro, e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2694"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.694
 

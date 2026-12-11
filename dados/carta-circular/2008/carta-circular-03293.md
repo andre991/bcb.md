@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3293"
+id: "bcb:carta-circular:3293"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3293"
 titulo: "Carta Circular Nº 3.293"
-data_publicacao: "2008-01-31"
+data: "2008-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Sistema de Registro de Operações de Crédito com o Setor Público - Cadip. Divulga instruções para o registro de contratações de operações de crédito vinculadas ao Programa de Geração e Transmissão de Energia Elétrica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3293"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-01-31"
 ementa: "Sistema de Registro de Operações de Crédito com o Setor Público - Cadip. Divulga instruções para o registro de contratações de operações de crédito vinculadas ao Programa de Geração e Transmissão de Energia Elétrica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3293"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.293
 

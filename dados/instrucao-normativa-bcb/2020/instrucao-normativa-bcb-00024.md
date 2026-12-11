@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-24"
+id: "bcb:instrucao-normativa-bcb:24"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "24"
 titulo: "Instrução Normativa BCB N° 24"
-data_publicacao: "2020-10-08"
+data: "2020-10-08"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa nº 9, de 20 de agosto de 2020, que estabelece os horários de funcionamento do DICT e do Pix durante a fase de operação restrita."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=24"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-08"
 ementa: "Altera a Instrução Normativa nº 9, de 20 de agosto de 2020, que estabelece os horários de funcionamento do DICT e do Pix durante a fase de operação restrita."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=24"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 24
 

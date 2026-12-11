@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-336"
+id: "bcb:instrucao-normativa-bcb:336"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "336"
 titulo: "Instrução Normativa BCB N° 336"
-data_publicacao: "2022-12-08"
+data: "2022-12-08"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 123, de 2021, para estabelecer prazos para envio de documentos com dados de novas origens de valores a devolver, e adota outras providências."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=336"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-12-08"
 ementa: "Altera a Instrução Normativa BCB nº 123, de 2021, para estabelecer prazos para envio de documentos com dados de novas origens de valores a devolver, e adota outras providências."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=336"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 336
 

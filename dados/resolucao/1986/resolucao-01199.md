@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1199"
+id: "bcb:resolucao:1199"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1199"
 titulo: "Resolução Nº 1.199"
-data_publicacao: "1986-10-10"
+data: "1986-10-10"
 orgao: "Banco Central do Brasil"
+resumo: "CONSTITUICAO E FUNCIONAMENTO - CRIACAO DOS FUNDOS DE APLICACOES DE CURTO PRAZO - REGULAMENTO - NOVA MODALIDADE DE FUNDO DE INVESTIMENTO, COM A FINALIDADE DE POSSIBILITAR A REDUCAO DAS APLICACOES NO MERCADO - ADM (CHEQUES ADMINISTRATIVOS), CRIAR NOVA FONTE DE DEMANDA FINAL TITULOS FEDERAIS E DESESTIMULAR OUTRAS APLICACOES PARALELAS - ALTERACAO NO REGULAMENTO DOS FUNDOS MUTUOS DE RENDA FIXA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1199"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-10-10"
 ementa: "CONSTITUICAO E FUNCIONAMENTO - CRIACAO DOS FUNDOS DE APLICACOES DE CURTO PRAZO - REGULAMENTO - NOVA MODALIDADE DE FUNDO DE INVESTIMENTO, COM A FINALIDADE DE POSSIBILITAR A REDUCAO DAS APLICACOES NO MERCADO - ADM (CHEQUES ADMINISTRATIVOS), CRIAR NOVA FONTE DE DEMANDA FINAL TITULOS FEDERAIS E DESESTIMULAR OUTRAS APLICACOES PARALELAS - ALTERACAO NO REGULAMENTO DOS FUNDOS MUTUOS DE RENDA FIXA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1199"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.199
 

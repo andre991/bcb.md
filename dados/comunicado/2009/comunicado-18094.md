@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18094"
+id: "bcb:comunicado:18094"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18094"
 titulo: "COMUNICADO N. 018094"
-data_publicacao: "2009-02-19"
+data: "2009-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Guilton S.A. CFI."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18094"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-19"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Guilton S.A. CFI."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18094"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018094
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40700"
+id: "bcb:comunicado:40700"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40700"
 titulo: "Comunicado N° 40.700"
-data_publicacao: "2023-09-21"
+data: "2023-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/11/2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40700"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-09-21"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/11/2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40700"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.700
 

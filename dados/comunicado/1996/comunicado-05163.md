@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5163"
+id: "bcb:comunicado:5163"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5163"
 titulo: "COMUNICADO N. 005163"
-data_publicacao: "1996-06-12"
+data: "1996-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga taxa de juros para calculo dos encargos financeiros das operacoes ao amparo da Linha de Credito de Liquidez - Circulares n. 2.455 e 2.464, de 27.07 e 17.08.94."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5163"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-12"
 ementa: "Divulga taxa de juros para calculo dos encargos financeiros das operacoes ao amparo da Linha de Credito de Liquidez - Circulares n. 2.455 e 2.464, de 27.07 e 17.08.94."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5163"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005163
 

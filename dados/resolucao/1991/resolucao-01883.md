@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1883"
+id: "bcb:resolucao:1883"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1883"
 titulo: "Resolução Nº 1.883"
-data_publicacao: "1991-11-14"
+data: "1991-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca das aquisições de certificados de privatização na forma da Resolução nº 1.868, de 23.09.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1883"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-14"
 ementa: "Esclarece acerca das aquisições de certificados de privatização na forma da Resolução nº 1.868, de 23.09.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1883"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.883
 

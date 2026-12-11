@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2447"
+id: "bcb:comunicado:2447"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2447"
 titulo: "COMUNICADO N. 002447"
-data_publicacao: "1991-07-02"
+data: "1991-07-02"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA O FATOR DIARIO DE REMUNERACAO DOS SALDOS EM CRUZADOS NOVOS PARA O DIA 04.07.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2447"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-02"
 ementa: "DIVULGA O FATOR DIARIO DE REMUNERACAO DOS SALDOS EM CRUZADOS NOVOS PARA O DIA 04.07.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2447"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002447
 

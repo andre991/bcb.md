@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-940"
+id: "bcb:ato-do-presidente:940"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "940"
 titulo: "ATO-PRESI N. 000940"
-data_publicacao: "2001-09-13"
+data: "2001-09-13"
 orgao: "Banco Central do Brasil"
+resumo: "I _ decretar a liquidacao extrajudicial da ADMINISTRADORA DE CONSORCIOS VARASCHIN S/C LTDA. (CNPJ 78.243.441/0001-01), com sede em Pato Branco (PR);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=940"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-09-13"
 ementa: "I _ decretar a liquidacao extrajudicial da ADMINISTRADORA DE CONSORCIOS VARASCHIN S/C LTDA. (CNPJ 78.243.441/0001-01), com sede em Pato Branco (PR);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=940"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000940
 

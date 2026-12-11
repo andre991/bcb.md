@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38146"
+id: "bcb:comunicado:38146"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38146"
 titulo: "Comunicado N° 38.146"
-data_publicacao: "2022-01-04"
+data: "2022-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Conecta Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38146"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-01-04"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Conecta Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38146"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.146
 

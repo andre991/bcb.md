@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-584"
+id: "bcb:ato-do-presidente:584"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "584"
 titulo: "ATO-PRESI N. 000584"
-data_publicacao: "1996-11-14"
+data: "1996-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do BANCO NACIONAL S.A. (CGC n. 17.157.777/0001-67), com sede em Belo Horizonte (MG), ora sob regime de administracao especial temporaria, determinado pelo Ato PRESI N. 405, de 18.11.95, publicado no Diario Oficial da Uniao de 21.11.95;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=584"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-11-14"
 ementa: "I - decretar a liquidacao extrajudicial do BANCO NACIONAL S.A. (CGC n. 17.157.777/0001-67), com sede em Belo Horizonte (MG), ora sob regime de administracao especial temporaria, determinado pelo Ato PRESI N. 405, de 18.11.95, publicado no Diario Oficial da Uniao de 21.11.95;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=584"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000584
 

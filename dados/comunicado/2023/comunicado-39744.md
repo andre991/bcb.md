@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39744"
+id: "bcb:comunicado:39744"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39744"
 titulo: "Comunicado N° 39.744"
-data_publicacao: "2023-01-31"
+data: "2023-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a5\" vigentes em fevereiro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39744"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-01-31"
 ementa: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a5\" vigentes em fevereiro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39744"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.744
 

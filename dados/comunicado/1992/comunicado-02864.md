@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2864"
+id: "bcb:comunicado:2864"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2864"
 titulo: "COMUNICADO N. 002864"
-data_publicacao: "1992-06-05"
+data: "1992-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA O FATOR DIARIO DE REMUNERACAO DOS SALDOS DAS CONTAS DE DEPOSITO ESPE- CIAL REMUNERADO DECORRENTES DA CONVER- SAO DE QUE TRATA A CIRCULAR N. 2.001, DE 06.08.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2864"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-06-05"
 ementa: "DIVULGA O FATOR DIARIO DE REMUNERACAO DOS SALDOS DAS CONTAS DE DEPOSITO ESPE- CIAL REMUNERADO DECORRENTES DA CONVER- SAO DE QUE TRATA A CIRCULAR N. 2.001, DE 06.08.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2864"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002864
 

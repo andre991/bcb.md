@@ -1,15 +1,20 @@
 ---
-id: "resolucao-155"
+id: "bcb:resolucao:155"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "155"
 titulo: "Resolução Nº 155"
-data_publicacao: "1970-09-10"
+data: "1970-09-10"
 orgao: "Banco Central do Brasil"
+resumo: "ADMINISTRACAO DO MEIO CIRCULANTE - PRORROGACAO, PARA 30/06/71, DO PRAZO ESTABELECIDO PELO ITEM TERCEIRO DA RESOLUCAO 144, DE 31/03/70, PARA QUE AS CEDULAS ANTIGAS DE 100, 50, 20 E 10 CRUZEIROS (CEM CRUZEIROS, CINQUENTA CRUZEIROS, VINTE CRUZEIROS E DEZ CRUZEIROS) DEIXEM DE TER PODER LIBERATORIO E SEJAM RETIRADAS DE CIRCULACAO PELO BANCO CENTRAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=155"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-09-10"
 ementa: "ADMINISTRACAO DO MEIO CIRCULANTE - PRORROGACAO, PARA 30/06/71, DO PRAZO ESTABELECIDO PELO ITEM TERCEIRO DA RESOLUCAO 144, DE 31/03/70, PARA QUE AS CEDULAS ANTIGAS DE 100, 50, 20 E 10 CRUZEIROS (CEM CRUZEIROS, CINQUENTA CRUZEIROS, VINTE CRUZEIROS E DEZ CRUZEIROS) DEIXEM DE TER PODER LIBERATORIO E SEJAM RETIRADAS DE CIRCULACAO PELO BANCO CENTRAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=155"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 155
 

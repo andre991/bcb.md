@@ -1,15 +1,20 @@
 ---
-id: "resolucao-814"
+id: "bcb:resolucao:814"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "814"
 titulo: "Resolução Nº 814"
-data_publicacao: "1983-04-06"
+data: "1983-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE FINANCIAMENTO AS EMPRESAS COMERCIAIS EXPORTADORAS - RESOLUCAO 643, DE 22/10/80 - ALTERACOES NA HABILITACAO DAS BENEFICIARIAS DO PROGRAMA - CERTIFICADO DE PARTICIPACAO BASICO - ALTERACOES NA NORMA PARA SUA OBTENCAO - REVOGACAO DO ITEM VI DA RESOLUCAO 143, DE 22/10/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=814"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-04-06"
 ementa: "PROGRAMA DE FINANCIAMENTO AS EMPRESAS COMERCIAIS EXPORTADORAS - RESOLUCAO 643, DE 22/10/80 - ALTERACOES NA HABILITACAO DAS BENEFICIARIAS DO PROGRAMA - CERTIFICADO DE PARTICIPACAO BASICO - ALTERACOES NA NORMA PARA SUA OBTENCAO - REVOGACAO DO ITEM VI DA RESOLUCAO 143, DE 22/10/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=814"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 814
 

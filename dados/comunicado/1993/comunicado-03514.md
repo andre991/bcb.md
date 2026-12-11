@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3514"
+id: "bcb:comunicado:3514"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3514"
 titulo: "COMUNICADO N. 003514"
-data_publicacao: "1993-09-20"
+data: "1993-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o valor da Unidade Padrao de Capital (UPC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3514"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-09-20"
 ementa: "Divulga o valor da Unidade Padrao de Capital (UPC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3514"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003514
 

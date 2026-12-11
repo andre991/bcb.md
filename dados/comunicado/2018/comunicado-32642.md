@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32642"
+id: "bcb:comunicado:32642"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32642"
 titulo: "Comunicado N° 32.642"
-data_publicacao: "2018-10-05"
+data: "2018-10-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da JGP Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32642"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-10-05"
 ementa: "Divulga Declaração de Propósito de responsabilidade da JGP Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32642"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.642
 

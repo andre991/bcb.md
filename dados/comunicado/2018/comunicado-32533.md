@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32533"
+id: "bcb:comunicado:32533"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32533"
 titulo: "Comunicado N° 32.533"
-data_publicacao: "2018-09-10"
+data: "2018-09-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Ativda Investimentos S.A. Corretora de Títulos, Câmbio e Valores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32533"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-09-10"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Ativda Investimentos S.A. Corretora de Títulos, Câmbio e Valores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32533"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.533
 

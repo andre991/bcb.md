@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24009"
+id: "bcb:comunicado:24009"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24009"
 titulo: "Comunicado Nº 24.009"
-data_publicacao: "2013-05-29"
+data: "2013-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a integrar o grupo de controle societário da Pacific Invest Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24009"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-29"
 ementa: "Divulga Declaração de Propósito de pretendentes a integrar o grupo de controle societário da Pacific Invest Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24009"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.009
 

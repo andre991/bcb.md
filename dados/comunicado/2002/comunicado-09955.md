@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9955"
+id: "bcb:comunicado:9955"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9955"
 titulo: "COMUNICADO N. 009955"
-data_publicacao: "2002-08-26"
+data: "2002-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Descredenciamento de Corretora de Cambio Titulos e Valores Mobiliarios para a pratica de operacoes de cambio, por determinacao judicial"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9955"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-26"
 ementa: "Descredenciamento de Corretora de Cambio Titulos e Valores Mobiliarios para a pratica de operacoes de cambio, por determinacao judicial"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9955"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009955
 

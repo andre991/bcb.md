@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3968"
+id: "bcb:carta-circular:3968"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3968"
 titulo: "Carta Circular N° 3.968"
-data_publicacao: "2019-08-07"
+data: "2019-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as regras de formação do identificador padronizado para as operações de crédito, de que trata a Circular n 3.953, de 10 de julho de 2019, bem como o cronograma e demais condições para sua implantação."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3968"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-07"
 ementa: "Dispõe sobre as regras de formação do identificador padronizado para as operações de crédito, de que trata a Circular n 3.953, de 10 de julho de 2019, bem como o cronograma e demais condições para sua implantação."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3968"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.968
 

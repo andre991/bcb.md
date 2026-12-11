@@ -1,15 +1,20 @@
 ---
-id: "circular-2349"
+id: "bcb:circular:2349"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2349"
 titulo: "Circular Nº 2.349"
-data_publicacao: "1993-08-04"
+data: "1993-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA DATA A PARTIR DA QUAL NÃO MAIS SERÃO CONSTITUÍDOS DEPÓSITOS NO BANCO CENTRAL DO BRASIL AO AMPARO DA RESOLUÇÃO Nº 1.541, DE 30.11.88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2349"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-08-04"
 ementa: "FIXA DATA A PARTIR DA QUAL NÃO MAIS SERÃO CONSTITUÍDOS DEPÓSITOS NO BANCO CENTRAL DO BRASIL AO AMPARO DA RESOLUÇÃO Nº 1.541, DE 30.11.88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2349"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.349
 

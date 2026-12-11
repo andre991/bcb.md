@@ -1,15 +1,20 @@
 ---
-id: "circular-3515"
+id: "bcb:circular:3515"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3515"
 titulo: "Circular Nº 3.515"
-data_publicacao: "2010-12-03"
+data: "2010-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.360, de 12 de setembro de 2007, que estabelece os procedimentos para o cálculo da parcela do Patrimônio de Referência Exigido (PRE) referente às exposições ponderadas por fator de risco (PEPR), de que trata a Resolução nº 3.490, de 29 de agosto de 2007."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3515"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-03"
 ementa: "Altera a Circular nº 3.360, de 12 de setembro de 2007, que estabelece os procedimentos para o cálculo da parcela do Patrimônio de Referência Exigido (PRE) referente às exposições ponderadas por fator de risco (PEPR), de que trata a Resolução nº 3.490, de 29 de agosto de 2007."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3515"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.515
 

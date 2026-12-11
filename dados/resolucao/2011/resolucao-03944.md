@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3944"
+id: "bcb:resolucao:3944"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3944"
 titulo: "Resolução Nº 3.944"
-data_publicacao: "2011-01-27"
+data: "2011-01-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as condições para efetivação das renegociações de que tratam os arts. 7º e 7º-A da Lei nº 11.775, de 17 de setembro de 2008, com redação dada pela Lei nº 12.380, de 10 de janeiro de 2011, e altera as Resoluções ns. 3.575 e 3.578, ambas de 29 de maio de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3944"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-01-27"
 ementa: "Dispõe sobre as condições para efetivação das renegociações de que tratam os arts. 7º e 7º-A da Lei nº 11.775, de 17 de setembro de 2008, com redação dada pela Lei nº 12.380, de 10 de janeiro de 2011, e altera as Resoluções ns. 3.575 e 3.578, ambas de 29 de maio de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3944"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.944
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43013"
+id: "bcb:comunicado:43013"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43013"
 titulo: "Comunicado N° 43.013"
-data_publicacao: "2025-03-31"
+data: "2025-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de constituir administradora de consórcio, conforme requerimento de autorização para funcionamento de 25 de março de 2025 (PE 284943)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43013"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-03-31"
 ementa: "Divulga intenção de constituir administradora de consórcio, conforme requerimento de autorização para funcionamento de 25 de março de 2025 (PE 284943)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43013"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.013
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2470"
+id: "bcb:comunicado:2470"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2470"
 titulo: "COMUNICADO N. 002470"
-data_publicacao: "1991-07-19"
+data: "1991-07-19"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA A NECESSIDADE DE AUTORIZACAO PREVIA PARA A CONTRATACAO DE OPERACOES DE ARRENDAMENTO SIMPLES, ALUGUEL DE EQUIPAMENTOS E AFRETAMENTO DE EMBARCA- COES"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2470"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-19"
 ementa: "COMUNICA A NECESSIDADE DE AUTORIZACAO PREVIA PARA A CONTRATACAO DE OPERACOES DE ARRENDAMENTO SIMPLES, ALUGUEL DE EQUIPAMENTOS E AFRETAMENTO DE EMBARCA- COES"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2470"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002470
 

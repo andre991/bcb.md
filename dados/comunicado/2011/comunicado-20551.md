@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20551"
+id: "bcb:comunicado:20551"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20551"
 titulo: "COMUNICADO N. 020551"
-data_publicacao: "2011-01-31"
+data: "2011-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco de Desenvolvimento do Espírito Santo S/A - BANDES."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20551"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-01-31"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco de Desenvolvimento do Espírito Santo S/A - BANDES."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20551"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020551
 

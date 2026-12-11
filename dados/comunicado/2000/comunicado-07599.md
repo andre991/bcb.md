@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7599"
+id: "bcb:comunicado:7599"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7599"
 titulo: "COMUNICADO N. 007599"
-data_publicacao: "2000-06-06"
+data: "2000-06-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco de Tokyo-Mitsubishi Brasil S.A., na BTM Leasing do Brasil S.A. Arrendamento Mercantil e na Distribuidora BTM de Titulos e Valores Mobiliarios S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7599"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-06"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco de Tokyo-Mitsubishi Brasil S.A., na BTM Leasing do Brasil S.A. Arrendamento Mercantil e na Distribuidora BTM de Titulos e Valores Mobiliarios S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7599"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007599
 

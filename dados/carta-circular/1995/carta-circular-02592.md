@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2592"
+id: "bcb:carta-circular:2592"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2592"
 titulo: "Carta Circular Nº 2.592"
-data_publicacao: "1995-10-25"
+data: "1995-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece que os financiamentos de credito agroindustrial contratados com recursos das Operacoes Oficiais de Credito tem como custo basico a Taxa de Juros de Longo Prazo (TJLP)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2592"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-10-25"
 ementa: "Esclarece que os financiamentos de credito agroindustrial contratados com recursos das Operacoes Oficiais de Credito tem como custo basico a Taxa de Juros de Longo Prazo (TJLP)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2592"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.592
 

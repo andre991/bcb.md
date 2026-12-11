@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4014"
+id: "bcb:resolucao:4014"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4014"
 titulo: "Resolução Nº 4.014"
-data_publicacao: "2011-09-29"
+data: "2011-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera disposições das linhas de crédito ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4014"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-29"
 ementa: "Altera disposições das linhas de crédito ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4014"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.014
 

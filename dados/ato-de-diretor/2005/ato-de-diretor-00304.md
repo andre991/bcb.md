@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-304"
+id: "bcb:ato-de-diretor:304"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "304"
 titulo: "ATO-DE-DIRETOR N. 000304"
-data_publicacao: "2005-07-12"
+data: "2005-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a pedido, MANOEL SANTIAGO AGUIAR, carteira de identidade 9.143.704-0 SSP/PR e CPF 499.041.758-53, das funções de liquidante da ADMINISTRADORA DE CONSÓRCIOS CURITIBA S/C LTDA. - Em liquidação extrajudicial - (CNPJ 68.707.173/0001-88), com sede em Curitiba (PR);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=304"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-07-12"
 ementa: "I - dispensar, a pedido, MANOEL SANTIAGO AGUIAR, carteira de identidade 9.143.704-0 SSP/PR e CPF 499.041.758-53, das funções de liquidante da ADMINISTRADORA DE CONSÓRCIOS CURITIBA S/C LTDA. - Em liquidação extrajudicial - (CNPJ 68.707.173/0001-88), com sede em Curitiba (PR);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=304"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000304
 

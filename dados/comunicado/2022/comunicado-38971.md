@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38971"
+id: "bcb:comunicado:38971"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38971"
 titulo: "Comunicado N° 38.971"
-data_publicacao: "2022-08-04"
+data: "2022-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) CONSORLIDER ADMINISTRADORA DE CONSÓRCIOS LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38971"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-08-04"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) CONSORLIDER ADMINISTRADORA DE CONSÓRCIOS LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38971"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.971
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28843"
+id: "bcb:comunicado:28843"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28843"
 titulo: "Comunicado N° 28.843"
-data_publicacao: "2015-12-07"
+data: "2015-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar a autorização para administrar grupos de consórcio da Associação dos Funcionários do BDMG - AFBDMG, em consonância com o disposto no inciso I e § 1º do artigo 19 da Circular nº 3.433, de 3 de fevereiro de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28843"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-07"
 ementa: "Divulga intenção de cancelar a autorização para administrar grupos de consórcio da Associação dos Funcionários do BDMG - AFBDMG, em consonância com o disposto no inciso I e § 1º do artigo 19 da Circular nº 3.433, de 3 de fevereiro de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28843"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.843
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1328"
+id: "bcb:resolucao:1328"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1328"
 titulo: "Resolução Nº 1.328"
-data_publicacao: "1987-06-02"
+data: "1987-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "IOF - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DAS IMPORTACOES DE DISSOCIANATO DE TOLUENO 80/20, AMPARADAS EM GUIAS DE IMPORTACAO EMITIDAS PELA CARTEIRA DE COMERCIO EXTERIOR DO BANCO DO BRASIL S/A - CACEX, ATE 31/12/86 E DESDE QUE DESEMBARACADAS EM PORTOS DO PAIS ATE 31/07/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1328"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-06-02"
 ementa: "IOF - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DAS IMPORTACOES DE DISSOCIANATO DE TOLUENO 80/20, AMPARADAS EM GUIAS DE IMPORTACAO EMITIDAS PELA CARTEIRA DE COMERCIO EXTERIOR DO BANCO DO BRASIL S/A - CACEX, ATE 31/12/86 E DESDE QUE DESEMBARACADAS EM PORTOS DO PAIS ATE 31/07/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1328"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.328
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8856"
+id: "bcb:comunicado:8856"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8856"
 titulo: "COMUNICADO N. 008856"
-data_publicacao: "2001-09-18"
+data: "2001-09-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no BES Investimento do Brasil S/A _ Banco de Investimento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8856"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-09-18"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no BES Investimento do Brasil S/A _ Banco de Investimento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8856"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008856
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26705"
+id: "bcb:comunicado:26705"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26705"
 titulo: "Comunicado Nº 26.705"
-data_publicacao: "2014-11-04"
+data: "2014-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados Botucarai - Sicredi Botucarai RS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26705"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-11-04"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados Botucarai - Sicredi Botucarai RS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26705"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.705
 

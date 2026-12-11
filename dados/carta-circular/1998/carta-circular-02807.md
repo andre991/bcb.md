@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2807"
+id: "bcb:carta-circular:2807"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2807"
 titulo: "Carta Circular Nº 2.807"
-data_publicacao: "1998-08-10"
+data: "1998-08-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o mapa \"FINANCIAMENTOS HABITACIONAIS (anexo II)\" da Circular nº 2.466, de 18.08.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2807"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-10"
 ementa: "Altera o mapa \"FINANCIAMENTOS HABITACIONAIS (anexo II)\" da Circular nº 2.466, de 18.08.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2807"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.807
 

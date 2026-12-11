@@ -1,15 +1,20 @@
 ---
-id: "circular-1930"
+id: "bcb:circular:1930"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1930"
 titulo: "Circular Nº 1.930"
-data_publicacao: "1991-04-05"
+data: "1991-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "DIVIDA MOBILIARIA DOS ESTADOS - AUTORIZACAO DE VENDA A TERMO DE LETRA DO BANCO CENTRAL (LBC) AS INSTITUICOES FINANCEIRAS ESTADUAIS, POR PRAZO A SER DEFINIDO NA EPOCA DA CONTRATACAO DA OPERACAO, DE FORMA A DAR CONTINUIDADE AO FINANCIAMENTO DA DIVIDA INTERNA ESTADUAL - COMPROMISSO DE RECOMPRA - EMISSAO ESCRITURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1930"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-05"
 ementa: "DIVIDA MOBILIARIA DOS ESTADOS - AUTORIZACAO DE VENDA A TERMO DE LETRA DO BANCO CENTRAL (LBC) AS INSTITUICOES FINANCEIRAS ESTADUAIS, POR PRAZO A SER DEFINIDO NA EPOCA DA CONTRATACAO DA OPERACAO, DE FORMA A DAR CONTINUIDADE AO FINANCIAMENTO DA DIVIDA INTERNA ESTADUAL - COMPROMISSO DE RECOMPRA - EMISSAO ESCRITURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1930"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.930
 

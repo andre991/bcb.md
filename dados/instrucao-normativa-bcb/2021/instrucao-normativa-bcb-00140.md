@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-140"
+id: "bcb:instrucao-normativa-bcb:140"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "140"
 titulo: "Instrução Normativa BCB N° 140"
-data_publicacao: "2021-08-12"
+data: "2021-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos operacionais a serem observados em leilões de moeda estrangeira no mercado interbancário de câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=140"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-08-12"
 ementa: "Divulga procedimentos operacionais a serem observados em leilões de moeda estrangeira no mercado interbancário de câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=140"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 140
 

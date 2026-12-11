@@ -1,15 +1,20 @@
 ---
-id: "circular-1004"
+id: "bcb:circular:1004"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1004"
 titulo: "Circular Nº 1.004"
-data_publicacao: "1986-03-06"
+data: "1986-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "CAIXAS ECONOMICAS - ENCAIXE OBRIGATORIO SOBRE DEPOSITOS A VISTA E MOVIMENTAVEIS POR CHEQUE A SER RECOLHIDO AO BANCO CENTRAL, A SEMELHANCA DAS ESTABELECIDAS PARA O RECOLHIMENTO COMPULSORIO SOBRE OS DEPOSITOS A VISTA E SOB AVISO A QUE SE SUJEITAM OS BANCOS COMERCIAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1004"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-03-06"
 ementa: "CAIXAS ECONOMICAS - ENCAIXE OBRIGATORIO SOBRE DEPOSITOS A VISTA E MOVIMENTAVEIS POR CHEQUE A SER RECOLHIDO AO BANCO CENTRAL, A SEMELHANCA DAS ESTABELECIDAS PARA O RECOLHIMENTO COMPULSORIO SOBRE OS DEPOSITOS A VISTA E SOB AVISO A QUE SE SUJEITAM OS BANCOS COMERCIAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1004"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.004
 

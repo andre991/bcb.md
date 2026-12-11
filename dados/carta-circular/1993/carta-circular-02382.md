@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2382"
+id: "bcb:carta-circular:2382"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2382"
 titulo: "Carta Circular Nº 2.382"
-data_publicacao: "1993-07-15"
+data: "1993-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PROCEDIMENTOS COM RELACAO A CONTRATACAO E A LIQUIDACAO DE OPERACOES DE CAMBIO DESTINADAS AO PAGAMENTO DE IMPORTACOES BRASILEIRAS E SOBRE A ABERTURA DE CARTAS DE CREDITO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2382"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-15"
 ementa: "ESTABELECE PROCEDIMENTOS COM RELACAO A CONTRATACAO E A LIQUIDACAO DE OPERACOES DE CAMBIO DESTINADAS AO PAGAMENTO DE IMPORTACOES BRASILEIRAS E SOBRE A ABERTURA DE CARTAS DE CREDITO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2382"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.382
 

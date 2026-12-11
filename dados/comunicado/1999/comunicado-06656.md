@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6656"
+id: "bcb:comunicado:6656"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6656"
 titulo: "COMUNICADO N. 006656"
-data_publicacao: "1999-03-19"
+data: "1999-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Bloqueia a inclusao e alteracao de informacoes mensais referentes ao mes de janeiro de 1999 de operacoes de credito com a administracao dire ta municipal."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6656"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-19"
 ementa: "Bloqueia a inclusao e alteracao de informacoes mensais referentes ao mes de janeiro de 1999 de operacoes de credito com a administracao dire ta municipal."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6656"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006656
 

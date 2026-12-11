@@ -1,15 +1,20 @@
 ---
-id: "circular-3056"
+id: "bcb:circular:3056"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3056"
 titulo: "Circular Nº 3.056"
-data_publicacao: "2001-08-20"
+data: "2001-08-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera procedimentos para a apuração da Taxa Básica Financeira (TBF) e da Taxa Referencial (TR), o horário limite para prestação de informações acerca de taxas e estabelece horário para divulgação da TBF e da TR pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3056"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-20"
 ementa: "Altera procedimentos para a apuração da Taxa Básica Financeira (TBF) e da Taxa Referencial (TR), o horário limite para prestação de informações acerca de taxas e estabelece horário para divulgação da TBF e da TR pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3056"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.056
 

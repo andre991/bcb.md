@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5009"
+id: "bcb:resolucao-cmn:5009"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5009"
 titulo: "Resolução CMN N° 5.009"
-data_publicacao: "2022-03-24"
+data: "2022-03-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Estabelece condições para a constituição, a organização e o funcionamento das sociedades corretoras de câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5009"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-24"
 ementa: "Estabelece condições para a constituição, a organização e o funcionamento das sociedades corretoras de câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5009"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.009
 

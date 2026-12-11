@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8940"
+id: "bcb:comunicado:8940"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8940"
 titulo: "COMUNICADO N. 008940"
-data_publicacao: "2001-10-15"
+data: "2001-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 11 de outubro de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8940"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-10-15"
 ementa: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 11 de outubro de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8940"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008940
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5080"
+id: "bcb:resolucao-cmn:5080"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5080"
 titulo: "Resolução CMN N° 5.080"
-data_publicacao: "2023-06-29"
+data: "2023-06-29"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta normas a serem aplicadas às operações de crédito rural contratadas no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) a partir de 3 de julho de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5080"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-06-29"
 ementa: "Ajusta normas a serem aplicadas às operações de crédito rural contratadas no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) a partir de 3 de julho de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5080"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.080
 

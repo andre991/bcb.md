@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3409"
+id: "bcb:comunicado:3409"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3409"
 titulo: "COMUNICADO N. 003409"
-data_publicacao: "1993-07-14"
+data: "1993-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "PRORROGA O PRAZO PARA APRESENTACAO AO BANCO CENTRAL DAS INFORMACOES SOBRE A APLICACAO DOS RECURSOS DE DEPOSITOS DE POUPANCA RELATIVAS A POSICAO DE 30.06.93."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3409"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-14"
 ementa: "PRORROGA O PRAZO PARA APRESENTACAO AO BANCO CENTRAL DAS INFORMACOES SOBRE A APLICACAO DOS RECURSOS DE DEPOSITOS DE POUPANCA RELATIVAS A POSICAO DE 30.06.93."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3409"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003409
 

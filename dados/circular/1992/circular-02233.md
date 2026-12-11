@@ -1,15 +1,20 @@
 ---
-id: "circular-2233"
+id: "bcb:circular:2233"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2233"
 titulo: "Circular Nº 2.233"
-data_publicacao: "1992-09-30"
+data: "1992-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA VALORES BÁSICOS DE CUSTEIO (VBC) DAS SAFRAS 1991/1992 E 1992 E DISPÕE SOBRE MEDIDAS COMPLEMENTARES DECORRENTES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2233"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-30"
 ementa: "ALTERA VALORES BÁSICOS DE CUSTEIO (VBC) DAS SAFRAS 1991/1992 E 1992 E DISPÕE SOBRE MEDIDAS COMPLEMENTARES DECORRENTES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2233"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.233
 

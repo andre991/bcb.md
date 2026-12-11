@@ -1,15 +1,20 @@
 ---
-id: "circular-3820"
+id: "bcb:circular:3820"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3820"
 titulo: "Circular N° 3.820"
-data_publicacao: "2016-12-14"
+data: "2016-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre critérios e procedimentos contábeis aplicáveis às administradoras de consórcio em regime de liquidação extrajudicial."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3820"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-12-14"
 ementa: "Dispõe sobre critérios e procedimentos contábeis aplicáveis às administradoras de consórcio em regime de liquidação extrajudicial."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3820"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.820
 

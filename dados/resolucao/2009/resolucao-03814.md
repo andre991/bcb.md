@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3814"
+id: "bcb:resolucao:3814"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3814"
 titulo: "Resolução Nº 3.814"
-data_publicacao: "2009-11-26"
+data: "2009-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "Condiciona o crédito agroindustrial para expansão da produção e industrialização da cana-de-açúcar ao Zoneamento Agroecológico e veda o financiamento da expansão do plantio nos Biomas Amazônia e Pantanal e Bacia do Alto Paraguai, entre outras áreas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3814"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-11-26"
 ementa: "Condiciona o crédito agroindustrial para expansão da produção e industrialização da cana-de-açúcar ao Zoneamento Agroecológico e veda o financiamento da expansão do plantio nos Biomas Amazônia e Pantanal e Bacia do Alto Paraguai, entre outras áreas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3814"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.814
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2360"
+id: "bcb:carta-circular:2360"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2360"
 titulo: "Carta Circular Nº 2.360"
-data_publicacao: "1993-04-22"
+data: "1993-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA VALORES BASICOS DE CUSTEIO (VBC) DAS SAFRAS 1991/1992 E 1992 E DISPOE SOBRE MEDIDAS COMPLEMENTARES DECORRENTES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2360"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-04-22"
 ementa: "ALTERA VALORES BASICOS DE CUSTEIO (VBC) DAS SAFRAS 1991/1992 E 1992 E DISPOE SOBRE MEDIDAS COMPLEMENTARES DECORRENTES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2360"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.360
 

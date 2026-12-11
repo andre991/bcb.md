@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3289"
+id: "bcb:resolucao:3289"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3289"
 titulo: "Resolução Nº 3.289"
-data_publicacao: "2005-06-03"
+data: "2005-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o funcionamento do Fundo Garantidor de Parcerias Público-Privadas (FGP), de que trata a Lei 11.079, de 2004."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3289"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-06-03"
 ementa: "Dispõe sobre o funcionamento do Fundo Garantidor de Parcerias Público-Privadas (FGP), de que trata a Lei 11.079, de 2004."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3289"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.289
 

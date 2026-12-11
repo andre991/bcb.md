@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8467"
+id: "bcb:comunicado:8467"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8467"
 titulo: "COMUNICADO N. 008467"
-data_publicacao: "2001-05-23"
+data: "2001-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituicao financeira ou assemelhada sediada no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8467"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-05-23"
 ementa: "Divulga nome de representante de instituicao financeira ou assemelhada sediada no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8467"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008467
 

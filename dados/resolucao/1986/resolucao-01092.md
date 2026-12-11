@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1092"
+id: "bcb:resolucao:1092"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1092"
 titulo: "Resolução Nº 1.092"
-data_publicacao: "1986-02-20"
+data: "1986-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "Sociedades de Crédito, Financiamento e Investimento - Direcionamento dos recursos provenientes de seus aceites cambiais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1092"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-02-20"
 ementa: "Sociedades de Crédito, Financiamento e Investimento - Direcionamento dos recursos provenientes de seus aceites cambiais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1092"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.092
 

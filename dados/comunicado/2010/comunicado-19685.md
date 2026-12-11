@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19685"
+id: "bcb:comunicado:19685"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19685"
 titulo: "COMUNICADO N. 019685"
-data_publicacao: "2010-05-10"
+data: "2010-05-10"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19685"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-10"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19685"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019685
 

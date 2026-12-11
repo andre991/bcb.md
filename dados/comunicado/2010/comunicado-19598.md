@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19598"
+id: "bcb:comunicado:19598"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19598"
 titulo: "COMUNICADO N. 019598"
-data_publicacao: "2010-04-19"
+data: "2010-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o lançamento de moedas de prata em comemoração ao Cinquentenário da Fundação de Brasília - Cidade Patrimônio da Humanidade da Unesco."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19598"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-19"
 ementa: "Divulga o lançamento de moedas de prata em comemoração ao Cinquentenário da Fundação de Brasília - Cidade Patrimônio da Humanidade da Unesco."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19598"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019598
 

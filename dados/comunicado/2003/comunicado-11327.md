@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11327"
+id: "bcb:comunicado:11327"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11327"
 titulo: "COMUNICADO N. 011327"
-data_publicacao: "2003-08-20"
+data: "2003-08-20"
 orgao: "Banco Central do Brasil"
+resumo: "Presta esclarecimentos sobre mensagens transmitidas por meio de correios eletrônicos e não atendidas/acessadas pelas instituições financeiras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11327"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-08-20"
 ementa: "Presta esclarecimentos sobre mensagens transmitidas por meio de correios eletrônicos e não atendidas/acessadas pelas instituições financeiras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11327"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011327
 

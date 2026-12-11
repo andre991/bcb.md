@@ -1,14 +1,18 @@
 ---
-id: "comunicado-21456"
+id: "bcb:comunicado:21456"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21456"
 titulo: "COMUNICADO N. 021456"
-data_publicacao: "2011-09-08"
+data: "2011-09-08"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21456"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-08"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21456"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021456
 

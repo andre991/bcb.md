@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2241"
+id: "bcb:resolucao:2241"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2241"
 titulo: "Resolução Nº 2.241"
-data_publicacao: "1996-02-05"
+data: "1996-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre condições especiais para concessão de Empréstimo do Governo Federal (EGF) de produtos da safra 1995/96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2241"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-05"
 ementa: "Dispõe sobre condições especiais para concessão de Empréstimo do Governo Federal (EGF) de produtos da safra 1995/96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2241"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.241
 

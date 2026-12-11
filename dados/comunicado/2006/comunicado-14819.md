@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14819"
+id: "bcb:comunicado:14819"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14819"
 titulo: "COMUNICADO N. 014819"
-data_publicacao: "2006-08-29"
+data: "2006-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às instituições financeiras e bolsas de valores decisão judicial referente à suspensão da indisponibilidade de bens de ex- administrador da Interunion S.A. Corretora de Títulos, Valores e Câmbio (CNPJ 29.621.281/0001-81)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14819"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-08-29"
 ementa: "Transmite às instituições financeiras e bolsas de valores decisão judicial referente à suspensão da indisponibilidade de bens de ex- administrador da Interunion S.A. Corretora de Títulos, Valores e Câmbio (CNPJ 29.621.281/0001-81)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14819"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014819
 

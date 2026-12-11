@@ -1,15 +1,20 @@
 ---
-id: "circular-1287"
+id: "bcb:circular:1287"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1287"
 titulo: "Circular Nº 1.287"
-data_publicacao: "1988-01-29"
+data: "1988-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA FINANCEIRO DA HABITACAO - CORRECAO MONETARIA DOS SALDOS DOS FINANCIAMENTOS IMOBILIARIOS. APROPRIACAO CONTABIL. FACULTA O ADIANTAMENTO DA APLICACAO DO AJUSTE DETERMINADO PELO ITEM 4, DA CIRCULAR 1205, DE 09/07/87, POR TRES SEMESTRES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1287"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-01-29"
 ementa: "SISTEMA FINANCEIRO DA HABITACAO - CORRECAO MONETARIA DOS SALDOS DOS FINANCIAMENTOS IMOBILIARIOS. APROPRIACAO CONTABIL. FACULTA O ADIANTAMENTO DA APLICACAO DO AJUSTE DETERMINADO PELO ITEM 4, DA CIRCULAR 1205, DE 09/07/87, POR TRES SEMESTRES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1287"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.287
 

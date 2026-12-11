@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5056"
+id: "bcb:resolucao-cmn:5056"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5056"
 titulo: "Resolução CMN N° 5.056"
-data_publicacao: "2022-12-15"
+data: "2022-12-15"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre encargo financeiro decorrente do cancelamento ou da baixa na posição de câmbio referente a contrato de compra de moeda estrangeira que ampare adiantamento em reais."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5056"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-12-15"
 ementa: "Dispõe sobre encargo financeiro decorrente do cancelamento ou da baixa na posição de câmbio referente a contrato de compra de moeda estrangeira que ampare adiantamento em reais."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5056"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.056
 

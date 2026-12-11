@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2054"
+id: "bcb:carta-circular:2054"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2054"
 titulo: "Carta Circular Nº 2.054"
-data_publicacao: "1994-03-06"
+data: "1994-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a necessidade de revalidação de certificados de registro e de esquemas de pagamento para remessas de juros com atraso superior a 30 dias, relativas a empréstimos e financiamentos externos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2054"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-06"
 ementa: "Comunica a necessidade de revalidação de certificados de registro e de esquemas de pagamento para remessas de juros com atraso superior a 30 dias, relativas a empréstimos e financiamentos externos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2054"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.054
 

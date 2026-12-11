@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33714"
+id: "bcb:comunicado:33714"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33714"
 titulo: "Comunicado N° 33.714"
-data_publicacao: "2019-06-13"
+data: "2019-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Credit Suisse (Brasil) S.A. Corretora de Títulos e Valores Mobiliarios S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33714"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-06-13"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Credit Suisse (Brasil) S.A. Corretora de Títulos e Valores Mobiliarios S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33714"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.714
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35772"
+id: "bcb:comunicado:35772"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35772"
 titulo: "Comunicado N° 35.772"
-data_publicacao: "2020-06-04"
+data: "2020-06-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições de pagamento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35772"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-04"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições de pagamento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35772"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.772
 

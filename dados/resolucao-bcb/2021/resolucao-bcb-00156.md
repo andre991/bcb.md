@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-156"
+id: "bcb:resolucao-bcb:156"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "156"
 titulo: "Resolução BCB N° 156"
-data_publicacao: "2021-10-19"
+data: "2021-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os critérios e os procedimentos contábeis a serem observados pelas administradoras de consórcio autorizadas a funcionar pelo Banco Central do Brasil na escrituração dos grupos de consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=156"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-19"
 ementa: "Dispõe sobre os critérios e os procedimentos contábeis a serem observados pelas administradoras de consórcio autorizadas a funcionar pelo Banco Central do Brasil na escrituração dos grupos de consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=156"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 156
 

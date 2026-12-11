@@ -1,15 +1,20 @@
 ---
-id: "circular-2637"
+id: "bcb:circular:2637"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2637"
 titulo: "Circular Nº 2.637"
-data_publicacao: "1995-11-22"
+data: "1995-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine regras acerca da remuneração do recolhimento compulsório sobre Depósitos Especiais Remunerados (DER)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2637"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-11-22"
 ementa: "Redefine regras acerca da remuneração do recolhimento compulsório sobre Depósitos Especiais Remunerados (DER)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2637"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.637
 

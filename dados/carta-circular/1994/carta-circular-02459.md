@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2459"
+id: "bcb:carta-circular:2459"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2459"
 titulo: "Carta Circular Nº 2.459"
-data_publicacao: "1994-05-26"
+data: "1994-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "Solicita dados relativos a volumes de captacao e taxas efetivas-dia medias de depositos interfinanceiros."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2459"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-05-26"
 ementa: "Solicita dados relativos a volumes de captacao e taxas efetivas-dia medias de depositos interfinanceiros."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2459"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.459
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44387"
+id: "bcb:comunicado:44387"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44387"
 titulo: "Comunicado N° 44.387"
-data_publicacao: "2025-12-15"
+data: "2025-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilões de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44387"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-15"
 ementa: "Divulga o resultado de leilões de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44387"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.387
 

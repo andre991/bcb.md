@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14109"
+id: "bcb:comunicado:14109"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14109"
 titulo: "COMUNICADO N. 014109"
-data_publicacao: "2006-01-25"
+data: "2006-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14109"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-01-25"
 ementa: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14109"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014109
 

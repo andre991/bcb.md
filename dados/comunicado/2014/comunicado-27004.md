@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27004"
+id: "bcb:comunicado:27004"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27004"
 titulo: "Comunicado Nº 27.004"
-data_publicacao: "2014-12-23"
+data: "2014-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às instituições e bolsas de Valores solicitação da Superintendência de Seguros Privados-SUSEP, referente a indisponibilidade de bens de ex-administradores da Confiança Companhia de Seguros."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27004"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-23"
 ementa: "Transmite às instituições e bolsas de Valores solicitação da Superintendência de Seguros Privados-SUSEP, referente a indisponibilidade de bens de ex-administradores da Confiança Companhia de Seguros."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27004"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.004
 

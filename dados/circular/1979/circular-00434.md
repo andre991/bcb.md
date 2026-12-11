@@ -1,15 +1,20 @@
 ---
-id: "circular-434"
+id: "bcb:circular:434"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "434"
 titulo: "Circular Nº 434"
-data_publicacao: "1979-05-23"
+data: "1979-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - FIXACAO DE PRECO MINIMO DE GARANTIA PARA ALHO CURADO E ALHO SECO NO CAMPO - ALHO MEIA CURA - SAFRA 1979/1980."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=434"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-05-23"
 ementa: "CREDITO RURAL - FIXACAO DE PRECO MINIMO DE GARANTIA PARA ALHO CURADO E ALHO SECO NO CAMPO - ALHO MEIA CURA - SAFRA 1979/1980."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=434"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 434
 

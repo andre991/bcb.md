@@ -1,15 +1,20 @@
 ---
-id: "circular-866"
+id: "bcb:circular:866"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "866"
 titulo: "Circular Nº 866"
-data_publicacao: "1984-07-10"
+data: "1984-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta normas referentes aos tetos para expansão de operações das instituições financeiras e sociedades de arrendamento mercantil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=866"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-07-10"
 ementa: "Regulamenta normas referentes aos tetos para expansão de operações das instituições financeiras e sociedades de arrendamento mercantil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=866"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 866
 

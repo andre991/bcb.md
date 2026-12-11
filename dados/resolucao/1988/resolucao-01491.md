@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1491"
+id: "bcb:resolucao:1491"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1491"
 titulo: "Resolução Nº 1.491"
-data_publicacao: "1988-06-22"
+data: "1988-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "RESOLUCAO 1480, DE 10/05/88 - PRORROGACAO DO PRAZO DE CONTRATACAO DE CREDITOS DE MANUTENCAO DE MINI E PEQUENOS PRODUTORES DO SUL DO PAIS PARA 31/07/88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1491"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-06-22"
 ementa: "RESOLUCAO 1480, DE 10/05/88 - PRORROGACAO DO PRAZO DE CONTRATACAO DE CREDITOS DE MANUTENCAO DE MINI E PEQUENOS PRODUTORES DO SUL DO PAIS PARA 31/07/88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1491"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.491
 

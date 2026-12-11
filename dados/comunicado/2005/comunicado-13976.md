@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13976"
+id: "bcb:comunicado:13976"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13976"
 titulo: "COMUNICADO N. 013976"
-data_publicacao: "2005-12-16"
+data: "2005-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica publicação de nova versão do Catálogo de Mensagens do Siste- ma de Pagamentos Brasileiro e do Dicionário de Domínios."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13976"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-12-16"
 ementa: "Comunica publicação de nova versão do Catálogo de Mensagens do Siste- ma de Pagamentos Brasileiro e do Dicionário de Domínios."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13976"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013976
 

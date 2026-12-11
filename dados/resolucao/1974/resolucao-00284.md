@@ -1,15 +1,20 @@
 ---
-id: "resolucao-284"
+id: "bcb:resolucao:284"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "284"
 titulo: "Resolução Nº 284"
-data_publicacao: "1974-03-29"
+data: "1974-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "PROPOSICAO DE MEDIDAS PARA A COMERCIALIZACAO DA SOJA DA SAFRA 1973 1974 - REVOGACAO DA RESOLUCAO 280, DE 11/02/74. REVOGACAO DO CONTINGENCIAMENTO DAS EXPORTACOES DE SOJA E FARELO DE SOJA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=284"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-03-29"
 ementa: "PROPOSICAO DE MEDIDAS PARA A COMERCIALIZACAO DA SOJA DA SAFRA 1973 1974 - REVOGACAO DA RESOLUCAO 280, DE 11/02/74. REVOGACAO DO CONTINGENCIAMENTO DAS EXPORTACOES DE SOJA E FARELO DE SOJA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=284"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 284
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46434"
+id: "bcb:comunicado:46434"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46434"
 titulo: "Comunicado N° 46.434"
-data_publicacao: "2026-12-03"
+data: "2026-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controlador(es) de sociedade corretora de títulos e valores mobiliários e de sociedade distribuidora de títulos e valores mobiliários, conforme consta dos pedidos de alteração de controle de 11 de junho de 2026 e de 5 de outubro de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46434"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-12-03"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controlador(es) de sociedade corretora de títulos e valores mobiliários e de sociedade distribuidora de títulos e valores mobiliários, conforme consta dos pedidos de alteração de controle de 11 de junho de 2026 e de 5 de outubro de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46434"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.434
 

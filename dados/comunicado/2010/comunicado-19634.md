@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19634"
+id: "bcb:comunicado:19634"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19634"
 titulo: "COMUNICADO N. 019634"
-data_publicacao: "2010-04-26"
+data: "2010-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Cambiall Cash Corretora de Câmbio Ltda. e de pretendentes a cargos de diretores na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19634"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-26"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Cambiall Cash Corretora de Câmbio Ltda. e de pretendentes a cargos de diretores na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19634"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019634
 

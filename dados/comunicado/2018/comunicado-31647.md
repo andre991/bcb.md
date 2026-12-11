@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31647"
+id: "bcb:comunicado:31647"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31647"
 titulo: "Comunicado N° 31.647"
-data_publicacao: "2018-02-08"
+data: "2018-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco do Estado do Pará S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31647"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-02-08"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco do Estado do Pará S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31647"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.647
 

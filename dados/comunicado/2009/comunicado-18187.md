@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18187"
+id: "bcb:comunicado:18187"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18187"
 titulo: "COMUNICADO N. 018187"
-data_publicacao: "2009-03-17"
+data: "2009-03-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração na Cooperativa de Crédito de Livre Admissão Fronteira do Iguaçu - SICREDI Fronteira."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18187"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-17"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração na Cooperativa de Crédito de Livre Admissão Fronteira do Iguaçu - SICREDI Fronteira."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18187"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018187
 

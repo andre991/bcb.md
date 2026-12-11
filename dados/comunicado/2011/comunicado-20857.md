@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20857"
+id: "bcb:comunicado:20857"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20857"
 titulo: "COMUNICADO N. 020857"
-data_publicacao: "2011-04-05"
+data: "2011-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à aquisição do controle societário da Aporte Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20857"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-05"
 ementa: "Divulga Declaração de Propósito relativa à aquisição do controle societário da Aporte Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20857"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020857
 

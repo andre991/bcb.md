@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3079"
+id: "bcb:comunicado:3079"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3079"
 titulo: "COMUNICADO N. 003079"
-data_publicacao: "1992-11-10"
+data: "1992-11-10"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA O DIA 11 DE NOVEMBRO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3079"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-11-10"
 ementa: "FIXA A TRD PARA O DIA 11 DE NOVEMBRO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3079"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003079
 

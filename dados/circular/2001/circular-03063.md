@@ -1,15 +1,20 @@
 ---
-id: "circular-3063"
+id: "bcb:circular:3063"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3063"
 titulo: "Circular Nº 3.063"
-data_publicacao: "2001-09-26"
+data: "2001-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine o percentual mínimo da posição de que trata o art. 5º da Circular 3.002, de 24 de agosto de 2000, em relação à exigibilidade de recolhimento compulsório e encaixe obrigatório sobre recursos à vista."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3063"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-09-26"
 ementa: "Redefine o percentual mínimo da posição de que trata o art. 5º da Circular 3.002, de 24 de agosto de 2000, em relação à exigibilidade de recolhimento compulsório e encaixe obrigatório sobre recursos à vista."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3063"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.063
 

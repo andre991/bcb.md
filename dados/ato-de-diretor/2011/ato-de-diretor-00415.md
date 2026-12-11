@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-415"
+id: "bcb:ato-de-diretor:415"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "415"
 titulo: "ATO-DE-DIRETOR N. 000415"
-data_publicacao: "2011-01-05"
+data: "2011-01-05"
 orgao: "Banco Central do Brasil"
+resumo: "I - designar, para proceder a Inquérito na Libra Administradora de Consórcios Ltda. - Em liquidação extrajudicial (CNPJ 27.148.394/0001-86), com sede no Rio de Janeiro (RJ), Comissão composta por Valter Guedes dos Santos (Matrícula 9.450.600-0), na função de Presidente, Wilson Ferreira Ribeiro (Matrícula 9.874.070- 9), na função de Relator, e Luis Otavio Melo Rezende (Matrícula 6.367.800-4), na função de Secretário, todos servidores do Banco Central do Brasil;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=415"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-01-05"
 ementa: "I - designar, para proceder a Inquérito na Libra Administradora de Consórcios Ltda. - Em liquidação extrajudicial (CNPJ 27.148.394/0001-86), com sede no Rio de Janeiro (RJ), Comissão composta por Valter Guedes dos Santos (Matrícula 9.450.600-0), na função de Presidente, Wilson Ferreira Ribeiro (Matrícula 9.874.070- 9), na função de Relator, e Luis Otavio Melo Rezende (Matrícula 6.367.800-4), na função de Secretário, todos servidores do Banco Central do Brasil;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=415"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000415
 

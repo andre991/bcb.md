@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2221"
+id: "bcb:carta-circular:2221"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2221"
 titulo: "Carta Circular Nº 2.221"
-data_publicacao: "1991-10-03"
+data: "1991-10-03"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA E DIVULGA O DEMONSTRATIVO DE CONTROLE DO CUMPRIMENTO DA EXIGIBILIDADE DE APLICACOES EM CREDITO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2221"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-03"
 ementa: "ALTERA E DIVULGA O DEMONSTRATIVO DE CONTROLE DO CUMPRIMENTO DA EXIGIBILIDADE DE APLICACOES EM CREDITO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2221"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.221
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32567"
+id: "bcb:comunicado:32567"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32567"
 titulo: "Comunicado N° 32.567"
-data_publicacao: "2018-09-18"
+data: "2018-09-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento do Estado de Santa Catarina S.A. - BADESC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32567"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-09-18"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento do Estado de Santa Catarina S.A. - BADESC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32567"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.567
 

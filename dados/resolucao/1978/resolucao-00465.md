@@ -1,15 +1,20 @@
 ---
-id: "resolucao-465"
+id: "bcb:resolucao:465"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "465"
 titulo: "Resolução Nº 465"
-data_publicacao: "1978-02-23"
+data: "1978-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "RESOLUCAO 443, DE 14/09/77 - ISENCAO DO RECOLHIMENTO RESTITUIVEL SOBRE IMPORTACOES DE SOJA EM GRAOS E CARNES DE BOVINOS - REVOGACAO DA RESOLUCAO 448, DE 25/10/77."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=465"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-02-23"
 ementa: "RESOLUCAO 443, DE 14/09/77 - ISENCAO DO RECOLHIMENTO RESTITUIVEL SOBRE IMPORTACOES DE SOJA EM GRAOS E CARNES DE BOVINOS - REVOGACAO DA RESOLUCAO 448, DE 25/10/77."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=465"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 465
 

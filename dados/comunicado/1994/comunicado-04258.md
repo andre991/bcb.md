@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4258"
+id: "bcb:comunicado:4258"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4258"
 titulo: "COMUNICADO N. 004258"
-data_publicacao: "1994-11-01"
+data: "1994-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica o impedimento para prestar servicos para o Programa de Garantia da Atividade Agropecuaria-PROAGRO, na forma do MCR 1-6-2."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4258"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-01"
 ementa: "Comunica o impedimento para prestar servicos para o Programa de Garantia da Atividade Agropecuaria-PROAGRO, na forma do MCR 1-6-2."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4258"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004258
 

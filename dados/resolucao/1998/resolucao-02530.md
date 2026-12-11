@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2530"
+id: "bcb:resolucao:2530"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2530"
 titulo: "Resolução Nº 2.530"
-data_publicacao: "1998-07-30"
+data: "1998-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre condições e procedimentos a serem observados na concessão de financiamentos e nas indenizações do Programa de Garantia da Atividade Agropecuária (PROAGRO) em financiamentos ao amparo do Programa Especial de Crédito para a Reforma Agrária (PROCERA)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2530"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-07-30"
 ementa: "Dispõe sobre condições e procedimentos a serem observados na concessão de financiamentos e nas indenizações do Programa de Garantia da Atividade Agropecuária (PROAGRO) em financiamentos ao amparo do Programa Especial de Crédito para a Reforma Agrária (PROCERA)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2530"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.530
 

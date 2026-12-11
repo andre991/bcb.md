@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29451"
+id: "bcb:comunicado:29451"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29451"
 titulo: "Comunicado N° 29.451"
-data_publicacao: "2016-05-05"
+data: "2016-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco do Estado do Pará S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29451"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-05-05"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco do Estado do Pará S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29451"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.451
 

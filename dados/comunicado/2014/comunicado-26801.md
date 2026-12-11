@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26801"
+id: "bcb:comunicado:26801"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26801"
 titulo: "Comunicado Nº 26.801"
-data_publicacao: "2014-11-24"
+data: "2014-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Companhia de Arrendamento Mercantil RCI Brasil e na Companhia de Crédito, Financiamento e Investimento RCI Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26801"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-11-24"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Companhia de Arrendamento Mercantil RCI Brasil e na Companhia de Crédito, Financiamento e Investimento RCI Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26801"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.801
 

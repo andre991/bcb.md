@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41472"
+id: "bcb:comunicado:41472"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41472"
 titulo: "Comunicado N° 41.472"
-data_publicacao: "2024-04-09"
+data: "2024-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 6, 7 e 8 de abril de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41472"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-04-09"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 6, 7 e 8 de abril de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41472"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.472
 

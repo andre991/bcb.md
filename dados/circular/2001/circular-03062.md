@@ -1,15 +1,20 @@
 ---
-id: "circular-3062"
+id: "bcb:circular:3062"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3062"
 titulo: "Circular Nº 3.062"
-data_publicacao: "2001-09-21"
+data: "2001-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera alíquota e consolida as regras para o recolhimento compulsório e o encaixe obrigatório sobre recursos a prazo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3062"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-09-21"
 ementa: "Altera alíquota e consolida as regras para o recolhimento compulsório e o encaixe obrigatório sobre recursos a prazo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3062"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.062
 

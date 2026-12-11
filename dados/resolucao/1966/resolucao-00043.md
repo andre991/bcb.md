@@ -1,15 +1,20 @@
 ---
-id: "resolucao-43"
+id: "bcb:resolucao:43"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "43"
 titulo: "Resolução Nº 43"
-data_publicacao: "1966-12-28"
+data: "1966-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "NORMAS PARA A CONCESSAO DE AGENCIAS BANCARIA PARA O ANO DE 1967 - REVISAO DOS CRITERIOS NA CIRCULAR 18, DE 07/12/65."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=43"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-12-28"
 ementa: "NORMAS PARA A CONCESSAO DE AGENCIAS BANCARIA PARA O ANO DE 1967 - REVISAO DOS CRITERIOS NA CIRCULAR 18, DE 07/12/65."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=43"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 43
 

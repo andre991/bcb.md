@@ -1,15 +1,20 @@
 ---
-id: "resolucao-149"
+id: "bcb:resolucao:149"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "149"
 titulo: "Resolução Nº 149"
-data_publicacao: "1970-07-09"
+data: "1970-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "UTILIZACAO DE CHANCELA MECANICA EM ACOES, DEBENTURES E OBRIGACOES - ANEXA MINUTA DE DECRETO-LEI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=149"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-07-09"
 ementa: "UTILIZACAO DE CHANCELA MECANICA EM ACOES, DEBENTURES E OBRIGACOES - ANEXA MINUTA DE DECRETO-LEI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=149"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 149
 

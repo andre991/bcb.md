@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1524"
+id: "bcb:resolucao:1524"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1524"
 titulo: "Resolução Nº 1.524"
-data_publicacao: "1988-09-21"
+data: "1988-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "FACULTA AOS BANCOS COMERCIAIS, BANCOS DE INVESTIMENTO, BANCOS DE DESENVOLVIMENTO, SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO A ORGANIZACAO OPCIONAL EM UMA UNICA INSTITUICAO FINANCEIRA, COM PERSONALIDADE JURIDICA PROPRIA, ATRAVES DE PROCESSOS DE FUSAO, INCORPORACAO, CISAO, TRANSFORMACAO OU CONSTITUICAO DIRETA, COM AUTORIZACAO PREVIA DO BANCO CENTRAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1524"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-09-21"
 ementa: "FACULTA AOS BANCOS COMERCIAIS, BANCOS DE INVESTIMENTO, BANCOS DE DESENVOLVIMENTO, SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO A ORGANIZACAO OPCIONAL EM UMA UNICA INSTITUICAO FINANCEIRA, COM PERSONALIDADE JURIDICA PROPRIA, ATRAVES DE PROCESSOS DE FUSAO, INCORPORACAO, CISAO, TRANSFORMACAO OU CONSTITUICAO DIRETA, COM AUTORIZACAO PREVIA DO BANCO CENTRAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1524"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.524
 

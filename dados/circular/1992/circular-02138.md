@@ -1,15 +1,20 @@
 ---
-id: "circular-2138"
+id: "bcb:circular:2138"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2138"
 titulo: "Circular Nº 2.138"
-data_publicacao: "1992-02-20"
+data: "1992-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "ATUALIZA OS VALORES BÁSICOS DE CUSTEIO (VBC) DA SAFRA DE VERÃO 1991/1992, DA SAFRA 1992 DA REGIÃO NORDESTE, ESTADOS DE RORAIMA E PARÁ E DISPÕE SOBRE MEDIDAS COMPLEMENTARES DECORRENTES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2138"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-02-20"
 ementa: "ATUALIZA OS VALORES BÁSICOS DE CUSTEIO (VBC) DA SAFRA DE VERÃO 1991/1992, DA SAFRA 1992 DA REGIÃO NORDESTE, ESTADOS DE RORAIMA E PARÁ E DISPÕE SOBRE MEDIDAS COMPLEMENTARES DECORRENTES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2138"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.138
 

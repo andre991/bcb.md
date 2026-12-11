@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25008"
+id: "bcb:comunicado:25008"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25008"
 titulo: "Comunicado Nº 25.008"
-data_publicacao: "2013-12-19"
+data: "2013-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga funcionalidade de extrato referente ao Sistema de Ressarcimento de Custos do Sisbacen."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25008"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-19"
 ementa: "Divulga funcionalidade de extrato referente ao Sistema de Ressarcimento de Custos do Sisbacen."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25008"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.008
 

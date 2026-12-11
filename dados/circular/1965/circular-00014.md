@@ -1,15 +1,20 @@
 ---
-id: "circular-14"
+id: "bcb:circular:14"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "14"
 titulo: "Circular Nº 14"
-data_publicacao: "1965-10-01"
+data: "1965-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Recomenda aos estabelecimentos bancários que se abstenham de adotar práticas tendentes a onerar os custos operacionais da rede bancária."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=14"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1965-10-01"
 ementa: "Recomenda aos estabelecimentos bancários que se abstenham de adotar práticas tendentes a onerar os custos operacionais da rede bancária."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=14"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 14
 

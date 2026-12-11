@@ -1,15 +1,20 @@
 ---
-id: "circular-550"
+id: "bcb:circular:550"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "550"
 titulo: "Circular Nº 550"
-data_publicacao: "1980-06-27"
+data: "1980-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "VALORES BASICOS PARA O FINANCIAMENTO DO CUSTEIO AGRICOLA DE DIVERSOS PRODUTOS - SAFRA 1980 1981."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=550"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-06-27"
 ementa: "VALORES BASICOS PARA O FINANCIAMENTO DO CUSTEIO AGRICOLA DE DIVERSOS PRODUTOS - SAFRA 1980 1981."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=550"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 550
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5817"
+id: "bcb:comunicado:5817"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5817"
 titulo: "COMUNICADO N. 005817"
-data_publicacao: "1997-09-22"
+data: "1997-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 19 de setembro de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5817"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-22"
 ementa: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 19 de setembro de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5817"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005817
 

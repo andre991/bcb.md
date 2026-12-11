@@ -1,15 +1,20 @@
 ---
-id: "circular-1696"
+id: "bcb:circular:1696"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1696"
 titulo: "Circular Nº 1.696"
-data_publicacao: "1990-04-25"
+data: "1990-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA CRITÉRIOS DE EXIGIBILIDADE DE APLICAÇÕES EM CRÉDITO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1696"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-25"
 ementa: "ALTERA CRITÉRIOS DE EXIGIBILIDADE DE APLICAÇÕES EM CRÉDITO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1696"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.696
 

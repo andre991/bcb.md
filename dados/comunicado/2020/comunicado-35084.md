@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35084"
+id: "bcb:comunicado:35084"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35084"
 titulo: "Comunicado N° 35.084"
-data_publicacao: "2020-01-28"
+data: "2020-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco de Desenvolvimento do Espírito Santo S.A. BANDES."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35084"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-01-28"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco de Desenvolvimento do Espírito Santo S.A. BANDES."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35084"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.084
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3683"
+id: "bcb:comunicado:3683"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3683"
 titulo: "COMUNICADO N. 003683"
-data_publicacao: "1994-01-14"
+data: "1994-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a inclusao das Notas do Banco Central - Serie Especial - NBCE no Sistema Especial de Liquidacao e de Custodia - SELIC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3683"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-01-14"
 ementa: "Comunica a inclusao das Notas do Banco Central - Serie Especial - NBCE no Sistema Especial de Liquidacao e de Custodia - SELIC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3683"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003683
 

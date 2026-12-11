@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2310"
+id: "bcb:comunicado:2310"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2310"
 titulo: "COMUNICADO N. 002310"
-data_publicacao: "1991-02-07"
+data: "1991-02-07"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE O DISPOSTO NA CIRCULAR N. 1.895, DE 05.02.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2310"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-07"
 ementa: "ESCLARECE O DISPOSTO NA CIRCULAR N. 1.895, DE 05.02.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2310"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002310
 

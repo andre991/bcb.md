@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4808"
+id: "bcb:comunicado:4808"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4808"
 titulo: "COMUNICADO N. 004808"
-data_publicacao: "1995-10-02"
+data: "1995-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga opcao na transacao PFIF500 para movimentacao do deposito voluntario de que trata a Circular n. 2.622, de 28.09.95."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4808"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-10-02"
 ementa: "Divulga opcao na transacao PFIF500 para movimentacao do deposito voluntario de que trata a Circular n. 2.622, de 28.09.95."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4808"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004808
 

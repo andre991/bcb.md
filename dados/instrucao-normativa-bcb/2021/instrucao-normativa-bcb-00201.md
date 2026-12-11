@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-201"
+id: "bcb:instrucao-normativa-bcb:201"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "201"
 titulo: "Instrução Normativa BCB N° 201"
-data_publicacao: "2021-12-09"
+data: "2021-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida os procedimentos de remessa do Balancete Patrimonial Analítico pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil que tenham dependências no exterior ou participações em entidades no exterior integrantes do conglomerado prudencial."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=201"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-09"
 ementa: "Altera e consolida os procedimentos de remessa do Balancete Patrimonial Analítico pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil que tenham dependências no exterior ou participações em entidades no exterior integrantes do conglomerado prudencial."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=201"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 201
 

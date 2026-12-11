@@ -1,15 +1,20 @@
 ---
-id: "circular-219"
+id: "bcb:circular:219"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "219"
 titulo: "Circular Nº 219"
-data_publicacao: "1973-10-05"
+data: "1973-10-05"
 orgao: "Banco Central do Brasil"
+resumo: "ARROZ - SUSPENSAO DOS CREDITOS DESTINADOS A PRE-COMERCIALIZACAO E COMERCIALIZACAO DO PRODUTO NAS REGIOES SUDESTE, SUL E CENTRO-OESTE DO PAIS, MEDIANTE UTILIZACAO DE CEDULAS DE CREDITO RURAL E NOTAS PROMISSORIAS RURAIS, OU AINDA MEDIANTE CEDULAS DE CREDITO INDUSTRIAL. REVOGACAO DO ITEM 1-I DA CIRCULAR 181, DE 30/05/72."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=219"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-10-05"
 ementa: "ARROZ - SUSPENSAO DOS CREDITOS DESTINADOS A PRE-COMERCIALIZACAO E COMERCIALIZACAO DO PRODUTO NAS REGIOES SUDESTE, SUL E CENTRO-OESTE DO PAIS, MEDIANTE UTILIZACAO DE CEDULAS DE CREDITO RURAL E NOTAS PROMISSORIAS RURAIS, OU AINDA MEDIANTE CEDULAS DE CREDITO INDUSTRIAL. REVOGACAO DO ITEM 1-I DA CIRCULAR 181, DE 30/05/72."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=219"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 219
 

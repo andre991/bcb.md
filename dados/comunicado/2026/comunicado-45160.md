@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45160"
+id: "bcb:comunicado:45160"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45160"
 titulo: "Comunicado N° 45.160"
-data_publicacao: "2026-04-30"
+data: "2026-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Fator de Inflação Implícita (FII) aplicável às operações de crédito rural com recursos controlados para o período de 1º de julho de 2026 a 30 de junho de 2027."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45160"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-30"
 ementa: "Divulga o Fator de Inflação Implícita (FII) aplicável às operações de crédito rural com recursos controlados para o período de 1º de julho de 2026 a 30 de junho de 2027."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45160"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.160
 

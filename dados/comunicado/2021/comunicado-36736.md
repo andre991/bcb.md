@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36736"
+id: "bcb:comunicado:36736"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36736"
 titulo: "Comunicado N° 36.736"
-data_publicacao: "2021-02-08"
+data: "2021-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36736"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-02-08"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36736"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.736
 

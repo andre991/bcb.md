@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5036"
+id: "bcb:resolucao-cmn:5036"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5036"
 titulo: "Resolução CMN N° 5.036"
-data_publicacao: "2022-08-18"
+data: "2022-08-18"
 orgao: "Conselho Monetário Nacional"
+resumo: "Define os preços de referência de produtos agropecuários para efeito dos créditos de comercialização."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5036"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-08-18"
 ementa: "Define os preços de referência de produtos agropecuários para efeito dos créditos de comercialização."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5036"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.036
 

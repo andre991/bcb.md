@@ -1,15 +1,20 @@
 ---
-id: "resolucao-775"
+id: "bcb:resolucao:775"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "775"
 titulo: "Resolução Nº 775"
-data_publicacao: "1982-12-16"
+data: "1982-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "CUSTOS DAS OPERACOES DE REDESCONTO E REFINANCIAMENTO A EXPORTACAO - ALTERACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=775"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-12-16"
 ementa: "CUSTOS DAS OPERACOES DE REDESCONTO E REFINANCIAMENTO A EXPORTACAO - ALTERACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=775"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 775
 

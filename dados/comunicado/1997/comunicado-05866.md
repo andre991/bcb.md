@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5866"
+id: "bcb:comunicado:5866"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5866"
 titulo: "COMUNICADO N. 005866"
-data_publicacao: "1997-10-27"
+data: "1997-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financei- ras e Bolsas de Valores alteracao de endereco da QUINAN ADMINISTRA- DORA DE CONSORCIOS LTDA - em li- quidacao extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5866"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-10-27"
 ementa: "Comunica as Instituicoes Financei- ras e Bolsas de Valores alteracao de endereco da QUINAN ADMINISTRA- DORA DE CONSORCIOS LTDA - em li- quidacao extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5866"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005866
 

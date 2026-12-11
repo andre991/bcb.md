@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45453"
+id: "bcb:comunicado:45453"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45453"
 titulo: "Comunicado N° 45.453"
-data_publicacao: "2026-06-23"
+data: "2026-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o calendário das reuniões ordinárias do Comitê de Estabilidade Financeira (Comef) para o ano de 2027."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45453"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-23"
 ementa: "Divulga o calendário das reuniões ordinárias do Comitê de Estabilidade Financeira (Comef) para o ano de 2027."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45453"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.453
 

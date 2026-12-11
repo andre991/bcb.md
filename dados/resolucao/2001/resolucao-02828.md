@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2828"
+id: "bcb:resolucao:2828"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2828"
 titulo: "Resolução Nº 2.828"
-data_publicacao: "2001-03-30"
+data: "2001-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a constituição e o funcionamento de agências de fomento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2828"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-30"
 ementa: "Dispõe sobre a constituição e o funcionamento de agências de fomento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2828"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.828
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21932"
+id: "bcb:comunicado:21932"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21932"
 titulo: "Comunicado Nº 21.932"
-data_publicacao: "2012-01-26"
+data: "2012-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Comunico novo prazo para consultas, a título de teste, por meio de Web, de Web Service e de Arquivo, da nova versão do Sistema de Informações de Créditos (SCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21932"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-01-26"
 ementa: "Comunico novo prazo para consultas, a título de teste, por meio de Web, de Web Service e de Arquivo, da nova versão do Sistema de Informações de Créditos (SCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21932"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 21.932
 

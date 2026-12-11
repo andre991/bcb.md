@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-358"
+id: "bcb:resolucao-bcb:358"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "358"
 titulo: "Resolução BCB N° 358"
-data_publicacao: "2023-11-30"
+data: "2023-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a atuação das sociedades corretores de títulos e valores mobiliários e sociedades distribuidoras de títulos e valores mobiliários como contraparte em operações de carteiras de terceiros por elas administradas e sobre a segregação da atividade de administração de recursos de terceiros nessas instituições."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=358"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-11-30"
 ementa: "Dispõe sobre a atuação das sociedades corretores de títulos e valores mobiliários e sociedades distribuidoras de títulos e valores mobiliários como contraparte em operações de carteiras de terceiros por elas administradas e sobre a segregação da atividade de administração de recursos de terceiros nessas instituições."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=358"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 358
 

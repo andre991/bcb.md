@@ -1,15 +1,20 @@
 ---
-id: "circular-1884"
+id: "bcb:circular:1884"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1884"
 titulo: "Circular Nº 1.884"
-data_publicacao: "1991-01-24"
+data: "1991-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE O ABATIMENTO DE PREJUÍZOS ACUMULADOS COM A UTILIZAÇÃO DE RECURSOS EXTERNOS ORIGINÁRIOS DE OPERAÇÕES FINANCEIRAS DE MÉDIO E LONGO PRAZOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1884"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-01-24"
 ementa: "ESCLARECE SOBRE O ABATIMENTO DE PREJUÍZOS ACUMULADOS COM A UTILIZAÇÃO DE RECURSOS EXTERNOS ORIGINÁRIOS DE OPERAÇÕES FINANCEIRAS DE MÉDIO E LONGO PRAZOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1884"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.884
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3515"
+id: "bcb:carta-circular:3515"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3515"
 titulo: "Carta Circular Nº 3.515"
-data_publicacao: "2011-07-11"
+data: "2011-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para a retenção, exame e restituição de cédulas nacionais danificadas por dispositivo antifurto em conformidade com o disposto no art. 2º da Circular nº 3.538, de 1º de junho de 2011."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3515"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-07-11"
 ementa: "Divulga procedimentos para a retenção, exame e restituição de cédulas nacionais danificadas por dispositivo antifurto em conformidade com o disposto no art. 2º da Circular nº 3.538, de 1º de junho de 2011."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3515"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.515
 

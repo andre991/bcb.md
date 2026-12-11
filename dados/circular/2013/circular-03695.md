@@ -1,15 +1,20 @@
 ---
-id: "circular-3695"
+id: "bcb:circular:3695"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3695"
 titulo: "Circular Nº 3.695"
-data_publicacao: "2013-12-27"
+data: "2013-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a participação das cooperativas de crédito nos sistemas de compensação e de liquidação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3695"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-27"
 ementa: "Dispõe sobre a participação das cooperativas de crédito nos sistemas de compensação e de liquidação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3695"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.695
 

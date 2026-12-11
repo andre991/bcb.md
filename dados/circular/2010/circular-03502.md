@@ -1,15 +1,20 @@
 ---
-id: "circular-3502"
+id: "bcb:circular:3502"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3502"
 titulo: "Circular Nº 3.502"
-data_publicacao: "2010-07-26"
+data: "2010-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos a serem observados pelas cooperativas de crédito para instrução de processos referentes a pedidos de autorização e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3502"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-26"
 ementa: "Dispõe sobre os procedimentos a serem observados pelas cooperativas de crédito para instrução de processos referentes a pedidos de autorização e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3502"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.502
 

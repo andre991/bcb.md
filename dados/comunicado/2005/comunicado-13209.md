@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13209"
+id: "bcb:comunicado:13209"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13209"
 titulo: "COMUNICADO N. 013209"
-data_publicacao: "2005-04-08"
+data: "2005-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação, por extensão, da intervenção na empresa E- Financial - Tecnologia e Serviços Ltda. e a incidência de indisponibilidade sobre os bens da empresa controladora e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13209"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-04-08"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação, por extensão, da intervenção na empresa E- Financial - Tecnologia e Serviços Ltda. e a incidência de indisponibilidade sobre os bens da empresa controladora e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13209"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013209
 

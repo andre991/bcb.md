@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1107"
+id: "bcb:ato-do-presidente:1107"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1107"
 titulo: "ATO-PRESI N. 001107"
-data_publicacao: "2005-11-17"
+data: "2005-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetido, pelo Ato PRESI 982, de 1.8.2002, publicado no Diário Oficial da União de 2.8.2002, o SBC SISTEMA BRASILEIRO DE CONSÓRCIOS S/C LTDA. (CNPJ 62.572.623/0001-96), com sede em São Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1107"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-11-17"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetido, pelo Ato PRESI 982, de 1.8.2002, publicado no Diário Oficial da União de 2.8.2002, o SBC SISTEMA BRASILEIRO DE CONSÓRCIOS S/C LTDA. (CNPJ 62.572.623/0001-96), com sede em São Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1107"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001107
 

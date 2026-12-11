@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-450"
+id: "bcb:ato-de-diretor:450"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "450"
 titulo: "Ato-de-Diretor Nº 450"
-data_publicacao: "2012-04-23"
+data: "2012-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Nomeação de membros da Comissão de Inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=450"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-23"
 ementa: "Nomeação de membros da Comissão de Inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=450"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato-de-Diretor Nº 450
 

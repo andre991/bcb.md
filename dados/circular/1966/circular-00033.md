@@ -1,15 +1,20 @@
 ---
-id: "circular-33"
+id: "bcb:circular:33"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "33"
 titulo: "Circular Nº 33"
-data_publicacao: "1966-04-18"
+data: "1966-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas para a execução da Resolução CMN 15/66, que trata das contas de depósito em bancos e casas bancárias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=33"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-04-18"
 ementa: "Baixa normas para a execução da Resolução CMN 15/66, que trata das contas de depósito em bancos e casas bancárias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=33"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 33
 

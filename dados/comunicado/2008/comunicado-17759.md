@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17759"
+id: "bcb:comunicado:17759"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17759"
 titulo: "COMUNICADO N. 017759"
-data_publicacao: "2008-12-04"
+data: "2008-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à transferência de controle societário do Dresdner Bank Brasil S.A. Banco Múltiplo"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17759"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-04"
 ementa: "Divulga Declaração de Propósito relativa à transferência de controle societário do Dresdner Bank Brasil S.A. Banco Múltiplo"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17759"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017759
 

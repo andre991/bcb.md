@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37700"
+id: "bcb:comunicado:37700"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37700"
 titulo: "Comunicado N° 37.700"
-data_publicacao: "2021-09-22"
+data: "2021-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Federalle Administradora de Consórcios S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37700"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-22"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Federalle Administradora de Consórcios S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37700"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.700
 

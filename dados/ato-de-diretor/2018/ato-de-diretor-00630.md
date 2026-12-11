@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-630"
+id: "bcb:ato-de-diretor:630"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "630"
 titulo: "Ato de Diretor N° 630"
-data_publicacao: "2018-04-16"
+data: "2018-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta o encerramento da liquidação extrajudicial da Lojicred Serviços Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=630"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-04-16"
 ementa: "Decreta o encerramento da liquidação extrajudicial da Lojicred Serviços Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=630"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 630
 

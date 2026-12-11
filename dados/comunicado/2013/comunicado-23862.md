@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23862"
+id: "bcb:comunicado:23862"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23862"
 titulo: "Comunicado Nº 23.862"
-data_publicacao: "2013-05-03"
+data: "2013-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Unicred Fortaleza Cooperativa de Economia e Crédito Mútuo dos Profissionais da Saúde e de Pequenos Empresários, Microempresários ou Microempreendedores das Regiões Centro e Leste do Ceará Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23862"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-03"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Unicred Fortaleza Cooperativa de Economia e Crédito Mútuo dos Profissionais da Saúde e de Pequenos Empresários, Microempresários ou Microempreendedores das Regiões Centro e Leste do Ceará Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23862"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.862
 

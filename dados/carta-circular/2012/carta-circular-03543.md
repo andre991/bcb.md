@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3543"
+id: "bcb:carta-circular:3543"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3543"
 titulo: "Carta Circular Nº 3.543"
-data_publicacao: "2012-03-26"
+data: "2012-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Cria rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) para registro de operações de venda ou de transferência de ativos financeiros."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3543"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-26"
 ementa: "Cria rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) para registro de operações de venda ou de transferência de ativos financeiros."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3543"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.543
 

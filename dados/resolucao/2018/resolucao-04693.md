@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4693"
+id: "bcb:resolucao:4693"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4693"
 titulo: "Resolução N° 4.693"
-data_publicacao: "2018-10-29"
+data: "2018-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre condições e limites para a realização de operações de crédito com partes relacionadas por instituições financeiras e por sociedades de arrendamento mercantil, para fins do disposto no art. 34 da Lei nº 4.595, de 31 de dezembro de 1964."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4693"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-10-29"
 ementa: "Dispõe sobre condições e limites para a realização de operações de crédito com partes relacionadas por instituições financeiras e por sociedades de arrendamento mercantil, para fins do disposto no art. 34 da Lei nº 4.595, de 31 de dezembro de 1964."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4693"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.693
 

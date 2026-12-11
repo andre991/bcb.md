@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38774"
+id: "bcb:comunicado:38774"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38774"
 titulo: "Comunicado N° 38.774"
-data_publicacao: "2022-06-15"
+data: "2022-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 17 de junho de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38774"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-06-15"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 17 de junho de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38774"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.774
 

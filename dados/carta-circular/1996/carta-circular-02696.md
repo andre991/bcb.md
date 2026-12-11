@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2696"
+id: "bcb:carta-circular:2696"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2696"
 titulo: "Carta Circular Nº 2.696"
-data_publicacao: "1996-11-01"
+data: "1996-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Dispoe sobre fornecimento de dados no ambito do zoneamento agricola, de conformidade com o disposto nos arts. 1. e 2. da Resolucao n. 2.294, de 28.06.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2696"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-11-01"
 ementa: "Dispoe sobre fornecimento de dados no ambito do zoneamento agricola, de conformidade com o disposto nos arts. 1. e 2. da Resolucao n. 2.294, de 28.06.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2696"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.696
 

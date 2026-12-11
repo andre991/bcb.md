@@ -1,15 +1,20 @@
 ---
-id: "circular-1214"
+id: "bcb:circular:1214"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1214"
 titulo: "Circular Nº 1.214"
-data_publicacao: "1987-08-04"
+data: "1987-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE QUE OS RECURSOS NAO APLICADOS PELAS SOCIEDADES DE CREDITO IMOBILIARIO, ASSOCIACOES DE POUPANCA E EMPRESTIMO E CAIXAS ECONOMICAS EM FINANCIAMENTO HABITACIONAL E EM FINANCIAMENTO DO SFH DEVEM SER RECOLHIDOS AO BANCO CENTRAL, EM MOEDA CORRENTE, ATE O DIA QUINZE DO MES SUBSEQUENTE AO DA POSICAO APURADA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1214"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-08-04"
 ementa: "DISPOE QUE OS RECURSOS NAO APLICADOS PELAS SOCIEDADES DE CREDITO IMOBILIARIO, ASSOCIACOES DE POUPANCA E EMPRESTIMO E CAIXAS ECONOMICAS EM FINANCIAMENTO HABITACIONAL E EM FINANCIAMENTO DO SFH DEVEM SER RECOLHIDOS AO BANCO CENTRAL, EM MOEDA CORRENTE, ATE O DIA QUINZE DO MES SUBSEQUENTE AO DA POSICAO APURADA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1214"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.214
 

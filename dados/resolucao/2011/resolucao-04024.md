@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4024"
+id: "bcb:resolucao:4024"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4024"
 titulo: "Resolução Nº 4.024"
-data_publicacao: "2011-10-27"
+data: "2011-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta as condições para contratação de operações de crédito rural de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4024"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-10-27"
 ementa: "Ajusta as condições para contratação de operações de crédito rural de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4024"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.024
 

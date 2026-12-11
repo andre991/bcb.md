@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16211"
+id: "bcb:comunicado:16211"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16211"
 titulo: "COMUNICADO N. 016211"
-data_publicacao: "2007-10-24"
+data: "2007-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Guaraplan Administradora de Consórcios S/A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16211"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-10-24"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Guaraplan Administradora de Consórcios S/A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16211"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016211
 

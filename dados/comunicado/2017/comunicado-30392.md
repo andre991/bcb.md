@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30392"
+id: "bcb:comunicado:30392"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30392"
 titulo: "Comunicado N° 30.392"
-data_publicacao: "2017-02-01"
+data: "2017-02-01"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alteração dos procedimentos e prazos para as versões 4.09 e 4.10 do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30392"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-02-01"
 ementa: "Comunica alteração dos procedimentos e prazos para as versões 4.09 e 4.10 do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30392"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.392
 

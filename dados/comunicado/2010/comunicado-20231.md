@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20231"
+id: "bcb:comunicado:20231"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20231"
 titulo: "COMUNICADO N. 020231"
-data_publicacao: "2010-10-19"
+data: "2010-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural do Planalto Serrano - Sicoob-SC/Crediserra, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20231"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-10-19"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural do Planalto Serrano - Sicoob-SC/Crediserra, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20231"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020231
 

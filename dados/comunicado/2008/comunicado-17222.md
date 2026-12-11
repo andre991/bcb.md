@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17222"
+id: "bcb:comunicado:17222"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17222"
 titulo: "COMUNICADO N. 017222"
-data_publicacao: "2008-08-08"
+data: "2008-08-08"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alteração no leiaute do Demonstrativo de Limites Operacionais - DLO (Circular 3398/08 e Carta-Circular 3332/08)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17222"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-08-08"
 ementa: "Comunica alteração no leiaute do Demonstrativo de Limites Operacionais - DLO (Circular 3398/08 e Carta-Circular 3332/08)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17222"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017222
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3738"
+id: "bcb:circular:3738"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3738"
 titulo: "Circular Nº 3.738"
-data_publicacao: "2014-12-11"
+data: "2014-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.693, de 20 de dezembro de 2013, que estabelece procedimentos para contabilização da remuneração de correspondentes no País."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3738"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-11"
 ementa: "Altera a Circular nº 3.693, de 20 de dezembro de 2013, que estabelece procedimentos para contabilização da remuneração de correspondentes no País."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3738"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.738
 

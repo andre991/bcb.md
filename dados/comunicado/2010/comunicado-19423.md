@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19423"
+id: "bcb:comunicado:19423"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19423"
 titulo: "COMUNICADO N. 019423"
-data_publicacao: "2010-03-09"
+data: "2010-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas nomeadas para cargos de direção/administração em administradoras de consórcios."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19423"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-09"
 ementa: "Divulga nomes aprovados de pessoas nomeadas para cargos de direção/administração em administradoras de consórcios."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19423"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019423
 

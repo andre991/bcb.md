@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-408"
+id: "bcb:ato-do-presidente:408"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "408"
 titulo: "ATO-PRESI N. 000408"
-data_publicacao: "1995-11-18"
+data: "1995-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar, por extensao, regime de admi- nistracao especial temporaria, pelo prazo de 12 (doze) meses, na NA- CIONAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 33.695.750/0001-84), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=408"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-11-18"
 ementa: "I - decretar, por extensao, regime de admi- nistracao especial temporaria, pelo prazo de 12 (doze) meses, na NA- CIONAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 33.695.750/0001-84), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=408"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000408
 

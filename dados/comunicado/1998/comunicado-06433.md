@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6433"
+id: "bcb:comunicado:6433"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6433"
 titulo: "COMUNICADO N. 006433"
-data_publicacao: "1998-10-26"
+data: "1998-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 23 de outubro de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6433"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-10-26"
 ementa: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 23 de outubro de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6433"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006433
 

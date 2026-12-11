@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7332"
+id: "bcb:comunicado:7332"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7332"
 titulo: "COMUNICADO N. 007332"
-data_publicacao: "2000-03-02"
+data: "2000-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas para compra e para venda vinculada e simultanea, de Letras do Tesouro Nacional (LTN)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7332"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-03-02"
 ementa: "Divulga condicoes para acolhimento de propostas para compra e para venda vinculada e simultanea, de Letras do Tesouro Nacional (LTN)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7332"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007332
 

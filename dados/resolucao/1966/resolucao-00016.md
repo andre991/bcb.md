@@ -1,15 +1,20 @@
 ---
-id: "resolucao-16"
+id: "bcb:resolucao:16"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "16"
 titulo: "Resolução Nº 16"
-data_publicacao: "1966-02-16"
+data: "1966-02-16"
 orgao: "Banco Central do Brasil"
+resumo: "SERAO CONSIDERADAS DE CAPITAL ABERTO AS SOCIEDADES ANONIMAS CUJAS ACOES TENHAM ELEVADO GRAU DE NEGOCIABILIDADE EM BOLSAS DE VALORES E QUE CONSTITUAM INSTRUMENTO DE APLICACAO DA POUPANCA PUBLICA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=16"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-02-16"
 ementa: "SERAO CONSIDERADAS DE CAPITAL ABERTO AS SOCIEDADES ANONIMAS CUJAS ACOES TENHAM ELEVADO GRAU DE NEGOCIABILIDADE EM BOLSAS DE VALORES E QUE CONSTITUAM INSTRUMENTO DE APLICACAO DA POUPANCA PUBLICA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=16"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 16
 

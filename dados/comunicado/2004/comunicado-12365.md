@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12365"
+id: "bcb:comunicado:12365"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12365"
 titulo: "COMUNICADO N. 012365"
-data_publicacao: "2004-07-21"
+data: "2004-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural Cataratas do Iguaçu - Sicredi Cataratas do Iguaçu"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12365"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-07-21"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural Cataratas do Iguaçu - Sicredi Cataratas do Iguaçu"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12365"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012365
 

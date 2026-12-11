@@ -1,15 +1,20 @@
 ---
-id: "circular-3207"
+id: "bcb:circular:3207"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3207"
 titulo: "Circular Nº 3.207"
-data_publicacao: "2003-10-22"
+data: "2003-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular 3.188, de 2003, que dispõe sobre a Centralizadora da Compensação de Cheques e Outros Papéis - Compe e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3207"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-10-22"
 ementa: "Altera a Circular 3.188, de 2003, que dispõe sobre a Centralizadora da Compensação de Cheques e Outros Papéis - Compe e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3207"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.207
 

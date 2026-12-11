@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2976"
+id: "bcb:comunicado:2976"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2976"
 titulo: "COMUNICADO N. 002976"
-data_publicacao: "1992-08-14"
+data: "1992-08-14"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA ESCLARECIMENTOS A RESPEITO DA PRESTACAO DE INFORMACOES VIA TRANSACOES PREN DO SISBACEN - CARTA-CIRCULAR N. 2.078, DE 30.04.90, E CIRCULAR N. 2.002, DE 06.08.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2976"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-08-14"
 ementa: "DIVULGA ESCLARECIMENTOS A RESPEITO DA PRESTACAO DE INFORMACOES VIA TRANSACOES PREN DO SISBACEN - CARTA-CIRCULAR N. 2.078, DE 30.04.90, E CIRCULAR N. 2.002, DE 06.08.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2976"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002976
 

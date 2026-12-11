@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5119"
+id: "bcb:resolucao-cmn:5119"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5119"
 titulo: "Resolução CMN N° 5.119"
-data_publicacao: "2024-02-01"
+data: "2024-02-01"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 4.410, de 28 de maio de 2015, que dispõe sobre a Letra de Crédito Imobiliário (LCI), a Resolução nº 4.676, de 31 de julho de 2018, que dispõe sobre as condições gerais e os critérios para contratação de financiamento imobiliário pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil e disciplina o direcionamento dos recursos captados em depósitos de poupança, a Resolução CMN nº 5.006, de 24 de março de 2022, que dispõe sobre a Letra de Crédito do Agronegócio (LCA), e a Seção 7 (Letra de Crédito do Agronegócio – LCA) do Capítulo 6 (Recursos) do Manual de Crédito Rural (MCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5119"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-02-01"
 ementa: "Altera a Resolução nº 4.410, de 28 de maio de 2015, que dispõe sobre a Letra de Crédito Imobiliário (LCI), a Resolução nº 4.676, de 31 de julho de 2018, que dispõe sobre as condições gerais e os critérios para contratação de financiamento imobiliário pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil e disciplina o direcionamento dos recursos captados em depósitos de poupança, a Resolução CMN nº 5.006, de 24 de março de 2022, que dispõe sobre a Letra de Crédito do Agronegócio (LCA), e a Seção 7 (Letra de Crédito do Agronegócio – LCA) do Capítulo 6 (Recursos) do Manual de Crédito Rural (MCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5119"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.119
 

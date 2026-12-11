@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3396"
+id: "bcb:carta-circular:3396"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3396"
 titulo: "Carta Circular Nº 3.396"
-data_publicacao: "2009-04-29"
+data: "2009-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Define tipo de custódia no Sistema Especial de Liquidação e de Custódia (Selic) para títulos públicos federais objeto de garantia suplementar a empréstimo em moeda estrangeira. Resolução nº 3.689, de 4/3/2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3396"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-29"
 ementa: "Define tipo de custódia no Sistema Especial de Liquidação e de Custódia (Selic) para títulos públicos federais objeto de garantia suplementar a empréstimo em moeda estrangeira. Resolução nº 3.689, de 4/3/2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3396"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.396
 

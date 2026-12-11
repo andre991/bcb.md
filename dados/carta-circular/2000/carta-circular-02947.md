@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2947"
+id: "bcb:carta-circular:2947"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2947"
 titulo: "Carta Circular Nº 2.947"
-data_publicacao: "2000-12-06"
+data: "2000-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento de Cambio de Exportacao divulgado pela Circular n. 2.231, de 25 de setembro de 1992."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2947"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-06"
 ementa: "Altera o Regulamento de Cambio de Exportacao divulgado pela Circular n. 2.231, de 25 de setembro de 1992."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2947"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.947
 

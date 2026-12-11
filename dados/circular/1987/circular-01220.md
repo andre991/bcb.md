@@ -1,15 +1,20 @@
 ---
-id: "circular-1220"
+id: "bcb:circular:1220"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1220"
 titulo: "Circular Nº 1.220"
-data_publicacao: "1987-08-24"
+data: "1987-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTA A RES CMN 1378/87, DISPONDO SOBRE RECOLHIMENTO COMPULSORIO E ENCAIXE OBRIGATORIO DOS BANCOS COMERCIAIS, BANCOS DE INVESTIMENTO, BANCOS DE DESENVOLVIMENTO E CAIXAS ECONOMICAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1220"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-08-24"
 ementa: "REGULAMENTA A RES CMN 1378/87, DISPONDO SOBRE RECOLHIMENTO COMPULSORIO E ENCAIXE OBRIGATORIO DOS BANCOS COMERCIAIS, BANCOS DE INVESTIMENTO, BANCOS DE DESENVOLVIMENTO E CAIXAS ECONOMICAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1220"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.220
 

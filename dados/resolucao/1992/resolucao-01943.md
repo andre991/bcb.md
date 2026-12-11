@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1943"
+id: "bcb:resolucao:1943"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1943"
 titulo: "Resolução Nº 1.943"
-data_publicacao: "1992-07-29"
+data: "1992-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "EXTINGUE A EXIGÊNCIA DE DESTAQUE DE PERCENTUAL DO PATRIMÔNIO LÍQUIDO AJUSTADO PARA A REALIZAÇÃO DE OPERAÇÕES COMPROMISSADAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1943"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-07-29"
 ementa: "EXTINGUE A EXIGÊNCIA DE DESTAQUE DE PERCENTUAL DO PATRIMÔNIO LÍQUIDO AJUSTADO PARA A REALIZAÇÃO DE OPERAÇÕES COMPROMISSADAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1943"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.943
 

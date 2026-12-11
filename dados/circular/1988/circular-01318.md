@@ -1,15 +1,20 @@
 ---
-id: "circular-1318"
+id: "bcb:circular:1318"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1318"
 titulo: "Circular Nº 1.318"
-data_publicacao: "1988-05-27"
+data: "1988-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "IMPORTACAO - PRAZOS MINIMOS DE PAGAMENTO AO EXTERIOR - REFORMULACAO - NORMAS COMPLEMENTARES A RESOLUCAO 1485, DE 25/05/88, QUE TRATA DE PRAZOS MINIMOS DE PAGAMENTO AO EXTERIOR - PROCEDIMENTOS OPERACIONAIS - REVOGACAO DA CIRCULAR 737, DE 06/10/82."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1318"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-05-27"
 ementa: "IMPORTACAO - PRAZOS MINIMOS DE PAGAMENTO AO EXTERIOR - REFORMULACAO - NORMAS COMPLEMENTARES A RESOLUCAO 1485, DE 25/05/88, QUE TRATA DE PRAZOS MINIMOS DE PAGAMENTO AO EXTERIOR - PROCEDIMENTOS OPERACIONAIS - REVOGACAO DA CIRCULAR 737, DE 06/10/82."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1318"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.318
 

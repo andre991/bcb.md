@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43383"
+id: "bcb:comunicado:43383"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43383"
 titulo: "Comunicado N° 43.383"
-data_publicacao: "2025-06-24"
+data: "2025-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Calendário das Reuniões Ordinárias do Comitê de Política Monetária (Copom) para o ano de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43383"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-24"
 ementa: "Divulga o Calendário das Reuniões Ordinárias do Comitê de Política Monetária (Copom) para o ano de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43383"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.383
 

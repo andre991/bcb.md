@@ -1,15 +1,20 @@
 ---
-id: "circular-212"
+id: "bcb:circular:212"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "212"
 titulo: "Circular Nº 212"
-data_publicacao: "1973-08-08"
+data: "1973-08-08"
 orgao: "Banco Central do Brasil"
+resumo: "SUBSIDIO AOS FINANCIAMENTOS PARA DESPESAS COM SERVICOS DE AVIACAO DIRETAMENTE RELACIONADOS COM A EXPLORACAO AGROPECUARIA: PULVERIZACAO, ADUBACAO, SEMEADURA, AEROFOTOGRAMETRIA E OUTROS ASSEMELHADOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=212"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-08-08"
 ementa: "SUBSIDIO AOS FINANCIAMENTOS PARA DESPESAS COM SERVICOS DE AVIACAO DIRETAMENTE RELACIONADOS COM A EXPLORACAO AGROPECUARIA: PULVERIZACAO, ADUBACAO, SEMEADURA, AEROFOTOGRAMETRIA E OUTROS ASSEMELHADOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=212"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 212
 

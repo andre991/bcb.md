@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3346"
+id: "bcb:resolucao:3346"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3346"
 titulo: "Resolução Nº 3.346"
-data_publicacao: "2006-02-08"
+data: "2006-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "Institui e regulamenta o Procapcred, programa destinado ao fortalecimento da estrutura patrimonial das cooperativas singulares de crédito, por meio de financiamentos concedidos a associados para aquisição de cotas partes de capital."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3346"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-02-08"
 ementa: "Institui e regulamenta o Procapcred, programa destinado ao fortalecimento da estrutura patrimonial das cooperativas singulares de crédito, por meio de financiamentos concedidos a associados para aquisição de cotas partes de capital."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3346"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.346
 

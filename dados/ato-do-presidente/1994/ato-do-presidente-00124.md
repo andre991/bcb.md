@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-124"
+id: "bcb:ato-do-presidente:124"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "124"
 titulo: "ATO-PRESI N. 000124"
-data_publicacao: "1994-11-17"
+data: "1994-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da BAN CONSORCIO ADMINISTRACAO DE BENS S/C LTDA., CGC n. 61.641.072/0001-02, com sede em Lins (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=124"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-17"
 ementa: "I - decretar a liquidacao extrajudicial da BAN CONSORCIO ADMINISTRACAO DE BENS S/C LTDA., CGC n. 61.641.072/0001-02, com sede em Lins (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=124"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000124
 

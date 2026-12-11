@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29022"
+id: "bcb:comunicado:29022"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29022"
 titulo: "Comunicado N° 29.022"
-data_publicacao: "2016-01-20"
+data: "2016-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão da Margem Esquerda do Urucuia e São Francisco LTDA Sicoob Credichapada."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29022"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-01-20"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão da Margem Esquerda do Urucuia e São Francisco LTDA Sicoob Credichapada."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29022"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.022
 

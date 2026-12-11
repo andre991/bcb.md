@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23010"
+id: "bcb:comunicado:23010"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23010"
 titulo: "Comunicado Nº 23.010"
-data_publicacao: "2012-10-05"
+data: "2012-10-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições atinentes ao fornecimento de informações pelas cooperativas de crédito para o exame de atos de concentração, em conformidade com o disposto no art. 6º da Circular nº 3.590, de 26 de abril de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23010"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-10-05"
 ementa: "Divulga condições atinentes ao fornecimento de informações pelas cooperativas de crédito para o exame de atos de concentração, em conformidade com o disposto no art. 6º da Circular nº 3.590, de 26 de abril de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23010"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.010
 

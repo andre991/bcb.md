@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2463"
+id: "bcb:comunicado:2463"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2463"
 titulo: "COMUNICADO N. 002463"
-data_publicacao: "1991-07-15"
+data: "1991-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O CANCELAMENTO DE CERTIFICA- DOS DE REGISTRO"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2463"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-15"
 ementa: "COMUNICA O CANCELAMENTO DE CERTIFICA- DOS DE REGISTRO"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2463"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002463
 

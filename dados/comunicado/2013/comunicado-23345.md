@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23345"
+id: "bcb:comunicado:23345"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23345"
 titulo: "Comunicado Nº 23.345"
-data_publicacao: "2013-01-08"
+data: "2013-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores o levantamento da indisponibilidade de bens de ex-administradores da RÓTULA S.A. CRÉDITO, FINANCIAMENTO E INVESTIMENTOS (CNPJ 03.456.984/0001-08)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23345"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-08"
 ementa: "Comunica às instituições financeiras e bolsas de valores o levantamento da indisponibilidade de bens de ex-administradores da RÓTULA S.A. CRÉDITO, FINANCIAMENTO E INVESTIMENTOS (CNPJ 03.456.984/0001-08)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23345"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.345
 

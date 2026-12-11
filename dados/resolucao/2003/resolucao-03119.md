@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3119"
+id: "bcb:resolucao:3119"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3119"
 titulo: "Resolução Nº 3.119"
-data_publicacao: "2003-08-27"
+data: "2003-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições para a concessão de financiamento pela União ao Banco Nacional de Desenvolvimento Econômico e Social, na forma do art. 3º da Medida Provisória nº 127, de 4 de agosto de 2003."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3119"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-08-27"
 ementa: "Estabelece condições para a concessão de financiamento pela União ao Banco Nacional de Desenvolvimento Econômico e Social, na forma do art. 3º da Medida Provisória nº 127, de 4 de agosto de 2003."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3119"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.119
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5851"
+id: "bcb:comunicado:5851"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5851"
 titulo: "COMUNICADO N. 005851"
-data_publicacao: "1997-10-16"
+data: "1997-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga credenciamento de empresa de transporte aereo internacional nos termos do Comunicado DECAM no 1.025, de 10.07.87."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5851"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-10-16"
 ementa: "Divulga credenciamento de empresa de transporte aereo internacional nos termos do Comunicado DECAM no 1.025, de 10.07.87."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5851"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005851
 

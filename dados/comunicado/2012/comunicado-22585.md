@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22585"
+id: "bcb:comunicado:22585"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22585"
 titulo: "Comunicado Nº 22.585"
-data_publicacao: "2012-06-04"
+data: "2012-06-04"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e às bolsas de valores a decretação de Regime de Administração Especial Temporária (RAET) nas empresas Banco Cruzeiro do Sul S.A., Cruzeiro do Sul Holding Financeira S.A., Cruzeiro do Sul S.A. Corretora de Valores e Mercadorias, Cruzeiro do Sul S.A. DTVM e Cruzeiro do Sul S.A. Companhia Securitizadora de Créditos Financeiros; a nomeação do respectivo administrador especial temporário; a perda do mandato dos administradores e membros do conselho de administração, dos membros do conselho fiscal e do comitê de auditoria; e a incidência de indisponibilidade sobre os bens dos controladores, ex-administradores e membros do conselho de administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22585"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-04"
 ementa: "Comunica às instituições financeiras e às bolsas de valores a decretação de Regime de Administração Especial Temporária (RAET) nas empresas Banco Cruzeiro do Sul S.A., Cruzeiro do Sul Holding Financeira S.A., Cruzeiro do Sul S.A. Corretora de Valores e Mercadorias, Cruzeiro do Sul S.A. DTVM e Cruzeiro do Sul S.A. Companhia Securitizadora de Créditos Financeiros; a nomeação do respectivo administrador especial temporário; a perda do mandato dos administradores e membros do conselho de administração, dos membros do conselho fiscal e do comitê de auditoria; e a incidência de indisponibilidade sobre os bens dos controladores, ex-administradores e membros do conselho de administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22585"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.585
 

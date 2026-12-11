@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-209"
+id: "bcb:ato-do-presidente:209"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "209"
 titulo: "ATO-PRESI N. 000209"
-data_publicacao: "1995-02-02"
+data: "1995-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para presidir a Comissao que procede a INQUERITO na empresa CONSORCIO NACIONAL GARIBALDDI - ADMINISTRADORA DE CONSORCIOS S/C LTDA., com sede em Curitiba (PR), ora sob regime de liquidacao extrajudicial, o Sr. LUIZ FERNANDO WOWK PENTEADO (matricula n. 6.484.909-0), em substituicao ao Sr. PAULO GARCIA DE ANDRADE, ambos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=209"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-02-02"
 ementa: "nomear, para presidir a Comissao que procede a INQUERITO na empresa CONSORCIO NACIONAL GARIBALDDI - ADMINISTRADORA DE CONSORCIOS S/C LTDA., com sede em Curitiba (PR), ora sob regime de liquidacao extrajudicial, o Sr. LUIZ FERNANDO WOWK PENTEADO (matricula n. 6.484.909-0), em substituicao ao Sr. PAULO GARCIA DE ANDRADE, ambos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=209"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000209
 

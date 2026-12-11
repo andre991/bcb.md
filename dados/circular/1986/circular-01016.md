@@ -1,15 +1,20 @@
 ---
-id: "circular-1016"
+id: "bcb:circular:1016"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1016"
 titulo: "Circular Nº 1.016"
-data_publicacao: "1986-03-25"
+data: "1986-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE ESTABILIZACAO ECONOMICA - PROGRAMA ECONOMICO ANTIINFLACIONARIO - CREDITO RURAL E AGROINDUSTRIAL - MEDIDAS SUPLEMENTARES AO SISTEMA NACIONAL DE CREDITO RURAL (SNCR) E AS INSTITUICOES FINANCEIRAS VISANDO DAR TRATAMENTO UNIFORME AS OPERACOES SOB AS REGRAS DO MANUAL DE CREDITO RURAL E DO MANUAL DE CREDITO AGROINDUSTRIAL, TENDO EM VISTA AS DISPOSICOES DO DECRETO-LEI 2284, DE 10/03/84."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1016"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-03-25"
 ementa: "PROGRAMA DE ESTABILIZACAO ECONOMICA - PROGRAMA ECONOMICO ANTIINFLACIONARIO - CREDITO RURAL E AGROINDUSTRIAL - MEDIDAS SUPLEMENTARES AO SISTEMA NACIONAL DE CREDITO RURAL (SNCR) E AS INSTITUICOES FINANCEIRAS VISANDO DAR TRATAMENTO UNIFORME AS OPERACOES SOB AS REGRAS DO MANUAL DE CREDITO RURAL E DO MANUAL DE CREDITO AGROINDUSTRIAL, TENDO EM VISTA AS DISPOSICOES DO DECRETO-LEI 2284, DE 10/03/84."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1016"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.016
 

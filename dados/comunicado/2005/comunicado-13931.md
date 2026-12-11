@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13931"
+id: "bcb:comunicado:13931"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13931"
 titulo: "COMUNICADO N. 013931"
-data_publicacao: "2005-12-06"
+data: "2005-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga oferta de venda, conjugada a compra, de Letras do Tesouro Nacio- nal (LTN)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13931"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-12-06"
 ementa: "Divulga oferta de venda, conjugada a compra, de Letras do Tesouro Nacio- nal (LTN)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13931"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013931
 

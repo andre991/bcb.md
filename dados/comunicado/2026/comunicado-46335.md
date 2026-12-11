@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46335"
+id: "bcb:comunicado:46335"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46335"
 titulo: "Comunicado N° 46.335"
-data_publicacao: "2026-11-23"
+data: "2026-11-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de pessoas com interesse em assumir a condição de controladores de Sociedade de Crédito Direto, conforme consta do pedido de autorização para alteração de controle societário de 18 de agosto de 2026"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46335"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-11-23"
 ementa: "Divulga nomes de pessoas com interesse em assumir a condição de controladores de Sociedade de Crédito Direto, conforme consta do pedido de autorização para alteração de controle societário de 18 de agosto de 2026"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46335"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.335
 

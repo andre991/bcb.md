@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3884"
+id: "bcb:comunicado:3884"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3884"
 titulo: "COMUNICADO N. 003884"
-data_publicacao: "1994-05-10"
+data: "1994-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os valores para efeito de co- branca das taxas de servico previstas no Regulamento anexo a Resolucao n. 1.682, de 31.01.90."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3884"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-05-10"
 ementa: "Altera os valores para efeito de co- branca das taxas de servico previstas no Regulamento anexo a Resolucao n. 1.682, de 31.01.90."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3884"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003884
 

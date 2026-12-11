@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1461"
+id: "bcb:resolucao:1461"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1461"
 titulo: "Resolução Nº 1.461"
-data_publicacao: "1988-02-03"
+data: "1988-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ESTABELECE OS VALORES BASICOS DE CUSTEIO PARA O FINANCIAMENTO DO ALHO (COMUM E NOBRE), TRIGO DO CERRADO, FEIJAO IRRIGADO E SEGUNDA SAFRA DE AMENDOIM, BATATA-SEMENTE, FEIJAO, GIRASSOL E SORGO - SAFRA 1988."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1461"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-02-03"
 ementa: "CREDITO RURAL - ESTABELECE OS VALORES BASICOS DE CUSTEIO PARA O FINANCIAMENTO DO ALHO (COMUM E NOBRE), TRIGO DO CERRADO, FEIJAO IRRIGADO E SEGUNDA SAFRA DE AMENDOIM, BATATA-SEMENTE, FEIJAO, GIRASSOL E SORGO - SAFRA 1988."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1461"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.461
 

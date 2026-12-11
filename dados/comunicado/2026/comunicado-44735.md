@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44735"
+id: "bcb:comunicado:44735"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44735"
 titulo: "Comunicado N° 44.735"
-data_publicacao: "2026-02-13"
+data: "2026-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44735"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-02-13"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44735"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.735
 

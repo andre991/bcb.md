@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-296"
+id: "bcb:instrucao-normativa-bcb:296"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "296"
 titulo: "Instrução Normativa BCB N° 296"
-data_publicacao: "2022-08-22"
+data: "2022-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida as instruções para registro de operações no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=296"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-08-22"
 ementa: "Altera e consolida as instruções para registro de operações no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=296"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 296
 

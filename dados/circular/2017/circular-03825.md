@@ -1,15 +1,20 @@
 ---
-id: "circular-3825"
+id: "bcb:circular:3825"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3825"
 titulo: "Circular N° 3.825"
-data_publicacao: "2017-01-26"
+data: "2017-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.691, de 16 de dezembro de 2013, para ajustar a regulamentação cambial ao disposto na Lei nº 13.017, de 21 de julho de 2014, que alterou o valor das operações de câmbio que não necessitam de contrato de câmbio para até US$10.000,00 (dez mil dólares dos Estados Unidos)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3825"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-01-26"
 ementa: "Altera a Circular nº 3.691, de 16 de dezembro de 2013, para ajustar a regulamentação cambial ao disposto na Lei nº 13.017, de 21 de julho de 2014, que alterou o valor das operações de câmbio que não necessitam de contrato de câmbio para até US$10.000,00 (dez mil dólares dos Estados Unidos)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3825"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.825
 

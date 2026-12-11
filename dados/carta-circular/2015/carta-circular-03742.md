@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3742"
+id: "bcb:carta-circular:3742"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3742"
 titulo: "Carta Circular N° 3.742"
-data_publicacao: "2015-12-17"
+data: "2015-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para a remessa de informações de que trata a Circular nº 3.093, de 1º de março de 2002, com as alterações da Circular nº 3.775, de 16 de dezembro de 2015."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3742"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-17"
 ementa: "Divulga procedimentos para a remessa de informações de que trata a Circular nº 3.093, de 1º de março de 2002, com as alterações da Circular nº 3.775, de 16 de dezembro de 2015."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3742"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.742
 

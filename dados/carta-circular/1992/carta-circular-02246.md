@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2246"
+id: "bcb:carta-circular:2246"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2246"
 titulo: "Carta Circular Nº 2.246"
-data_publicacao: "1992-01-08"
+data: "1992-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTACAO - DISPOE SOBRE A CELEBRACAO ELETRONICA DE OPERACOES INTERBANCARIAS DE CAMBIO, NA FORMA DA CIRCULAR 2113, DE 08/01/92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2246"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-08"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTACAO - DISPOE SOBRE A CELEBRACAO ELETRONICA DE OPERACOES INTERBANCARIAS DE CAMBIO, NA FORMA DA CIRCULAR 2113, DE 08/01/92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2246"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.246
 

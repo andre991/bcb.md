@@ -1,15 +1,20 @@
 ---
-id: "circular-2452"
+id: "bcb:circular:2452"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2452"
 titulo: "Circular Nº 2.452"
-data_publicacao: "1994-07-21"
+data: "1994-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece normas complementares relativas à abertura, manutenção e movimentação de contas de depósitos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2452"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-21"
 ementa: "Estabelece normas complementares relativas à abertura, manutenção e movimentação de contas de depósitos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2452"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.452
 

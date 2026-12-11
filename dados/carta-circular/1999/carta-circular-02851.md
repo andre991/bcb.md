@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2851"
+id: "bcb:carta-circular:2851"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2851"
 titulo: "Carta Circular Nº 2.851"
-data_publicacao: "1999-05-20"
+data: "1999-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga criterios para credenciamento e descredenciamento de instituicoes \"dealers\" que operarao com o Departamento de Operacoes das Reservas Internacionais (DEPIN) Circular n. 2888, de 20 de maio de 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2851"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-05-20"
 ementa: "Divulga criterios para credenciamento e descredenciamento de instituicoes \"dealers\" que operarao com o Departamento de Operacoes das Reservas Internacionais (DEPIN) Circular n. 2888, de 20 de maio de 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2851"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.851
 

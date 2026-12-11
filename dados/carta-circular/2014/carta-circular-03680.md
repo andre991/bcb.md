@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3680"
+id: "bcb:carta-circular:3680"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3680"
 titulo: "Carta Circular Nº 3.680"
-data_publicacao: "2014-11-17"
+data: "2014-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos e especificações técnicas relativas ao Extrato do Registro de Informações no Banco Central do Brasil (Sistema Registrato), instituído pela Circular nº 3.728, de 17 de novembro de 2014."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3680"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-11-17"
 ementa: "Divulga procedimentos e especificações técnicas relativas ao Extrato do Registro de Informações no Banco Central do Brasil (Sistema Registrato), instituído pela Circular nº 3.728, de 17 de novembro de 2014."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3680"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.680
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-484"
+id: "bcb:instrucao-normativa-bcb:484"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "484"
 titulo: "Instrução Normativa BCB N° 484"
-data_publicacao: "2024-07-02"
+data: "2024-07-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 116, de 23 de junho de 2021, para incluir, no rol de títulos e subtítulos do Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) utilizados como base de cálculo das Captações de Referência (CR), contas relativas a “OBRIGAÇÕES POR OPERAÇÕES VINCULADAS A CESSÃO”."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=484"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-07-02"
 ementa: "Altera a Instrução Normativa BCB nº 116, de 23 de junho de 2021, para incluir, no rol de títulos e subtítulos do Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) utilizados como base de cálculo das Captações de Referência (CR), contas relativas a “OBRIGAÇÕES POR OPERAÇÕES VINCULADAS A CESSÃO”."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=484"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 484
 

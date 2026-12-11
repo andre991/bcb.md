@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2944"
+id: "bcb:comunicado:2944"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2944"
 titulo: "COMUNICADO N. 002944"
-data_publicacao: "1992-07-31"
+data: "1992-07-31"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2944"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-07-31"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2944"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002944
 

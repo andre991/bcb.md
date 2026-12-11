@@ -1,15 +1,20 @@
 ---
-id: "circular-1488"
+id: "bcb:circular:1488"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1488"
 titulo: "Circular Nº 1.488"
-data_publicacao: "1989-05-31"
+data: "1989-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa os índices de reajustamento das prestações mensais dos contratos de financiamento imobiliário, para o mês de junho de 1989, dispositivos em tabela anexa a este normativo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1488"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-05-31"
 ementa: "Fixa os índices de reajustamento das prestações mensais dos contratos de financiamento imobiliário, para o mês de junho de 1989, dispositivos em tabela anexa a este normativo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1488"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.488
 

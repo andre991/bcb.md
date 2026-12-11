@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4746"
+id: "bcb:comunicado:4746"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4746"
 titulo: "COMUNICADO N. 004746"
-data_publicacao: "1995-08-28"
+data: "1995-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 25 de agosto de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4746"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-28"
 ementa: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 25 de agosto de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4746"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004746
 

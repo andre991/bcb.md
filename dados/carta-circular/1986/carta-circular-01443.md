@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1443"
+id: "bcb:carta-circular:1443"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1443"
 titulo: "Carta Circular Nº 1.443"
-data_publicacao: "1986-07-16"
+data: "1986-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE QUE A COBRANCA E PAGAMENTO DE ENCARGOS FINANCEIROS - EM MOEDA ESTRANGEIRA OU NACIONAL - RELACIONADOS COM OPERACOES DE CREDITO EXTERNO, PERMANECEM NA DEPENDENCIA DE PREVIA E EXPRESSA ANUENCIA DESTE BCB."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1443"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-07-16"
 ementa: "DISPOE QUE A COBRANCA E PAGAMENTO DE ENCARGOS FINANCEIROS - EM MOEDA ESTRANGEIRA OU NACIONAL - RELACIONADOS COM OPERACOES DE CREDITO EXTERNO, PERMANECEM NA DEPENDENCIA DE PREVIA E EXPRESSA ANUENCIA DESTE BCB."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1443"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.443
 

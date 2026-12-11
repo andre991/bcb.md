@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5315"
+id: "bcb:resolucao-cmn:5315"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5315"
 titulo: "Resolução CMN N° 5.315"
-data_publicacao: "2026-06-25"
+data: "2026-06-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta, no âmbito do Programa de Garantia da Atividade Agropecuária – Proagro, regras atinentes às alíquotas básicas de adicional para enquadramento de empreendimento e à comprovação de perdas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5315"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-25"
 ementa: "Ajusta, no âmbito do Programa de Garantia da Atividade Agropecuária – Proagro, regras atinentes às alíquotas básicas de adicional para enquadramento de empreendimento e à comprovação de perdas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5315"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.315
 

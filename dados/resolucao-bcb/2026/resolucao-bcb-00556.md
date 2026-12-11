@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-556"
+id: "bcb:resolucao-bcb:556"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "556"
 titulo: "Resolução BCB N° 556"
-data_publicacao: "2026-04-01"
+data: "2026-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.979, de 30 de janeiro de 2020, e a Resolução BCB nº 356, de 28 de novembro de 2023, para postergar a entrada em vigor de dispositivos referentes à base de dados de risco operacional e ao Multiplicador de Perdas Internas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=556"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-01"
 ementa: "Altera a Circular nº 3.979, de 30 de janeiro de 2020, e a Resolução BCB nº 356, de 28 de novembro de 2023, para postergar a entrada em vigor de dispositivos referentes à base de dados de risco operacional e ao Multiplicador de Perdas Internas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=556"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 556
 

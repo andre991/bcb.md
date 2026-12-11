@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38967"
+id: "bcb:comunicado:38967"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38967"
 titulo: "Comunicado N° 38.967"
-data_publicacao: "2022-08-04"
+data: "2022-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 3 de agosto de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38967"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-08-04"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 3 de agosto de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38967"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.967
 

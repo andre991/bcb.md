@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22719"
+id: "bcb:comunicado:22719"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22719"
 titulo: "Comunicado Nº 22.719"
-data_publicacao: "2012-07-11"
+data: "2012-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar autorização para funcionamento do Banco Agrimisa S.A. - Em Liquidação Ordinária e da Agrimisa DTVM S.A. - Em Liquidação Ordinária, em consonância com o disposto no inciso III e parágrafo único do artigo 18 do Regulamento Anexo à Resolução nº 3.040, de 28 de novembro de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22719"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-07-11"
 ementa: "Divulga intenção de cancelar autorização para funcionamento do Banco Agrimisa S.A. - Em Liquidação Ordinária e da Agrimisa DTVM S.A. - Em Liquidação Ordinária, em consonância com o disposto no inciso III e parágrafo único do artigo 18 do Regulamento Anexo à Resolução nº 3.040, de 28 de novembro de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22719"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.719
 

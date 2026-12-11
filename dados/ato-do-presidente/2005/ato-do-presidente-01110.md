@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1110"
+id: "bcb:ato-do-presidente:1110"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1110"
 titulo: "ATO-PRESI N. 001110"
-data_publicacao: "2005-12-14"
+data: "2005-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida pelo Ato PRESI 787, de 16.2.98, publicado no Diário Oficial da União de 17.2.98, a APLICAP S.A. CORRETORA DE VALORES MOBILIÁRIOS (CNPJ 36.210.052/0001-30), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1110"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-12-14"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida pelo Ato PRESI 787, de 16.2.98, publicado no Diário Oficial da União de 17.2.98, a APLICAP S.A. CORRETORA DE VALORES MOBILIÁRIOS (CNPJ 36.210.052/0001-30), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1110"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001110
 

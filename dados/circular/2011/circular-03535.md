@@ -1,15 +1,20 @@
 ---
-id: "circular-3535"
+id: "bcb:circular:3535"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3535"
 titulo: "Circular Nº 3.535"
-data_publicacao: "2011-05-16"
+data: "2011-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "Cria motivo de devolução de cheques, altera descrições e especificações de utilização de motivos já existentes e altera a Circular nº 3.532, de 25 de abril de 2011."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3535"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-05-16"
 ementa: "Cria motivo de devolução de cheques, altera descrições e especificações de utilização de motivos já existentes e altera a Circular nº 3.532, de 25 de abril de 2011."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3535"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.535
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14584"
+id: "bcb:comunicado:14584"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14584"
 titulo: "COMUNICADO N. 014584"
-data_publicacao: "2006-06-09"
+data: "2006-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o valor da Unidade Padrão de Capital (UPC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14584"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-06-09"
 ementa: "Divulga o valor da Unidade Padrão de Capital (UPC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14584"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014584
 

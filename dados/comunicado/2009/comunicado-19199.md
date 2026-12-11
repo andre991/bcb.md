@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19199"
+id: "bcb:comunicado:19199"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19199"
 titulo: "COMUNICADO N. 019199"
-data_publicacao: "2009-12-21"
+data: "2009-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alterações nas Instruções de Preenchimento do Demonstrativo de Limites Operacionais (DLO), de que tratam a Circular nº 3.398, de 2008, e a Carta-Circular nº 3.415, de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19199"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-21"
 ementa: "Comunica alterações nas Instruções de Preenchimento do Demonstrativo de Limites Operacionais (DLO), de que tratam a Circular nº 3.398, de 2008, e a Carta-Circular nº 3.415, de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19199"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019199
 

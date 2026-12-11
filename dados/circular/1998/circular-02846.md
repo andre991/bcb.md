@@ -1,15 +1,20 @@
 ---
-id: "circular-2846"
+id: "bcb:circular:2846"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2846"
 titulo: "Circular Nº 2.846"
-data_publicacao: "1998-11-03"
+data: "1998-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Permite deduzir da exigibilidade de recolhimento compulsório/encaixe obrigatório sobre recursos à vista antecipações voluntárias da contribuição ordinária mensal ao Fundo Garantidor de Crédito (FGC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2846"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-11-03"
 ementa: "Permite deduzir da exigibilidade de recolhimento compulsório/encaixe obrigatório sobre recursos à vista antecipações voluntárias da contribuição ordinária mensal ao Fundo Garantidor de Crédito (FGC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2846"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.846
 

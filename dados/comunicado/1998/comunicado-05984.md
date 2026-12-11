@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5984"
+id: "bcb:comunicado:5984"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5984"
 titulo: "COMUNICADO N. 005984"
-data_publicacao: "1998-01-06"
+data: "1998-01-06"
 orgao: "Banco Central do Brasil"
+resumo: "Cria conta no Sistema Especial de Liquidacao e de Custodia - SELIC, para registrar a movimentacao de titulos publicos federais relativa ao direcionamento de recursos captados pelas entidades integrantes do Sistema Brasileiro de Poupanca e Emprestimo (SBPE), nos termos do art. 7. da Resolucao n. 2.458, de 18.12.97"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5984"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-01-06"
 ementa: "Cria conta no Sistema Especial de Liquidacao e de Custodia - SELIC, para registrar a movimentacao de titulos publicos federais relativa ao direcionamento de recursos captados pelas entidades integrantes do Sistema Brasileiro de Poupanca e Emprestimo (SBPE), nos termos do art. 7. da Resolucao n. 2.458, de 18.12.97"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5984"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005984
 

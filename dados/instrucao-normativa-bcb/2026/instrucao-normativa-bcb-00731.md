@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-731"
+id: "bcb:instrucao-normativa-bcb:731"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "731"
 titulo: "Instrução Normativa BCB N° 731"
-data_publicacao: "2026-04-30"
+data: "2026-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 686, de 8 de dezembro de 2025, que divulga os modelos dos relatórios do Processo Interno de Avaliação da Adequação de Capital (Icaap) e do Processo Interno Simplificado de Avaliação da Adequação de Capital (IcaapSimp), de que trata a Circular nº 3.846, de 13 de setembro de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=731"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-30"
 ementa: "Altera a Instrução Normativa BCB nº 686, de 8 de dezembro de 2025, que divulga os modelos dos relatórios do Processo Interno de Avaliação da Adequação de Capital (Icaap) e do Processo Interno Simplificado de Avaliação da Adequação de Capital (IcaapSimp), de que trata a Circular nº 3.846, de 13 de setembro de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=731"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 731
 

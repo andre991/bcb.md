@@ -1,15 +1,20 @@
 ---
-id: "circular-44"
+id: "bcb:circular:44"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "44"
 titulo: "Circular Nº 44"
-data_publicacao: "1966-06-29"
+data: "1966-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "BAIXA NORMAS SOBRE CONTRATO DE CAMBIO EM REMESSAS PARA O EXTERIOR DE VALOR LIQUIDO DE LUCROS OU DIVIDENDOS CORRESPONDENTES A INVESTIMENTOS REGISTRADOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=44"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-06-29"
 ementa: "BAIXA NORMAS SOBRE CONTRATO DE CAMBIO EM REMESSAS PARA O EXTERIOR DE VALOR LIQUIDO DE LUCROS OU DIVIDENDOS CORRESPONDENTES A INVESTIMENTOS REGISTRADOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=44"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 44
 

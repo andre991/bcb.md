@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5928"
+id: "bcb:comunicado:5928"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5928"
 titulo: "COMUNICADO N. 005928"
-data_publicacao: "1997-12-01"
+data: "1997-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Redutor \"R\", da Taxa Referencial - TR, para o mes de dezembro de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5928"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-01"
 ementa: "Divulga o Redutor \"R\", da Taxa Referencial - TR, para o mes de dezembro de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5928"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005928
 

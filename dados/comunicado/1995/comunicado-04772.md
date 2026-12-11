@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4772"
+id: "bcb:comunicado:4772"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4772"
 titulo: "COMUNICADO N. 004772"
-data_publicacao: "1995-09-13"
+data: "1995-09-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 12 de setembro de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4772"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-13"
 ementa: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 12 de setembro de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4772"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004772
 

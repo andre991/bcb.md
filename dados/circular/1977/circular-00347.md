@@ -1,15 +1,20 @@
 ---
-id: "circular-347"
+id: "bcb:circular:347"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "347"
 titulo: "Circular Nº 347"
-data_publicacao: "1977-05-20"
+data: "1977-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE RECUPERACAO DA PECUARIA DO NORTE DE MINAS GERAIS (PRONOR) E PROGRAMA DE RECUPERACAO DAS ATIVIDADES AGROPECUARIAS DO PANTANAL MATOGROSSENSE ((PROPAN) - ADVERSIDADES CLIMATICAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=347"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-05-20"
 ementa: "PROGRAMA DE RECUPERACAO DA PECUARIA DO NORTE DE MINAS GERAIS (PRONOR) E PROGRAMA DE RECUPERACAO DAS ATIVIDADES AGROPECUARIAS DO PANTANAL MATOGROSSENSE ((PROPAN) - ADVERSIDADES CLIMATICAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=347"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 347
 

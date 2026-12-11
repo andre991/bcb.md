@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3806"
+id: "bcb:resolucao:3806"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3806"
 titulo: "Resolução Nº 3.806"
-data_publicacao: "2009-10-28"
+data: "2009-10-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a renegociação e a individualização de operações ao amparo de Fundo de Terras e da Reforma Agrária."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3806"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-10-28"
 ementa: "Dispõe sobre a renegociação e a individualização de operações ao amparo de Fundo de Terras e da Reforma Agrária."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3806"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.806
 

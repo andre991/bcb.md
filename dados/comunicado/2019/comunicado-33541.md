@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33541"
+id: "bcb:comunicado:33541"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33541"
 titulo: "Comunicado N° 33.541"
-data_publicacao: "2019-05-10"
+data: "2019-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil que realizam operações de crédito com órgãos e entidades do setor público a inclusão de novas funcionalidades na transação PDIP500 - CADASTRAMENTO DE OPERAÇÕES DE CRÉDITO, do Sistema de Informações Banco Central (Sisbacen)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33541"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-05-10"
 ementa: "Comunica às instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil que realizam operações de crédito com órgãos e entidades do setor público a inclusão de novas funcionalidades na transação PDIP500 - CADASTRAMENTO DE OPERAÇÕES DE CRÉDITO, do Sistema de Informações Banco Central (Sisbacen)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33541"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.541
 

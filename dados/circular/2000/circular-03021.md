@@ -1,15 +1,20 @@
 ---
-id: "circular-3021"
+id: "bcb:circular:3021"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3021"
 titulo: "Circular Nº 3.021"
-data_publicacao: "2000-12-28"
+data: "2000-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Investimento Externo Direto - Registro Declaratório Eletrônico - RDE-IED - Alteração de prazo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3021"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-28"
 ementa: "Investimento Externo Direto - Registro Declaratório Eletrônico - RDE-IED - Alteração de prazo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3021"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.021
 

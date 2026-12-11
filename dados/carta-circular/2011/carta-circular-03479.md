@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3479"
+id: "bcb:carta-circular:3479"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3479"
 titulo: "Carta Circular Nº 3.479"
-data_publicacao: "2011-01-07"
+data: "2011-01-07"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre procedimentos para apresentação, pelas cooperativas de crédito, dos pleitos relativos às autorizações de que trata o art. 7º da Circular nº 3.508, de 2010,"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3479"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-01-07"
 ementa: "Dispõe sobre procedimentos para apresentação, pelas cooperativas de crédito, dos pleitos relativos às autorizações de que trata o art. 7º da Circular nº 3.508, de 2010,"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3479"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.479
 

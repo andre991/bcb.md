@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14682"
+id: "bcb:comunicado:14682"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14682"
 titulo: "COMUNICADO N. 014682"
-data_publicacao: "2006-07-13"
+data: "2006-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga oferta de venda, conjugada a compra, de Letras do Tesouro Nacio- nal (LTN)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14682"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-07-13"
 ementa: "Divulga oferta de venda, conjugada a compra, de Letras do Tesouro Nacio- nal (LTN)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14682"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014682
 

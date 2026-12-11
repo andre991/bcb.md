@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2448"
+id: "bcb:carta-circular:2448"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2448"
 titulo: "Carta Circular Nº 2.448"
-data_publicacao: "1994-04-04"
+data: "1994-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera prazos relativos a Compensacao Eletronica de Cobranca."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2448"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-04-04"
 ementa: "Altera prazos relativos a Compensacao Eletronica de Cobranca."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2448"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.448
 

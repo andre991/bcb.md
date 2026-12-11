@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2733"
+id: "bcb:resolucao:2733"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2733"
 titulo: "Resolução Nº 2.733"
-data_publicacao: "2000-06-28"
+data: "2000-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a aplicação de recursos de reservas técnicas de planos previdenciários e de seguros do ramo vida, instituídos por entidades abertas de previdência privada e/ou sociedades seguradoras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2733"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-28"
 ementa: "Dispõe sobre a aplicação de recursos de reservas técnicas de planos previdenciários e de seguros do ramo vida, instituídos por entidades abertas de previdência privada e/ou sociedades seguradoras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2733"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.733
 

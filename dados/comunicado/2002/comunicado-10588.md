@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10588"
+id: "bcb:comunicado:10588"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10588"
 titulo: "COMUNICADO N. 010588"
-data_publicacao: "2002-12-31"
+data: "2002-12-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga esclarecimento sobre depó- sito prévio para participação nas sessões diárias da Centralizadora da Compensação de Cheques e Outros Papéis - Compe efetuado no dia 31 de dezembro de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10588"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-31"
 ementa: "Divulga esclarecimento sobre depó- sito prévio para participação nas sessões diárias da Centralizadora da Compensação de Cheques e Outros Papéis - Compe efetuado no dia 31 de dezembro de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10588"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010588
 

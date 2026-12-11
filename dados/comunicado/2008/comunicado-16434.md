@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16434"
+id: "bcb:comunicado:16434"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16434"
 titulo: "COMUNICADO N. 016434"
-data_publicacao: "2008-01-15"
+data: "2008-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a prestação de informações relativas às operações de crédito praticadas no mercado financeiro, de que trata a Circular 2.957, de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16434"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-01-15"
 ementa: "Esclarece sobre a prestação de informações relativas às operações de crédito praticadas no mercado financeiro, de que trata a Circular 2.957, de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16434"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016434
 

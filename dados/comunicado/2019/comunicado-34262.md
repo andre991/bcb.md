@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34262"
+id: "bcb:comunicado:34262"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34262"
 titulo: "Comunicado N° 34.262"
-data_publicacao: "2019-09-20"
+data: "2019-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Govesa Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34262"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-09-20"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Govesa Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34262"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.262
 

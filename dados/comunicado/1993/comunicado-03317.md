@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3317"
+id: "bcb:comunicado:3317"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3317"
 titulo: "COMUNICADO N. 003317"
-data_publicacao: "1993-05-19"
+data: "1993-05-19"
 orgao: "Banco Central do Brasil"
+resumo: "IMPLANTACAO DO CADASTRO DE CODIGOS DE BANCOS/AGENCIAS E MUNICIPIOS"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3317"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-05-19"
 ementa: "IMPLANTACAO DO CADASTRO DE CODIGOS DE BANCOS/AGENCIAS E MUNICIPIOS"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3317"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003317
 

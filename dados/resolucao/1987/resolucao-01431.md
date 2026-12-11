@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1431"
+id: "bcb:resolucao:1431"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1431"
 titulo: "Resolução Nº 1.431"
-data_publicacao: "1987-12-15"
+data: "1987-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - PERMITE O ENQUADRAMENTO NO ITEM XIII DA RESOLUCAO 1352, DE 01/07/87, DAS OPERACOES CONTRATADAS NA CARTEIRA COMERCIAL OU NAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO OU NOS BANCOS DE INVESTIMENTO, VINCULADOS AO MESMO CONGLOMERADO DO BANCO COMERCIAL, DESDE QUE OS RECURSOS TENHAM SIDO APLICADOS NA ATIVIDADE RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1431"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-12-15"
 ementa: "CREDITO RURAL - PERMITE O ENQUADRAMENTO NO ITEM XIII DA RESOLUCAO 1352, DE 01/07/87, DAS OPERACOES CONTRATADAS NA CARTEIRA COMERCIAL OU NAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO OU NOS BANCOS DE INVESTIMENTO, VINCULADOS AO MESMO CONGLOMERADO DO BANCO COMERCIAL, DESDE QUE OS RECURSOS TENHAM SIDO APLICADOS NA ATIVIDADE RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1431"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.431
 

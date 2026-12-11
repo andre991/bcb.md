@@ -1,15 +1,20 @@
 ---
-id: "resolucao-971"
+id: "bcb:resolucao:971"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "971"
 titulo: "Resolução Nº 971"
-data_publicacao: "1984-11-29"
+data: "1984-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "DISCIPLINAMENTO DOS EMPRESTIMOS AO SETOR PUBLICO REALIZADOS NA FORMA DA RESOLUCAO 63, DE 21/08/67, E DA RESOLUCAO 64, DE 23/08/67 - ALTERACAO DO ITEM VII DA RESOLUCAO 923, DE 17/05/84 - PROPOSTA DE LIBERACAO DOS DEPOSITOS, EM FAVOR DO SETOR PUBLICO, EM SEIS PARCELAS MENSAIS E SUCESSIVAS, A FIM DE SER EVITADO O IMPACTO MONETARIO NESTE FINAL DE EXERCICIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=971"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-11-29"
 ementa: "DISCIPLINAMENTO DOS EMPRESTIMOS AO SETOR PUBLICO REALIZADOS NA FORMA DA RESOLUCAO 63, DE 21/08/67, E DA RESOLUCAO 64, DE 23/08/67 - ALTERACAO DO ITEM VII DA RESOLUCAO 923, DE 17/05/84 - PROPOSTA DE LIBERACAO DOS DEPOSITOS, EM FAVOR DO SETOR PUBLICO, EM SEIS PARCELAS MENSAIS E SUCESSIVAS, A FIM DE SER EVITADO O IMPACTO MONETARIO NESTE FINAL DE EXERCICIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=971"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 971
 

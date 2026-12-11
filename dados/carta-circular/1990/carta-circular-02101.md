@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2101"
+id: "bcb:carta-circular:2101"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2101"
 titulo: "Carta Circular Nº 2.101"
-data_publicacao: "1990-07-12"
+data: "1990-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece procedimentos relacionados com os pedidos de transferência de titularidade nos casos de dividas objeto de contrato."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2101"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-12"
 ementa: "Esclarece procedimentos relacionados com os pedidos de transferência de titularidade nos casos de dividas objeto de contrato."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2101"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.101
 

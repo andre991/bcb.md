@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27901"
+id: "bcb:comunicado:27901"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27901"
 titulo: "Comunicado Nº 27.901"
-data_publicacao: "2015-05-20"
+data: "2015-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Sistema S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27901"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-20"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Sistema S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27901"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.901
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27375"
+id: "bcb:comunicado:27375"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27375"
 titulo: "Comunicado Nº 27.375"
-data_publicacao: "2015-03-05"
+data: "2015-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Rio Bravo Investimentos - Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27375"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-05"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Rio Bravo Investimentos - Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27375"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.375
 

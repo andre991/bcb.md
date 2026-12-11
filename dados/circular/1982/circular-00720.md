@@ -1,15 +1,20 @@
 ---
-id: "circular-720"
+id: "bcb:circular:720"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "720"
 titulo: "Circular Nº 720"
-data_publicacao: "1982-08-05"
+data: "1982-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas sobre a aplicação da alíquota zero para o IOF incidente sobre a importação de partes e peças destinadas a manutenção ou reparo de máquinas e equipamentos de impressão de livros, jornais e periódicos, de uso próprio do importador."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=720"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-08-05"
 ementa: "Baixa normas sobre a aplicação da alíquota zero para o IOF incidente sobre a importação de partes e peças destinadas a manutenção ou reparo de máquinas e equipamentos de impressão de livros, jornais e periódicos, de uso próprio do importador."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=720"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 720
 

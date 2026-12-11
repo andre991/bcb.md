@@ -1,15 +1,20 @@
 ---
-id: "circular-3295"
+id: "bcb:circular:3295"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3295"
 titulo: "Circular Nº 3.295"
-data_publicacao: "2005-10-11"
+data: "2005-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o capítulo 7 do título 2 do Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI) que dispõe sobre operações de proteção (hedge)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3295"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-10-11"
 ementa: "Altera o capítulo 7 do título 2 do Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI) que dispõe sobre operações de proteção (hedge)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3295"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.295
 

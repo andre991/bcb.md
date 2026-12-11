@@ -1,15 +1,20 @@
 ---
-id: "circular-1047"
+id: "bcb:circular:1047"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1047"
 titulo: "Circular Nº 1.047"
-data_publicacao: "1986-07-09"
+data: "1986-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "TAXAS FLUTUANTES - PERMITIDA A ADOCAO NAS OPERACOES ATIVAS E PASSIVAS DAS INSTITUICOES FINANCEIRAS E SOCIEDADES DE ARRENDAMENTO MERCANTIL (SAM) - MINUTA DE CIRCULAR QUE ESTABELECE O PRAZO MINIMO DE 60 DIAS PARA O REAJUSTAMENTO DAS TAXAS DE OPERACOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1047"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-07-09"
 ementa: "TAXAS FLUTUANTES - PERMITIDA A ADOCAO NAS OPERACOES ATIVAS E PASSIVAS DAS INSTITUICOES FINANCEIRAS E SOCIEDADES DE ARRENDAMENTO MERCANTIL (SAM) - MINUTA DE CIRCULAR QUE ESTABELECE O PRAZO MINIMO DE 60 DIAS PARA O REAJUSTAMENTO DAS TAXAS DE OPERACOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1047"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.047
 

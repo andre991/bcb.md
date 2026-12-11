@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27358"
+id: "bcb:comunicado:27358"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27358"
 titulo: "Comunicado Nº 27.358"
-data_publicacao: "2015-03-04"
+data: "2015-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o valor da Unidade Padrão de Capital - UPC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27358"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-04"
 ementa: "Divulga o valor da Unidade Padrão de Capital - UPC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27358"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.358
 

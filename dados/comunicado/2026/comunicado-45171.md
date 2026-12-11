@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45171"
+id: "bcb:comunicado:45171"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45171"
 titulo: "Comunicado N° 45.171"
-data_publicacao: "2026-05-05"
+data: "2026-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 1, 2, 3 e 4 de maio de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45171"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-05-05"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 1, 2, 3 e 4 de maio de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45171"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.171
 

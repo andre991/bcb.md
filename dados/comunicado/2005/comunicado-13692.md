@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13692"
+id: "bcb:comunicado:13692"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13692"
 titulo: "COMUNICADO N. 013692"
-data_publicacao: "2005-09-05"
+data: "2005-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de transferência de controle societário da Labor Sociedade Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13692"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-05"
 ementa: "Divulga Declaração de Propósito de transferência de controle societário da Labor Sociedade Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13692"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013692
 

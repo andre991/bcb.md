@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-619"
+id: "bcb:ato-de-diretor:619"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "619"
 titulo: "Ato de Diretor N° 619"
-data_publicacao: "2017-08-17"
+data: "2017-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "Declara cessada a liquidação extrajudicial da Planauto Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=619"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-08-17"
 ementa: "Declara cessada a liquidação extrajudicial da Planauto Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=619"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 619
 

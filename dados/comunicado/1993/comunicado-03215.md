@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3215"
+id: "bcb:comunicado:3215"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3215"
 titulo: "COMUNICADO N. 003215"
-data_publicacao: "1993-03-02"
+data: "1993-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA O DIA 03 DE MARCO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3215"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-03-02"
 ementa: "FIXA A TRD PARA O DIA 03 DE MARCO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3215"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003215
 

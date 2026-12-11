@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-153"
+id: "bcb:instrucao-normativa-bcb:153"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "153"
 titulo: "Instrução Normativa BCB N° 153"
-data_publicacao: "2021-09-15"
+data: "2021-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece as tabelas padronizadas para fins da divulgação do Relatório de Riscos e Oportunidades Sociais, Ambientais e Climáticas (Relatório GRSAC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=153"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-15"
 ementa: "Estabelece as tabelas padronizadas para fins da divulgação do Relatório de Riscos e Oportunidades Sociais, Ambientais e Climáticas (Relatório GRSAC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=153"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 153
 

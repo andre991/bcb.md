@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2771"
+id: "bcb:comunicado:2771"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2771"
 titulo: "COMUNICADO N. 002771"
-data_publicacao: "1992-03-27"
+data: "1992-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA O VALOR DA UNIDADE PADRAO DE CAPITAL (UPC) PARA O PERIODO DE ABRIL A JUNHO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2771"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-03-27"
 ementa: "DIVULGA O VALOR DA UNIDADE PADRAO DE CAPITAL (UPC) PARA O PERIODO DE ABRIL A JUNHO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2771"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002771
 

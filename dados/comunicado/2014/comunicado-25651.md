@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25651"
+id: "bcb:comunicado:25651"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25651"
 titulo: "Comunicado Nº 25.651"
-data_publicacao: "2014-04-15"
+data: "2014-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão da Região de Umuarama - SICOOB ARENITO"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25651"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-15"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão da Região de Umuarama - SICOOB ARENITO"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25651"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.651
 

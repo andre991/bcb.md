@@ -1,15 +1,20 @@
 ---
-id: "circular-3403"
+id: "bcb:circular:3403"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3403"
 titulo: "Circular Nº 3.403"
-data_publicacao: "2008-08-28"
+data: "2008-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Anexo à Circular nº 3.327, de 2006, que relaciona os títulos e subtitulos contábeis utilizados como base de cálculo das contribuições ao Fundo Garantidor de Créditos (FGC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3403"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-08-28"
 ementa: "Altera o Anexo à Circular nº 3.327, de 2006, que relaciona os títulos e subtitulos contábeis utilizados como base de cálculo das contribuições ao Fundo Garantidor de Créditos (FGC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3403"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.403
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14511"
+id: "bcb:comunicado:14511"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14511"
 titulo: "COMUNICADO N. 014511"
-data_publicacao: "2006-05-18"
+data: "2006-05-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 17 de maio de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14511"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-05-18"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 17 de maio de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14511"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014511
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12731"
+id: "bcb:comunicado:12731"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12731"
 titulo: "COMUNICADO N. 012731"
-data_publicacao: "2004-12-07"
+data: "2004-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de participação do controle societário do Banco Induscred de Investimentos S/A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12731"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-07"
 ementa: "Divulga Declaração de Propósito de participação do controle societário do Banco Induscred de Investimentos S/A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12731"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012731
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3541"
+id: "bcb:circular:3541"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3541"
 titulo: "Circular Nº 3.541"
-data_publicacao: "2011-06-24"
+data: "2011-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.298, de 1º de novembro de 2005, e o seu anexo Regulamento da Custódia de Numerário do Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3541"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-24"
 ementa: "Altera a Circular nº 3.298, de 1º de novembro de 2005, e o seu anexo Regulamento da Custódia de Numerário do Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3541"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.541
 

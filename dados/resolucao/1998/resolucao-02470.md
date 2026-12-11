@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2470"
+id: "bcb:resolucao:2470"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2470"
 titulo: "Resolução Nº 2.470"
-data_publicacao: "1998-02-19"
+data: "1998-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de Empréstimo do Governo Federal Sem Opção de Venda (EGF/SOV) relativo a algodão em pluma, ao amparo de Recursos Obrigatórios MCR 6-2)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2470"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-02-19"
 ementa: "Dispõe sobre concessão de Empréstimo do Governo Federal Sem Opção de Venda (EGF/SOV) relativo a algodão em pluma, ao amparo de Recursos Obrigatórios MCR 6-2)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2470"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.470
 

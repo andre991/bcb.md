@@ -1,15 +1,20 @@
 ---
-id: "circular-1702"
+id: "bcb:circular:1702"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1702"
 titulo: "Circular Nº 1.702"
-data_publicacao: "1990-05-02"
+data: "1990-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - PROCEDIMENTOS COM RELACAO AO DEMONSTRATIVO ANEXO A CIRCULAR 1687, DE 20/04/90 - TAXA MEDIA DIARIA SOBRE OS CUSTOS FINANCEIROS DECORRENTES DE DEFICIENCIAS DE RECOLHIMENTO APRESENTADAS NO SALDO DA CONTA DEP MP 168/90 - RESERVAS BANCARIAS - EM ESPECIE (6110.01.10-6) - ARTIGO 2 DA CIRCULAR 1663, 11/04/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1702"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-02"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - PROCEDIMENTOS COM RELACAO AO DEMONSTRATIVO ANEXO A CIRCULAR 1687, DE 20/04/90 - TAXA MEDIA DIARIA SOBRE OS CUSTOS FINANCEIROS DECORRENTES DE DEFICIENCIAS DE RECOLHIMENTO APRESENTADAS NO SALDO DA CONTA DEP MP 168/90 - RESERVAS BANCARIAS - EM ESPECIE (6110.01.10-6) - ARTIGO 2 DA CIRCULAR 1663, 11/04/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1702"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.702
 

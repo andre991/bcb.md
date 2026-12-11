@@ -1,15 +1,20 @@
 ---
-id: "circular-1617"
+id: "bcb:circular:1617"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1617"
 titulo: "Circular Nº 1.617"
-data_publicacao: "1990-03-22"
+data: "1990-03-22"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - PAGAMENTO DE EMPREGADOS - CONVERSAO ADICIONAL DE CRUZEIROS PARA PAGAMENTO DE QUE TRATA A PORTARIA DA MINISTRA DE ESTADO DA ECONOMIA, FAZENDA E PLANEJAMENTO, NUMERO 058, DE 18/03/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1617"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-22"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - PAGAMENTO DE EMPREGADOS - CONVERSAO ADICIONAL DE CRUZEIROS PARA PAGAMENTO DE QUE TRATA A PORTARIA DA MINISTRA DE ESTADO DA ECONOMIA, FAZENDA E PLANEJAMENTO, NUMERO 058, DE 18/03/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1617"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.617
 

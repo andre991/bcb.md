@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4761"
+id: "bcb:comunicado:4761"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4761"
 titulo: "COMUNICADO N. 004761"
-data_publicacao: "1995-09-05"
+data: "1995-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga para 06.09.95 o prazo de remes- sa de informacoes relativas aos diversos recolhimentos compulsorios, do periodo de calculo de 28.08 a 01.09.95."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4761"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-05"
 ementa: "Prorroga para 06.09.95 o prazo de remes- sa de informacoes relativas aos diversos recolhimentos compulsorios, do periodo de calculo de 28.08 a 01.09.95."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4761"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004761
 

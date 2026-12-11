@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25375"
+id: "bcb:comunicado:25375"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25375"
 titulo: "Comunicado Nº 25.375"
-data_publicacao: "2014-03-06"
+data: "2014-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na BMW Financeira S.A. - Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25375"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-03-06"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na BMW Financeira S.A. - Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25375"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.375
 

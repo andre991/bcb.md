@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2655"
+id: "bcb:resolucao:2655"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2655"
 titulo: "Resolução Nº 2.655"
-data_publicacao: "1999-10-05"
+data: "1999-10-05"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a aplicação de recursos do Fundo de Participação PIS-PASEP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2655"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-05"
 ementa: "Dispõe sobre a aplicação de recursos do Fundo de Participação PIS-PASEP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2655"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.655
 

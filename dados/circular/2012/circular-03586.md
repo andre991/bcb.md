@@ -1,15 +1,20 @@
 ---
-id: "circular-3586"
+id: "bcb:circular:3586"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3586"
 titulo: "Circular Nº 3.586"
-data_publicacao: "2012-03-19"
+data: "2012-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.573, de 23 de janeiro de 2012, que dispõe sobre a dedução de valor vinculado a financiamentos de crédito rural de custeio agrícola para fins de cumprimento da exigibilidade de recolhimento compulsório sobre recursos à vista."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3586"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-19"
 ementa: "Altera a Circular nº 3.573, de 23 de janeiro de 2012, que dispõe sobre a dedução de valor vinculado a financiamentos de crédito rural de custeio agrícola para fins de cumprimento da exigibilidade de recolhimento compulsório sobre recursos à vista."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3586"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.586
 

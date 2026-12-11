@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12150"
+id: "bcb:comunicado:12150"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12150"
 titulo: "COMUNICADO N. 012150"
-data_publicacao: "2004-05-13"
+data: "2004-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Citibank S.A., na Citibank Companhia Hipotecária, na Citibank Corretora de Câmbio, Títulos e Valores Mobiliários S.A., na Citibank Distribuidora de Títulos e Valores Mobiliários S.A. e na Citibank Leasing S.A. Arrendamento Mercantil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12150"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-05-13"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Citibank S.A., na Citibank Companhia Hipotecária, na Citibank Corretora de Câmbio, Títulos e Valores Mobiliários S.A., na Citibank Distribuidora de Títulos e Valores Mobiliários S.A. e na Citibank Leasing S.A. Arrendamento Mercantil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12150"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012150
 

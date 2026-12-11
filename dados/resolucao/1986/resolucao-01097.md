@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1097"
+id: "bcb:resolucao:1097"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1097"
 titulo: "Resolução Nº 1.097"
-data_publicacao: "1986-02-28"
+data: "1986-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "MANUTENCAO DA FORMA DE CALCULO E COBRANCA DOS ENCARGOS INCIDENTES EM OPERACOES REALIZADAS SOB A EGIDE DA RESOLUCAO 695, DE 07/06/81, A PARTIR DO ANO 1986. EXCLUSAO DA OBRIGATORIEDADE DE QUE TRATA O ITEM I DO CITADO NORMATIVO OS ESTABELECIMENTOS BANCARIOS DE PEQUENO E MEDIO PORTE. MINUTAS DE RESOLUCAO E CIRCULAR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1097"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-02-28"
 ementa: "MANUTENCAO DA FORMA DE CALCULO E COBRANCA DOS ENCARGOS INCIDENTES EM OPERACOES REALIZADAS SOB A EGIDE DA RESOLUCAO 695, DE 07/06/81, A PARTIR DO ANO 1986. EXCLUSAO DA OBRIGATORIEDADE DE QUE TRATA O ITEM I DO CITADO NORMATIVO OS ESTABELECIMENTOS BANCARIOS DE PEQUENO E MEDIO PORTE. MINUTAS DE RESOLUCAO E CIRCULAR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1097"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.097
 

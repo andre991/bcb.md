@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31253"
+id: "bcb:comunicado:31253"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31253"
 titulo: "Comunicado N° 31.253"
-data_publicacao: "2017-10-03"
+data: "2017-10-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da BBM Administração de Recursos Distribuidora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31253"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-10-03"
 ementa: "Divulga Declaração de Propósito de responsabilidade da BBM Administração de Recursos Distribuidora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31253"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.253
 

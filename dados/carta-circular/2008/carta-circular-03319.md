@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3319"
+id: "bcb:carta-circular:3319"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3319"
 titulo: "Carta Circular Nº 3.319"
-data_publicacao: "2008-05-07"
+data: "2008-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Manual do Declarante de Capitais Brasileiros no Exterior Data-Base 2007"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3319"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-07"
 ementa: "Divulga o Manual do Declarante de Capitais Brasileiros no Exterior Data-Base 2007"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3319"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.319
 

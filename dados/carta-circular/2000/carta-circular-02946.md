@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2946"
+id: "bcb:carta-circular:2946"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2946"
 titulo: "Carta Circular Nº 2.946"
-data_publicacao: "2000-12-01"
+data: "2000-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE A REMESSA DAS INFORMACOES RELATIVAS A CIRCULAR N. 3.004, DE 2000."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2946"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-01"
 ementa: "ESCLARECE SOBRE A REMESSA DAS INFORMACOES RELATIVAS A CIRCULAR N. 3.004, DE 2000."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2946"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.946
 

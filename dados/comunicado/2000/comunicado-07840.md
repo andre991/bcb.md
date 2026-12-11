@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7840"
+id: "bcb:comunicado:7840"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7840"
 titulo: "COMUNICADO N. 007840"
-data_publicacao: "2000-09-12"
+data: "2000-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Orbival Corretora de Cambio e Valores Mobiliarios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7840"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-09-12"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Orbival Corretora de Cambio e Valores Mobiliarios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7840"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007840
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6300"
+id: "bcb:comunicado:6300"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6300"
 titulo: "COMUNICADO N. 006300"
-data_publicacao: "1998-08-05"
+data: "1998-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica o desimpedimento para prestar servicos para o Programa de Garantia da Atividade Agropecuaria -PROAGRO, na forma do MCR 7-9-13."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6300"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-05"
 ementa: "Comunica o desimpedimento para prestar servicos para o Programa de Garantia da Atividade Agropecuaria -PROAGRO, na forma do MCR 7-9-13."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6300"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006300
 

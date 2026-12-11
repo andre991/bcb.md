@@ -1,15 +1,20 @@
 ---
-id: "circular-406"
+id: "bcb:circular:406"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "406"
 titulo: "Circular Nº 406"
-data_publicacao: "1978-11-27"
+data: "1978-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO CONTABIL DOS BANCOS DE INVESTIMENTOS (COBIN)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=406"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-11-27"
 ementa: "PLANO CONTABIL DOS BANCOS DE INVESTIMENTOS (COBIN)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=406"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 406
 

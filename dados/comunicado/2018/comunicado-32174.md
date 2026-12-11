@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32174"
+id: "bcb:comunicado:32174"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32174"
 titulo: "Comunicado N° 32.174"
-data_publicacao: "2018-06-14"
+data: "2018-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Mirae Asset Wealth Management (Brazil) Corretora De Câmbio, Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32174"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-06-14"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Mirae Asset Wealth Management (Brazil) Corretora De Câmbio, Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32174"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.174
 

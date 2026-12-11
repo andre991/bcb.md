@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9124"
+id: "bcb:comunicado:9124"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9124"
 titulo: "COMUNICADO N. 009124"
-data_publicacao: "2001-12-21"
+data: "2001-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "CANCELAMENTO DO BOLETIM - 4029 21/12/2001 - 17:59 - FECHAMENTO DIVULGADO PELA TRANSAÇÃO PTAX 800"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9124"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-12-21"
 ementa: "CANCELAMENTO DO BOLETIM - 4029 21/12/2001 - 17:59 - FECHAMENTO DIVULGADO PELA TRANSAÇÃO PTAX 800"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9124"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009124
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3177"
+id: "bcb:comunicado:3177"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3177"
 titulo: "COMUNICADO N. 003177"
-data_publicacao: "1993-02-02"
+data: "1993-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA O FATOR DIARIO DE REMUNERACAO DOS SALDOS DAS CONTAS DE DEPOSITO ESPE- CIAL REMUNERADO DECORRENTES DA CONVER- SAO DE QUE TRATA A CIRCULAR N. 2.001, DE 06.08.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3177"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-02-02"
 ementa: "DIVULGA O FATOR DIARIO DE REMUNERACAO DOS SALDOS DAS CONTAS DE DEPOSITO ESPE- CIAL REMUNERADO DECORRENTES DA CONVER- SAO DE QUE TRATA A CIRCULAR N. 2.001, DE 06.08.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3177"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003177
 

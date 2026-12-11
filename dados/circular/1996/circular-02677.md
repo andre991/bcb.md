@@ -1,15 +1,20 @@
 ---
-id: "circular-2677"
+id: "bcb:circular:2677"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2677"
 titulo: "Circular Nº 2.677"
-data_publicacao: "1996-04-10"
+data: "1996-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos e condições para abertura, movimentação e cadastramento no SISBACEN de contas em moeda nacional tituladas por pessoas físicas ou jurídicas domiciliadas ou com sede no exterior e dispõe sobre as transferências internacionais em reais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2677"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-04-10"
 ementa: "Estabelece procedimentos e condições para abertura, movimentação e cadastramento no SISBACEN de contas em moeda nacional tituladas por pessoas físicas ou jurídicas domiciliadas ou com sede no exterior e dispõe sobre as transferências internacionais em reais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2677"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.677
 

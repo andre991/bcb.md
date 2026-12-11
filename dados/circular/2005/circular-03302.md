@@ -1,15 +1,20 @@
 ---
-id: "circular-3302"
+id: "bcb:circular:3302"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3302"
 titulo: "Circular Nº 3.302"
-data_publicacao: "2005-12-15"
+data: "2005-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o capítulo 2 do título 1 do Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI), que trata dos agentes do mercado."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3302"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-12-15"
 ementa: "Altera o capítulo 2 do título 1 do Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI), que trata dos agentes do mercado."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3302"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.302
 

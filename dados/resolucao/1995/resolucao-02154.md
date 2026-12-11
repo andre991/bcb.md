@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2154"
+id: "bcb:resolucao:2154"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2154"
 titulo: "Resolução Nº 2.154"
-data_publicacao: "1995-04-27"
+data: "1995-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Veda a realização de operações de crédito garantidas com cheques, de desconto de cheques e de custódia desses documentos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2154"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-04-27"
 ementa: "Veda a realização de operações de crédito garantidas com cheques, de desconto de cheques e de custódia desses documentos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2154"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.154
 

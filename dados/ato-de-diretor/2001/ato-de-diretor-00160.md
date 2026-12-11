@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-160"
+id: "bcb:ato-de-diretor:160"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "160"
 titulo: "ATO-DE-DIRETOR N. 000160"
-data_publicacao: "2001-05-03"
+data: "2001-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO na empresa MAPPIN ADMINISTRADORA DE CONSORCIO S/C LTDA. - em liquidacao extrajudicial - (CNPJ 59.584.888/0001-08), com sede em Barueri (SP), COMISSAO composta por ROBERTO FLAVIO ALVES CORDEIRO (matricula 8.651.728-7), na funcao de Presidente, DILSON CARVALHO DA CUNHA FILHO (matricula 2.429.104-8), na funcao de Relator, e ARTHUR COX VILLELA (matricula 1.362.840-2), como Secretario, todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=160"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-05-03"
 ementa: "nomear, para proceder a INQUERITO na empresa MAPPIN ADMINISTRADORA DE CONSORCIO S/C LTDA. - em liquidacao extrajudicial - (CNPJ 59.584.888/0001-08), com sede em Barueri (SP), COMISSAO composta por ROBERTO FLAVIO ALVES CORDEIRO (matricula 8.651.728-7), na funcao de Presidente, DILSON CARVALHO DA CUNHA FILHO (matricula 2.429.104-8), na funcao de Relator, e ARTHUR COX VILLELA (matricula 1.362.840-2), como Secretario, todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=160"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000160
 

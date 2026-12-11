@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-452"
+id: "bcb:ato-do-presidente:452"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "452"
 titulo: "ATO-PRESI N. 000452"
-data_publicacao: "1996-01-03"
+data: "1996-01-03"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. ZENOBIO LINS ARAGAO das funcoes de liquidante da BANDERN CREDITO, FINANCIAMENTO E INVESTIMEN- TO S.A., em liquidacao extrajudicial e com sede em Natal (RN);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=452"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-03"
 ementa: "I - dispensar o Sr. ZENOBIO LINS ARAGAO das funcoes de liquidante da BANDERN CREDITO, FINANCIAMENTO E INVESTIMEN- TO S.A., em liquidacao extrajudicial e com sede em Natal (RN);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=452"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000452
 

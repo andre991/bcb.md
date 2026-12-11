@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42174"
+id: "bcb:comunicado:42174"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42174"
 titulo: "Comunicado N° 42.174"
-data_publicacao: "2024-09-23"
+data: "2024-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o lançamento da moeda comemorativa bimetálica, alusiva aos 30 anos do Real."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42174"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-23"
 ementa: "Divulga o lançamento da moeda comemorativa bimetálica, alusiva aos 30 anos do Real."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42174"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.174
 

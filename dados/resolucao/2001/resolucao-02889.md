@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2889"
+id: "bcb:resolucao:2889"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2889"
 titulo: "Resolução Nº 2.889"
-data_publicacao: "2001-09-26"
+data: "2001-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Define a Taxa de Juros de Longo Prazo (TJLP) para o último trimestre de 2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2889"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-09-26"
 ementa: "Define a Taxa de Juros de Longo Prazo (TJLP) para o último trimestre de 2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2889"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.889
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3409"
+id: "bcb:carta-circular:3409"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3409"
 titulo: "Carta Circular Nº 3.409"
-data_publicacao: "2009-08-12"
+data: "2009-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga instruções para as comunicações previstas nos artigos 12 e 13 da Circular nº 3.461, de 24 de julho de 2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3409"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-08-12"
 ementa: "Divulga instruções para as comunicações previstas nos artigos 12 e 13 da Circular nº 3.461, de 24 de julho de 2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3409"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.409
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24886"
+id: "bcb:comunicado:24886"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24886"
 titulo: "Comunicado Nº 24.886"
-data_publicacao: "2013-11-27"
+data: "2013-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à transferência de controle societário e de pretendentes a cargos de administração na Múltipla Crédito, Financiamento e Investimento S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24886"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-11-27"
 ementa: "Divulga Declaração de Propósito relativa à transferência de controle societário e de pretendentes a cargos de administração na Múltipla Crédito, Financiamento e Investimento S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24886"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.886
 

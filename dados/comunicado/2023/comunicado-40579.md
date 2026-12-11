@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40579"
+id: "bcb:comunicado:40579"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40579"
 titulo: "Comunicado N° 40.579"
-data_publicacao: "2023-08-24"
+data: "2023-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga designação de substituto de liquidante, por motivo de afastamento temporário do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40579"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-08-24"
 ementa: "Divulga designação de substituto de liquidante, por motivo de afastamento temporário do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40579"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.579
 

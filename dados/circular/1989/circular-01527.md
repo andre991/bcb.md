@@ -1,15 +1,20 @@
 ---
-id: "circular-1527"
+id: "bcb:circular:1527"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1527"
 titulo: "Circular Nº 1.527"
-data_publicacao: "1989-08-14"
+data: "1989-08-14"
 orgao: "Banco Central do Brasil"
+resumo: "Promove alterações no COSIF e no COCAM, referentes a adiantamentos em contrato de câmbio e em moeda estrangeira."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1527"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-08-14"
 ementa: "Promove alterações no COSIF e no COCAM, referentes a adiantamentos em contrato de câmbio e em moeda estrangeira."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1527"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.527
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3292"
+id: "bcb:comunicado:3292"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3292"
 titulo: "COMUNICADO N. 003292"
-data_publicacao: "1993-04-28"
+data: "1993-04-28"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3292"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-04-28"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3292"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003292
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-608"
+id: "bcb:resolucao:608"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "608"
 titulo: "Resolução Nº 608"
-data_publicacao: "1980-04-02"
+data: "1980-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "CUSTEIO DE LAVOURAS DESTINADAS A PRODUCAO DE ALCOOL SERA ATENDIDO COM OS RECURSOS NORMAIS DAS INSTITUICOESFINANCEIRAS, FICANDO EXCLUIDO DO PROGRAMA NACIONAL DO ALCOOL (PROALCOOL) - REVISAO REGULAMENTO DO PROALCOOL - OS ENCARGOS FINANCEIROS APLICADOS AOS FINANCIAMENTOS SERAO OS FIXADOS PELA RESOLUCAO 590, DE 07/12/79 E PELAS NORMAS COMPLEMENTARES EM VIGOR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=608"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-04-02"
 ementa: "CUSTEIO DE LAVOURAS DESTINADAS A PRODUCAO DE ALCOOL SERA ATENDIDO COM OS RECURSOS NORMAIS DAS INSTITUICOESFINANCEIRAS, FICANDO EXCLUIDO DO PROGRAMA NACIONAL DO ALCOOL (PROALCOOL) - REVISAO REGULAMENTO DO PROALCOOL - OS ENCARGOS FINANCEIROS APLICADOS AOS FINANCIAMENTOS SERAO OS FIXADOS PELA RESOLUCAO 590, DE 07/12/79 E PELAS NORMAS COMPLEMENTARES EM VIGOR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=608"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 608
 

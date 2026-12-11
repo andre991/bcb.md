@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27274"
+id: "bcb:comunicado:27274"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27274"
 titulo: "Comunicado Nº 27.274"
-data_publicacao: "2015-02-19"
+data: "2015-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar a autorização para funcionamento da Cooperativa de Crédito Caixeiral do Crato Ltda., em consonância com o disposto no inciso III e parágrafo único do artigo 40 da Resolução nº 3.859, de 27 de maio de 2010."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27274"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-02-19"
 ementa: "Divulga intenção de cancelar a autorização para funcionamento da Cooperativa de Crédito Caixeiral do Crato Ltda., em consonância com o disposto no inciso III e parágrafo único do artigo 40 da Resolução nº 3.859, de 27 de maio de 2010."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27274"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.274
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3419"
+id: "bcb:comunicado:3419"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3419"
 titulo: "COMUNICADO N. 003419"
-data_publicacao: "1993-07-21"
+data: "1993-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA A SUSPENSAO DO IMPEDIMENTO PA- RA A PRATICA DE OPERACOES DE CREDITO RURAL E AGROINDUSTRIAL, NA FORMA DO MCR 1-6-12 E MCA 1-4-12."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3419"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-21"
 ementa: "COMUNICA A SUSPENSAO DO IMPEDIMENTO PA- RA A PRATICA DE OPERACOES DE CREDITO RURAL E AGROINDUSTRIAL, NA FORMA DO MCR 1-6-12 E MCA 1-4-12."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3419"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003419
 

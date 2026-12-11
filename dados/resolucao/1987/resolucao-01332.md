@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1332"
+id: "bcb:resolucao:1332"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1332"
 titulo: "Resolução Nº 1.332"
-data_publicacao: "1987-06-09"
+data: "1987-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "IOF - IMPORTACAO DE MINERIO CONCENTRADO DE CHUMBO - PROPOE QUE SEJA AUTORIZADA A MANUTENCAO EM ZERO DA ALIQUOTA SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULO E VALORES MOBILIARIOS (IOF), INCIDENTE NAS OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE 30 MIL TONELADAS DE MINERIO CONCENTRADO DE CHUMBO, DESDE QUE DESEMBARACADAS ATE 31/12/1987."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1332"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-06-09"
 ementa: "IOF - IMPORTACAO DE MINERIO CONCENTRADO DE CHUMBO - PROPOE QUE SEJA AUTORIZADA A MANUTENCAO EM ZERO DA ALIQUOTA SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULO E VALORES MOBILIARIOS (IOF), INCIDENTE NAS OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE 30 MIL TONELADAS DE MINERIO CONCENTRADO DE CHUMBO, DESDE QUE DESEMBARACADAS ATE 31/12/1987."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1332"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.332
 

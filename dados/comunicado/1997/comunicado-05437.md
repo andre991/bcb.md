@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5437"
+id: "bcb:comunicado:5437"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5437"
 titulo: "COMUNICADO N. 005437"
-data_publicacao: "1997-01-03"
+data: "1997-01-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 31 de dezembro de 1996 e 01 e 02 janeiro de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5437"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-03"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 31 de dezembro de 1996 e 01 e 02 janeiro de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5437"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005437
 

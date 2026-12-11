@@ -1,15 +1,20 @@
 ---
-id: "circular-1647"
+id: "bcb:circular:1647"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1647"
 titulo: "Circular Nº 1.647"
-data_publicacao: "1990-04-03"
+data: "1990-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - INSTITUICAO NO BANCO CENTRAL DO BRASIL DE LINHA ESPECIAL DE CREDITO, DESTINADA A SUPRIR A CAIXA ECONOMICA FEDERAL DOS RECURSOS DO FUNDO DE GARANTIA POR TEMPO DE SERVICO, RELATIVOS AO PERIODO DE 19 A 30/03/90, POR CONTA DE CONTRATOS DE FINANCIAMENTOS HABITACIONAIS, EFETUADOS PELA CAIXA ECONOMICA FEDERAL, FIRMADOS ATE 15/03/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1647"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-03"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - INSTITUICAO NO BANCO CENTRAL DO BRASIL DE LINHA ESPECIAL DE CREDITO, DESTINADA A SUPRIR A CAIXA ECONOMICA FEDERAL DOS RECURSOS DO FUNDO DE GARANTIA POR TEMPO DE SERVICO, RELATIVOS AO PERIODO DE 19 A 30/03/90, POR CONTA DE CONTRATOS DE FINANCIAMENTOS HABITACIONAIS, EFETUADOS PELA CAIXA ECONOMICA FEDERAL, FIRMADOS ATE 15/03/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1647"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.647
 

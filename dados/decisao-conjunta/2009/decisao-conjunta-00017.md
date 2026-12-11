@@ -1,15 +1,20 @@
 ---
-id: "decisao-conjunta-17"
+id: "bcb:decisao-conjunta:17"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Decisão Conjunta"
 numero: "17"
 titulo: "DECISAO-CONJUNTA N. 000017"
-data_publicacao: "2009-03-03"
+data: "2009-03-03"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza as sociedades distribuidoras de títulos e valores mobiliários a operar diretamente nos ambientes e sistemas de negociação dos mercados organizados de bolsa de valores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Decis%C3%A3o%20Conjunta&numero=17"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-03"
 ementa: "Autoriza as sociedades distribuidoras de títulos e valores mobiliários a operar diretamente nos ambientes e sistemas de negociação dos mercados organizados de bolsa de valores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Decis%C3%A3o%20Conjunta&numero=17"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # DECISAO-CONJUNTA N. 000017
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2395"
+id: "bcb:circular:2395"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2395"
 titulo: "Circular Nº 2.395"
-data_publicacao: "1993-12-22"
+data: "1993-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o financiamento de material de construção no direcionamento dos depósitos de poupança destinados a financiamentos habitacionais e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2395"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-22"
 ementa: "Dispõe sobre o financiamento de material de construção no direcionamento dos depósitos de poupança destinados a financiamentos habitacionais e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2395"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.395
 

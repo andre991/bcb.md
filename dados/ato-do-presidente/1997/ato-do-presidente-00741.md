@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-741"
+id: "bcb:ato-do-presidente:741"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "741"
 titulo: "ATO-PRESI N. 000741"
-data_publicacao: "1997-09-23"
+data: "1997-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a pedido, o Sr. RAIMUNDO NONATO DE FA- RIAS das funcoes de liquidante das empresas BANCO COMERCIAL BANCESA S.A. (CGC N. 07.814.999/0001-51) e BANCESA - CORRETORA DE CAMBIO TI- TULOS E VALORES MOBILIARIOS LTDA. (CGC N. 05.351.887/0001-86), ambas em liquidacao extrajudicial, com sede em Fortaleza (CE);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=741"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-23"
 ementa: "I - dispensar, a pedido, o Sr. RAIMUNDO NONATO DE FA- RIAS das funcoes de liquidante das empresas BANCO COMERCIAL BANCESA S.A. (CGC N. 07.814.999/0001-51) e BANCESA - CORRETORA DE CAMBIO TI- TULOS E VALORES MOBILIARIOS LTDA. (CGC N. 05.351.887/0001-86), ambas em liquidacao extrajudicial, com sede em Fortaleza (CE);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=741"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000741
 

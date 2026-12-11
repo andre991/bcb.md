@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26914"
+id: "bcb:comunicado:26914"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26914"
 titulo: "Comunicado Nº 26.914"
-data_publicacao: "2014-12-12"
+data: "2014-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a publicação de nova versão do Catálogo de Serviços do SFN e as alterações no Dicionário de Domínios e na Relação de Códigos de Erros."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26914"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-12"
 ementa: "Comunica a publicação de nova versão do Catálogo de Serviços do SFN e as alterações no Dicionário de Domínios e na Relação de Códigos de Erros."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26914"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.914
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10533"
+id: "bcb:comunicado:10533"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10533"
 titulo: "COMUNICADO N. 010533"
-data_publicacao: "2002-12-17"
+data: "2002-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA RESULTADO DO LEILÃO DE VENDA CONJUGADO COM LEILÃO DE COM- PRA DE MOEDA ESTRANGEIRA NO MERCADO INTERBANCÁRIO DE CÂMBIO"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10533"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-17"
 ementa: "DIVULGA RESULTADO DO LEILÃO DE VENDA CONJUGADO COM LEILÃO DE COM- PRA DE MOEDA ESTRANGEIRA NO MERCADO INTERBANCÁRIO DE CÂMBIO"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10533"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010533
 

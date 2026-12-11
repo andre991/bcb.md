@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3727"
+id: "bcb:comunicado:3727"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3727"
 titulo: "COMUNICADO N. 003727"
-data_publicacao: "1994-02-10"
+data: "1994-02-10"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3727"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-02-10"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3727"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003727
 

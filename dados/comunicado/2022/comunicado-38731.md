@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38731"
+id: "bcb:comunicado:38731"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38731"
 titulo: "Comunicado N° 38.731"
-data_publicacao: "2022-06-03"
+data: "2022-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração dos procedimentos e o adiamento de prazos para a versão 5.04, ordinária, do Catálogo de Serviços do SFN."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38731"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-06-03"
 ementa: "Comunica a alteração dos procedimentos e o adiamento de prazos para a versão 5.04, ordinária, do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38731"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.731
 

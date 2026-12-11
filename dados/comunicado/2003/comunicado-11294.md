@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11294"
+id: "bcb:comunicado:11294"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11294"
 titulo: "COMUNICADO N. 011294"
-data_publicacao: "2003-08-07"
+data: "2003-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relação de novos códigos de Programas para registro de operações de crédito rural no RECOR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11294"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-08-07"
 ementa: "Divulga relação de novos códigos de Programas para registro de operações de crédito rural no RECOR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11294"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011294
 

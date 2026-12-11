@@ -1,15 +1,20 @@
 ---
-id: "circular-1877"
+id: "bcb:circular:1877"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1877"
 titulo: "Circular Nº 1.877"
-data_publicacao: "1991-01-04"
+data: "1991-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "ASSISTENCIA FINANCEIRA E RESERVAS BANCARIAS - ALTERACAO DE INDEXADOR PARA FINS DE FIXACAO DE ENCARGOS FINANCEIROS E COBRANCA DE CUSTOS/ PENAS SOBRE DEFICIENCIAS APRESENTADAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1877"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-01-04"
 ementa: "ASSISTENCIA FINANCEIRA E RESERVAS BANCARIAS - ALTERACAO DE INDEXADOR PARA FINS DE FIXACAO DE ENCARGOS FINANCEIROS E COBRANCA DE CUSTOS/ PENAS SOBRE DEFICIENCIAS APRESENTADAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1877"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.877
 

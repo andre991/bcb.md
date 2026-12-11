@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23026"
+id: "bcb:comunicado:23026"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23026"
 titulo: "Comunicado Nº 23.026"
-data_publicacao: "2012-10-10"
+data: "2012-10-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Boa Esperança Ltda. -Sicoob Belcredi, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23026"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-10-10"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Boa Esperança Ltda. -Sicoob Belcredi, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23026"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.026
 

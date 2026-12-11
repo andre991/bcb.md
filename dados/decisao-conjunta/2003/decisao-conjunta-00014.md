@@ -1,15 +1,20 @@
 ---
-id: "decisao-conjunta-14"
+id: "bcb:decisao-conjunta:14"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Decisão Conjunta"
 numero: "14"
 titulo: "DECISAO-CONJUNTA N. 000014"
-data_publicacao: "2003-03-20"
+data: "2003-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o credenciamento de instituições para operarem, no mercado de títulos públicos e no de derivativos, com o Banco Central do Brasil e com a Secretaria do Tesouro Nacional."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Decis%C3%A3o%20Conjunta&numero=14"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-03-20"
 ementa: "Dispõe sobre o credenciamento de instituições para operarem, no mercado de títulos públicos e no de derivativos, com o Banco Central do Brasil e com a Secretaria do Tesouro Nacional."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Decis%C3%A3o%20Conjunta&numero=14"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # DECISAO-CONJUNTA N. 000014
 

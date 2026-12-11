@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3667"
+id: "bcb:carta-circular:3667"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3667"
 titulo: "Carta Circular Nº 3.667"
-data_publicacao: "2014-08-01"
+data: "2014-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a identificação do responsável por menor sob acolhimento institucional ou familiar, para fins de abertura de contas de depósitos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3667"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-08-01"
 ementa: "Esclarece sobre a identificação do responsável por menor sob acolhimento institucional ou familiar, para fins de abertura de contas de depósitos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3667"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.667
 

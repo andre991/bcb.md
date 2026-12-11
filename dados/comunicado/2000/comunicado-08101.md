@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8101"
+id: "bcb:comunicado:8101"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8101"
 titulo: "COMUNICADO N. 008101"
-data_publicacao: "2000-12-26"
+data: "2000-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento do inquerito procedido na empresa Lavra Distribuidora de Titulos e Valores Mobiliarios S.A. - Em Liquidacao Extrajudicial, e a permanencia do gravame da indisponibilidade sobre os bens dos controladores e ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8101"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-26"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento do inquerito procedido na empresa Lavra Distribuidora de Titulos e Valores Mobiliarios S.A. - Em Liquidacao Extrajudicial, e a permanencia do gravame da indisponibilidade sobre os bens dos controladores e ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8101"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008101
 

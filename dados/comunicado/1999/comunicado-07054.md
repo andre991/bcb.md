@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7054"
+id: "bcb:comunicado:7054"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7054"
 titulo: "COMUNICADO N. 007054"
-data_publicacao: "1999-11-12"
+data: "1999-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de proposito de pretendentes a cargo de administracao no Banco Santos S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7054"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-12"
 ementa: "Divulga Declaracao de proposito de pretendentes a cargo de administracao no Banco Santos S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7054"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007054
 

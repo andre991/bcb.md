@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-494"
+id: "bcb:ato-de-diretor:494"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "494"
 titulo: "Ato de Diretor Nº 494"
-data_publicacao: "2013-07-12"
+data: "2013-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "Nomeia Comissão de Inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=494"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-07-12"
 ementa: "Nomeia Comissão de Inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=494"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor Nº 494
 

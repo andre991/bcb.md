@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3657"
+id: "bcb:carta-circular:3657"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3657"
 titulo: "Carta Circular Nº 3.657"
-data_publicacao: "2014-05-02"
+data: "2014-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga modelos de documentos necessários à instrução de processos de constituição, autorização para funcionamento, alteração de controle societário, aquisição de participação qualificada, expansão de participação qualificada, fusão, cisão ou incorporação, transformação societária, cancelamento da autorização para funcionamento, eleição para cargos de administração, autorização para atuar em nova modalidade, cancelamento da autorização para operar em modalidade autorizada, alteração do valor do capital social, reforma estatutária relativa à alteração da estrutura dos cargos de administração, transferência da sede social para outro município, mudança de denominação social das instituições de pagamento, bem como autorização para a prestação de serviços de pagamento, autorização para atuar em nova modalidade e cancelamento da autorização para operar em modalidade autorizada por instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, nos termos da Circular nº 3.683, de 4 de novembro de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3657"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-05-02"
 ementa: "Divulga modelos de documentos necessários à instrução de processos de constituição, autorização para funcionamento, alteração de controle societário, aquisição de participação qualificada, expansão de participação qualificada, fusão, cisão ou incorporação, transformação societária, cancelamento da autorização para funcionamento, eleição para cargos de administração, autorização para atuar em nova modalidade, cancelamento da autorização para operar em modalidade autorizada, alteração do valor do capital social, reforma estatutária relativa à alteração da estrutura dos cargos de administração, transferência da sede social para outro município, mudança de denominação social das instituições de pagamento, bem como autorização para a prestação de serviços de pagamento, autorização para atuar em nova modalidade e cancelamento da autorização para operar em modalidade autorizada por instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, nos termos da Circular nº 3.683, de 4 de novembro de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3657"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.657
 

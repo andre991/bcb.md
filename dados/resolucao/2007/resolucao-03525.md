@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3525"
+id: "bcb:resolucao:3525"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3525"
 titulo: "Resolução Nº 3.525"
-data_publicacao: "2007-12-20"
+data: "2007-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre abertura e movimentação de contas em moedas estrangeiras tituladas por sociedade seguradora, ressegurador local, ressegurador admitido ou corretora de resseguro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3525"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-12-20"
 ementa: "Dispõe sobre abertura e movimentação de contas em moedas estrangeiras tituladas por sociedade seguradora, ressegurador local, ressegurador admitido ou corretora de resseguro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3525"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.525
 

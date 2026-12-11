@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-34"
+id: "bcb:ato-do-presidente:34"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "34"
 titulo: "ATO-PRESI N. 000034"
-data_publicacao: "1994-06-21"
+data: "1994-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. HELIO GERALDO DE SOUZA das funcoes de liquidante da ECONOMIA CREDITO IMOBILIARIO S/A - ECONOMISA - Em Liquidacao Extrajudicial, com sede na cidade de Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=34"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-21"
 ementa: "I - dispensar o Sr. HELIO GERALDO DE SOUZA das funcoes de liquidante da ECONOMIA CREDITO IMOBILIARIO S/A - ECONOMISA - Em Liquidacao Extrajudicial, com sede na cidade de Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=34"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000034
 

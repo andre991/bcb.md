@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1020"
+id: "bcb:resolucao:1020"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1020"
 titulo: "Resolução Nº 1.020"
-data_publicacao: "1985-06-05"
+data: "1985-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza os bancos comerciais e os bancos de investimento a realizar aquisição, endosso e recebimento em caução de cédulas hipotecárias decorrentes de hipoteca vinculadas a operações de crédito do Sistema Financeiro da Habitação."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1020"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-06-05"
 ementa: "Autoriza os bancos comerciais e os bancos de investimento a realizar aquisição, endosso e recebimento em caução de cédulas hipotecárias decorrentes de hipoteca vinculadas a operações de crédito do Sistema Financeiro da Habitação."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1020"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.020
 

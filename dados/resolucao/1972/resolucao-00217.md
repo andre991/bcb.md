@@ -1,15 +1,20 @@
 ---
-id: "resolucao-217"
+id: "bcb:resolucao:217"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "217"
 titulo: "Resolução Nº 217"
-data_publicacao: "1972-03-23"
+data: "1972-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "ADMINISTRACAO DO MEIO CIRCULANTE - PERDA DO PODER LEGAL DAS CEDULAS DE 200 (DUZENTOS), 500 (QUINHENTOS) E 1.000 (MIL) CRUZEIROS DO ANTIGO PADRAO MONETARIO - FIXACAO DE DATA PARA RECOLHIMENTO DAS CEDULAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=217"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-03-23"
 ementa: "ADMINISTRACAO DO MEIO CIRCULANTE - PERDA DO PODER LEGAL DAS CEDULAS DE 200 (DUZENTOS), 500 (QUINHENTOS) E 1.000 (MIL) CRUZEIROS DO ANTIGO PADRAO MONETARIO - FIXACAO DE DATA PARA RECOLHIMENTO DAS CEDULAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=217"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 217
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2839"
+id: "bcb:carta-circular:2839"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2839"
 titulo: "Carta Circular Nº 2.839"
-data_publicacao: "1999-03-05"
+data: "1999-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga critérios para apuração de encargos de linhas de assistência financeira do Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2839"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-05"
 ementa: "Divulga critérios para apuração de encargos de linhas de assistência financeira do Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2839"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.839
 

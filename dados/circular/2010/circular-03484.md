@@ -1,15 +1,20 @@
 ---
-id: "circular-3484"
+id: "bcb:circular:3484"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3484"
 titulo: "Circular Nº 3.484"
-data_publicacao: "2010-02-02"
+data: "2010-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre procedimentos aplicáveis no reconhecimento, mensuração e divulgação de provisões, contingências passivas e contingências ativas pelas administradoras de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3484"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-02-02"
 ementa: "Dispõe sobre procedimentos aplicáveis no reconhecimento, mensuração e divulgação de provisões, contingências passivas e contingências ativas pelas administradoras de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3484"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.484
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2918"
+id: "bcb:circular:2918"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2918"
 titulo: "Circular Nº 2.918"
-data_publicacao: "1999-08-11"
+data: "1999-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA NACIONAL DE DESBUROCRATIZAÇÃO Elimina a exigência de emissão, impressão e guarda do \"Registro Geral de Operações de Câmbio - RGO\" e dispõe sobre a rotina de conformidade das operações de câmbio e apresentação de documentos ao Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2918"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-08-11"
 ementa: "PROGRAMA NACIONAL DE DESBUROCRATIZAÇÃO Elimina a exigência de emissão, impressão e guarda do \"Registro Geral de Operações de Câmbio - RGO\" e dispõe sobre a rotina de conformidade das operações de câmbio e apresentação de documentos ao Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2918"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.918
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2963"
+id: "bcb:resolucao:2963"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2963"
 titulo: "Resolução Nº 2.963"
-data_publicacao: "2002-05-28"
+data: "2002-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre alterações nas condições aplicáveis às operações renegociadas ao amparo das Resoluções 2.238, de 1996, 2.471, de 1998 e 2.666, de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2963"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-28"
 ementa: "Dispõe sobre alterações nas condições aplicáveis às operações renegociadas ao amparo das Resoluções 2.238, de 1996, 2.471, de 1998 e 2.666, de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2963"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.963
 

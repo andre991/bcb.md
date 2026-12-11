@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33445"
+id: "bcb:comunicado:33445"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33445"
 titulo: "Comunicado N° 33.445"
-data_publicacao: "2019-04-23"
+data: "2019-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Credito, Poupança e Investimento do Vale do Rio Pardo Sicredi Vale do Rio Pardo RS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33445"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-23"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Credito, Poupança e Investimento do Vale do Rio Pardo Sicredi Vale do Rio Pardo RS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33445"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.445
 

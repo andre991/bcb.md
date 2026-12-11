@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35875"
+id: "bcb:comunicado:35875"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35875"
 titulo: "Comunicado N° 35.875"
-data_publicacao: "2020-06-30"
+data: "2020-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o percentual e o limite máximo de taxa de juros para os contratos firmados a taxas prefixadas no âmbito do Sistema Financeiro da Habitação (SFH) com vigência em julho de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35875"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-30"
 ementa: "Divulga o percentual e o limite máximo de taxa de juros para os contratos firmados a taxas prefixadas no âmbito do Sistema Financeiro da Habitação (SFH) com vigência em julho de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35875"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.875
 

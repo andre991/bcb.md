@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5242"
+id: "bcb:resolucao-cmn:5242"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5242"
 titulo: "Resolução CMN N° 5.242"
-data_publicacao: "2025-08-22"
+data: "2025-08-22"
 orgao: "Conselho Monetário Nacional"
+resumo: "Estabelece as condições, os encargos financeiros, os prazos e as demais normas regulamentadoras das linhas de financiamento de que trata o art. 5º-A da Lei nº 9.818, de 23 de agosto de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5242"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-08-22"
 ementa: "Estabelece as condições, os encargos financeiros, os prazos e as demais normas regulamentadoras das linhas de financiamento de que trata o art. 5º-A da Lei nº 9.818, de 23 de agosto de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5242"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.242
 

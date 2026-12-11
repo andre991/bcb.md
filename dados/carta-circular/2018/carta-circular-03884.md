@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3884"
+id: "bcb:carta-circular:3884"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3884"
 titulo: "Carta Circular N° 3.884"
-data_publicacao: "2018-06-07"
+data: "2018-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "Cria campo no MCR Documento 20-2 para registro de deduções referentes ao bônus do Programa de Garantia de Preços para a Agricultura Familiar (PGPAF) e demais deduções legalmente aplicáveis."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3884"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-06-07"
 ementa: "Cria campo no MCR Documento 20-2 para registro de deduções referentes ao bônus do Programa de Garantia de Preços para a Agricultura Familiar (PGPAF) e demais deduções legalmente aplicáveis."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3884"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.884
 

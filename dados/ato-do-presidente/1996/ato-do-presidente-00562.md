@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-562"
+id: "bcb:ato-do-presidente:562"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "562"
 titulo: "ATO-PRESI N. 000562"
-data_publicacao: "1996-08-09"
+data: "1996-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do BANCO MER- CANTIL S.A. (CGC n. 10.824.993/0001-70), com sede em Recife (PE), ora sob regime de intervencao, determinado pelo Ato PRESI N. 356, de 11.08.95, publicado no D.O.U. de 15.08.95, e prorrogado pelo Ato PRE- SI N. 479, de 07.02.96, publicado no D.O.U. de 09.02.96;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=562"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-08-09"
 ementa: "I - decretar a liquidacao extrajudicial do BANCO MER- CANTIL S.A. (CGC n. 10.824.993/0001-70), com sede em Recife (PE), ora sob regime de intervencao, determinado pelo Ato PRESI N. 356, de 11.08.95, publicado no D.O.U. de 15.08.95, e prorrogado pelo Ato PRE- SI N. 479, de 07.02.96, publicado no D.O.U. de 09.02.96;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=562"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000562
 

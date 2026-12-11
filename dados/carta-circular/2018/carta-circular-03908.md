@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3908"
+id: "bcb:carta-circular:3908"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3908"
 titulo: "Carta Circular N° 3.908"
-data_publicacao: "2018-09-12"
+data: "2018-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Carta Circular nº 3.848, de 15 de dezembro de 2017, que divulga instruções para registro de operações de crédito contratadas ao amparo do art. 5º, § 1º e do art. 5º, § 2º, inciso II, da Resolução nº 4.589, de 29 de junho de 2017, no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3908"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-09-12"
 ementa: "Altera a Carta Circular nº 3.848, de 15 de dezembro de 2017, que divulga instruções para registro de operações de crédito contratadas ao amparo do art. 5º, § 1º e do art. 5º, § 2º, inciso II, da Resolução nº 4.589, de 29 de junho de 2017, no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3908"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.908
 

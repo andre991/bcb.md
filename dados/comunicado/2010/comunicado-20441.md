@@ -1,14 +1,18 @@
 ---
-id: "comunicado-20441"
+id: "bcb:comunicado:20441"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20441"
 titulo: "COMUNICADO N. 020441"
-data_publicacao: "2010-12-24"
+data: "2010-12-24"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20441"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-24"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20441"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020441
 

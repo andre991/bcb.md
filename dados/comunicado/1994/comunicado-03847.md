@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3847"
+id: "bcb:comunicado:3847"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3847"
 titulo: "COMUNICADO N. 003847"
-data_publicacao: "1994-04-22"
+data: "1994-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 19 DE ABRIL DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3847"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-04-22"
 ementa: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 19 DE ABRIL DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3847"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003847
 

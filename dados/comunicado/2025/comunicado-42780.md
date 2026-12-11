@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42780"
+id: "bcb:comunicado:42780"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42780"
 titulo: "Comunicado N° 42.780"
-data_publicacao: "2025-01-31"
+data: "2025-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42780"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-01-31"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42780"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.780
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12053"
+id: "bcb:comunicado:12053"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12053"
 titulo: "COMUNICADO N. 012053"
-data_publicacao: "2004-04-16"
+data: "2004-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Direção S.A Crédito, Financiamento e Investimento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12053"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-04-16"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Direção S.A Crédito, Financiamento e Investimento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12053"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012053
 

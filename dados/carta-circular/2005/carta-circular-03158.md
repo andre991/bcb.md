@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3158"
+id: "bcb:carta-circular:3158"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3158"
 titulo: "Carta Circular Nº 3.158"
-data_publicacao: "2005-01-12"
+data: "2005-01-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a metodologia de cálculo e os procedimentos para a cobrança dos valores devidos pelos participantes do Sistema Especial de Liquidação e de Custódia (Selic), relativos à custódia de títulos a partir de 1º de fevereiro de 2005."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3158"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-01-12"
 ementa: "Divulga a metodologia de cálculo e os procedimentos para a cobrança dos valores devidos pelos participantes do Sistema Especial de Liquidação e de Custódia (Selic), relativos à custódia de títulos a partir de 1º de fevereiro de 2005."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3158"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.158
 

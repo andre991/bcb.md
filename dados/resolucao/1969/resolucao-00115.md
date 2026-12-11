@@ -1,15 +1,20 @@
 ---
-id: "resolucao-115"
+id: "bcb:resolucao:115"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "115"
 titulo: "Resolução Nº 115"
-data_publicacao: "1969-05-21"
+data: "1969-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS DE INVESTIMENTO E SOCIEDADES DE CREDITO FINANCIAMENTO E INVESTIMENTO - REDUCAO MINIMA DE 12% SOBRE O CUSTO FINAL DE SUAS OPERACOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=115"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1969-05-21"
 ementa: "BANCOS DE INVESTIMENTO E SOCIEDADES DE CREDITO FINANCIAMENTO E INVESTIMENTO - REDUCAO MINIMA DE 12% SOBRE O CUSTO FINAL DE SUAS OPERACOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=115"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 115
 

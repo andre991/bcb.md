@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2698"
+id: "bcb:carta-circular:2698"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2698"
 titulo: "Carta Circular Nº 2.698"
-data_publicacao: "1996-11-20"
+data: "1996-11-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga informacoes suplementares sobre zoneamento agricola, para os efeitos das Resolucoes n.s 2.294, de 28.06.96, e 2.311, de 29.08.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2698"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-11-20"
 ementa: "Divulga informacoes suplementares sobre zoneamento agricola, para os efeitos das Resolucoes n.s 2.294, de 28.06.96, e 2.311, de 29.08.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2698"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.698
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18910"
+id: "bcb:comunicado:18910"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18910"
 titulo: "COMUNICADO N. 018910"
-data_publicacao: "2009-09-21"
+data: "2009-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa eleita para cargo de administração em administradora de consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18910"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-09-21"
 ementa: "Divulga nome aprovado de pessoa eleita para cargo de administração em administradora de consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18910"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018910
 

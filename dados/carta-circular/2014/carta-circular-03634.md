@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3634"
+id: "bcb:carta-circular:3634"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3634"
 titulo: "Carta Circular Nº 3.634"
-data_publicacao: "2014-02-13"
+data: "2014-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "Cria e exclui rubricas e estabelece aglutinações no Consolidado Econômico-Financeiro (Conef)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3634"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-02-13"
 ementa: "Cria e exclui rubricas e estabelece aglutinações no Consolidado Econômico-Financeiro (Conef)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3634"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.634
 

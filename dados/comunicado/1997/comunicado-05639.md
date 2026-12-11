@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5639"
+id: "bcb:comunicado:5639"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5639"
 titulo: "COMUNICADO N. 005639"
-data_publicacao: "1997-05-20"
+data: "1997-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 17, 18 e 19 de maio de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5639"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-20"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 17, 18 e 19 de maio de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5639"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005639
 

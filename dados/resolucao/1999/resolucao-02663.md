@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2663"
+id: "bcb:resolucao:2663"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2663"
 titulo: "Resolução Nº 2.663"
-data_publicacao: "1999-10-28"
+data: "1999-10-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre desconto de Duplicata Rural (DR) e de Nota Promissória Rural (NPR) e sobre empréstimo a cooperativas para adiantamentos a cooperados, ao amparo de recursos obrigatórios (MCR 6-2)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2663"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-28"
 ementa: "Dispõe sobre desconto de Duplicata Rural (DR) e de Nota Promissória Rural (NPR) e sobre empréstimo a cooperativas para adiantamentos a cooperados, ao amparo de recursos obrigatórios (MCR 6-2)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2663"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.663
 

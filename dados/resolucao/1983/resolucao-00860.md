@@ -1,15 +1,20 @@
 ---
-id: "resolucao-860"
+id: "bcb:resolucao:860"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "860"
 titulo: "Resolução Nº 860"
-data_publicacao: "1983-09-22"
+data: "1983-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - EXCLUSAO DE MERCADORIAS DA RELACAO DE PRODUTOS DE QUE TRATA A RESOLUCAO 811, DE 29/03/83 - QUALQUER OUTRO CHA PRETO, ERVA MATE, PIMENTAS PRETA E BRANCA, PALMITOS EM CONSERVA, FARELO DE POLPA CITRICA, FUMO OU TABACO EM BRUTO, DESPERDICIOS OU RESIDUOS DE FUMO OU TABACO - SUPRESSAO DOS ITENS IV E V DA REFERIDA RESOLUCAO, RELATIVOS A CACAU EM AMENDAS E SEUS DERIVADOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=860"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-09-22"
 ementa: "IMPOSTO DE EXPORTACAO - EXCLUSAO DE MERCADORIAS DA RELACAO DE PRODUTOS DE QUE TRATA A RESOLUCAO 811, DE 29/03/83 - QUALQUER OUTRO CHA PRETO, ERVA MATE, PIMENTAS PRETA E BRANCA, PALMITOS EM CONSERVA, FARELO DE POLPA CITRICA, FUMO OU TABACO EM BRUTO, DESPERDICIOS OU RESIDUOS DE FUMO OU TABACO - SUPRESSAO DOS ITENS IV E V DA REFERIDA RESOLUCAO, RELATIVOS A CACAU EM AMENDAS E SEUS DERIVADOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=860"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 860
 

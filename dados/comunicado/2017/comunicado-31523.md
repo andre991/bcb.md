@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31523"
+id: "bcb:comunicado:31523"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31523"
 titulo: "Comunicado N° 31.523"
-data_publicacao: "2017-12-26"
+data: "2017-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilão de venda com recompra conjugado spot/termo de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31523"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-26"
 ementa: "Divulga o resultado de leilão de venda com recompra conjugado spot/termo de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31523"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.523
 

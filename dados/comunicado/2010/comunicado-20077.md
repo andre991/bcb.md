@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20077"
+id: "bcb:comunicado:20077"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20077"
 titulo: "COMUNICADO N. 020077"
-data_publicacao: "2010-08-26"
+data: "2010-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão do Alto e Médio São Francisco Ltda. - SICOOB SÃO FRANCISCO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20077"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-26"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão do Alto e Médio São Francisco Ltda. - SICOOB SÃO FRANCISCO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20077"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020077
 

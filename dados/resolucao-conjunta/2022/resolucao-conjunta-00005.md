@@ -1,15 +1,20 @@
 ---
-id: "resolucao-conjunta-5"
+id: "bcb:resolucao-conjunta:5"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução Conjunta"
 numero: "5"
 titulo: "Resolução Conjunta N° 5"
-data_publicacao: "2022-05-20"
+data: "2022-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a interoperabilidade no Open Finance."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=5"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-05-20"
 ementa: "Dispõe sobre a interoperabilidade no Open Finance."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=5"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Conjunta N° 5
 

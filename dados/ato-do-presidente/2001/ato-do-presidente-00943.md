@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-943"
+id: "bcb:ato-do-presidente:943"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "943"
 titulo: "ATO-PRESI N. 000943"
-data_publicacao: "2001-10-11"
+data: "2001-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS EMPREGADOS EM EMPRESAS PRIVADAS DE TELECOMUNICACOES - CREDITEL (CNPJ 27.059.344/0001-22), com sede em Vitoria (ES);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=943"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-10-11"
 ementa: "I - decretar a liquidacao extrajudicial da COOPERATIVA DE ECONOMIA E CREDITO MUTUO DOS EMPREGADOS EM EMPRESAS PRIVADAS DE TELECOMUNICACOES - CREDITEL (CNPJ 27.059.344/0001-22), com sede em Vitoria (ES);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=943"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000943
 

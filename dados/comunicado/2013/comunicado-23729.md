@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23729"
+id: "bcb:comunicado:23729"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23729"
 titulo: "Comunicado Nº 23.729"
-data_publicacao: "2013-04-08"
+data: "2013-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Sul Riograndense - Sicredi União Metropolitana RS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23729"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-08"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Sul Riograndense - Sicredi União Metropolitana RS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23729"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.729
 

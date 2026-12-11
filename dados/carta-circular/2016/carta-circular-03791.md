@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3791"
+id: "bcb:carta-circular:3791"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3791"
 titulo: "Carta Circular N° 3.791"
-data_publicacao: "2016-12-01"
+data: "2016-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "Cria e exclui rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3791"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-12-01"
 ementa: "Cria e exclui rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3791"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.791
 

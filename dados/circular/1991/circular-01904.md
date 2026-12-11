@@ -1,15 +1,20 @@
 ---
-id: "circular-1904"
+id: "bcb:circular:1904"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1904"
 titulo: "Circular Nº 1.904"
-data_publicacao: "1991-02-26"
+data: "1991-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA AS CONDIÇÕES DE RESGATE DE QUOTAS DE FUNDOS MÚTUOS DE RENDA FIXA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1904"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-26"
 ementa: "ALTERA AS CONDIÇÕES DE RESGATE DE QUOTAS DE FUNDOS MÚTUOS DE RENDA FIXA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1904"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.904
 

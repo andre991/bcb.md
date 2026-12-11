@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-659"
+id: "bcb:ato-de-diretor:659"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "659"
 titulo: "Ato de Diretor N° 659"
-data_publicacao: "2019-11-14"
+data: "2019-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "Declara cessada a liquidação extrajudicial da Cooperativa de Crédito Rural Cazola - Sicoob Credicazola."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=659"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-14"
 ementa: "Declara cessada a liquidação extrajudicial da Cooperativa de Crédito Rural Cazola - Sicoob Credicazola."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=659"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 659
 

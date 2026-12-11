@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5621"
+id: "bcb:comunicado:5621"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5621"
 titulo: "COMUNICADO N. 005621"
-data_publicacao: "1997-05-05"
+data: "1997-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Finan- ceiras e Bolsas de Valores comu- nicacao de autoridade judiciaria."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5621"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-05"
 ementa: "Transmite as Instituicoes Finan- ceiras e Bolsas de Valores comu- nicacao de autoridade judiciaria."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5621"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005621
 

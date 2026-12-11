@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26132"
+id: "bcb:comunicado:26132"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26132"
 titulo: "Comunicado Nº 26.132"
-data_publicacao: "2014-07-14"
+data: "2014-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão do Sul Mato-Grossense - Sicoob Cidade Branca MS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26132"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-07-14"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão do Sul Mato-Grossense - Sicoob Cidade Branca MS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26132"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.132
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2706"
+id: "bcb:circular:2706"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2706"
 titulo: "Circular Nº 2.706"
-data_publicacao: "1996-07-18"
+data: "1996-07-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a tabela de ponderação de risco e dispõe sobre as disponibilidades das sociedades de arrendamento mercantil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2706"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-07-18"
 ementa: "Altera a tabela de ponderação de risco e dispõe sobre as disponibilidades das sociedades de arrendamento mercantil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2706"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.706
 

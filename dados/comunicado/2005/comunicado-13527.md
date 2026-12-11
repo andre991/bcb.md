@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13527"
+id: "bcb:comunicado:13527"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13527"
 titulo: "COMUNICADO N. 013527"
-data_publicacao: "2005-07-15"
+data: "2005-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Global Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13527"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-07-15"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Global Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13527"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013527
 

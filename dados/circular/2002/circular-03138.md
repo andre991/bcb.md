@@ -1,15 +1,20 @@
 ---
-id: "circular-3138"
+id: "bcb:circular:3138"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3138"
 titulo: "Circular Nº 3.138"
-data_publicacao: "2002-07-26"
+data: "2002-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera prazos e sistemática da análise da Centralizadora da Compensação de Cheques e Outros Papéis - Compe, quanto ao enquadramento como sistemicamente importante."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3138"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-26"
 ementa: "Altera prazos e sistemática da análise da Centralizadora da Compensação de Cheques e Outros Papéis - Compe, quanto ao enquadramento como sistemicamente importante."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3138"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.138
 

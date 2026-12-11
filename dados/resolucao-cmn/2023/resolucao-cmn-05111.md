@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5111"
+id: "bcb:resolucao-cmn:5111"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5111"
 titulo: "Resolução CMN N° 5.111"
-data_publicacao: "2023-12-21"
+data: "2023-12-21"
 orgao: "Conselho Monetário Nacional"
+resumo: "Regulamenta os conceitos de entidade de investimento e de direitos creditórios para fins do disposto no art. 19 e no art. 23 da Lei nº 14.754, de 12 de dezembro de 2023, e no § 7º do art. 3º da Lei nº 11.312, de 27 de junho de 2006, incluído pelo art. 15 da Lei nº 14.711, de 30 de outubro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5111"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-12-21"
 ementa: "Regulamenta os conceitos de entidade de investimento e de direitos creditórios para fins do disposto no art. 19 e no art. 23 da Lei nº 14.754, de 12 de dezembro de 2023, e no § 7º do art. 3º da Lei nº 11.312, de 27 de junho de 2006, incluído pelo art. 15 da Lei nº 14.711, de 30 de outubro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5111"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.111
 

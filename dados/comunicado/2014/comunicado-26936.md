@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26936"
+id: "bcb:comunicado:26936"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26936"
 titulo: "Comunicado Nº 26.936"
-data_publicacao: "2014-12-16"
+data: "2014-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 7 de janeiro de 2015, a autorização para operar no mercado de câmbio detida pela RMP Passagens, Turismo e Câmbio Ltda. perderá a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26936"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-16"
 ementa: "Divulga que, em 7 de janeiro de 2015, a autorização para operar no mercado de câmbio detida pela RMP Passagens, Turismo e Câmbio Ltda. perderá a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26936"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.936
 

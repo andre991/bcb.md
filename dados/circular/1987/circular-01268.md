@@ -1,15 +1,20 @@
 ---
-id: "circular-1268"
+id: "bcb:circular:1268"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1268"
 titulo: "Circular Nº 1.268"
-data_publicacao: "1987-12-23"
+data: "1987-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o MCR, que passa a compor-se de duas partes: texto e documentos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1268"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-12-23"
 ementa: "Altera o MCR, que passa a compor-se de duas partes: texto e documentos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1268"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.268
 

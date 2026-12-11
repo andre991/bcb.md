@@ -1,15 +1,20 @@
 ---
-id: "resolucao-693"
+id: "bcb:resolucao:693"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "693"
 titulo: "Resolução Nº 693"
-data_publicacao: "1981-06-17"
+data: "1981-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES A PRECOS FIXOS - ALTERACOES NO REGULAMENTO ANEXO A A RESOLUCAO 366, DE 09/04/76 - COMPROMISSOS DE RECOMPRA OU COMPRA E DE REVENDA OU VENDA DE TITULOS DE RENDA FIXA NEGOCIADOS NO MERCADO DE CAPITAIS.- ALTERACAO DA RESOLUCAO 565, DE 20/09/79 E DAS RESOLUCOES 408, DE 23/12/76, 463, DE 23/02/78 E 649, DE 22/10/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=693"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-06-17"
 ementa: "OPERACOES A PRECOS FIXOS - ALTERACOES NO REGULAMENTO ANEXO A A RESOLUCAO 366, DE 09/04/76 - COMPROMISSOS DE RECOMPRA OU COMPRA E DE REVENDA OU VENDA DE TITULOS DE RENDA FIXA NEGOCIADOS NO MERCADO DE CAPITAIS.- ALTERACAO DA RESOLUCAO 565, DE 20/09/79 E DAS RESOLUCOES 408, DE 23/12/76, 463, DE 23/02/78 E 649, DE 22/10/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=693"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 693
 

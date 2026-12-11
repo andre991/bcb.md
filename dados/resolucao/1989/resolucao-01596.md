@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1596"
+id: "bcb:resolucao:1596"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1596"
 titulo: "Resolução Nº 1.596"
-data_publicacao: "1989-03-29"
+data: "1989-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ESTABELECE OS VALORES BASICOS DE CUSTEIO PARA O FINANCIAMENTO DE ALHO (COMUM E NOBRE), E SEGUNDA SAFRA DE BATA-SEMENTE, SAFRA 1989 - CALENDARIO DE LIBERACOES, MANTIDOS OS LIMITES DE FINANCIAMENTO PRATICADOS NA SAFRA 1988 (MCR 1-3)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1596"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-03-29"
 ementa: "CREDITO RURAL - ESTABELECE OS VALORES BASICOS DE CUSTEIO PARA O FINANCIAMENTO DE ALHO (COMUM E NOBRE), E SEGUNDA SAFRA DE BATA-SEMENTE, SAFRA 1989 - CALENDARIO DE LIBERACOES, MANTIDOS OS LIMITES DE FINANCIAMENTO PRATICADOS NA SAFRA 1988 (MCR 1-3)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1596"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.596
 

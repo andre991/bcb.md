@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9251"
+id: "bcb:comunicado:9251"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9251"
 titulo: "COMUNICADO N. 009251"
-data_publicacao: "2002-02-08"
+data: "2002-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 07 de fevereiro de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9251"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-02-08"
 ementa: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 07 de fevereiro de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9251"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009251
 

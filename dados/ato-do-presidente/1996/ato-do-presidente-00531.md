@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-531"
+id: "bcb:ato-do-presidente:531"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "531"
 titulo: "ATO-PRESI N. 000531"
-data_publicacao: "1996-05-24"
+data: "1996-05-24"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a intervencao no BANCO BA- NORTE S.A. (CGC no 10.781.532/0001-67), com sede em Recife (PE);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=531"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-05-24"
 ementa: "I - decretar a intervencao no BANCO BA- NORTE S.A. (CGC no 10.781.532/0001-67), com sede em Recife (PE);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=531"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000531
 

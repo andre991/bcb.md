@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45396"
+id: "bcb:comunicado:45396"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45396"
 titulo: "Comunicado N° 45.396"
-data_publicacao: "2026-06-16"
+data: "2026-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 13, 14 e 15 de junho de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45396"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-16"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 13, 14 e 15 de junho de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45396"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.396
 

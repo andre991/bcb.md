@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2515"
+id: "bcb:comunicado:2515"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2515"
 titulo: "COMUNICADO N. 002515"
-data_publicacao: "1991-08-30"
+data: "1991-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "PRESTA ESCLARECIMENTO SOBRE O ESTOQUE DE OPERACOES CONTRATADAS AO AMPARO DO MCR 6-2-12."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2515"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-30"
 ementa: "PRESTA ESCLARECIMENTO SOBRE O ESTOQUE DE OPERACOES CONTRATADAS AO AMPARO DO MCR 6-2-12."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2515"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002515
 

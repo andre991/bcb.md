@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-66"
+id: "bcb:ato-de-diretor:66"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "66"
 titulo: "ATO-DE-DIRETOR N. 000066"
-data_publicacao: "1997-11-28"
+data: "1997-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar os INQUERITOS a que procedeu nas empresas BANCO INTERFINANCE S.A. (CGC N. 64.875.610/0001-11) e DISTRIBUIDORA INTERFINANCE DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC N. 00.239.991/0001-60), am- bas em liquidacao extrajudicial, com sede em Sao Paulo (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=66"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-28"
 ementa: "arquivar os INQUERITOS a que procedeu nas empresas BANCO INTERFINANCE S.A. (CGC N. 64.875.610/0001-11) e DISTRIBUIDORA INTERFINANCE DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC N. 00.239.991/0001-60), am- bas em liquidacao extrajudicial, com sede em Sao Paulo (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=66"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000066
 

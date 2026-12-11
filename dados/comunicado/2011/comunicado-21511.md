@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21511"
+id: "bcb:comunicado:21511"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21511"
 titulo: "COMUNICADO N. 021511"
-data_publicacao: "2011-09-21"
+data: "2011-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cetelem Brasil S.A. - Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21511"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-21"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cetelem Brasil S.A. - Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21511"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021511
 

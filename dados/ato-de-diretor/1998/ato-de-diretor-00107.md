@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-107"
+id: "bcb:ato-de-diretor:107"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "107"
 titulo: "ATO-DE-DIRETOR N. 000107"
-data_publicacao: "1998-10-21"
+data: "1998-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o INQUERITO a que procedeu na empresa APLICAP S.A. CORRETORA DE VALORES MOBILIARIOS (CGC N. 36.210.052/0001-30), em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=107"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-10-21"
 ementa: "arquivar o INQUERITO a que procedeu na empresa APLICAP S.A. CORRETORA DE VALORES MOBILIARIOS (CGC N. 36.210.052/0001-30), em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=107"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000107
 

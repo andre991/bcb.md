@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29639"
+id: "bcb:comunicado:29639"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29639"
 titulo: "Comunicado N° 29.639"
-data_publicacao: "2016-06-24"
+data: "2016-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Rodobens S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29639"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-06-24"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Rodobens S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29639"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.639
 

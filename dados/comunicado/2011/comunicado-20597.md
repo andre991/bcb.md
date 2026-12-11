@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20597"
+id: "bcb:comunicado:20597"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20597"
 titulo: "COMUNICADO N. 020597"
-data_publicacao: "2011-02-11"
+data: "2011-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração nas empresas PORTOSEG S.A. - Crédito, Financiamento e Investimento, PORTOPAR - Distribuidora de Títulos e Valores Mobiliários Ltda. e Porto Seguro Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20597"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-11"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração nas empresas PORTOSEG S.A. - Crédito, Financiamento e Investimento, PORTOPAR - Distribuidora de Títulos e Valores Mobiliários Ltda. e Porto Seguro Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20597"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020597
 

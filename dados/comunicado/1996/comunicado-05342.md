@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5342"
+id: "bcb:comunicado:5342"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5342"
 titulo: "COMUNICADO N. 005342"
-data_publicacao: "1996-10-22"
+data: "1996-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 19, 20 e 21 de ou- tubro de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5342"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-10-22"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 19, 20 e 21 de ou- tubro de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5342"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005342
 

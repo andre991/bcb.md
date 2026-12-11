@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19812"
+id: "bcb:comunicado:19812"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19812"
 titulo: "COMUNICADO N. 019812"
-data_publicacao: "2010-06-14"
+data: "2010-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito dos Pequenos Empresários, Microempresários e Microempreendedores de Apucarana e Região - Sicoob Aliança."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19812"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-14"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito dos Pequenos Empresários, Microempresários e Microempreendedores de Apucarana e Região - Sicoob Aliança."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19812"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019812
 

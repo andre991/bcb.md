@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1489"
+id: "bcb:resolucao:1489"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1489"
 titulo: "Resolução Nº 1.489"
-data_publicacao: "1988-05-26"
+data: "1988-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ESTABELECE OS VALORES BASICOS DE CUSTEIO PARA O FINANCIAMENTO DA SAFRA 1988 DE CASULO VERDE, MANDIOCA, RAMI, SISAL, UVA VINIFERA E UVA COMUM. DEFINICAO IMEDIATA DAS NORMAS E VALORES PARA O FINANCIAMENTO DE CUSTEIO DA LAVOURA DE MANDIOCA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1489"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-05-26"
 ementa: "CREDITO RURAL - ESTABELECE OS VALORES BASICOS DE CUSTEIO PARA O FINANCIAMENTO DA SAFRA 1988 DE CASULO VERDE, MANDIOCA, RAMI, SISAL, UVA VINIFERA E UVA COMUM. DEFINICAO IMEDIATA DAS NORMAS E VALORES PARA O FINANCIAMENTO DE CUSTEIO DA LAVOURA DE MANDIOCA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1489"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.489
 

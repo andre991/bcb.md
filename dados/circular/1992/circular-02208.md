@@ -1,15 +1,20 @@
 ---
-id: "circular-2208"
+id: "bcb:circular:2208"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2208"
 titulo: "Circular Nº 2.208"
-data_publicacao: "1992-07-30"
+data: "1992-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUI MECANISMOS PARA TRANSFERÊNCIAS FINANCEIRAS INTERNACIONAIS DE MOEDA NACIONAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2208"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-07-30"
 ementa: "INSTITUI MECANISMOS PARA TRANSFERÊNCIAS FINANCEIRAS INTERNACIONAIS DE MOEDA NACIONAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2208"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.208
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-663"
+id: "bcb:resolucao:663"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "663"
 titulo: "Resolução Nº 663"
-data_publicacao: "1980-12-17"
+data: "1980-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "CARTEIRAS DE CAMBIO - ESTABELECIMENTO DE CRITERIOS PARA CONCESSAO DE NOVAS AUTORIZACOES AOS BANCOS COMERCIAIS, PARA OPERAR EM CAMBIO - REVOGACAO DA RESOLUCAO 81, DE 03/01/68."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=663"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-12-17"
 ementa: "CARTEIRAS DE CAMBIO - ESTABELECIMENTO DE CRITERIOS PARA CONCESSAO DE NOVAS AUTORIZACOES AOS BANCOS COMERCIAIS, PARA OPERAR EM CAMBIO - REVOGACAO DA RESOLUCAO 81, DE 03/01/68."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=663"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 663
 

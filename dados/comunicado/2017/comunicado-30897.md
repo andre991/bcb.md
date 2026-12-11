@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30897"
+id: "bcb:comunicado:30897"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30897"
 titulo: "Comunicado N° 30.897"
-data_publicacao: "2017-06-23"
+data: "2017-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Pan S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30897"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-06-23"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Pan S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30897"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.897
 

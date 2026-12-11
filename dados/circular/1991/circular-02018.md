@@ -1,15 +1,20 @@
 ---
-id: "circular-2018"
+id: "bcb:circular:2018"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2018"
 titulo: "Circular Nº 2.018"
-data_publicacao: "1991-08-15"
+data: "1991-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PROCEDIMENTOS PARA EFEITO DA CORREÇÃO MONETÁRIA PATRIMONIAL DE QUE TRATA O ART. 1º DA LEI Nº 8.200, DE 28.06.91, BEM COMO PARA ENTREGA DAS DEMONSTRAÇÕES FINANCEIRAS DE DATAS-BASE 30.06.91 E 31.07.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2018"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-15"
 ementa: "ESTABELECE PROCEDIMENTOS PARA EFEITO DA CORREÇÃO MONETÁRIA PATRIMONIAL DE QUE TRATA O ART. 1º DA LEI Nº 8.200, DE 28.06.91, BEM COMO PARA ENTREGA DAS DEMONSTRAÇÕES FINANCEIRAS DE DATAS-BASE 30.06.91 E 31.07.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2018"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.018
 

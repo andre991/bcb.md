@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4409"
+id: "bcb:resolucao:4409"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4409"
 titulo: "Resolução Nº 4.409"
-data_publicacao: "2015-05-28"
+data: "2015-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece as condições para o refinanciamento de parcelas de operações de que trata o art. 1º-A da Lei nº 12.096, de 24 de novembro de 2009, destinadas à aquisição e arrendamento mercantil de caminhões, chassis, caminhões-tratores, carretas, cavalos-mecânicos, reboques, semirreboques, tanques e afins, carrocerias para caminhões, novos ou usados; sistemas de rastreamento novos; seguro do bem e seguro prestamista, firmadas até 31 de dezembro de 2014."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4409"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-28"
 ementa: "Estabelece as condições para o refinanciamento de parcelas de operações de que trata o art. 1º-A da Lei nº 12.096, de 24 de novembro de 2009, destinadas à aquisição e arrendamento mercantil de caminhões, chassis, caminhões-tratores, carretas, cavalos-mecânicos, reboques, semirreboques, tanques e afins, carrocerias para caminhões, novos ou usados; sistemas de rastreamento novos; seguro do bem e seguro prestamista, firmadas até 31 de dezembro de 2014."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4409"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.409
 

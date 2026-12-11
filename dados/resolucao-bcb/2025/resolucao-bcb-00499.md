@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-499"
+id: "bcb:resolucao-bcb:499"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "499"
 titulo: "Resolução BCB N° 499"
-data_publicacao: "2025-09-10"
+data: "2025-09-10"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta o acesso às informações relativas às declarações de importação e exportação registradas no Sistema Integrado de Comércio Exterior – Siscomex e sua utilização no âmbito do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=499"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-09-10"
 ementa: "Regulamenta o acesso às informações relativas às declarações de importação e exportação registradas no Sistema Integrado de Comércio Exterior – Siscomex e sua utilização no âmbito do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=499"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 499
 

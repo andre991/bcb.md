@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29732"
+id: "bcb:comunicado:29732"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29732"
 titulo: "Comunicado N° 29.732"
-data_publicacao: "2016-07-21"
+data: "2016-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Corretora Amazonense de Câmbio LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29732"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-07-21"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Corretora Amazonense de Câmbio LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29732"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.732
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-377"
+id: "bcb:circular:377"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "377"
 titulo: "Circular Nº 377"
-data_publicacao: "1978-06-19"
+data: "1978-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "ADMINISTRACAO DO MEIO CIRCULANTE - INCLUSAO DE FORTALEZA (CE) NO SISTEMA DE RECOLHIMENTO INSTITUIDO PELA CIRCULAR 287, DE 31/01/76 - REAJUSTE DA REMUNERACAO ATRIBUIDA AOS ESTABELECIMENTOS BANCARIOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=377"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-06-19"
 ementa: "ADMINISTRACAO DO MEIO CIRCULANTE - INCLUSAO DE FORTALEZA (CE) NO SISTEMA DE RECOLHIMENTO INSTITUIDO PELA CIRCULAR 287, DE 31/01/76 - REAJUSTE DA REMUNERACAO ATRIBUIDA AOS ESTABELECIMENTOS BANCARIOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=377"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 377
 

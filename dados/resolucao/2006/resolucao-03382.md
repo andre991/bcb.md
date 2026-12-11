@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3382"
+id: "bcb:resolucao:3382"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3382"
 titulo: "Resolução Nº 3.382"
-data_publicacao: "2006-06-29"
+data: "2006-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Faculta a instituições financeiras enumeradas o acolhimento de empréstimos, em reais, nos termos estabelecidos, e regula o direcionamento dos recursos assim recebidos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3382"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-06-29"
 ementa: "Faculta a instituições financeiras enumeradas o acolhimento de empréstimos, em reais, nos termos estabelecidos, e regula o direcionamento dos recursos assim recebidos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3382"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.382
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-725"
+id: "bcb:resolucao:725"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "725"
 titulo: "Resolução Nº 725"
-data_publicacao: "1982-01-20"
+data: "1982-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - INCIDENCIA SOBRE PELES EM BRUTO DE BEZERROS OU QUALQUER OUTRO BOVINO, INCLUSIVE BUFALO, COM OU SEM PELO, SALGADAS (POSICOES NBM 41.01.01.02 E 41.01.03.02) - REDUCAO DE ALIQUOTA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=725"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-01-20"
 ementa: "IMPOSTO DE EXPORTACAO - INCIDENCIA SOBRE PELES EM BRUTO DE BEZERROS OU QUALQUER OUTRO BOVINO, INCLUSIVE BUFALO, COM OU SEM PELO, SALGADAS (POSICOES NBM 41.01.01.02 E 41.01.03.02) - REDUCAO DE ALIQUOTA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=725"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 725
 

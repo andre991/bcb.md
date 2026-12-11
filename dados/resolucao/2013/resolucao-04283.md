@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4283"
+id: "bcb:resolucao:4283"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4283"
 titulo: "Resolução Nº 4.283"
-data_publicacao: "2013-11-04"
+data: "2013-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.694, de 26 de março de 2009, que dispõe sobre a prevenção de riscos na contratação de operações e na prestação de serviços por parte de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4283"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-11-04"
 ementa: "Altera a Resolução nº 3.694, de 26 de março de 2009, que dispõe sobre a prevenção de riscos na contratação de operações e na prestação de serviços por parte de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4283"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.283
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19020"
+id: "bcb:comunicado:19020"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19020"
 titulo: "COMUNICADO N. 019020"
-data_publicacao: "2009-10-28"
+data: "2009-10-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Randon S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19020"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-10-28"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Randon S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19020"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019020
 

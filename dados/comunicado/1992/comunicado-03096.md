@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3096"
+id: "bcb:comunicado:3096"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3096"
 titulo: "COMUNICADO N. 003096"
-data_publicacao: "1992-11-30"
+data: "1992-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA OS DIAS 01 E 02 DE DE- ZEMBRO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3096"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-11-30"
 ementa: "FIXA A TRD PARA OS DIAS 01 E 02 DE DE- ZEMBRO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3096"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003096
 

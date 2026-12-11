@@ -1,15 +1,20 @@
 ---
-id: "circular-795"
+id: "bcb:circular:795"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "795"
 titulo: "Circular Nº 795"
-data_publicacao: "1983-07-11"
+data: "1983-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "Instituição do Manual de Crédito Agroindustrial (MCA)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=795"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-07-11"
 ementa: "Instituição do Manual de Crédito Agroindustrial (MCA)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=795"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 795
 

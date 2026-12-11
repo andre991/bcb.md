@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3390"
+id: "bcb:resolucao:3390"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3390"
 titulo: "Resolução Nº 3.390"
-data_publicacao: "2006-08-04"
+data: "2006-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre ajustes nas normas vigentes para financiamentos com recursos controlados do crédito rural, insere o amendoim entre as atividades beneficiadas pela reprogramação de parcelas vencidas e prorrogação de parcelas vincendas em 2006 e altera as Resoluções 3.373 e 3.376, ambas de 2006, que tratam da reprogramação de parcelas vencidas e a concessão de prazo para pagamento de parcelas vincendas, em 2006, de operações de custeio e de investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3390"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-08-04"
 ementa: "Dispõe sobre ajustes nas normas vigentes para financiamentos com recursos controlados do crédito rural, insere o amendoim entre as atividades beneficiadas pela reprogramação de parcelas vencidas e prorrogação de parcelas vincendas em 2006 e altera as Resoluções 3.373 e 3.376, ambas de 2006, que tratam da reprogramação de parcelas vencidas e a concessão de prazo para pagamento de parcelas vincendas, em 2006, de operações de custeio e de investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3390"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.390
 

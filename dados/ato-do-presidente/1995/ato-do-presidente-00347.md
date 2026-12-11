@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-347"
+id: "bcb:ato-do-presidente:347"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "347"
 titulo: "ATO-PRESI N. 000347"
-data_publicacao: "1995-08-04"
+data: "1995-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. ANTONIO SERGIO CARVALHO ELIZEU da Comissao que procede a inquerito na empresa AF ADMINISTRADORA DE CONSORCIO LTDA, em regime de liquidacao extrajudicial e com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=347"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-04"
 ementa: "I - dispensar o Sr. ANTONIO SERGIO CARVALHO ELIZEU da Comissao que procede a inquerito na empresa AF ADMINISTRADORA DE CONSORCIO LTDA, em regime de liquidacao extrajudicial e com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=347"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000347
 

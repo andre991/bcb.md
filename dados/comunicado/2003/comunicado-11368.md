@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11368"
+id: "bcb:comunicado:11368"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11368"
 titulo: "COMUNICADO N. 011368"
-data_publicacao: "2003-09-02"
+data: "2003-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Comerciantes do Ramo do Vestuário da Região Nordeste do Rio Grande do Sul - Sicredi Fecomércio Nordeste, em transformação para cooperativa de crédito de pequenos empresários, microempresários e microempreendedores"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11368"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-09-02"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Comerciantes do Ramo do Vestuário da Região Nordeste do Rio Grande do Sul - Sicredi Fecomércio Nordeste, em transformação para cooperativa de crédito de pequenos empresários, microempresários e microempreendedores"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11368"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011368
 

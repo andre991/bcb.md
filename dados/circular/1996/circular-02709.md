@@ -1,15 +1,20 @@
 ---
-id: "circular-2709"
+id: "bcb:circular:2709"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2709"
 titulo: "Circular Nº 2.709"
-data_publicacao: "1996-08-07"
+data: "1996-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine as regras para o recolhimento compulsório/encaixe obrigatório sobre depósitos a prazo, recursos de aceites cambiais, cédulas pignoratícias de debêntures e títulos de emissão própria."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2709"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-08-07"
 ementa: "Redefine as regras para o recolhimento compulsório/encaixe obrigatório sobre depósitos a prazo, recursos de aceites cambiais, cédulas pignoratícias de debêntures e títulos de emissão própria."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2709"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.709
 

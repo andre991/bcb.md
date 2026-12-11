@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23721"
+id: "bcb:comunicado:23721"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23721"
 titulo: "Comunicado Nº 23.721"
-data_publicacao: "2013-04-05"
+data: "2013-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Comerciantes de Confecção de Paracatu e Região Noroeste de Minas Gerais Ltda. - SICOOB CREDIPARNOR, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23721"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-05"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Comerciantes de Confecção de Paracatu e Região Noroeste de Minas Gerais Ltda. - SICOOB CREDIPARNOR, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23721"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.721
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3233"
+id: "bcb:circular:3233"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3233"
 titulo: "Circular Nº 3.233"
-data_publicacao: "2004-04-08"
+data: "2004-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "Cria e exclui títulos e subtítulos no Cosif para controle de operações de crédito realizadas por instituições financeiras com o Fundo Garantidor de Créditos - FGC, de créditos tributários e de operações ativas vinculadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3233"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-04-08"
 ementa: "Cria e exclui títulos e subtítulos no Cosif para controle de operações de crédito realizadas por instituições financeiras com o Fundo Garantidor de Créditos - FGC, de créditos tributários e de operações ativas vinculadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3233"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.233
 

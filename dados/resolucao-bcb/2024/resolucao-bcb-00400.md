@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-400"
+id: "bcb:resolucao-bcb:400"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "400"
 titulo: "Resolução BCB N° 400"
-data_publicacao: "2024-07-04"
+data: "2024-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as diretrizes para o estabelecimento da Estrutura de Governança do Open Finance."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=400"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-07-04"
 ementa: "Dispõe sobre as diretrizes para o estabelecimento da Estrutura de Governança do Open Finance."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=400"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 400
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1123"
+id: "bcb:ato-do-presidente:1123"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1123"
 titulo: "ATO-PRESI N. 001123"
-data_publicacao: "2007-01-31"
+data: "2007-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "I) declarar cessada a liquidação extrajudicial a que foi submetida, por ato da Presidência desta Autarquia, de 21.6.1989, publicado no Diário Oficial da União de 22.6.1989, a CELTON CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.(CNPJ 29.710.738/0001-24), com sede no Rio de Janeiro (RJ), que passará a denominar-se Celton Investimentos Ltda.;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1123"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-01-31"
 ementa: "I) declarar cessada a liquidação extrajudicial a que foi submetida, por ato da Presidência desta Autarquia, de 21.6.1989, publicado no Diário Oficial da União de 22.6.1989, a CELTON CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.(CNPJ 29.710.738/0001-24), com sede no Rio de Janeiro (RJ), que passará a denominar-se Celton Investimentos Ltda.;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1123"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001123
 

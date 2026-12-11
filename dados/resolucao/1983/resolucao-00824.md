@@ -1,15 +1,20 @@
 ---
-id: "resolucao-824"
+id: "bcb:resolucao:824"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "824"
 titulo: "Resolução Nº 824"
-data_publicacao: "1983-05-25"
+data: "1983-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - OPERACOES DE CAMBIO EM PAGAMENTO DE ARRENDAMENTO DE EMBARCACOES PARA PESCA DE CAMARAO E ATUM PARA EXPORTACAO - REDUCAO DA ALIQUOTA PARA ZERO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=824"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-05-25"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - OPERACOES DE CAMBIO EM PAGAMENTO DE ARRENDAMENTO DE EMBARCACOES PARA PESCA DE CAMARAO E ATUM PARA EXPORTACAO - REDUCAO DA ALIQUOTA PARA ZERO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=824"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 824
 

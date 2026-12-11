@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2025"
+id: "bcb:comunicado:2025"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2025"
 titulo: "COMUNICADO N. 002025"
-data_publicacao: "1990-02-14"
+data: "1990-02-14"
 orgao: "Banco Central do Brasil"
+resumo: "PRESTA ESCLARECIMENTOS SOBRE A BASE DE CALCULO DA COBERTURA DO PROAGRO. --------------------------------"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2025"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-02-14"
 ementa: "PRESTA ESCLARECIMENTOS SOBRE A BASE DE CALCULO DA COBERTURA DO PROAGRO. --------------------------------"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2025"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002025
 

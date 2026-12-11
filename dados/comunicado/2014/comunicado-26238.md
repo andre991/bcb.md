@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26238"
+id: "bcb:comunicado:26238"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26238"
 titulo: "Comunicado Nº 26.238"
-data_publicacao: "2014-08-01"
+data: "2014-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de assunção de controle societário e de pretendentes a cargos de administração na Novotempo Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26238"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-08-01"
 ementa: "Divulga Declaração de Propósito de assunção de controle societário e de pretendentes a cargos de administração na Novotempo Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26238"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.238
 

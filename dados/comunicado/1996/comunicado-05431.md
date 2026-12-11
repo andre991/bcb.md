@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5431"
+id: "bcb:comunicado:5431"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5431"
 titulo: "COMUNICADO N. 005431"
-data_publicacao: "1996-12-26"
+data: "1996-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referen- tes aos dias 21, 22, 23 e 24 de dezem- bro de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5431"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-26"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referen- tes aos dias 21, 22, 23 e 24 de dezem- bro de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5431"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005431
 

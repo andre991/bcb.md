@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2163"
+id: "bcb:carta-circular:2163"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2163"
 titulo: "Carta Circular Nº 2.163"
-data_publicacao: "1991-05-06"
+data: "1991-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE SOBRE REMESSA DE INFORMACOES AO BANCO CENTRAL, RELATIVAMENTE AS TAXAS DE ADMINISTRACAO COBRADA DOS QUOTISTAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2163"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-06"
 ementa: "DISPOE SOBRE REMESSA DE INFORMACOES AO BANCO CENTRAL, RELATIVAMENTE AS TAXAS DE ADMINISTRACAO COBRADA DOS QUOTISTAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2163"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.163
 

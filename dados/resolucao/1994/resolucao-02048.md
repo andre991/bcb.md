@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2048"
+id: "bcb:resolucao:2048"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2048"
 titulo: "Resolução Nº 2.048"
-data_publicacao: "1994-01-21"
+data: "1994-01-21"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prorrogação de prazo para renegociação de dívidas relativas a crédito rural concedido a produtores de cacau."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2048"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-01-21"
 ementa: "Dispõe sobre prorrogação de prazo para renegociação de dívidas relativas a crédito rural concedido a produtores de cacau."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2048"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.048
 

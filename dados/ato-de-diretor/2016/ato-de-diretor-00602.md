@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-602"
+id: "bcb:ato-de-diretor:602"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "602"
 titulo: "Ato de Diretor N° 602"
-data_publicacao: "2016-07-18"
+data: "2016-07-18"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa e nomeia liquidante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=602"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-07-18"
 ementa: "Dispensa e nomeia liquidante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=602"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 602
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4451"
+id: "bcb:resolucao:4451"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4451"
 titulo: "Resolução N° 4.451"
-data_publicacao: "2015-12-17"
+data: "2015-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre ajustes nas normas do Fundo de Defesa da Economia Cafeeira (Funcafé)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4451"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-17"
 ementa: "Dispõe sobre ajustes nas normas do Fundo de Defesa da Economia Cafeeira (Funcafé)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4451"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.451
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43816"
+id: "bcb:comunicado:43816"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43816"
 titulo: "Comunicado N° 43.816"
-data_publicacao: "2025-09-08"
+data: "2025-09-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a intenção da Cielo S.A., inscrita no CNPJ/MF sob o nº 01.027.058/0001-91, de cancelar a autorização para funcionamento do sistema de liquidação “Sistema de Liquidação Financeira Multibandeiras”."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43816"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-09-08"
 ementa: "Divulga a intenção da Cielo S.A., inscrita no CNPJ/MF sob o nº 01.027.058/0001-91, de cancelar a autorização para funcionamento do sistema de liquidação “Sistema de Liquidação Financeira Multibandeiras”."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43816"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.816
 

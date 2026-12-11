@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37976"
+id: "bcb:comunicado:37976"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37976"
 titulo: "Comunicado N° 37.976"
-data_publicacao: "2021-11-30"
+data: "2021-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 27, 28 e 29 de novembro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37976"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-11-30"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 27, 28 e 29 de novembro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37976"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.976
 

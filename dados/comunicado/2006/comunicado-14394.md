@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14394"
+id: "bcb:comunicado:14394"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14394"
 titulo: "COMUNICADO N. 014394"
-data_publicacao: "2006-04-18"
+data: "2006-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publica- ção do Dicionário de Domínios associado ao Catálogo de Mensagens do Sistema de Pagamentos Brasilei- ro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14394"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-04-18"
 ementa: "Comunica a alteração e a publica- ção do Dicionário de Domínios associado ao Catálogo de Mensagens do Sistema de Pagamentos Brasilei- ro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14394"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014394
 

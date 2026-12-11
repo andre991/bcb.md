@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27925"
+id: "bcb:comunicado:27925"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27925"
 titulo: "Comunicado Nº 27.925"
-data_publicacao: "2015-05-25"
+data: "2015-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a substituição de certificado digital dos sistemas disponíveis na Internet."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27925"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-25"
 ementa: "Divulga a substituição de certificado digital dos sistemas disponíveis na Internet."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27925"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.925
 

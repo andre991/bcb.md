@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42043"
+id: "bcb:comunicado:42043"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42043"
 titulo: "Comunicado N° 42.043"
-data_publicacao: "2024-08-28"
+data: "2024-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Instituição de Pagamento, conforme consta do pedido de autorização para funcionamento de 21 de agosto de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42043"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-08-28"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Instituição de Pagamento, conforme consta do pedido de autorização para funcionamento de 21 de agosto de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42043"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.043
 

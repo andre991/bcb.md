@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1006"
+id: "bcb:resolucao:1006"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1006"
 titulo: "Resolução Nº 1.006"
-data_publicacao: "1985-05-02"
+data: "1985-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "FERIADO BANCARIO EM DECORRENCIA DOS FERIADOS CIVIS DE AMBITO NACIONAL, FERIADOS RELIGIOSOS DE AMBITO MUNICIPAL, CARNAVAL, NATAL E ANO NOVO - REGULAMENTACAO. VER VOTO BCB 122/85."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1006"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-05-02"
 ementa: "FERIADO BANCARIO EM DECORRENCIA DOS FERIADOS CIVIS DE AMBITO NACIONAL, FERIADOS RELIGIOSOS DE AMBITO MUNICIPAL, CARNAVAL, NATAL E ANO NOVO - REGULAMENTACAO. VER VOTO BCB 122/85."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1006"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.006
 

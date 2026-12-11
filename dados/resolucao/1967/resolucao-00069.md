@@ -1,15 +1,20 @@
 ---
-id: "resolucao-69"
+id: "bcb:resolucao:69"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "69"
 titulo: "Resolução Nº 69"
-data_publicacao: "1967-09-22"
+data: "1967-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA PERCENTUAL DE 10% DO VALOR TOTAL DOS DEPOSITOS DOS BANCOS EM APLICACAO DE OPERACOES DE CREDITO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=69"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-09-22"
 ementa: "FIXA PERCENTUAL DE 10% DO VALOR TOTAL DOS DEPOSITOS DOS BANCOS EM APLICACAO DE OPERACOES DE CREDITO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=69"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 69
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43014"
+id: "bcb:comunicado:43014"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43014"
 titulo: "Comunicado N° 43.014"
-data_publicacao: "2025-03-31"
+data: "2025-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga pedido de cancelamento da autorização para funcionamento da Abastece-Aí Clube Automobilista Instituição de Pagamento Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43014"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-03-31"
 ementa: "Divulga pedido de cancelamento da autorização para funcionamento da Abastece-Aí Clube Automobilista Instituição de Pagamento Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43014"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.014
 

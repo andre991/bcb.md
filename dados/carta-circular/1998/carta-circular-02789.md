@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2789"
+id: "bcb:carta-circular:2789"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2789"
 titulo: "Carta Circular Nº 2.789"
-data_publicacao: "1998-03-03"
+data: "1998-03-03"
 orgao: "Banco Central do Brasil"
+resumo: "Cria títulos no COSIF para registro de títulos recebidos em garantia na renegociação de dívidas do setor rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2789"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-03-03"
 ementa: "Cria títulos no COSIF para registro de títulos recebidos em garantia na renegociação de dívidas do setor rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2789"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.789
 

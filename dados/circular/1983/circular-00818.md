@@ -1,15 +1,20 @@
 ---
-id: "circular-818"
+id: "bcb:circular:818"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "818"
 titulo: "Circular Nº 818"
-data_publicacao: "1983-10-05"
+data: "1983-10-05"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o crescimento acumulado do saldo de operações das Instituições Financeiras e Sociedades de Arrendamento Mercantil, classificáveis nas contas discriminadas no anexo da Resolução nº 831/1983, em relação ao mês de outubro/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=818"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-10-05"
 ementa: "Dispõe sobre o crescimento acumulado do saldo de operações das Instituições Financeiras e Sociedades de Arrendamento Mercantil, classificáveis nas contas discriminadas no anexo da Resolução nº 831/1983, em relação ao mês de outubro/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=818"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 818
 

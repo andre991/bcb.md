@@ -1,15 +1,20 @@
 ---
-id: "circular-2966"
+id: "bcb:circular:2966"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2966"
 titulo: "Circular Nº 2.966"
-data_publicacao: "2000-02-08"
+data: "2000-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "Introduz alteração nos objetivos e competências do Comitê de Política Monetária (COPOM), divulga seu novo Regulamento e fixa taxas de acréscimo à Taxa SELIC, para as operações de Redesconto do Banco Central."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2966"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-02-08"
 ementa: "Introduz alteração nos objetivos e competências do Comitê de Política Monetária (COPOM), divulga seu novo Regulamento e fixa taxas de acréscimo à Taxa SELIC, para as operações de Redesconto do Banco Central."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2966"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.966
 

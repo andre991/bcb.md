@@ -1,15 +1,20 @@
 ---
-id: "circular-2821"
+id: "bcb:circular:2821"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2821"
 titulo: "Circular Nº 2.821"
-data_publicacao: "1998-05-28"
+data: "1998-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Libera os prazos de duração de grupos de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2821"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-05-28"
 ementa: "Libera os prazos de duração de grupos de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2821"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.821
 

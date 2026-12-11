@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15694"
+id: "bcb:comunicado:15694"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15694"
 titulo: "COMUNICADO N. 015694"
-data_publicacao: "2007-05-15"
+data: "2007-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 12, 13 e 14 de maio de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15694"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-05-15"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 12, 13 e 14 de maio de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15694"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015694
 

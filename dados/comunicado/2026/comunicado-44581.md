@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44581"
+id: "bcb:comunicado:44581"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44581"
 titulo: "Comunicado N° 44.581"
-data_publicacao: "2026-01-21"
+data: "2026-01-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/02/2026"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44581"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-01-21"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/02/2026"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44581"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.581
 

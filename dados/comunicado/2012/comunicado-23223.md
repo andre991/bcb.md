@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23223"
+id: "bcb:comunicado:23223"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23223"
 titulo: "Comunicado Nº 23.223"
-data_publicacao: "2012-12-10"
+data: "2012-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à constituição da AVS Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23223"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-10"
 ementa: "Divulga Declaração de Propósito relativa à constituição da AVS Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23223"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.223
 

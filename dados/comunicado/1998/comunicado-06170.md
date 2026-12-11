@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6170"
+id: "bcb:comunicado:6170"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6170"
 titulo: "COMUNICADO N. 006170"
-data_publicacao: "1998-05-15"
+data: "1998-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial do BANCO BMD S.A., BMD S.A. CCVM, BMD S.A. CFI, BMD S.A. DTVM, BMD LEASING S.A. ARREND. MERCANTIL e BMD S.A. SERVI- COS TECNICOS E ADMINISTRATIVOS, a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens dos controladores e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6170"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-05-15"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial do BANCO BMD S.A., BMD S.A. CCVM, BMD S.A. CFI, BMD S.A. DTVM, BMD LEASING S.A. ARREND. MERCANTIL e BMD S.A. SERVI- COS TECNICOS E ADMINISTRATIVOS, a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens dos controladores e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6170"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006170
 

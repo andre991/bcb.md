@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20467"
+id: "bcb:comunicado:20467"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20467"
 titulo: "COMUNICADO N. 020467"
-data_publicacao: "2011-01-05"
+data: "2011-01-05"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alteração de prazo para a divulgação de documentos previstos no COSIF, por meio do Sistema de Informações Banco Central (Sisbacen) e da página do Banco Central do Brasil na Internet."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20467"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-01-05"
 ementa: "Comunica alteração de prazo para a divulgação de documentos previstos no COSIF, por meio do Sistema de Informações Banco Central (Sisbacen) e da página do Banco Central do Brasil na Internet."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20467"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020467
 

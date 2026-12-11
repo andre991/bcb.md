@@ -1,15 +1,20 @@
 ---
-id: "circular-3550"
+id: "bcb:circular:3550"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3550"
 titulo: "Circular Nº 3.550"
-data_publicacao: "2011-07-21"
+data: "2011-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a amostra de que trata o art. 1º da Resolução nº 3.354, de 31 de março de 2006, para fins de cálculo da Taxa Básica Financeira (TBF) e da Taxa Referencial (TR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3550"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-07-21"
 ementa: "Divulga a amostra de que trata o art. 1º da Resolução nº 3.354, de 31 de março de 2006, para fins de cálculo da Taxa Básica Financeira (TBF) e da Taxa Referencial (TR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3550"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.550
 

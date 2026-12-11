@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2013"
+id: "bcb:resolucao:2013"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2013"
 titulo: "Resolução Nº 2.013"
-data_publicacao: "1993-08-19"
+data: "1993-08-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivos dos Regulamentos Anexos I, II, III e IV à Resolução nº 1.289, de 20.03.87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2013"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-08-19"
 ementa: "Altera dispositivos dos Regulamentos Anexos I, II, III e IV à Resolução nº 1.289, de 20.03.87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2013"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.013
 

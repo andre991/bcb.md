@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22980"
+id: "bcb:comunicado:22980"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22980"
 titulo: "Comunicado Nº 22.980"
-data_publicacao: "2012-09-26"
+data: "2012-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Brascan S.A. Corretora de Títulos e Valores"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22980"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-09-26"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Brascan S.A. Corretora de Títulos e Valores"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22980"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.980
 

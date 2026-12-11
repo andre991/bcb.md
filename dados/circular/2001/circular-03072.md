@@ -1,15 +1,20 @@
 ---
-id: "circular-3072"
+id: "bcb:circular:3072"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3072"
 titulo: "Circular Nº 3.072"
-data_publicacao: "2001-12-13"
+data: "2001-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre procedimentos relativos a operações de câmbio e registro de capitais estrangeiros decorrentes da extinção das moedas dos 12 países da área do euro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3072"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-12-13"
 ementa: "Dispõe sobre procedimentos relativos a operações de câmbio e registro de capitais estrangeiros decorrentes da extinção das moedas dos 12 países da área do euro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3072"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.072
 

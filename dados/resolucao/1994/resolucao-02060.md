@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2060"
+id: "bcb:resolucao:2060"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2060"
 titulo: "Resolução Nº 2.060"
-data_publicacao: "1994-03-29"
+data: "1994-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTA A CONVERSÃO EM INVESTIMENTO, CONFORME DISPÕE O \"1992 FINANCING PLAN\", DE VALORES DEPOSITADOS JUNTO AO BANCO CENTRAL DO BRASIL, NOS TERMOS DO \"PARALLEL FINANCING AGREEMENT\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2060"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-29"
 ementa: "REGULAMENTA A CONVERSÃO EM INVESTIMENTO, CONFORME DISPÕE O \"1992 FINANCING PLAN\", DE VALORES DEPOSITADOS JUNTO AO BANCO CENTRAL DO BRASIL, NOS TERMOS DO \"PARALLEL FINANCING AGREEMENT\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2060"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.060
 

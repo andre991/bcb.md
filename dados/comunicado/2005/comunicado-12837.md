@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12837"
+id: "bcb:comunicado:12837"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12837"
 titulo: "COMUNICADO N. 012837"
-data_publicacao: "2005-01-04"
+data: "2005-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Cooperativa de Crédito dos Empresários de Arapongas - SICOOB Arapongas"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12837"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-01-04"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Cooperativa de Crédito dos Empresários de Arapongas - SICOOB Arapongas"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12837"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012837
 

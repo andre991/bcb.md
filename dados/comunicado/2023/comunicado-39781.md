@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39781"
+id: "bcb:comunicado:39781"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39781"
 titulo: "Comunicado N° 39.781"
-data_publicacao: "2023-02-08"
+data: "2023-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) Broker Brasil Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39781"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-02-08"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) Broker Brasil Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39781"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.781
 

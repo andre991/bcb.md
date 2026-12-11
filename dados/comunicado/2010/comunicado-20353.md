@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20353"
+id: "bcb:comunicado:20353"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20353"
 titulo: "COMUNICADO N. 020353"
-data_publicacao: "2010-11-30"
+data: "2010-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar autorização de funcionamento de cooperativa de crédito, em consonância com o disposto no parágrafo único do artigo 40 da Resolução 3.859, de 27 de maio 2010."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20353"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-30"
 ementa: "Divulga intenção de cancelar autorização de funcionamento de cooperativa de crédito, em consonância com o disposto no parágrafo único do artigo 40 da Resolução 3.859, de 27 de maio 2010."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20353"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020353
 

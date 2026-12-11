@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2737"
+id: "bcb:comunicado:2737"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2737"
 titulo: "COMUNICADO N. 002737"
-data_publicacao: "1992-03-10"
+data: "1992-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA O DIA 11 DE MARCO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2737"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-03-10"
 ementa: "FIXA A TRD PARA O DIA 11 DE MARCO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2737"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002737
 

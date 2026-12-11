@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5833"
+id: "bcb:comunicado:5833"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5833"
 titulo: "COMUNICADO N. 005833"
-data_publicacao: "1997-10-02"
+data: "1997-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF referentes ao periodo de 01 a 31 de outubro de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5833"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-10-02"
 ementa: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF referentes ao periodo de 01 a 31 de outubro de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5833"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005833
 

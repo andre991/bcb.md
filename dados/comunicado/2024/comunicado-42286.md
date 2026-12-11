@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42286"
+id: "bcb:comunicado:42286"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42286"
 titulo: "Comunicado N° 42.286"
-data_publicacao: "2024-10-16"
+data: "2024-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em participar do controle de Sociedade de Crédito Direto."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42286"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-10-16"
 ementa: "Divulga nome de pessoa com interesse em participar do controle de Sociedade de Crédito Direto."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42286"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.286
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2383"
+id: "bcb:resolucao:2383"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2383"
 titulo: "Resolução Nº 2.383"
-data_publicacao: "1997-05-22"
+data: "1997-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios para credenciamento e autorização de operações de crédito externo de interesse dos Estados, do Distrito Federal, dos Municípios, de suas autarquias, fundações e empresas, sem garantia da União, bem como para captação de recursos externos por bancos estaduais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2383"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-22"
 ementa: "Estabelece critérios para credenciamento e autorização de operações de crédito externo de interesse dos Estados, do Distrito Federal, dos Municípios, de suas autarquias, fundações e empresas, sem garantia da União, bem como para captação de recursos externos por bancos estaduais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2383"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.383
 

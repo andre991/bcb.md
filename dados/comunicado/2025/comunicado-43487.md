@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43487"
+id: "bcb:comunicado:43487"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43487"
 titulo: "Comunicado N° 43.487"
-data_publicacao: "2025-07-11"
+data: "2025-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a publicação de prévia da versão 2.0.0 RC das especificações de Pilar 3 dos Dados Abertos do Sistema Financeiro Nacional."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43487"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-11"
 ementa: "Comunica a publicação de prévia da versão 2.0.0 RC das especificações de Pilar 3 dos Dados Abertos do Sistema Financeiro Nacional."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43487"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.487
 

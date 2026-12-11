@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3017"
+id: "bcb:resolucao:3017"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3017"
 titulo: "Resolução Nº 3.017"
-data_publicacao: "2002-08-28"
+data: "2002-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Faculta às companhias hipotecárias a transformação em quaisquer das instituições relacionadas no art. 1º do Regulamento anexo I à Resolução 2.099, de 1994."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3017"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-28"
 ementa: "Faculta às companhias hipotecárias a transformação em quaisquer das instituições relacionadas no art. 1º do Regulamento anexo I à Resolução 2.099, de 1994."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3017"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.017
 

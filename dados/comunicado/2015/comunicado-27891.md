@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27891"
+id: "bcb:comunicado:27891"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27891"
 titulo: "Comunicado Nº 27.891"
-data_publicacao: "2015-05-19"
+data: "2015-05-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituição financeira sediada no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27891"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-19"
 ementa: "Divulga nome de representante de instituição financeira sediada no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27891"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.891
 

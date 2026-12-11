@@ -1,15 +1,20 @@
 ---
-id: "circular-1756"
+id: "bcb:circular:1756"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1756"
 titulo: "Circular Nº 1.756"
-data_publicacao: "1990-06-12"
+data: "1990-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - CONVERSAO DE CRUZADOS NOVOS PARA CRUZEIROS - COMUNICACAO AO BANCO CENTRAL - SOCIEDADES BENEFICENTES E ENTIDADES DO SERVICO SOCIAL, SEM FINS LUCRATIVOS - PORTARIA MEFP 099/90 - DILACAO DO PRAZO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1756"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-06-12"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - CONVERSAO DE CRUZADOS NOVOS PARA CRUZEIROS - COMUNICACAO AO BANCO CENTRAL - SOCIEDADES BENEFICENTES E ENTIDADES DO SERVICO SOCIAL, SEM FINS LUCRATIVOS - PORTARIA MEFP 099/90 - DILACAO DO PRAZO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1756"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.756
 

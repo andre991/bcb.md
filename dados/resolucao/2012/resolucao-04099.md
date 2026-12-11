@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4099"
+id: "bcb:resolucao:4099"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4099"
 titulo: "Resolução Nº 4.099"
-data_publicacao: "2012-06-28"
+data: "2012-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as condições das operações de crédito rural ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4099"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-28"
 ementa: "Altera as condições das operações de crédito rural ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4099"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.099
 

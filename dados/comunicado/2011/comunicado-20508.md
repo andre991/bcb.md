@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20508"
+id: "bcb:comunicado:20508"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20508"
 titulo: "COMUNICADO N. 020508"
-data_publicacao: "2011-01-19"
+data: "2011-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargo na administração da Cooperativa de Crédito de Livre Admissão de Associados do Sudeste Paraense - SICREDI CARAJÁS PA"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20508"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-01-19"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargo na administração da Cooperativa de Crédito de Livre Admissão de Associados do Sudeste Paraense - SICREDI CARAJÁS PA"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20508"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020508
 

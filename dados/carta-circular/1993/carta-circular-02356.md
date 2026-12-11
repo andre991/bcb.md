@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2356"
+id: "bcb:carta-circular:2356"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2356"
 titulo: "Carta Circular Nº 2.356"
-data_publicacao: "1993-03-30"
+data: "1993-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE A RESPEITO DAS INFORMACOES REQUERIDAS PELA CIRCULAR 2132, DE 06/02/92, EM FUNCAO DO DISPOSTO NA CIRCULAR 2216, DE 19/08/92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2356"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-03-30"
 ementa: "ESCLARECE A RESPEITO DAS INFORMACOES REQUERIDAS PELA CIRCULAR 2132, DE 06/02/92, EM FUNCAO DO DISPOSTO NA CIRCULAR 2216, DE 19/08/92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2356"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.356
 

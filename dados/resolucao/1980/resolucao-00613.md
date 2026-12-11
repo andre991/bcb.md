@@ -1,15 +1,20 @@
 ---
-id: "resolucao-613"
+id: "bcb:resolucao:613"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "613"
 titulo: "Resolução Nº 613"
-data_publicacao: "1980-05-08"
+data: "1980-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "RESOLUCAO 335, DE 05/08/75 - NOVA REDACAO AOS ITENS I E II - IMPOSTO DE RENDA NA REMESSA DE ENCARGOS SOBRE FINANCIAMENTOS E EMPRESTIMOS EXTERNOS - BENEFICIO PECUNIARIO - FINANCIAMENTOS EXTERNOS PARA IMPORTACAO E EMPRESTIMOS EM MOEDA ESTRANGEIRA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=613"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-05-08"
 ementa: "RESOLUCAO 335, DE 05/08/75 - NOVA REDACAO AOS ITENS I E II - IMPOSTO DE RENDA NA REMESSA DE ENCARGOS SOBRE FINANCIAMENTOS E EMPRESTIMOS EXTERNOS - BENEFICIO PECUNIARIO - FINANCIAMENTOS EXTERNOS PARA IMPORTACAO E EMPRESTIMOS EM MOEDA ESTRANGEIRA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=613"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 613
 

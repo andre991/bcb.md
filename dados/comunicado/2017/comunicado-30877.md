@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30877"
+id: "bcb:comunicado:30877"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30877"
 titulo: "Comunicado N° 30.877"
-data_publicacao: "2017-06-19"
+data: "2017-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos aos dias 15 e 16 de junho de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30877"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-06-19"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos aos dias 15 e 16 de junho de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30877"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.877
 

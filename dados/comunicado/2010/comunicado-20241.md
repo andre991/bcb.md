@@ -1,14 +1,18 @@
 ---
-id: "comunicado-20241"
+id: "bcb:comunicado:20241"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20241"
 titulo: "COMUNICADO N. 020241"
-data_publicacao: "2010-10-22"
+data: "2010-10-22"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20241"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-10-22"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20241"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020241
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1085"
+id: "bcb:ato-do-presidente:1085"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1085"
 titulo: "ATO-PRESI N. 001085"
-data_publicacao: "2004-12-09"
+data: "2004-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial do CONSLAR ADMINISTRAÇÃO DE CONSÓRCIOS S/C LTDA. (CNPJ 32.601.460/0001-61), com sede em Salvador(BA);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1085"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-09"
 ementa: "I - decretar a liquidação extrajudicial do CONSLAR ADMINISTRAÇÃO DE CONSÓRCIOS S/C LTDA. (CNPJ 32.601.460/0001-61), com sede em Salvador(BA);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1085"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001085
 

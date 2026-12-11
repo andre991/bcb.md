@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-955"
+id: "bcb:ato-do-presidente:955"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "955"
 titulo: "ATO-PRESI N. 000955"
-data_publicacao: "2002-02-07"
+data: "2002-02-07"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da EMPRESA BRASILEIRA DE CONSÓRCIOS S/C LTDA. (CNPJ 55.212.443/0001-38), com sede em São Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=955"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-02-07"
 ementa: "I - decretar a liquidação extrajudicial da EMPRESA BRASILEIRA DE CONSÓRCIOS S/C LTDA. (CNPJ 55.212.443/0001-38), com sede em São Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=955"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000955
 

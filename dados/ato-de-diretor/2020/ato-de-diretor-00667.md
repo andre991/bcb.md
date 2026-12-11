@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-667"
+id: "bcb:ato-de-diretor:667"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "667"
 titulo: "Ato de Diretor N° 667"
-data_publicacao: "2020-03-30"
+data: "2020-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta o encerramento da liquidação extrajudicial da Universicred Cooperativa de Economia e Crédito Mútuo dos Empregados da ASOEC - Associação Salgado de Oliveira."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=667"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-30"
 ementa: "Decreta o encerramento da liquidação extrajudicial da Universicred Cooperativa de Economia e Crédito Mútuo dos Empregados da ASOEC - Associação Salgado de Oliveira."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=667"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 667
 

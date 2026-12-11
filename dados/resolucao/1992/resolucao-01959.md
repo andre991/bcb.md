@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1959"
+id: "bcb:resolucao:1959"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1959"
 titulo: "Resolução Nº 1.959"
-data_publicacao: "1992-08-13"
+data: "1992-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "AUTORIZA CONTRATAÇÃO DE EGF SOB CONDIÇÕES ESPECIAIS PARA COMERCIALIZAÇÃO DE MILHO DESTINADO ÀS REGIÕES NORTE E NORDESTE E ALTERA PRAZO DE VENCIMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1959"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-08-13"
 ementa: "AUTORIZA CONTRATAÇÃO DE EGF SOB CONDIÇÕES ESPECIAIS PARA COMERCIALIZAÇÃO DE MILHO DESTINADO ÀS REGIÕES NORTE E NORDESTE E ALTERA PRAZO DE VENCIMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1959"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.959
 

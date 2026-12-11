@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45103"
+id: "bcb:comunicado:45103"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45103"
 titulo: "Comunicado N° 45.103"
-data_publicacao: "2026-04-22"
+data: "2026-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45103"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-22"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45103"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.103
 

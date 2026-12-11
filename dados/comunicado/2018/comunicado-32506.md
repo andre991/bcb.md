@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32506"
+id: "bcb:comunicado:32506"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32506"
 titulo: "Comunicado N° 32.506"
-data_publicacao: "2018-09-03"
+data: "2018-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito, Poupança e Investimento do Norte Mato-grossense - Sicredi Norte MT/PA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32506"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-09-03"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito, Poupança e Investimento do Norte Mato-grossense - Sicredi Norte MT/PA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32506"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.506
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1543"
+id: "bcb:circular:1543"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1543"
 titulo: "Circular Nº 1.543"
-data_publicacao: "1989-10-25"
+data: "1989-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "DEPÓSITOS INTERFINANCEIROS Normas Complementares à Resolução n. 1.647, de 18.10.89"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1543"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-10-25"
 ementa: "DEPÓSITOS INTERFINANCEIROS Normas Complementares à Resolução n. 1.647, de 18.10.89"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1543"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.543
 

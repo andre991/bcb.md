@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35069"
+id: "bcb:comunicado:35069"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35069"
 titulo: "Comunicado N° 35.069"
-data_publicacao: "2020-01-23"
+data: "2020-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Necton Investimentos S.A. Corretora de Valores Mobiliários e Commodities."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35069"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-01-23"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Necton Investimentos S.A. Corretora de Valores Mobiliários e Commodities."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35069"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.069
 

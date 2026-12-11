@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3993"
+id: "bcb:carta-circular:3993"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3993"
 titulo: "Carta Circular N° 3.993"
-data_publicacao: "2019-12-23"
+data: "2019-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Cria rubrica contábil, inclui e exclui atributos de rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3993"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-23"
 ementa: "Cria rubrica contábil, inclui e exclui atributos de rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3993"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.993
 

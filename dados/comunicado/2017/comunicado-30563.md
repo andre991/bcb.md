@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30563"
+id: "bcb:comunicado:30563"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30563"
 titulo: "Comunicado N° 30.563"
-data_publicacao: "2017-03-29"
+data: "2017-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Uniprime Norte do Paraná Cooperativa de Economia e Crédito Mútuo dos Médicos, Profissionais das Ciências e das Artes e Empresários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30563"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-03-29"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Uniprime Norte do Paraná Cooperativa de Economia e Crédito Mútuo dos Médicos, Profissionais das Ciências e das Artes e Empresários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30563"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.563
 

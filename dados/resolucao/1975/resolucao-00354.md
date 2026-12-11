@@ -1,15 +1,20 @@
 ---
-id: "resolucao-354"
+id: "bcb:resolucao:354"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "354"
 titulo: "Resolução Nº 354"
-data_publicacao: "1975-12-02"
+data: "1975-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera normas referentes ao recolhimento restituível a ser recolhido ao Banco Central do Brasil como condição para que seja emitida a guia de importação, pela Cacex."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=354"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-12-02"
 ementa: "Altera normas referentes ao recolhimento restituível a ser recolhido ao Banco Central do Brasil como condição para que seja emitida a guia de importação, pela Cacex."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=354"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 354
 

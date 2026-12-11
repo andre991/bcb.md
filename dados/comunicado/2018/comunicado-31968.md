@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31968"
+id: "bcb:comunicado:31968"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31968"
 titulo: "Comunicado N° 31.968"
-data_publicacao: "2018-05-03"
+data: "2018-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31968"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-03"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31968"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.968
 

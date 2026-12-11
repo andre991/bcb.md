@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1054"
+id: "bcb:resolucao:1054"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1054"
 titulo: "Resolução Nº 1.054"
-data_publicacao: "1985-10-30"
+data: "1985-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "PROIBE AOS BANCOS COMERCIAIS A PRESTACAO DE FIANCA E AOS BANCOS DE INVESTIMENTO A PRESTACAO DE GARANTIA POR AVAL OU FIANCA - AS INSTITUICOES FINANCEIRAS PUBLICAS ESTARAO EXCETUADAS FACE AO CONTROLE QUE AS AUTORIDADES GOVERNAMENTAIS JA EXERCEM SOBRE SUAS ATIVIDADES E SOBRE O ENDIVIDAMENTO DOS ESTADOS, MUNICIPIOS E AUTARQUIAS - VER VOTO BCB 829/85, QUE ORIGINOU A CIRCULAR 968."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1054"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-10-30"
 ementa: "PROIBE AOS BANCOS COMERCIAIS A PRESTACAO DE FIANCA E AOS BANCOS DE INVESTIMENTO A PRESTACAO DE GARANTIA POR AVAL OU FIANCA - AS INSTITUICOES FINANCEIRAS PUBLICAS ESTARAO EXCETUADAS FACE AO CONTROLE QUE AS AUTORIDADES GOVERNAMENTAIS JA EXERCEM SOBRE SUAS ATIVIDADES E SOBRE O ENDIVIDAMENTO DOS ESTADOS, MUNICIPIOS E AUTARQUIAS - VER VOTO BCB 829/85, QUE ORIGINOU A CIRCULAR 968."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1054"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.054
 

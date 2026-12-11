@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39435"
+id: "bcb:comunicado:39435"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39435"
 titulo: "Comunicado N° 39.435"
-data_publicacao: "2022-11-18"
+data: "2022-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a descontinuidade do acesso de pessoas físicas ao sistema Ptax e informa alternativas de acesso às informações de taxas de câmbio no sítio do Banco Central do Brasil na internet."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39435"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-18"
 ementa: "Comunica a descontinuidade do acesso de pessoas físicas ao sistema Ptax e informa alternativas de acesso às informações de taxas de câmbio no sítio do Banco Central do Brasil na internet."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39435"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.435
 

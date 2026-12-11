@@ -1,15 +1,20 @@
 ---
-id: "circular-710"
+id: "bcb:circular:710"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "710"
 titulo: "Circular Nº 710"
-data_publicacao: "1982-07-01"
+data: "1982-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Em decorrência da Resolução nº 744/1982, baixa normas sobre o valor recolhido pelas instituições financeiras ao Banco Central do Brasil em razão do que preceitua o MCR 18-3-1."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=710"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-07-01"
 ementa: "Em decorrência da Resolução nº 744/1982, baixa normas sobre o valor recolhido pelas instituições financeiras ao Banco Central do Brasil em razão do que preceitua o MCR 18-3-1."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=710"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 710
 

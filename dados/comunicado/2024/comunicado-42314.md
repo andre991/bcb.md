@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42314"
+id: "bcb:comunicado:42314"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42314"
 titulo: "Comunicado N° 42.314"
-data_publicacao: "2024-10-23"
+data: "2024-10-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42314"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-10-23"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42314"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.314
 

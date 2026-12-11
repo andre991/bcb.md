@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44933"
+id: "bcb:comunicado:44933"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44933"
 titulo: "Comunicado N° 44.933"
-data_publicacao: "2026-03-19"
+data: "2026-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Sociedade de Crédito, Financiamento e Investimento, conforme consta do pedido de autorização para funcionamento de 29 de setembro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44933"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-19"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Sociedade de Crédito, Financiamento e Investimento, conforme consta do pedido de autorização para funcionamento de 29 de setembro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44933"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.933
 

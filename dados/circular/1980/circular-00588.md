@@ -1,15 +1,20 @@
 ---
-id: "circular-588"
+id: "bcb:circular:588"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "588"
 titulo: "Circular Nº 588"
-data_publicacao: "1980-12-17"
+data: "1980-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS COMERCIAIS, BANCOS DE INVESTIMENTO E SOCIEDADES DE CREDITO FINANCIAMENTO E INVESTIMENTO - EXPANSAO DE 50% NAS OPERACOES, PARA O EXERCICIO DE 1981 - REVOGACAO DA RESOLUCAO 605, DE 02/04/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=588"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-12-17"
 ementa: "BANCOS COMERCIAIS, BANCOS DE INVESTIMENTO E SOCIEDADES DE CREDITO FINANCIAMENTO E INVESTIMENTO - EXPANSAO DE 50% NAS OPERACOES, PARA O EXERCICIO DE 1981 - REVOGACAO DA RESOLUCAO 605, DE 02/04/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=588"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 588
 

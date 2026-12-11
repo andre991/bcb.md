@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11138"
+id: "bcb:comunicado:11138"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11138"
 titulo: "COMUNICADO N. 011138"
-data_publicacao: "2003-06-16"
+data: "2003-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a liberação para testes do Sistema Central de Risco de Crédito, de que trata a Circular 3.098, de 2002, para as cooperativas de crédito, cooperativas centrais de crédito e sociedades de crédito ao microempreendedor."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11138"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-06-16"
 ementa: "Comunica a liberação para testes do Sistema Central de Risco de Crédito, de que trata a Circular 3.098, de 2002, para as cooperativas de crédito, cooperativas centrais de crédito e sociedades de crédito ao microempreendedor."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11138"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011138
 

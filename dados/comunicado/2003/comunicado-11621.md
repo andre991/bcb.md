@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11621"
+id: "bcb:comunicado:11621"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11621"
 titulo: "COMUNICADO N. 011621"
-data_publicacao: "2003-11-24"
+data: "2003-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Companhia de Crédito, Financiamento e Investimento Renault do Brasil e na Companhia de Arrendamento Mercantil Renault do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11621"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-11-24"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Companhia de Crédito, Financiamento e Investimento Renault do Brasil e na Companhia de Arrendamento Mercantil Renault do Brasil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11621"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011621
 

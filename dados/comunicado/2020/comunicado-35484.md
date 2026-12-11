@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35484"
+id: "bcb:comunicado:35484"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35484"
 titulo: "Comunicado N° 35.484"
-data_publicacao: "2020-04-07"
+data: "2020-04-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Corretora Amazonense de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35484"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-07"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Corretora Amazonense de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35484"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.484
 

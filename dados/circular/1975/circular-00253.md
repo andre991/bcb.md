@@ -1,15 +1,20 @@
 ---
-id: "circular-253"
+id: "bcb:circular:253"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "253"
 titulo: "Circular Nº 253"
-data_publicacao: "1975-05-08"
+data: "1975-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "NORMAS COMPLEMENTARES PARA O REGISTRO DE APLICACOES DE INVESTIDORES ESTRANGEIROS NO CAPITAL DAS SOCIEDADES DE INVESTIMENTO DE QUE TRATA A RESOLUCAO 323, DE 08/05/75, DECORRENTES DO INGRESSO DE DIVISAS NO PAIS E DAS BONIFICACOES EM ACOES ATRIBUIDAS AQUELES INVESTIDORES, EM AUMENTOS DE CAPITAL DA SOCIEDADE, POR INCORPORACAO DE LUCROS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=253"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-05-08"
 ementa: "NORMAS COMPLEMENTARES PARA O REGISTRO DE APLICACOES DE INVESTIDORES ESTRANGEIROS NO CAPITAL DAS SOCIEDADES DE INVESTIMENTO DE QUE TRATA A RESOLUCAO 323, DE 08/05/75, DECORRENTES DO INGRESSO DE DIVISAS NO PAIS E DAS BONIFICACOES EM ACOES ATRIBUIDAS AQUELES INVESTIDORES, EM AUMENTOS DE CAPITAL DA SOCIEDADE, POR INCORPORACAO DE LUCROS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=253"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 253
 

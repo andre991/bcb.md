@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25052"
+id: "bcb:comunicado:25052"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25052"
 titulo: "Comunicado Nº 25.052"
-data_publicacao: "2013-12-30"
+data: "2013-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão do Médio Leste de Mato Grosso - Sicoob Primavera."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25052"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-30"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão do Médio Leste de Mato Grosso - Sicoob Primavera."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25052"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.052
 

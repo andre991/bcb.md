@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19728"
+id: "bcb:comunicado:19728"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19728"
 titulo: "COMUNICADO N. 019728"
-data_publicacao: "2010-05-17"
+data: "2010-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alterações nas Instruções de Preenchimento do Demonstrativo de Limites Operacionais (DLO), de que tratam a Circular nº 3.398, de 23 de julho de 2008, e Carta- Circular nº 3.415 de 1º de outubro de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19728"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-17"
 ementa: "Comunica alterações nas Instruções de Preenchimento do Demonstrativo de Limites Operacionais (DLO), de que tratam a Circular nº 3.398, de 23 de julho de 2008, e Carta- Circular nº 3.415 de 1º de outubro de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19728"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019728
 

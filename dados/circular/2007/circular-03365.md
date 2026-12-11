@@ -1,15 +1,20 @@
 ---
-id: "circular-3365"
+id: "bcb:circular:3365"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3365"
 titulo: "Circular Nº 3.365"
-data_publicacao: "2007-09-14"
+data: "2007-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a mensuração de risco de taxas de juros das operações não classificadas na carteira de negociação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3365"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-09-14"
 ementa: "Dispõe sobre a mensuração de risco de taxas de juros das operações não classificadas na carteira de negociação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3365"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.365
 

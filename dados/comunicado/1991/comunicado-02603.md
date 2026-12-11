@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2603"
+id: "bcb:comunicado:2603"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2603"
 titulo: "COMUNICADO N. 002603"
-data_publicacao: "1991-11-29"
+data: "1991-11-29"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2603"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-29"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2603"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002603
 

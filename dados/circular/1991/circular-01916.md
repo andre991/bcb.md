@@ -1,15 +1,20 @@
 ---
-id: "circular-1916"
+id: "bcb:circular:1916"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1916"
 titulo: "Circular Nº 1.916"
-data_publicacao: "1991-03-20"
+data: "1991-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "DISPENSA AOS TITULOS DA DIVIDA PUBLICA DOS ESTADOS DE SANTA CATARINA E DE SAO PAULO, INTEGRANTES DE CARTEIRA DE FUNDOS DE APLICACAO FINANCEIRA (FUNDAO), O TRATAMENTO PREVISTO NA CIRCULAR 1912, DE 06/03/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1916"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-03-20"
 ementa: "DISPENSA AOS TITULOS DA DIVIDA PUBLICA DOS ESTADOS DE SANTA CATARINA E DE SAO PAULO, INTEGRANTES DE CARTEIRA DE FUNDOS DE APLICACAO FINANCEIRA (FUNDAO), O TRATAMENTO PREVISTO NA CIRCULAR 1912, DE 06/03/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1916"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.916
 

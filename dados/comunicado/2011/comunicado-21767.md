@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21767"
+id: "bcb:comunicado:21767"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21767"
 titulo: "COMUNICADO N. 021767"
-data_publicacao: "2011-12-07"
+data: "2011-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o valor da Unidade Padrão de Capital (UPC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21767"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-07"
 ementa: "Divulga o valor da Unidade Padrão de Capital (UPC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21767"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021767
 

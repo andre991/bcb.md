@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1169"
+id: "bcb:resolucao:1169"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1169"
 titulo: "Resolução Nº 1.169"
-data_publicacao: "1986-08-20"
+data: "1986-08-20"
 orgao: "Banco Central do Brasil"
+resumo: "AQUISICAO DE TRIGO NACIONAL E DE TRITICALE - SISTEMA ESPECIAL PARA COMPRA DA SAFRA 1986 - PROPOE PARA O TRITICALE O PRECO EQUIVALENTE A 20% DO PRECO DO TRIGO - DEPARTAMENTO DE COMERCIALIZACAO DO TRIGO (CTRIN) - BANCO DO BRASIL S/A."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1169"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-08-20"
 ementa: "AQUISICAO DE TRIGO NACIONAL E DE TRITICALE - SISTEMA ESPECIAL PARA COMPRA DA SAFRA 1986 - PROPOE PARA O TRITICALE O PRECO EQUIVALENTE A 20% DO PRECO DO TRIGO - DEPARTAMENTO DE COMERCIALIZACAO DO TRIGO (CTRIN) - BANCO DO BRASIL S/A."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1169"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.169
 

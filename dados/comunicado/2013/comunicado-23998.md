@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23998"
+id: "bcb:comunicado:23998"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23998"
 titulo: "Comunicado Nº 23.998"
-data_publicacao: "2013-05-28"
+data: "2013-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão das Micro - Regiões de Goiânia e Anápolis Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23998"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-28"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão das Micro - Regiões de Goiânia e Anápolis Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23998"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.998
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14529"
+id: "bcb:comunicado:14529"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14529"
 titulo: "COMUNICADO N. 014529"
-data_publicacao: "2006-05-23"
+data: "2006-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 20, 21 e 22 de maio de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14529"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-05-23"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 20, 21 e 22 de maio de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14529"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014529
 

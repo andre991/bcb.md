@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40036"
+id: "bcb:comunicado:40036"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40036"
 titulo: "Comunicado N° 40.036"
-data_publicacao: "2023-04-12"
+data: "2023-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40036"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-04-12"
 ementa: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40036"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.036
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5326"
+id: "bcb:resolucao-cmn:5326"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5326"
 titulo: "Resolução CMN N° 5.326"
-data_publicacao: "2026-07-03"
+data: "2026-07-03"
 orgao: "Conselho Monetário Nacional"
+resumo: "Estabelece as condições, os encargos financeiros e os prazos aplicáveis à linha de crédito reembolsável de que trata o art. 3º da Medida Provisória nº 1.373, de 29 de junho de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5326"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-03"
 ementa: "Estabelece as condições, os encargos financeiros e os prazos aplicáveis à linha de crédito reembolsável de que trata o art. 3º da Medida Provisória nº 1.373, de 29 de junho de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5326"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.326
 

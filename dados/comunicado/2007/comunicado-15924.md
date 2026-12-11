@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15924"
+id: "bcb:comunicado:15924"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15924"
 titulo: "COMUNICADO N. 015924"
-data_publicacao: "2007-07-25"
+data: "2007-07-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Alves Ferreira Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15924"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-07-25"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Alves Ferreira Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15924"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015924
 

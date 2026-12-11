@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18447"
+id: "bcb:comunicado:18447"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18447"
 titulo: "COMUNICADO N. 018447"
-data_publicacao: "2009-05-13"
+data: "2009-05-13"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18447"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-05-13"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18447"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018447
 

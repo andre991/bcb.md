@@ -1,14 +1,18 @@
 ---
-id: "comunicado-20449"
+id: "bcb:comunicado:20449"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20449"
 titulo: "COMUNICADO N. 020449"
-data_publicacao: "2010-12-29"
+data: "2010-12-29"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20449"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-29"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20449"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020449
 

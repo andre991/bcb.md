@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4460"
+id: "bcb:comunicado:4460"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4460"
 titulo: "COMUNICADO N. 004460"
-data_publicacao: "1995-02-21"
+data: "1995-02-21"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4460"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-02-21"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4460"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004460
 

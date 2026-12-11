@@ -1,15 +1,20 @@
 ---
-id: "circular-3175"
+id: "bcb:circular:3175"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3175"
 titulo: "Circular Nº 3.175"
-data_publicacao: "2003-01-15"
+data: "2003-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos relativos à publicação de declaração de propósito por parte de sócios fundadores e administradores de cooperativas de crédito de pequenos empresários, microempresários ou microempreendedores."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3175"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-01-15"
 ementa: "Estabelece procedimentos relativos à publicação de declaração de propósito por parte de sócios fundadores e administradores de cooperativas de crédito de pequenos empresários, microempresários ou microempreendedores."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3175"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.175
 

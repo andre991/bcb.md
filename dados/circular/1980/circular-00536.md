@@ -1,15 +1,20 @@
 ---
-id: "circular-536"
+id: "bcb:circular:536"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "536"
 titulo: "Circular Nº 536"
-data_publicacao: "1980-05-22"
+data: "1980-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ASSISTENCIA FINANCEIRA ESPECIAL - ESTIAGENS EM DIVERSAS AREAS DA REGIAO NORDESTE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=536"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-05-22"
 ementa: "CREDITO RURAL - ASSISTENCIA FINANCEIRA ESPECIAL - ESTIAGENS EM DIVERSAS AREAS DA REGIAO NORDESTE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=536"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 536
 

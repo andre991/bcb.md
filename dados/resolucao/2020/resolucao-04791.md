@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4791"
+id: "bcb:resolucao:4791"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4791"
 titulo: "Resolução N° 4.791"
-data_publicacao: "2020-03-26"
+data: "2020-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.782, de 16 de março de 2020, que estabelece, por tempo determinado, em função de eventuais impactos da Covid-19 na economia, critérios temporários para a caracterização das reestruturações de operações de crédito, para fins de gerenciamento de risco de crédito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4791"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-26"
 ementa: "Altera a Resolução nº 4.782, de 16 de março de 2020, que estabelece, por tempo determinado, em função de eventuais impactos da Covid-19 na economia, critérios temporários para a caracterização das reestruturações de operações de crédito, para fins de gerenciamento de risco de crédito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4791"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.791
 

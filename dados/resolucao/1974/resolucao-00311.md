@@ -1,15 +1,20 @@
 ---
-id: "resolucao-311"
+id: "bcb:resolucao:311"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "311"
 titulo: "Resolução Nº 311"
-data_publicacao: "1974-11-11"
+data: "1974-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "ISENCAO TOTAL DE ENCARGOS FINANCEIROS NAS OPERACOES DE CREDITO RURAL DE AQUISICAO DE INSUMOS UTILIZAVEIS NAS ATIVIDADES AGROPECUARIAS E QUE JA VEM SENDO PARCIALMENTE SUBSIDIADAS PELO FUNDAG."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=311"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-11-11"
 ementa: "ISENCAO TOTAL DE ENCARGOS FINANCEIROS NAS OPERACOES DE CREDITO RURAL DE AQUISICAO DE INSUMOS UTILIZAVEIS NAS ATIVIDADES AGROPECUARIAS E QUE JA VEM SENDO PARCIALMENTE SUBSIDIADAS PELO FUNDAG."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=311"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 311
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-38"
+id: "bcb:instrucao-normativa-bcb:38"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "38"
 titulo: "Instrução Normativa BCB N° 38"
-data_publicacao: "2020-11-03"
+data: "2020-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos, documentos e informações necessárias para a instrução de pedidos de autorização para funcionamento, alteração de controle, reorganização societária, alteração em participação qualificada, cancelamento da autorização para funcionamento e aprovação de nomes para o exercício de cargos de administração nas instituições de pagamento que prestem serviço exclusivamente na modalidade de iniciador de transação de pagamento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=38"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-03"
 ementa: "Divulga procedimentos, documentos e informações necessárias para a instrução de pedidos de autorização para funcionamento, alteração de controle, reorganização societária, alteração em participação qualificada, cancelamento da autorização para funcionamento e aprovação de nomes para o exercício de cargos de administração nas instituições de pagamento que prestem serviço exclusivamente na modalidade de iniciador de transação de pagamento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=38"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 38
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3961"
+id: "bcb:circular:3961"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3961"
 titulo: "Circular N° 3.961"
-data_publicacao: "2019-09-24"
+data: "2019-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.639, de 4 de março de 2013, que estabelece procedimentos para cálculo da parcela dos ativos ponderados pelo risco (RWA) referente às exposições sujeitas à variação dos preços de mercadorias (commodities) cujo requerimento de capital é calculado mediante abordagem padronizada, de que trata a Resolução nº 4.193, de 1º de março de 2013."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3961"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-09-24"
 ementa: "Altera a Circular nº 3.639, de 4 de março de 2013, que estabelece procedimentos para cálculo da parcela dos ativos ponderados pelo risco (RWA) referente às exposições sujeitas à variação dos preços de mercadorias (commodities) cujo requerimento de capital é calculado mediante abordagem padronizada, de que trata a Resolução nº 4.193, de 1º de março de 2013."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3961"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.961
 

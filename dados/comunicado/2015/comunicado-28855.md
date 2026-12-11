@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28855"
+id: "bcb:comunicado:28855"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28855"
 titulo: "Comunicado N° 28.855"
-data_publicacao: "2015-12-08"
+data: "2015-12-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Moreira Corretora de câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28855"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-08"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Moreira Corretora de câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28855"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.855
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-803"
+id: "bcb:resolucao:803"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "803"
 titulo: "Resolução Nº 803"
-data_publicacao: "1983-03-10"
+data: "1983-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS COMERCIAIS, BANCOS DE INVESTIMENTO E BANCOS DE DESENVOLVIMENTO - REFINANCIAMENTO AS PEQUENAS E MEDIAS EMPRESAS QUE CONTRAIRAM EMPRESTIMOS OU FINANCIAMENTOS EXTERNOS VENCIVEIS NO EXERCICIO DE 1983 E QUE NAO TENHAM ADQUIRIDO ORTN COM CLAUSULA CAMBIAL, PARA COMPENSAR A MAXIDESVALORIZACAO DO CRUZEIRO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=803"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-03-10"
 ementa: "BANCOS COMERCIAIS, BANCOS DE INVESTIMENTO E BANCOS DE DESENVOLVIMENTO - REFINANCIAMENTO AS PEQUENAS E MEDIAS EMPRESAS QUE CONTRAIRAM EMPRESTIMOS OU FINANCIAMENTOS EXTERNOS VENCIVEIS NO EXERCICIO DE 1983 E QUE NAO TENHAM ADQUIRIDO ORTN COM CLAUSULA CAMBIAL, PARA COMPENSAR A MAXIDESVALORIZACAO DO CRUZEIRO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=803"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 803
 

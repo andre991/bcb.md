@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4604"
+id: "bcb:comunicado:4604"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4604"
 titulo: "COMUNICADO N. 004604"
-data_publicacao: "1995-05-26"
+data: "1995-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "Faculta a abertura e prorrogacao de ex- pediente das agencias das Instituicoes Financeiras Oficiais Federais e Esta- duais, autorizadas a receber as Decla- racoes do Imposto de Renda, exercicio de 1995, e da outras providencias."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4604"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-26"
 ementa: "Faculta a abertura e prorrogacao de ex- pediente das agencias das Instituicoes Financeiras Oficiais Federais e Esta- duais, autorizadas a receber as Decla- racoes do Imposto de Renda, exercicio de 1995, e da outras providencias."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4604"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004604
 

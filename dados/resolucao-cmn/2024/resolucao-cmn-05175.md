@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5175"
+id: "bcb:resolucao-cmn:5175"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5175"
 titulo: "Resolução CMN N° 5.175"
-data_publicacao: "2024-09-26"
+data: "2024-09-26"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta normas da Seção 7 (Programa de Financiamento a Sistemas de Produção Agropecuária Sustentáveis – RenovAgro) e da Seção 9 (Programa para Construção e Ampliação de Armazéns – PCA) do Capítulo 11 (Programas de Investimento Agropecuário – InvestAgro) do Manual de Crédito Rural – MCR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5175"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-26"
 ementa: "Ajusta normas da Seção 7 (Programa de Financiamento a Sistemas de Produção Agropecuária Sustentáveis – RenovAgro) e da Seção 9 (Programa para Construção e Ampliação de Armazéns – PCA) do Capítulo 11 (Programas de Investimento Agropecuário – InvestAgro) do Manual de Crédito Rural – MCR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5175"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.175
 

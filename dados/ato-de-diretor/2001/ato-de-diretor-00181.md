@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-181"
+id: "bcb:ato-de-diretor:181"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "181"
 titulo: "ATO-DE-DIRETOR N. 000181"
-data_publicacao: "2001-11-27"
+data: "2001-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusão do inquérito procedido na empresa MASTER ADMINISTRADORA DE CONSÓRCIO S/C LTDA. - Em liquidação extrajudicial - (CNPJ 55.049.043/0001-53), com sede em Diadema - SP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=181"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-11-27"
 ementa: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusão do inquérito procedido na empresa MASTER ADMINISTRADORA DE CONSÓRCIO S/C LTDA. - Em liquidação extrajudicial - (CNPJ 55.049.043/0001-53), com sede em Diadema - SP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=181"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000181
 

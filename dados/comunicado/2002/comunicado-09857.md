@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9857"
+id: "bcb:comunicado:9857"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9857"
 titulo: "COMUNICADO N. 009857"
-data_publicacao: "2002-08-05"
+data: "2002-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização da operação prevista no parágrafo 3 do Comuni- cado nº 9.232, de 1º de fevereiro de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9857"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-05"
 ementa: "Divulga a realização da operação prevista no parágrafo 3 do Comuni- cado nº 9.232, de 1º de fevereiro de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9857"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009857
 

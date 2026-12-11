@@ -1,15 +1,20 @@
 ---
-id: "resolucao-848"
+id: "bcb:resolucao:848"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "848"
 titulo: "Resolução Nº 848"
-data_publicacao: "1983-07-20"
+data: "1983-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - NAO INCIDENCIA NA IMPORTACAO DE SERVICOS PARA DESPESAS DE TRIPULACAO, MANUTENCAO DE REPAROS E CUSTEIO DE VEICULOS, AERONAVES E EMBARCACOES, QUANDO DECORRENTES DE OPERACOES DE COMERCIO EXTERIOR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=848"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-07-20"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - NAO INCIDENCIA NA IMPORTACAO DE SERVICOS PARA DESPESAS DE TRIPULACAO, MANUTENCAO DE REPAROS E CUSTEIO DE VEICULOS, AERONAVES E EMBARCACOES, QUANDO DECORRENTES DE OPERACOES DE COMERCIO EXTERIOR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=848"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 848
 

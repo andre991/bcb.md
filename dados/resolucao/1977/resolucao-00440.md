@@ -1,15 +1,20 @@
 ---
-id: "resolucao-440"
+id: "bcb:resolucao:440"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "440"
 titulo: "Resolução Nº 440"
-data_publicacao: "1977-07-22"
+data: "1977-07-22"
 orgao: "Banco Central do Brasil"
+resumo: "SOJA - ALTERACAO DAS CONDICOES DE SUBSIDIO AS INDUSTRIAIS RODUTORAS DE OLEO, TORTA E FARELO, NAS VENDAS PARA O MERCADO INTERNO - REDUCAO DA QUOTA DE CONTRIBUICAO AD VALOREM PARA 4% INCIDENTE SOBRE OS PRECOS FOB DA IMPORTACAO - REVISAO NOS NIVEIS REFERENTES A QUOTA DE CONTRIBUICAO E AOS SUBSIDIOS A FIM DE COMPATIBILIZA-LOS AS ATUAIS CONDICOES DOS MERCADOS EXTERNO E INTERNO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=440"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-07-22"
 ementa: "SOJA - ALTERACAO DAS CONDICOES DE SUBSIDIO AS INDUSTRIAIS RODUTORAS DE OLEO, TORTA E FARELO, NAS VENDAS PARA O MERCADO INTERNO - REDUCAO DA QUOTA DE CONTRIBUICAO AD VALOREM PARA 4% INCIDENTE SOBRE OS PRECOS FOB DA IMPORTACAO - REVISAO NOS NIVEIS REFERENTES A QUOTA DE CONTRIBUICAO E AOS SUBSIDIOS A FIM DE COMPATIBILIZA-LOS AS ATUAIS CONDICOES DOS MERCADOS EXTERNO E INTERNO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=440"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 440
 

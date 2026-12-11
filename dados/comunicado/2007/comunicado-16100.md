@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16100"
+id: "bcb:comunicado:16100"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16100"
 titulo: "COMUNICADO N. 016100"
-data_publicacao: "2007-09-17"
+data: "2007-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cipasa Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16100"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-09-17"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cipasa Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16100"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016100
 

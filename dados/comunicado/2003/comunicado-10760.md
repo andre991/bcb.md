@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10760"
+id: "bcb:comunicado:10760"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10760"
 titulo: "COMUNICADO N. 010760"
-data_publicacao: "2003-02-24"
+data: "2003-02-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operação de compra de títulos com com- promisso de revenda ao Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10760"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-02-24"
 ementa: "Divulga condições para a realização de operação de compra de títulos com com- promisso de revenda ao Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10760"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010760
 

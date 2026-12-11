@@ -1,15 +1,20 @@
 ---
-id: "circular-2293"
+id: "bcb:circular:2293"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2293"
 titulo: "Circular Nº 2.293"
-data_publicacao: "1993-04-14"
+data: "1993-04-14"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE O RECOLHIMENTO DO ENCAIXE OBRIGATÓRIO COM BASE NOS RECURSOS ORIUNDOS DE DEPÓSITOS DE POUPANÇA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2293"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-04-14"
 ementa: "DISPÕE SOBRE O RECOLHIMENTO DO ENCAIXE OBRIGATÓRIO COM BASE NOS RECURSOS ORIUNDOS DE DEPÓSITOS DE POUPANÇA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2293"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.293
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2503"
+id: "bcb:comunicado:2503"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2503"
 titulo: "COMUNICADO N. 002503"
-data_publicacao: "1991-08-09"
+data: "1991-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS FATORES DIARIOS DE REMUNERA- CAO DOS SALDOS EM CRUZADOS NOVOS PARA O PERIODO DE 13 A 31 DE AGOSTO DE 1991 E PARA OS DIAS 01 E 02 DE SETEMBRO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2503"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-09"
 ementa: "DIVULGA OS FATORES DIARIOS DE REMUNERA- CAO DOS SALDOS EM CRUZADOS NOVOS PARA O PERIODO DE 13 A 31 DE AGOSTO DE 1991 E PARA OS DIAS 01 E 02 DE SETEMBRO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2503"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002503
 

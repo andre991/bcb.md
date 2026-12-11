@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7545"
+id: "bcb:comunicado:7545"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7545"
 titulo: "COMUNICADO N. 007545"
-data_publicacao: "2000-05-17"
+data: "2000-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco GE Capital S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7545"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-05-17"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco GE Capital S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7545"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007545
 

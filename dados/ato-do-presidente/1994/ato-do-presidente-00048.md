@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-48"
+id: "bcb:ato-do-presidente:48"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "48"
 titulo: "ATO-PRESI N. 000048"
-data_publicacao: "1994-07-20"
+data: "1994-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da GARAVELO - DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A., CGC n. 59.639.104, com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=48"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-20"
 ementa: "I - decretar a liquidacao extrajudicial da GARAVELO - DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A., CGC n. 59.639.104, com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=48"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000048
 

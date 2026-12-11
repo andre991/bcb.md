@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3410"
+id: "bcb:resolucao:3410"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3410"
 titulo: "Resolução Nº 3.410"
-data_publicacao: "2006-09-27"
+data: "2006-09-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 16 do Regulamento anexo à Resolução 3.347, de 2006, que dispõe sobre o direcionamento dos recursos captados em depósitos de poupança pelas entidades integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3410"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-09-27"
 ementa: "Altera o art. 16 do Regulamento anexo à Resolução 3.347, de 2006, que dispõe sobre o direcionamento dos recursos captados em depósitos de poupança pelas entidades integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3410"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.410
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2458"
+id: "bcb:carta-circular:2458"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2458"
 titulo: "Carta Circular Nº 2.458"
-data_publicacao: "1994-05-26"
+data: "1994-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "Mercado de Cambio de Taxas Flutuantes Atualizacao n. 34."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2458"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-05-26"
 ementa: "Mercado de Cambio de Taxas Flutuantes Atualizacao n. 34."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2458"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.458
 

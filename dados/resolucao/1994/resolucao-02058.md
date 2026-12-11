@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2058"
+id: "bcb:resolucao:2058"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2058"
 titulo: "Resolução Nº 2.058"
-data_publicacao: "1994-03-23"
+data: "1994-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "RESOLUÇÃO Nº 2.008, DE 28.07.93 MARGEM DECORRENTE DA BAIXA DAS OPERAÇÕES INCLUÍDAS NO PROGRAMA DE REFINANCIAMENTO INSTITUÍDO PELA LEI Nº 8.727, DE 05.11.93 IMPOSSIBILIDADE DE UTILIZAÇÃO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2058"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-23"
 ementa: "RESOLUÇÃO Nº 2.008, DE 28.07.93 MARGEM DECORRENTE DA BAIXA DAS OPERAÇÕES INCLUÍDAS NO PROGRAMA DE REFINANCIAMENTO INSTITUÍDO PELA LEI Nº 8.727, DE 05.11.93 IMPOSSIBILIDADE DE UTILIZAÇÃO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2058"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.058
 

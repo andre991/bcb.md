@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2218"
+id: "bcb:resolucao:2218"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2218"
 titulo: "Resolução Nº 2.218"
-data_publicacao: "1995-12-05"
+data: "1995-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "Limita as operações de Antecipação de Receitas Orçamentárias (ARO) aos saldos de 30.11.95."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2218"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-12-05"
 ementa: "Limita as operações de Antecipação de Receitas Orçamentárias (ARO) aos saldos de 30.11.95."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2218"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.218
 

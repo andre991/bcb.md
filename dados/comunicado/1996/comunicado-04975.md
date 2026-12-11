@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4975"
+id: "bcb:comunicado:4975"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4975"
 titulo: "COMUNICADO N. 004975"
-data_publicacao: "1996-01-19"
+data: "1996-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "sistema de registro de operacoes de credito com o setor publico - cadip - cria a modalidade de codigo 44 e tor- na disponivel \"on line\" os codigos de de erros do processamento \"batch\"."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4975"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-19"
 ementa: "sistema de registro de operacoes de credito com o setor publico - cadip - cria a modalidade de codigo 44 e tor- na disponivel \"on line\" os codigos de de erros do processamento \"batch\"."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4975"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004975
 

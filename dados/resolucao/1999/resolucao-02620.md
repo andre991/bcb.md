@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2620"
+id: "bcb:resolucao:2620"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2620"
 titulo: "Resolução Nº 2.620"
-data_publicacao: "1999-07-16"
+data: "1999-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de prazo adicional para pagamento de financiamentos amparados por recursos do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2620"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-07-16"
 ementa: "Dispõe sobre concessão de prazo adicional para pagamento de financiamentos amparados por recursos do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2620"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.620
 

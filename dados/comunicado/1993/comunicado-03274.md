@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3274"
+id: "bcb:comunicado:3274"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3274"
 titulo: "COMUNICADO N. 003274"
-data_publicacao: "1993-04-07"
+data: "1993-04-07"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa a TRD para o dia 12 de abril de 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3274"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-04-07"
 ementa: "Fixa a TRD para o dia 12 de abril de 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3274"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003274
 

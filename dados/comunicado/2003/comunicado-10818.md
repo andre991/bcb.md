@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10818"
+id: "bcb:comunicado:10818"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10818"
 titulo: "COMUNICADO N. 010818"
-data_publicacao: "2003-03-13"
+data: "2003-03-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Ford S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10818"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-03-13"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Ford S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10818"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010818
 

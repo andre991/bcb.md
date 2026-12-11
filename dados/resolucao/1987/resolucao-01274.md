@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1274"
+id: "bcb:resolucao:1274"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1274"
 titulo: "Resolução Nº 1.274"
-data_publicacao: "1987-03-19"
+data: "1987-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "LINHA ESPECIAL DE REFINANCIAMENTO BANCOS COMERCIAIS, DESTINADA A ACOLHER OPERACOES DE FINANCIAMENTO DE CAPITAL DE GIRO AS MICRO PEQUENAS E MEDIAS EMPRESAS COMERCIAIS, INDUSTRIAIS E DE PRESTACOES DE SERVICOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1274"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-19"
 ementa: "LINHA ESPECIAL DE REFINANCIAMENTO BANCOS COMERCIAIS, DESTINADA A ACOLHER OPERACOES DE FINANCIAMENTO DE CAPITAL DE GIRO AS MICRO PEQUENAS E MEDIAS EMPRESAS COMERCIAIS, INDUSTRIAIS E DE PRESTACOES DE SERVICOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1274"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.274
 

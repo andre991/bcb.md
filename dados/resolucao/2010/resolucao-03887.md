@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3887"
+id: "bcb:resolucao:3887"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3887"
 titulo: "Resolução Nº 3.887"
-data_publicacao: "2010-07-29"
+data: "2010-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os prazos de que trata a Resolução nº 3.806, de 28 de outubro de 2009, que regulamenta os arts. 24, 25 e 26 da Lei nº 11.775, de 17 de setembro de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3887"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-29"
 ementa: "Altera os prazos de que trata a Resolução nº 3.806, de 28 de outubro de 2009, que regulamenta os arts. 24, 25 e 26 da Lei nº 11.775, de 17 de setembro de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3887"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.887
 

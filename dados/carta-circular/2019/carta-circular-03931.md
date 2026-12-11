@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3931"
+id: "bcb:carta-circular:3931"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3931"
 titulo: "Carta Circular N° 3.931"
-data_publicacao: "2019-02-14"
+data: "2019-02-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a tabela de serviços e valores do Sistema de Informações Banco Central (Sisbacen), de que trata o art. 17 do Regulamento do Sistema de Informações Banco Central (Sisbacen), anexo à Circular nº 3.913, de 5 de setembro de 2018."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3931"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-02-14"
 ementa: "Divulga a tabela de serviços e valores do Sistema de Informações Banco Central (Sisbacen), de que trata o art. 17 do Regulamento do Sistema de Informações Banco Central (Sisbacen), anexo à Circular nº 3.913, de 5 de setembro de 2018."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3931"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.931
 

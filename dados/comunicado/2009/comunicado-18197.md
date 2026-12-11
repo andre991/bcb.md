@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18197"
+id: "bcb:comunicado:18197"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18197"
 titulo: "COMUNICADO N. 018197"
-data_publicacao: "2009-03-19"
+data: "2009-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Lúmina Corretora de Câmbio Ltda. e de pretendente a cargo na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18197"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-19"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Lúmina Corretora de Câmbio Ltda. e de pretendente a cargo na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18197"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018197
 

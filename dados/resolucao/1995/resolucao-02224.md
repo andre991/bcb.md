@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2224"
+id: "bcb:resolucao:2224"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2224"
 titulo: "Resolução Nº 2.224"
-data_publicacao: "1995-12-20"
+data: "1995-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece normas aplicáveis aos financiamentos das exportações brasileiras ao amparo do Programa de Financiamento às Exportações (PROEX)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2224"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-12-20"
 ementa: "Estabelece normas aplicáveis aos financiamentos das exportações brasileiras ao amparo do Programa de Financiamento às Exportações (PROEX)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2224"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.224
 

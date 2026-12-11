@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42059"
+id: "bcb:comunicado:42059"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42059"
 titulo: "Comunicado N° 42.059"
-data_publicacao: "2024-08-30"
+data: "2024-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Legal (TLm), o Fator Selicm e o Fator IPCAm referentes a agosto de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42059"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-08-30"
 ementa: "Divulga a Taxa Legal (TLm), o Fator Selicm e o Fator IPCAm referentes a agosto de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42059"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.059
 

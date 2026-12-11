@@ -1,15 +1,20 @@
 ---
-id: "circular-3349"
+id: "bcb:circular:3349"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3349"
 titulo: "Circular Nº 3.349"
-data_publicacao: "2007-05-31"
+data: "2007-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga prazo da Circular 3.345, de 2007, para prestação de informações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3349"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-05-31"
 ementa: "Prorroga prazo da Circular 3.345, de 2007, para prestação de informações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3349"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.349
 

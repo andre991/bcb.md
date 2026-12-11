@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2077"
+id: "bcb:carta-circular:2077"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2077"
 titulo: "Carta Circular Nº 2.077"
-data_publicacao: "1990-04-27"
+data: "1990-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos de entrega e especificação das fitas magnéticas com dados relativos às operações de conversão, de cruzados novos para cruzeiros, de produtores de leite."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2077"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-27"
 ementa: "Estabelece procedimentos de entrega e especificação das fitas magnéticas com dados relativos às operações de conversão, de cruzados novos para cruzeiros, de produtores de leite."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2077"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.077
 

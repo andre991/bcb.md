@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5132"
+id: "bcb:resolucao-cmn:5132"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5132"
 titulo: "Resolução CMN N° 5.132"
-data_publicacao: "2024-05-10"
+data: "2024-05-10"
 orgao: "Conselho Monetário Nacional"
+resumo: "Autoriza a renegociação de operações de crédito rural em municípios do estado do Rio Grande do Sul atingidos por enchentes, alagamentos, chuvas intensas, enxurradas, vendaval, deslizamentos ou inundações."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5132"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-05-10"
 ementa: "Autoriza a renegociação de operações de crédito rural em municípios do estado do Rio Grande do Sul atingidos por enchentes, alagamentos, chuvas intensas, enxurradas, vendaval, deslizamentos ou inundações."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5132"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.132
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3649"
+id: "bcb:carta-circular:3649"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3649"
 titulo: "Carta Circular Nº 3.649"
-data_publicacao: "2014-04-09"
+data: "2014-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Inclui informações no leiaute e nas instruções de preenchimento do documento 3040 – Dados de Risco de Crédito, de que trata a Circular nº 3.567, de 12 de dezembro de 2011, e a Carta Circular nº 3.540, de 23 de fevereiro de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3649"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-09"
 ementa: "Inclui informações no leiaute e nas instruções de preenchimento do documento 3040 – Dados de Risco de Crédito, de que trata a Circular nº 3.567, de 12 de dezembro de 2011, e a Carta Circular nº 3.540, de 23 de fevereiro de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3649"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.649
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21274"
+id: "bcb:comunicado:21274"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21274"
 titulo: "COMUNICADO N. 021274"
-data_publicacao: "2011-07-15"
+data: "2011-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Consórcio Nacional Volkswagen - Administradora de Consórcio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21274"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-07-15"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Consórcio Nacional Volkswagen - Administradora de Consórcio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21274"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021274
 

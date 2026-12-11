@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32369"
+id: "bcb:comunicado:32369"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32369"
 titulo: "Comunicado N° 32.369"
-data_publicacao: "2018-07-30"
+data: "2018-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 03/09/2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32369"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-07-30"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 03/09/2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32369"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.369
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31494"
+id: "bcb:comunicado:31494"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31494"
 titulo: "Comunicado N° 31.494"
-data_publicacao: "2017-12-19"
+data: "2017-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 16, 17 e 18 de dezembro de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31494"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-19"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 16, 17 e 18 de dezembro de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31494"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.494
 

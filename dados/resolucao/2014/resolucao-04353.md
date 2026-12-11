@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4353"
+id: "bcb:resolucao:4353"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4353"
 titulo: "Resolução Nº 4.353"
-data_publicacao: "2014-07-31"
+data: "2014-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Concede novo prazo para formalização da renegociação de parcelas de financiamentos rurais vinculados a lavouras de café arábica, prevista na Resolução nº 4.289, de 22 de novembro de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4353"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-07-31"
 ementa: "Concede novo prazo para formalização da renegociação de parcelas de financiamentos rurais vinculados a lavouras de café arábica, prevista na Resolução nº 4.289, de 22 de novembro de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4353"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.353
 

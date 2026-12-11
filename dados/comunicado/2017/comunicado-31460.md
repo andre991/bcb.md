@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31460"
+id: "bcb:comunicado:31460"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31460"
 titulo: "Comunicado N° 31.460"
-data_publicacao: "2017-12-12"
+data: "2017-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 9, 10 e 11 de dezembro de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31460"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-12"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 9, 10 e 11 de dezembro de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31460"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.460
 

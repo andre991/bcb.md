@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-262"
+id: "bcb:resolucao-bcb:262"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "262"
 titulo: "Resolução BCB N° 262"
-data_publicacao: "2022-11-22"
+data: "2022-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.689, de 16 de dezembro de 2013, que regulamenta, no âmbito do Banco Central do Brasil, as disposições sobre o capital estrangeiro no País, em relação ao prazo de prestação da declaração econômico-financeira referente à data-base de 30 de setembro de 2022."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=262"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-22"
 ementa: "Altera a Circular nº 3.689, de 16 de dezembro de 2013, que regulamenta, no âmbito do Banco Central do Brasil, as disposições sobre o capital estrangeiro no País, em relação ao prazo de prestação da declaração econômico-financeira referente à data-base de 30 de setembro de 2022."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=262"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 262
 

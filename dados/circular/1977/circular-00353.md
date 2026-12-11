@@ -1,15 +1,20 @@
 ---
-id: "circular-353"
+id: "bcb:circular:353"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "353"
 titulo: "Circular Nº 353"
-data_publicacao: "1977-07-28"
+data: "1977-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas para a escrituração das importâncias recolhidas como contribuição sindical pelos estabelecimentos bancários integrantes do sistema de arrecadação de receitas federais ou pelas caixas econômicas estaduais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=353"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-07-28"
 ementa: "Baixa normas para a escrituração das importâncias recolhidas como contribuição sindical pelos estabelecimentos bancários integrantes do sistema de arrecadação de receitas federais ou pelas caixas econômicas estaduais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=353"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 353
 

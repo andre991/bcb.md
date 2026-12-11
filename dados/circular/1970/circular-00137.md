@@ -1,15 +1,20 @@
 ---
-id: "circular-137"
+id: "bcb:circular:137"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "137"
 titulo: "Circular Nº 137"
-data_publicacao: "1970-06-29"
+data: "1970-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "PADRONIZACAO DO CHEQUE - PRORROGACAO DO PRAZO PARA ENTRADA EM VIGOR DA CIRCULAR 131, DE 17/10/69."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=137"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-06-29"
 ementa: "PADRONIZACAO DO CHEQUE - PRORROGACAO DO PRAZO PARA ENTRADA EM VIGOR DA CIRCULAR 131, DE 17/10/69."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=137"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 137
 

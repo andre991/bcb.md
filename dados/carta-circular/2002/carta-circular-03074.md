@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3074"
+id: "bcb:carta-circular:3074"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3074"
 titulo: "Carta Circular Nº 3.074"
-data_publicacao: "2002-12-30"
+data: "2002-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida procedimentos para reconhecimento e registro contábil de créditos tributários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3074"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-30"
 ementa: "Altera e consolida procedimentos para reconhecimento e registro contábil de créditos tributários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3074"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.074
 

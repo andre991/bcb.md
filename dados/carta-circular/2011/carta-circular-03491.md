@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3491"
+id: "bcb:carta-circular:3491"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3491"
 titulo: "Carta Circular Nº 3.491"
-data_publicacao: "2011-03-11"
+data: "2011-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "Revê procedimentos a respeito da prestação de informações de que trata a Circular nº 3.427, de 19 de dezembro de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3491"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-11"
 ementa: "Revê procedimentos a respeito da prestação de informações de que trata a Circular nº 3.427, de 19 de dezembro de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3491"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.491
 

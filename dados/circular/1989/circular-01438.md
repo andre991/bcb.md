@@ -1,15 +1,20 @@
 ---
-id: "circular-1438"
+id: "bcb:circular:1438"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1438"
 titulo: "Circular Nº 1.438"
-data_publicacao: "1989-02-03"
+data: "1989-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o regulamento de contrato de câmbio de exportação para liquidação futura em que se pactua cláusula de pagamento de prêmio ao exportador."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1438"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-02-03"
 ementa: "Dispõe sobre o regulamento de contrato de câmbio de exportação para liquidação futura em que se pactua cláusula de pagamento de prêmio ao exportador."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1438"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.438
 

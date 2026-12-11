@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27282"
+id: "bcb:comunicado:27282"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27282"
 titulo: "Comunicado Nº 27.282"
-data_publicacao: "2015-02-20"
+data: "2015-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento de Alagoas S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27282"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-02-20"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento de Alagoas S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27282"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.282
 

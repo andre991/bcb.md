@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1069"
+id: "bcb:ato-do-presidente:1069"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1069"
 titulo: "ATO-PRESI N. 001069"
-data_publicacao: "2004-06-03"
+data: "2004-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a pedido, WILLIAM MORENO EMEDIATO, carteira de identidade M843.900 - IISSP/MG e CPF 049.377.836-53 das funções de liquidante da LEASING PROGRESSO S.A. - ARRENDAMENTO MERCANTIL - Em liquidação extrajudicial - (CNPJ 42.507.152/0001-25), com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1069"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-06-03"
 ementa: "I - dispensar, a pedido, WILLIAM MORENO EMEDIATO, carteira de identidade M843.900 - IISSP/MG e CPF 049.377.836-53 das funções de liquidante da LEASING PROGRESSO S.A. - ARRENDAMENTO MERCANTIL - Em liquidação extrajudicial - (CNPJ 42.507.152/0001-25), com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1069"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001069
 

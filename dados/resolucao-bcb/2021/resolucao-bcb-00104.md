@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-104"
+id: "bcb:resolucao-bcb:104"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "104"
 titulo: "Resolução BCB N° 104"
-data_publicacao: "2021-06-08"
+data: "2021-06-08"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento anexo à Circular nº 4.027, de 12 de junho de 2020, que regulamenta o funcionamento do Sistema de Pagamentos Instantâneos (SPI) e da Conta Pagamentos Instantâneos (Conta PI) no Banco Central do Brasil, em razão da introdução do Mecanismo Especial de Devolução no regulamento do arranjo de pagamentos Pix, anexo à Resolução BCB nº 1, de 12 de agosto de 2020."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=104"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-08"
 ementa: "Altera o Regulamento anexo à Circular nº 4.027, de 12 de junho de 2020, que regulamenta o funcionamento do Sistema de Pagamentos Instantâneos (SPI) e da Conta Pagamentos Instantâneos (Conta PI) no Banco Central do Brasil, em razão da introdução do Mecanismo Especial de Devolução no regulamento do arranjo de pagamentos Pix, anexo à Resolução BCB nº 1, de 12 de agosto de 2020."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=104"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 104
 

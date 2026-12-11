@@ -1,15 +1,20 @@
 ---
-id: "circular-1925"
+id: "bcb:circular:1925"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1925"
 titulo: "Circular Nº 1.925"
-data_publicacao: "1991-03-27"
+data: "1991-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDOS DE APLICACAO FINANCEIRA (FUNDAO) - REQUISITO DE COMPOSICAO DA CARTEIRA - ALTERACAO DE PRAZO PARA ATENDIMENTO DE 01/04/91 PARA 03/04/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1925"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-03-27"
 ementa: "FUNDOS DE APLICACAO FINANCEIRA (FUNDAO) - REQUISITO DE COMPOSICAO DA CARTEIRA - ALTERACAO DE PRAZO PARA ATENDIMENTO DE 01/04/91 PARA 03/04/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1925"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.925
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29756"
+id: "bcb:comunicado:29756"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29756"
 titulo: "Comunicado N° 29.756"
-data_publicacao: "2016-07-28"
+data: "2016-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Associados Centro Leste Sicredi Centro Leste RS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29756"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-07-28"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Associados Centro Leste Sicredi Centro Leste RS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29756"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.756
 

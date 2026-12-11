@@ -1,15 +1,20 @@
 ---
-id: "circular-1305"
+id: "bcb:circular:1305"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1305"
 titulo: "Circular Nº 1.305"
-data_publicacao: "1988-03-23"
+data: "1988-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "OURO - POSTOS ESPECIAIS DE AQUISICAO NAS REGIOES DE GARIMPO. INSTALACAO POR BANCOS COMERCIAIS, BANCOS DE INVESTIMENTO E SOCIEDADES CORRETORAS E DISTRIBUIDORAS DE TITULOS E VALORES MOBILIARIOS, DE QUE TRATA A RESOLUCAO 1428, DE 15/12/1987. REGULAMENTACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1305"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-03-23"
 ementa: "OURO - POSTOS ESPECIAIS DE AQUISICAO NAS REGIOES DE GARIMPO. INSTALACAO POR BANCOS COMERCIAIS, BANCOS DE INVESTIMENTO E SOCIEDADES CORRETORAS E DISTRIBUIDORAS DE TITULOS E VALORES MOBILIARIOS, DE QUE TRATA A RESOLUCAO 1428, DE 15/12/1987. REGULAMENTACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1305"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.305
 

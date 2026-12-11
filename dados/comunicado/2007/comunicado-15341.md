@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15341"
+id: "bcb:comunicado:15341"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15341"
 titulo: "COMUNICADO N. 015341"
-data_publicacao: "2007-02-15"
+data: "2007-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Agência de Fomento do Estado de Santa Catarina S.A. - BADESC"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15341"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-02-15"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Agência de Fomento do Estado de Santa Catarina S.A. - BADESC"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15341"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015341
 

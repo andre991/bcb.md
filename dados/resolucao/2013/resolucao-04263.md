@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4263"
+id: "bcb:resolucao:4263"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4263"
 titulo: "Resolução Nº 4.263"
-data_publicacao: "2013-09-05"
+data: "2013-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as condições de emissão de Certificado de Operações Estruturadas (COE) pelas instituições financeiras que especifica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4263"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-09-05"
 ementa: "Dispõe sobre as condições de emissão de Certificado de Operações Estruturadas (COE) pelas instituições financeiras que especifica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4263"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.263
 

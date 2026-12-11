@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2223"
+id: "bcb:carta-circular:2223"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2223"
 titulo: "Carta Circular Nº 2.223"
-data_publicacao: "1991-10-04"
+data: "1991-10-04"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTACAO. DISPOE SOBRE O PAGAMENTO ANTECIPADO DE IMPORTACOES BRASILEIRAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2223"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-04"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTACAO. DISPOE SOBRE O PAGAMENTO ANTECIPADO DE IMPORTACOES BRASILEIRAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2223"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.223
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3705"
+id: "bcb:carta-circular:3705"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3705"
 titulo: "Carta Circular Nº 3.705"
-data_publicacao: "2015-04-29"
+data: "2015-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga esclarecimentos quanto à prestação de informações de arranjos de pagamento não integrantes do Sistema de Pagamentos Brasileiro (SPB)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3705"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-29"
 ementa: "Divulga esclarecimentos quanto à prestação de informações de arranjos de pagamento não integrantes do Sistema de Pagamentos Brasileiro (SPB)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3705"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.705
 

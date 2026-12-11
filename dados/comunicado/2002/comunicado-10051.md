@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10051"
+id: "bcb:comunicado:10051"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10051"
 titulo: "COMUNICADO N. 010051"
-data_publicacao: "2002-09-10"
+data: "2002-09-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Objetivo Empreendimentos e Administração de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10051"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-10"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Objetivo Empreendimentos e Administração de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10051"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010051
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16240"
+id: "bcb:comunicado:16240"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16240"
 titulo: "COMUNICADO N. 016240"
-data_publicacao: "2007-11-06"
+data: "2007-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de alteração do estatuto social da Unicred Norte do Paraná - Cooperativa de Economia e Crédito Mútuo dos Médicos e Profissionais da Área da Saúde da Região Norte do Paraná Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16240"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-11-06"
 ementa: "Divulga Declaração de Propósito de alteração do estatuto social da Unicred Norte do Paraná - Cooperativa de Economia e Crédito Mútuo dos Médicos e Profissionais da Área da Saúde da Região Norte do Paraná Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16240"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016240
 

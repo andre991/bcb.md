@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12997"
+id: "bcb:comunicado:12997"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12997"
 titulo: "COMUNICADO N. 012997"
-data_publicacao: "2005-02-17"
+data: "2005-02-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 16 de fevereiro de 2005."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12997"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-02-17"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 16 de fevereiro de 2005."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12997"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012997
 

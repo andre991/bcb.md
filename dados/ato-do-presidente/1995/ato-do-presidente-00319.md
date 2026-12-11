@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-319"
+id: "bcb:ato-do-presidente:319"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "319"
 titulo: "ATO-PRESI N. 000319"
-data_publicacao: "1995-07-03"
+data: "1995-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. JOSE ALOYSIO ROCHA MARTINS GUERRA das funcoes de liquidante da CAIXA ECONOMICA DO ESTADO DE MINAS GERAIS, ora sob regime de liquidacao extrajudicial, com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=319"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-07-03"
 ementa: "I - dispensar o Sr. JOSE ALOYSIO ROCHA MARTINS GUERRA das funcoes de liquidante da CAIXA ECONOMICA DO ESTADO DE MINAS GERAIS, ora sob regime de liquidacao extrajudicial, com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=319"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000319
 

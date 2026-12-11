@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22060"
+id: "bcb:comunicado:22060"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22060"
 titulo: "Comunicado Nº 22.060"
-data_publicacao: "2012-02-28"
+data: "2012-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito dos Empresários da Grande Curitiba e Campos Gerais - Sicoob Sul."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22060"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-28"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito dos Empresários da Grande Curitiba e Campos Gerais - Sicoob Sul."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22060"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.060
 

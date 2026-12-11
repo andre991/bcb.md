@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4880"
+id: "bcb:comunicado:4880"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4880"
 titulo: "COMUNICADO N. 004880"
-data_publicacao: "1995-11-14"
+data: "1995-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a disponibilidade de opcoes na transacao PFIF500 para inclusao, alteracao ou consulta de dados mensais dos Fundos de Aplicacoes em Quotas de Fundos de Investimento Financeiro - Circular 2.616, de 18/09/95."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4880"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-11-14"
 ementa: "Comunica a disponibilidade de opcoes na transacao PFIF500 para inclusao, alteracao ou consulta de dados mensais dos Fundos de Aplicacoes em Quotas de Fundos de Investimento Financeiro - Circular 2.616, de 18/09/95."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4880"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004880
 

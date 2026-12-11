@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2827"
+id: "bcb:carta-circular:2827"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2827"
 titulo: "Carta Circular Nº 2.827"
-data_publicacao: "1998-12-07"
+data: "1998-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Libera atributos para utilizacao das rubricas Depositos Judiciais e Depositos Judiciais com Remuneracao."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2827"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-12-07"
 ementa: "Libera atributos para utilizacao das rubricas Depositos Judiciais e Depositos Judiciais com Remuneracao."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2827"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.827
 

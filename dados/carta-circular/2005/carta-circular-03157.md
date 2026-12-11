@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3157"
+id: "bcb:carta-circular:3157"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3157"
 titulo: "Carta Circular Nº 3.157"
-data_publicacao: "2005-01-12"
+data: "2005-01-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga recomendação referente a operações ou propostas envolvendo países não-cooperantes quanto à prevenção e repressão à lavagem de dinheiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3157"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-01-12"
 ementa: "Divulga recomendação referente a operações ou propostas envolvendo países não-cooperantes quanto à prevenção e repressão à lavagem de dinheiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3157"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.157
 

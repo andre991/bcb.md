@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6202"
+id: "bcb:comunicado:6202"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6202"
 titulo: "COMUNICADO N. 006202"
-data_publicacao: "1998-06-04"
+data: "1998-06-04"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financei- ras e Bolsas de Valores solicitacao da SUPERINTENDENCIA DE SEGUROS PRI- VADOS - SUSEP sobre a decretacao de intervencao na MONTEVAN PREVIDENCIA PRIVADA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6202"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-06-04"
 ementa: "Transmite as Instituicoes Financei- ras e Bolsas de Valores solicitacao da SUPERINTENDENCIA DE SEGUROS PRI- VADOS - SUSEP sobre a decretacao de intervencao na MONTEVAN PREVIDENCIA PRIVADA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6202"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006202
 

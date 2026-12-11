@@ -1,15 +1,20 @@
 ---
-id: "circular-1158"
+id: "bcb:circular:1158"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1158"
 titulo: "Circular Nº 1.158"
-data_publicacao: "1987-04-22"
+data: "1987-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADE DE CREDITO, FINANCIAMENTO E INVESTIMENTO - ELEVACAO DOS PRAZOS DAS OPERACOES CONTRATADAS ANTES DO ADVENTO DA RESOLUCAO 1288, DE 20/03/87 - PROPOE A PRORROGACAO DE VENCIMENTO DAS OPERACOES EM ATE 2 MESES, TENDO EM VISTA QUE A RESOLUCAO 1288 JA HAVIA AUMENTADO PARA 6 MESES O PRAZO DESSES FINANCIAMENTOS, ALEM DE TER INSTITUIDO MECANISMOS DE FACILITACAO DE REAJUSTAMENTOS DE SEUS SALDOS DEVEDORES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1158"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-04-22"
 ementa: "SOCIEDADE DE CREDITO, FINANCIAMENTO E INVESTIMENTO - ELEVACAO DOS PRAZOS DAS OPERACOES CONTRATADAS ANTES DO ADVENTO DA RESOLUCAO 1288, DE 20/03/87 - PROPOE A PRORROGACAO DE VENCIMENTO DAS OPERACOES EM ATE 2 MESES, TENDO EM VISTA QUE A RESOLUCAO 1288 JA HAVIA AUMENTADO PARA 6 MESES O PRAZO DESSES FINANCIAMENTOS, ALEM DE TER INSTITUIDO MECANISMOS DE FACILITACAO DE REAJUSTAMENTOS DE SEUS SALDOS DEVEDORES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1158"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.158
 

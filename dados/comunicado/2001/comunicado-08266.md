@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8266"
+id: "bcb:comunicado:8266"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8266"
 titulo: "COMUNICADO N. 008266"
-data_publicacao: "2001-03-12"
+data: "2001-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 09 de marco de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8266"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-12"
 ementa: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 09 de marco de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8266"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008266
 

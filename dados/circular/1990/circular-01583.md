@@ -1,15 +1,20 @@
 ---
-id: "circular-1583"
+id: "bcb:circular:1583"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1583"
 titulo: "Circular Nº 1.583"
-data_publicacao: "1990-02-15"
+data: "1990-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA FINANCEIRO DA HABITACAO - SISTEMA BRASILEIRO DE POUPANCA E EMPRESTIMO. RECOLHIMENTO AO BACEN DE RECURSOS NAO APLICADOS EM FINANCIAMENTOS HABITACIONAIS, ONDE SERAO REMUNERADOS DURANTE OS PRIMEIROS 6 MESES, MENSALMENTE, PELOS MESMOS INDICES DE ATUALIZACAO DOS DEPOSITOS DE POUPANCA LIVRE, ACRESCIDOS DE JUROS DE 6,3% A A. ."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1583"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-02-15"
 ementa: "SISTEMA FINANCEIRO DA HABITACAO - SISTEMA BRASILEIRO DE POUPANCA E EMPRESTIMO. RECOLHIMENTO AO BACEN DE RECURSOS NAO APLICADOS EM FINANCIAMENTOS HABITACIONAIS, ONDE SERAO REMUNERADOS DURANTE OS PRIMEIROS 6 MESES, MENSALMENTE, PELOS MESMOS INDICES DE ATUALIZACAO DOS DEPOSITOS DE POUPANCA LIVRE, ACRESCIDOS DE JUROS DE 6,3% A A. ."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1583"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.583
 

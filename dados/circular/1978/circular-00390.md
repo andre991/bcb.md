@@ -1,15 +1,20 @@
 ---
-id: "circular-390"
+id: "bcb:circular:390"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "390"
 titulo: "Circular Nº 390"
-data_publicacao: "1978-08-17"
+data: "1978-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA GRADUAL DE REPASSES E FUNDOS - RECURSOS ARRECADADOS PELO SISTEMA BANCARIO - TRANSFERENCIA - PERIODICIDADE - NOVA SISTEMATICA PARA O RECOLHIMENTO PARA O SINPAS - SISTEMA NACIONAL DE PREVIDENCIA E ASSISTENCIA SOCIAL E TRIBUTOS FEDERAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=390"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-08-17"
 ementa: "SISTEMA GRADUAL DE REPASSES E FUNDOS - RECURSOS ARRECADADOS PELO SISTEMA BANCARIO - TRANSFERENCIA - PERIODICIDADE - NOVA SISTEMATICA PARA O RECOLHIMENTO PARA O SINPAS - SISTEMA NACIONAL DE PREVIDENCIA E ASSISTENCIA SOCIAL E TRIBUTOS FEDERAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=390"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 390
 

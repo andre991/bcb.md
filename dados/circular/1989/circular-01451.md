@@ -1,15 +1,20 @@
 ---
-id: "circular-1451"
+id: "bcb:circular:1451"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1451"
 titulo: "Circular Nº 1.451"
-data_publicacao: "1989-02-28"
+data: "1989-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas sobre modelo-padrão de cheque, permitindo aos bancos comerciais a inclusão da logomarca do cliente na terceira faixa do lado direito do cheque."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1451"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-02-28"
 ementa: "Baixa normas sobre modelo-padrão de cheque, permitindo aos bancos comerciais a inclusão da logomarca do cliente na terceira faixa do lado direito do cheque."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1451"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.451
 

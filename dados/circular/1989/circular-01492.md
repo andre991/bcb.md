@@ -1,15 +1,20 @@
 ---
-id: "circular-1492"
+id: "bcb:circular:1492"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1492"
 titulo: "Circular Nº 1.492"
-data_publicacao: "1989-06-07"
+data: "1989-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa o valor limite dos cheques a serem trocados nas sessões especificas de compensação, nos prazos de 48 e 24 horas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1492"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-06-07"
 ementa: "Fixa o valor limite dos cheques a serem trocados nas sessões especificas de compensação, nos prazos de 48 e 24 horas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1492"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.492
 

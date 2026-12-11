@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3441"
+id: "bcb:comunicado:3441"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3441"
 titulo: "COMUNICADO N. 003441"
-data_publicacao: "1993-08-05"
+data: "1993-08-05"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3441"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-08-05"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3441"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003441
 

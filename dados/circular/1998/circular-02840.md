@@ -1,15 +1,20 @@
 ---
-id: "circular-2840"
+id: "bcb:circular:2840"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2840"
 titulo: "Circular Nº 2.840"
-data_publicacao: "1998-09-23"
+data: "1998-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento de Importação, instituído pela Circular nº 2.730, de 13.11.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2840"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-09-23"
 ementa: "Altera o Regulamento de Importação, instituído pela Circular nº 2.730, de 13.11.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2840"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.840
 

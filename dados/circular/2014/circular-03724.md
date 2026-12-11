@@ -1,15 +1,20 @@
 ---
-id: "circular-3724"
+id: "bcb:circular:3724"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3724"
 titulo: "Circular Nº 3.724"
-data_publicacao: "2014-10-15"
+data: "2014-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivos da Circular nº 3.682, de 4 de novembro de 2013, e da Circular nº 3.683, de 4 de novembro de 2013, referentes aos prazos de encaminhamento de pedido de autorização de arranjos e de instituições de pagamento, respectivamente."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3724"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-10-15"
 ementa: "Altera dispositivos da Circular nº 3.682, de 4 de novembro de 2013, e da Circular nº 3.683, de 4 de novembro de 2013, referentes aos prazos de encaminhamento de pedido de autorização de arranjos e de instituições de pagamento, respectivamente."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3724"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.724
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5018"
+id: "bcb:resolucao-cmn:5018"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5018"
 titulo: "Resolução CMN N° 5.018"
-data_publicacao: "2022-06-23"
+data: "2022-06-23"
 orgao: "Conselho Monetário Nacional"
+resumo: "Fixa a meta para a inflação e seus respectivos intervalos de tolerância, bem como o índice de preços a que se aplicam, para o ano de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5018"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-06-23"
 ementa: "Fixa a meta para a inflação e seus respectivos intervalos de tolerância, bem como o índice de preços a que se aplicam, para o ano de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5018"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.018
 

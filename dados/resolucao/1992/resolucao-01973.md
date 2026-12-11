@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1973"
+id: "bcb:resolucao:1973"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1973"
 titulo: "Resolução Nº 1.973"
-data_publicacao: "1992-11-12"
+data: "1992-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O MODO DE APURAÇÃO DE INFORMAÇÕES PRESTADAS PELAS INSTITUIÇÕES FINANCEIRAS INTEGRANTES DA AMOSTRA CONSTITUÍDA PARA FINS DE CÁLCULO DA TAXA REFERENCIAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1973"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-11-12"
 ementa: "ALTERA O MODO DE APURAÇÃO DE INFORMAÇÕES PRESTADAS PELAS INSTITUIÇÕES FINANCEIRAS INTEGRANTES DA AMOSTRA CONSTITUÍDA PARA FINS DE CÁLCULO DA TAXA REFERENCIAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1973"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.973
 

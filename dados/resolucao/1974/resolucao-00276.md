@@ -1,15 +1,20 @@
 ---
-id: "resolucao-276"
+id: "bcb:resolucao:276"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "276"
 titulo: "Resolução Nº 276"
-data_publicacao: "1974-01-21"
+data: "1974-01-21"
 orgao: "Banco Central do Brasil"
+resumo: "EXPORTACAO DE PELES DE ANIMAIS SILVESTRES - QUOTAS DE CONTRIBUICAO FIXADAS PELA CACEX OUVIDO O IBDF - INSTITUTO BRASILEIRO DE DESENVOLVIMENTO FLORESTAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=276"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-01-21"
 ementa: "EXPORTACAO DE PELES DE ANIMAIS SILVESTRES - QUOTAS DE CONTRIBUICAO FIXADAS PELA CACEX OUVIDO O IBDF - INSTITUTO BRASILEIRO DE DESENVOLVIMENTO FLORESTAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=276"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 276
 

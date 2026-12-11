@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2189"
+id: "bcb:resolucao:2189"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2189"
 titulo: "Resolução Nº 2.189"
-data_publicacao: "1995-08-17"
+data: "1995-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os arts. 3º e 12 do Regulamento anexo à Resolução nº 1.861, de 28.08.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2189"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-17"
 ementa: "Altera os arts. 3º e 12 do Regulamento anexo à Resolução nº 1.861, de 28.08.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2189"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.189
 

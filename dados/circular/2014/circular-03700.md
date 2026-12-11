@@ -1,15 +1,20 @@
 ---
-id: "circular-3700"
+id: "bcb:circular:3700"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3700"
 titulo: "Circular Nº 3.700"
-data_publicacao: "2014-03-06"
+data: "2014-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a apuração e o recolhimento das contribuições das instituições associadas ao Fundo Garantidor do Cooperativismo de Crédito (FGCoop), de que trata a Resolução nº 4.284, de 5 de novembro de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3700"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-03-06"
 ementa: "Dispõe sobre a apuração e o recolhimento das contribuições das instituições associadas ao Fundo Garantidor do Cooperativismo de Crédito (FGCoop), de que trata a Resolução nº 4.284, de 5 de novembro de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3700"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.700
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17550"
+id: "bcb:comunicado:17550"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17550"
 titulo: "COMUNICADO N. 017550"
-data_publicacao: "2008-10-21"
+data: "2008-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa nomeada para cargo de administração em Administradora de Consórcio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17550"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-10-21"
 ementa: "Divulga nome aprovado de pessoa nomeada para cargo de administração em Administradora de Consórcio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17550"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017550
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17947"
+id: "bcb:comunicado:17947"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17947"
 titulo: "COMUNICADO N. 017947"
-data_publicacao: "2009-01-21"
+data: "2009-01-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap, tendo por objetivo o prosseguimento da rolagem do vencimento do dia 02 de fevereiro de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17947"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-01-21"
 ementa: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap, tendo por objetivo o prosseguimento da rolagem do vencimento do dia 02 de fevereiro de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17947"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017947
 

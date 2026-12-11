@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-487"
+id: "bcb:instrucao-normativa-bcb:487"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "487"
 titulo: "Instrução Normativa BCB N° 487"
-data_publicacao: "2024-07-05"
+data: "2024-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos para a solicitação de autorização para a utilização da metodologia completa para a avaliação da perda esperada e para a apuração e constituição da provisão para perdas esperadas associadas ao risco de crédito, facultada às instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, enquadradas no Segmento 4 (S4), mencionadas na Resolução CMN nº 4.966, de 25 de novembro de 2021, e na Resolução BCB nº 352, de 23 de novembro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=487"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-07-05"
 ementa: "Dispõe sobre os procedimentos para a solicitação de autorização para a utilização da metodologia completa para a avaliação da perda esperada e para a apuração e constituição da provisão para perdas esperadas associadas ao risco de crédito, facultada às instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, enquadradas no Segmento 4 (S4), mencionadas na Resolução CMN nº 4.966, de 25 de novembro de 2021, e na Resolução BCB nº 352, de 23 de novembro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=487"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 487
 

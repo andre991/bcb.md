@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39947"
+id: "bcb:comunicado:39947"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39947"
 titulo: "Comunicado N° 39.947"
-data_publicacao: "2023-03-22"
+data: "2023-03-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39947"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-03-22"
 ementa: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39947"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.947
 

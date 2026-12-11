@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2335"
+id: "bcb:comunicado:2335"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2335"
 titulo: "COMUNICADO N. 002335"
-data_publicacao: "1991-03-18"
+data: "1991-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O CANCELAMENTO DE CERTIFICA- DOS DE REGISTRO"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2335"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-03-18"
 ementa: "COMUNICA O CANCELAMENTO DE CERTIFICA- DOS DE REGISTRO"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2335"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002335
 

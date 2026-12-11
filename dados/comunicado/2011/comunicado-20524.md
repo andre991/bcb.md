@@ -1,14 +1,18 @@
 ---
-id: "comunicado-20524"
+id: "bcb:comunicado:20524"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20524"
 titulo: "COMUNICADO N. 020524"
-data_publicacao: "2011-01-21"
+data: "2011-01-21"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20524"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-01-21"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20524"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020524
 

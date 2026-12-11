@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12950"
+id: "bcb:comunicado:12950"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12950"
 titulo: "COMUNICADO N. 012950"
-data_publicacao: "2005-02-02"
+data: "2005-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo estabelecido no Edital de Audiência Pública nº 21, de 8 de dezembro de 2004."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12950"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-02-02"
 ementa: "Prorroga o prazo estabelecido no Edital de Audiência Pública nº 21, de 8 de dezembro de 2004."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12950"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012950
 

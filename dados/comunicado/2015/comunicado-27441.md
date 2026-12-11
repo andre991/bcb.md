@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27441"
+id: "bcb:comunicado:27441"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27441"
 titulo: "Comunicado Nº 27.441"
-data_publicacao: "2015-03-16"
+data: "2015-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento do Estado de Pernambuco S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27441"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-16"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento do Estado de Pernambuco S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27441"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.441
 

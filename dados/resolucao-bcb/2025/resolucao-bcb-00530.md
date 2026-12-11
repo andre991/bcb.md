@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-530"
+id: "bcb:resolucao-bcb:530"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "530"
 titulo: "Resolução BCB N° 530"
-data_publicacao: "2025-12-11"
+data: "2025-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 514, de 21 de outubro de 2025, para adiar a entrada em vigor das alterações aos arts. 7º e 15 da Resolução BCB nº 264, de 25 de novembro de 2022, que incluem procedimentos relacionados ao cancelamento de antecipação pré-contratada."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=530"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-11"
 ementa: "Altera a Resolução BCB nº 514, de 21 de outubro de 2025, para adiar a entrada em vigor das alterações aos arts. 7º e 15 da Resolução BCB nº 264, de 25 de novembro de 2022, que incluem procedimentos relacionados ao cancelamento de antecipação pré-contratada."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=530"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 530
 

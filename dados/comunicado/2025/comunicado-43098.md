@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43098"
+id: "bcb:comunicado:43098"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43098"
 titulo: "Comunicado N° 43.098"
-data_publicacao: "2025-04-23"
+data: "2025-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em assumir a condição de controlador de Companhia Hipotecária, conforme consta do pedido de alteração de controle societário de 17 de setembro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43098"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-04-23"
 ementa: "Divulga nome de pessoa com interesse em assumir a condição de controlador de Companhia Hipotecária, conforme consta do pedido de alteração de controle societário de 17 de setembro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43098"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.098
 

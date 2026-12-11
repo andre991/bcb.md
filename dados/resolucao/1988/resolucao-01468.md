@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1468"
+id: "bcb:resolucao:1468"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1468"
 titulo: "Resolução Nº 1.468"
-data_publicacao: "1988-03-17"
+data: "1988-03-17"
 orgao: "Banco Central do Brasil"
+resumo: "SUINOCULTURA, AVICULTURA DE CORTE E POSTURA - DETERMINA O REESCALONAMENTO DOS CREDITOS DESTINADOS A AVICULTURA DE CORTE E POSTURA E A SUINOCULTURA, VENCIDOS OU A VINCENDOS ATE O DIA 30/06/88, DESDE QUE VERIFICADA PELA INSTITUICAO FINANCEIRA A REAL NECESSIDADE DE APLICACAO DA MEDIDA EM CADA CASO, PARA PAGAMENTO EM QUATRO PARCELAS DE 25%, VENCIVEIS EM 31/08/1988, 30/09/1988 E 30/11/1988."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1468"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-03-17"
 ementa: "SUINOCULTURA, AVICULTURA DE CORTE E POSTURA - DETERMINA O REESCALONAMENTO DOS CREDITOS DESTINADOS A AVICULTURA DE CORTE E POSTURA E A SUINOCULTURA, VENCIDOS OU A VINCENDOS ATE O DIA 30/06/88, DESDE QUE VERIFICADA PELA INSTITUICAO FINANCEIRA A REAL NECESSIDADE DE APLICACAO DA MEDIDA EM CADA CASO, PARA PAGAMENTO EM QUATRO PARCELAS DE 25%, VENCIVEIS EM 31/08/1988, 30/09/1988 E 30/11/1988."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1468"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.468
 

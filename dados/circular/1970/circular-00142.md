@@ -1,15 +1,20 @@
 ---
-id: "circular-142"
+id: "bcb:circular:142"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "142"
 titulo: "Circular Nº 142"
-data_publicacao: "1970-08-03"
+data: "1970-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "ADOTA MEDIDAS A FIM DE CONTORNAR EVENTUAIS DIFICULDADES CRIADAS PELAS RECENTES ALTERACOES INTRODUZIDAS NA SISTEMATICA DO CREDITO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=142"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-08-03"
 ementa: "ADOTA MEDIDAS A FIM DE CONTORNAR EVENTUAIS DIFICULDADES CRIADAS PELAS RECENTES ALTERACOES INTRODUZIDAS NA SISTEMATICA DO CREDITO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=142"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 142
 

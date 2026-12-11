@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31056"
+id: "bcb:comunicado:31056"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31056"
 titulo: "Comunicado N° 31.056"
-data_publicacao: "2017-08-02"
+data: "2017-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Informa a atualização do Resumo de Instruções para o beneficiário do Programa de Garantia da Atividade Agropecuária (Proagro)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31056"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-08-02"
 ementa: "Informa a atualização do Resumo de Instruções para o beneficiário do Programa de Garantia da Atividade Agropecuária (Proagro)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31056"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.056
 

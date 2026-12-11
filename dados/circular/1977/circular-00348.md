@@ -1,15 +1,20 @@
 ---
-id: "circular-348"
+id: "bcb:circular:348"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "348"
 titulo: "Circular Nº 348"
-data_publicacao: "1977-05-20"
+data: "1977-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "PADRONIZACAO DO CHEQUE - INCLUSAO NOS CHEQUES DE NUMEROS DO CADASTRO GERAL DE CONTRIBUINTES (CGC) OU CADASTRO DE PESSOAS FISICAS (CPF) DOS TITULOS DAS RESPECTIVAS CONTAS DE DEPOSITO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=348"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-05-20"
 ementa: "PADRONIZACAO DO CHEQUE - INCLUSAO NOS CHEQUES DE NUMEROS DO CADASTRO GERAL DE CONTRIBUINTES (CGC) OU CADASTRO DE PESSOAS FISICAS (CPF) DOS TITULOS DAS RESPECTIVAS CONTAS DE DEPOSITO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=348"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 348
 

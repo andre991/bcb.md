@@ -1,15 +1,20 @@
 ---
-id: "circular-1802"
+id: "bcb:circular:1802"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1802"
 titulo: "Circular Nº 1.802"
-data_publicacao: "1990-08-16"
+data: "1990-08-16"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE A FORMA DE DEVOLUÇÃO DOS VALORES RECOLHIDOS AO BANCO CENTRAL POR FORÇA DA CIRCULAR Nº 1.755, DE 07.06.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1802"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-16"
 ementa: "DISPÕE SOBRE A FORMA DE DEVOLUÇÃO DOS VALORES RECOLHIDOS AO BANCO CENTRAL POR FORÇA DA CIRCULAR Nº 1.755, DE 07.06.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1802"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.802
 

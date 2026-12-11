@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15772"
+id: "bcb:comunicado:15772"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15772"
 titulo: "COMUNICADO N. 015772"
-data_publicacao: "2007-06-12"
+data: "2007-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na São Bernardo Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15772"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-06-12"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na São Bernardo Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15772"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015772
 

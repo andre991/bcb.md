@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2522"
+id: "bcb:carta-circular:2522"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2522"
 titulo: "Carta Circular Nº 2.522"
-data_publicacao: "1994-12-26"
+data: "1994-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Cria codigo de classificacao para marcas e patentes - registro, deposito ou manutencao."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2522"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-26"
 ementa: "Cria codigo de classificacao para marcas e patentes - registro, deposito ou manutencao."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2522"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.522
 

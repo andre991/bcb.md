@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25609"
+id: "bcb:comunicado:25609"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25609"
 titulo: "Comunicado Nº 25.609"
-data_publicacao: "2014-04-09"
+data: "2014-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados Pantanal do Mato Grosso do Sul - Sicredi Pantanal MS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25609"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-09"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados Pantanal do Mato Grosso do Sul - Sicredi Pantanal MS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25609"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.609
 

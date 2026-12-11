@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21736"
+id: "bcb:comunicado:21736"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21736"
 titulo: "COMUNICADO N. 021736"
-data_publicacao: "2011-11-29"
+data: "2011-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas nomeadas para cargos de administração em administradora de consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21736"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-11-29"
 ementa: "Divulga nomes aprovados de pessoas nomeadas para cargos de administração em administradora de consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21736"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021736
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1637"
+id: "bcb:circular:1637"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1637"
 titulo: "Circular Nº 1.637"
-data_publicacao: "1990-03-29"
+data: "1990-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - CONDICOES PARA A LINHA ESPECIAL DE CREDITO INSTITUIDA PELA RESOLUCAO 1692, DE 18/03/90 - FOLHAS DE PAGAMENTO DE VALOR SUPERIOR A CR$3.000.000,00 PARA EMPRESAS E PRODUTORES RURAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1637"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-29"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - CONDICOES PARA A LINHA ESPECIAL DE CREDITO INSTITUIDA PELA RESOLUCAO 1692, DE 18/03/90 - FOLHAS DE PAGAMENTO DE VALOR SUPERIOR A CR$3.000.000,00 PARA EMPRESAS E PRODUTORES RURAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1637"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.637
 

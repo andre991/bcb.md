@@ -1,15 +1,20 @@
 ---
-id: "resolucao-conjunta-9"
+id: "bcb:resolucao-conjunta:9"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução Conjunta"
 numero: "9"
 titulo: "Resolução Conjunta N° 9"
-data_publicacao: "2024-02-22"
+data: "2024-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina a atuação, os requisitos, as atribuições e as responsabilidades do agente fiduciário na emissão de Letra de Risco de Seguro por meio de Sociedade Seguradora de Propósito Específico."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=9"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-02-22"
 ementa: "Disciplina a atuação, os requisitos, as atribuições e as responsabilidades do agente fiduciário na emissão de Letra de Risco de Seguro por meio de Sociedade Seguradora de Propósito Específico."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=9"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Conjunta N° 9
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-999"
+id: "bcb:ato-do-presidente:999"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "999"
 titulo: "ATO-PRESI N. 000999"
-data_publicacao: "2002-12-18"
+data: "2002-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar ARIOVALDO D'ANGELO das funções de liquidante das empresas BANCO ECONÔMICO S.A. (CNPJ 15.124.464/0001- 87), com sede em Salvador (BA), e ECONÔMICO S.A. ARRENDAMENTO MERCANTIL - ECONLEASING (CNPJ 15.102.080/0001-63), com sede em São Paulo (SP), ambas em liquidação extrajudicial;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=999"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-18"
 ementa: "I - dispensar ARIOVALDO D'ANGELO das funções de liquidante das empresas BANCO ECONÔMICO S.A. (CNPJ 15.124.464/0001- 87), com sede em Salvador (BA), e ECONÔMICO S.A. ARRENDAMENTO MERCANTIL - ECONLEASING (CNPJ 15.102.080/0001-63), com sede em São Paulo (SP), ambas em liquidação extrajudicial;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=999"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000999
 

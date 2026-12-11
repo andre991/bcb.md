@@ -1,15 +1,20 @@
 ---
-id: "circular-2522"
+id: "bcb:circular:2522"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2522"
 titulo: "Circular Nº 2.522"
-data_publicacao: "1994-12-20"
+data: "1994-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o inciso III do art. 3º da Circular nº 2.500, de 26.10.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2522"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-20"
 ementa: "Altera o inciso III do art. 3º da Circular nº 2.500, de 26.10.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2522"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.522
 

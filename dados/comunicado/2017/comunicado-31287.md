@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31287"
+id: "bcb:comunicado:31287"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31287"
 titulo: "Comunicado N° 31.287"
-data_publicacao: "2017-10-16"
+data: "2017-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Bonsucesso Distribuidora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31287"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-10-16"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Bonsucesso Distribuidora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31287"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.287
 

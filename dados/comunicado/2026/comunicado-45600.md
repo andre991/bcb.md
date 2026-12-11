@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45600"
+id: "bcb:comunicado:45600"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45600"
 titulo: "Comunicado N° 45.600"
-data_publicacao: "2026-07-20"
+data: "2026-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controlador de instituição de pagamento, conforme consta do pedido de alteração de controle de 22 de setembro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45600"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-20"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controlador de instituição de pagamento, conforme consta do pedido de alteração de controle de 22 de setembro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45600"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.600
 

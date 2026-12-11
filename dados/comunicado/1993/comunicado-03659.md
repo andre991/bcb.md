@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3659"
+id: "bcb:comunicado:3659"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3659"
 titulo: "COMUNICADO N. 003659"
-data_publicacao: "1993-12-30"
+data: "1993-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica o impedimento para prestar servicos para o Pro- grama de Garantia da Atividade Agropecuaria-PROAGRO, na forma do MCR 1-6-2."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3659"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-30"
 ementa: "Comunica o impedimento para prestar servicos para o Pro- grama de Garantia da Atividade Agropecuaria-PROAGRO, na forma do MCR 1-6-2."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3659"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003659
 

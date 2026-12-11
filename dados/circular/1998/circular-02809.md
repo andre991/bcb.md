@@ -1,15 +1,20 @@
 ---
-id: "circular-2809"
+id: "bcb:circular:2809"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2809"
 titulo: "Circular Nº 2.809"
-data_publicacao: "1998-04-27"
+data: "1998-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a prestação, ao Banco Central do Brasil, de informações relativas aos Fundos de Aposentadoria Programada Individual - FAPI."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2809"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-04-27"
 ementa: "Dispõe sobre a prestação, ao Banco Central do Brasil, de informações relativas aos Fundos de Aposentadoria Programada Individual - FAPI."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2809"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.809
 

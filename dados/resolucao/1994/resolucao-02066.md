@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2066"
+id: "bcb:resolucao:2066"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2066"
 titulo: "Resolução Nº 2.066"
-data_publicacao: "1994-04-22"
+data: "1994-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a utilização da Unidade Real de Valor - URV em operações ativas e passivas realizadas no mercado financeiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2066"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-04-22"
 ementa: "Dispõe sobre a utilização da Unidade Real de Valor - URV em operações ativas e passivas realizadas no mercado financeiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2066"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.066
 

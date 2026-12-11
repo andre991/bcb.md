@@ -1,15 +1,20 @@
 ---
-id: "resolucao-791"
+id: "bcb:resolucao:791"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "791"
 titulo: "Resolução Nº 791"
-data_publicacao: "1983-01-11"
+data: "1983-01-11"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES CORRETORAS - ALTERACAO DO LIMITE MINIMO PARA DISPENSA DA INTERMEDIACAO EM OPERACOES DE CAMBIO - ELEVACAO DE US$1.000,00 PARA US$20.000,00, DO LIMITE ATE O QUAL AS OPERACOES DE COMPRA E VENDA DE CAMBIO ESTAO EXCLUIDAS DA OBRIGATORIEDADE DE INTERMEDIACAO POR PARTE DAS SOCIEDADES CORRETORAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=791"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-01-11"
 ementa: "SOCIEDADES CORRETORAS - ALTERACAO DO LIMITE MINIMO PARA DISPENSA DA INTERMEDIACAO EM OPERACOES DE CAMBIO - ELEVACAO DE US$1.000,00 PARA US$20.000,00, DO LIMITE ATE O QUAL AS OPERACOES DE COMPRA E VENDA DE CAMBIO ESTAO EXCLUIDAS DA OBRIGATORIEDADE DE INTERMEDIACAO POR PARTE DAS SOCIEDADES CORRETORAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=791"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 791
 

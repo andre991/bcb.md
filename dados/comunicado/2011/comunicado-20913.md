@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20913"
+id: "bcb:comunicado:20913"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20913"
 titulo: "COMUNICADO N. 020913"
-data_publicacao: "2011-04-14"
+data: "2011-04-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banestes S.A. - Banco do Estado do Espírito Santo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20913"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-14"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banestes S.A. - Banco do Estado do Espírito Santo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20913"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020913
 

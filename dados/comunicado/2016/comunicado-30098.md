@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30098"
+id: "bcb:comunicado:30098"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30098"
 titulo: "Comunicado N° 30.098"
-data_publicacao: "2016-11-01"
+data: "2016-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 29, 30 e 31 de outubro de 2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30098"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-11-01"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 29, 30 e 31 de outubro de 2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30098"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.098
 

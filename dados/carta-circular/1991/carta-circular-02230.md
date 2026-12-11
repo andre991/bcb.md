@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2230"
+id: "bcb:carta-circular:2230"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2230"
 titulo: "Carta Circular Nº 2.230"
-data_publicacao: "1991-11-07"
+data: "1991-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTACAO DECRETO N. 99.179, DE 15.03.90 PROCEDE ALTERACOES NO PLANO CONTABIL DAS INSTITUICOES DO SISTEMA FINANCEIRO NACIONAL - COSIF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2230"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-07"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTACAO DECRETO N. 99.179, DE 15.03.90 PROCEDE ALTERACOES NO PLANO CONTABIL DAS INSTITUICOES DO SISTEMA FINANCEIRO NACIONAL - COSIF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2230"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.230
 

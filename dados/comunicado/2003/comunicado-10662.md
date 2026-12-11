@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10662"
+id: "bcb:comunicado:10662"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10662"
 titulo: "COMUNICADO N. 010662"
-data_publicacao: "2003-01-24"
+data: "2003-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Agência de Fomento do Paraná S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10662"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-01-24"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Agência de Fomento do Paraná S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10662"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010662
 

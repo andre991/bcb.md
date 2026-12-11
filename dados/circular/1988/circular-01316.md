@@ -1,15 +1,20 @@
 ---
-id: "circular-1316"
+id: "bcb:circular:1316"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1316"
 titulo: "Circular Nº 1.316"
-data_publicacao: "1988-05-12"
+data: "1988-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "ADAPTACAO DA CIRCULAR 1273, DE 29/12/87 - PLANO CONTABIL DAS INSTITUICOES DO SISTEMA FINANCEIRO NACIONAL (COSIF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1316"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-05-12"
 ementa: "ADAPTACAO DA CIRCULAR 1273, DE 29/12/87 - PLANO CONTABIL DAS INSTITUICOES DO SISTEMA FINANCEIRO NACIONAL (COSIF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1316"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.316
 

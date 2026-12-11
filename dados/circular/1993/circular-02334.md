@@ -1,15 +1,20 @@
 ---
-id: "circular-2334"
+id: "bcb:circular:2334"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2334"
 titulo: "Circular Nº 2.334"
-data_publicacao: "1993-07-13"
+data: "1993-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE AS MEDIDAS PREPARATÓRIAS APLICÁVEIS À IMPLEMENTAÇÃO DO ACORDO DE REESTRUTURAÇÃO DA DÍVIDA EXTERNA BRASILEIRA DE MÉDIO E LONGO PRAZOS DE RESPONSABILIDADE DO SETOR PÚBLICO JUNTO AOS CREDORES PRIVADOS INTERNACIONAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2334"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-13"
 ementa: "ESTABELECE AS MEDIDAS PREPARATÓRIAS APLICÁVEIS À IMPLEMENTAÇÃO DO ACORDO DE REESTRUTURAÇÃO DA DÍVIDA EXTERNA BRASILEIRA DE MÉDIO E LONGO PRAZOS DE RESPONSABILIDADE DO SETOR PÚBLICO JUNTO AOS CREDORES PRIVADOS INTERNACIONAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2334"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.334
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2886"
+id: "bcb:circular:2886"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2886"
 titulo: "Circular Nº 2.886"
-data_publicacao: "1999-05-06"
+data: "1999-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe acerca de normas contidas na Circular nº 2.883, de 29 de abril de 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2886"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-05-06"
 ementa: "Dispõe acerca de normas contidas na Circular nº 2.883, de 29 de abril de 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2886"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.886
 

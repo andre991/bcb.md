@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18698"
+id: "bcb:comunicado:18698"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18698"
 titulo: "COMUNICADO N. 018698"
-data_publicacao: "2009-07-14"
+data: "2009-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas nomeadas para cargos de administração em Administradoras de Consórcios."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18698"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-14"
 ementa: "Divulga nomes aprovados de pessoas nomeadas para cargos de administração em Administradoras de Consórcios."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18698"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018698
 

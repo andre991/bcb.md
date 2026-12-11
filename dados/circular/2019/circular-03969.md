@@ -1,15 +1,20 @@
 ---
-id: "circular-3969"
+id: "bcb:circular:3969"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3969"
 titulo: "Circular N° 3.969"
-data_publicacao: "2019-11-13"
+data: "2019-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.909, de 16 de agosto de 2018, que dispõe sobre a política de segurança cibernética e sobre os requisitos para a contratação de serviços de processamento e armazenamento de dados e de computação em nuvem a serem observados pelas instituições de pagamento autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3969"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-13"
 ementa: "Altera a Circular nº 3.909, de 16 de agosto de 2018, que dispõe sobre a política de segurança cibernética e sobre os requisitos para a contratação de serviços de processamento e armazenamento de dados e de computação em nuvem a serem observados pelas instituições de pagamento autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3969"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.969
 

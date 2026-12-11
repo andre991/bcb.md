@@ -1,15 +1,20 @@
 ---
-id: "resolucao-6"
+id: "bcb:resolucao:6"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "6"
 titulo: "Resolução Nº 6"
-data_publicacao: "1965-09-10"
+data: "1965-09-10"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUICAO DO FUNAGRI - FUNDO GERAL PARA A AGRICULTURA E INDUSTRIA - DESTINADO A PROMOVER RECURSOS PARA FINANCIAMENTO DAS NECESSIDADES DA INDUSTRIA E DA AGRICULTURA - SUA ADMINISTRACAO E COORDENACAO FICARA A CARGOS DA GECRI - ANEXO ANTEPROJETO DE DECRETO PRESIDENCIAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=6"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1965-09-10"
 ementa: "INSTITUICAO DO FUNAGRI - FUNDO GERAL PARA A AGRICULTURA E INDUSTRIA - DESTINADO A PROMOVER RECURSOS PARA FINANCIAMENTO DAS NECESSIDADES DA INDUSTRIA E DA AGRICULTURA - SUA ADMINISTRACAO E COORDENACAO FICARA A CARGOS DA GECRI - ANEXO ANTEPROJETO DE DECRETO PRESIDENCIAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=6"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 6
 

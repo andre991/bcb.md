@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15767"
+id: "bcb:comunicado:15767"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15767"
 titulo: "COMUNICADO N. 015767"
-data_publicacao: "2007-06-12"
+data: "2007-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Vipal Financeira S.A. - C. F.I"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15767"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-06-12"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Vipal Financeira S.A. - C. F.I"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15767"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015767
 

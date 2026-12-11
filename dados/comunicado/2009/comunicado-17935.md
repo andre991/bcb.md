@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17935"
+id: "bcb:comunicado:17935"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17935"
 titulo: "COMUNICADO N. 017935"
-data_publicacao: "2009-01-16"
+data: "2009-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap, tendo por objetivo o início da rolagem do vencimento do dia 02 de fevereiro de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17935"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-01-16"
 ementa: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap, tendo por objetivo o início da rolagem do vencimento do dia 02 de fevereiro de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17935"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017935
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3263"
+id: "bcb:resolucao:3263"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3263"
 titulo: "Resolução Nº 3.263"
-data_publicacao: "2005-02-24"
+data: "2005-02-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida a regulamentação relativa aos acordos para compensação e liquidação de obrigações no âmbito do Sistema Financeiro Nacional."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3263"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-02-24"
 ementa: "Altera e consolida a regulamentação relativa aos acordos para compensação e liquidação de obrigações no âmbito do Sistema Financeiro Nacional."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3263"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.263
 

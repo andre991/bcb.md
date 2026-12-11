@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14531"
+id: "bcb:comunicado:14531"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14531"
 titulo: "COMUNICADO N. 014531"
-data_publicacao: "2006-05-24"
+data: "2006-05-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de alteração de controle societário da empresa Oliveira Franco Sociedade Corretora de Valores e Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14531"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-05-24"
 ementa: "Divulga Declaração de Propósito de alteração de controle societário da empresa Oliveira Franco Sociedade Corretora de Valores e Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14531"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014531
 

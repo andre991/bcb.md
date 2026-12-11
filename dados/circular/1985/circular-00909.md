@@ -1,15 +1,20 @@
 ---
-id: "circular-909"
+id: "bcb:circular:909"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "909"
 titulo: "Circular Nº 909"
-data_publicacao: "1985-01-11"
+data: "1985-01-11"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas e fixa procedimentos contábeis para as instituições financeiras e demais instituições autorizadas a funcionar pelo BCB."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=909"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-01-11"
 ementa: "Baixa normas e fixa procedimentos contábeis para as instituições financeiras e demais instituições autorizadas a funcionar pelo BCB."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=909"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 909
 

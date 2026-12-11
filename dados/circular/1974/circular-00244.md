@@ -1,15 +1,20 @@
 ---
-id: "circular-244"
+id: "bcb:circular:244"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "244"
 titulo: "Circular Nº 244"
-data_publicacao: "1974-12-31"
+data: "1974-12-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera normas sobre a isenção de encargos bancários nas operações de crédito rural para aquisição de insumos subsidiáveis."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=244"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-12-31"
 ementa: "Altera normas sobre a isenção de encargos bancários nas operações de crédito rural para aquisição de insumos subsidiáveis."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=244"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 244
 

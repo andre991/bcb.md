@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28427"
+id: "bcb:comunicado:28427"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28427"
 titulo: "Comunicado N° 28.427"
-data_publicacao: "2015-09-09"
+data: "2015-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da na Cooperativa de Credito de Livre Admissão de Goiânia e Microrregiões Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28427"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-09-09"
 ementa: "Divulga Declaração de Propósito de responsabilidade da na Cooperativa de Credito de Livre Admissão de Goiânia e Microrregiões Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28427"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.427
 

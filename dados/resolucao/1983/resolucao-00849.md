@@ -1,15 +1,20 @@
 ---
-id: "resolucao-849"
+id: "bcb:resolucao:849"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "849"
 titulo: "Resolução Nº 849"
-data_publicacao: "1983-07-20"
+data: "1983-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "MANUAL DE NORMAS E INSTRUCOES - APROVACAO DO REGULAMENTO QUE CONSOLIDA AS DISPOSICOES LEGAIS E REGULAMENTARES SOBRE A ORGANIZACAO E O FUNCIONAMENTO DO CONSELHO MONETARIO NACIONAL E PASSA A CONSTITUI O TITULO 02 DO MNI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=849"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-07-20"
 ementa: "MANUAL DE NORMAS E INSTRUCOES - APROVACAO DO REGULAMENTO QUE CONSOLIDA AS DISPOSICOES LEGAIS E REGULAMENTARES SOBRE A ORGANIZACAO E O FUNCIONAMENTO DO CONSELHO MONETARIO NACIONAL E PASSA A CONSTITUI O TITULO 02 DO MNI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=849"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 849
 

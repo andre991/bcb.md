@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2569"
+id: "bcb:carta-circular:2569"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2569"
 titulo: "Carta Circular Nº 2.569"
-data_publicacao: "1995-08-21"
+data: "1995-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece a respeito do envio das informacoes requeridas pelo art. 38 do Regulamento dos Fundos de Investimento no Exterior, anexo a Circular n. 2.485, de 22.09.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2569"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-21"
 ementa: "Esclarece a respeito do envio das informacoes requeridas pelo art. 38 do Regulamento dos Fundos de Investimento no Exterior, anexo a Circular n. 2.485, de 22.09.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2569"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.569
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15279"
+id: "bcb:comunicado:15279"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15279"
 titulo: "COMUNICADO N. 015279"
-data_publicacao: "2007-01-24"
+data: "2007-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 25 de janeiro de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15279"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-01-24"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 25 de janeiro de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15279"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015279
 

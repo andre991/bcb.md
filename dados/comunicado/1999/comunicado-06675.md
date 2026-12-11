@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6675"
+id: "bcb:comunicado:6675"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6675"
 titulo: "COMUNICADO N. 006675"
-data_publicacao: "1999-03-31"
+data: "1999-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao da Superintendencia de Seguros Privados - SUSEP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6675"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-31"
 ementa: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao da Superintendencia de Seguros Privados - SUSEP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6675"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006675
 

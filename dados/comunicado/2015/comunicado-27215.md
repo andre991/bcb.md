@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27215"
+id: "bcb:comunicado:27215"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27215"
 titulo: "Comunicado Nº 27.215"
-data_publicacao: "2015-02-05"
+data: "2015-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27215"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-02-05"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27215"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.215
 

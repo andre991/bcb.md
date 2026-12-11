@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37329"
+id: "bcb:comunicado:37329"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37329"
 titulo: "Comunicado N° 37.329"
-data_publicacao: "2021-06-29"
+data: "2021-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Maglino S.A. Corretora de Câmbio e Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37329"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-29"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Maglino S.A. Corretora de Câmbio e Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37329"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.329
 

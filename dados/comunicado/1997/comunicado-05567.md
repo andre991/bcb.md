@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5567"
+id: "bcb:comunicado:5567"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5567"
 titulo: "COMUNICADO N. 005567"
-data_publicacao: "1997-03-20"
+data: "1997-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relacao de novos codigos de empreendimentos para registro de operacoes de credito rural."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5567"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-03-20"
 ementa: "Divulga relacao de novos codigos de empreendimentos para registro de operacoes de credito rural."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5567"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005567
 

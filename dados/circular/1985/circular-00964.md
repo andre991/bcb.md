@@ -1,15 +1,20 @@
 ---
-id: "circular-964"
+id: "bcb:circular:964"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "964"
 titulo: "Circular Nº 964"
-data_publicacao: "1985-10-11"
+data: "1985-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL E INDUSTRIAL - PROGRAMA NACIONAL DE ASSISTENCIA A AGROINDUSTRIA (PRONAGRI) - CONTRATO DE EMPRESTIMO COM O BANCO INTERNACIONAL PARA RECONSTRUCAO E DESENVOLVIMENTO (BIRD) - 2268/BR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=964"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-10-11"
 ementa: "CREDITO RURAL E INDUSTRIAL - PROGRAMA NACIONAL DE ASSISTENCIA A AGROINDUSTRIA (PRONAGRI) - CONTRATO DE EMPRESTIMO COM O BANCO INTERNACIONAL PARA RECONSTRUCAO E DESENVOLVIMENTO (BIRD) - 2268/BR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=964"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 964
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10300"
+id: "bcb:comunicado:10300"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10300"
 titulo: "COMUNICADO N. 010300"
-data_publicacao: "2002-10-21"
+data: "2002-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a atuacao do Banco Central do Brasil no Mercado de Cambio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10300"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-21"
 ementa: "Divulga a atuacao do Banco Central do Brasil no Mercado de Cambio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10300"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010300
 

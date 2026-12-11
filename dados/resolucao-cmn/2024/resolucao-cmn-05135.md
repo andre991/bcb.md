@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5135"
+id: "bcb:resolucao-cmn:5135"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5135"
 titulo: "Resolução CMN N° 5.135"
-data_publicacao: "2024-05-13"
+data: "2024-05-13"
 orgao: "Conselho Monetário Nacional"
+resumo: "Estabelece medidas de caráter emergencial para os procedimentos de comunicação de perdas, de comprovação de perdas e de cálculo de coberturas, em razão de enchentes, alagamento, chuvas intensas, enxurradas, vendaval, deslizamentos ou inundações no estado do Rio Grande do Sul, para as operações enquadradas no Programa de Garantia da Atividade Agropecuária de que trata o Capítulo 12 do Manual de Crédito Rural (MCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5135"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-05-13"
 ementa: "Estabelece medidas de caráter emergencial para os procedimentos de comunicação de perdas, de comprovação de perdas e de cálculo de coberturas, em razão de enchentes, alagamento, chuvas intensas, enxurradas, vendaval, deslizamentos ou inundações no estado do Rio Grande do Sul, para as operações enquadradas no Programa de Garantia da Atividade Agropecuária de que trata o Capítulo 12 do Manual de Crédito Rural (MCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5135"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.135
 

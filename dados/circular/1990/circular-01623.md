@@ -1,15 +1,20 @@
 ---
-id: "circular-1623"
+id: "bcb:circular:1623"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1623"
 titulo: "Circular Nº 1.623"
-data_publicacao: "1990-03-26"
+data: "1990-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS DE POUPANCA DE PENSIONISTAS E APOSENTADOS - CONVERSAO EM CRUZEIROS, DOS SALDOS EXISTENTES EM CADERNETAS DE POUPANCA DE TITULARIDADE DE PENSIONISTAS E APOSENTADOS CUJOS PROVENTOS E PENSOES SEJAM ISENTOS DA RETENCAO DO IMPOSTO DE RENDA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1623"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-26"
 ementa: "DEPOSITOS DE POUPANCA DE PENSIONISTAS E APOSENTADOS - CONVERSAO EM CRUZEIROS, DOS SALDOS EXISTENTES EM CADERNETAS DE POUPANCA DE TITULARIDADE DE PENSIONISTAS E APOSENTADOS CUJOS PROVENTOS E PENSOES SEJAM ISENTOS DA RETENCAO DO IMPOSTO DE RENDA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1623"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.623
 

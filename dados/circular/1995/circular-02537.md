@@ -1,15 +1,20 @@
 ---
-id: "circular-2537"
+id: "bcb:circular:2537"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2537"
 titulo: "Circular Nº 2.537"
-data_publicacao: "1995-01-24"
+data: "1995-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera disposições do art. 1º da Circular nº 2.511, de 02.11.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2537"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-24"
 ementa: "Altera disposições do art. 1º da Circular nº 2.511, de 02.11.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2537"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.537
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-475"
+id: "bcb:resolucao:475"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "475"
 titulo: "Resolução Nº 475"
-data_publicacao: "1978-04-28"
+data: "1978-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - IMPOSTO DE EXPORTACAO - REVOGACAO DA RESOLUCAO 456, DE 18/11/77, QUE INCLUIU O FARELO E TORTA DE SOJA NA RELACAO DE QUE TRATA O PARAGRAFO SEGUNDO DO ARTIGO PRIMEIRO DO DECRETO-LEI 1578."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=475"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-04-28"
 ementa: "CREDITO RURAL - IMPOSTO DE EXPORTACAO - REVOGACAO DA RESOLUCAO 456, DE 18/11/77, QUE INCLUIU O FARELO E TORTA DE SOJA NA RELACAO DE QUE TRATA O PARAGRAFO SEGUNDO DO ARTIGO PRIMEIRO DO DECRETO-LEI 1578."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=475"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 475
 

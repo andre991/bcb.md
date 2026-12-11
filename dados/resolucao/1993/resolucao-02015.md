@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2015"
+id: "bcb:resolucao:2015"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2015"
 titulo: "Resolução Nº 2.015"
-data_publicacao: "1993-09-23"
+data: "1993-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre vencimento de crédito de custeio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2015"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-09-23"
 ementa: "Dispõe sobre vencimento de crédito de custeio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2015"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.015
 

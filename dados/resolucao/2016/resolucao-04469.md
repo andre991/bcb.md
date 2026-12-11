@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4469"
+id: "bcb:resolucao:4469"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4469"
 titulo: "Resolução N° 4.469"
-data_publicacao: "2016-02-25"
+data: "2016-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Resoluções ns. 4.222, de 23 de maio de 2013, 3.792, de 24 de setembro de 2009, e altera e consolida as normas que dispõem sobre o estatuto e o regulamento do Fundo Garantidor de Créditos (FGC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4469"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-02-25"
 ementa: "Altera as Resoluções ns. 4.222, de 23 de maio de 2013, 3.792, de 24 de setembro de 2009, e altera e consolida as normas que dispõem sobre o estatuto e o regulamento do Fundo Garantidor de Créditos (FGC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4469"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.469
 

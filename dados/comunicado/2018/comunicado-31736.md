@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31736"
+id: "bcb:comunicado:31736"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31736"
 titulo: "Comunicado N° 31.736"
-data_publicacao: "2018-03-06"
+data: "2018-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o valor da Unidade Padrão de Capital - UPC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31736"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-06"
 ementa: "Divulga o valor da Unidade Padrão de Capital - UPC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31736"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.736
 

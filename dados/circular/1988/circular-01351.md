@@ -1,15 +1,20 @@
 ---
-id: "circular-1351"
+id: "bcb:circular:1351"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1351"
 titulo: "Circular Nº 1.351"
-data_publicacao: "1988-08-29"
+data: "1988-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO AGROINDUSTRIAL - RECURSOS PROPRIOS DO MUTUARIO I - INTEGRALIZACAO DE CAPITAL - ALTERACAO DO INCISO I DO MCA 5-6-2-E."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1351"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-08-29"
 ementa: "CREDITO AGROINDUSTRIAL - RECURSOS PROPRIOS DO MUTUARIO I - INTEGRALIZACAO DE CAPITAL - ALTERACAO DO INCISO I DO MCA 5-6-2-E."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1351"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.351
 

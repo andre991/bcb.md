@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31260"
+id: "bcb:comunicado:31260"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31260"
 titulo: "Comunicado N° 31.260"
-data_publicacao: "2017-10-03"
+data: "2017-10-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31260"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-10-03"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31260"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.260
 

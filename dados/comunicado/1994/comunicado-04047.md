@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4047"
+id: "bcb:comunicado:4047"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4047"
 titulo: "COMUNICADO N. 004047"
-data_publicacao: "1994-07-18"
+data: "1994-07-18"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a constituicao/libera- cao, junto ao Banco Central, do encaixe obrigatorio sobre os recursos de depo- sitos de poupanca."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4047"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-18"
 ementa: "Esclarece sobre a constituicao/libera- cao, junto ao Banco Central, do encaixe obrigatorio sobre os recursos de depo- sitos de poupanca."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4047"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004047
 

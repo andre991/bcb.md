@@ -1,15 +1,20 @@
 ---
-id: "circular-1019"
+id: "bcb:circular:1019"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1019"
 titulo: "Circular Nº 1.019"
-data_publicacao: "1986-04-04"
+data: "1986-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "REMANEJAMENTO DE INSTITUICOES FINANCEIRAS MEDIANTE PERMUTA E CONVERSAO DE PONTOS - INSTITUICOES DA AREA DO MERCADO DE CAPITAIS - DEPENDENCIAS - FECHAMENTO TEMPORARIO - POSSIBILIDADE DE REABERTURA - NORMAS COMPLEMENTARES A RESOLUCAO 1060, DE 19/11/85."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1019"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-04-04"
 ementa: "REMANEJAMENTO DE INSTITUICOES FINANCEIRAS MEDIANTE PERMUTA E CONVERSAO DE PONTOS - INSTITUICOES DA AREA DO MERCADO DE CAPITAIS - DEPENDENCIAS - FECHAMENTO TEMPORARIO - POSSIBILIDADE DE REABERTURA - NORMAS COMPLEMENTARES A RESOLUCAO 1060, DE 19/11/85."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1019"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.019
 

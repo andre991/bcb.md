@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45720"
+id: "bcb:comunicado:45720"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45720"
 titulo: "Comunicado N° 45.720"
-data_publicacao: "2026-08-11"
+data: "2026-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 8, 9 e 10 de agosto de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45720"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-08-11"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 8, 9 e 10 de agosto de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45720"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.720
 

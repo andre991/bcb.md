@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3255"
+id: "bcb:carta-circular:3255"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3255"
 titulo: "Carta Circular Nº 3.255"
-data_publicacao: "2006-12-14"
+data: "2006-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos relativos à devolução de documentos pela Centralizadora da Compensação de Cheques e Outros Papéis - Compe."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3255"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-12-14"
 ementa: "Divulga procedimentos relativos à devolução de documentos pela Centralizadora da Compensação de Cheques e Outros Papéis - Compe."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3255"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.255
 

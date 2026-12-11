@@ -1,15 +1,20 @@
 ---
-id: "circular-2866"
+id: "bcb:circular:2866"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2866"
 titulo: "Circular Nº 2.866"
-data_publicacao: "1999-03-02"
+data: "1999-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o termo do período de vigência da redução temporária do valor-base para a concessão de assistência financeira aos bancos múltiplos com carteira comercial, bancos comerciais e caixas econômicas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2866"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-02"
 ementa: "Prorroga o termo do período de vigência da redução temporária do valor-base para a concessão de assistência financeira aos bancos múltiplos com carteira comercial, bancos comerciais e caixas econômicas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2866"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.866
 

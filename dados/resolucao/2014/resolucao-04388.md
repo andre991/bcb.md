@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4388"
+id: "bcb:resolucao:4388"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4388"
 titulo: "Resolução Nº 4.388"
-data_publicacao: "2014-12-18"
+data: "2014-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera disposições das Resoluções ns. 3.380, de 29 de junho de 2006, 3.464, de 26 de junho de 2007, 3.488, de 29 de agosto de 2007, 3.721, de 30 de abril de 2009, 3.988, de 30 de junho de 2011 e 4.090, de 24 de maio de 2012."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4388"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-18"
 ementa: "Altera disposições das Resoluções ns. 3.380, de 29 de junho de 2006, 3.464, de 26 de junho de 2007, 3.488, de 29 de agosto de 2007, 3.721, de 30 de abril de 2009, 3.988, de 30 de junho de 2011 e 4.090, de 24 de maio de 2012."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4388"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.388
 

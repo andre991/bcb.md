@@ -1,15 +1,20 @@
 ---
-id: "resolucao-196"
+id: "bcb:resolucao:196"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "196"
 titulo: "Resolução Nº 196"
-data_publicacao: "1971-11-30"
+data: "1971-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "PASEP - PROGRAMA DE FORMACAO DO PATRIMONIO DO SERVIDOR PUBLICO - ESCLARECIMENTO DE DUVIDAS RELATIVAS A INTERPRETACAO DOS ARTIGOS SEGUNDO E TERCEIRO DA LEI COMPLEMENTAR 8, DE 03/12/70 - CONCEITUACAO DE RECEITAS E TRANSFERENCIAS COMPUTAVEIS NO CALCULO DA CONTRIBUICAO EM FAVOR DO PASEP."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=196"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-11-30"
 ementa: "PASEP - PROGRAMA DE FORMACAO DO PATRIMONIO DO SERVIDOR PUBLICO - ESCLARECIMENTO DE DUVIDAS RELATIVAS A INTERPRETACAO DOS ARTIGOS SEGUNDO E TERCEIRO DA LEI COMPLEMENTAR 8, DE 03/12/70 - CONCEITUACAO DE RECEITAS E TRANSFERENCIAS COMPUTAVEIS NO CALCULO DA CONTRIBUICAO EM FAVOR DO PASEP."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=196"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 196
 

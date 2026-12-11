@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8105"
+id: "bcb:comunicado:8105"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8105"
 titulo: "COMUNICADO N. 008105"
-data_publicacao: "2000-12-27"
+data: "2000-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realizacao de operacao junto as instituicoes credenciadas a operar com o DEMAB."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8105"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-27"
 ementa: "Divulga a realizacao de operacao junto as instituicoes credenciadas a operar com o DEMAB."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8105"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008105
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3144"
+id: "bcb:carta-circular:3144"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3144"
 titulo: "Carta Circular Nº 3.144"
-data_publicacao: "2004-08-27"
+data: "2004-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga a Carta-Circular 2.990, de 2001, que cria títulos e subtítulos contábeis no Cosif para registro de operações compromissadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3144"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-08-27"
 ementa: "Revoga a Carta-Circular 2.990, de 2001, que cria títulos e subtítulos contábeis no Cosif para registro de operações compromissadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3144"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.144
 

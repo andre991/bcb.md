@@ -1,15 +1,20 @@
 ---
-id: "circular-2720"
+id: "bcb:circular:2720"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2720"
 titulo: "Circular Nº 2.720"
-data_publicacao: "1996-09-06"
+data: "1996-09-06"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a prestação de informações diárias ao Banco Central do Brasil taxas médias de aplicação e saldos das carteiras de empréstimos (valores dos estoques)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2720"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-09-06"
 ementa: "Dispõe sobre a prestação de informações diárias ao Banco Central do Brasil taxas médias de aplicação e saldos das carteiras de empréstimos (valores dos estoques)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2720"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.720
 

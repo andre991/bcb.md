@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4762"
+id: "bcb:resolucao:4762"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4762"
 titulo: "Resolução N° 4.762"
-data_publicacao: "2019-11-27"
+data: "2019-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.292, de 20 de dezembro de 2013, que dispõe sobre a portabilidade de operações de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4762"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-27"
 ementa: "Altera a Resolução nº 4.292, de 20 de dezembro de 2013, que dispõe sobre a portabilidade de operações de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4762"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.762
 

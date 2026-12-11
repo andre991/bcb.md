@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3124"
+id: "bcb:resolucao:3124"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3124"
 titulo: "Resolução Nº 3.124"
-data_publicacao: "2003-09-25"
+data: "2003-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de crédito complementar para o produtor familiar enquadrado no Grupo \"A\" do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) ou beneficiário do Programa de Crédito Especial para a Reforma Agrária (Procera)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3124"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-09-25"
 ementa: "Dispõe sobre concessão de crédito complementar para o produtor familiar enquadrado no Grupo \"A\" do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) ou beneficiário do Programa de Crédito Especial para a Reforma Agrária (Procera)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3124"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.124
 

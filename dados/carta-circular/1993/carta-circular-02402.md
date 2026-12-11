@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2402"
+id: "bcb:carta-circular:2402"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2402"
 titulo: "Carta Circular Nº 2.402"
-data_publicacao: "1993-09-03"
+data: "1993-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os Valores Basicos de Custeio (VBC) para a lavoura de cacau, safra 1993/94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2402"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-09-03"
 ementa: "Divulga os Valores Basicos de Custeio (VBC) para a lavoura de cacau, safra 1993/94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2402"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.402
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5118"
+id: "bcb:resolucao-cmn:5118"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5118"
 titulo: "Resolução CMN N° 5.118"
-data_publicacao: "2024-02-01"
+data: "2024-02-01"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre o lastro da emissão de Certificados de Recebíveis do Agronegócio (CRAs) e de Certificados de Recebíveis Imobiliários (CRIs)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5118"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-02-01"
 ementa: "Dispõe sobre o lastro da emissão de Certificados de Recebíveis do Agronegócio (CRAs) e de Certificados de Recebíveis Imobiliários (CRIs)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5118"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.118
 

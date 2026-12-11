@@ -1,15 +1,20 @@
 ---
-id: "circular-3410"
+id: "bcb:circular:3410"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3410"
 titulo: "Circular Nº 3.410"
-data_publicacao: "2008-10-13"
+data: "2008-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Circulares nº 3.091 e nº 3.144, ambas de 2002, que tratam do recolhimento compulsório e do encaixe obrigatório sobre recursos a prazo e da exigibilidade adicional sobre depósitos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3410"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-10-13"
 ementa: "Altera as Circulares nº 3.091 e nº 3.144, ambas de 2002, que tratam do recolhimento compulsório e do encaixe obrigatório sobre recursos a prazo e da exigibilidade adicional sobre depósitos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3410"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.410
 

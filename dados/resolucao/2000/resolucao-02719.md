@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2719"
+id: "bcb:resolucao:2719"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2719"
 titulo: "Resolução Nº 2.719"
-data_publicacao: "2000-04-24"
+data: "2000-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prazo para comunicação da opção pela prerrogativa prevista no art. 1º da Resolução nº 2.691, de 2000."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2719"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-04-24"
 ementa: "Dispõe sobre prazo para comunicação da opção pela prerrogativa prevista no art. 1º da Resolução nº 2.691, de 2000."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2719"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.719
 

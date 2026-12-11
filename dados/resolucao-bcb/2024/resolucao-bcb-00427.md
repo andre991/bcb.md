@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-427"
+id: "bcb:resolucao-bcb:427"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "427"
 titulo: "Resolução BCB N° 427"
-data_publicacao: "2024-10-16"
+data: "2024-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Regimento Interno do Conselho de Controle de Atividades Financeiras – Coaf."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=427"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-10-16"
 ementa: "Divulga o Regimento Interno do Conselho de Controle de Atividades Financeiras – Coaf."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=427"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 427
 

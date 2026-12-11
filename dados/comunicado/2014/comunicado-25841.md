@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25841"
+id: "bcb:comunicado:25841"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25841"
 titulo: "Comunicado Nº 25.841"
-data_publicacao: "2014-05-14"
+data: "2014-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão do Circuito das Malhas Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25841"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-05-14"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão do Circuito das Malhas Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25841"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.841
 

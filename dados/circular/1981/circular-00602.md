@@ -1,15 +1,20 @@
 ---
-id: "circular-602"
+id: "bcb:circular:602"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "602"
 titulo: "Circular Nº 602"
-data_publicacao: "1981-01-29"
+data: "1981-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Inclui município entre os relacionados pela Circular nº 536/1980, a ser também amparado pelas medidas de assistência financeira."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=602"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-01-29"
 ementa: "Inclui município entre os relacionados pela Circular nº 536/1980, a ser também amparado pelas medidas de assistência financeira."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=602"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 602
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17035"
+id: "bcb:comunicado:17035"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17035"
 titulo: "COMUNICADO N. 017035"
-data_publicacao: "2008-06-23"
+data: "2008-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural dos Cafeicultores da Região de Varginha Ltda. - Sicoob Credivar em transformação para cooperativa de crédito de empresários"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17035"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-06-23"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural dos Cafeicultores da Região de Varginha Ltda. - Sicoob Credivar em transformação para cooperativa de crédito de empresários"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17035"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017035
 

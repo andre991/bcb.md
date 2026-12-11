@@ -1,15 +1,20 @@
 ---
-id: "resolucao-178"
+id: "bcb:resolucao:178"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "178"
 titulo: "Resolução Nº 178"
-data_publicacao: "1971-03-09"
+data: "1971-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS DE INVESTIMENTO - AUMENTO DO LIMITE PARA IMOBILIZACOES EM BENS DO ATIVO FIXO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=178"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-03-09"
 ementa: "BANCOS DE INVESTIMENTO - AUMENTO DO LIMITE PARA IMOBILIZACOES EM BENS DO ATIVO FIXO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=178"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 178
 

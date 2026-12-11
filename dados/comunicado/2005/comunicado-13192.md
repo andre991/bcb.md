@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13192"
+id: "bcb:comunicado:13192"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13192"
 titulo: "COMUNICADO N. 013192"
-data_publicacao: "2005-04-05"
+data: "2005-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Cooperativa de Crédito dos Pequenos Empresários, Microem-presários e Microempreendedores do Norte de Minas Ltda - Sicoob Credinosso"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13192"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-04-05"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Cooperativa de Crédito dos Pequenos Empresários, Microem-presários e Microempreendedores do Norte de Minas Ltda - Sicoob Credinosso"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13192"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013192
 

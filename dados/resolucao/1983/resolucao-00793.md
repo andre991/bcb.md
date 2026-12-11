@@ -1,15 +1,20 @@
 ---
-id: "resolucao-793"
+id: "bcb:resolucao:793"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "793"
 titulo: "Resolução Nº 793"
-data_publicacao: "1983-01-11"
+data: "1983-01-11"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - NORMAS COMPLEMENTARES AS RESOLUCOES 782 E 783, AMBAS DE 16/12/82 - LIMITE DE APLICACOES AO VALOR DA MEDIA DOS DEPOSITOS LIQUIDOS A VISTA DE INSTITUICOES FINANCEIRAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=793"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-01-11"
 ementa: "CREDITO RURAL - NORMAS COMPLEMENTARES AS RESOLUCOES 782 E 783, AMBAS DE 16/12/82 - LIMITE DE APLICACOES AO VALOR DA MEDIA DOS DEPOSITOS LIQUIDOS A VISTA DE INSTITUICOES FINANCEIRAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=793"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 793
 

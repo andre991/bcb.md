@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1002"
+id: "bcb:ato-do-presidente:1002"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1002"
 titulo: "ATO-PRESI N. 001002"
-data_publicacao: "2003-01-16"
+data: "2003-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da empresa SÃO BRAZ ADMINISTRADORA DE CONSÓRCIOS LTDA. (CNPJ 03.652.252/0001- 93), com sede em Brasília (DF);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1002"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-01-16"
 ementa: "I - decretar a liquidação extrajudicial da empresa SÃO BRAZ ADMINISTRADORA DE CONSÓRCIOS LTDA. (CNPJ 03.652.252/0001- 93), com sede em Brasília (DF);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1002"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001002
 

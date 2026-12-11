@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9517"
+id: "bcb:comunicado:9517"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9517"
 titulo: "COMUNICADO N. 009517"
-data_publicacao: "2002-05-16"
+data: "2002-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as instituicoes financeiras e bolsas de valores a decretacao da liquidacao extrajudicial da Ximenes Organizacao e Empreendimentos S/C Ltda., a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens dos controladores e dos ex- administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9517"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-16"
 ementa: "Comunica as instituicoes financeiras e bolsas de valores a decretacao da liquidacao extrajudicial da Ximenes Organizacao e Empreendimentos S/C Ltda., a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens dos controladores e dos ex- administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9517"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009517
 

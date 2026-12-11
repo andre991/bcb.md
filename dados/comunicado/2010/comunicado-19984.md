@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19984"
+id: "bcb:comunicado:19984"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19984"
 titulo: "COMUNICADO N. 019984"
-data_publicacao: "2010-07-30"
+data: "2010-07-30"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19984"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-30"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19984"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019984
 

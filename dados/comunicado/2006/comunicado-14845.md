@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14845"
+id: "bcb:comunicado:14845"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14845"
 titulo: "COMUNICADO N. 014845"
-data_publicacao: "2006-09-05"
+data: "2006-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Vivarita Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14845"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-09-05"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Vivarita Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14845"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014845
 

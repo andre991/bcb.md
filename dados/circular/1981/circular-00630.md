@@ -1,15 +1,20 @@
 ---
-id: "circular-630"
+id: "bcb:circular:630"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "630"
 titulo: "Circular Nº 630"
-data_publicacao: "1981-05-04"
+data: "1981-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS - IOF - PAGAMENTO AO EXTERIOR POR SERVICOS LIGADOS A EXPORTACAO - RESOLUCAO 619, DE 29/05/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=630"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-05-04"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS - IOF - PAGAMENTO AO EXTERIOR POR SERVICOS LIGADOS A EXPORTACAO - RESOLUCAO 619, DE 29/05/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=630"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 630
 

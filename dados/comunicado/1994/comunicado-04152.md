@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4152"
+id: "bcb:comunicado:4152"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4152"
 titulo: "COMUNICADO N. 004152"
-data_publicacao: "1994-09-01"
+data: "1994-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "Informa a regularizacao do Sistema Re- servas e a data do debito dos custos ainda nao cobrados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4152"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-01"
 ementa: "Informa a regularizacao do Sistema Re- servas e a data do debito dos custos ainda nao cobrados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4152"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004152
 

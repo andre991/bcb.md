@@ -1,15 +1,20 @@
 ---
-id: "circular-1805"
+id: "bcb:circular:1805"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1805"
 titulo: "Circular Nº 1.805"
-data_publicacao: "1990-08-20"
+data: "1990-08-20"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTO COMPULSORIO ENCAIXE OBRIGATORIO SOBRE RECURSOS A VISTA SOBRE AS RUBRICAS: RECURSOS EM TRANSITO DE TERCEIROS, COBRANCA E ARRECADACAO DE TRIBUTOS E ASSEMELHADOS E CHEQUES ADMINISTRATIVOS - EXPANSAO DA BASE DE CALCULO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1805"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-20"
 ementa: "RECOLHIMENTO COMPULSORIO ENCAIXE OBRIGATORIO SOBRE RECURSOS A VISTA SOBRE AS RUBRICAS: RECURSOS EM TRANSITO DE TERCEIROS, COBRANCA E ARRECADACAO DE TRIBUTOS E ASSEMELHADOS E CHEQUES ADMINISTRATIVOS - EXPANSAO DA BASE DE CALCULO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1805"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.805
 

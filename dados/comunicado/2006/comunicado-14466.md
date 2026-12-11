@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14466"
+id: "bcb:comunicado:14466"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14466"
 titulo: "COMUNICADO N. 014466"
-data_publicacao: "2006-05-04"
+data: "2006-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Porto Internacional Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14466"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-05-04"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Porto Internacional Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14466"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014466
 

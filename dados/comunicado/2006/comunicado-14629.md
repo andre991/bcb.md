@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14629"
+id: "bcb:comunicado:14629"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14629"
 titulo: "COMUNICADO N. 014629"
-data_publicacao: "2006-06-23"
+data: "2006-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Define procedimentos a serem observados no dia 27 de junho de 2006 - jogo do Brasil na Copa relativamente as operações interbancárias de câmbio (Pcam380/383), Mercado Primário e respectivos registros no SISBACEN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14629"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-06-23"
 ementa: "Define procedimentos a serem observados no dia 27 de junho de 2006 - jogo do Brasil na Copa relativamente as operações interbancárias de câmbio (Pcam380/383), Mercado Primário e respectivos registros no SISBACEN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14629"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014629
 

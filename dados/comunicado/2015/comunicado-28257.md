@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28257"
+id: "bcb:comunicado:28257"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28257"
 titulo: "Comunicado Nº 28.257"
-data_publicacao: "2015-08-05"
+data: "2015-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Morgan Stanley S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28257"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-08-05"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Morgan Stanley S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28257"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.257
 

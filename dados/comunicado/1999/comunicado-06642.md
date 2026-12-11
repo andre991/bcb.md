@@ -1,14 +1,18 @@
 ---
-id: "comunicado-6642"
+id: "bcb:comunicado:6642"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6642"
 titulo: "COMUNICADO N. 006642"
-data_publicacao: "1999-03-11"
+data: "1999-03-11"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6642"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-11"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6642"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006642
 

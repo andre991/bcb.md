@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37482"
+id: "bcb:comunicado:37482"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37482"
 titulo: "Comunicado N° 37.482"
-data_publicacao: "2021-08-03"
+data: "2021-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 31 de julho e 1 e 2 de agosto de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37482"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-08-03"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 31 de julho e 1 e 2 de agosto de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37482"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.482
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43954"
+id: "bcb:comunicado:43954"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43954"
 titulo: "Comunicado N° 43.954"
-data_publicacao: "2025-10-01"
+data: "2025-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em assumir a condição de controlador de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 27 de setembro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43954"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-01"
 ementa: "Divulga nome de pessoa com interesse em assumir a condição de controlador de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 27 de setembro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43954"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.954
 

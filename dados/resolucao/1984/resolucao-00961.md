@@ -1,15 +1,20 @@
 ---
-id: "resolucao-961"
+id: "bcb:resolucao:961"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "961"
 titulo: "Resolução Nº 961"
-data_publicacao: "1984-09-12"
+data: "1984-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTO QUE DISCIPLINA A CONSTITUICAO E O FUNCIONAMENTO DOS FUNDOS MUTUOS DE INVESTIMENTO, SOB A FORMA DE CONDOMINIO ABERTO - REVOGACAO DA RESOLUCAO 131, DE 28/01/70, 145, DE 14/04/70, 327, DE 04/07/75, 817, DE 07/04/83, 826, DE 25/05/83 E 921, DE 14/05/84."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=961"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-09-12"
 ementa: "REGULAMENTO QUE DISCIPLINA A CONSTITUICAO E O FUNCIONAMENTO DOS FUNDOS MUTUOS DE INVESTIMENTO, SOB A FORMA DE CONDOMINIO ABERTO - REVOGACAO DA RESOLUCAO 131, DE 28/01/70, 145, DE 14/04/70, 327, DE 04/07/75, 817, DE 07/04/83, 826, DE 25/05/83 E 921, DE 14/05/84."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=961"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 961
 

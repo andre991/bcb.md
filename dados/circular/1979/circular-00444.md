@@ -1,15 +1,20 @@
 ---
-id: "circular-444"
+id: "bcb:circular:444"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "444"
 titulo: "Circular Nº 444"
-data_publicacao: "1979-07-19"
+data: "1979-07-19"
 orgao: "Banco Central do Brasil"
+resumo: "ASSISTENCIA FINANCEIRA ESPECIAL A AGROPECUARISTAS PREJUDICADOS POR ESTIAGEM NA REGIAO NORDESTE - VOTO CMN 150/79 - ALTERACAO DA ALINEA \"D\" DO ITEM 11 DO REGULAMENTO ANEXO A CIRCULAR 433, DE 19/07/79."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=444"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-07-19"
 ementa: "ASSISTENCIA FINANCEIRA ESPECIAL A AGROPECUARISTAS PREJUDICADOS POR ESTIAGEM NA REGIAO NORDESTE - VOTO CMN 150/79 - ALTERACAO DA ALINEA \"D\" DO ITEM 11 DO REGULAMENTO ANEXO A CIRCULAR 433, DE 19/07/79."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=444"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 444
 

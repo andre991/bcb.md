@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10048"
+id: "bcb:comunicado:10048"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10048"
 titulo: "COMUNICADO N. 010048"
-data_publicacao: "2002-09-10"
+data: "2002-09-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Dacasa Financeira S/A S.C.F.I."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10048"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-10"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Dacasa Financeira S/A S.C.F.I."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10048"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010048
 

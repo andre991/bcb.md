@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14754"
+id: "bcb:comunicado:14754"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14754"
 titulo: "COMUNICADO N. 014754"
-data_publicacao: "2006-08-08"
+data: "2006-08-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 05, 06 e 07 de agosto de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14754"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-08-08"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 05, 06 e 07 de agosto de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14754"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014754
 

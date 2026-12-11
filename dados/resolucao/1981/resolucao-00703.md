@@ -1,15 +1,20 @@
 ---
-id: "resolucao-703"
+id: "bcb:resolucao:703"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "703"
 titulo: "Resolução Nº 703"
-data_publicacao: "1981-08-26"
+data: "1981-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "APLICACAO E CAPTACAO DE RECURSOS FINANCEIROS NO MERCADO INTERNO PELOS BANCOS COMERCIAIS, DE INVESTIMENTO E SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=703"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-08-26"
 ementa: "APLICACAO E CAPTACAO DE RECURSOS FINANCEIROS NO MERCADO INTERNO PELOS BANCOS COMERCIAIS, DE INVESTIMENTO E SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=703"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 703
 

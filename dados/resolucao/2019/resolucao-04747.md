@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4747"
+id: "bcb:resolucao:4747"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4747"
 titulo: "Resolução N° 4.747"
-data_publicacao: "2019-08-29"
+data: "2019-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios para reconhecimento e mensuração contábeis de ativos não financeiros mantidos para venda pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4747"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-29"
 ementa: "Estabelece critérios para reconhecimento e mensuração contábeis de ativos não financeiros mantidos para venda pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4747"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.747
 

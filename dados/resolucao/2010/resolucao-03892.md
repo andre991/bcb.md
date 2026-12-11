@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3892"
+id: "bcb:resolucao:3892"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3892"
 titulo: "Resolução Nº 3.892"
-data_publicacao: "2010-07-29"
+data: "2010-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o estabelecimento de alíquota de adicional do Programa de Garantia da Atividade Agropecuária (Proagro) para enquadramento de operações de custeio agrícola de citros e de pupunha."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3892"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-29"
 ementa: "Dispõe sobre o estabelecimento de alíquota de adicional do Programa de Garantia da Atividade Agropecuária (Proagro) para enquadramento de operações de custeio agrícola de citros e de pupunha."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3892"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.892
 

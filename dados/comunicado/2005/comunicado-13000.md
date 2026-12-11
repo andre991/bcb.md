@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13000"
+id: "bcb:comunicado:13000"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13000"
 titulo: "COMUNICADO N. 013000"
-data_publicacao: "2005-02-17"
+data: "2005-02-17"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a liberação da funcionalidade de consulta às informações do cliente no Sistema de Informações de Crédito do Banco Central-SCR, via Web Service."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13000"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-02-17"
 ementa: "Comunica a liberação da funcionalidade de consulta às informações do cliente no Sistema de Informações de Crédito do Banco Central-SCR, via Web Service."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13000"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013000
 

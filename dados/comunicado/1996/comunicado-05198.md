@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5198"
+id: "bcb:comunicado:5198"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5198"
 titulo: "COMUNICADO N. 005198"
-data_publicacao: "1996-07-05"
+data: "1996-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financei- ras e Bolsas de Valores a inciden- cia de indisponibilidade sobre os bens de ex-administrador do BFI - BANCO DE FINANCIAMENTO INTERNACIO- NAL S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5198"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-07-05"
 ementa: "Comunica as Instituicoes Financei- ras e Bolsas de Valores a inciden- cia de indisponibilidade sobre os bens de ex-administrador do BFI - BANCO DE FINANCIAMENTO INTERNACIO- NAL S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5198"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005198
 

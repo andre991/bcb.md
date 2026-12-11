@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-609"
+id: "bcb:resolucao-bcb:609"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "609"
 titulo: "Resolução BCB N° 609"
-data_publicacao: "2026-11-25"
+data: "2026-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 229, de 12 de maio de 2022, com vistas a fortalecer a disciplina na originação do crédito e a seletividade na assunção de riscos em processos estruturados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=609"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-11-25"
 ementa: "Altera a Resolução BCB nº 229, de 12 de maio de 2022, com vistas a fortalecer a disciplina na originação do crédito e a seletividade na assunção de riscos em processos estruturados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=609"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 609
 

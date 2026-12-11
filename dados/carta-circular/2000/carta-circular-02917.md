@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2917"
+id: "bcb:carta-circular:2917"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2917"
 titulo: "Carta Circular Nº 2.917"
-data_publicacao: "2000-06-13"
+data: "2000-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento sobre Contas em Moedas Estrangeiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2917"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-13"
 ementa: "Altera o Regulamento sobre Contas em Moedas Estrangeiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2917"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.917
 

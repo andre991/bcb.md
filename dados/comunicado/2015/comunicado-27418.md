@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27418"
+id: "bcb:comunicado:27418"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27418"
 titulo: "Comunicado Nº 27.418"
-data_publicacao: "2015-03-11"
+data: "2015-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Economia e Crédito Mútuo dos Lojistas, do Vestuário e Confecções de Barra do Garças, Sicoob Araguaia."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27418"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-11"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Economia e Crédito Mútuo dos Lojistas, do Vestuário e Confecções de Barra do Garças, Sicoob Araguaia."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27418"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.418
 

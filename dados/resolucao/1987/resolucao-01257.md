@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1257"
+id: "bcb:resolucao:1257"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1257"
 titulo: "Resolução Nº 1.257"
-data_publicacao: "1987-01-28"
+data: "1987-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "BRASIL ARGENTINA - ACORDO DE ALCANCE PARCIAL DE RENEGOCIACAO DAS PREFERENCIAS OUTORGADAS NO PERIODO DE 1962 1980 (ACORDO 1) - REDUCAO PARA ZERO DA ALIQUOTA DO IMPOSTO SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIAIROS (IOF) INCIDENTE NA LIQUIDCAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES ORIGINARIAS DA ARGENTINA, COBERTAS PELO REFERIDO ACORDO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1257"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-01-28"
 ementa: "BRASIL ARGENTINA - ACORDO DE ALCANCE PARCIAL DE RENEGOCIACAO DAS PREFERENCIAS OUTORGADAS NO PERIODO DE 1962 1980 (ACORDO 1) - REDUCAO PARA ZERO DA ALIQUOTA DO IMPOSTO SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIAIROS (IOF) INCIDENTE NA LIQUIDCAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES ORIGINARIAS DA ARGENTINA, COBERTAS PELO REFERIDO ACORDO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1257"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.257
 

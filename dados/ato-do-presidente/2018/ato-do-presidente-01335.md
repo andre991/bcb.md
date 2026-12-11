@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1335"
+id: "bcb:ato-do-presidente:1335"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1335"
 titulo: "Ato do Presidente N° 1.335"
-data_publicacao: "2018-01-18"
+data: "2018-01-18"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta a liquidação extrajudicial da Cooperativa de Crédito Mútuo dos Servidores Públicos Municipais do Município de Bauru - Crediserv."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1335"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-01-18"
 ementa: "Decreta a liquidação extrajudicial da Cooperativa de Crédito Mútuo dos Servidores Públicos Municipais do Município de Bauru - Crediserv."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1335"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.335
 

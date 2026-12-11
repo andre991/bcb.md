@@ -1,15 +1,20 @@
 ---
-id: "circular-2977"
+id: "bcb:circular:2977"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2977"
 titulo: "Circular Nº 2.977"
-data_publicacao: "2000-04-06"
+data: "2000-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a remessa mensal de informações relativas a clientes, no âmbito do sistema Central de Risco de Crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2977"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-04-06"
 ementa: "Estabelece procedimentos para a remessa mensal de informações relativas a clientes, no âmbito do sistema Central de Risco de Crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2977"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.977
 

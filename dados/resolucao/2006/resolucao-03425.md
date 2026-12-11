@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3425"
+id: "bcb:resolucao:3425"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3425"
 titulo: "Resolução Nº 3.425"
-data_publicacao: "2006-12-21"
+data: "2006-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a realização de empréstimos e financiamentos pelas companhias hipotecárias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3425"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-12-21"
 ementa: "Dispõe sobre a realização de empréstimos e financiamentos pelas companhias hipotecárias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3425"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.425
 

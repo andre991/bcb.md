@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3146"
+id: "bcb:resolucao:3146"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3146"
 titulo: "Resolução Nº 3.146"
-data_publicacao: "2003-11-28"
+data: "2003-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre condições especiais de financiamento de máquinas e implementos ao amparo de recursos administrados pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES) - Finame Agrícola Especial."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3146"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-11-28"
 ementa: "Dispõe sobre condições especiais de financiamento de máquinas e implementos ao amparo de recursos administrados pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES) - Finame Agrícola Especial."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3146"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.146
 

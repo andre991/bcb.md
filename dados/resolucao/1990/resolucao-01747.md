@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1747"
+id: "bcb:resolucao:1747"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1747"
 titulo: "Resolução Nº 1.747"
-data_publicacao: "1990-08-30"
+data: "1990-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O ITEM I DO ART. 2º DA RESOLUÇÃO Nº 1.715, DE 29.05.90, QUE TRATA DO LIMITE DAS OPERAÇÕES DE CRÉDITO AO CONSUMIDOR, PRATICADAS PELAS INSTITUIÇÕES FINANCEIRAS COM PESSOAS FÍSICAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1747"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-30"
 ementa: "ALTERA O ITEM I DO ART. 2º DA RESOLUÇÃO Nº 1.715, DE 29.05.90, QUE TRATA DO LIMITE DAS OPERAÇÕES DE CRÉDITO AO CONSUMIDOR, PRATICADAS PELAS INSTITUIÇÕES FINANCEIRAS COM PESSOAS FÍSICAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1747"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.747
 

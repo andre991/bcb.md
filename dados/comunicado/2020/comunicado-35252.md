@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35252"
+id: "bcb:comunicado:35252"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35252"
 titulo: "Comunicado N° 35.252"
-data_publicacao: "2020-03-03"
+data: "2020-03-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 29 de fevereiro e 1 e 2 de março de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35252"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-03"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 29 de fevereiro e 1 e 2 de março de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35252"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.252
 

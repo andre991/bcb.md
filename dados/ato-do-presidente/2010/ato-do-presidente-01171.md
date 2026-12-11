@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1171"
+id: "bcb:ato-do-presidente:1171"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1171"
 titulo: "ATO-PRESI N. 001171"
-data_publicacao: "2010-08-12"
+data: "2010-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da GUARUJÁ VEÍCULOS ADMINISTRADORA DE CONSÓRCIOS LTDA., CNPJ 48.699.607/0001-38, com sede em Santos (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1171"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-12"
 ementa: "I - decretar a liquidação extrajudicial da GUARUJÁ VEÍCULOS ADMINISTRADORA DE CONSÓRCIOS LTDA., CNPJ 48.699.607/0001-38, com sede em Santos (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1171"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001171
 

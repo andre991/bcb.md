@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16533"
+id: "bcb:comunicado:16533"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16533"
 titulo: "COMUNICADO N. 016533"
-data_publicacao: "2008-02-19"
+data: "2008-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Tetto Companhia Hipotecária"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16533"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-02-19"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Tetto Companhia Hipotecária"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16533"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016533
 

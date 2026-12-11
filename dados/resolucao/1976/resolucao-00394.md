@@ -1,15 +1,20 @@
 ---
-id: "resolucao-394"
+id: "bcb:resolucao:394"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "394"
 titulo: "Resolução Nº 394"
-data_publicacao: "1976-11-03"
+data: "1976-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa o regulamento que define a competência e disciplina a constituição e o funcionamento dos Bancos de Desenvolvimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=394"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-11-03"
 ementa: "Baixa o regulamento que define a competência e disciplina a constituição e o funcionamento dos Bancos de Desenvolvimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=394"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 394
 

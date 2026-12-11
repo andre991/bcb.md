@@ -1,15 +1,20 @@
 ---
-id: "circular-2439"
+id: "bcb:circular:2439"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2439"
 titulo: "Circular Nº 2.439"
-data_publicacao: "1994-07-01"
+data: "1994-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Veda o ingresso de recursos a título de Adiantamento para Futuro Aumento de Capital e de Investimento-Ponte em antecipação a futuras conversões de dívida em investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2439"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-01"
 ementa: "Veda o ingresso de recursos a título de Adiantamento para Futuro Aumento de Capital e de Investimento-Ponte em antecipação a futuras conversões de dívida em investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2439"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.439
 

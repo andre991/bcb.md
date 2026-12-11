@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3318"
+id: "bcb:comunicado:3318"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3318"
 titulo: "COMUNICADO N. 003318"
-data_publicacao: "1993-05-19"
+data: "1993-05-19"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3318"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-05-19"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3318"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003318
 

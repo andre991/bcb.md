@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11574"
+id: "bcb:comunicado:11574"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11574"
 titulo: "COMUNICADO N. 011574"
-data_publicacao: "2003-11-05"
+data: "2003-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Bank Of América - Brasil S.A. (Banco Múltiplo)"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11574"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-11-05"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Bank Of América - Brasil S.A. (Banco Múltiplo)"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11574"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011574
 

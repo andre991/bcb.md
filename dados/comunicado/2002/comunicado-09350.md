@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9350"
+id: "bcb:comunicado:9350"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9350"
 titulo: "COMUNICADO N. 009350"
-data_publicacao: "2002-03-25"
+data: "2002-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alteração na relação de domínios associada ao Catálogo de Mensagens do Sistema de Pagamentos Brasileiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9350"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-25"
 ementa: "Comunica alteração na relação de domínios associada ao Catálogo de Mensagens do Sistema de Pagamentos Brasileiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9350"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009350
 

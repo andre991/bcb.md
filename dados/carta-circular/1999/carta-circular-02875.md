@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2875"
+id: "bcb:carta-circular:2875"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2875"
 titulo: "Carta Circular Nº 2.875"
-data_publicacao: "1999-10-15"
+data: "1999-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a remessa das informacoes relativas a Circular 2.894, de 27 de maio de 1999 e Carta-Circular 2.866, de 13 de agosto de 1999 - Acompanhamento da Exposicao em Ouro e em Ativos e Passivos referenciados em Variacao Cambial - Anexo II"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2875"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-15"
 ementa: "Esclarece sobre a remessa das informacoes relativas a Circular 2.894, de 27 de maio de 1999 e Carta-Circular 2.866, de 13 de agosto de 1999 - Acompanhamento da Exposicao em Ouro e em Ativos e Passivos referenciados em Variacao Cambial - Anexo II"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2875"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.875
 

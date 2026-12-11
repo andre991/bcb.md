@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7337"
+id: "bcb:comunicado:7337"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7337"
 titulo: "COMUNICADO N. 007337"
-data_publicacao: "2000-03-03"
+data: "2000-03-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na SLW _ Corretora de Valores e Cambio Ltda"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7337"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-03-03"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na SLW _ Corretora de Valores e Cambio Ltda"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7337"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007337
 

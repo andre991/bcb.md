@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-589"
+id: "bcb:resolucao-bcb:589"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "589"
 titulo: "Resolução BCB N° 589"
-data_publicacao: "2026-09-23"
+data: "2026-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 520, de 10 de novembro de 2025, que disciplina a constituição e o funcionamento das sociedades prestadoras de serviços de ativos virtuais e a prestação de serviços de ativos virtuais por outras instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=589"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-09-23"
 ementa: "Altera a Resolução BCB nº 520, de 10 de novembro de 2025, que disciplina a constituição e o funcionamento das sociedades prestadoras de serviços de ativos virtuais e a prestação de serviços de ativos virtuais por outras instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=589"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 589
 

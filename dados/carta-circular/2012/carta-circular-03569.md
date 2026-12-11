@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3569"
+id: "bcb:carta-circular:3569"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3569"
 titulo: "Carta Circular Nº 3.569"
-data_publicacao: "2012-10-26"
+data: "2012-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece procedimentos relativos à remessa e ao recebimento de Transferência Eletrônica Disponível-TED."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3569"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-10-26"
 ementa: "Esclarece procedimentos relativos à remessa e ao recebimento de Transferência Eletrônica Disponível-TED."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3569"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.569
 

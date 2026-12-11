@@ -1,15 +1,20 @@
 ---
-id: "circular-3600"
+id: "bcb:circular:3600"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3600"
 titulo: "Circular Nº 3.600"
-data_publicacao: "2012-06-20"
+data: "2012-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Anexo ao Regulamento do Sistema de Informações Banco Central (Sisbacen), divulgado pela Circular nº 3.232, de 6 de abril de 2004, e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3600"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-20"
 ementa: "Altera o Anexo ao Regulamento do Sistema de Informações Banco Central (Sisbacen), divulgado pela Circular nº 3.232, de 6 de abril de 2004, e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3600"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.600
 

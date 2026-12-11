@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4884"
+id: "bcb:resolucao-cmn:4884"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4884"
 titulo: "Resolução CMN N° 4.884"
-data_publicacao: "2020-12-23"
+data: "2020-12-23"
 orgao: "Conselho Monetário Nacional"
+resumo: "Estabelece medidas de caráter emergencial para os procedimentos de comunicação de perdas, de comprovação de perdas e de cálculo de coberturas em razão da estiagem nos Estados do Rio Grande do Sul e de Santa Catarina para as operações enquadradas no Programa de Garantia da Atividade Agropecuária (Proagro) de que trata o Capítulo 16 do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4884"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-23"
 ementa: "Estabelece medidas de caráter emergencial para os procedimentos de comunicação de perdas, de comprovação de perdas e de cálculo de coberturas em razão da estiagem nos Estados do Rio Grande do Sul e de Santa Catarina para as operações enquadradas no Programa de Garantia da Atividade Agropecuária (Proagro) de que trata o Capítulo 16 do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4884"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.884
 

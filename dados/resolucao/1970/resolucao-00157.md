@@ -1,15 +1,20 @@
 ---
-id: "resolucao-157"
+id: "bcb:resolucao:157"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "157"
 titulo: "Resolução Nº 157"
-data_publicacao: "1970-09-10"
+data: "1970-09-10"
 orgao: "Banco Central do Brasil"
+resumo: "PARTICIPACAO DOS BANCOS COMERCIAIS, NO MERCADO PRIMARIO DE COLOCACAO DE ACOES, COMO MERO PRESTADOR DE SERVICOS - TETO MAXIMO PARA COBRANCA DO SERVICO SERA DE 2% SOBRE O VALOR DA VENDA DOS TITULOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=157"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-09-10"
 ementa: "PARTICIPACAO DOS BANCOS COMERCIAIS, NO MERCADO PRIMARIO DE COLOCACAO DE ACOES, COMO MERO PRESTADOR DE SERVICOS - TETO MAXIMO PARA COBRANCA DO SERVICO SERA DE 2% SOBRE O VALOR DA VENDA DOS TITULOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=157"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 157
 

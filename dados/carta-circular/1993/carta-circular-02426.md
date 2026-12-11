@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2426"
+id: "bcb:carta-circular:2426"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2426"
 titulo: "Carta Circular Nº 2.426"
-data_publicacao: "1993-12-20"
+data: "1993-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga criterios para registro das transferencias das posicoes em valores mobiliarios de renda fixa detidas por investidores estrangeiros para os Fundos de Renda Fixa Capital Estrangeiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2426"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-20"
 ementa: "Divulga criterios para registro das transferencias das posicoes em valores mobiliarios de renda fixa detidas por investidores estrangeiros para os Fundos de Renda Fixa Capital Estrangeiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2426"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.426
 

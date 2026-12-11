@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1841"
+id: "bcb:resolucao:1841"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1841"
 titulo: "Resolução Nº 1.841"
-data_publicacao: "1991-07-16"
+data: "1991-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "CRIA A NOTA DO BANCO CENTRAL DO BRASIL (NBC), PARA FINS DE EXECUÇÃO DA POLÍTICA MONETÁRIA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1841"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-16"
 ementa: "CRIA A NOTA DO BANCO CENTRAL DO BRASIL (NBC), PARA FINS DE EXECUÇÃO DA POLÍTICA MONETÁRIA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1841"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.841
 

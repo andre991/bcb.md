@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1661"
+id: "bcb:resolucao:1661"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1661"
 titulo: "Resolução Nº 1.661"
-data_publicacao: "1989-10-26"
+data: "1989-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - CACAU - PROPOE A REDUCAO PARA ZERO DAS ALIQUOTAS DO IMPOSTO DE EXPORTACAO INCIDENTES SOBRE OS PRODUTOS DE QUE TRATA O ITEM I DA RESOLUCAO 900, DE 04/04/84, EXPORTADOS AO AMPARO DE GUIAS DE EXPORTACAO EMITIDAS DURANTE UM ANO, A PARTIR DA DATA DE PUBLICACAO DESTA RESOLUCAO, E EMBARCADOS DURANTE ESSE PERIODO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1661"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-10-26"
 ementa: "IMPOSTO DE EXPORTACAO - CACAU - PROPOE A REDUCAO PARA ZERO DAS ALIQUOTAS DO IMPOSTO DE EXPORTACAO INCIDENTES SOBRE OS PRODUTOS DE QUE TRATA O ITEM I DA RESOLUCAO 900, DE 04/04/84, EXPORTADOS AO AMPARO DE GUIAS DE EXPORTACAO EMITIDAS DURANTE UM ANO, A PARTIR DA DATA DE PUBLICACAO DESTA RESOLUCAO, E EMBARCADOS DURANTE ESSE PERIODO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1661"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.661
 

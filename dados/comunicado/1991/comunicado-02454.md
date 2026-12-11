@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2454"
+id: "bcb:comunicado:2454"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2454"
 titulo: "COMUNICADO N. 002454"
-data_publicacao: "1991-07-04"
+data: "1991-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA A SE- REM APLICADOS NOS DIAS 06 A 09 DE JULHO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2454"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-04"
 ementa: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA A SE- REM APLICADOS NOS DIAS 06 A 09 DE JULHO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2454"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002454
 

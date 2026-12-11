@@ -1,15 +1,20 @@
 ---
-id: "circular-1514"
+id: "bcb:circular:1514"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1514"
 titulo: "Circular Nº 1.514"
-data_publicacao: "1989-07-21"
+data: "1989-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "TRANSFERÊNCIA DOS RECURSOS DA CONTA VINCULADA DO FGTS PELOS AGENTES ARRECADADORES À CAIXA ECONÔMICA FEDERAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1514"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-07-21"
 ementa: "TRANSFERÊNCIA DOS RECURSOS DA CONTA VINCULADA DO FGTS PELOS AGENTES ARRECADADORES À CAIXA ECONÔMICA FEDERAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1514"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.514
 

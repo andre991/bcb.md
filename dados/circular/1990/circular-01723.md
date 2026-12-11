@@ -1,15 +1,20 @@
 ---
-id: "circular-1723"
+id: "bcb:circular:1723"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1723"
 titulo: "Circular Nº 1.723"
-data_publicacao: "1990-05-10"
+data: "1990-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTA A PORTARIA Nº 204, DE 20. 04.90, DA MINISTRA DA ECONOMIA, FAZENDA E PLANEJAMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1723"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-10"
 ementa: "REGULAMENTA A PORTARIA Nº 204, DE 20. 04.90, DA MINISTRA DA ECONOMIA, FAZENDA E PLANEJAMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1723"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.723
 

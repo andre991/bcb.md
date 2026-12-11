@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3966"
+id: "bcb:carta-circular:3966"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3966"
 titulo: "Carta Circular N° 3.966"
-data_publicacao: "2019-07-31"
+data: "2019-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga modelos de documentos necessários à instrução de processos de registro de gestor de bancos de dados para a recepção de informações de adimplemento, de que trata a Lei nº 12.414, de 9 de junho de 2011, oriundas de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, de cancelamento do referido registro, de comunicação de designação ou desligamento de diretor responsável e de comunicação de alteração no grupo de controle, nos termos da Circular nº 3.955, de 29 de julho de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3966"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-07-31"
 ementa: "Divulga modelos de documentos necessários à instrução de processos de registro de gestor de bancos de dados para a recepção de informações de adimplemento, de que trata a Lei nº 12.414, de 9 de junho de 2011, oriundas de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, de cancelamento do referido registro, de comunicação de designação ou desligamento de diretor responsável e de comunicação de alteração no grupo de controle, nos termos da Circular nº 3.955, de 29 de julho de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3966"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.966
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1685"
+id: "bcb:circular:1685"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1685"
 titulo: "Circular Nº 1.685"
-data_publicacao: "1990-04-20"
+data: "1990-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - ELIMINACAO DO CONTINGENCIAMENTO DE CREDITO AS PESSOAS FISICAS E JURIDICAS DE NATUREZA PRIVADA JUNTO AS INSTITUICOES FINANCEIRAS, CONFORME A RESOLUCAO 1566, DE 16/01/89 REVOGACAO DAS CIRCULARES 1439, DE 03/02/89, 1443, DE 15/02/89, 1464, DE 22/03/89, 1465, DE 28/03/89, 1474, DE 20/04/89, 1476 DE 20/04/89 E DA CARTA-CIRCULAR 1910, DE 29/03/89."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1685"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-20"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - ELIMINACAO DO CONTINGENCIAMENTO DE CREDITO AS PESSOAS FISICAS E JURIDICAS DE NATUREZA PRIVADA JUNTO AS INSTITUICOES FINANCEIRAS, CONFORME A RESOLUCAO 1566, DE 16/01/89 REVOGACAO DAS CIRCULARES 1439, DE 03/02/89, 1443, DE 15/02/89, 1464, DE 22/03/89, 1465, DE 28/03/89, 1474, DE 20/04/89, 1476 DE 20/04/89 E DA CARTA-CIRCULAR 1910, DE 29/03/89."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1685"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.685
 

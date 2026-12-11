@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-960"
+id: "bcb:ato-do-presidente:960"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "960"
 titulo: "ATO-PRESI N. 000960"
-data_publicacao: "2002-02-21"
+data: "2002-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da UNIÃO DOS REVENDEDORES ADMINISTRADORA DE CONSÓRCIO LTDA. (CNPJ 42.178.194/0001-60), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=960"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-02-21"
 ementa: "I - decretar a liquidação extrajudicial da UNIÃO DOS REVENDEDORES ADMINISTRADORA DE CONSÓRCIO LTDA. (CNPJ 42.178.194/0001-60), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=960"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000960
 

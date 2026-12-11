@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1609"
+id: "bcb:resolucao:1609"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1609"
 titulo: "Resolução Nº 1.609"
-data_publicacao: "1989-06-21"
+data: "1989-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - PRECOS DE AQUISICAO - REAJUSTE DOS VALORES BASICOS DE CUSTEIO (VBC) DAS LAVOURAS DE TRIGO E TRITICALE, SAFRA DE INVERNO DE 1989."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1609"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-06-21"
 ementa: "CREDITO RURAL - PRECOS DE AQUISICAO - REAJUSTE DOS VALORES BASICOS DE CUSTEIO (VBC) DAS LAVOURAS DE TRIGO E TRITICALE, SAFRA DE INVERNO DE 1989."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1609"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.609
 

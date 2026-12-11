@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3717"
+id: "bcb:resolucao:3717"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3717"
 titulo: "Resolução Nº 3.717"
-data_publicacao: "2009-04-23"
+data: "2009-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.692, de 2009, que dispõe sobre a captação de depósitos a prazo, com garantia especial proporcionada pelo Fundo Garantidor de Créditos (FGC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3717"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-23"
 ementa: "Altera a Resolução nº 3.692, de 2009, que dispõe sobre a captação de depósitos a prazo, com garantia especial proporcionada pelo Fundo Garantidor de Créditos (FGC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3717"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.717
 

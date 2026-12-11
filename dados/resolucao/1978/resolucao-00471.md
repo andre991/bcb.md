@@ -1,15 +1,20 @@
 ---
-id: "resolucao-471"
+id: "bcb:resolucao:471"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "471"
 titulo: "Resolução Nº 471"
-data_publicacao: "1978-04-25"
+data: "1978-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTO COMPULSORIO DOS BANCOS COMERCIAIS - PARCELA ADICIONAL INSTITUIDA PELA RESOLUCAO 446, DE 19/10/77 - PROPOE TORNAR O PRAZO INDETERMINADO PARA A COMPRA DAS ORTN ADQUIRIDAS COM O VALOR CORRESPONDENTE A PARCELA ADICIONAL DO RECOLHIMENTO COMPULSORIO A QUE SE REFERE O DECRETO-LEI 1580, DE 17/10/77."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=471"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-04-25"
 ementa: "RECOLHIMENTO COMPULSORIO DOS BANCOS COMERCIAIS - PARCELA ADICIONAL INSTITUIDA PELA RESOLUCAO 446, DE 19/10/77 - PROPOE TORNAR O PRAZO INDETERMINADO PARA A COMPRA DAS ORTN ADQUIRIDAS COM O VALOR CORRESPONDENTE A PARCELA ADICIONAL DO RECOLHIMENTO COMPULSORIO A QUE SE REFERE O DECRETO-LEI 1580, DE 17/10/77."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=471"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 471
 

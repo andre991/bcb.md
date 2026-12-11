@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3936"
+id: "bcb:resolucao:3936"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3936"
 titulo: "Resolução Nº 3.936"
-data_publicacao: "2010-12-16"
+data: "2010-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a data de início do cumprimento da exigência para inclusão de informações no Registro Comum de Operações Rurais (Recor) de créditos destinados a Financiamentos para Aquisição de Café (FAC) ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé), a Empréstimos do Governo Federal (EGF) e à Linha Especial de Crédito (LEC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3936"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-16"
 ementa: "Altera a data de início do cumprimento da exigência para inclusão de informações no Registro Comum de Operações Rurais (Recor) de créditos destinados a Financiamentos para Aquisição de Café (FAC) ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé), a Empréstimos do Governo Federal (EGF) e à Linha Especial de Crédito (LEC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3936"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.936
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5398"
+id: "bcb:comunicado:5398"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5398"
 titulo: "COMUNICADO N. 005398"
-data_publicacao: "1996-11-29"
+data: "1996-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa de Juros de Longo Prazo- TJLP a vigorar no periodo de 01.12.96 a 28.02.97, inclusive."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5398"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-11-29"
 ementa: "Divulga a Taxa de Juros de Longo Prazo- TJLP a vigorar no periodo de 01.12.96 a 28.02.97, inclusive."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5398"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005398
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18504"
+id: "bcb:comunicado:18504"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18504"
 titulo: "COMUNICADO N. 018504"
-data_publicacao: "2009-05-25"
+data: "2009-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à transferência de controle societário do Banco UBS Pactual S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18504"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-05-25"
 ementa: "Divulga Declaração de Propósito relativa à transferência de controle societário do Banco UBS Pactual S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18504"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018504
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3492"
+id: "bcb:circular:3492"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3492"
 titulo: "Circular Nº 3.492"
-data_publicacao: "2010-03-24"
+data: "2010-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições para o registro dos investimentos estrangeiros nos mercados financeiro e de capitais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3492"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-24"
 ementa: "Estabelece condições para o registro dos investimentos estrangeiros nos mercados financeiro e de capitais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3492"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.492
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33306"
+id: "bcb:comunicado:33306"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33306"
 titulo: "Comunicado N° 33.306"
-data_publicacao: "2019-03-25"
+data: "2019-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Coimex Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33306"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-03-25"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Coimex Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33306"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.306
 

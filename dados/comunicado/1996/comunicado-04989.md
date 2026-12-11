@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4989"
+id: "bcb:comunicado:4989"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4989"
 titulo: "COMUNICADO N. 004989"
-data_publicacao: "1996-01-31"
+data: "1996-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 30 de janeiro de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4989"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-31"
 ementa: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 30 de janeiro de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4989"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004989
 

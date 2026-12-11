@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3800"
+id: "bcb:resolucao:3800"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3800"
 titulo: "Resolução Nº 3.800"
-data_publicacao: "2009-10-19"
+data: "2009-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a linha de crédito para financiamento da aquisição de Cédula de Produto Rural (CPR) com recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3800"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-10-19"
 ementa: "Dispõe sobre a linha de crédito para financiamento da aquisição de Cédula de Produto Rural (CPR) com recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3800"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.800
 

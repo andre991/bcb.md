@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2799"
+id: "bcb:carta-circular:2799"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2799"
 titulo: "Carta Circular Nº 2.799"
-data_publicacao: "1998-05-15"
+data: "1998-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Cria título no COSIF para registro dos lucros apurados na venda de títulos de renda fixa."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2799"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-05-15"
 ementa: "Cria título no COSIF para registro dos lucros apurados na venda de títulos de renda fixa."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2799"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.799
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8310"
+id: "bcb:comunicado:8310"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8310"
 titulo: "COMUNICADO N. 008310"
-data_publicacao: "2001-03-28"
+data: "2001-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Volkswagen S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8310"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-28"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Volkswagen S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8310"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008310
 

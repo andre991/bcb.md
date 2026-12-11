@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2202"
+id: "bcb:resolucao:2202"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2202"
 titulo: "Resolução Nº 2.202"
-data_publicacao: "1995-09-27"
+data: "1995-09-27"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece normas para a interveniência de sociedades corretoras nas operações de câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2202"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-27"
 ementa: "Estabelece normas para a interveniência de sociedades corretoras nas operações de câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2202"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.202
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2714"
+id: "bcb:circular:2714"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2714"
 titulo: "Circular Nº 2.714"
-data_publicacao: "1996-08-28"
+data: "1996-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida as normas que regulamentam a constituição e o funcionamento de fundos de investimento no exterior."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2714"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-08-28"
 ementa: "Altera e consolida as normas que regulamentam a constituição e o funcionamento de fundos de investimento no exterior."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2714"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.714
 

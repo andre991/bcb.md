@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4802"
+id: "bcb:resolucao:4802"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4802"
 titulo: "Resolução N° 4.802"
-data_publicacao: "2020-04-09"
+data: "2020-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza, para produtores rurais e cooperativas singulares de produção agropecuária que tenham sofrido perdas na renda em decorrência de seca ou estiagem, a renegociação de operações de crédito rural de custeio e de investimento; e o financiamento no âmbito do Programa de Capitalização de Cooperativas Agropecuárias (Procap-Agro) ao amparo de Recursos Obrigatórios, de que trata o Manual de Crédito Rural (MCR 6-2); e cria linhas especiais de crédito de custeio ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) e do Programa Nacional de Apoio ao Médio Produtor Rural (Pronamp)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4802"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-09"
 ementa: "Autoriza, para produtores rurais e cooperativas singulares de produção agropecuária que tenham sofrido perdas na renda em decorrência de seca ou estiagem, a renegociação de operações de crédito rural de custeio e de investimento; e o financiamento no âmbito do Programa de Capitalização de Cooperativas Agropecuárias (Procap-Agro) ao amparo de Recursos Obrigatórios, de que trata o Manual de Crédito Rural (MCR 6-2); e cria linhas especiais de crédito de custeio ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) e do Programa Nacional de Apoio ao Médio Produtor Rural (Pronamp)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4802"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.802
 

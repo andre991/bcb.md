@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2766"
+id: "bcb:carta-circular:2766"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2766"
 titulo: "Carta Circular Nº 2.766"
-data_publicacao: "1997-10-07"
+data: "1997-10-07"
 orgao: "Banco Central do Brasil"
+resumo: "Dispoe sobre os encargos financeiros aplicaveis aos financiamentos do PRONAGRI nos periodos de 01.07.97 a 31.12.97 e 01.01.98 a 30.06.98."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2766"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-10-07"
 ementa: "Dispoe sobre os encargos financeiros aplicaveis aos financiamentos do PRONAGRI nos periodos de 01.07.97 a 31.12.97 e 01.01.98 a 30.06.98."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2766"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.766
 

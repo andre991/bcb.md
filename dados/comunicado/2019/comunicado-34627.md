@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34627"
+id: "bcb:comunicado:34627"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34627"
 titulo: "Comunicado N° 34.627"
-data_publicacao: "2019-11-06"
+data: "2019-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "ivulga Declaração de Propósito de responsabilidade do(a) Cooperativa de Crédito, Poupança e Investimento Vale do Jaguari e Zona da Mata - Sicredi Vale do Jaguari e Zona da Mata RS/MG"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34627"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-06"
 ementa: "ivulga Declaração de Propósito de responsabilidade do(a) Cooperativa de Crédito, Poupança e Investimento Vale do Jaguari e Zona da Mata - Sicredi Vale do Jaguari e Zona da Mata RS/MG"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34627"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.627
 

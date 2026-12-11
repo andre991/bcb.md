@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21000"
+id: "bcb:comunicado:21000"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21000"
 titulo: "COMUNICADO N. 021000"
-data_publicacao: "2011-05-04"
+data: "2011-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Guaxupé e Região Ltda. - SICOOB AGROCREDI."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21000"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-05-04"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Guaxupé e Região Ltda. - SICOOB AGROCREDI."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21000"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021000
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-8827"
+id: "bcb:comunicado:8827"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8827"
 titulo: "COMUNICADO N. 008827"
-data_publicacao: "2001-09-10"
+data: "2001-09-10"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8827"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-09-10"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8827"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008827
 

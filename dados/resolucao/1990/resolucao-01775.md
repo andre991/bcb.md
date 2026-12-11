@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1775"
+id: "bcb:resolucao:1775"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1775"
 titulo: "Resolução Nº 1.775"
-data_publicacao: "1990-12-06"
+data: "1990-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios de enquadramento nos limites de diversificação de risco de que trata a Resolução nº 1.559, de 22.12.88, e veda a aquisição de valores mobiliários de emissão de empresas ligadas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1775"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-06"
 ementa: "Estabelece critérios de enquadramento nos limites de diversificação de risco de que trata a Resolução nº 1.559, de 22.12.88, e veda a aquisição de valores mobiliários de emissão de empresas ligadas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1775"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.775
 

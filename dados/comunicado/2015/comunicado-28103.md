@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28103"
+id: "bcb:comunicado:28103"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28103"
 titulo: "Comunicado Nº 28.103"
-data_publicacao: "2015-07-02"
+data: "2015-07-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão do Norte de Mato Grosso - Sicoob Norte MT."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28103"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-07-02"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão do Norte de Mato Grosso - Sicoob Norte MT."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28103"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.103
 

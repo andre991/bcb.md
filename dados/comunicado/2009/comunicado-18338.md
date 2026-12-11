@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18338"
+id: "bcb:comunicado:18338"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18338"
 titulo: "COMUNICADO N. 018338"
-data_publicacao: "2009-04-15"
+data: "2009-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Pecúnia S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18338"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-15"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Pecúnia S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18338"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018338
 

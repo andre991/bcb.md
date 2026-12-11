@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-227"
+id: "bcb:instrucao-normativa-bcb:227"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "227"
 titulo: "Instrução Normativa BCB N° 227"
-data_publicacao: "2022-01-11"
+data: "2022-01-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga critérios para credenciamento e descredenciamento de instituições dealers que operarão com o Departamento das Reservas Internacionais Depin."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=227"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-01-11"
 ementa: "Divulga critérios para credenciamento e descredenciamento de instituições dealers que operarão com o Departamento das Reservas Internacionais Depin."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=227"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 227
 

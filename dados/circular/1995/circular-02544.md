@@ -1,15 +1,20 @@
 ---
-id: "circular-2544"
+id: "bcb:circular:2544"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2544"
 titulo: "Circular Nº 2.544"
-data_publicacao: "1995-02-23"
+data: "1995-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece novas condições operacionais relativas à implantação do Sistema de Registro de Operações de Crédito com o Setor Público, alterando as Circulares nº 2.367, de 23.09.93, e nº 2.376, de 04.11.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2544"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-02-23"
 ementa: "Estabelece novas condições operacionais relativas à implantação do Sistema de Registro de Operações de Crédito com o Setor Público, alterando as Circulares nº 2.367, de 23.09.93, e nº 2.376, de 04.11.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2544"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.544
 

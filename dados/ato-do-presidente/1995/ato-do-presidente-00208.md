@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-208"
+id: "bcb:ato-do-presidente:208"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "208"
 titulo: "ATO-PRESI N. 000208"
-data_publicacao: "1995-02-02"
+data: "1995-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para compor a comissao que procede a INQUERITO nas empresas BANCO ATLANTIS S.A. e ATLANTIS S.A. CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS, ora sob regime de Liquidacao Extrajudicial, ambas com sede no Rio de Janeiro (RJ), a Sr. SUELI FERNANDES BARBOSA (matricula n. 9.206.886-3), em substituicao ao Sr. JOAO LUIZ CARDOSO DA ROCHA, ambos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=208"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-02-02"
 ementa: "nomear, para compor a comissao que procede a INQUERITO nas empresas BANCO ATLANTIS S.A. e ATLANTIS S.A. CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS, ora sob regime de Liquidacao Extrajudicial, ambas com sede no Rio de Janeiro (RJ), a Sr. SUELI FERNANDES BARBOSA (matricula n. 9.206.886-3), em substituicao ao Sr. JOAO LUIZ CARDOSO DA ROCHA, ambos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=208"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000208
 

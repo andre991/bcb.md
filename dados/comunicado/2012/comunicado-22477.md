@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22477"
+id: "bcb:comunicado:22477"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22477"
 titulo: "Comunicado Nº 22.477"
-data_publicacao: "2012-05-15"
+data: "2012-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração nas Sociedades Portoseg S.A - Crédito, Financiamento e Investimento, Portopar -Distribuidora de Títulos e Valores Mobiliários Ltda. e Porto Seguro Administradora de Consórcios Ltda"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22477"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-15"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração nas Sociedades Portoseg S.A - Crédito, Financiamento e Investimento, Portopar -Distribuidora de Títulos e Valores Mobiliários Ltda. e Porto Seguro Administradora de Consórcios Ltda"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22477"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.477
 

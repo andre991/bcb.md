@@ -1,15 +1,20 @@
 ---
-id: "circular-2708"
+id: "bcb:circular:2708"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2708"
 titulo: "Circular Nº 2.708"
-data_publicacao: "1996-08-07"
+data: "1996-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida as normas referentes ao acesso às câmaras de compensação, à participação de bancos e associações de bancos e às representações no Serviço de Compensação de Cheques e Outros Papéis (SCCOP)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2708"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-08-07"
 ementa: "Altera e consolida as normas referentes ao acesso às câmaras de compensação, à participação de bancos e associações de bancos e às representações no Serviço de Compensação de Cheques e Outros Papéis (SCCOP)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2708"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.708
 

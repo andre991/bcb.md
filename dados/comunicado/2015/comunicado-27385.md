@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27385"
+id: "bcb:comunicado:27385"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27385"
 titulo: "Comunicado Nº 27.385"
-data_publicacao: "2015-03-06"
+data: "2015-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Morgan Stanley S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27385"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-06"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Morgan Stanley S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27385"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.385
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2616"
+id: "bcb:circular:2616"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2616"
 titulo: "Circular Nº 2.616"
-data_publicacao: "1995-09-18"
+data: "1995-09-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida as disposições relativas à constituição e ao funcionamento de fundos de investimento financeiro e de fundos de aplicação em quotas de fundos de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2616"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-18"
 ementa: "Altera e consolida as disposições relativas à constituição e ao funcionamento de fundos de investimento financeiro e de fundos de aplicação em quotas de fundos de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2616"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.616
 

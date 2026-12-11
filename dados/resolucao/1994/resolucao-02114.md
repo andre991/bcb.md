@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2114"
+id: "bcb:resolucao:2114"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2114"
 titulo: "Resolução Nº 2.114"
-data_publicacao: "1994-10-19"
+data: "1994-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a aplicação de recursos das entidades fechadas e abertas de previdência privada, sociedades seguradoras e sociedades de capitalização em quotas de Fundos de Investimento no Exterior."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2114"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-19"
 ementa: "Dispõe sobre a aplicação de recursos das entidades fechadas e abertas de previdência privada, sociedades seguradoras e sociedades de capitalização em quotas de Fundos de Investimento no Exterior."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2114"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.114
 

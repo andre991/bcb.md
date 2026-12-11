@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1972"
+id: "bcb:resolucao:1972"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1972"
 titulo: "Resolução Nº 1.972"
-data_publicacao: "1992-10-16"
+data: "1992-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE MEDIDAS DE AMPARO AOS MINIPRODUTORES E PEQUENOS PRODUTORES RURAIS DO ESTADO DO PIAUÍ PREJUDICADOS POR FENÔMENOS CLIMÁTICOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1972"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-10-16"
 ementa: "DISPÕE SOBRE MEDIDAS DE AMPARO AOS MINIPRODUTORES E PEQUENOS PRODUTORES RURAIS DO ESTADO DO PIAUÍ PREJUDICADOS POR FENÔMENOS CLIMÁTICOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1972"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.972
 

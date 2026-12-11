@@ -1,15 +1,20 @@
 ---
-id: "resolucao-305"
+id: "bcb:resolucao:305"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "305"
 titulo: "Resolução Nº 305"
-data_publicacao: "1974-10-24"
+data: "1974-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "Reduz, temporariamente, o Imposto de Renda sobre juros, comissões e despesas resultantes de empréstimos em moeda devidamente registrados no BCB."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=305"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-10-24"
 ementa: "Reduz, temporariamente, o Imposto de Renda sobre juros, comissões e despesas resultantes de empréstimos em moeda devidamente registrados no BCB."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=305"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 305
 

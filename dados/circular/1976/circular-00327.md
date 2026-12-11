@@ -1,15 +1,20 @@
 ---
-id: "circular-327"
+id: "bcb:circular:327"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "327"
 titulo: "Circular Nº 327"
-data_publicacao: "1976-12-30"
+data: "1976-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas para o deferimento de operações destinadas a aquisição de colheitadeiras automotrizes, a partir de 1º/1/1977."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=327"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-12-30"
 ementa: "Baixa normas para o deferimento de operações destinadas a aquisição de colheitadeiras automotrizes, a partir de 1º/1/1977."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=327"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 327
 

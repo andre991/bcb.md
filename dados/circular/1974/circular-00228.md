@@ -1,15 +1,20 @@
 ---
-id: "circular-228"
+id: "bcb:circular:228"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "228"
 titulo: "Circular Nº 228"
-data_publicacao: "1974-07-23"
+data: "1974-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece a Resolução nº 293/1974, que trata de taxas máximas para captação de recursos em depósitos e títulos com prazo de vencimento até vinte e quatro meses, com utilização de correção monetária prefixada."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=228"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-07-23"
 ementa: "Esclarece a Resolução nº 293/1974, que trata de taxas máximas para captação de recursos em depósitos e títulos com prazo de vencimento até vinte e quatro meses, com utilização de correção monetária prefixada."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=228"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 228
 

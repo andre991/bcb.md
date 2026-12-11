@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35043"
+id: "bcb:comunicado:35043"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35043"
 titulo: "Comunicado N° 35.043"
-data_publicacao: "2020-01-16"
+data: "2020-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos a serem observados pelas instituições financeiras, instituições de pagamento e demais instituições autorizadas a funcionar pelo Banco Central do Brasil na comunicação a essa Autarquia das informações relativas à contratação de serviços relevantes de processamento e armazenamento de dados e de computação em nuvem de que tratam a Resolução nº 4.658, de 26 de abril de 2018, e a Circular nº 3.909, de 16 de agosto de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35043"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-01-16"
 ementa: "Divulga procedimentos a serem observados pelas instituições financeiras, instituições de pagamento e demais instituições autorizadas a funcionar pelo Banco Central do Brasil na comunicação a essa Autarquia das informações relativas à contratação de serviços relevantes de processamento e armazenamento de dados e de computação em nuvem de que tratam a Resolução nº 4.658, de 26 de abril de 2018, e a Circular nº 3.909, de 16 de agosto de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35043"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.043
 

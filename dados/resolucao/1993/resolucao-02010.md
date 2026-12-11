@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2010"
+id: "bcb:resolucao:2010"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2010"
 titulo: "Resolução Nº 2.010"
-data_publicacao: "1993-07-28"
+data: "1993-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A INSTITUIÇÃO DO \"CRUZEIRO REAL\" COMO A UNIDADE DO SISTEMA MONETÁRIO BRASILEIRO E O CORRESPONDENTE PROCESSO DE SUBSTITUIÇÃO DO MEIO CIRCULANTE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2010"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-28"
 ementa: "DIVULGA A INSTITUIÇÃO DO \"CRUZEIRO REAL\" COMO A UNIDADE DO SISTEMA MONETÁRIO BRASILEIRO E O CORRESPONDENTE PROCESSO DE SUBSTITUIÇÃO DO MEIO CIRCULANTE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2010"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.010
 

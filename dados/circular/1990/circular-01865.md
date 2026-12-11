@@ -1,15 +1,20 @@
 ---
-id: "circular-1865"
+id: "bcb:circular:1865"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1865"
 titulo: "Circular Nº 1.865"
-data_publicacao: "1990-12-14"
+data: "1990-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE SOBRE A TRANSFERENCIA DE TITULARIDADE EM CRUZADOS NOVOS, REGULAMENTA A QUITACAO, EM CRUZADOS NOVOS, DE FINANCIAMENTOS HABITACIONAIS E CRIA SUBTITULOS NO PLANO CONTABIL DAS INSTITUICOES DO SISTEMA FINANCEIRO NACIONAL - LEI 8088/90 E PORTARIA MEFP 772/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1865"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-14"
 ementa: "DISPOE SOBRE A TRANSFERENCIA DE TITULARIDADE EM CRUZADOS NOVOS, REGULAMENTA A QUITACAO, EM CRUZADOS NOVOS, DE FINANCIAMENTOS HABITACIONAIS E CRIA SUBTITULOS NO PLANO CONTABIL DAS INSTITUICOES DO SISTEMA FINANCEIRO NACIONAL - LEI 8088/90 E PORTARIA MEFP 772/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1865"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.865
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4080"
+id: "bcb:resolucao:4080"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4080"
 titulo: "Resolução Nº 4.080"
-data_publicacao: "2012-05-22"
+data: "2012-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha especial de crédito para empreendedores afetados pelas enchentes ou enxurradas na região Norte."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4080"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-22"
 ementa: "Institui linha especial de crédito para empreendedores afetados pelas enchentes ou enxurradas na região Norte."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4080"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.080
 

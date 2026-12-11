@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1156"
+id: "bcb:ato-do-presidente:1156"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1156"
 titulo: "ATO-PRESI N. 001156"
-data_publicacao: "2009-04-17"
+data: "2009-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que o CONSÓRCIO NACIONAL CIDADELA S/C LTDA.(CNPJ 82.282.401/0001-46), com sede em Curitiba (PR), foi submetido pelo Ato Presi nº 1.122, de 1º de novembro de 2006, publicado no DOU de 3 de novembro de 2006;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1156"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-17"
 ementa: "I - declarar cessada a liquidação extrajudicial a que o CONSÓRCIO NACIONAL CIDADELA S/C LTDA.(CNPJ 82.282.401/0001-46), com sede em Curitiba (PR), foi submetido pelo Ato Presi nº 1.122, de 1º de novembro de 2006, publicado no DOU de 3 de novembro de 2006;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1156"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001156
 

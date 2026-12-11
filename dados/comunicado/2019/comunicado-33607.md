@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33607"
+id: "bcb:comunicado:33607"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33607"
 titulo: "Comunicado N° 33.607"
-data_publicacao: "2019-05-22"
+data: "2019-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento de Alagoas S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33607"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-05-22"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento de Alagoas S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33607"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.607
 

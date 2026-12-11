@@ -1,15 +1,20 @@
 ---
-id: "circular-1417"
+id: "bcb:circular:1417"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1417"
 titulo: "Circular Nº 1.417"
-data_publicacao: "1989-01-16"
+data: "1989-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a elaboração de balancetes patrimoniais, adotando-se apropriação \"pro rata\" dia de todas as receitas e despesas correspondentes ao período que indica e sua abertura em Cruzados Novos, efetuada a conversão monetária pela paridade de Cz$ 1.000,00/NCz$ 1,00, observados todos os procedimentos para o levantamento de balancetes mensais constantes do COSIF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1417"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-01-16"
 ementa: "Dispõe sobre a elaboração de balancetes patrimoniais, adotando-se apropriação \"pro rata\" dia de todas as receitas e despesas correspondentes ao período que indica e sua abertura em Cruzados Novos, efetuada a conversão monetária pela paridade de Cz$ 1.000,00/NCz$ 1,00, observados todos os procedimentos para o levantamento de balancetes mensais constantes do COSIF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1417"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.417
 

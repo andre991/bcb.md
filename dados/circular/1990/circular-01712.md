@@ -1,15 +1,20 @@
 ---
-id: "circular-1712"
+id: "bcb:circular:1712"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1712"
 titulo: "Circular Nº 1.712"
-data_publicacao: "1990-05-03"
+data: "1990-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "ADMITE O RECOLHIMENTO DO VALOR DAS DEFICIÊNCIAS DIÁRIAS PELO NÃO CUMPRIMENTO DA EXIGIBILIDADE DO CRÉDITO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1712"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-03"
 ementa: "ADMITE O RECOLHIMENTO DO VALOR DAS DEFICIÊNCIAS DIÁRIAS PELO NÃO CUMPRIMENTO DA EXIGIBILIDADE DO CRÉDITO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1712"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.712
 

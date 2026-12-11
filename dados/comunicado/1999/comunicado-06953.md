@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6953"
+id: "bcb:comunicado:6953"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6953"
 titulo: "COMUNICADO N. 006953"
-data_publicacao: "1999-09-15"
+data: "1999-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE SOBRE A ALTERACAO NOS CRONOGRAMAS DE LIBERACAO E DE PAGAMENTO NO SISTEMA DE REGIS TRO DE OPERACOES COM O SETOR PUBLICO - CADIP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6953"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-09-15"
 ementa: "DISPOE SOBRE A ALTERACAO NOS CRONOGRAMAS DE LIBERACAO E DE PAGAMENTO NO SISTEMA DE REGIS TRO DE OPERACOES COM O SETOR PUBLICO - CADIP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6953"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006953
 

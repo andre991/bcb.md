@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3096"
+id: "bcb:carta-circular:3096"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3096"
 titulo: "Carta Circular Nº 3.096"
-data_publicacao: "2003-05-30"
+data: "2003-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga criterios para credenciamento e descredenciamento de instituicoes \"dealers\" que operarao com o Departamento de Operacoes das Reservas Internacionais (DEPIN) Circular n. 3083, de 30 de janeiro de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3096"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-05-30"
 ementa: "Divulga criterios para credenciamento e descredenciamento de instituicoes \"dealers\" que operarao com o Departamento de Operacoes das Reservas Internacionais (DEPIN) Circular n. 3083, de 30 de janeiro de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3096"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.096
 

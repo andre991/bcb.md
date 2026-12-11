@@ -1,15 +1,20 @@
 ---
-id: "circular-1499"
+id: "bcb:circular:1499"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1499"
 titulo: "Circular Nº 1.499"
-data_publicacao: "1989-06-21"
+data: "1989-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe que os bancos comerciais devem transferir os recursos arrecadados do FGTS à Caixa Econômica Federal (CEF), em quatro parcelas iguais, conforme o cronograma estabelecido nesta Circular."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1499"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-06-21"
 ementa: "Dispõe que os bancos comerciais devem transferir os recursos arrecadados do FGTS à Caixa Econômica Federal (CEF), em quatro parcelas iguais, conforme o cronograma estabelecido nesta Circular."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1499"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.499
 

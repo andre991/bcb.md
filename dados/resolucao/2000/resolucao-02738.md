@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2738"
+id: "bcb:resolucao:2738"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2738"
 titulo: "Resolução Nº 2.738"
-data_publicacao: "2000-06-28"
+data: "2000-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prazo de renegociação de dívidas originárias do crédito rural, de que tratam o art. 5º, Parágrafo 6º, da Lei nº 9.138, de 1995, a Resolução nº 2.238, de 1996, e a Resolução nº 2.471, de 1998."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2738"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-28"
 ementa: "Dispõe sobre prazo de renegociação de dívidas originárias do crédito rural, de que tratam o art. 5º, Parágrafo 6º, da Lei nº 9.138, de 1995, a Resolução nº 2.238, de 1996, e a Resolução nº 2.471, de 1998."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2738"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.738
 

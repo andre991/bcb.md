@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4562"
+id: "bcb:resolucao:4562"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4562"
 titulo: "Resolução N° 4.562"
-data_publicacao: "2017-03-31"
+data: "2017-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta normas de financiamento com recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4562"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-03-31"
 ementa: "Ajusta normas de financiamento com recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4562"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.562
 

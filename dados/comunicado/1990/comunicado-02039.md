@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2039"
+id: "bcb:comunicado:2039"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2039"
 titulo: "COMUNICADO N. 002039"
-data_publicacao: "1990-02-28"
+data: "1990-02-28"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2039"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-02-28"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2039"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002039
 

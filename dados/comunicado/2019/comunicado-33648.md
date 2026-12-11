@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33648"
+id: "bcb:comunicado:33648"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33648"
 titulo: "Comunicado N° 33.648"
-data_publicacao: "2019-05-31"
+data: "2019-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o percentual e o limite máximo de taxa de juros para os contratos firmados a taxas prefixadas no âmbito do Sistema Financeiro da Habitação (SFH) com vigência em junho de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33648"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-05-31"
 ementa: "Divulga o percentual e o limite máximo de taxa de juros para os contratos firmados a taxas prefixadas no âmbito do Sistema Financeiro da Habitação (SFH) com vigência em junho de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33648"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.648
 

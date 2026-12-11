@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27597"
+id: "bcb:comunicado:27597"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27597"
 titulo: "Comunicado Nº 27.597"
-data_publicacao: "2015-04-07"
+data: "2015-04-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 03, 04, 05 e 06 de abril de 2015"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27597"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-07"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 03, 04, 05 e 06 de abril de 2015"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27597"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.597
 

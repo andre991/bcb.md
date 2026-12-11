@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-21"
+id: "bcb:ato-do-presidente:21"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "21"
 titulo: "ATO-PRESI N. 000021"
-data_publicacao: "1994-05-06"
+data: "1994-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. LUIZ CARLOS SALES da comissao no- meada para proceder a inquerito na REALBRAS ADMINISTRADORA BRASILEIRA DE SERVICOS S/C LTDA. - Em Liquidacao Extrajudicial, com sede na ci- dade de Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=21"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-05-06"
 ementa: "I - dispensar o Sr. LUIZ CARLOS SALES da comissao no- meada para proceder a inquerito na REALBRAS ADMINISTRADORA BRASILEIRA DE SERVICOS S/C LTDA. - Em Liquidacao Extrajudicial, com sede na ci- dade de Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=21"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000021
 

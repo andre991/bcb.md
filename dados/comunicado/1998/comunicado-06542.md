@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6542"
+id: "bcb:comunicado:6542"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6542"
 titulo: "COMUNICADO N. 006542"
-data_publicacao: "1998-12-28"
+data: "1998-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA REFERENCIAL-TR E A TAXA BASICA FINANCEIRA-TBF RELATIVAS AO DIA 24 DE DEZEMBRO DE 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6542"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-12-28"
 ementa: "DIVULGA A TAXA REFERENCIAL-TR E A TAXA BASICA FINANCEIRA-TBF RELATIVAS AO DIA 24 DE DEZEMBRO DE 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6542"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006542
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1159"
+id: "bcb:ato-do-presidente:1159"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1159"
 titulo: "ATO-PRESI N. 001159"
-data_publicacao: "2009-07-02"
+data: "2009-07-02"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que a FLORISA ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. (CNPJ 80.670.136/0001- 48), com sede em Florianópolis-SC, foi submetida pelo Ato PRESI 1.115, de 16 de março de 2006, publicado no Diário Oficial da União de 17 de março de 2007;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1159"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-02"
 ementa: "I - declarar cessada a liquidação extrajudicial a que a FLORISA ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. (CNPJ 80.670.136/0001- 48), com sede em Florianópolis-SC, foi submetida pelo Ato PRESI 1.115, de 16 de março de 2006, publicado no Diário Oficial da União de 17 de março de 2007;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1159"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001159
 

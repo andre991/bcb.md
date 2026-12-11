@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5039"
+id: "bcb:resolucao-cmn:5039"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5039"
 titulo: "Resolução CMN N° 5.039"
-data_publicacao: "2022-09-29"
+data: "2022-09-29"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta, no âmbito do Programa de Garantia da Atividade Agropecuária (Proagro), regras aplicáveis ao monitoramento e à fiscalização de operações enquadradas e ao registro de procedimentos no Sistema de Operações do Crédito Rural e do Proagro (Sicor) após os prazos previstos na regulamentação."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5039"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-09-29"
 ementa: "Ajusta, no âmbito do Programa de Garantia da Atividade Agropecuária (Proagro), regras aplicáveis ao monitoramento e à fiscalização de operações enquadradas e ao registro de procedimentos no Sistema de Operações do Crédito Rural e do Proagro (Sicor) após os prazos previstos na regulamentação."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5039"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.039
 

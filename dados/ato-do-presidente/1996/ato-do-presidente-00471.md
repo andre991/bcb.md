@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-471"
+id: "bcb:ato-do-presidente:471"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "471"
 titulo: "ATO-PRESI N. 000471"
-data_publicacao: "1996-01-26"
+data: "1996-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada, a partir desta data, a liquidacao extrajudicial a que foi submetida, por Ato de 25.01.78, publicado no Diario Oficial da Uniao de 01.02.78, a NACIONAL BRASI- LEIRO S/A CREDITO, FINANCIAMENTO E INVESTIMENTOS, com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=471"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-26"
 ementa: "I - declarar cessada, a partir desta data, a liquidacao extrajudicial a que foi submetida, por Ato de 25.01.78, publicado no Diario Oficial da Uniao de 01.02.78, a NACIONAL BRASI- LEIRO S/A CREDITO, FINANCIAMENTO E INVESTIMENTOS, com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=471"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000471
 

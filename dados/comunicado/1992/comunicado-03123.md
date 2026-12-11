@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3123"
+id: "bcb:comunicado:3123"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3123"
 titulo: "COMUNICADO N. 003123"
-data_publicacao: "1992-12-11"
+data: "1992-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA A SUSPENSAO DO IMPEDIMENTO PA- RA A PRATICA DE OPERACOES DE CREDITO RURAL E AGROINDUSTRIAL, NA FORMA DO MCR 1-7-10 E MCA 1-4-12."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3123"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-12-11"
 ementa: "COMUNICA A SUSPENSAO DO IMPEDIMENTO PA- RA A PRATICA DE OPERACOES DE CREDITO RURAL E AGROINDUSTRIAL, NA FORMA DO MCR 1-7-10 E MCA 1-4-12."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3123"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003123
 

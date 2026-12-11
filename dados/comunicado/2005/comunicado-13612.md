@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13612"
+id: "bcb:comunicado:13612"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13612"
 titulo: "COMUNICADO N. 013612"
-data_publicacao: "2005-08-11"
+data: "2005-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alteração da relação de mensagens associadas às grades de horários do Sistema de Pagamentos Brasileiro - SPB."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13612"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-08-11"
 ementa: "Comunica alteração da relação de mensagens associadas às grades de horários do Sistema de Pagamentos Brasileiro - SPB."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13612"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013612
 

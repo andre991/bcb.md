@@ -1,15 +1,20 @@
 ---
-id: "circular-2578"
+id: "bcb:circular:2578"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2578"
 titulo: "Circular Nº 2.578"
-data_publicacao: "1995-06-01"
+data: "1995-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga o dispositivo que estabelece sanções adicionais para o atraso nas informações relativas ao recolhimento compulsório/encaixe obrigatório de que trata a Circular nº 2.377, de 10.11.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2578"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-01"
 ementa: "Revoga o dispositivo que estabelece sanções adicionais para o atraso nas informações relativas ao recolhimento compulsório/encaixe obrigatório de que trata a Circular nº 2.377, de 10.11.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2578"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.578
 

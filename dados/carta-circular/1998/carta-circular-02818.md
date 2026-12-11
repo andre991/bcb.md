@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2818"
+id: "bcb:carta-circular:2818"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2818"
 titulo: "Carta Circular Nº 2.818"
-data_publicacao: "1998-10-09"
+data: "1998-10-09"
 orgao: "Banco Central do Brasil"
+resumo: "Institui questionario para acompanhamento da adequacao dos sistemas eletronicos de informacao automatizados ao processamento de datas posteriores ao ano de 1999, de que trata a Resolucao n. 2.453, de 18.12.1997."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2818"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-10-09"
 ementa: "Institui questionario para acompanhamento da adequacao dos sistemas eletronicos de informacao automatizados ao processamento de datas posteriores ao ano de 1999, de que trata a Resolucao n. 2.453, de 18.12.1997."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2818"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.818
 

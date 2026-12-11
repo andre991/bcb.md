@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44259"
+id: "bcb:comunicado:44259"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44259"
 titulo: "Comunicado N° 44.259"
-data_publicacao: "2025-11-21"
+data: "2025-11-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44259"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-11-21"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44259"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.259
 

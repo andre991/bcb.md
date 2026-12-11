@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18888"
+id: "bcb:comunicado:18888"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18888"
 titulo: "COMUNICADO N. 018888"
-data_publicacao: "2009-09-14"
+data: "2009-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas para cargo de administração em administradora de consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18888"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-09-14"
 ementa: "Divulga nomes aprovados de pessoas eleitas para cargo de administração em administradora de consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18888"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018888
 

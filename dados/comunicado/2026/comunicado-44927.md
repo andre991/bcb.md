@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44927"
+id: "bcb:comunicado:44927"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44927"
 titulo: "Comunicado N° 44.927"
-data_publicacao: "2026-03-19"
+data: "2026-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em assumir a condição de controlador de sociedade distribuidora de títulos e valores mobiliários, conforme consta do pedido de alteração de controle de 2 de setembro de 2025"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44927"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-19"
 ementa: "Divulga nome de pessoa com interesse em assumir a condição de controlador de sociedade distribuidora de títulos e valores mobiliários, conforme consta do pedido de alteração de controle de 2 de setembro de 2025"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44927"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.927
 

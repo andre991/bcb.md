@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5158"
+id: "bcb:resolucao-cmn:5158"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5158"
 titulo: "Resolução CMN N° 5.158"
-data_publicacao: "2024-07-24"
+data: "2024-07-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Estabelece regra transitória aplicável aos impedimentos sociais, ambientais e climáticos, de que trata o MCR 2-9, em decorrência dos impactos da catástrofe climática sobre o registro de informações relativas ao Cadastro Ambiental Rural de imóveis situados no estado do Rio Grande do Sul e estabelece regras para embargos de órgão ambiental para imóveis ocupados por assentamentos da reforma agrária ou por povos e comunidades tradicionais."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5158"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-07-24"
 ementa: "Estabelece regra transitória aplicável aos impedimentos sociais, ambientais e climáticos, de que trata o MCR 2-9, em decorrência dos impactos da catástrofe climática sobre o registro de informações relativas ao Cadastro Ambiental Rural de imóveis situados no estado do Rio Grande do Sul e estabelece regras para embargos de órgão ambiental para imóveis ocupados por assentamentos da reforma agrária ou por povos e comunidades tradicionais."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5158"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.158
 

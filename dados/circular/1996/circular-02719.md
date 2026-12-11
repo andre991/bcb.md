@@ -1,15 +1,20 @@
 ---
-id: "circular-2719"
+id: "bcb:circular:2719"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2719"
 titulo: "Circular Nº 2.719"
-data_publicacao: "1996-09-05"
+data: "1996-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Promove alterações no Regulamento de Câmbio de Exportação instituído pela Circular nº 2.231, de 25.09.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2719"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-09-05"
 ementa: "Promove alterações no Regulamento de Câmbio de Exportação instituído pela Circular nº 2.231, de 25.09.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2719"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.719
 

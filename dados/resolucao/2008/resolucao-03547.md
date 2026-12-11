@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3547"
+id: "bcb:resolucao:3547"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3547"
 titulo: "Resolução Nº 3.547"
-data_publicacao: "2008-03-12"
+data: "2008-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre contratações simultâneas de câmbio, nas situações que especifica, quando das transferências internas entre aplicações de investidor não residente."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3547"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-03-12"
 ementa: "Dispõe sobre contratações simultâneas de câmbio, nas situações que especifica, quando das transferências internas entre aplicações de investidor não residente."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3547"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.547
 

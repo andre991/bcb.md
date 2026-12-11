@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45882"
+id: "bcb:comunicado:45882"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45882"
 titulo: "Comunicado N° 45.882"
-data_publicacao: "2026-09-04"
+data: "2026-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em assumir a condição de controlador de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 30 de setembro de 2025"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45882"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-09-04"
 ementa: "Divulga nome de pessoa com interesse em assumir a condição de controlador de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 30 de setembro de 2025"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45882"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.882
 

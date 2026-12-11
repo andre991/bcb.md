@@ -1,15 +1,20 @@
 ---
-id: "circular-947"
+id: "bcb:circular:947"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "947"
 titulo: "Circular Nº 947"
-data_publicacao: "1985-07-18"
+data: "1985-07-18"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as Resoluções CMN ns. 523/80, 980/84 e 1.017/85, que tratam da realização de operações de cessão e aquisição de créditos oriundos de empréstimos e financiamentos, entre sociedade de crédito, financiamento e investimento e bancos de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=947"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-07-18"
 ementa: "Dispõe sobre as Resoluções CMN ns. 523/80, 980/84 e 1.017/85, que tratam da realização de operações de cessão e aquisição de créditos oriundos de empréstimos e financiamentos, entre sociedade de crédito, financiamento e investimento e bancos de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=947"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 947
 

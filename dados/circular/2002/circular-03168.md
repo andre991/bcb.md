@@ -1,15 +1,20 @@
 ---
-id: "circular-3168"
+id: "bcb:circular:3168"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3168"
 titulo: "Circular Nº 3.168"
-data_publicacao: "2002-12-11"
+data: "2002-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "Altera fator de ponderação de risco de operações ativas constantes da Tabela de Classificação dos Ativos do Regulamento Anexo IV da Resolução 2.099, de 1994, e alterações posteriores."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3168"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-11"
 ementa: "Altera fator de ponderação de risco de operações ativas constantes da Tabela de Classificação dos Ativos do Regulamento Anexo IV da Resolução 2.099, de 1994, e alterações posteriores."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3168"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.168
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26993"
+id: "bcb:comunicado:26993"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26993"
 titulo: "Comunicado Nº 26.993"
-data_publicacao: "2014-12-22"
+data: "2014-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Investcred Unibanco S.A. e na Financeira Itaú CBD S.A., Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26993"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-22"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Investcred Unibanco S.A. e na Financeira Itaú CBD S.A., Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26993"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.993
 

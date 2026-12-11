@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1034"
+id: "bcb:resolucao:1034"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1034"
 titulo: "Resolução Nº 1.034"
-data_publicacao: "1985-06-28"
+data: "1985-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o cálculo das comissões a serem pagas ao Banco do Brasil S/A, BNDES e CEF à conta do fundo PIS/PASEP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1034"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-06-28"
 ementa: "Dispõe sobre o cálculo das comissões a serem pagas ao Banco do Brasil S/A, BNDES e CEF à conta do fundo PIS/PASEP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1034"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.034
 

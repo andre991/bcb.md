@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2911"
+id: "bcb:carta-circular:2911"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2911"
 titulo: "Carta Circular Nº 2.911"
-data_publicacao: "2000-05-04"
+data: "2000-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relacao das instituicoes financeiras pertencentes aos grupos \"A\" e \"B\", para fins do recolhimento compulsorio e do encaixe obrigatorio sobre recursos a vista."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2911"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-05-04"
 ementa: "Divulga relacao das instituicoes financeiras pertencentes aos grupos \"A\" e \"B\", para fins do recolhimento compulsorio e do encaixe obrigatorio sobre recursos a vista."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2911"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.911
 

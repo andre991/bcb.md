@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-78"
+id: "bcb:instrucao-normativa-bcb:78"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "78"
 titulo: "Instrução Normativa BCB N° 78"
-data_publicacao: "2021-02-17"
+data: "2021-02-17"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece o cronograma de ciclo complementar de testes homologatórios de integração que deve ser observado pelas instituições financeiras, instituições credenciadoras e subcredenciadoras e entidades registradoras para a realização das operações e atividades de que tratam a Resolução nº 4.734 e a Circular nº 3.952, ambas de 27 de junho de 2019, e altera as instruções normativas ns. 41, de 5 de novembro de 2020, e 70, de 15 de janeiro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=78"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-02-17"
 ementa: "Estabelece o cronograma de ciclo complementar de testes homologatórios de integração que deve ser observado pelas instituições financeiras, instituições credenciadoras e subcredenciadoras e entidades registradoras para a realização das operações e atividades de que tratam a Resolução nº 4.734 e a Circular nº 3.952, ambas de 27 de junho de 2019, e altera as instruções normativas ns. 41, de 5 de novembro de 2020, e 70, de 15 de janeiro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=78"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 78
 

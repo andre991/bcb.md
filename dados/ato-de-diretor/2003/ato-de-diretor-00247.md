@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-247"
+id: "bcb:ato-de-diretor:247"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "247"
 titulo: "ATO-DE-DIRETOR N. 000247"
-data_publicacao: "2003-04-16"
+data: "2003-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 30 (trinta) dias, o prazo para conclusão do inquérito procedido na ACAUÃ ADMINISTRADORA DE CONSÓRCIO S/C LTDA. - Em liquidação extrajudicial - (CNPJ 15.939.432/0001-30), com sede em Campo Grande (MS)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=247"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-04-16"
 ementa: "prorrogar, por 30 (trinta) dias, o prazo para conclusão do inquérito procedido na ACAUÃ ADMINISTRADORA DE CONSÓRCIO S/C LTDA. - Em liquidação extrajudicial - (CNPJ 15.939.432/0001-30), com sede em Campo Grande (MS)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=247"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000247
 

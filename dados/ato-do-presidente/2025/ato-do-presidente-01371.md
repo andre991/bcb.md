@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1371"
+id: "bcb:ato-do-presidente:1371"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1371"
 titulo: "Ato do Presidente N° 1.371"
-data_publicacao: "2025-11-18"
+data: "2025-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta a liquidação extrajudicial do Banco Master de Investimento S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1371"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-11-18"
 ementa: "Decreta a liquidação extrajudicial do Banco Master de Investimento S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1371"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.371
 

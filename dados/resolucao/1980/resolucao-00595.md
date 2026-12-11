@@ -1,15 +1,20 @@
 ---
-id: "resolucao-595"
+id: "bcb:resolucao:595"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "595"
 titulo: "Resolução Nº 595"
-data_publicacao: "1980-01-16"
+data: "1980-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "EMPRESTIMOS EXTERNOS - ALTERACAO NO SISTEMA DE RETENCAO DO CONTRAVALOR EM CRUZEIROS, PREVISTO NA RESOLUCAO 479, DE 20/06/78, MODIFICADA PELA RESOLUCAO 497, DE 22/11/78."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=595"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-01-16"
 ementa: "EMPRESTIMOS EXTERNOS - ALTERACAO NO SISTEMA DE RETENCAO DO CONTRAVALOR EM CRUZEIROS, PREVISTO NA RESOLUCAO 479, DE 20/06/78, MODIFICADA PELA RESOLUCAO 497, DE 22/11/78."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=595"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 595
 

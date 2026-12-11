@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32389"
+id: "bcb:comunicado:32389"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32389"
 titulo: "Comunicado N° 32.389"
-data_publicacao: "2018-08-03"
+data: "2018-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga autorização para funcionamento de sistema de registro de ativos financeiros, no âmbito do Sistema de Pagamentos Brasileiro (SPB)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32389"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-08-03"
 ementa: "Divulga autorização para funcionamento de sistema de registro de ativos financeiros, no âmbito do Sistema de Pagamentos Brasileiro (SPB)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32389"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.389
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43548"
+id: "bcb:comunicado:43548"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43548"
 titulo: "Comunicado N° 43.548"
-data_publicacao: "2025-07-22"
+data: "2025-07-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43548"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-22"
 ementa: "Divulga a realização de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43548"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.548
 

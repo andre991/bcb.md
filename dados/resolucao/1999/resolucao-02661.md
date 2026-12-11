@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2661"
+id: "bcb:resolucao:2661"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2661"
 titulo: "Resolução Nº 2.661"
-data_publicacao: "1999-10-28"
+data: "1999-10-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera disposições das Resoluções nºs 2.651 e 2.652, ambas de 23 de setembro de 1999, relativas aos fundos com finalidade previdenciária."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2661"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-28"
 ementa: "Altera disposições das Resoluções nºs 2.651 e 2.652, ambas de 23 de setembro de 1999, relativas aos fundos com finalidade previdenciária."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2661"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.661
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-885"
+id: "bcb:resolucao:885"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "885"
 titulo: "Resolução Nº 885"
-data_publicacao: "1983-12-22"
+data: "1983-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o regulamento do cheque e estabelece prazo para adaptação dos formulários de cheque ao novo modelo-padrão."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=885"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-12-22"
 ementa: "Altera o regulamento do cheque e estabelece prazo para adaptação dos formulários de cheque ao novo modelo-padrão."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=885"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 885
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-7125"
+id: "bcb:comunicado:7125"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7125"
 titulo: "COMUNICADO N. 007125"
-data_publicacao: "1999-12-08"
+data: "1999-12-08"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7125"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-08"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7125"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007125
 

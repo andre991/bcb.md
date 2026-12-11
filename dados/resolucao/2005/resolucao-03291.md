@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3291"
+id: "bcb:resolucao:3291"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3291"
 titulo: "Resolução Nº 3.291"
-data_publicacao: "2005-06-23"
+data: "2005-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa a meta para a inflação e seu intervalo de tolerância para o ano 2007."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3291"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-06-23"
 ementa: "Fixa a meta para a inflação e seu intervalo de tolerância para o ano 2007."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3291"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.291
 

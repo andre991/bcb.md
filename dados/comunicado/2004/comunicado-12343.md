@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12343"
+id: "bcb:comunicado:12343"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12343"
 titulo: "COMUNICADO N. 012343"
-data_publicacao: "2004-07-13"
+data: "2004-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Economia e Crédito Mútuo dos Pequenos Empresários, Microempresários e Microempreendedores da Produção Industrial do Distrito Federal LTDA. - SICOOB CREDINDÚSTRIA"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12343"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-07-13"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Economia e Crédito Mútuo dos Pequenos Empresários, Microempresários e Microempreendedores da Produção Industrial do Distrito Federal LTDA. - SICOOB CREDINDÚSTRIA"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12343"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012343
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-246"
+id: "bcb:ato-do-presidente:246"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "246"
 titulo: "ATO-PRESI N. 000246"
-data_publicacao: "1995-03-20"
+data: "1995-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da UNIPLAN ADMINISTRADORA DE CONSORCIOS S/C LTDA., CGC n. 81.246.688/0001-96, com sede em Curitiba (PR);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=246"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-20"
 ementa: "I - decretar a liquidacao extrajudicial da UNIPLAN ADMINISTRADORA DE CONSORCIOS S/C LTDA., CGC n. 81.246.688/0001-96, com sede em Curitiba (PR);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=246"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000246
 

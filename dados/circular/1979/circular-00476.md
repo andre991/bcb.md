@@ -1,15 +1,20 @@
 ---
-id: "circular-476"
+id: "bcb:circular:476"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "476"
 titulo: "Circular Nº 476"
-data_publicacao: "1979-11-26"
+data: "1979-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga para 28/2/1980 o prazo para formalização das prorrogações de débitos prevista na Circular nº 433/1979, alíneas \"a\" e \"b\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=476"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-11-26"
 ementa: "Prorroga para 28/2/1980 o prazo para formalização das prorrogações de débitos prevista na Circular nº 433/1979, alíneas \"a\" e \"b\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=476"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 476
 

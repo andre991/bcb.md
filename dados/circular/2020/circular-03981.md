@@ -1,15 +1,20 @@
 ---
-id: "circular-3981"
+id: "bcb:circular:3981"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3981"
 titulo: "Circular N° 3.981"
-data_publicacao: "2020-02-06"
+data: "2020-02-06"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a prestação de informações no extrato da conta de depósitos com contrato de cheque especial de titularidade de pessoa natural ou de microempreendedor individual (MEI)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3981"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-02-06"
 ementa: "Dispõe sobre a prestação de informações no extrato da conta de depósitos com contrato de cheque especial de titularidade de pessoa natural ou de microempreendedor individual (MEI)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3981"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.981
 

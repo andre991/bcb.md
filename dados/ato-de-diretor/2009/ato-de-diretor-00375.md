@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-375"
+id: "bcb:ato-de-diretor:375"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "375"
 titulo: "ATO-DE-DIRETOR N. 000375"
-data_publicacao: "2009-03-31"
+data: "2009-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 30 (trinta) dias, a contar do dia 11.04.2009, o prazo para conclusão do inquérito instaurado na empresa EMPREENDIMENTOS MAFRA LTDA. - Em liquidação extrajudicial (CNPJ 21.997.259/0001-29), com sede em Belo Horizonte (MG)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=375"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-31"
 ementa: "prorrogar, por 30 (trinta) dias, a contar do dia 11.04.2009, o prazo para conclusão do inquérito instaurado na empresa EMPREENDIMENTOS MAFRA LTDA. - Em liquidação extrajudicial (CNPJ 21.997.259/0001-29), com sede em Belo Horizonte (MG)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=375"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000375
 

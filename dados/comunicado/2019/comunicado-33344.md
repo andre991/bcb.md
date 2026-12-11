@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33344"
+id: "bcb:comunicado:33344"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33344"
 titulo: "Comunicado N° 33.344"
-data_publicacao: "2019-04-01"
+data: "2019-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito, Poupança e Investimento Integração Rota das Terras Sicredi Integração Rota das Terras RS MG"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33344"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-01"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito, Poupança e Investimento Integração Rota das Terras Sicredi Integração Rota das Terras RS MG"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33344"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.344
 

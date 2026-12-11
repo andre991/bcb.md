@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1255"
+id: "bcb:resolucao:1255"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1255"
 titulo: "Resolução Nº 1.255"
-data_publicacao: "1987-01-28"
+data: "1987-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "MCR 18 - INCLUSAO DAS OPERACOES DE CUSTEIO DE EXTRACAO DE MADEIRA NAS VEDACOES PREVISTAS NO INCISO VI DA RESOLUCAO 1131, DE 15/05/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1255"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-01-28"
 ementa: "MCR 18 - INCLUSAO DAS OPERACOES DE CUSTEIO DE EXTRACAO DE MADEIRA NAS VEDACOES PREVISTAS NO INCISO VI DA RESOLUCAO 1131, DE 15/05/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1255"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.255
 

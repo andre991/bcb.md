@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38414"
+id: "bcb:comunicado:38414"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38414"
 titulo: "Comunicado N° 38.414"
-data_publicacao: "2022-03-08"
+data: "2022-03-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do da Mining Corretora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38414"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-08"
 ementa: "Divulga Declaração de Propósito de responsabilidade do da Mining Corretora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38414"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.414
 

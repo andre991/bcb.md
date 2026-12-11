@@ -1,15 +1,20 @@
 ---
-id: "circular-2263"
+id: "bcb:circular:2263"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2263"
 titulo: "Circular Nº 2.263"
-data_publicacao: "1993-01-06"
+data: "1993-01-06"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA A COMPOSIÇÃO DE SALDOS CONTÁBEIS PARA FINS DE COMPROVAÇÃO DA APLICAÇÃO DE RECURSOS OBTIDOS NO EXTERIOR NO FINANCIAMENTO DE EXPORTAÇÕES BRASILEIRAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2263"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-01-06"
 ementa: "ALTERA A COMPOSIÇÃO DE SALDOS CONTÁBEIS PARA FINS DE COMPROVAÇÃO DA APLICAÇÃO DE RECURSOS OBTIDOS NO EXTERIOR NO FINANCIAMENTO DE EXPORTAÇÕES BRASILEIRAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2263"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.263
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22139"
+id: "bcb:comunicado:22139"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22139"
 titulo: "Comunicado Nº 22.139"
-data_publicacao: "2012-03-19"
+data: "2012-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito dos Empresários da Grande Dourados - Sicoob Dourados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22139"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-19"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito dos Empresários da Grande Dourados - Sicoob Dourados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22139"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.139
 

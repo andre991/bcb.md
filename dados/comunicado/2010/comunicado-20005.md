@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20005"
+id: "bcb:comunicado:20005"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20005"
 titulo: "COMUNICADO N. 020005"
-data_publicacao: "2010-08-05"
+data: "2010-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa UBS Brasil Banco de Investimento S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20005"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-05"
 ementa: "Divulga Declaração de Propósito de constituição da empresa UBS Brasil Banco de Investimento S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20005"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020005
 

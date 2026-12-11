@@ -1,15 +1,20 @@
 ---
-id: "circular-332"
+id: "bcb:circular:332"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "332"
 titulo: "Circular Nº 332"
-data_publicacao: "1977-01-26"
+data: "1977-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA NACIONAL DO CALCARIO AGRICOLA (PROCAL) - FINANCIAMENTO DE CONSUMO. ALTERACAO DO REGULAMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=332"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-01-26"
 ementa: "PROGRAMA NACIONAL DO CALCARIO AGRICOLA (PROCAL) - FINANCIAMENTO DE CONSUMO. ALTERACAO DO REGULAMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=332"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 332
 

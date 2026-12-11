@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28910"
+id: "bcb:comunicado:28910"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28910"
 titulo: "Comunicado N° 28.910"
-data_publicacao: "2015-12-18"
+data: "2015-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica errata na versão 4.07 do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28910"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-18"
 ementa: "Comunica errata na versão 4.07 do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28910"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.910
 

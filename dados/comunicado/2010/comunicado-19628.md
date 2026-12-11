@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19628"
+id: "bcb:comunicado:19628"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19628"
 titulo: "COMUNICADO N. 019628"
-data_publicacao: "2010-04-26"
+data: "2010-04-26"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19628"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-26"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19628"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019628
 

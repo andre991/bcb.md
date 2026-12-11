@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3154"
+id: "bcb:carta-circular:3154"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3154"
 titulo: "Carta Circular Nº 3.154"
-data_publicacao: "2004-12-17"
+data: "2004-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga esclarecimentos acerca da remessa de informações ao Banco Central pelas cooperativas de crédito de pequenos empresários, microempresários ou microempreendedores e de livre admissão de associados relativas à aplicação de depósitos à vista em operações de microfinanças e sobre a liberação dos recursos recolhidos por conta de deficiências de aplicação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3154"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-17"
 ementa: "Divulga esclarecimentos acerca da remessa de informações ao Banco Central pelas cooperativas de crédito de pequenos empresários, microempresários ou microempreendedores e de livre admissão de associados relativas à aplicação de depósitos à vista em operações de microfinanças e sobre a liberação dos recursos recolhidos por conta de deficiências de aplicação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3154"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.154
 

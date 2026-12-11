@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1026"
+id: "bcb:resolucao:1026"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1026"
 titulo: "Resolução Nº 1.026"
-data_publicacao: "1985-06-05"
+data: "1985-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA A SISTEMATICA DE CALCULO DO RECOLHIMENTO COMPULSORIO SOBRE DEPOSITOS A VISTA E SOB AVISO, ELIMINANDO A UTILIZACAO DO SALDO DO ULTIMO DIA DO MES ISOLADAMENTE - REVOGACAO DA RESOLUCAO 648, DE 22/10/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1026"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-06-05"
 ementa: "ALTERA A SISTEMATICA DE CALCULO DO RECOLHIMENTO COMPULSORIO SOBRE DEPOSITOS A VISTA E SOB AVISO, ELIMINANDO A UTILIZACAO DO SALDO DO ULTIMO DIA DO MES ISOLADAMENTE - REVOGACAO DA RESOLUCAO 648, DE 22/10/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1026"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.026
 

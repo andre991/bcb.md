@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17956"
+id: "bcb:comunicado:17956"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17956"
 titulo: "COMUNICADO N. 017956"
-data_publicacao: "2009-01-23"
+data: "2009-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a integrar o grupo de controle societário do Banco Intercap S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17956"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-01-23"
 ementa: "Divulga Declaração de Propósito de pretendentes a integrar o grupo de controle societário do Banco Intercap S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17956"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017956
 

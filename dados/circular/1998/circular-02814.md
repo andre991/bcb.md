@@ -1,15 +1,20 @@
 ---
-id: "circular-2814"
+id: "bcb:circular:2814"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2814"
 titulo: "Circular Nº 2.814"
-data_publicacao: "1998-03-25"
+data: "1998-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre cumprimento de exigibilidade de aplicação em crédito rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2814"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-03-25"
 ementa: "Dispõe sobre cumprimento de exigibilidade de aplicação em crédito rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2814"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.814
 

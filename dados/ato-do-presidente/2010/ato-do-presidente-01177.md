@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1177"
+id: "bcb:ato-do-presidente:1177"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1177"
 titulo: "ATO-PRESI N. 001177"
-data_publicacao: "2010-11-08"
+data: "2010-11-08"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que a ARARANGUAENSE ADMINISTRADORA DE CONSÓRCIOS S/C LTDA (CNPJ 81.545.550/0001-98), com sede na cidade de Criciúma (SC), foi submetida pelo Ato-Presi nº 1.090, de 11 de março de 2005, publicado no Diário Oficial da União de 14 de março de 2005;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1177"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-08"
 ementa: "I - declarar cessada a liquidação extrajudicial a que a ARARANGUAENSE ADMINISTRADORA DE CONSÓRCIOS S/C LTDA (CNPJ 81.545.550/0001-98), com sede na cidade de Criciúma (SC), foi submetida pelo Ato-Presi nº 1.090, de 11 de março de 2005, publicado no Diário Oficial da União de 14 de março de 2005;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1177"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001177
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-605"
+id: "bcb:circular:605"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "605"
 titulo: "Circular Nº 605"
-data_publicacao: "1981-02-12"
+data: "1981-02-12"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE FINANCIAMENTO A EMPRESA COMERCIAL EXPORTADORA (PROECEX); PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO (PRODUEX); PROGRAMA DE FINANCIAMENTO DE PRODUTOS EXPORTAVEIS DEPOSITADOS - RESOLUCAO 674, DE 22/01/81. VER VOTO BCB 037/81."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=605"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-02-12"
 ementa: "PROGRAMA DE FINANCIAMENTO A EMPRESA COMERCIAL EXPORTADORA (PROECEX); PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO (PRODUEX); PROGRAMA DE FINANCIAMENTO DE PRODUTOS EXPORTAVEIS DEPOSITADOS - RESOLUCAO 674, DE 22/01/81. VER VOTO BCB 037/81."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=605"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 605
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-121"
+id: "bcb:instrucao-normativa-bcb:121"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "121"
 titulo: "Instrução Normativa BCB N° 121"
-data_publicacao: "2021-07-01"
+data: "2021-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as instruções normativas BCB ns. 41, de 5 de novembro de 2020, e 70, de 15 de janeiro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=121"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-07-01"
 ementa: "Altera as instruções normativas BCB ns. 41, de 5 de novembro de 2020, e 70, de 15 de janeiro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=121"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 121
 

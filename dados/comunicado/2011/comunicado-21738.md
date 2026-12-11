@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21738"
+id: "bcb:comunicado:21738"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21738"
 titulo: "COMUNICADO N. 021738"
-data_publicacao: "2011-11-29"
+data: "2011-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa eleita para cargo de administração em administradora de consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21738"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-11-29"
 ementa: "Divulga nome aprovado de pessoa eleita para cargo de administração em administradora de consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21738"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021738
 

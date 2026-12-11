@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3734"
+id: "bcb:resolucao:3734"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3734"
 titulo: "Resolução Nº 3.734"
-data_publicacao: "2009-06-17"
+data: "2009-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece medida emergencial para agricultores atingidos pelo excesso de chuvas em Santa Catarina em 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3734"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-17"
 ementa: "Estabelece medida emergencial para agricultores atingidos pelo excesso de chuvas em Santa Catarina em 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3734"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.734
 

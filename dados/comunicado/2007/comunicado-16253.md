@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16253"
+id: "bcb:comunicado:16253"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16253"
 titulo: "COMUNICADO N. 016253"
-data_publicacao: "2007-11-08"
+data: "2007-11-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco do Estado do Pará S/A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16253"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-11-08"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco do Estado do Pará S/A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16253"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016253
 

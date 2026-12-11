@@ -1,15 +1,20 @@
 ---
-id: "circular-2542"
+id: "bcb:circular:2542"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2542"
 titulo: "Circular Nº 2.542"
-data_publicacao: "1995-02-01"
+data: "1995-02-01"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a aplicação de recursos dos Fundos de Investimento em \"Commodities\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2542"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-02-01"
 ementa: "Dispõe sobre a aplicação de recursos dos Fundos de Investimento em \"Commodities\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2542"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.542
 

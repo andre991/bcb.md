@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3305"
+id: "bcb:resolucao:3305"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3305"
 titulo: "Resolução Nº 3.305"
-data_publicacao: "2005-07-29"
+data: "2005-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução 3.121, de 2003, que estabelece as diretrizes pertinentes à aplicação dos recursos dos planos de benefícios das entidades fechadas de previdência complementar."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3305"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-07-29"
 ementa: "Altera a Resolução 3.121, de 2003, que estabelece as diretrizes pertinentes à aplicação dos recursos dos planos de benefícios das entidades fechadas de previdência complementar."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3305"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.305
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17832"
+id: "bcb:comunicado:17832"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17832"
 titulo: "COMUNICADO N. 017832"
-data_publicacao: "2008-12-19"
+data: "2008-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Itaú S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17832"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-19"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Itaú S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17832"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017832
 

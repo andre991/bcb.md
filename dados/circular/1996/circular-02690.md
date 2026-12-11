@@ -1,15 +1,20 @@
 ---
-id: "circular-2690"
+id: "bcb:circular:2690"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2690"
 titulo: "Circular Nº 2.690"
-data_publicacao: "1996-06-19"
+data: "1996-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o financiamento do saldo de faturas de cartões de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2690"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-19"
 ementa: "Dispõe sobre o financiamento do saldo de faturas de cartões de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2690"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.690
 

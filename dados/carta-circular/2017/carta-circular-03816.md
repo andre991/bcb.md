@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3816"
+id: "bcb:carta-circular:3816"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3816"
 titulo: "Carta Circular N° 3.816"
-data_publicacao: "2017-04-20"
+data: "2017-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da implementação da norma que trata do financiamento do saldo devedor da fatura de cartão de crédito e de demais instrumentos de pagamento pós-pagos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3816"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-04-20"
 ementa: "Esclarece acerca da implementação da norma que trata do financiamento do saldo devedor da fatura de cartão de crédito e de demais instrumentos de pagamento pós-pagos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3816"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.816
 

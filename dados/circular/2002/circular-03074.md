@@ -1,15 +1,20 @@
 ---
-id: "circular-3074"
+id: "bcb:circular:3074"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3074"
 titulo: "Circular Nº 3.074"
-data_publicacao: "2002-01-07"
+data: "2002-01-07"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a regularização de Conversões de créditos remissíveis em investimentos, efetuadas sem celebração de operações de câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3074"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-07"
 ementa: "Dispõe sobre a regularização de Conversões de créditos remissíveis em investimentos, efetuadas sem celebração de operações de câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3074"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.074
 

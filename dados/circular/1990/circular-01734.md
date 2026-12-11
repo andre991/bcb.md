@@ -1,15 +1,20 @@
 ---
-id: "circular-1734"
+id: "bcb:circular:1734"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1734"
 titulo: "Circular Nº 1.734"
-data_publicacao: "1990-05-23"
+data: "1990-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE A OBRIGATORIEDADE DE AS INSTITUICOES FINANCEIRAS DIVULGAREM AO PUBLICO OS VALORES REFERENTES A COBRANCA DE TARIFAS BANCARIAS - FIXACAO DE QUADROS DEMONSTRATIVOS DAS TARIFAS NOS ESTABELECIMENTOS BANCARIOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1734"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-23"
 ementa: "ESTABELECE A OBRIGATORIEDADE DE AS INSTITUICOES FINANCEIRAS DIVULGAREM AO PUBLICO OS VALORES REFERENTES A COBRANCA DE TARIFAS BANCARIAS - FIXACAO DE QUADROS DEMONSTRATIVOS DAS TARIFAS NOS ESTABELECIMENTOS BANCARIOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1734"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.734
 

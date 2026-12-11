@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1823"
+id: "bcb:resolucao:1823"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1823"
 titulo: "Resolução Nº 1.823"
-data_publicacao: "1991-05-08"
+data: "1991-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE NOVOS VALORES E CONDIÇÕES PARA AS MEDIDAS DE AMPARO AOS PRODUTORES RURAIS DA REGIÃO SUL DO PAÍS, PREJUDICADOS PELA ESTIAGEM."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1823"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-08"
 ementa: "ESTABELECE NOVOS VALORES E CONDIÇÕES PARA AS MEDIDAS DE AMPARO AOS PRODUTORES RURAIS DA REGIÃO SUL DO PAÍS, PREJUDICADOS PELA ESTIAGEM."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1823"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.823
 

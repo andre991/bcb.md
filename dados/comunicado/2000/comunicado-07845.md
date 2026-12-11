@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7845"
+id: "bcb:comunicado:7845"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7845"
 titulo: "COMUNICADO N. 007845"
-data_publicacao: "2000-09-13"
+data: "2000-09-13"
 orgao: "Banco Central do Brasil"
+resumo: "Informa os procedimentos para re- gistro de conversao de principal, de juros e de encargos em investi- mento no Sistema Registro Declara- torio Eletronico (RDE), Modulo Re- gistro de Operacoes Financeiras (ROF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7845"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-09-13"
 ementa: "Informa os procedimentos para re- gistro de conversao de principal, de juros e de encargos em investi- mento no Sistema Registro Declara- torio Eletronico (RDE), Modulo Re- gistro de Operacoes Financeiras (ROF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7845"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007845
 

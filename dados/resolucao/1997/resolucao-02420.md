@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2420"
+id: "bcb:resolucao:2420"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2420"
 titulo: "Resolução Nº 2.420"
-data_publicacao: "1997-09-02"
+data: "1997-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre financiamentos rurais ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar PRONAF (MCR 8-10)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2420"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-02"
 ementa: "Dispõe sobre financiamentos rurais ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar PRONAF (MCR 8-10)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2420"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.420
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10352"
+id: "bcb:comunicado:10352"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10352"
 titulo: "COMUNICADO N. 010352"
-data_publicacao: "2002-10-31"
+data: "2002-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a estrutura administrativa do Departamento de Organização do Sistema Financeiro - Deorf"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10352"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-31"
 ementa: "Comunica a estrutura administrativa do Departamento de Organização do Sistema Financeiro - Deorf"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10352"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010352
 

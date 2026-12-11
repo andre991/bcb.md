@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1214"
+id: "bcb:resolucao:1214"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1214"
 titulo: "Resolução Nº 1.214"
-data_publicacao: "1986-11-24"
+data: "1986-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "DISPENSAS DE PRAZO MINIMO DE PAGAMENTO AO EXTERIOR DE QUE TRATA A RESOLUCAO 767, DE 06/10/82, CONCEDIDAS A DIVERSOS PRODUTOS - SOMENTE AS IMPORTACOES REALIZADAS AO AMPARO DE GUIAS DE IMPORTACAO, OU DOCUMENTO EQUIVALENTE, EMITIDOS OU FORMALIZADOS PELA CARTEIRA DE COMERCIO EXTERIOR DO BANCO DO BRASIL S/A (CACEX)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1214"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-11-24"
 ementa: "DISPENSAS DE PRAZO MINIMO DE PAGAMENTO AO EXTERIOR DE QUE TRATA A RESOLUCAO 767, DE 06/10/82, CONCEDIDAS A DIVERSOS PRODUTOS - SOMENTE AS IMPORTACOES REALIZADAS AO AMPARO DE GUIAS DE IMPORTACAO, OU DOCUMENTO EQUIVALENTE, EMITIDOS OU FORMALIZADOS PELA CARTEIRA DE COMERCIO EXTERIOR DO BANCO DO BRASIL S/A (CACEX)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1214"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.214
 

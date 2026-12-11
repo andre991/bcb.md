@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29620"
+id: "bcb:comunicado:29620"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29620"
 titulo: "Comunicado N° 29.620"
-data_publicacao: "2016-06-21"
+data: "2016-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Socopa Sociedade Corretora Paulista S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29620"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-06-21"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Socopa Sociedade Corretora Paulista S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29620"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.620
 

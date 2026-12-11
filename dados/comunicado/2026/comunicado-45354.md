@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45354"
+id: "bcb:comunicado:45354"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45354"
 titulo: "Comunicado N° 45.354"
-data_publicacao: "2026-06-09"
+data: "2026-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 6, 7 e 8 de junho de 2026."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45354"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-09"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 6, 7 e 8 de junho de 2026."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45354"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.354
 

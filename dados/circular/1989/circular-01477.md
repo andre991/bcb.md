@@ -1,15 +1,20 @@
 ---
-id: "circular-1477"
+id: "bcb:circular:1477"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1477"
 titulo: "Circular Nº 1.477"
-data_publicacao: "1989-04-27"
+data: "1989-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe que os pedidos de conversão da dívida externa em investimento no Brasil deverão ser formulados somente junto ao FIRCE, por intermédio de telex, na forma do modelo anexo a esta Circular."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1477"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-04-27"
 ementa: "Dispõe que os pedidos de conversão da dívida externa em investimento no Brasil deverão ser formulados somente junto ao FIRCE, por intermédio de telex, na forma do modelo anexo a esta Circular."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1477"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.477
 

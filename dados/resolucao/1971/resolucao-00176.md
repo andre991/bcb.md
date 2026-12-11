@@ -1,15 +1,20 @@
 ---
-id: "resolucao-176"
+id: "bcb:resolucao:176"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "176"
 titulo: "Resolução Nº 176"
-data_publicacao: "1971-03-09"
+data: "1971-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "ABERTURA DE CAPITAL DAS EMPRESAS - APERFEICOAMENTO NA REGULAMENTACAO VIGENTE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=176"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-03-09"
 ementa: "ABERTURA DE CAPITAL DAS EMPRESAS - APERFEICOAMENTO NA REGULAMENTACAO VIGENTE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=176"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 176
 

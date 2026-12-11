@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-968"
+id: "bcb:ato-do-presidente:968"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "968"
 titulo: "ATO-PRESI N. 000968"
-data_publicacao: "2002-05-16"
+data: "2002-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da MARCAS REUNIDAS ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. (CNPJ 53.329.603/0001 06), com sede em Guaratingueta (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=968"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-16"
 ementa: "I - decretar a liquidação extrajudicial da MARCAS REUNIDAS ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. (CNPJ 53.329.603/0001 06), com sede em Guaratingueta (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=968"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000968
 

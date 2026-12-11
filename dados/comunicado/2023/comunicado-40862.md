@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40862"
+id: "bcb:comunicado:40862"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40862"
 titulo: "Comunicado N° 40.862"
-data_publicacao: "2023-11-01"
+data: "2023-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 31 de outubro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40862"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-11-01"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 31 de outubro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40862"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.862
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1879"
+id: "bcb:circular:1879"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1879"
 titulo: "Circular Nº 1.879"
-data_publicacao: "1991-01-09"
+data: "1991-01-09"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTA A RESOLUÇÃO Nº 1.781, DE 26.12.90 E REVOGA A CIRCULAR Nº 1.871, DE 27.12.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1879"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-01-09"
 ementa: "REGULAMENTA A RESOLUÇÃO Nº 1.781, DE 26.12.90 E REVOGA A CIRCULAR Nº 1.871, DE 27.12.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1879"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.879
 

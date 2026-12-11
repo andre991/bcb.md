@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2390"
+id: "bcb:carta-circular:2390"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2390"
 titulo: "Carta Circular Nº 2.390"
-data_publicacao: "1993-07-30"
+data: "1993-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE SOBRE A DEVOLUCAO POR INSUFICIENCIA DE FUNDOS, DOS CHEQUES ACOLHIDOS EM 30/07/93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2390"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-30"
 ementa: "DISPOE SOBRE A DEVOLUCAO POR INSUFICIENCIA DE FUNDOS, DOS CHEQUES ACOLHIDOS EM 30/07/93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2390"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.390
 

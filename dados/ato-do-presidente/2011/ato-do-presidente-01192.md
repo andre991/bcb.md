@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1192"
+id: "bcb:ato-do-presidente:1192"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1192"
 titulo: "ATO-PRESI N. 001192"
-data_publicacao: "2011-06-01"
+data: "2011-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "Art. 1º Fica cessada a liquidação extrajudicial a que a BMD S.A. Distribuidora de Títulos e Valores Mobiliários (CNPJ 62.225.826/0001-06), com sede na cidade de São Paulo (SP), foi submetida pelo Ato PRESI nº 807, de 15 de maio de 1998, publicado no Diário Oficial da União, de 18 de maio de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1192"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-01"
 ementa: "Art. 1º Fica cessada a liquidação extrajudicial a que a BMD S.A. Distribuidora de Títulos e Valores Mobiliários (CNPJ 62.225.826/0001-06), com sede na cidade de São Paulo (SP), foi submetida pelo Ato PRESI nº 807, de 15 de maio de 1998, publicado no Diário Oficial da União, de 18 de maio de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1192"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001192
 

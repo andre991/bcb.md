@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4016"
+id: "bcb:comunicado:4016"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4016"
 titulo: "COMUNICADO N. 004016"
-data_publicacao: "1994-07-01"
+data: "1994-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa o valor da Unidade de Referencia Rural e Agroindustrial (UREF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4016"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-01"
 ementa: "Fixa o valor da Unidade de Referencia Rural e Agroindustrial (UREF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4016"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004016
 

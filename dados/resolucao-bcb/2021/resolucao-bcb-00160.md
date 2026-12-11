@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-160"
+id: "bcb:resolucao-bcb:160"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "160"
 titulo: "Resolução BCB N° 160"
-data_publicacao: "2021-11-03"
+data: "2021-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida o Regulamento do Comitê de Instauração de Processos Administrativos Sancionadores da Área de Fiscalização (Copad-Difis), anexo à Portaria nº 104.202, de 7 de agosto de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=160"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-11-03"
 ementa: "Altera e consolida o Regulamento do Comitê de Instauração de Processos Administrativos Sancionadores da Área de Fiscalização (Copad-Difis), anexo à Portaria nº 104.202, de 7 de agosto de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=160"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 160
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39816"
+id: "bcb:comunicado:39816"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39816"
 titulo: "Comunicado N° 39.816"
-data_publicacao: "2023-02-16"
+data: "2023-02-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39816"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-02-16"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39816"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.816
 

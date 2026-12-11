@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31824"
+id: "bcb:comunicado:31824"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31824"
 titulo: "Comunicado N° 31.824"
-data_publicacao: "2018-03-27"
+data: "2018-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31824"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-27"
 ementa: "Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31824"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.824
 

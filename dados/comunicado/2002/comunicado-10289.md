@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10289"
+id: "bcb:comunicado:10289"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10289"
 titulo: "COMUNICADO N. 010289"
-data_publicacao: "2002-10-18"
+data: "2002-10-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas para cargos de orgaos estatutarios de instituicoes financeiras e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10289"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-18"
 ementa: "Divulga nomes aprovados de pessoas eleitas para cargos de orgaos estatutarios de instituicoes financeiras e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10289"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010289
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1600"
+id: "bcb:circular:1600"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1600"
 titulo: "Circular Nº 1.600"
-data_publicacao: "1990-03-18"
+data: "1990-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - HORARIO DE EXPEDIENTE BANCARIO PARA ATENDIMENTO AO PUBLICO NOS DIAS 19 E 20/03/90 - MEDIDA PROVISORIA 168, DE 15/03/90, COM VISTAS A PERMITIR MELHOR ADAPTACAO AO NOVO SISTEMA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1600"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-18"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - HORARIO DE EXPEDIENTE BANCARIO PARA ATENDIMENTO AO PUBLICO NOS DIAS 19 E 20/03/90 - MEDIDA PROVISORIA 168, DE 15/03/90, COM VISTAS A PERMITIR MELHOR ADAPTACAO AO NOVO SISTEMA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1600"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.600
 

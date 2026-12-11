@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3579"
+id: "bcb:resolucao:3579"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3579"
 titulo: "Resolução Nº 3.579"
-data_publicacao: "2008-05-29"
+data: "2008-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre individualização de operações de crédito rural amparadas no Pronaf, liquidação e renegociação de operações ao amparo do Procera e altera a Resolução nº 3.407, de 27 de setembro de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3579"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-29"
 ementa: "Dispõe sobre individualização de operações de crédito rural amparadas no Pronaf, liquidação e renegociação de operações ao amparo do Procera e altera a Resolução nº 3.407, de 27 de setembro de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3579"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.579
 

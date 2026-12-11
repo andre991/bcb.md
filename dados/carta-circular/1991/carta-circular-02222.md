@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2222"
+id: "bcb:carta-circular:2222"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2222"
 titulo: "Carta Circular Nº 2.222"
-data_publicacao: "1991-10-04"
+data: "1991-10-04"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTACAO. DISPENSA O PREENCHIMENTO DE FORMULARIOS DE CONTRATOS DE CAMBIO NOS CASOS QUE MENCIONA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2222"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-04"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTACAO. DISPENSA O PREENCHIMENTO DE FORMULARIOS DE CONTRATOS DE CAMBIO NOS CASOS QUE MENCIONA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2222"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.222
 

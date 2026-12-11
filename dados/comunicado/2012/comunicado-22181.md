@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22181"
+id: "bcb:comunicado:22181"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22181"
 titulo: "Comunicado Nº 22.181"
-data_publicacao: "2012-03-26"
+data: "2012-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados do Vale do Iguaçu - SICOOB VALE DO IGUAÇU"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22181"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-26"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados do Vale do Iguaçu - SICOOB VALE DO IGUAÇU"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22181"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.181
 

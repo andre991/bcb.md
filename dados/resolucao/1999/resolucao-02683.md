@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2683"
+id: "bcb:resolucao:2683"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2683"
 titulo: "Resolução Nº 2.683"
-data_publicacao: "1999-12-29"
+data: "1999-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a captação de recursos no exterior para livre aplicação no mercado doméstico e elimina a exigência de prazo mínimo nas operações de empréstimo externo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2683"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-29"
 ementa: "Dispõe sobre a captação de recursos no exterior para livre aplicação no mercado doméstico e elimina a exigência de prazo mínimo nas operações de empréstimo externo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2683"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.683
 

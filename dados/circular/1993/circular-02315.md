@@ -1,15 +1,20 @@
 ---
-id: "circular-2315"
+id: "bcb:circular:2315"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2315"
 titulo: "Circular Nº 2.315"
-data_publicacao: "1993-05-26"
+data: "1993-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "Reduz os prazos de bloqueio e de troca dos cheques compensados pelo Sistema Nacional de Compensação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2315"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-05-26"
 ementa: "Reduz os prazos de bloqueio e de troca dos cheques compensados pelo Sistema Nacional de Compensação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2315"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.315
 

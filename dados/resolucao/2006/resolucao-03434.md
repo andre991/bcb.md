@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3434"
+id: "bcb:resolucao:3434"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3434"
 titulo: "Resolução Nº 3.434"
-data_publicacao: "2006-12-29"
+data: "2006-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre repactuação, alongamento e individualização de operações de crédito rural amparadas por recursos do Programa Especial de Crédito para a Reforma Agrária (Procera), cujos pedidos tenham sido protocolados ou apresentados formalmente aos agentes financeiros, até 31 de maio de 2004, conforme autorizado pelo art. 11 da Lei 11.322, de 2006, com a redação dada pela Lei 11.420, de 2006."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3434"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-12-29"
 ementa: "Dispõe sobre repactuação, alongamento e individualização de operações de crédito rural amparadas por recursos do Programa Especial de Crédito para a Reforma Agrária (Procera), cujos pedidos tenham sido protocolados ou apresentados formalmente aos agentes financeiros, até 31 de maio de 2004, conforme autorizado pelo art. 11 da Lei 11.322, de 2006, com a redação dada pela Lei 11.420, de 2006."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3434"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.434
 

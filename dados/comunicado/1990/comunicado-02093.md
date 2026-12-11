@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2093"
+id: "bcb:comunicado:2093"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2093"
 titulo: "COMUNICADO N. 002093"
-data_publicacao: "1990-05-03"
+data: "1990-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O EXTRAVIO DE CERTIFICADOS"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2093"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-03"
 ementa: "COMUNICA O EXTRAVIO DE CERTIFICADOS"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2093"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002093
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5095"
+id: "bcb:resolucao-cmn:5095"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5095"
 titulo: "Resolução CMN N° 5.095"
-data_publicacao: "2023-08-24"
+data: "2023-08-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre os financiamentos ao amparo de recursos do Fundo Nacional sobre Mudança do Clima (FNMC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5095"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-08-24"
 ementa: "Dispõe sobre os financiamentos ao amparo de recursos do Fundo Nacional sobre Mudança do Clima (FNMC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5095"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.095
 

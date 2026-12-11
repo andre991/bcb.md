@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4287"
+id: "bcb:comunicado:4287"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4287"
 titulo: "COMUNICADO N. 004287"
-data_publicacao: "1994-11-16"
+data: "1994-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais - TR relativas aos dias 12, 13 e 14 de novembro de 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4287"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-16"
 ementa: "Divulga as taxas referenciais - TR relativas aos dias 12, 13 e 14 de novembro de 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4287"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004287
 

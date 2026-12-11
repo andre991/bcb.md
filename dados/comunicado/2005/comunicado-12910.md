@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12910"
+id: "bcb:comunicado:12910"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12910"
 titulo: "COMUNICADO N. 012910"
-data_publicacao: "2005-01-24"
+data: "2005-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a falta de amparo legal e regulamentar para associações recíprocas entre cooperativas de crédito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12910"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-01-24"
 ementa: "Esclarece sobre a falta de amparo legal e regulamentar para associações recíprocas entre cooperativas de crédito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12910"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012910
 

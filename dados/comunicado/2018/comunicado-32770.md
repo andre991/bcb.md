@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32770"
+id: "bcb:comunicado:32770"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32770"
 titulo: "Comunicado N° 32.770"
-data_publicacao: "2018-11-12"
+data: "2018-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Pilla Corretora de Valores Mobiliários e Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32770"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-11-12"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Pilla Corretora de Valores Mobiliários e Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32770"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.770
 

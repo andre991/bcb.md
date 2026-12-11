@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23378"
+id: "bcb:comunicado:23378"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23378"
 titulo: "Comunicado Nº 23.378"
-data_publicacao: "2013-01-16"
+data: "2013-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 17 de janeiro de 2013."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23378"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-16"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 17 de janeiro de 2013."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23378"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.378
 

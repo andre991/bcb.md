@@ -1,15 +1,20 @@
 ---
-id: "circular-3718"
+id: "bcb:circular:3718"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3718"
 titulo: "Circular Nº 3.718"
-data_publicacao: "2014-09-11"
+data: "2014-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga circulares e cartas circulares sem função por decurso de prazo ou por regulamentação superveniente."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3718"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-09-11"
 ementa: "Revoga circulares e cartas circulares sem função por decurso de prazo ou por regulamentação superveniente."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3718"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.718
 

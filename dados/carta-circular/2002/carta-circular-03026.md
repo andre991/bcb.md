@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3026"
+id: "bcb:carta-circular:3026"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3026"
 titulo: "Carta Circular Nº 3.026"
-data_publicacao: "2002-07-05"
+data: "2002-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Cria e mantém títulos e subtítulos no Cosif, esclarece acerca dos critérios a serem observados para o ajuste decorrente da aplicação do disposto nas Circulares 3.068, de 2001, e 3.082, de 2002, e estabelece outros procedimentos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3026"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-05"
 ementa: "Cria e mantém títulos e subtítulos no Cosif, esclarece acerca dos critérios a serem observados para o ajuste decorrente da aplicação do disposto nas Circulares 3.068, de 2001, e 3.082, de 2002, e estabelece outros procedimentos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3026"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.026
 

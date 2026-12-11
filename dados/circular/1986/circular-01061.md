@@ -1,15 +1,20 @@
 ---
-id: "circular-1061"
+id: "bcb:circular:1061"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1061"
 titulo: "Circular Nº 1.061"
-data_publicacao: "1986-08-21"
+data: "1986-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "ENDIVIDAMENTO DO SETOR PUBLICO JUNTO A INSTITUICOES FINANCEIRAS OFICIAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1061"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-08-21"
 ementa: "ENDIVIDAMENTO DO SETOR PUBLICO JUNTO A INSTITUICOES FINANCEIRAS OFICIAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1061"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.061
 

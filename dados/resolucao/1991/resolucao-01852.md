@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1852"
+id: "bcb:resolucao:1852"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1852"
 titulo: "Resolução Nº 1.852"
-data_publicacao: "1991-07-31"
+data: "1991-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE CRITÉRIOS E PROCEDIMENTOS PARA A INSTALAÇÃO E MANUTENÇÃO DE DEPENDÊNCIAS E PARA A PARTICIPAÇÃO SOCIETÁRIA DE INSTITUIÇÕES FINANCEIRAS NO EXTERIOR E REVOGA A RESOLUÇÃO Nº 1.822, DE 08.05.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1852"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-31"
 ementa: "ESTABELECE CRITÉRIOS E PROCEDIMENTOS PARA A INSTALAÇÃO E MANUTENÇÃO DE DEPENDÊNCIAS E PARA A PARTICIPAÇÃO SOCIETÁRIA DE INSTITUIÇÕES FINANCEIRAS NO EXTERIOR E REVOGA A RESOLUÇÃO Nº 1.822, DE 08.05.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1852"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.852
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2482"
+id: "bcb:circular:2482"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2482"
 titulo: "Circular Nº 2.482"
-data_publicacao: "1994-09-15"
+data: "1994-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine alíquota do recolhimento compulsório/encaixe obrigatório sobre depósitos a prazo, recursos de aceites cambiais e cédulas pignoratícias de debêntures de que trata a Circular nº 2.447, de 13.07.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2482"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-15"
 ementa: "Redefine alíquota do recolhimento compulsório/encaixe obrigatório sobre depósitos a prazo, recursos de aceites cambiais e cédulas pignoratícias de debêntures de que trata a Circular nº 2.447, de 13.07.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2482"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.482
 

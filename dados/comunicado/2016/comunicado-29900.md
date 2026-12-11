@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29900"
+id: "bcb:comunicado:29900"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29900"
 titulo: "Comunicado N° 29.900"
-data_publicacao: "2016-09-02"
+data: "2016-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco ABC Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29900"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-09-02"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco ABC Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29900"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.900
 

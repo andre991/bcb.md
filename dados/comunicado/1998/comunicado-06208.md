@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6208"
+id: "bcb:comunicado:6208"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6208"
 titulo: "COMUNICADO N. 006208"
-data_publicacao: "1998-06-08"
+data: "1998-06-08"
 orgao: "Banco Central do Brasil"
+resumo: "INFORMA SOBRE OS PROCEDIMENTOS ADO- TADOS PARA O CALCULO DOS LIMITES OPE RACIONAIS DAS INSTITUICOES FINANCEI- RAS PARA OPERAREM COM OPERACOES DE ANTECIPACAO DE RECEITA ORCAMENTARIA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6208"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-06-08"
 ementa: "INFORMA SOBRE OS PROCEDIMENTOS ADO- TADOS PARA O CALCULO DOS LIMITES OPE RACIONAIS DAS INSTITUICOES FINANCEI- RAS PARA OPERAREM COM OPERACOES DE ANTECIPACAO DE RECEITA ORCAMENTARIA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6208"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006208
 

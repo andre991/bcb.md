@@ -1,15 +1,20 @@
 ---
-id: "resolucao-957"
+id: "bcb:resolucao:957"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "957"
 titulo: "Resolução Nº 957"
-data_publicacao: "1984-09-12"
+data: "1984-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS EM MOEDA ESTRANGEIRA - SOB AS RESOLUCOES 432, DE 23/06/77, 595, DE 16/01/80 E CIRCULAR 230, DE 29/08/74 - ESQUEMA DE LIBERACOES - ALTERACAO DE NORMAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=957"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-09-12"
 ementa: "DEPOSITOS EM MOEDA ESTRANGEIRA - SOB AS RESOLUCOES 432, DE 23/06/77, 595, DE 16/01/80 E CIRCULAR 230, DE 29/08/74 - ESQUEMA DE LIBERACOES - ALTERACAO DE NORMAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=957"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 957
 

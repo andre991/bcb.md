@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-173"
+id: "bcb:resolucao-bcb:173"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "173"
 titulo: "Resolução BCB N° 173"
-data_publicacao: "2021-12-09"
+data: "2021-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga novo Regulamento do Comitê de Estabilidade Financeira (Comef)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=173"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-09"
 ementa: "Divulga novo Regulamento do Comitê de Estabilidade Financeira (Comef)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=173"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 173
 

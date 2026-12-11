@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1770"
+id: "bcb:resolucao:1770"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1770"
 titulo: "Resolução Nº 1.770"
-data_publicacao: "1990-11-28"
+data: "1990-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições para a constituição, a organização e o funcionamento das sociedades corretoras de câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1770"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-28"
 ementa: "Estabelece condições para a constituição, a organização e o funcionamento das sociedades corretoras de câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1770"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.770
 

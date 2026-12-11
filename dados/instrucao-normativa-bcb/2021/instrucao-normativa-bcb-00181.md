@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-181"
+id: "bcb:instrucao-normativa-bcb:181"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "181"
 titulo: "Instrução Normativa BCB N° 181"
-data_publicacao: "2021-10-28"
+data: "2021-10-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos e modelos de documentos necessários à instrução de pedidos de autorização relacionados a arranjos de pagamento integrantes do Sistema de Pagamentos Brasileiro (SPB)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=181"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-28"
 ementa: "Divulga procedimentos e modelos de documentos necessários à instrução de pedidos de autorização relacionados a arranjos de pagamento integrantes do Sistema de Pagamentos Brasileiro (SPB)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=181"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 181
 

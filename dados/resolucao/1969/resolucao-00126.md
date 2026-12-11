@@ -1,15 +1,20 @@
 ---
-id: "resolucao-126"
+id: "bcb:resolucao:126"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "126"
 titulo: "Resolução Nº 126"
-data_publicacao: "1969-10-17"
+data: "1969-10-17"
 orgao: "Banco Central do Brasil"
+resumo: "INDUSTRIALIZACAO DE CACAU EM AMENDOAS PARA EXPORTACAO EM FORMA DE DERIVADOS (MANTEIGA, TORTA E PO) - ISENCAO DA QUOTA DE CONTRIBUICAO CAMBIAL DE 5% SOBRE AS EXPORTACOES DE DERIVADOS DE CACAU EQUIVALENTE A 250000 SACOS DE AMENDOAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=126"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1969-10-17"
 ementa: "INDUSTRIALIZACAO DE CACAU EM AMENDOAS PARA EXPORTACAO EM FORMA DE DERIVADOS (MANTEIGA, TORTA E PO) - ISENCAO DA QUOTA DE CONTRIBUICAO CAMBIAL DE 5% SOBRE AS EXPORTACOES DE DERIVADOS DE CACAU EQUIVALENTE A 250000 SACOS DE AMENDOAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=126"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 126
 

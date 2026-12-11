@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13593"
+id: "bcb:comunicado:13593"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13593"
 titulo: "COMUNICADO N. 013593"
-data_publicacao: "2005-08-03"
+data: "2005-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Credito Rural de Frutal Ltda. - Sicoob Credicofruf, em transformação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13593"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-08-03"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Credito Rural de Frutal Ltda. - Sicoob Credicofruf, em transformação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13593"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013593
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1021"
+id: "bcb:resolucao:1021"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1021"
 titulo: "Resolução Nº 1.021"
-data_publicacao: "1985-06-05"
+data: "1985-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "RESOLUCOES 526 E 527, AMBAS DE 20/03/79 - APERFEICOAMENTO DAS NORMAS PARA O EXERCICIO DE CARGOS DE ADMINISTRACAO EM INSTITUICOES FINANCEIRAS E DEMAIS ENTIDADES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1021"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-06-05"
 ementa: "RESOLUCOES 526 E 527, AMBAS DE 20/03/79 - APERFEICOAMENTO DAS NORMAS PARA O EXERCICIO DE CARGOS DE ADMINISTRACAO EM INSTITUICOES FINANCEIRAS E DEMAIS ENTIDADES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1021"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.021
 

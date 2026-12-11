@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36473"
+id: "bcb:comunicado:36473"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36473"
 titulo: "Comunicado N° 36.473"
-data_publicacao: "2020-12-03"
+data: "2020-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 04/01/2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36473"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-03"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 04/01/2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36473"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.473
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3757"
+id: "bcb:circular:3757"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3757"
 titulo: "Circular Nº 3.757"
-data_publicacao: "2015-05-28"
+data: "2015-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.093, de 1º de março de 2002, que trata do encaixe obrigatório sobre recursos de depósitos de poupança."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3757"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-28"
 ementa: "Altera a Circular nº 3.093, de 1º de março de 2002, que trata do encaixe obrigatório sobre recursos de depósitos de poupança."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3757"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.757
 

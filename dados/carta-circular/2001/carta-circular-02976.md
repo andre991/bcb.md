@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2976"
+id: "bcb:carta-circular:2976"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2976"
 titulo: "Carta Circular Nº 2.976"
-data_publicacao: "2001-09-17"
+data: "2001-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da identificacao e do registro de emissoes de instrumentos de transferencia de recursos, de que trata a Circular 3.030, de 2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2976"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-09-17"
 ementa: "Esclarece acerca da identificacao e do registro de emissoes de instrumentos de transferencia de recursos, de que trata a Circular 3.030, de 2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2976"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.976
 

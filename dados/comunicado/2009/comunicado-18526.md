@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18526"
+id: "bcb:comunicado:18526"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18526"
 titulo: "COMUNICADO N. 018526"
-data_publicacao: "2009-06-01"
+data: "2009-06-01"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18526"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-01"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18526"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018526
 

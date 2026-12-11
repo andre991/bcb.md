@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2379"
+id: "bcb:carta-circular:2379"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2379"
 titulo: "Carta Circular Nº 2.379"
-data_publicacao: "1993-07-12"
+data: "1993-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O COSIF PARA EFEITO DE CONTABILIZACAO DE OPERACOES REALIZADAS NOS MERCADOS A TERMO, FUTURO E DE OPCOES COM ACOES, OUTROS ATIVOS FINANCEIROS E MERCADORIAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2379"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-12"
 ementa: "ALTERA O COSIF PARA EFEITO DE CONTABILIZACAO DE OPERACOES REALIZADAS NOS MERCADOS A TERMO, FUTURO E DE OPCOES COM ACOES, OUTROS ATIVOS FINANCEIROS E MERCADORIAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2379"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.379
 

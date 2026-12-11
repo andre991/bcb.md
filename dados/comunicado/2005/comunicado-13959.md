@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13959"
+id: "bcb:comunicado:13959"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13959"
 titulo: "COMUNICADO N. 013959"
-data_publicacao: "2005-12-13"
+data: "2005-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Fator S/A - Corretora de Valores"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13959"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-12-13"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Fator S/A - Corretora de Valores"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13959"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013959
 

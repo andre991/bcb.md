@@ -1,15 +1,20 @@
 ---
-id: "circular-2641"
+id: "bcb:circular:2641"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2641"
 titulo: "Circular Nº 2.641"
-data_publicacao: "1995-11-29"
+data: "1995-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Faculta a formação de grupos de consórcio referenciados em eletrodomésticos e eletroeletrônicos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2641"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-11-29"
 ementa: "Faculta a formação de grupos de consórcio referenciados em eletrodomésticos e eletroeletrônicos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2641"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.641
 

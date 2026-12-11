@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-459"
+id: "bcb:ato-de-diretor:459"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "459"
 titulo: "Ato-de-Diretor Nº 459"
-data_publicacao: "2012-08-06"
+data: "2012-08-06"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa e nomeia membro da Comissão de Inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=459"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-06"
 ementa: "Dispensa e nomeia membro da Comissão de Inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=459"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato-de-Diretor Nº 459
 

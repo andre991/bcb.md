@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44424"
+id: "bcb:comunicado:44424"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44424"
 titulo: "Comunicado N° 44.424"
-data_publicacao: "2025-12-19"
+data: "2025-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica procedimentos e prazos para a versão 5.12, ordinária, do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44424"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-19"
 ementa: "Comunica procedimentos e prazos para a versão 5.12, ordinária, do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44424"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.424
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2008"
+id: "bcb:resolucao:2008"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2008"
 titulo: "Resolução Nº 2.008"
-data_publicacao: "1993-07-28"
+data: "1993-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "REDEFINE REGRAS PARA O CONTINGENCIAMENTO DE CRÉDITO AO SETOR PÚBLICO E AUTORIZA A CRIAÇÃO DE SISTEMA DE REGISTRO DE OPERAÇÕES COM O SETOR PÚBLICO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2008"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-28"
 ementa: "REDEFINE REGRAS PARA O CONTINGENCIAMENTO DE CRÉDITO AO SETOR PÚBLICO E AUTORIZA A CRIAÇÃO DE SISTEMA DE REGISTRO DE OPERAÇÕES COM O SETOR PÚBLICO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2008"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.008
 

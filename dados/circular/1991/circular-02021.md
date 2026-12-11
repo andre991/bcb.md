@@ -1,15 +1,20 @@
 ---
-id: "circular-2021"
+id: "bcb:circular:2021"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2021"
 titulo: "Circular Nº 2.021"
-data_publicacao: "1991-08-22"
+data: "1991-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECIMENTO DE NORMAS RELACIONADAS COM A INSTRUCAO DE PROCESSOS RELATIVOS A ADMINISTRACAO DE CONSORCIO - SIMPLIFICACAO DE PROCEDIMENTOS PARA O PROCESSO DE AUTORIZACAO PARA ADMINISTRACAO DE GRUPOS DE CONSORCIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2021"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-22"
 ementa: "ESTABELECIMENTO DE NORMAS RELACIONADAS COM A INSTRUCAO DE PROCESSOS RELATIVOS A ADMINISTRACAO DE CONSORCIO - SIMPLIFICACAO DE PROCEDIMENTOS PARA O PROCESSO DE AUTORIZACAO PARA ADMINISTRACAO DE GRUPOS DE CONSORCIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2021"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.021
 

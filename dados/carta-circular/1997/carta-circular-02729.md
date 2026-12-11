@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2729"
+id: "bcb:carta-circular:2729"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2729"
 titulo: "Carta Circular Nº 2.729"
-data_publicacao: "1997-04-09"
+data: "1997-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relacao de municipios dos Estados do Mato Grosso do Sul e Parana para os efeitos do zoneamento agricola de trigo, de que trata a Resolucao n. 2.370, de 03.04.97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2729"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-04-09"
 ementa: "Divulga relacao de municipios dos Estados do Mato Grosso do Sul e Parana para os efeitos do zoneamento agricola de trigo, de que trata a Resolucao n. 2.370, de 03.04.97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2729"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.729
 

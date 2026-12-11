@@ -1,15 +1,20 @@
 ---
-id: "circular-1105"
+id: "bcb:circular:1105"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1105"
 titulo: "Circular Nº 1.105"
-data_publicacao: "1987-01-08"
+data: "1987-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUICOES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL - HOMOLOGACAO PREVIA DOS NOMES ELEITOS OU NOMEADOS PARA INVESTIDURA EM CARGOS DE ORGAOS ESTATUTARIOS DAS INSTITUICOES FINANCEIRAS E DEMAIS ENTIDADES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL - NORMAS E ESCLARECIMENTOS COMPLEMENTARES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1105"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-01-08"
 ementa: "INSTITUICOES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL - HOMOLOGACAO PREVIA DOS NOMES ELEITOS OU NOMEADOS PARA INVESTIDURA EM CARGOS DE ORGAOS ESTATUTARIOS DAS INSTITUICOES FINANCEIRAS E DEMAIS ENTIDADES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL - NORMAS E ESCLARECIMENTOS COMPLEMENTARES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1105"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.105
 

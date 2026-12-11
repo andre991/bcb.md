@@ -1,15 +1,20 @@
 ---
-id: "circular-2455"
+id: "bcb:circular:2455"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2455"
 titulo: "Circular Nº 2.455"
-data_publicacao: "1994-07-27"
+data: "1994-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUI LINHA DE CRÉDITO DE LIQUIDEZ COM BASE EM TÍTULOS PÚBLICOS OU PRIVADOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2455"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-27"
 ementa: "INSTITUI LINHA DE CRÉDITO DE LIQUIDEZ COM BASE EM TÍTULOS PÚBLICOS OU PRIVADOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2455"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.455
 

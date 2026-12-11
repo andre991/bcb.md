@@ -1,15 +1,20 @@
 ---
-id: "circular-2286"
+id: "bcb:circular:2286"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2286"
 titulo: "Circular Nº 2.286"
-data_publicacao: "1993-03-10"
+data: "1993-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a remessa de informações diárias ao Banco Central do Brasil - depósitos judiciais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2286"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-03-10"
 ementa: "Dispõe sobre a remessa de informações diárias ao Banco Central do Brasil - depósitos judiciais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2286"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.286
 

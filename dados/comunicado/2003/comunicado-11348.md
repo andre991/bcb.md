@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11348"
+id: "bcb:comunicado:11348"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11348"
 titulo: "COMUNICADO N. 011348"
-data_publicacao: "2003-08-27"
+data: "2003-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Unibanco - União de Bancos Brasileiros S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11348"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-08-27"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Unibanco - União de Bancos Brasileiros S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11348"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011348
 

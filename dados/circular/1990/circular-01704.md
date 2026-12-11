@@ -1,15 +1,20 @@
 ---
-id: "circular-1704"
+id: "bcb:circular:1704"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1704"
 titulo: "Circular Nº 1.704"
-data_publicacao: "1990-05-02"
+data: "1990-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - CONVERSAO EM CRUZEIROS DE RECURSOS EM CRUZADOS NOVOS DE TITULARIDADE DE PESSOAS COM IDADE SUPERIOR A 65 ANOS, ISENTAS DO IMPOSTO DE RENDA NA FONTE - PROCEDIMENTOS OPERACIONAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1704"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-02"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - CONVERSAO EM CRUZEIROS DE RECURSOS EM CRUZADOS NOVOS DE TITULARIDADE DE PESSOAS COM IDADE SUPERIOR A 65 ANOS, ISENTAS DO IMPOSTO DE RENDA NA FONTE - PROCEDIMENTOS OPERACIONAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1704"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.704
 

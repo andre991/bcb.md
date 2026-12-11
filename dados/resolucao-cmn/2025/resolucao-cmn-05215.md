@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5215"
+id: "bcb:resolucao-cmn:5215"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5215"
 titulo: "Resolução CMN N° 5.215"
-data_publicacao: "2025-05-22"
+data: "2025-05-22"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 4.410, de 28 de maio de 2015, que dispõe sobre a Letra de Crédito Imobiliário – LCI, e a Resolução CMN nº 5.006, de 24 de março de 2022, que dispõe sobre a Letra de Crédito do Agronegócio – LCA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5215"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-05-22"
 ementa: "Altera a Resolução nº 4.410, de 28 de maio de 2015, que dispõe sobre a Letra de Crédito Imobiliário – LCI, e a Resolução CMN nº 5.006, de 24 de março de 2022, que dispõe sobre a Letra de Crédito do Agronegócio – LCA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5215"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.215
 

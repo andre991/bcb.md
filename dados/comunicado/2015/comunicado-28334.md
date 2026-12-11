@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28334"
+id: "bcb:comunicado:28334"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28334"
 titulo: "Comunicado Nº 28.334"
-data_publicacao: "2015-08-21"
+data: "2015-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a correta identificação dos recursos que lastreiam as operações de crédito rural, quando do cadastramento das operações no Sistema de Operações do Crédito Rural e do Proagro - Sicor."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28334"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-08-21"
 ementa: "Esclarece sobre a correta identificação dos recursos que lastreiam as operações de crédito rural, quando do cadastramento das operações no Sistema de Operações do Crédito Rural e do Proagro - Sicor."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28334"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.334
 

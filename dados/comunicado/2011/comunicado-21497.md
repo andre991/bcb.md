@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21497"
+id: "bcb:comunicado:21497"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21497"
 titulo: "COMUNICADO N. 021497"
-data_publicacao: "2011-09-16"
+data: "2011-09-16"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Ca- tálogo de Mensagens e de Arquivos da RSFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21497"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-16"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Ca- tálogo de Mensagens e de Arquivos da RSFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21497"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021497
 

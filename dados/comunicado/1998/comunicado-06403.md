@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6403"
+id: "bcb:comunicado:6403"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6403"
 titulo: "COMUNICADO N. 006403"
-data_publicacao: "1998-10-02"
+data: "1998-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes ao dia 1 de outubro de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6403"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-10-02"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes ao dia 1 de outubro de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6403"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006403
 

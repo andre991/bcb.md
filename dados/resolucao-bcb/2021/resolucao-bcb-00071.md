@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-71"
+id: "bcb:resolucao-bcb:71"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "71"
 titulo: "Resolução BCB N° 71"
-data_publicacao: "2021-02-11"
+data: "2021-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "Constitui o Comitê de Gestão Estratégica do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=71"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-02-11"
 ementa: "Constitui o Comitê de Gestão Estratégica do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=71"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 71
 

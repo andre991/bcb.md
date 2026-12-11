@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8082"
+id: "bcb:comunicado:8082"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8082"
 titulo: "COMUNICADO N. 008082"
-data_publicacao: "2000-12-15"
+data: "2000-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A REALIZACAO DE LEILAO DE VENDA A TERMO CONJUGADO COM LEILAO DE COMPRA A TERMO DE MOEDA ESTRANGEIRA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8082"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-15"
 ementa: "DIVULGA A REALIZACAO DE LEILAO DE VENDA A TERMO CONJUGADO COM LEILAO DE COMPRA A TERMO DE MOEDA ESTRANGEIRA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8082"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008082
 

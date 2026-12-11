@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-59"
+id: "bcb:ato-de-diretor:59"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "59"
 titulo: "ATO-DE-DIRETOR N. 000059"
-data_publicacao: "1997-09-17"
+data: "1997-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO nas empresas BANCO PORTO SEGURO S.A. (CGC n. 62.153.721/0001-99) e VALOR CORRETORA DE CAMBIO TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 62.065.578/0001-83), ambas em liquidacao extrajudicial, com sede em Sao Paulo (SP) e Salvador (BA), respectivamente, COMISSAO composta pelo Sr. CARLOS AUGUSTO DOS SANTOS FAIAS (matricula n. 1.777.444-6), na funcao de Presidente, e pelos Srs. JOAO BATISTA DE BRITO (matricula n. 4.775.042-1) e SONIA MARIA DO CARMO (matricula n. 9.194.964-5), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=59"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-17"
 ementa: "nomear, para proceder a INQUERITO nas empresas BANCO PORTO SEGURO S.A. (CGC n. 62.153.721/0001-99) e VALOR CORRETORA DE CAMBIO TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 62.065.578/0001-83), ambas em liquidacao extrajudicial, com sede em Sao Paulo (SP) e Salvador (BA), respectivamente, COMISSAO composta pelo Sr. CARLOS AUGUSTO DOS SANTOS FAIAS (matricula n. 1.777.444-6), na funcao de Presidente, e pelos Srs. JOAO BATISTA DE BRITO (matricula n. 4.775.042-1) e SONIA MARIA DO CARMO (matricula n. 9.194.964-5), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=59"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000059
 

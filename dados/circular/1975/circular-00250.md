@@ -1,15 +1,20 @@
 ---
-id: "circular-250"
+id: "bcb:circular:250"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "250"
 titulo: "Circular Nº 250"
-data_publicacao: "1975-04-29"
+data: "1975-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica que as recomendações contidas na Circular nº 243/74, que baixa normas sobre a concessão de crédito rural em terras localizadas na Amazônia legal, ficam sobrestadas até a expedição de novas instruções."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=250"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-04-29"
 ementa: "Comunica que as recomendações contidas na Circular nº 243/74, que baixa normas sobre a concessão de crédito rural em terras localizadas na Amazônia legal, ficam sobrestadas até a expedição de novas instruções."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=250"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 250
 

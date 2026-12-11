@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2727"
+id: "bcb:carta-circular:2727"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2727"
 titulo: "Carta Circular Nº 2.727"
-data_publicacao: "1997-03-26"
+data: "1997-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Resolucao n. 2.303, de 25.07.96 Tarifas Bancarias Estabelece novas informacoes a serem remetidas ao Banco Central pelas instituicoes financeiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2727"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-03-26"
 ementa: "Resolucao n. 2.303, de 25.07.96 Tarifas Bancarias Estabelece novas informacoes a serem remetidas ao Banco Central pelas instituicoes financeiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2727"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.727
 

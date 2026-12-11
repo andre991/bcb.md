@@ -1,15 +1,20 @@
 ---
-id: "resolucao-231"
+id: "bcb:resolucao:231"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "231"
 titulo: "Resolução Nº 231"
-data_publicacao: "1972-09-01"
+data: "1972-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "BOLSA DE VALORES E SOCIEDADES CORRETORAS - FIXACAO DE CAPITAL MINIMO, ABERTURA DE DEPENDENCIAS, PROPOE A ATUALIZACAO DOS NIVEIS MINIMOS DE CAPITAL INTEGRALIZADO, DETERMINA O NUMERO MINIMO DE SOCIOS DAS BOLSAS DE VALORES, AUTORIZA A CONSTITUICAO DA BOLSA DE VALORES DE BRASILIA (DF), REVOGACAO DO ARTIGO 38 DO REGULAMENTO ANEXO A RESOLUCAO 39, DE 20/10/66, VER VOTO CMN 163/71 E VOTO BCB 229/72."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=231"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-09-01"
 ementa: "BOLSA DE VALORES E SOCIEDADES CORRETORAS - FIXACAO DE CAPITAL MINIMO, ABERTURA DE DEPENDENCIAS, PROPOE A ATUALIZACAO DOS NIVEIS MINIMOS DE CAPITAL INTEGRALIZADO, DETERMINA O NUMERO MINIMO DE SOCIOS DAS BOLSAS DE VALORES, AUTORIZA A CONSTITUICAO DA BOLSA DE VALORES DE BRASILIA (DF), REVOGACAO DO ARTIGO 38 DO REGULAMENTO ANEXO A RESOLUCAO 39, DE 20/10/66, VER VOTO CMN 163/71 E VOTO BCB 229/72."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=231"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 231
 

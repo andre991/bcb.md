@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3441"
+id: "bcb:resolucao:3441"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3441"
 titulo: "Resolução Nº 3.441"
-data_publicacao: "2007-02-28"
+data: "2007-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a análise, pela Comissão de Valores Mobiliários, de pleitos relativos a emissões de valores mobiliários no mercado brasileiro por organismos financeiros multilaterais autorizados a captar recursos no Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3441"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-02-28"
 ementa: "Dispõe sobre a análise, pela Comissão de Valores Mobiliários, de pleitos relativos a emissões de valores mobiliários no mercado brasileiro por organismos financeiros multilaterais autorizados a captar recursos no Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3441"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.441
 

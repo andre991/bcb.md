@@ -1,15 +1,20 @@
 ---
-id: "circular-383"
+id: "bcb:circular:383"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "383"
 titulo: "Circular Nº 383"
-data_publicacao: "1978-07-11"
+data: "1978-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "MANUAL DE NORMAS E INSTRUCOES - MNI - INCLUSAO DE ITEM NO TITULO BANCOS DE DESENVOLVIMENTO - 13."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=383"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-07-11"
 ementa: "MANUAL DE NORMAS E INSTRUCOES - MNI - INCLUSAO DE ITEM NO TITULO BANCOS DE DESENVOLVIMENTO - 13."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=383"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 383
 

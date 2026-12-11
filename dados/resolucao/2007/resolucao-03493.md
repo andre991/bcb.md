@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3493"
+id: "bcb:resolucao:3493"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3493"
 titulo: "Resolução Nº 3.493"
-data_publicacao: "2007-08-30"
+data: "2007-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Inclui entre os itens financiáveis pela Linha de Crédito de Investimento para Agregação de Renda à Atividade Rural (Pronaf Agroindústria) a integralização de cotas-partes vinculadas ao projeto a ser financiado."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3493"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-08-30"
 ementa: "Inclui entre os itens financiáveis pela Linha de Crédito de Investimento para Agregação de Renda à Atividade Rural (Pronaf Agroindústria) a integralização de cotas-partes vinculadas ao projeto a ser financiado."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3493"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.493
 

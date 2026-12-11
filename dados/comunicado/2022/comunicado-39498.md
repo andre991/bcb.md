@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39498"
+id: "bcb:comunicado:39498"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39498"
 titulo: "Comunicado N° 39.498"
-data_publicacao: "2022-12-05"
+data: "2022-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 2 de dezembro de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39498"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-12-05"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 2 de dezembro de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39498"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.498
 

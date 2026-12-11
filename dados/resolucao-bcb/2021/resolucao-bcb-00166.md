@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-166"
+id: "bcb:resolucao-bcb:166"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "166"
 titulo: "Resolução BCB N° 166"
-data_publicacao: "2021-11-24"
+data: "2021-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento anexo à Circular nº 4.027, de 12 de junho de 2020, que regulamenta o funcionamento do Sistema de Pagamentos Instantâneos (SPI) e da Conta Pagamentos Instantâneos (Conta PI) no Banco Central do Brasil, para dispor sobre a remuneração da Conta PI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=166"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-11-24"
 ementa: "Altera o Regulamento anexo à Circular nº 4.027, de 12 de junho de 2020, que regulamenta o funcionamento do Sistema de Pagamentos Instantâneos (SPI) e da Conta Pagamentos Instantâneos (Conta PI) no Banco Central do Brasil, para dispor sobre a remuneração da Conta PI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=166"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 166
 

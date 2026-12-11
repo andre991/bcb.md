@@ -1,15 +1,20 @@
 ---
-id: "circular-1121"
+id: "bcb:circular:1121"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1121"
 titulo: "Circular Nº 1.121"
-data_publicacao: "1987-01-30"
+data: "1987-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO BRASILEIRO DE FINANCIAMENTO - FASE III - FIXACAO DO LIMITE MENSAL DE US$100 MILHOES DO TETO PARA REEMPRESTIMOS AO SETOR PRIVADO, PARA OS MESES DE JANEIRO E FEVEREIRO DE 1987, DE RECURSOS DE DEPOSITOS CONSTITUIDOS NOS TERMOS DO ITEM I \"A\" DA RESOLUCAO 1189, DE 08/09/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1121"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-01-30"
 ementa: "PLANO BRASILEIRO DE FINANCIAMENTO - FASE III - FIXACAO DO LIMITE MENSAL DE US$100 MILHOES DO TETO PARA REEMPRESTIMOS AO SETOR PRIVADO, PARA OS MESES DE JANEIRO E FEVEREIRO DE 1987, DE RECURSOS DE DEPOSITOS CONSTITUIDOS NOS TERMOS DO ITEM I \"A\" DA RESOLUCAO 1189, DE 08/09/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1121"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.121
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9061"
+id: "bcb:comunicado:9061"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9061"
 titulo: "COMUNICADO N. 009061"
-data_publicacao: "2001-12-03"
+data: "2001-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco de Desenvolvimento do Espirito Santo S.A. _ Bandes"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9061"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-12-03"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco de Desenvolvimento do Espirito Santo S.A. _ Bandes"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9061"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009061
 

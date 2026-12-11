@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31158"
+id: "bcb:comunicado:31158"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31158"
 titulo: "Comunicado N° 31.158"
-data_publicacao: "2017-09-05"
+data: "2017-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Um Investimentos S.A. Corretora de Títulos e Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31158"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-09-05"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Um Investimentos S.A. Corretora de Títulos e Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31158"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.158
 

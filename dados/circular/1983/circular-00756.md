@@ -1,15 +1,20 @@
 ---
-id: "circular-756"
+id: "bcb:circular:756"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "756"
 titulo: "Circular Nº 756"
-data_publicacao: "1983-01-11"
+data: "1983-01-11"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - NORMAS COMPLEMENTARES AS RESOLUCOES 782 E 783, AMBAS DE 16/12/82 - LIMITE DE APLICACOES AO VALOR DA MEDIA DOS DEPOSITOS LIQUIDOS A VISTA DE INSTITUICOES FINANCEIRAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=756"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-01-11"
 ementa: "CREDITO RURAL - NORMAS COMPLEMENTARES AS RESOLUCOES 782 E 783, AMBAS DE 16/12/82 - LIMITE DE APLICACOES AO VALOR DA MEDIA DOS DEPOSITOS LIQUIDOS A VISTA DE INSTITUICOES FINANCEIRAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=756"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 756
 

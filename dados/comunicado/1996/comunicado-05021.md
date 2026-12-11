@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5021"
+id: "bcb:comunicado:5021"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5021"
 titulo: "COMUNICADO N. 005021"
-data_publicacao: "1996-02-27"
+data: "1996-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF referen- tes aos dias 24, 25 e 26 de fevereiro de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5021"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-27"
 ementa: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF referen- tes aos dias 24, 25 e 26 de fevereiro de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5021"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005021
 

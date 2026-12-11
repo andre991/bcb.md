@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-897"
+id: "bcb:ato-do-presidente:897"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "897"
 titulo: "ATO-PRESI N. 000897"
-data_publicacao: "2000-07-13"
+data: "2000-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "I _ decretar a liquidacao extrajudicial do BANCO HEXABANCO S.A. (CNPJ 47.206.529/0001-20), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=897"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-07-13"
 ementa: "I _ decretar a liquidacao extrajudicial do BANCO HEXABANCO S.A. (CNPJ 47.206.529/0001-20), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=897"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000897
 

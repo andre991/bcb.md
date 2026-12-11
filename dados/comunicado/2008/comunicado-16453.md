@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16453"
+id: "bcb:comunicado:16453"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16453"
 titulo: "COMUNICADO N. 016453"
-data_publicacao: "2008-01-23"
+data: "2008-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Fidis de Investimento S/A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16453"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-01-23"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Fidis de Investimento S/A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16453"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016453
 

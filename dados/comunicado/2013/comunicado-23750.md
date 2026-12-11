@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23750"
+id: "bcb:comunicado:23750"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23750"
 titulo: "Comunicado Nº 23.750"
-data_publicacao: "2013-04-11"
+data: "2013-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Santana S.A. - Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23750"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-11"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Santana S.A. - Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23750"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.750
 

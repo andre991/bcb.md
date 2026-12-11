@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30617"
+id: "bcb:comunicado:30617"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30617"
 titulo: "Comunicado N° 30.617"
-data_publicacao: "2017-04-11"
+data: "2017-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Cacique S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30617"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-04-11"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Cacique S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30617"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.617
 

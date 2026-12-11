@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43297"
+id: "bcb:comunicado:43297"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43297"
 titulo: "Comunicado N° 43.297"
-data_publicacao: "2025-06-09"
+data: "2025-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/07/2025"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43297"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-09"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/07/2025"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43297"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.297
 

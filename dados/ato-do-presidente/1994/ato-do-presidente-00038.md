@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-38"
+id: "bcb:ato-do-presidente:38"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "38"
 titulo: "ATO-PRESI N. 000038"
-data_publicacao: "1994-07-01"
+data: "1994-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. ANTONIO LUIZ MATIAS DA CUNHA das funcoes de interventor na PADRAO S.A. DISTRIBUIDORA DE TITULOS E VA- LORES MOBILIARIOS - Sob Intervencao, com sede na cidade do Rio de Ja- neiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=38"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-01"
 ementa: "I - dispensar o Sr. ANTONIO LUIZ MATIAS DA CUNHA das funcoes de interventor na PADRAO S.A. DISTRIBUIDORA DE TITULOS E VA- LORES MOBILIARIOS - Sob Intervencao, com sede na cidade do Rio de Ja- neiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=38"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000038
 

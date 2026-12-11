@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17034"
+id: "bcb:comunicado:17034"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17034"
 titulo: "COMUNICADO N. 017034"
-data_publicacao: "2008-06-23"
+data: "2008-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa Crédito de Livre Admissão de Associados do Litoral Catarinense - SICREDI LITORAL SC"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17034"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-06-23"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa Crédito de Livre Admissão de Associados do Litoral Catarinense - SICREDI LITORAL SC"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17034"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017034
 

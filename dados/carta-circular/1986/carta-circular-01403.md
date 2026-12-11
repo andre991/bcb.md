@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1403"
+id: "bcb:carta-circular:1403"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1403"
 titulo: "Carta Circular Nº 1.403"
-data_publicacao: "1986-05-02"
+data: "1986-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "ATUALIZA O MNI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1403"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-05-02"
 ementa: "ATUALIZA O MNI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1403"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.403
 

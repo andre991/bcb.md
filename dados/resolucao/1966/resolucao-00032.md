@@ -1,15 +1,20 @@
 ---
-id: "resolucao-32"
+id: "bcb:resolucao:32"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "32"
 titulo: "Resolução Nº 32"
-data_publicacao: "1966-07-30"
+data: "1966-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "NORMAS DISCIPLINADORAS DAS OPERACOES REALIZADAS PELAS SOCIEDADES DE CREDITO E FINANCIAMENTO E AS DO TIPO MISTO DE QUE RESULTE O ACEITE DE TITULOS CAMBIARIOS EMITIDOS PELAS FINANCIADAS - REVOGACAO DA INSTRUCAO SUMOC 251 E DAS RESOLUCOES 21, DE 15/03/66 E 28, DE 30/06/66."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=32"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-07-30"
 ementa: "NORMAS DISCIPLINADORAS DAS OPERACOES REALIZADAS PELAS SOCIEDADES DE CREDITO E FINANCIAMENTO E AS DO TIPO MISTO DE QUE RESULTE O ACEITE DE TITULOS CAMBIARIOS EMITIDOS PELAS FINANCIADAS - REVOGACAO DA INSTRUCAO SUMOC 251 E DAS RESOLUCOES 21, DE 15/03/66 E 28, DE 30/06/66."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=32"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 32
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43373"
+id: "bcb:comunicado:43373"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43373"
 titulo: "Comunicado N° 43.373"
-data_publicacao: "2025-06-23"
+data: "2025-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controlador de sociedade distribuidora de títulos e valores mobiliários, conforme consta do pedido autorização para funcionamento de 17 de junho de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43373"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-23"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controlador de sociedade distribuidora de títulos e valores mobiliários, conforme consta do pedido autorização para funcionamento de 17 de junho de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43373"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.373
 

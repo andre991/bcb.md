@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39784"
+id: "bcb:comunicado:39784"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39784"
 titulo: "Comunicado N° 39.784"
-data_publicacao: "2023-02-09"
+data: "2023-02-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 8 de fevereiro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39784"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-02-09"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 8 de fevereiro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39784"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.784
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14693"
+id: "bcb:comunicado:14693"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14693"
 titulo: "COMUNICADO N. 014693"
-data_publicacao: "2006-07-18"
+data: "2006-07-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Santander S.A., Banco Santander Brasil S.A., Banco Santander Meridional S.A., Banco do Estado de São Paulo S.A. - Banespa, Santander Distribuidora de Títulos e Valores Mobiliários Ltda, Santander Banespa Companhia de Arrendamento Mercantil, Santander Brasil Arrendamento MercantiL S.A. e Santander Banespa Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14693"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-07-18"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Santander S.A., Banco Santander Brasil S.A., Banco Santander Meridional S.A., Banco do Estado de São Paulo S.A. - Banespa, Santander Distribuidora de Títulos e Valores Mobiliários Ltda, Santander Banespa Companhia de Arrendamento Mercantil, Santander Brasil Arrendamento MercantiL S.A. e Santander Banespa Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14693"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014693
 

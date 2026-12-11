@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2433"
+id: "bcb:resolucao:2433"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2433"
 titulo: "Resolução Nº 2.433"
-data_publicacao: "1997-10-16"
+data: "1997-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre condições e procedimentos a serem observados com relação ao processo de alongamento de dívidas originárias de crédito rural, de que tratam a Lei nº 9.138, de 29.11.95, e normativos complementares."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2433"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-10-16"
 ementa: "Dispõe sobre condições e procedimentos a serem observados com relação ao processo de alongamento de dívidas originárias de crédito rural, de que tratam a Lei nº 9.138, de 29.11.95, e normativos complementares."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2433"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.433
 

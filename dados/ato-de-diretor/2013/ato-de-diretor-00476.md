@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-476"
+id: "bcb:ato-de-diretor:476"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "476"
 titulo: "Ato de Diretor Nº 476"
-data_publicacao: "2013-03-05"
+data: "2013-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "Nomeia membro da Comissão de Inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=476"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-05"
 ementa: "Nomeia membro da Comissão de Inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=476"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor Nº 476
 

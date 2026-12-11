@@ -1,15 +1,20 @@
 ---
-id: "circular-1935"
+id: "bcb:circular:1935"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1935"
 titulo: "Circular Nº 1.935"
-data_publicacao: "1991-04-11"
+data: "1991-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "DISPENSA AOS TITULOS DA DIVIDA PUBLICA DE EMISSAO DO ESTADO DO PARANA, INTEGRANTES DE CARTEIRA DE FUNDOS DE APLICACAO FINANCEIRA (FUNDAO), O TRATAMENTO PREVISTO NA CIRCULAR 1912, DE 06/03/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1935"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-11"
 ementa: "DISPENSA AOS TITULOS DA DIVIDA PUBLICA DE EMISSAO DO ESTADO DO PARANA, INTEGRANTES DE CARTEIRA DE FUNDOS DE APLICACAO FINANCEIRA (FUNDAO), O TRATAMENTO PREVISTO NA CIRCULAR 1912, DE 06/03/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1935"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.935
 

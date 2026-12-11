@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3359"
+id: "bcb:carta-circular:3359"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3359"
 titulo: "Carta Circular Nº 3.359"
-data_publicacao: "2008-12-16"
+data: "2008-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera desdobramentos de subgrupos, cria subtítulos contábeis e estabelece outras providências para registro de ajustes de avaliação patrimonial no Cosif."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3359"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-16"
 ementa: "Altera desdobramentos de subgrupos, cria subtítulos contábeis e estabelece outras providências para registro de ajustes de avaliação patrimonial no Cosif."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3359"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.359
 

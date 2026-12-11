@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2765"
+id: "bcb:resolucao:2765"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2765"
 titulo: "Resolução Nº 2.765"
-data_publicacao: "2000-08-10"
+data: "2000-08-10"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre condições e procedimentos a serem observados na renegociação de operações de crédito rural de miniprodutores e de pequenos produtores rurais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2765"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-08-10"
 ementa: "Dispõe sobre condições e procedimentos a serem observados na renegociação de operações de crédito rural de miniprodutores e de pequenos produtores rurais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2765"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.765
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-366"
+id: "bcb:circular:366"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "366"
 titulo: "Circular Nº 366"
-data_publicacao: "1978-02-27"
+data: "1978-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "ORCAMENTO MONETARIO PARA 1978 - REDUCAO DOS PERCENTUAIS DESTINADOS AO FINANCIAMENTO DE CUSTEIO DAS OPERACOES DE CREDITO RURAL. O CONSELHO APROVOU A SEGUNDA DAS ALTERNATIVAS VER VOTO CMN 018/78."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=366"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-02-27"
 ementa: "ORCAMENTO MONETARIO PARA 1978 - REDUCAO DOS PERCENTUAIS DESTINADOS AO FINANCIAMENTO DE CUSTEIO DAS OPERACOES DE CREDITO RURAL. O CONSELHO APROVOU A SEGUNDA DAS ALTERNATIVAS VER VOTO CMN 018/78."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=366"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 366
 

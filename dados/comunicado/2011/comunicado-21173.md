@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21173"
+id: "bcb:comunicado:21173"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21173"
 titulo: "COMUNICADO N. 021173"
-data_publicacao: "2011-06-15"
+data: "2011-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção e de participação do controle no Banco Geração Futuro de Investimento S.A. e Geração Futuro Corretora de Valores S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21173"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-15"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção e de participação do controle no Banco Geração Futuro de Investimento S.A. e Geração Futuro Corretora de Valores S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21173"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021173
 

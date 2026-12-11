@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6801"
+id: "bcb:comunicado:6801"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6801"
 titulo: "COMUNICADO N. 006801"
-data_publicacao: "1999-06-22"
+data: "1999-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O DESIMPEDIMENTO PARA PRESTAR SERVICOS PARA O PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA-PROAGRO, NA FORMA DO MCR 7-9-13."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6801"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-22"
 ementa: "COMUNICA O DESIMPEDIMENTO PARA PRESTAR SERVICOS PARA O PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA-PROAGRO, NA FORMA DO MCR 7-9-13."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6801"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006801
 

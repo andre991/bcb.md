@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2152"
+id: "bcb:comunicado:2152"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2152"
 titulo: "COMUNICADO N. 002152"
-data_publicacao: "1990-07-31"
+data: "1990-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "INFORMA AS TRANSACOES DO SISTEMA DE IN- FORMACOES BANCO CENTRAL (SISBACEN) DE- FINIDAS PARA A OPERACIONALIZACAO DE RE- MESSA DE INFORMACOES DE QUE TRATAM AS CIRCULARES N.S 1751, 1752 E 1753, DE 07/06/90."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2152"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-31"
 ementa: "INFORMA AS TRANSACOES DO SISTEMA DE IN- FORMACOES BANCO CENTRAL (SISBACEN) DE- FINIDAS PARA A OPERACIONALIZACAO DE RE- MESSA DE INFORMACOES DE QUE TRATAM AS CIRCULARES N.S 1751, 1752 E 1753, DE 07/06/90."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2152"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002152
 

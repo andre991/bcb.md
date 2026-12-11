@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1925"
+id: "bcb:resolucao:1925"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1925"
 titulo: "Resolução Nº 1.925"
-data_publicacao: "1992-05-05"
+data: "1992-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90 EXTINGUE O MECANISMO DE COMPENSAÇÃO CAMBIAL EM OURO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1925"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-05-05"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90 EXTINGUE O MECANISMO DE COMPENSAÇÃO CAMBIAL EM OURO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1925"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.925
 

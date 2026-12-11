@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-35"
+id: "bcb:instrucao-normativa-bcb:35"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "35"
 titulo: "Instrução Normativa BCB N° 35"
-data_publicacao: "2020-10-29"
+data: "2020-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 1.0 do Manual de Escopo de Dados e Serviços do Open Banking."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=35"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-29"
 ementa: "Divulga a versão 1.0 do Manual de Escopo de Dados e Serviços do Open Banking."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=35"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 35
 

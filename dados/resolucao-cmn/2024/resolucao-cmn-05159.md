@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5159"
+id: "bcb:resolucao-cmn:5159"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5159"
 titulo: "Resolução CMN N° 5.159"
-data_publicacao: "2024-07-24"
+data: "2024-07-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 5.050, de 25 de novembro de 2022, que dispõe sobre a organização e o funcionamento de sociedade de crédito direto e de sociedade de empréstimo entre pessoas e disciplina a realização de operações de empréstimo e de financiamento entre pessoas por meio de plataforma eletrônica."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5159"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-07-24"
 ementa: "Altera a Resolução CMN nº 5.050, de 25 de novembro de 2022, que dispõe sobre a organização e o funcionamento de sociedade de crédito direto e de sociedade de empréstimo entre pessoas e disciplina a realização de operações de empréstimo e de financiamento entre pessoas por meio de plataforma eletrônica."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5159"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.159
 

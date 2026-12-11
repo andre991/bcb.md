@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9474"
+id: "bcb:comunicado:9474"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9474"
 titulo: "COMUNICADO N. 009474"
-data_publicacao: "2002-05-06"
+data: "2002-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de representantes de instituicoes financeiras ou assemelhadas sediadas no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9474"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-06"
 ementa: "Divulga nomes de representantes de instituicoes financeiras ou assemelhadas sediadas no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9474"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009474
 

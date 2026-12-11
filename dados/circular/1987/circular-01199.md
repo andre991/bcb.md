@@ -1,15 +1,20 @@
 ---
-id: "circular-1199"
+id: "bcb:circular:1199"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1199"
 titulo: "Circular Nº 1.199"
-data_publicacao: "1987-06-30"
+data: "1987-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "OBRIGACAO DO TESOURO NACIONAL (OTN) - DIVULGACAO DO COEFICIENTE PARA ATUALIZACAO DO VALOR NOMINAL, NO MES DE JULHO DE 1987, CONFORME ESTABELECIDO NO ITEM V DA RESOLUCAO 1338, DE 15/06/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1199"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-06-30"
 ementa: "OBRIGACAO DO TESOURO NACIONAL (OTN) - DIVULGACAO DO COEFICIENTE PARA ATUALIZACAO DO VALOR NOMINAL, NO MES DE JULHO DE 1987, CONFORME ESTABELECIDO NO ITEM V DA RESOLUCAO 1338, DE 15/06/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1199"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.199
 

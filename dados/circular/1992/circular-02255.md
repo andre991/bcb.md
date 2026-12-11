@@ -1,15 +1,20 @@
 ---
-id: "circular-2255"
+id: "bcb:circular:2255"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2255"
 titulo: "Circular Nº 2.255"
-data_publicacao: "1992-12-09"
+data: "1992-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA AS NORMAS QUE REGULAMENTAM A CONSTITUIÇÃO E O FUNCIONAMENTO DE GRUPOS DE CONSÓRCIO REFERENCIADOS EM VEÍCULOS AUTOMOTORES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2255"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-12-09"
 ementa: "ALTERA AS NORMAS QUE REGULAMENTAM A CONSTITUIÇÃO E O FUNCIONAMENTO DE GRUPOS DE CONSÓRCIO REFERENCIADOS EM VEÍCULOS AUTOMOTORES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2255"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.255
 

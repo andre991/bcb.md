@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26549"
+id: "bcb:comunicado:26549"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26549"
 titulo: "Comunicado Nº 26.549"
-data_publicacao: "2014-10-06"
+data: "2014-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a atualização da relação dos decretos em vigor que tratam da execução, no território nacional, das Resoluções do Conselho de Segurança das Nações Unidas (CSNU)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26549"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-10-06"
 ementa: "Comunica a atualização da relação dos decretos em vigor que tratam da execução, no território nacional, das Resoluções do Conselho de Segurança das Nações Unidas (CSNU)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26549"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.549
 

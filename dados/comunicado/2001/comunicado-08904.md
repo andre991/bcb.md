@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8904"
+id: "bcb:comunicado:8904"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8904"
 titulo: "COMUNICADO N. 008904"
-data_publicacao: "2001-10-01"
+data: "2001-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica mensagens para teste no Sistema de Pagamentos Brasileiro no periodo de 01/10 a 05/10/2001"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8904"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-10-01"
 ementa: "Comunica mensagens para teste no Sistema de Pagamentos Brasileiro no periodo de 01/10 a 05/10/2001"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8904"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008904
 

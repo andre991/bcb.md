@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3878"
+id: "bcb:carta-circular:3878"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3878"
 titulo: "Carta Circular N° 3.878"
-data_publicacao: "2018-04-19"
+data: "2018-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Carta Circular nº 3.687, de 26 de dezembro de 2014, o Leiaute e as Instruções de Preenchimento do documento de código 2060 - Demonstrativo de Risco de Mercado (DRM)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3878"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-04-19"
 ementa: "Altera a Carta Circular nº 3.687, de 26 de dezembro de 2014, o Leiaute e as Instruções de Preenchimento do documento de código 2060 - Demonstrativo de Risco de Mercado (DRM)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3878"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.878
 

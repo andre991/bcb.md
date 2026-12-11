@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1251"
+id: "bcb:resolucao:1251"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1251"
 titulo: "Resolução Nº 1.251"
-data_publicacao: "1987-01-28"
+data: "1987-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES COMPROMISSADAS - HABILITACAO SIMULTANEA DE INSTITUICOES DO MESMO GRUPO, LIGADAS POR CONTROLE COMUM, DESDE QUE OS ACIONISTAS MINORITARIOS EXCLUSIVOS DE UMA DETENHAM UM PERCENTUAL MINIMO DE SEU CAPITAL VOTANTE FIXADO PELO BANCO CENTRAL DO BRASIL - ALTERACAO DO REGULAMENTO ANEXO A RESOLUCAO 1088, DE 30/01/1986."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1251"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-01-28"
 ementa: "OPERACOES COMPROMISSADAS - HABILITACAO SIMULTANEA DE INSTITUICOES DO MESMO GRUPO, LIGADAS POR CONTROLE COMUM, DESDE QUE OS ACIONISTAS MINORITARIOS EXCLUSIVOS DE UMA DETENHAM UM PERCENTUAL MINIMO DE SEU CAPITAL VOTANTE FIXADO PELO BANCO CENTRAL DO BRASIL - ALTERACAO DO REGULAMENTO ANEXO A RESOLUCAO 1088, DE 30/01/1986."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1251"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.251
 

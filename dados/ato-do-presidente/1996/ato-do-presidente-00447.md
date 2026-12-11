@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-447"
+id: "bcb:ato-do-presidente:447"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "447"
 titulo: "ATO-PRESI N. 000447"
-data_publicacao: "1996-01-02"
+data: "1996-01-02"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO nas empresas BANCO INVESTCORP S.A. (CGC n. 76.642.859/0001-66) e INVESTCORP DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 73.731.598/0001-62), ambas em li- quidacao extrajudicial e com sede no Rio de Janeiro (RJ), COMISSAO composta pela Sra. IZABELLA FLEGNER LEITE (matricula n. 4.540.685-5), na funcao de Presidente, e pelos Srs. JOAO DE ALMEIDA MARTINS (matri- cula n. 4.724.698-7) e MARIA FRANCISCA TERESA LIMA DONDA NAZARETH (matricula n. 6.845.045-1), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=447"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-02"
 ementa: "nomear, para proceder a INQUERITO nas empresas BANCO INVESTCORP S.A. (CGC n. 76.642.859/0001-66) e INVESTCORP DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 73.731.598/0001-62), ambas em li- quidacao extrajudicial e com sede no Rio de Janeiro (RJ), COMISSAO composta pela Sra. IZABELLA FLEGNER LEITE (matricula n. 4.540.685-5), na funcao de Presidente, e pelos Srs. JOAO DE ALMEIDA MARTINS (matri- cula n. 4.724.698-7) e MARIA FRANCISCA TERESA LIMA DONDA NAZARETH (matricula n. 6.845.045-1), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=447"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000447
 

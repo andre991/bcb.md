@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-334"
+id: "bcb:resolucao-bcb:334"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "334"
 titulo: "Resolução BCB N° 334"
-data_publicacao: "2023-08-16"
+data: "2023-08-16"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece requisitos mínimos e ajustes prudenciais a serem observados por conglomerado prudencial classificado como Tipo 3 no processo de apreçamento de instrumentos financeiros avaliados pelo valor de mercado."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=334"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-08-16"
 ementa: "Estabelece requisitos mínimos e ajustes prudenciais a serem observados por conglomerado prudencial classificado como Tipo 3 no processo de apreçamento de instrumentos financeiros avaliados pelo valor de mercado."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=334"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 334
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8127"
+id: "bcb:comunicado:8127"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8127"
 titulo: "COMUNICADO N. 008127"
-data_publicacao: "2001-01-08"
+data: "2001-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financeiras e Bolsas de Valores solicitacao do Diretor Fiscal nomeado pela Agencia Nacional de Saude Suplementar, na empresa SAUDE UNI- COR ASSISTENCIA MEDICA LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8127"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-01-08"
 ementa: "Transmite as Instituicoes Financeiras e Bolsas de Valores solicitacao do Diretor Fiscal nomeado pela Agencia Nacional de Saude Suplementar, na empresa SAUDE UNI- COR ASSISTENCIA MEDICA LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8127"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008127
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-495"
+id: "bcb:instrucao-normativa-bcb:495"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "495"
 titulo: "Instrução Normativa BCB N° 495"
-data_publicacao: "2024-07-26"
+data: "2024-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 428, de 1º de dezembro de 2023, que define as rubricas contábeis do grupo Compensação Ativa do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif) para utilização pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=495"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-07-26"
 ementa: "Altera a Instrução Normativa BCB nº 428, de 1º de dezembro de 2023, que define as rubricas contábeis do grupo Compensação Ativa do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif) para utilização pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=495"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 495
 

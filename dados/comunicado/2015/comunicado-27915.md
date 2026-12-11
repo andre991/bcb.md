@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27915"
+id: "bcb:comunicado:27915"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27915"
 titulo: "Comunicado Nº 27.915"
-data_publicacao: "2015-05-22"
+data: "2015-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da VOUPAR ADMINISTRADORA DE CONSÓRCIOS LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27915"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-22"
 ementa: "Divulga Declaração de Propósito de responsabilidade da VOUPAR ADMINISTRADORA DE CONSÓRCIOS LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27915"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.915
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22599"
+id: "bcb:comunicado:22599"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22599"
 titulo: "Comunicado Nº 22.599"
-data_publicacao: "2012-06-08"
+data: "2012-06-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22599"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-08"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22599"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.599
 

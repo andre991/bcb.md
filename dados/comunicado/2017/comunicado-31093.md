@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31093"
+id: "bcb:comunicado:31093"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31093"
 titulo: "Comunicado N° 31.093"
-data_publicacao: "2017-08-16"
+data: "2017-08-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Easynvest Título Corretora de Valores S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31093"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-08-16"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Easynvest Título Corretora de Valores S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31093"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.093
 

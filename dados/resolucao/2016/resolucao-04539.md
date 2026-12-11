@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4539"
+id: "bcb:resolucao:4539"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4539"
 titulo: "Resolução N° 4.539"
-data_publicacao: "2016-11-24"
+data: "2016-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre princípios e política institucional de relacionamento com clientes e usuários de produtos e de serviços financeiros."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4539"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-11-24"
 ementa: "Dispõe sobre princípios e política institucional de relacionamento com clientes e usuários de produtos e de serviços financeiros."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4539"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.539
 

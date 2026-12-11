@@ -1,15 +1,20 @@
 ---
-id: "circular-125"
+id: "bcb:circular:125"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "125"
 titulo: "Circular Nº 125"
-data_publicacao: "1969-02-27"
+data: "1969-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "COMPLEMENTACAO DAS NORMAS PARA APLICACAO DOS RECURSOS DESTINADOS AO CREDITO RURAL, NA FORMA DA RESOLUCAO 69, DE 22/09/67 - ESCLARECIMENTOS E RECOMENDACOES QUE DEVERAO SER CONSIDERADOS PARA EFEITO DE SUA EXECUCAO E PREECHIMENTO DOS MAPAS, TENDO EM VISTA DECISAO DA DIRETORIA, EM SESSAO DE 18/12/68."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=125"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1969-02-27"
 ementa: "COMPLEMENTACAO DAS NORMAS PARA APLICACAO DOS RECURSOS DESTINADOS AO CREDITO RURAL, NA FORMA DA RESOLUCAO 69, DE 22/09/67 - ESCLARECIMENTOS E RECOMENDACOES QUE DEVERAO SER CONSIDERADOS PARA EFEITO DE SUA EXECUCAO E PREECHIMENTO DOS MAPAS, TENDO EM VISTA DECISAO DA DIRETORIA, EM SESSAO DE 18/12/68."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=125"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 125
 

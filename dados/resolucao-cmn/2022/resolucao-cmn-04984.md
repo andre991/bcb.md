@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4984"
+id: "bcb:resolucao-cmn:4984"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4984"
 titulo: "Resolução CMN N° 4.984"
-data_publicacao: "2022-02-17"
+data: "2022-02-17"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a certificação de empregados das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4984"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-02-17"
 ementa: "Dispõe sobre a certificação de empregados das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4984"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.984
 

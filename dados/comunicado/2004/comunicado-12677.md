@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12677"
+id: "bcb:comunicado:12677"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12677"
 titulo: "COMUNICADO N. 012677"
-data_publicacao: "2004-11-18"
+data: "2004-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica o início da fase de produção assistida da funcionalidade de con- sulta às informações do cliente no Sistema de Informações de Crédito do Banco Central - SCR, via WebService."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12677"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-11-18"
 ementa: "Comunica o início da fase de produção assistida da funcionalidade de con- sulta às informações do cliente no Sistema de Informações de Crédito do Banco Central - SCR, via WebService."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12677"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012677
 

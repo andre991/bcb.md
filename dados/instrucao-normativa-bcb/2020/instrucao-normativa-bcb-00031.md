@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-31"
+id: "bcb:instrucao-normativa-bcb:31"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "31"
 titulo: "Instrução Normativa BCB N° 31"
-data_publicacao: "2020-10-26"
+data: "2020-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos a serem observados no fornecimento de informações acerca da composição societária das instituições financeiras e das demais instituições autorizadas a funcionar pelo Banco Central do Brasil, de que trata a Resolução BCB nº 23, de 20 de outubro de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=31"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-26"
 ementa: "Estabelece os procedimentos a serem observados no fornecimento de informações acerca da composição societária das instituições financeiras e das demais instituições autorizadas a funcionar pelo Banco Central do Brasil, de que trata a Resolução BCB nº 23, de 20 de outubro de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=31"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 31
 

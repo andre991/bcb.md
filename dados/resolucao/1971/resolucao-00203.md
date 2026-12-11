@@ -1,15 +1,20 @@
 ---
-id: "resolucao-203"
+id: "bcb:resolucao:203"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "203"
 titulo: "Resolução Nº 203"
-data_publicacao: "1971-12-20"
+data: "1971-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUI REGISTRO NACIONAL EM BOLSA DE VALORES DE TITULOS E VALORES IMOBILIARIOS, PERMITINDO A NEGOCIACAO EM AMBITO NACIONAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=203"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-12-20"
 ementa: "INSTITUI REGISTRO NACIONAL EM BOLSA DE VALORES DE TITULOS E VALORES IMOBILIARIOS, PERMITINDO A NEGOCIACAO EM AMBITO NACIONAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=203"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 203
 

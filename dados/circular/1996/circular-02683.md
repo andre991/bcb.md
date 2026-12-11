@@ -1,15 +1,20 @@
 ---
-id: "circular-2683"
+id: "bcb:circular:2683"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2683"
 titulo: "Circular Nº 2.683"
-data_publicacao: "1996-05-09"
+data: "1996-05-09"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre os prazos de financiamento de usuários de cartões de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2683"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-05-09"
 ementa: "Esclarece sobre os prazos de financiamento de usuários de cartões de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2683"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.683
 

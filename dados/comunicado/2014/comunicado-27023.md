@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27023"
+id: "bcb:comunicado:27023"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27023"
 titulo: "Comunicado Nº 27.023"
-data_publicacao: "2014-12-30"
+data: "2014-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Estende o programa de leilões de swap cambial e de venda de dólares com compromisso de recompra estabelecido pelo Comunicado nº 26.041, de 24 de junho de 2014."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27023"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-30"
 ementa: "Estende o programa de leilões de swap cambial e de venda de dólares com compromisso de recompra estabelecido pelo Comunicado nº 26.041, de 24 de junho de 2014."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27023"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.023
 

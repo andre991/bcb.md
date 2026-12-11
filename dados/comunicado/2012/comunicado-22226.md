@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22226"
+id: "bcb:comunicado:22226"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22226"
 titulo: "Comunicado Nº 22.226"
-data_publicacao: "2012-04-02"
+data: "2012-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão Satelforte de Goiânia e Entorno Ltda"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22226"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-02"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão Satelforte de Goiânia e Entorno Ltda"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22226"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.226
 

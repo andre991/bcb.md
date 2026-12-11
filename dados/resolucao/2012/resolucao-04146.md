@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4146"
+id: "bcb:resolucao:4146"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4146"
 titulo: "Resolução Nº 4.146"
-data_publicacao: "2012-10-25"
+data: "2012-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o inciso X do art. 1º da Resolução nº 4.126, de 23 de agosto de 2012, que autoriza a composição de dívidas de produtores rurais de maçã."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4146"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-10-25"
 ementa: "Altera o inciso X do art. 1º da Resolução nº 4.126, de 23 de agosto de 2012, que autoriza a composição de dívidas de produtores rurais de maçã."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4146"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.146
 

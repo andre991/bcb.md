@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-696"
+id: "bcb:ato-de-diretor:696"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "696"
 titulo: "Ato de Diretor N° 696"
-data_publicacao: "2026-03-13"
+data: "2026-03-13"
 orgao: "Banco Central do Brasil"
+resumo: "Designa servidores para compor a Comissão que procederá a inquérito na CBSF Distribuidora de Títulos e Valores Mobiliários S.A., nova denominação social de Reag Trust Distribuidora de Títulos Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=696"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-13"
 ementa: "Designa servidores para compor a Comissão que procederá a inquérito na CBSF Distribuidora de Títulos e Valores Mobiliários S.A., nova denominação social de Reag Trust Distribuidora de Títulos Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=696"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 696
 

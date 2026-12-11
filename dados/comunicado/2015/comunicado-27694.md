@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27694"
+id: "bcb:comunicado:27694"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27694"
 titulo: "Comunicado Nº 27.694"
-data_publicacao: "2015-04-22"
+data: "2015-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados Integração Rota das Terras - Sicredi Integração Rota das Terras RS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27694"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-22"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados Integração Rota das Terras - Sicredi Integração Rota das Terras RS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27694"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.694
 

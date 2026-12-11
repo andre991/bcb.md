@@ -1,15 +1,20 @@
 ---
-id: "circular-1230"
+id: "bcb:circular:1230"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1230"
 titulo: "Circular Nº 1.230"
-data_publicacao: "1987-09-22"
+data: "1987-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS COMERCIAIS - SERVICO DE RECOLHIMENTO E ENTREGA DE NUMERARIO A DOMICILIO. REGULAMENTACAO. PROPOE A REEDICAO DA SECAO 16-10-4 DO MANUAL DE NORMAS E INSTRUCAO (MNI), COM A DEVIDA ATUALIZACAO, ADOTANDO-SE AS MESMAS CONDICOES ESTABELECIDAS NOS ARTIGOS QUARTO E QUINTO DA LEI 7102, DE 20/06/83 PARA TRANSPORTE DE NUMERARIO DAS PROPRIAS INSTITUICOES FINANCEIRAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1230"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-09-22"
 ementa: "BANCOS COMERCIAIS - SERVICO DE RECOLHIMENTO E ENTREGA DE NUMERARIO A DOMICILIO. REGULAMENTACAO. PROPOE A REEDICAO DA SECAO 16-10-4 DO MANUAL DE NORMAS E INSTRUCAO (MNI), COM A DEVIDA ATUALIZACAO, ADOTANDO-SE AS MESMAS CONDICOES ESTABELECIDAS NOS ARTIGOS QUARTO E QUINTO DA LEI 7102, DE 20/06/83 PARA TRANSPORTE DE NUMERARIO DAS PROPRIAS INSTITUICOES FINANCEIRAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1230"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.230
 

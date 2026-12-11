@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2186"
+id: "bcb:comunicado:2186"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2186"
 titulo: "COMUNICADO N. 002186"
-data_publicacao: "1990-09-18"
+data: "1990-09-18"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2186"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-18"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2186"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002186
 

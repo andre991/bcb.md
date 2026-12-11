@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2200"
+id: "bcb:carta-circular:2200"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2200"
 titulo: "Carta Circular Nº 2.200"
-data_publicacao: "1991-08-20"
+data: "1991-08-20"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS VALORES BASICOS DE CUSTEIO (VBC) PARA A LAVOURA DE CACAU, SAFRA 91 (2. SEMESTRE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2200"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-20"
 ementa: "DIVULGA OS VALORES BASICOS DE CUSTEIO (VBC) PARA A LAVOURA DE CACAU, SAFRA 91 (2. SEMESTRE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2200"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.200
 

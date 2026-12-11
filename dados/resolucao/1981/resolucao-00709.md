@@ -1,15 +1,20 @@
 ---
-id: "resolucao-709"
+id: "bcb:resolucao:709"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "709"
 titulo: "Resolução Nº 709"
-data_publicacao: "1981-11-13"
+data: "1981-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - INCIDENCIA SOBRE CALCADOS FEMININOS CLASSIFICADOS NAS POSICOES NIMEXE 64.02.32, 64.02.38, 64.02.49, 64.02.54 E 64.02.59 - EXPORTACOES EM GERAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=709"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-11-13"
 ementa: "IMPOSTO DE EXPORTACAO - INCIDENCIA SOBRE CALCADOS FEMININOS CLASSIFICADOS NAS POSICOES NIMEXE 64.02.32, 64.02.38, 64.02.49, 64.02.54 E 64.02.59 - EXPORTACOES EM GERAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=709"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 709
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28897"
+id: "bcb:comunicado:28897"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28897"
 titulo: "Comunicado N° 28.897"
-data_publicacao: "2015-12-16"
+data: "2015-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 04/01/2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28897"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-16"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 04/01/2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28897"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.897
 

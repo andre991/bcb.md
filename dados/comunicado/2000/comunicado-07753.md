@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7753"
+id: "bcb:comunicado:7753"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7753"
 titulo: "COMUNICADO N. 007753"
-data_publicacao: "2000-08-02"
+data: "2000-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Distribuidora Hispano Brasileira de Titulos e Valores Mobiliarios S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7753"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-08-02"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Distribuidora Hispano Brasileira de Titulos e Valores Mobiliarios S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7753"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007753
 

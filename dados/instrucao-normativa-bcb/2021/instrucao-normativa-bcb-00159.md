@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-159"
+id: "bcb:instrucao-normativa-bcb:159"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "159"
 titulo: "Instrução Normativa BCB N° 159"
-data_publicacao: "2021-09-30"
+data: "2021-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida os procedimentos para a prestação das informações relativas aos pagamentos e transferências por meio de serviço de pagamento ou transferência internacional (eFX) de que trata o art. 143-C da Circular nº 3.691, de 16 de dezembro de 2013, e relativas às operações conduzidas por meio de agências de turismo de que trata o art. 59 da Circular nº 3.691, de 16 de dezembro de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=159"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-30"
 ementa: "Consolida os procedimentos para a prestação das informações relativas aos pagamentos e transferências por meio de serviço de pagamento ou transferência internacional (eFX) de que trata o art. 143-C da Circular nº 3.691, de 16 de dezembro de 2013, e relativas às operações conduzidas por meio de agências de turismo de que trata o art. 59 da Circular nº 3.691, de 16 de dezembro de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=159"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 159
 

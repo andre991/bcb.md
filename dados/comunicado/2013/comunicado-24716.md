@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24716"
+id: "bcb:comunicado:24716"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24716"
 titulo: "Comunicado Nº 24.716"
-data_publicacao: "2013-10-24"
+data: "2013-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Universicred Cooperativa de Economia e Crédito Mútuo dos Empregados da ASOEC - Associação Salgado de Oliveira, a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24716"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-10-24"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Universicred Cooperativa de Economia e Crédito Mútuo dos Empregados da ASOEC - Associação Salgado de Oliveira, a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24716"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.716
 

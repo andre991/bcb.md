@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21831"
+id: "bcb:comunicado:21831"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21831"
 titulo: "COMUNICADO N. 021831"
-data_publicacao: "2011-12-26"
+data: "2011-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito dos Produtores Rurais e Empresários do Interior Paulista."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21831"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-26"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito dos Produtores Rurais e Empresários do Interior Paulista."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21831"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021831
 

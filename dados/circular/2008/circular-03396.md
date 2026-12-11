@@ -1,15 +1,20 @@
 ---
-id: "circular-3396"
+id: "bcb:circular:3396"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3396"
 titulo: "Circular Nº 3.396"
-data_publicacao: "2008-07-16"
+data: "2008-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o Documento 24 do MCR e define prazos para fins de recolhimento e de pagamento relativos a deficiência de aplicação dos recursos obrigatórios (MCR 6-2) e da poupança rural (MCR 6-4)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3396"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-16"
 ementa: "Dispõe sobre o Documento 24 do MCR e define prazos para fins de recolhimento e de pagamento relativos a deficiência de aplicação dos recursos obrigatórios (MCR 6-2) e da poupança rural (MCR 6-4)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3396"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.396
 

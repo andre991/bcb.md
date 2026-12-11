@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29092"
+id: "bcb:comunicado:29092"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29092"
 titulo: "Comunicado N° 29.092"
-data_publicacao: "2016-02-11"
+data: "2016-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica que as coordenadas geodésicas, de que trata o MCR 2-1-2, podem ser apresentadas em qualquer meio, físico ou eletrônico."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29092"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-02-11"
 ementa: "Comunica que as coordenadas geodésicas, de que trata o MCR 2-1-2, podem ser apresentadas em qualquer meio, físico ou eletrônico."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29092"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.092
 

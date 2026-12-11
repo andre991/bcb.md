@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45217"
+id: "bcb:comunicado:45217"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45217"
 titulo: "Comunicado N° 45.217"
-data_publicacao: "2026-05-11"
+data: "2026-05-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic, para fins de rolagem do vencimento de 2/6/2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45217"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-05-11"
 ementa: "Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic, para fins de rolagem do vencimento de 2/6/2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45217"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.217
 

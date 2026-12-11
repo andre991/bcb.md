@@ -1,15 +1,20 @@
 ---
-id: "circular-275"
+id: "bcb:circular:275"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "275"
 titulo: "Circular Nº 275"
-data_publicacao: "1975-11-10"
+data: "1975-11-10"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS COMPULSORIOS - AJUSTE DO CALCULO DAS APLICACOES PRIORITARIAS PARA EFEITO DE COMPOSICAO DOS DEPOSITOS COMPULSORIOS, RELATIVAMENTE A EMPRESAS DE PRESTACAO DE SERVICOS. SUBSTITUICAO DO MODELO N. 3, ANEXO A CIRCULAR 153, DE 22/01/71."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=275"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-11-10"
 ementa: "DEPOSITOS COMPULSORIOS - AJUSTE DO CALCULO DAS APLICACOES PRIORITARIAS PARA EFEITO DE COMPOSICAO DOS DEPOSITOS COMPULSORIOS, RELATIVAMENTE A EMPRESAS DE PRESTACAO DE SERVICOS. SUBSTITUICAO DO MODELO N. 3, ANEXO A CIRCULAR 153, DE 22/01/71."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=275"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 275
 

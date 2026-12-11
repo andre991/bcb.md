@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-361"
+id: "bcb:carta-circular:361"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "361"
 titulo: "Carta Circular Nº 361"
-data_publicacao: "1979-10-30"
+data: "1979-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA AUTORIZACAO PARA ELEVACAO DO LIMITE MAXIMO DE FINANCIAMENTO PARA AQUISICAO DE FERTILIZANTES SOB O AMPARO DO PLANO DE REVIGORAMENTO DE CAFEZAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=361"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-10-30"
 ementa: "COMUNICA AUTORIZACAO PARA ELEVACAO DO LIMITE MAXIMO DE FINANCIAMENTO PARA AQUISICAO DE FERTILIZANTES SOB O AMPARO DO PLANO DE REVIGORAMENTO DE CAFEZAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=361"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 361
 

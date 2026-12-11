@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24515"
+id: "bcb:comunicado:24515"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24515"
 titulo: "Comunicado Nº 24.515"
-data_publicacao: "2013-09-17"
+data: "2013-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração e de participação no controle da BRX Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24515"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-09-17"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração e de participação no controle da BRX Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24515"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.515
 

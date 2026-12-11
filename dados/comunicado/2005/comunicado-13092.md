@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13092"
+id: "bcb:comunicado:13092"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13092"
 titulo: "COMUNICADO N. 013092"
-data_publicacao: "2005-03-09"
+data: "2005-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito do Lago Três Marias Ltda. - Sicoob Credinova"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13092"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-09"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito do Lago Três Marias Ltda. - Sicoob Credinova"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13092"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013092
 

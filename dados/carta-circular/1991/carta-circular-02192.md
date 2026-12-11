@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2192"
+id: "bcb:carta-circular:2192"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2192"
 titulo: "Carta Circular Nº 2.192"
-data_publicacao: "1991-08-02"
+data: "1991-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE A DISPENSA DE COMPARACAO NA PUBLICACAO DE DEMONSTRACOES FINANCEIRAS PELOS FAF E FIQFAF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2192"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-02"
 ementa: "ESCLARECE SOBRE A DISPENSA DE COMPARACAO NA PUBLICACAO DE DEMONSTRACOES FINANCEIRAS PELOS FAF E FIQFAF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2192"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.192
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38033"
+id: "bcb:comunicado:38033"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38033"
 titulo: "Comunicado N° 38.033"
-data_publicacao: "2021-12-10"
+data: "2021-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Sociedade de Crédito Direto"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38033"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-10"
 ementa: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Sociedade de Crédito Direto"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38033"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.033
 

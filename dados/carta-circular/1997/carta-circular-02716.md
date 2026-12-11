@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2716"
+id: "bcb:carta-circular:2716"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2716"
 titulo: "Carta Circular Nº 2.716"
-data_publicacao: "1997-01-23"
+data: "1997-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga informacoes relativas a zoneamento agricola para a cultura de feijao da seca, para os efeitos das Resolucoes n.s 2.294, de 28.06.96, e 2.311, de 29.08.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2716"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-23"
 ementa: "Divulga informacoes relativas a zoneamento agricola para a cultura de feijao da seca, para os efeitos das Resolucoes n.s 2.294, de 28.06.96, e 2.311, de 29.08.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2716"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.716
 

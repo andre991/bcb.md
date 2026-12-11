@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-371"
+id: "bcb:resolucao-bcb:371"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "371"
 titulo: "Resolução BCB N° 371"
-data_publicacao: "2024-03-26"
+data: "2024-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 308, de 28 de março de 2023, para estabelecer quórum para tomada de decisão na elaboração e alteração da convenção para exercício das atividades de registro e de depósito centralizado de recebíveis imobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=371"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-03-26"
 ementa: "Altera a Resolução BCB nº 308, de 28 de março de 2023, para estabelecer quórum para tomada de decisão na elaboração e alteração da convenção para exercício das atividades de registro e de depósito centralizado de recebíveis imobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=371"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 371
 

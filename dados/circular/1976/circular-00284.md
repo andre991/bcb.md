@@ -1,15 +1,20 @@
 ---
-id: "circular-284"
+id: "bcb:circular:284"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "284"
 titulo: "Circular Nº 284"
-data_publicacao: "1976-01-08"
+data: "1976-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA ESPECIAL DE ESTIMULO AS EXPORTACOES - DEFINICAO DE NORMAS COMPLEMENTARES DE FINANCIAMENTO, DE QUE TRATA A RESOLUCAO 353, DE 02/12/75, QUE INSTITUIU O PROGRAMA ESPECIAL DE ESTIMULO AS EXPORTACOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=284"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-01-08"
 ementa: "PROGRAMA ESPECIAL DE ESTIMULO AS EXPORTACOES - DEFINICAO DE NORMAS COMPLEMENTARES DE FINANCIAMENTO, DE QUE TRATA A RESOLUCAO 353, DE 02/12/75, QUE INSTITUIU O PROGRAMA ESPECIAL DE ESTIMULO AS EXPORTACOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=284"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 284
 

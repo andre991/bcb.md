@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-352"
+id: "bcb:instrucao-normativa-bcb:352"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "352"
 titulo: "Instrução Normativa BCB N° 352"
-data_publicacao: "2023-02-15"
+data: "2023-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 291, de 29 de julho de 2022, que estabelece os procedimentos necessários para a adesão ao Pix, para ajustar dispositivos referentes à etapa cadastral, à etapa homologatória e à etapa de operação restrita; para inserir disposições transitórias sobre regime de transição; e para ajustar os formulários de adesão."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=352"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-02-15"
 ementa: "Altera a Instrução Normativa BCB nº 291, de 29 de julho de 2022, que estabelece os procedimentos necessários para a adesão ao Pix, para ajustar dispositivos referentes à etapa cadastral, à etapa homologatória e à etapa de operação restrita; para inserir disposições transitórias sobre regime de transição; e para ajustar os formulários de adesão."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=352"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 352
 

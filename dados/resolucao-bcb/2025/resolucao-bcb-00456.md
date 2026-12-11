@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-456"
+id: "bcb:resolucao-bcb:456"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "456"
 titulo: "Resolução BCB N° 456"
-data_publicacao: "2025-02-25"
+data: "2025-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 264, de 25 de novembro de 2022, a Resolução BCB nº 308, de 28 de março de 2023, e a Resolução BCB nº 339, de 24 de agosto de 2023, para prever a não sujeição à aprovação, pelo Banco Central do Brasil, do conteúdo dos manuais técnicos operacionais das respectivas convenções e para incluir, na Resolução BCB nº 308, de 28 de março de 2023, a obrigatoriedade de as convenentes submeterem os manuais técnicos operacionais à certificação por empresa de auditoria independente."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=456"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-02-25"
 ementa: "Altera a Resolução BCB nº 264, de 25 de novembro de 2022, a Resolução BCB nº 308, de 28 de março de 2023, e a Resolução BCB nº 339, de 24 de agosto de 2023, para prever a não sujeição à aprovação, pelo Banco Central do Brasil, do conteúdo dos manuais técnicos operacionais das respectivas convenções e para incluir, na Resolução BCB nº 308, de 28 de março de 2023, a obrigatoriedade de as convenentes submeterem os manuais técnicos operacionais à certificação por empresa de auditoria independente."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=456"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 456
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1765"
+id: "bcb:circular:1765"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1765"
 titulo: "Circular Nº 1.765"
-data_publicacao: "1990-06-26"
+data: "1990-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUI ATUALIZACAO DO LIMITE DE DEFICIENCIA EM CRUZADOS NOVOS, DE QUE TRATA A CIRCULAR 1663, DE 11/04/90 E ALTERA PROCEDIMENTOS RELATIVOS A ENTREGA DOS DEMONSTRATIVOS PERTINENTES E A COBRANCA DOS CUSTOS INCIDENTES SOBRE AQUELA DEFICIENCIA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1765"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-06-26"
 ementa: "INSTITUI ATUALIZACAO DO LIMITE DE DEFICIENCIA EM CRUZADOS NOVOS, DE QUE TRATA A CIRCULAR 1663, DE 11/04/90 E ALTERA PROCEDIMENTOS RELATIVOS A ENTREGA DOS DEMONSTRATIVOS PERTINENTES E A COBRANCA DOS CUSTOS INCIDENTES SOBRE AQUELA DEFICIENCIA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1765"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.765
 

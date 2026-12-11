@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2124"
+id: "bcb:resolucao:2124"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2124"
 titulo: "Resolução Nº 2.124"
-data_publicacao: "1994-12-08"
+data: "1994-12-08"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre condições de financiamentos à cafeicultura com recursos do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2124"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-08"
 ementa: "Dispõe sobre condições de financiamentos à cafeicultura com recursos do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2124"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.124
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4397"
+id: "bcb:comunicado:4397"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4397"
 titulo: "COMUNICADO N. 004397"
-data_publicacao: "1995-01-16"
+data: "1995-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial - TR relativa ao dia 13 de janeiro de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4397"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-16"
 ementa: "Divulga a taxa referencial - TR relativa ao dia 13 de janeiro de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4397"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004397
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34366"
+id: "bcb:comunicado:34366"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34366"
 titulo: "Comunicado N° 34.366"
-data_publicacao: "2019-10-04"
+data: "2019-10-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado conjunto da oferta simultânea de dólar à vista e de contratos de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34366"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-04"
 ementa: "Divulga o resultado conjunto da oferta simultânea de dólar à vista e de contratos de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34366"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.366
 

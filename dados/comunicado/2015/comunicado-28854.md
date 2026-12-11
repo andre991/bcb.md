@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28854"
+id: "bcb:comunicado:28854"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28854"
 titulo: "Comunicado N° 28.854"
-data_publicacao: "2015-12-08"
+data: "2015-12-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda com recompra conjugado de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28854"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-08"
 ementa: "Divulga a realização de leilão de venda com recompra conjugado de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28854"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.854
 

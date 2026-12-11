@@ -1,15 +1,20 @@
 ---
-id: "circular-558"
+id: "bcb:circular:558"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "558"
 titulo: "Circular Nº 558"
-data_publicacao: "1980-07-29"
+data: "1980-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "CONTA DE DEPOSITOS VOLUNTARIOS DE INSTITUICOES FINANCEIRAS JUNTO AO BANCO DO BRASIL S/A - MULTA PECUNIARIA PELA OCORRENCIA DE SALDO DEVEDOR - NORMAS COMPLEMENTARES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=558"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-07-29"
 ementa: "CONTA DE DEPOSITOS VOLUNTARIOS DE INSTITUICOES FINANCEIRAS JUNTO AO BANCO DO BRASIL S/A - MULTA PECUNIARIA PELA OCORRENCIA DE SALDO DEVEDOR - NORMAS COMPLEMENTARES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=558"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 558
 

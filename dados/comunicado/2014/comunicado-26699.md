@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26699"
+id: "bcb:comunicado:26699"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26699"
 titulo: "Comunicado Nº 26.699"
-data_publicacao: "2014-11-03"
+data: "2014-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à aquisição do controle societário do Banco Arbi S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26699"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-11-03"
 ementa: "Divulga Declaração de Propósito relativa à aquisição do controle societário do Banco Arbi S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26699"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.699
 

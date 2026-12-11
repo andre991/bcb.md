@@ -1,15 +1,20 @@
 ---
-id: "circular-784"
+id: "bcb:circular:784"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "784"
 titulo: "Circular Nº 784"
-data_publicacao: "1983-06-13"
+data: "1983-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "ENDIVIDAMENTO PUBLICO - INSTITUICOES FINANCEIRAS E SOCIEDADES DE ARRENDAMENTO MERCANTIL - FIXA TETOS PARA EXPANSAO DAS OPERACOES - LIMITA O CRESCIMENTO DAS OPERACOES A 6% DOS SALDOS EXISTENTES EM 31/05/83 - ESTABELECE QUE, PERIODICAMENTE, O BANCO CENTRAL FIXARA PARA AS INSTITUICOES FINANCEIRAS E SOCIEDADE DE ARRENDAMENTO MERCANTIL TETOS PARA A EXPANSAO DAS OPERACOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=784"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-06-13"
 ementa: "ENDIVIDAMENTO PUBLICO - INSTITUICOES FINANCEIRAS E SOCIEDADES DE ARRENDAMENTO MERCANTIL - FIXA TETOS PARA EXPANSAO DAS OPERACOES - LIMITA O CRESCIMENTO DAS OPERACOES A 6% DOS SALDOS EXISTENTES EM 31/05/83 - ESTABELECE QUE, PERIODICAMENTE, O BANCO CENTRAL FIXARA PARA AS INSTITUICOES FINANCEIRAS E SOCIEDADE DE ARRENDAMENTO MERCANTIL TETOS PARA A EXPANSAO DAS OPERACOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=784"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 784
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1730"
+id: "bcb:resolucao:1730"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1730"
 titulo: "Resolução Nº 1.730"
-data_publicacao: "1990-07-13"
+data: "1990-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "Estende às entidades de previdência privada, sociedades seguradoras e sociedades de capitalização condições estabelecidas na Resolução nº. 1.721, de 27.06.90, para as instituições autorizadas a funcionar pelo Banco Central relativamente à aquisição dos certificados de privatização de que trata a Lei nº. 8.018, de 11.04.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1730"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-13"
 ementa: "Estende às entidades de previdência privada, sociedades seguradoras e sociedades de capitalização condições estabelecidas na Resolução nº. 1.721, de 27.06.90, para as instituições autorizadas a funcionar pelo Banco Central relativamente à aquisição dos certificados de privatização de que trata a Lei nº. 8.018, de 11.04.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1730"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.730
 

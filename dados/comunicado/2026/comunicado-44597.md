@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44597"
+id: "bcb:comunicado:44597"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44597"
 titulo: "Comunicado N° 44.597"
-data_publicacao: "2026-01-26"
+data: "2026-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44597"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-01-26"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44597"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.597
 

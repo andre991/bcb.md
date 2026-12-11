@@ -1,15 +1,20 @@
 ---
-id: "circular-726"
+id: "bcb:circular:726"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "726"
 titulo: "Circular Nº 726"
-data_publicacao: "1982-08-27"
+data: "1982-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "Determina providências relativas aos financiamentos de cacau concedidos em 1982."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=726"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-08-27"
 ementa: "Determina providências relativas aos financiamentos de cacau concedidos em 1982."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=726"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 726
 

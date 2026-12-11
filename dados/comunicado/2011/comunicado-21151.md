@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21151"
+id: "bcb:comunicado:21151"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21151"
 titulo: "COMUNICADO N. 021151"
-data_publicacao: "2011-06-07"
+data: "2011-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa Central de Crédito do Rio de Janeiro Ltda. - Sicoob Central Rio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21151"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-07"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa Central de Crédito do Rio de Janeiro Ltda. - Sicoob Central Rio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21151"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021151
 

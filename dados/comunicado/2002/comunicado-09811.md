@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9811"
+id: "bcb:comunicado:9811"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9811"
 titulo: "COMUNICADO N. 009811"
-data_publicacao: "2002-07-26"
+data: "2002-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores o arquivamento do inquérito realizado na Corretora de Câmbio e Valores Mobiliários Cesar Santos Neves S.A. - Em liquidação extrajudicial e o levantamento do gravame de indisponibilidade sobre os bens de ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9811"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-26"
 ementa: "Comunica às instituições financeiras e bolsas de valores o arquivamento do inquérito realizado na Corretora de Câmbio e Valores Mobiliários Cesar Santos Neves S.A. - Em liquidação extrajudicial e o levantamento do gravame de indisponibilidade sobre os bens de ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9811"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009811
 

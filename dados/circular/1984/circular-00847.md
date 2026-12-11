@@ -1,15 +1,20 @@
 ---
-id: "circular-847"
+id: "bcb:circular:847"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "847"
 titulo: "Circular Nº 847"
-data_publicacao: "1984-03-01"
+data: "1984-03-01"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe que os contratos de financiamento, com recursos do Finame - Agência Especial de Financiamento Industrial, terão tratamento diferenciado, em face do disposto no item II da Resolução nº 831/1983, inclusive com eventual parcela do agente, e celebrado em conformidade com as normas consubstanciadas na Resolução nº 818/1983."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=847"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-03-01"
 ementa: "Dispõe que os contratos de financiamento, com recursos do Finame - Agência Especial de Financiamento Industrial, terão tratamento diferenciado, em face do disposto no item II da Resolução nº 831/1983, inclusive com eventual parcela do agente, e celebrado em conformidade com as normas consubstanciadas na Resolução nº 818/1983."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=847"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 847
 

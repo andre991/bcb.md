@@ -1,15 +1,20 @@
 ---
-id: "circular-195"
+id: "bcb:circular:195"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "195"
 titulo: "Circular Nº 195"
-data_publicacao: "1973-01-16"
+data: "1973-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA MONETARIA - MEDIDAS PARA REDUCAO DA TAXA DE JUROS - PACOTE DE MEDIDAS PARA CONTENCAO DA INFLACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=195"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-01-16"
 ementa: "POLITICA MONETARIA - MEDIDAS PARA REDUCAO DA TAXA DE JUROS - PACOTE DE MEDIDAS PARA CONTENCAO DA INFLACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=195"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 195
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37841"
+id: "bcb:comunicado:37841"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37841"
 titulo: "Comunicado N° 37.841"
-data_publicacao: "2021-10-22"
+data: "2021-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 21 de outubro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37841"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-22"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 21 de outubro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37841"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.841
 

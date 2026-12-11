@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31257"
+id: "bcb:comunicado:31257"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31257"
 titulo: "Comunicado N° 31.257"
-data_publicacao: "2017-10-03"
+data: "2017-10-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Ágora Corretora de Títulos e Valores Mobiliários S.A., Bradesco S.A. Corretora de Títulos e Valores Mobiliários e e Bradesco-Kirton Corretora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31257"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-10-03"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Ágora Corretora de Títulos e Valores Mobiliários S.A., Bradesco S.A. Corretora de Títulos e Valores Mobiliários e e Bradesco-Kirton Corretora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31257"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.257
 

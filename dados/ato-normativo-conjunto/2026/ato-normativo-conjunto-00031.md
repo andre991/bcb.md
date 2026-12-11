@@ -1,15 +1,20 @@
 ---
-id: "ato-normativo-conjunto-31"
+id: "bcb:ato-normativo-conjunto:31"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato Normativo Conjunto"
 numero: "31"
 titulo: "Ato Normativo Conjunto N° 31"
-data_publicacao: "2026-01-05"
+data: "2026-01-05"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a designação de servidores para atuar no acompanhamento e na fiscalização da execução de contrato"
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20Normativo%20Conjunto&numero=31"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-01-05"
 ementa: "Altera a designação de servidores para atuar no acompanhamento e na fiscalização da execução de contrato"
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20Normativo%20Conjunto&numero=31"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato Normativo Conjunto N° 31
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38741"
+id: "bcb:comunicado:38741"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38741"
 titulo: "Comunicado N° 38.741"
-data_publicacao: "2022-06-07"
+data: "2022-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38741"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-06-07"
 ementa: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38741"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.741
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43772"
+id: "bcb:comunicado:43772"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43772"
 titulo: "Comunicado N° 43.772"
-data_publicacao: "2025-09-01"
+data: "2025-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 26 de setembro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43772"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-09-01"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 26 de setembro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43772"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.772
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-89"
+id: "bcb:resolucao:89"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "89"
 titulo: "Resolução Nº 89"
-data_publicacao: "1968-03-26"
+data: "1968-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA MONETARIA - REFORMULACAO DAS RESOLUCOES 79, DE 26/12/67 E 86, DE 12/01/68 - TAXA DE JUROS SOBRE DEPOSITOS A VISTA OU DE AVISO PREVIO ATE OU SUPERIOR A NOVENTA DIAS - PROPOE AMENIZAR O PROGRAMA DE ESTERILIZACAO MONETARIA, SUSPENDENDO O RECOLHIMENTO ADICIONAL SOBRE OS DEPOSITOS QUE VIGORA DESDE 26/12/67."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=89"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1968-03-26"
 ementa: "POLITICA MONETARIA - REFORMULACAO DAS RESOLUCOES 79, DE 26/12/67 E 86, DE 12/01/68 - TAXA DE JUROS SOBRE DEPOSITOS A VISTA OU DE AVISO PREVIO ATE OU SUPERIOR A NOVENTA DIAS - PROPOE AMENIZAR O PROGRAMA DE ESTERILIZACAO MONETARIA, SUSPENDENDO O RECOLHIMENTO ADICIONAL SOBRE OS DEPOSITOS QUE VIGORA DESDE 26/12/67."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=89"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 89
 

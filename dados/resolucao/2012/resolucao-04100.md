@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4100"
+id: "bcb:resolucao:4100"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4100"
 titulo: "Resolução Nº 4.100"
-data_publicacao: "2012-06-28"
+data: "2012-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta as normas do Programa Nacional de Apoio ao Médio Produtor Rural (Pronamp)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4100"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-28"
 ementa: "Ajusta as normas do Programa Nacional de Apoio ao Médio Produtor Rural (Pronamp)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4100"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.100
 

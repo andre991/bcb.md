@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40019"
+id: "bcb:comunicado:40019"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40019"
 titulo: "Comunicado N° 40.019"
-data_publicacao: "2023-04-06"
+data: "2023-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica os procedimentos necessários para o preenchimento das informações do garantidor no registro de operações de crédito com garantia da União, de que trata a Resolução CMN nº 4.995, de 24 de março de 2022, no Sistema de Registro de Operações de Crédito com o Setor Público (CADIP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40019"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-04-06"
 ementa: "Comunica os procedimentos necessários para o preenchimento das informações do garantidor no registro de operações de crédito com garantia da União, de que trata a Resolução CMN nº 4.995, de 24 de março de 2022, no Sistema de Registro de Operações de Crédito com o Setor Público (CADIP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40019"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.019
 

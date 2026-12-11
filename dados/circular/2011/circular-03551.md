@@ -1,15 +1,20 @@
 ---
-id: "circular-3551"
+id: "bcb:circular:3551"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3551"
 titulo: "Circular Nº 3.551"
-data_publicacao: "2011-07-21"
+data: "2011-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3551"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-07-21"
 ementa: "Altera o Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3551"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.551
 

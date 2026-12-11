@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21027"
+id: "bcb:comunicado:21027"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21027"
 titulo: "COMUNICADO N. 021027"
-data_publicacao: "2011-05-09"
+data: "2011-05-09"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a incidência da indisponibilidade sobre os bens de ex- administradores da Libra Administradora de Consórcios Ltda - Em liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21027"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-05-09"
 ementa: "Comunica às instituições financeiras e bolsas de valores a incidência da indisponibilidade sobre os bens de ex- administradores da Libra Administradora de Consórcios Ltda - Em liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21027"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021027
 

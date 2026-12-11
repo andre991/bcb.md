@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36061"
+id: "bcb:comunicado:36061"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36061"
 titulo: "Comunicado N° 36.061"
-data_publicacao: "2020-08-19"
+data: "2020-08-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da HEMERA Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36061"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-19"
 ementa: "Divulga Declaração de Propósito de responsabilidade da HEMERA Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36061"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.061
 

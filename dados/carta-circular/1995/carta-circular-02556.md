@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2556"
+id: "bcb:carta-circular:2556"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2556"
 titulo: "Carta Circular Nº 2.556"
-data_publicacao: "1995-06-13"
+data: "1995-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento de Operacoes de Cambio de Natureza Financeira, instituido pela Circular n. 2.393, de 22.12.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2556"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-13"
 ementa: "Altera o Regulamento de Operacoes de Cambio de Natureza Financeira, instituido pela Circular n. 2.393, de 22.12.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2556"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.556
 

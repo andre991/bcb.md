@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12793"
+id: "bcb:comunicado:12793"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12793"
 titulo: "COMUNICADO N. 012793"
-data_publicacao: "2004-12-22"
+data: "2004-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Goodbanque S/A Crédito, Financiamento e Investimento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12793"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-22"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Goodbanque S/A Crédito, Financiamento e Investimento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12793"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012793
 

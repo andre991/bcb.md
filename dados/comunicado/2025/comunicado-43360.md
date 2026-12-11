@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43360"
+id: "bcb:comunicado:43360"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43360"
 titulo: "Comunicado N° 43.360"
-data_publicacao: "2025-06-18"
+data: "2025-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os conjuntos de algoritmos e cifras (cipher suites) aceitos para conexões seguras (HTTPS / TLS) aos sistemas web do Banco Central disponíveis na Internet."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43360"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-18"
 ementa: "Divulga os conjuntos de algoritmos e cifras (cipher suites) aceitos para conexões seguras (HTTPS / TLS) aos sistemas web do Banco Central disponíveis na Internet."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43360"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.360
 

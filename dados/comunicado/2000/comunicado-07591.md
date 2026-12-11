@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7591"
+id: "bcb:comunicado:7591"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7591"
 titulo: "COMUNICADO N. 007591"
-data_publicacao: "2000-06-01"
+data: "2000-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA BASICA FINANCEIRA-TBF, O REDUTOR-R E A TAXA REFERENCIAL-TR RELATIVOS AO DIA 31 E MAIO DE 2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7591"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-01"
 ementa: "DIVULGA A TAXA BASICA FINANCEIRA-TBF, O REDUTOR-R E A TAXA REFERENCIAL-TR RELATIVOS AO DIA 31 E MAIO DE 2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7591"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007591
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3831"
+id: "bcb:resolucao:3831"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3831"
 titulo: "Resolução Nº 3.831"
-data_publicacao: "2010-01-13"
+data: "2010-01-13"
 orgao: "Banco Central do Brasil"
+resumo: "Acrescenta o art. 9º-R à Resolução nº 2.827, de 30 de março de 2001, e autoriza a contratação de financiamento para empreendimentos de mobilidade urbana diretamente associados à realização da Copa do Mundo FIFA 2014 (Copa 2014)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3831"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-01-13"
 ementa: "Acrescenta o art. 9º-R à Resolução nº 2.827, de 30 de março de 2001, e autoriza a contratação de financiamento para empreendimentos de mobilidade urbana diretamente associados à realização da Copa do Mundo FIFA 2014 (Copa 2014)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3831"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.831
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2737"
+id: "bcb:carta-circular:2737"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2737"
 titulo: "Carta Circular Nº 2.737"
-data_publicacao: "1997-05-21"
+data: "1997-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece novo formulario para prestacao de informacoes relativas a tarifas bancarias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2737"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-21"
 ementa: "Estabelece novo formulario para prestacao de informacoes relativas a tarifas bancarias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2737"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.737
 

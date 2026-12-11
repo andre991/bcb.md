@@ -1,15 +1,20 @@
 ---
-id: "circular-521"
+id: "bcb:circular:521"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "521"
 titulo: "Circular Nº 521"
-data_publicacao: "1980-04-18"
+data: "1980-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza o Manual de Crédito Rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=521"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-04-18"
 ementa: "Atualiza o Manual de Crédito Rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=521"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 521
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2926"
+id: "bcb:resolucao:2926"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2926"
 titulo: "Resolução Nº 2.926"
-data_publicacao: "2002-01-17"
+data: "2002-01-17"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a instalação de Posto de Atendimento Bancário Eletrônico (PAE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2926"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-17"
 ementa: "Dispõe sobre a instalação de Posto de Atendimento Bancário Eletrônico (PAE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2926"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.926
 

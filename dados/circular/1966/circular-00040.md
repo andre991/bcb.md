@@ -1,15 +1,20 @@
 ---
-id: "circular-40"
+id: "bcb:circular:40"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "40"
 titulo: "Circular Nº 40"
-data_publicacao: "1966-05-31"
+data: "1966-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADE DE CREDITO E FINANCIAMENTO E AS DO TIPO MISTO - NORMAS ADICIONAIS A CIRCULAR 27, DE 25/03/66, QUE REGULAMENTOU A RESOLUCAO 21, DE 15/03/66 - DIRECIONAMENTO DE PARCELA MINIMA DE 30% DO VALOR GLOBAL DOS TETOS OPERACIONAIS, ADQUIRIDOS POR COLOCACAO DE ORTN, EM OPERACOES COM EMPRESAS QUE ATUEM NO SISTEMA DE VENDAS A PRESTACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=40"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-05-31"
 ementa: "SOCIEDADE DE CREDITO E FINANCIAMENTO E AS DO TIPO MISTO - NORMAS ADICIONAIS A CIRCULAR 27, DE 25/03/66, QUE REGULAMENTOU A RESOLUCAO 21, DE 15/03/66 - DIRECIONAMENTO DE PARCELA MINIMA DE 30% DO VALOR GLOBAL DOS TETOS OPERACIONAIS, ADQUIRIDOS POR COLOCACAO DE ORTN, EM OPERACOES COM EMPRESAS QUE ATUEM NO SISTEMA DE VENDAS A PRESTACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=40"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 40
 

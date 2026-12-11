@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4147"
+id: "bcb:comunicado:4147"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4147"
 titulo: "COMUNICADO N. 004147"
-data_publicacao: "1994-08-30"
+data: "1994-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RELATIVAS AOS DIAS 27, 28 E 29 DE AGOSTO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4147"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-30"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RELATIVAS AOS DIAS 27, 28 E 29 DE AGOSTO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4147"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004147
 

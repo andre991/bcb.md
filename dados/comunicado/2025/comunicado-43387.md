@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43387"
+id: "bcb:comunicado:43387"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43387"
 titulo: "Comunicado N° 43.387"
-data_publicacao: "2025-06-25"
+data: "2025-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43387"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-25"
 ementa: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43387"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.387
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3073"
+id: "bcb:carta-circular:3073"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3073"
 titulo: "Carta Circular Nº 3.073"
-data_publicacao: "2002-12-30"
+data: "2002-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Cria títulos e subtítulos no Cosif e esclarece acerca de procedimentos para registro dos derivativos de crédito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3073"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-30"
 ementa: "Cria títulos e subtítulos no Cosif e esclarece acerca de procedimentos para registro dos derivativos de crédito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3073"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.073
 

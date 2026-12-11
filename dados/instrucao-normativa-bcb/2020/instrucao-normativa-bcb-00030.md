@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-30"
+id: "bcb:instrucao-normativa-bcb:30"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "30"
 titulo: "Instrução Normativa BCB N° 30"
-data_publicacao: "2020-10-22"
+data: "2020-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida os procedimentos para o registro de instrumentos financeiros representativos de operações de crédito e de arrendamento mercantil, incluindo aqueles objetos de cessão de crédito, alienação fiduciária e portabilidade e na forma de direitos creditórios, em sistemas de registro e liquidação financeira de ativos autorizados pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=30"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-22"
 ementa: "Consolida os procedimentos para o registro de instrumentos financeiros representativos de operações de crédito e de arrendamento mercantil, incluindo aqueles objetos de cessão de crédito, alienação fiduciária e portabilidade e na forma de direitos creditórios, em sistemas de registro e liquidação financeira de ativos autorizados pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=30"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 30
 

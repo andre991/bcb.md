@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18465"
+id: "bcb:comunicado:18465"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18465"
 titulo: "COMUNICADO N. 018465"
-data_publicacao: "2009-05-15"
+data: "2009-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Itaú S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18465"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-05-15"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Itaú S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18465"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018465
 

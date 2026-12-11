@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21296"
+id: "bcb:comunicado:21296"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21296"
 titulo: "COMUNICADO N. 021296"
-data_publicacao: "2011-07-22"
+data: "2011-07-22"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a publicação de alteração do Dicionário de Domínios,de correção do volume II do Catálogo de Mensagens e de Arquivos da RSFN e da nova relação de mensagens associadas às grades de horários do SPB."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21296"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-07-22"
 ementa: "Comunica a publicação de alteração do Dicionário de Domínios,de correção do volume II do Catálogo de Mensagens e de Arquivos da RSFN e da nova relação de mensagens associadas às grades de horários do SPB."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21296"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021296
 

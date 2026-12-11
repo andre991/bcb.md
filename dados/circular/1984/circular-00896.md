@@ -1,15 +1,20 @@
 ---
-id: "circular-896"
+id: "bcb:circular:896"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "896"
 titulo: "Circular Nº 896"
-data_publicacao: "1984-11-07"
+data: "1984-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas referentes ao crescimento do saldo das operações das instituições financeiras e sociedades de arrendamento mercantil (até novembro/1984)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=896"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-11-07"
 ementa: "Baixa normas referentes ao crescimento do saldo das operações das instituições financeiras e sociedades de arrendamento mercantil (até novembro/1984)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=896"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 896
 

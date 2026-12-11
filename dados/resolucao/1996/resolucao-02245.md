@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2245"
+id: "bcb:resolucao:2245"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2245"
 titulo: "Resolução Nº 2.245"
-data_publicacao: "1996-02-06"
+data: "1996-02-06"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre financiamentos de atividades pesqueiras ao amparo dos recursos obrigatórios (MCR 6-2)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2245"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-06"
 ementa: "Dispõe sobre financiamentos de atividades pesqueiras ao amparo dos recursos obrigatórios (MCR 6-2)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2245"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.245
 

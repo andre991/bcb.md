@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4850"
+id: "bcb:resolucao-cmn:4850"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4850"
 titulo: "Resolução CMN N° 4.850"
-data_publicacao: "2020-08-27"
+data: "2020-08-27"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 3.631, de 30 de outubro de 2008, que dispõe sobre a realização de contrato de swap de moedas entre o Banco Central do Brasil e o Federal Reserve Bank of New York."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4850"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-27"
 ementa: "Altera a Resolução nº 3.631, de 30 de outubro de 2008, que dispõe sobre a realização de contrato de swap de moedas entre o Banco Central do Brasil e o Federal Reserve Bank of New York."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4850"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.850
 

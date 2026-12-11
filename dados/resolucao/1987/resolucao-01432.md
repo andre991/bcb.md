@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1432"
+id: "bcb:resolucao:1432"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1432"
 titulo: "Resolução Nº 1.432"
-data_publicacao: "1987-12-15"
+data: "1987-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS DE INVESTIMENTO - AUTORIZACAO PARA REALIZAR OPERACOES DETERMINADAS COM RECURSOS ENTREGUES OU COLOCADOS A DISPOSICAO POR TERCEIROS - REVOGACAO DA RESOLUCAO 968, DE 07/11/84 E DAS ALINEAS \"C\" E \"D\" DO ITEM XIX DA RESOLUCAO 18, DE 18/02/66."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1432"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-12-15"
 ementa: "BANCOS DE INVESTIMENTO - AUTORIZACAO PARA REALIZAR OPERACOES DETERMINADAS COM RECURSOS ENTREGUES OU COLOCADOS A DISPOSICAO POR TERCEIROS - REVOGACAO DA RESOLUCAO 968, DE 07/11/84 E DAS ALINEAS \"C\" E \"D\" DO ITEM XIX DA RESOLUCAO 18, DE 18/02/66."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1432"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.432
 

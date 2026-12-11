@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9735"
+id: "bcb:comunicado:9735"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9735"
 titulo: "COMUNICADO N. 009735"
-data_publicacao: "2002-07-10"
+data: "2002-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga novas opções para registro e liquidação de operações decorrentes de \"go around\" de que trata o Comunicado 9.715, de 5 de julho de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9735"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-10"
 ementa: "Divulga novas opções para registro e liquidação de operações decorrentes de \"go around\" de que trata o Comunicado 9.715, de 5 de julho de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9735"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009735
 

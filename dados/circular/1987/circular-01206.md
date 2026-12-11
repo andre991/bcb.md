@@ -1,15 +1,20 @@
 ---
-id: "circular-1206"
+id: "bcb:circular:1206"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1206"
 titulo: "Circular Nº 1.206"
-data_publicacao: "1987-07-15"
+data: "1987-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "INSTALACAO DE DEPENDENCIAS DAS INSTITUICOES DA AREA DE MERCADO DE CAPITAIS - AJUSTE PREVIO AOS LIMITES MINIMOS DE CAPITAL REALIZADO E PATRIMONIO LIQUIDO ESTABELECIDOS NA RESOLUCAO 1339, DE 15/06/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1206"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-07-15"
 ementa: "INSTALACAO DE DEPENDENCIAS DAS INSTITUICOES DA AREA DE MERCADO DE CAPITAIS - AJUSTE PREVIO AOS LIMITES MINIMOS DE CAPITAL REALIZADO E PATRIMONIO LIQUIDO ESTABELECIDOS NA RESOLUCAO 1339, DE 15/06/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1206"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.206
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2987"
+id: "bcb:resolucao:2987"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2987"
 titulo: "Resolução Nº 2.987"
-data_publicacao: "2002-07-03"
+data: "2002-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o Programa de Desenvolvimento Cooperativo para Agregação de Valor à Produção Agropecuária (Prodecoop), ao amparo de recursos equalizados pelo Tesouro Nacional junto ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2987"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-03"
 ementa: "Institui o Programa de Desenvolvimento Cooperativo para Agregação de Valor à Produção Agropecuária (Prodecoop), ao amparo de recursos equalizados pelo Tesouro Nacional junto ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2987"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.987
 

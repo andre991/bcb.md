@@ -1,15 +1,20 @@
 ---
-id: "resolucao-223"
+id: "bcb:resolucao:223"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "223"
 titulo: "Resolução Nº 223"
-data_publicacao: "1972-05-30"
+data: "1972-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA NOVO PERCENTUAL PARA COTA UNICA DE CONTRIBUICAO INCIDENTE SOBRE EXPORTACOES DE CACAU EM BAGAS E SEUS DERIVADOS - EXTENSAO DOS BENEFICIOS DA RESOLUCAO 71 AOS PRODUTOS INDUSTRIALIZADOS DE CACAU - MASSA, MANTEIGA, TORTA E PO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=223"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-05-30"
 ementa: "FIXA NOVO PERCENTUAL PARA COTA UNICA DE CONTRIBUICAO INCIDENTE SOBRE EXPORTACOES DE CACAU EM BAGAS E SEUS DERIVADOS - EXTENSAO DOS BENEFICIOS DA RESOLUCAO 71 AOS PRODUTOS INDUSTRIALIZADOS DE CACAU - MASSA, MANTEIGA, TORTA E PO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=223"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 223
 

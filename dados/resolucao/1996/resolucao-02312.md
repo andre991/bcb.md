@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2312"
+id: "bcb:resolucao:2312"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2312"
 titulo: "Resolução Nº 2.312"
-data_publicacao: "1996-09-05"
+data: "1996-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Faculta a captação de recursos externos para repasses no País a empresas exportadoras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2312"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-09-05"
 ementa: "Faculta a captação de recursos externos para repasses no País a empresas exportadoras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2312"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.312
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-166"
+id: "bcb:circular:166"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "166"
 titulo: "Circular Nº 166"
-data_publicacao: "1971-10-21"
+data: "1971-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "PROCEDIMENTO UNIFORME NA ESCRITURACAO DOS CHEQUES DOCUMENTOS RECEBIDOS PELO SISTEMA BANCARIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=166"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-10-21"
 ementa: "PROCEDIMENTO UNIFORME NA ESCRITURACAO DOS CHEQUES DOCUMENTOS RECEBIDOS PELO SISTEMA BANCARIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=166"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 166
 

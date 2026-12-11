@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2840"
+id: "bcb:carta-circular:2840"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2840"
 titulo: "Carta Circular Nº 2.840"
-data_publicacao: "1999-03-09"
+data: "1999-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a função e os atributos de títulos contábeis no COSIF para o registro de depósitos voluntários no Banco Central."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2840"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-09"
 ementa: "Altera a função e os atributos de títulos contábeis no COSIF para o registro de depósitos voluntários no Banco Central."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2840"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.840
 

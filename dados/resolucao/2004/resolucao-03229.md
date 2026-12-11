@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3229"
+id: "bcb:resolucao:3229"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3229"
 titulo: "Resolução Nº 3.229"
-data_publicacao: "2004-08-26"
+data: "2004-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Faculta às instituições financeiras o repasse de recursos a sociedades de crédito ao microempreendedor para realização de operações de microcrédito produtivo orientado, bem como a aquisição de operações da espécie."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3229"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-08-26"
 ementa: "Faculta às instituições financeiras o repasse de recursos a sociedades de crédito ao microempreendedor para realização de operações de microcrédito produtivo orientado, bem como a aquisição de operações da espécie."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3229"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.229
 

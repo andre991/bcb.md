@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-523"
+id: "bcb:ato-de-diretor:523"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "523"
 titulo: "Ato de Diretor Nº 523"
-data_publicacao: "2014-04-24"
+data: "2014-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "Designa Comissão para o fim específico de convidar ex-administrador da Oboé CFI S.A e da Oboé DTVM S.A, ambas em liquidação extrajudicial, a apresentar, por escrito, suas alegações e explicações sobre as conclusões dos inquéritos procedidos naquelas instituições."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=523"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-24"
 ementa: "Designa Comissão para o fim específico de convidar ex-administrador da Oboé CFI S.A e da Oboé DTVM S.A, ambas em liquidação extrajudicial, a apresentar, por escrito, suas alegações e explicações sobre as conclusões dos inquéritos procedidos naquelas instituições."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=523"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor Nº 523
 

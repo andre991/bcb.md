@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3411"
+id: "bcb:resolucao:3411"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3411"
 titulo: "Resolução Nº 3.411"
-data_publicacao: "2006-09-28"
+data: "2006-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Admite o enquadramento no Programa de Garantia da Atividade Agropecuária (Proagro) de custeio de lavouras formadas com grãos de soja transgênica no Estado do Rio Grande do Sul - safra 2006/2007."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3411"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-09-28"
 ementa: "Admite o enquadramento no Programa de Garantia da Atividade Agropecuária (Proagro) de custeio de lavouras formadas com grãos de soja transgênica no Estado do Rio Grande do Sul - safra 2006/2007."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3411"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.411
 

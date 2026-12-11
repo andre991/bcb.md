@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20522"
+id: "bcb:comunicado:20522"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20522"
 titulo: "COMUNICADO N. 020522"
-data_publicacao: "2011-01-20"
+data: "2011-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alteração da crítica \"MD - SALDO DIFERE DA CONTA 4.9.8.93.20-9\"."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20522"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-01-20"
 ementa: "Comunica alteração da crítica \"MD - SALDO DIFERE DA CONTA 4.9.8.93.20-9\"."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20522"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020522
 

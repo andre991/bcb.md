@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4790"
+id: "bcb:comunicado:4790"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4790"
 titulo: "COMUNICADO N. 004790"
-data_publicacao: "1995-09-27"
+data: "1995-09-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga taxa de juros para calculo dos encargos financeiros das opera- coes ao amparo da Linha de Credito de Liquidez - Circulares n. 2.455 e 2.464, de 27.07 e 17.08.94."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4790"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-27"
 ementa: "Divulga taxa de juros para calculo dos encargos financeiros das opera- coes ao amparo da Linha de Credito de Liquidez - Circulares n. 2.455 e 2.464, de 27.07 e 17.08.94."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4790"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004790
 

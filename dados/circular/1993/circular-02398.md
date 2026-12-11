@@ -1,15 +1,20 @@
 ---
-id: "circular-2398"
+id: "bcb:circular:2398"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2398"
 titulo: "Circular Nº 2.398"
-data_publicacao: "1993-12-29"
+data: "1993-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga novo Regulamento da Compensação Eletrônica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2398"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-29"
 ementa: "Divulga novo Regulamento da Compensação Eletrônica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2398"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.398
 

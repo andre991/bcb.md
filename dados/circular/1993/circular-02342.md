@@ -1,15 +1,20 @@
 ---
-id: "circular-2342"
+id: "bcb:circular:2342"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2342"
 titulo: "Circular Nº 2.342"
-data_publicacao: "1993-07-15"
+data: "1993-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTA A CONSTITUIÇÃO, FUNCIONAMENTO E ADMINISTRAÇÃO DE GRUPOS DE CONSÓRCIO REFERENCIADOS EM CAMINHÕES, ÔNIBUS, TRATORES, EQUIPAMENTOS RODOVIÁRIOS, MÁQUINAS E EQUIPAMENTOS AGRÍCOLAS, AERONAVES E EMBARCAÇÕES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2342"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-15"
 ementa: "REGULAMENTA A CONSTITUIÇÃO, FUNCIONAMENTO E ADMINISTRAÇÃO DE GRUPOS DE CONSÓRCIO REFERENCIADOS EM CAMINHÕES, ÔNIBUS, TRATORES, EQUIPAMENTOS RODOVIÁRIOS, MÁQUINAS E EQUIPAMENTOS AGRÍCOLAS, AERONAVES E EMBARCAÇÕES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2342"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.342
 

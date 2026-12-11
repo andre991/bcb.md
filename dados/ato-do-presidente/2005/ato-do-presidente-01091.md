@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1091"
+id: "bcb:ato-do-presidente:1091"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1091"
 titulo: "ATO-PRESI N. 001091"
-data_publicacao: "2005-03-11"
+data: "2005-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da ADMINISTRADORA DE CONSÓRCIOS CURITIBA S/C LTDA. (CNPJ 68.707.173/0001-88), com sede em Curitiba (PR);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1091"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-11"
 ementa: "I - decretar a liquidação extrajudicial da ADMINISTRADORA DE CONSÓRCIOS CURITIBA S/C LTDA. (CNPJ 68.707.173/0001-88), com sede em Curitiba (PR);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1091"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001091
 

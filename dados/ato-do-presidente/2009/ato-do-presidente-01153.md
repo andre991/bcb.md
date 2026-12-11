@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1153"
+id: "bcb:ato-do-presidente:1153"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1153"
 titulo: "ATO-PRESI N. 001153"
-data_publicacao: "2009-02-13"
+data: "2009-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da COOPERATIVA DE CRÉDITO RURAL DO VALE DO PARAÍBA LTDA. - COOPERVALE (CNPJ 00.177.554/0001-69), com sede no município de Resende (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1153"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-13"
 ementa: "I - decretar a liquidação extrajudicial da COOPERATIVA DE CRÉDITO RURAL DO VALE DO PARAÍBA LTDA. - COOPERVALE (CNPJ 00.177.554/0001-69), com sede no município de Resende (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1153"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001153
 

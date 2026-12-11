@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-98"
+id: "bcb:resolucao-bcb:98"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "98"
 titulo: "Resolução BCB N° 98"
-data_publicacao: "2021-06-01"
+data: "2021-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o Sistema de Informações de Valores a Receber (SVR) e sobre a remessa ao Banco Central do Brasil de informações relativas a valores a devolver a pessoas naturais e jurídicas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=98"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-01"
 ementa: "Dispõe sobre o Sistema de Informações de Valores a Receber (SVR) e sobre a remessa ao Banco Central do Brasil de informações relativas a valores a devolver a pessoas naturais e jurídicas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=98"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 98
 

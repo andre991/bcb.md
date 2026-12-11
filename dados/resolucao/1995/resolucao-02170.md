@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2170"
+id: "bcb:resolucao:2170"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2170"
 titulo: "Resolução Nº 2.170"
-data_publicacao: "1995-06-30"
+data: "1995-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Faculta a captação de recursos externos para repasses destinados a financiar a construção ou a aquisição de imóveis novos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2170"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-30"
 ementa: "Faculta a captação de recursos externos para repasses destinados a financiar a construção ou a aquisição de imóveis novos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2170"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.170
 

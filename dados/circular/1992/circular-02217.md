@@ -1,15 +1,20 @@
 ---
-id: "circular-2217"
+id: "bcb:circular:2217"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2217"
 titulo: "Circular Nº 2.217"
-data_publicacao: "1992-08-25"
+data: "1992-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DISPÕE SOBRE A REALIZAÇÃO DE OPERAÇÕES DE CÂMBIO DESTINADAS AO PAGAMENTO DE PRÊMIOS E INDENIZAÇÕES REFERENTES A SEGURO EM MOEDA ESTRANGEIRA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2217"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-08-25"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DISPÕE SOBRE A REALIZAÇÃO DE OPERAÇÕES DE CÂMBIO DESTINADAS AO PAGAMENTO DE PRÊMIOS E INDENIZAÇÕES REFERENTES A SEGURO EM MOEDA ESTRANGEIRA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2217"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.217
 

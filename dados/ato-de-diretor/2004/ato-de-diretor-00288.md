@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-288"
+id: "bcb:ato-de-diretor:288"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "288"
 titulo: "ATO-DE-DIRETOR N. 000288"
-data_publicacao: "2004-12-10"
+data: "2004-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a pedido, JOSÉ ROBERTO ALVES das funções de liquidante da empresa SAMAVEL ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. - Em liquidação extrajudicial - (CNPJ 65.506.016/0001-16), com sede em São Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=288"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-10"
 ementa: "I - dispensar, a pedido, JOSÉ ROBERTO ALVES das funções de liquidante da empresa SAMAVEL ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. - Em liquidação extrajudicial - (CNPJ 65.506.016/0001-16), com sede em São Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=288"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000288
 

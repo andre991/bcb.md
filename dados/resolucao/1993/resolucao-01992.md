@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1992"
+id: "bcb:resolucao:1992"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1992"
 titulo: "Resolução Nº 1.992"
-data_publicacao: "1993-06-30"
+data: "1993-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE ACERCA DAS PARTICIPAÇÕES ACIONÁRIAS, NO ÂMBITO DO PND, DAS INSTITUIÇÕES FINANCEIRAS E DEMAIS INSTITUIÇÕES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL DO BRASIL, BEM ASSIM DAS ENTIDADES FECHADAS DE PREVIDÊNCIA PRIVADA, SOCIEDADES SEGURADORAS, SOCIEDADES DE CAPITALIZAÇÃO E ENTIDADES ABERTAS DE PREVIDÊNCIA PRIVADA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1992"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-06-30"
 ementa: "DISPÕE ACERCA DAS PARTICIPAÇÕES ACIONÁRIAS, NO ÂMBITO DO PND, DAS INSTITUIÇÕES FINANCEIRAS E DEMAIS INSTITUIÇÕES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL DO BRASIL, BEM ASSIM DAS ENTIDADES FECHADAS DE PREVIDÊNCIA PRIVADA, SOCIEDADES SEGURADORAS, SOCIEDADES DE CAPITALIZAÇÃO E ENTIDADES ABERTAS DE PREVIDÊNCIA PRIVADA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1992"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.992
 

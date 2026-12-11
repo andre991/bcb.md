@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13803"
+id: "bcb:comunicado:13803"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13803"
 titulo: "COMUNICADO N. 013803"
-data_publicacao: "2005-10-25"
+data: "2005-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente ao cargo de direção no Banco Único S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13803"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-10-25"
 ementa: "Divulga Declaração de Propósito de pretendente ao cargo de direção no Banco Único S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13803"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013803
 

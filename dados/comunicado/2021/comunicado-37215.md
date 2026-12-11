@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37215"
+id: "bcb:comunicado:37215"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37215"
 titulo: "Comunicado N° 37.215"
-data_publicacao: "2021-05-31"
+data: "2021-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica atualização na versão 5.02 do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37215"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-05-31"
 ementa: "Comunica atualização na versão 5.02 do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37215"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.215
 

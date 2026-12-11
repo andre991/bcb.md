@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2669"
+id: "bcb:resolucao:2669"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2669"
 titulo: "Resolução Nº 2.669"
-data_publicacao: "1999-11-25"
+data: "1999-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o cronograma de redução do limite de aplicação de recursos no Ativo Permanente."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2669"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-25"
 ementa: "Altera o cronograma de redução do limite de aplicação de recursos no Ativo Permanente."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2669"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.669
 

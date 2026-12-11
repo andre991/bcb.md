@@ -1,15 +1,20 @@
 ---
-id: "circular-977"
+id: "bcb:circular:977"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "977"
 titulo: "Circular Nº 977"
-data_publicacao: "1985-12-18"
+data: "1985-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO CONTABIL DAS SOCIEDADES CORRETORAS (CODIC) - REEDICAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=977"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-12-18"
 ementa: "PLANO CONTABIL DAS SOCIEDADES CORRETORAS (CODIC) - REEDICAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=977"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 977
 

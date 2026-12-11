@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32140"
+id: "bcb:comunicado:32140"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32140"
 titulo: "Comunicado N° 32.140"
-data_publicacao: "2018-06-07"
+data: "2018-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32140"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-06-07"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32140"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.140
 

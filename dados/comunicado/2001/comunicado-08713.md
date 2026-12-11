@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8713"
+id: "bcb:comunicado:8713"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8713"
 titulo: "COMUNICADO N. 008713"
-data_publicacao: "2001-08-02"
+data: "2001-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as instituicoes financeiras e bolsas de valores retificacao do nome de ex- administrador das empresas Banco Santos Neves S.A. e da Corretora de Cambio e Valores Mobiliarios Cesar Santos Neves S.A. - ambas Em liquidacao extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8713"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-02"
 ementa: "Comunica as instituicoes financeiras e bolsas de valores retificacao do nome de ex- administrador das empresas Banco Santos Neves S.A. e da Corretora de Cambio e Valores Mobiliarios Cesar Santos Neves S.A. - ambas Em liquidacao extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8713"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008713
 

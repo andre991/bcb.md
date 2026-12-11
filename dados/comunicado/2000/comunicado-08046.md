@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8046"
+id: "bcb:comunicado:8046"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8046"
 titulo: "COMUNICADO N. 008046"
-data_publicacao: "2000-12-05"
+data: "2000-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Negresco S.A. _ Credito, Financiamento e Investimentos _ Em constituicao"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8046"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-05"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Negresco S.A. _ Credito, Financiamento e Investimentos _ Em constituicao"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8046"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008046
 

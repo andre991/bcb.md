@@ -1,15 +1,20 @@
 ---
-id: "resolucao-724"
+id: "bcb:resolucao:724"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "724"
 titulo: "Resolução Nº 724"
-data_publicacao: "1982-01-20"
+data: "1982-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUICOES FINANCEIRAS - AUTORIZACAO PARA PRESTACAO DE FIANCA BANCARIA PARA FINS DE GARANTIA DE EXECUCAO JUDICIAL E EXECUCAO FISCAL DA DIVIDA ATIVA DA FAZENDA PUBLICA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=724"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-01-20"
 ementa: "INSTITUICOES FINANCEIRAS - AUTORIZACAO PARA PRESTACAO DE FIANCA BANCARIA PARA FINS DE GARANTIA DE EXECUCAO JUDICIAL E EXECUCAO FISCAL DA DIVIDA ATIVA DA FAZENDA PUBLICA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=724"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 724
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40840"
+id: "bcb:comunicado:40840"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40840"
 titulo: "Comunicado N° 40.840"
-data_publicacao: "2023-10-27"
+data: "2023-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga informações relativas ao pedido de cancelamento de autorização para funcionamento da Sanmell Administradora de Consórcio Ltda., de 3 de outubro de 2023 (PE 256022)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40840"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-10-27"
 ementa: "Divulga informações relativas ao pedido de cancelamento de autorização para funcionamento da Sanmell Administradora de Consórcio Ltda., de 3 de outubro de 2023 (PE 256022)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40840"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.840
 

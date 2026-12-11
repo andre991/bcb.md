@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1000"
+id: "bcb:ato-do-presidente:1000"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1000"
 titulo: "ATO-PRESI N. 001000"
-data_publicacao: "2002-12-30"
+data: "2002-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetido pelo Ato PRESI 707, de 22.07.97, publicado no Diário Oficial da União de 23.07.97, o BANCO DO ESTADO DE ALAGOAS S.A. (CNPJ 12.275.749/0001-20), com sede em Maceió (AL);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1000"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-30"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetido pelo Ato PRESI 707, de 22.07.97, publicado no Diário Oficial da União de 23.07.97, o BANCO DO ESTADO DE ALAGOAS S.A. (CNPJ 12.275.749/0001-20), com sede em Maceió (AL);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1000"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001000
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13018"
+id: "bcb:comunicado:13018"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13018"
 titulo: "COMUNICADO N. 013018"
-data_publicacao: "2005-02-22"
+data: "2005-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores, o levantamento da indisponibilidade dos bens de ex- administrador do Banco de Desenvolvimento do Estado do Rio de Janeiro S.A. (CNPJ 30.133.060/0001-43)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13018"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-02-22"
 ementa: "Comunica às instituições financeiras e bolsas de valores, o levantamento da indisponibilidade dos bens de ex- administrador do Banco de Desenvolvimento do Estado do Rio de Janeiro S.A. (CNPJ 30.133.060/0001-43)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13018"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013018
 

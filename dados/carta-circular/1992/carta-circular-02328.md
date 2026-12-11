@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2328"
+id: "bcb:carta-circular:2328"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2328"
 titulo: "Carta Circular Nº 2.328"
-data_publicacao: "1992-10-14"
+data: "1992-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O TETO DE FINANCIAMENTO E O PARAMETRO DE CLASSIFICACAO DE PEQUENAS E MEDIAS EMPRESAS NO SEGMENTO AGROINDUSTRIAL DO PRODECER II."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2328"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-10-14"
 ementa: "ALTERA O TETO DE FINANCIAMENTO E O PARAMETRO DE CLASSIFICACAO DE PEQUENAS E MEDIAS EMPRESAS NO SEGMENTO AGROINDUSTRIAL DO PRODECER II."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2328"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.328
 

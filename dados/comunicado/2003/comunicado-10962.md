@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10962"
+id: "bcb:comunicado:10962"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10962"
 titulo: "COMUNICADO N. 010962"
-data_publicacao: "2003-04-25"
+data: "2003-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Citibank Leasing S.A.- Arrendamento Mercantil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10962"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-04-25"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Citibank Leasing S.A.- Arrendamento Mercantil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10962"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010962
 

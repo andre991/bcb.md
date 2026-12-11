@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2127"
+id: "bcb:comunicado:2127"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2127"
 titulo: "COMUNICADO N. 002127"
-data_publicacao: "1990-06-27"
+data: "1990-06-27"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2127"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-06-27"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2127"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002127
 

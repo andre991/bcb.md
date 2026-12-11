@@ -1,15 +1,20 @@
 ---
-id: "resolucao-872"
+id: "bcb:resolucao:872"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "872"
 titulo: "Resolução Nº 872"
-data_publicacao: "1983-12-20"
+data: "1983-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTO COMPULSORIO - BANCOS COMERCIAIS - IMPLANTACAO DE MEDIDAS OPERACIONAIS QUANTO AO PROGRAMA PARA BANCOS - - SUBSCRICAO DE DEBENTURES CONVERSIVEIS EM ACOES NOVAS DE EMPRESAS PRIVADAS NACIONAIS INSTITUIDO PELA RESOLUCAO 796, DE 11/01/83 - REVOGACAO AS RESOLUCOES 184, DE 20/05/71 E 250, DE 15/03/73."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=872"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-12-20"
 ementa: "RECOLHIMENTO COMPULSORIO - BANCOS COMERCIAIS - IMPLANTACAO DE MEDIDAS OPERACIONAIS QUANTO AO PROGRAMA PARA BANCOS - - SUBSCRICAO DE DEBENTURES CONVERSIVEIS EM ACOES NOVAS DE EMPRESAS PRIVADAS NACIONAIS INSTITUIDO PELA RESOLUCAO 796, DE 11/01/83 - REVOGACAO AS RESOLUCOES 184, DE 20/05/71 E 250, DE 15/03/73."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=872"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 872
 

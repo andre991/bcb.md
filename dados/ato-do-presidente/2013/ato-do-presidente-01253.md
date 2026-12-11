@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1253"
+id: "bcb:ato-do-presidente:1253"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1253"
 titulo: "Ato do Presidente Nº 1.253"
-data_publicacao: "2013-06-19"
+data: "2013-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Declara cessada a liquidação extrajudicial do Consórcio Fiorelli Administração de Bens Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1253"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-19"
 ementa: "Declara cessada a liquidação extrajudicial do Consórcio Fiorelli Administração de Bens Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1253"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente Nº 1.253
 

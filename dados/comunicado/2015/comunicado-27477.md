@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27477"
+id: "bcb:comunicado:27477"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27477"
 titulo: "Comunicado Nº 27.477"
-data_publicacao: "2015-03-19"
+data: "2015-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à constituição da Fortaleza da Barra Administradora de Consórcios Ltda. e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27477"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-19"
 ementa: "Divulga Declaração de Propósito relativa à constituição da Fortaleza da Barra Administradora de Consórcios Ltda. e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27477"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.477
 

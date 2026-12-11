@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4123"
+id: "bcb:resolucao:4123"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4123"
 titulo: "Resolução Nº 4.123"
-data_publicacao: "2012-08-23"
+data: "2012-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida as normas sobre emissão de Letra Financeira por parte das instituições financeiras que especifica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4123"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-23"
 ementa: "Altera e consolida as normas sobre emissão de Letra Financeira por parte das instituições financeiras que especifica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4123"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.123
 

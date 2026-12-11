@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33377"
+id: "bcb:comunicado:33377"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33377"
 titulo: "Comunicado N° 33.377"
-data_publicacao: "2019-04-09"
+data: "2019-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 6, 7 e 8 de abril de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33377"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-09"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 6, 7 e 8 de abril de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33377"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.377
 

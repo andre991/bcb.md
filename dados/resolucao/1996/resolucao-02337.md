@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2337"
+id: "bcb:resolucao:2337"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2337"
 titulo: "Resolução Nº 2.337"
-data_publicacao: "1996-11-28"
+data: "1996-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a instituição do registro declaratório eletrônico no âmbito do Banco Central do Brasil e altera dispositivos relacionados a investimentos externos em portfólio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2337"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-11-28"
 ementa: "Autoriza a instituição do registro declaratório eletrônico no âmbito do Banco Central do Brasil e altera dispositivos relacionados a investimentos externos em portfólio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2337"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.337
 

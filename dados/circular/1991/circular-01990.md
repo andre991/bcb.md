@@ -1,15 +1,20 @@
 ---
-id: "circular-1990"
+id: "bcb:circular:1990"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1990"
 titulo: "Circular Nº 1.990"
-data_publicacao: "1991-07-18"
+data: "1991-07-18"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDOS DE APLICACAO FINANCEIRA - EXIGIBILIDADES EM TITULOS DE DESENVOLVIMENTO ECONOMICO (TDE) E EM DEPOSITOS JUNTO AO BANCO CENTRAL - BASE DE CALCULO E SISTEMATICA DE CONSTITUICAO DOS DEPOSITOS POR INSUFICIENCIA EM TDE PARA OS DEPOSITOS OBRIGATORIOS - ALTERACOES NA CIRCULAR 1909."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1990"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-18"
 ementa: "FUNDOS DE APLICACAO FINANCEIRA - EXIGIBILIDADES EM TITULOS DE DESENVOLVIMENTO ECONOMICO (TDE) E EM DEPOSITOS JUNTO AO BANCO CENTRAL - BASE DE CALCULO E SISTEMATICA DE CONSTITUICAO DOS DEPOSITOS POR INSUFICIENCIA EM TDE PARA OS DEPOSITOS OBRIGATORIOS - ALTERACOES NA CIRCULAR 1909."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1990"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.990
 

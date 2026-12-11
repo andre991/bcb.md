@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5499"
+id: "bcb:comunicado:5499"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5499"
 titulo: "COMUNICADO N. 005499"
-data_publicacao: "1997-02-14"
+data: "1997-02-14"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento do Inquerito da BANORTE LEASING - ARRENDAMENTO MERCANTIL S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5499"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-14"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento do Inquerito da BANORTE LEASING - ARRENDAMENTO MERCANTIL S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5499"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005499
 

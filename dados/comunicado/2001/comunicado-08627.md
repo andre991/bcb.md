@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8627"
+id: "bcb:comunicado:8627"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8627"
 titulo: "COMUNICADO N. 008627"
-data_publicacao: "2001-07-11"
+data: "2001-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente(s) a cargo de direcao na na Citibank Leasing S/A _ Arrendamento Mercantil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8627"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-11"
 ementa: "Divulga Declaracao de Proposito de pretendente(s) a cargo de direcao na na Citibank Leasing S/A _ Arrendamento Mercantil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8627"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008627
 

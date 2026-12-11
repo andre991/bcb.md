@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4810"
+id: "bcb:resolucao:4810"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4810"
 titulo: "Resolução N° 4.810"
-data_publicacao: "2020-04-30"
+data: "2020-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece medidas de caráter emergencial para os procedimentos relativos à concessão, ao controle e à fiscalização das operações de crédito rural em decorrência das medidas de distanciamento social adotadas para mitigar os impactos da pandemia provocada pela Covid-19."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4810"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-30"
 ementa: "Estabelece medidas de caráter emergencial para os procedimentos relativos à concessão, ao controle e à fiscalização das operações de crédito rural em decorrência das medidas de distanciamento social adotadas para mitigar os impactos da pandemia provocada pela Covid-19."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4810"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.810
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-597"
+id: "bcb:resolucao:597"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "597"
 titulo: "Resolução Nº 597"
-data_publicacao: "1980-01-16"
+data: "1980-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "IMPORTACAO - COMISSAO DE AGENTE SOBRE IMPORTACAO, DEVIDAS A RESIDENTES NO PAIS, NAO SERAO TRANSFERIVEIS PARA O EXTERIOR, DEVENDO SEU PAGAMENTO SER EFETUADO AO AGENTE REPRESENTANTE, CONCESSIONARIO OU DISTRIBUIDOR MEDIANTE CREDITO DO EQUIVALENTE CRUZEIROS, EM CONTA BANCARIA EM NOME DO BENEFICIARIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=597"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-01-16"
 ementa: "IMPORTACAO - COMISSAO DE AGENTE SOBRE IMPORTACAO, DEVIDAS A RESIDENTES NO PAIS, NAO SERAO TRANSFERIVEIS PARA O EXTERIOR, DEVENDO SEU PAGAMENTO SER EFETUADO AO AGENTE REPRESENTANTE, CONCESSIONARIO OU DISTRIBUIDOR MEDIANTE CREDITO DO EQUIVALENTE CRUZEIROS, EM CONTA BANCARIA EM NOME DO BENEFICIARIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=597"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 597
 

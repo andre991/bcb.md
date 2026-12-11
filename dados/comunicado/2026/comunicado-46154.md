@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46154"
+id: "bcb:comunicado:46154"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46154"
 titulo: "Comunicado N° 46.154"
-data_publicacao: "2026-10-21"
+data: "2026-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46154"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-10-21"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46154"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.154
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-74"
+id: "bcb:ato-de-diretor:74"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "74"
 titulo: "ATO-DE-DIRETOR N. 000074"
-data_publicacao: "1997-12-09"
+data: "1997-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido na VALOR CORRETORA DE CAMBIO TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 62.065.578/0001-83), em liquidacao extraju- dicial, com sede em Salvador (BA)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=74"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-09"
 ementa: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido na VALOR CORRETORA DE CAMBIO TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 62.065.578/0001-83), em liquidacao extraju- dicial, com sede em Salvador (BA)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=74"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000074
 

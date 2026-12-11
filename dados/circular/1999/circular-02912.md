@@ -1,15 +1,20 @@
 ---
-id: "circular-2912"
+id: "bcb:circular:2912"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2912"
 titulo: "Circular Nº 2.912"
-data_publicacao: "1999-07-21"
+data: "1999-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a remessa de informações relativas a créditos garantidos pelo Fundo Garantidor de Créditos - FGC."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2912"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-07-21"
 ementa: "Dispõe sobre a remessa de informações relativas a créditos garantidos pelo Fundo Garantidor de Créditos - FGC."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2912"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.912
 

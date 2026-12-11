@@ -1,15 +1,20 @@
 ---
-id: "resolucao-356"
+id: "bcb:resolucao:356"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "356"
 titulo: "Resolução Nº 356"
-data_publicacao: "1976-01-12"
+data: "1976-01-12"
 orgao: "Banco Central do Brasil"
+resumo: "CRIACAO DO PROGRAMA DE CREDITO EDUCATIVO - PARTICIPACAO DO BANCO DO BANCO DO BRASIL S.A., DA CAIXA ECONOMICA FEDERAL (CEF) E DOS BANCOS COMERCIAIS, POR MEIO DE LIBERACOES DOS DEPOSITOS COMPULSORIOS, E DE DOTACOES ORCAMENTARIAS DO MINISTERIO DA EDUCACAO, SOB A EXECUCAO COORDENADA DA (CEF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=356"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-01-12"
 ementa: "CRIACAO DO PROGRAMA DE CREDITO EDUCATIVO - PARTICIPACAO DO BANCO DO BANCO DO BRASIL S.A., DA CAIXA ECONOMICA FEDERAL (CEF) E DOS BANCOS COMERCIAIS, POR MEIO DE LIBERACOES DOS DEPOSITOS COMPULSORIOS, E DE DOTACOES ORCAMENTARIAS DO MINISTERIO DA EDUCACAO, SOB A EXECUCAO COORDENADA DA (CEF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=356"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 356
 

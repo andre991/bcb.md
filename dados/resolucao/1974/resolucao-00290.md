@@ -1,15 +1,20 @@
 ---
-id: "resolucao-290"
+id: "bcb:resolucao:290"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "290"
 titulo: "Resolução Nº 290"
-data_publicacao: "1974-06-24"
+data: "1974-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADE DE CREDITO FINANCIAMENTO E INVESTIMENTO - ALTERACAO DA RESOLUCAO 274, DE 10/01/74, REFERENTE A OPERACOES DE FINANCIAMENTO AO CONSUMIDOR OU USUARIO FINAL DE SERVICOS PRESTADOS NO PAIS, NOTADAMENTE TURISMO INTERNO, VEDANDO AS OPERACOES PARA VIAGENS AO EXTERIOR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=290"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-06-24"
 ementa: "SOCIEDADE DE CREDITO FINANCIAMENTO E INVESTIMENTO - ALTERACAO DA RESOLUCAO 274, DE 10/01/74, REFERENTE A OPERACOES DE FINANCIAMENTO AO CONSUMIDOR OU USUARIO FINAL DE SERVICOS PRESTADOS NO PAIS, NOTADAMENTE TURISMO INTERNO, VEDANDO AS OPERACOES PARA VIAGENS AO EXTERIOR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=290"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 290
 

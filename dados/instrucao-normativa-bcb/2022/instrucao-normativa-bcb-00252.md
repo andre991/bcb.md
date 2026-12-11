@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-252"
+id: "bcb:instrucao-normativa-bcb:252"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "252"
 titulo: "Instrução Normativa BCB N° 252"
-data_publicacao: "2022-03-29"
+data: "2022-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga a Carta-Circular nº 3.014, de 19 de abril de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=252"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-29"
 ementa: "Revoga a Carta-Circular nº 3.014, de 19 de abril de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=252"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 252
 

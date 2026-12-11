@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-691"
+id: "bcb:instrucao-normativa-bcb:691"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "691"
 titulo: "Instrução Normativa BCB N° 691"
-data_publicacao: "2025-12-18"
+data: "2025-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Define a sistemática de envio de propostas de voto, comunicações e exposições à Secretaria da Diretoria e do Conselho Monetário Nacional – Sucon, para organização das reuniões da Diretoria Colegiada, do Comitê de Administração – Coad e do Comitê de Governança, Riscos e Controles – GRC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=691"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-18"
 ementa: "Define a sistemática de envio de propostas de voto, comunicações e exposições à Secretaria da Diretoria e do Conselho Monetário Nacional – Sucon, para organização das reuniões da Diretoria Colegiada, do Comitê de Administração – Coad e do Comitê de Governança, Riscos e Controles – GRC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=691"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 691
 

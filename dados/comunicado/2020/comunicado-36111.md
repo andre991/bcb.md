@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36111"
+id: "bcb:comunicado:36111"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36111"
 titulo: "Comunicado N° 36.111"
-data_publicacao: "2020-08-28"
+data: "2020-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Western Asset Management Company Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36111"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-28"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Western Asset Management Company Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36111"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.111
 

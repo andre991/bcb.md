@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4241"
+id: "bcb:resolucao:4241"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4241"
 titulo: "Resolução Nº 4.241"
-data_publicacao: "2013-06-28"
+data: "2013-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza o Banco Central do Brasil a realizar operação de Redesconto do Banco Central, na modalidade compra com compromisso de revenda, intradia e de um dia útil, com bancos de desenvolvimento titulares de conta Reservas Bancárias e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4241"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-28"
 ementa: "Autoriza o Banco Central do Brasil a realizar operação de Redesconto do Banco Central, na modalidade compra com compromisso de revenda, intradia e de um dia útil, com bancos de desenvolvimento titulares de conta Reservas Bancárias e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4241"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.241
 

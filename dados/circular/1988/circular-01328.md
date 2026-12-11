@@ -1,15 +1,20 @@
 ---
-id: "circular-1328"
+id: "bcb:circular:1328"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1328"
 titulo: "Circular Nº 1.328"
-data_publicacao: "1988-07-06"
+data: "1988-07-06"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS COMERCIAIS - REMESSA DE INFORMACOES AO BANCO CENTRAL - DETERMINA QUE OS BANCOS COMERCIAIS DEVEM ENCAMINHAR A ESTE ORGAO, DEPARTAMENTO DE CADASTRO E INFORMACOES (DECAD), OS DADOS RELATIVOS A LOCALIZACAO DE SUAS AGENCIAS, DESDOBRAMENTOS DE DEPENDENCIAS NO EXTERIOR, POSTOS DE CAMBIO MANUAL (PCM) E POSTOS AVANCADOS DE CREDITO RURAL (PACRE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1328"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-07-06"
 ementa: "BANCOS COMERCIAIS - REMESSA DE INFORMACOES AO BANCO CENTRAL - DETERMINA QUE OS BANCOS COMERCIAIS DEVEM ENCAMINHAR A ESTE ORGAO, DEPARTAMENTO DE CADASTRO E INFORMACOES (DECAD), OS DADOS RELATIVOS A LOCALIZACAO DE SUAS AGENCIAS, DESDOBRAMENTOS DE DEPENDENCIAS NO EXTERIOR, POSTOS DE CAMBIO MANUAL (PCM) E POSTOS AVANCADOS DE CREDITO RURAL (PACRE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1328"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.328
 

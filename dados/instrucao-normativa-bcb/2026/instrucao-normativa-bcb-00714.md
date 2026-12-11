@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-714"
+id: "bcb:instrucao-normativa-bcb:714"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "714"
 titulo: "Instrução Normativa BCB N° 714"
-data_publicacao: "2026-03-04"
+data: "2026-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos e modelos de documentos necessários à instrução de pedidos de autorização e de comunicação de alterações relacionados a arranjos de pagamento integrantes do Sistema de Pagamentos Brasileiro (SPB)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=714"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-04"
 ementa: "Divulga procedimentos e modelos de documentos necessários à instrução de pedidos de autorização e de comunicação de alterações relacionados a arranjos de pagamento integrantes do Sistema de Pagamentos Brasileiro (SPB)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=714"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 714
 

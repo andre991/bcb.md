@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2495"
+id: "bcb:carta-circular:2495"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2495"
 titulo: "Carta Circular Nº 2.495"
-data_publicacao: "1994-09-09"
+data: "1994-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da negociacao e contabilizacao de operacoes de compra ou recompra de titulos de renda fixa de emissao ou aceite proprio ou de instituicoes ligadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2495"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-09"
 ementa: "Esclarece acerca da negociacao e contabilizacao de operacoes de compra ou recompra de titulos de renda fixa de emissao ou aceite proprio ou de instituicoes ligadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2495"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.495
 

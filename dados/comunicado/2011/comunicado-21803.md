@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21803"
+id: "bcb:comunicado:21803"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21803"
 titulo: "COMUNICADO N. 021803"
-data_publicacao: "2011-12-19"
+data: "2011-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a publicação de nova versão do Manual de Acesso ao STR via Internet."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21803"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-19"
 ementa: "Comunica a publicação de nova versão do Manual de Acesso ao STR via Internet."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21803"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021803
 

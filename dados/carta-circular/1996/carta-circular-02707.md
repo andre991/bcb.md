@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2707"
+id: "bcb:carta-circular:2707"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2707"
 titulo: "Carta Circular Nº 2.707"
-data_publicacao: "1996-12-13"
+data: "1996-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a possibilidade de ingresso de moeda para cobertura de gastos locais nas operacoes de financiamento a importacao nos moldes dos Comunicados FIRCE n. 25 e n. 26."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2707"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-13"
 ementa: "Esclarece sobre a possibilidade de ingresso de moeda para cobertura de gastos locais nas operacoes de financiamento a importacao nos moldes dos Comunicados FIRCE n. 25 e n. 26."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2707"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.707
 

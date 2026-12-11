@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-431"
+id: "bcb:ato-de-diretor:431"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "431"
 titulo: "ATO-DE-DIRETOR N. 000431"
-data_publicacao: "2011-09-16"
+data: "2011-09-16"
 orgao: "Banco Central do Brasil"
+resumo: "Art. 1º Fica nomeado o servidor Wilson Ferreira Ribeiro, matrícula n.º 9.874.070-9, na função de relator, devendo acumular a função de presidente na ausência do titular, durante o período de 19/09/2011 a 07/10/2011, na Comissão de Inquérito instaurada na LIBRA ADMINISTRADORA DE CONSÓRCIOS LTDA. (CNPJ 27.148.394/0001-86), em liquidação extrajudicial, com sede no Rio de Janeiro (RJ)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=431"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-16"
 ementa: "Art. 1º Fica nomeado o servidor Wilson Ferreira Ribeiro, matrícula n.º 9.874.070-9, na função de relator, devendo acumular a função de presidente na ausência do titular, durante o período de 19/09/2011 a 07/10/2011, na Comissão de Inquérito instaurada na LIBRA ADMINISTRADORA DE CONSÓRCIOS LTDA. (CNPJ 27.148.394/0001-86), em liquidação extrajudicial, com sede no Rio de Janeiro (RJ)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=431"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000431
 

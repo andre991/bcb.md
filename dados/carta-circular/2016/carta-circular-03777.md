@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3777"
+id: "bcb:carta-circular:3777"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3777"
 titulo: "Carta Circular N° 3.777"
-data_publicacao: "2016-08-12"
+data: "2016-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos e orientações sobre a transição dos usuários e de suas respectivas competências entre o atual e o novo sistema de controle de acesso ao Selic."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3777"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-08-12"
 ementa: "Estabelece procedimentos e orientações sobre a transição dos usuários e de suas respectivas competências entre o atual e o novo sistema de controle de acesso ao Selic."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3777"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.777
 

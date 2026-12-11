@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12890"
+id: "bcb:comunicado:12890"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12890"
 titulo: "COMUNICADO N. 012890"
-data_publicacao: "2005-01-18"
+data: "2005-01-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no HSBC (Brasil) Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12890"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-01-18"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no HSBC (Brasil) Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12890"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012890
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19645"
+id: "bcb:comunicado:19645"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19645"
 titulo: "COMUNICADO N. 019645"
-data_publicacao: "2010-04-28"
+data: "2010-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 29 de abril de 2010."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19645"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-28"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 29 de abril de 2010."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19645"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019645
 

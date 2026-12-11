@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19426"
+id: "bcb:comunicado:19426"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19426"
 titulo: "COMUNICADO N. 019426"
-data_publicacao: "2010-03-09"
+data: "2010-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito do Leste de Minas Ltda. - SICOOB CREDICAF."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19426"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-09"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito do Leste de Minas Ltda. - SICOOB CREDICAF."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19426"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019426
 

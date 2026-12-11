@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-27"
+id: "bcb:instrucao-normativa-bcb:27"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "27"
 titulo: "Instrução Normativa BCB N° 27"
-data_publicacao: "2020-10-13"
+data: "2020-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos operacionais relativos à manutenção no Banco Central do Brasil de recursos, em espécie, correspondentes ao valor do saldo das moedas eletrônicas mantidas em conta de pagamento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=27"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-13"
 ementa: "Estabelece procedimentos operacionais relativos à manutenção no Banco Central do Brasil de recursos, em espécie, correspondentes ao valor do saldo das moedas eletrônicas mantidas em conta de pagamento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=27"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 27
 

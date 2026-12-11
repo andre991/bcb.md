@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5017"
+id: "bcb:resolucao-cmn:5017"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5017"
 titulo: "Resolução CMN N° 5.017"
-data_publicacao: "2022-05-10"
+data: "2022-05-10"
 orgao: "Conselho Monetário Nacional"
+resumo: "Eleva para até dois anos o prazo de reembolso do crédito rural de custeio destinado à atividade de suinocultura não explorada sob regime de integração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5017"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-05-10"
 ementa: "Eleva para até dois anos o prazo de reembolso do crédito rural de custeio destinado à atividade de suinocultura não explorada sob regime de integração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5017"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.017
 

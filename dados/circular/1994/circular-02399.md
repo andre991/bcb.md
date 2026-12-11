@@ -1,15 +1,20 @@
 ---
-id: "circular-2399"
+id: "bcb:circular:2399"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2399"
 titulo: "Circular Nº 2.399"
-data_publicacao: "1994-01-12"
+data: "1994-01-12"
 orgao: "Banco Central do Brasil"
+resumo: "Permite aos bancos credenciados a operar no mercado de câmbio de taxas flutuantes a manutenção apartada de posição de câmbio comprada - Mercado de câmbio de taxas flutuantes atualização nº 32."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2399"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-01-12"
 ementa: "Permite aos bancos credenciados a operar no mercado de câmbio de taxas flutuantes a manutenção apartada de posição de câmbio comprada - Mercado de câmbio de taxas flutuantes atualização nº 32."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2399"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.399
 

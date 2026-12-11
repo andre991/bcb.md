@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3357"
+id: "bcb:resolucao:3357"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3357"
 titulo: "Resolução Nº 3.357"
-data_publicacao: "2006-03-31"
+data: "2006-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento anexo à Resolução 3.121, de 2003, que dispõe sobre as diretrizes pertinentes à aplicação dos recursos dos planos de benefícios das entidades fechadas de previdência complementar."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3357"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-31"
 ementa: "Altera o Regulamento anexo à Resolução 3.121, de 2003, que dispõe sobre as diretrizes pertinentes à aplicação dos recursos dos planos de benefícios das entidades fechadas de previdência complementar."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3357"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.357
 

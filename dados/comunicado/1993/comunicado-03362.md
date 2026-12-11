@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3362"
+id: "bcb:comunicado:3362"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3362"
 titulo: "COMUNICADO N. 003362"
-data_publicacao: "1993-06-15"
+data: "1993-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA O VALOR DA UNIDADE PADRAO DE CAPITAL (UPC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3362"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-06-15"
 ementa: "DIVULGA O VALOR DA UNIDADE PADRAO DE CAPITAL (UPC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3362"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003362
 

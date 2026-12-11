@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20743"
+id: "bcb:comunicado:20743"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20743"
 titulo: "COMUNICADO N. 020743"
-data_publicacao: "2011-03-16"
+data: "2011-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Agência de Fomento do Estado de Mato Grosso S/A - MT Fomento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20743"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-16"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Agência de Fomento do Estado de Mato Grosso S/A - MT Fomento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20743"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020743
 

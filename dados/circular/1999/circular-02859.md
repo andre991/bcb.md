@@ -1,15 +1,20 @@
 ---
-id: "circular-2859"
+id: "bcb:circular:2859"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2859"
 titulo: "Circular Nº 2.859"
-data_publicacao: "1999-01-28"
+data: "1999-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece prazos mínimos para a contratação, renovação e prorrogação de operações de empréstimo externo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2859"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-01-28"
 ementa: "Estabelece prazos mínimos para a contratação, renovação e prorrogação de operações de empréstimo externo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2859"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.859
 

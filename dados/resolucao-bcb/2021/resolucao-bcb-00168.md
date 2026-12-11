@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-168"
+id: "bcb:resolucao-bcb:168"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "168"
 titulo: "Resolução BCB N° 168"
-data_publicacao: "2021-12-01"
+data: "2021-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os critérios contábeis aplicáveis às instituições de pagamento, às sociedades corretoras de títulos e valores mobiliários, às sociedades distribuidoras de títulos e valores mobiliários e às sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil na elaboração dos documentos contábeis consolidados do conglomerado prudencial e sobre os procedimentos operacionais para a elaboração desses documentos pelas instituições financeiras e pelas instituições de pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=168"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-01"
 ementa: "Dispõe sobre os critérios contábeis aplicáveis às instituições de pagamento, às sociedades corretoras de títulos e valores mobiliários, às sociedades distribuidoras de títulos e valores mobiliários e às sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil na elaboração dos documentos contábeis consolidados do conglomerado prudencial e sobre os procedimentos operacionais para a elaboração desses documentos pelas instituições financeiras e pelas instituições de pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=168"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 168
 

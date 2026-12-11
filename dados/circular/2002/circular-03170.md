@@ -1,15 +1,20 @@
 ---
-id: "circular-3170"
+id: "bcb:circular:3170"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3170"
 titulo: "Circular Nº 3.170"
-data_publicacao: "2002-12-20"
+data: "2002-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga a Circular 3.142, de 2002, que dispõe sobre o prazo para a certificação de empregados das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3170"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-20"
 ementa: "Revoga a Circular 3.142, de 2002, que dispõe sobre o prazo para a certificação de empregados das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3170"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.170
 

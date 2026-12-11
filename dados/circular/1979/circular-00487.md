@@ -1,15 +1,20 @@
 ---
-id: "circular-487"
+id: "bcb:circular:487"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "487"
 titulo: "Circular Nº 487"
-data_publicacao: "1979-12-21"
+data: "1979-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMAS DE FINANCIAMENTO - EMPRESAS COMERCIAIS EXPORTADORAS NACIONAIS (RESOLUCAO 329, 16/07/75) - AS EMPRESAS COMERCIAIS EXPORTADORAS OU PRODUTORAS EXPORTADORAS (RESOLUCAO 330, DE 16/07/75), AS EMPRESAS PRODUTORAS EXPORTADORAS (RESOLUCAO 515, DE 08/02/79) - RESOLUCAO 581, DE 07/12/79, 582, DE 07/12/79 E 583, DE 07/12/79 - ALTERACOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=487"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-12-21"
 ementa: "PROGRAMAS DE FINANCIAMENTO - EMPRESAS COMERCIAIS EXPORTADORAS NACIONAIS (RESOLUCAO 329, 16/07/75) - AS EMPRESAS COMERCIAIS EXPORTADORAS OU PRODUTORAS EXPORTADORAS (RESOLUCAO 330, DE 16/07/75), AS EMPRESAS PRODUTORAS EXPORTADORAS (RESOLUCAO 515, DE 08/02/79) - RESOLUCAO 581, DE 07/12/79, 582, DE 07/12/79 E 583, DE 07/12/79 - ALTERACOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=487"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 487
 

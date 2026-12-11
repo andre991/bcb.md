@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29535"
+id: "bcb:comunicado:29535"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29535"
 titulo: "Comunicado N° 29.535"
-data_publicacao: "2016-05-25"
+data: "2016-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29535"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-05-25"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29535"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.535
 

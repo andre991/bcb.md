@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2390"
+id: "bcb:resolucao:2390"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2390"
 titulo: "Resolução Nº 2.390"
-data_publicacao: "1997-05-22"
+data: "1997-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Determina às instituições que especifica a prestação ao Banco Central do Brasil de informações sobre clientes, objetivando a implementação do sistema Central de Risco de Crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2390"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-22"
 ementa: "Determina às instituições que especifica a prestação ao Banco Central do Brasil de informações sobre clientes, objetivando a implementação do sistema Central de Risco de Crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2390"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.390
 

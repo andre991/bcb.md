@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3567"
+id: "bcb:comunicado:3567"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3567"
 titulo: "COMUNICADO N. 003567"
-data_publicacao: "1993-10-28"
+data: "1993-10-28"
 orgao: "Banco Central do Brasil"
+resumo: "Sistema de Registro de Operacoes com o Setor Publico - Circular n. 2.367, de 23.09.93 - transacao PDIP500 do SISBACEN - Normas para o fornecimento das informa- coes"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3567"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-10-28"
 ementa: "Sistema de Registro de Operacoes com o Setor Publico - Circular n. 2.367, de 23.09.93 - transacao PDIP500 do SISBACEN - Normas para o fornecimento das informa- coes"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3567"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003567
 

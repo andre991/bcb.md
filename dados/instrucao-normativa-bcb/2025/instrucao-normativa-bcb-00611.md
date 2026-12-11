@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-611"
+id: "bcb:instrucao-normativa-bcb:611"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "611"
 titulo: "Instrução Normativa BCB N° 611"
-data_publicacao: "2025-04-22"
+data: "2025-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os tipos de ativos financeiros passíveis de vinculação a boletos de cobrança dinâmicos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=611"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-04-22"
 ementa: "Dispõe sobre os tipos de ativos financeiros passíveis de vinculação a boletos de cobrança dinâmicos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=611"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 611
 

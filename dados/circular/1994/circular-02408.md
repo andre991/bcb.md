@@ -1,15 +1,20 @@
 ---
-id: "circular-2408"
+id: "bcb:circular:2408"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2408"
 titulo: "Circular Nº 2.408"
-data_publicacao: "1994-03-02"
+data: "1994-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as ocorrências relacionadas a operações de câmbio que se inserem nas disposições do art. 37 da Lei nº 4.595, de 31.12.64, e estabelece procedimentos reparatórios para remessas indevidas ao exterior."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2408"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-02"
 ementa: "Divulga as ocorrências relacionadas a operações de câmbio que se inserem nas disposições do art. 37 da Lei nº 4.595, de 31.12.64, e estabelece procedimentos reparatórios para remessas indevidas ao exterior."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2408"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.408
 

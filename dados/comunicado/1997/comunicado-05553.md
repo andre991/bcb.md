@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5553"
+id: "bcb:comunicado:5553"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5553"
 titulo: "COMUNICADO N. 005553"
-data_publicacao: "1997-03-12"
+data: "1997-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 11 de marco de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5553"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-03-12"
 ementa: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 11 de marco de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5553"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005553
 

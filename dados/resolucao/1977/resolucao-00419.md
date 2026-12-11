@@ -1,15 +1,20 @@
 ---
-id: "resolucao-419"
+id: "bcb:resolucao:419"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "419"
 titulo: "Resolução Nº 419"
-data_publicacao: "1977-02-16"
+data: "1977-02-16"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - FINANCIAMENTO PARA AQUISICAO DE FERTILIZANTES - ISENCAO DE JUROS - ABRANGE VERBAS PARA FINALIDADES CONTIDAS NOS ORCAMENTOS DE PROJETOS AUTONOMOS OU DOS QUE ESTIVEREM AMPARADOS POR PROGRAMAS ESPECIAIS (PROTERRA, POLONORDESTE, POLOCENTRO E OUTROS)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=419"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-02-16"
 ementa: "CREDITO RURAL - FINANCIAMENTO PARA AQUISICAO DE FERTILIZANTES - ISENCAO DE JUROS - ABRANGE VERBAS PARA FINALIDADES CONTIDAS NOS ORCAMENTOS DE PROJETOS AUTONOMOS OU DOS QUE ESTIVEREM AMPARADOS POR PROGRAMAS ESPECIAIS (PROTERRA, POLONORDESTE, POLOCENTRO E OUTROS)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=419"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 419
 

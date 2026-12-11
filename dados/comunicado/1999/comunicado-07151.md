@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7151"
+id: "bcb:comunicado:7151"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7151"
 titulo: "COMUNICADO N. 007151"
-data_publicacao: "1999-12-17"
+data: "1999-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de adminis- tracao na Distribuidora Hispano Brasileira de Titulos e Valores Mobiliarios S/A - em constituicao"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7151"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-17"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de adminis- tracao na Distribuidora Hispano Brasileira de Titulos e Valores Mobiliarios S/A - em constituicao"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7151"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007151
 

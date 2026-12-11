@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1046"
+id: "bcb:ato-do-presidente:1046"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1046"
 titulo: "ATO-PRESI N. 001046"
-data_publicacao: "2003-10-22"
+data: "2003-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a pedido, MARCELLO TOSTES PACHECO DE MELLO, carteira de identidade 1.930.338 - IFP/RJ e CPF 010.948.317- 00, das funções de liquidante da HOT DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. - Em liquidação extrajudicial - (CNPJ 27.683.465/0001-40), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1046"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-10-22"
 ementa: "I - dispensar, a pedido, MARCELLO TOSTES PACHECO DE MELLO, carteira de identidade 1.930.338 - IFP/RJ e CPF 010.948.317- 00, das funções de liquidante da HOT DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. - Em liquidação extrajudicial - (CNPJ 27.683.465/0001-40), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1046"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001046
 

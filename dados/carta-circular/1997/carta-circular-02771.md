@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2771"
+id: "bcb:carta-circular:2771"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2771"
 titulo: "Carta Circular Nº 2.771"
-data_publicacao: "1997-11-20"
+data: "1997-11-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento Anexo à Circular nº 2.731, de 13.12.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2771"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-20"
 ementa: "Altera o Regulamento Anexo à Circular nº 2.731, de 13.12.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2771"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.771
 

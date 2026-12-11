@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2539"
+id: "bcb:resolucao:2539"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2539"
 titulo: "Resolução Nº 2.539"
-data_publicacao: "1998-08-26"
+data: "1998-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições especiais de financiamento, ao amparo de recursos administrados pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES), para aquisição ou manutenção/ recuperação de máquinas, tratores, colheitadeiras e implementos agrícolas, bem como de equipamentos relacionados com armazéns agrícolas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2539"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-26"
 ementa: "Estabelece condições especiais de financiamento, ao amparo de recursos administrados pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES), para aquisição ou manutenção/ recuperação de máquinas, tratores, colheitadeiras e implementos agrícolas, bem como de equipamentos relacionados com armazéns agrícolas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2539"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.539
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25260"
+id: "bcb:comunicado:25260"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25260"
 titulo: "Comunicado Nº 25.260"
-data_publicacao: "2014-02-11"
+data: "2014-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco IBM S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25260"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-02-11"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco IBM S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25260"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.260
 

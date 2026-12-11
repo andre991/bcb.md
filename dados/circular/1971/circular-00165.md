@@ -1,15 +1,20 @@
 ---
-id: "circular-165"
+id: "bcb:circular:165"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "165"
 titulo: "Circular Nº 165"
-data_publicacao: "1971-10-20"
+data: "1971-10-20"
 orgao: "Banco Central do Brasil"
+resumo: "REFORMULACAO DA DISCIPLINA ESTABELECIDA COM A CIRCULAR 58, DE 14/11/66, RELATIVAMENTE AOS EFEITOS DA EMISSAO DE CHEQUES SEM SUFICIENTE PROVISAO DE FUNDOS - CIRCULAR 162, DE 26/08/71 - PROPOE A EXPEDICAO DE COMUNICADO AOS BANCOS, CAIXAS ECONOMICAS E COOPERATIVAS DE CREDITO, ESTABELECENDO O PRAZO PARA 01/01/72, PARA AS NECESSARIAS ADAPTACOES DAS CAMARAS DE FUNCIONAMENTO. ."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=165"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-10-20"
 ementa: "REFORMULACAO DA DISCIPLINA ESTABELECIDA COM A CIRCULAR 58, DE 14/11/66, RELATIVAMENTE AOS EFEITOS DA EMISSAO DE CHEQUES SEM SUFICIENTE PROVISAO DE FUNDOS - CIRCULAR 162, DE 26/08/71 - PROPOE A EXPEDICAO DE COMUNICADO AOS BANCOS, CAIXAS ECONOMICAS E COOPERATIVAS DE CREDITO, ESTABELECENDO O PRAZO PARA 01/01/72, PARA AS NECESSARIAS ADAPTACOES DAS CAMARAS DE FUNCIONAMENTO. ."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=165"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 165
 

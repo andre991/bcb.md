@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3443"
+id: "bcb:resolucao:3443"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3443"
 titulo: "Resolução Nº 3.443"
-data_publicacao: "2007-02-28"
+data: "2007-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida as disposições sobre aplicação no exterior das disponibilidades dos bancos autorizados a operar em câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3443"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-02-28"
 ementa: "Altera e consolida as disposições sobre aplicação no exterior das disponibilidades dos bancos autorizados a operar em câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3443"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.443
 

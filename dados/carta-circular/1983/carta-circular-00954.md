@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-954"
+id: "bcb:carta-circular:954"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "954"
 titulo: "Carta Circular Nº 954"
-data_publicacao: "1983-11-09"
+data: "1983-11-09"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza o MNI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=954"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-11-09"
 ementa: "Atualiza o MNI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=954"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 954
 

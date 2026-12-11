@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4277"
+id: "bcb:resolucao:4277"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4277"
 titulo: "Resolução Nº 4.277"
-data_publicacao: "2013-10-31"
+data: "2013-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece requisitos mínimos e ajustes prudenciais a serem observados no processo de apreçamento de instrumentos financeiros avaliados pelo valor de mercado."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4277"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-10-31"
 ementa: "Estabelece requisitos mínimos e ajustes prudenciais a serem observados no processo de apreçamento de instrumentos financeiros avaliados pelo valor de mercado."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4277"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.277
 

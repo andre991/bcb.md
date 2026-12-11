@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38288"
+id: "bcb:comunicado:38288"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38288"
 titulo: "Comunicado N° 38.288"
-data_publicacao: "2022-02-03"
+data: "2022-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições para o acolhimento de depósitos voluntários a prazo de instituições financeiras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38288"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-02-03"
 ementa: "Divulga as condições para o acolhimento de depósitos voluntários a prazo de instituições financeiras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38288"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.288
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35334"
+id: "bcb:comunicado:35334"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35334"
 titulo: "Comunicado N° 35.334"
-data_publicacao: "2020-03-16"
+data: "2020-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35334"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-16"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35334"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.334
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35229"
+id: "bcb:comunicado:35229"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35229"
 titulo: "Comunicado N° 35.229"
-data_publicacao: "2020-02-27"
+data: "2020-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 22, 23, 24, 25 e 26 de fevereiro de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35229"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-02-27"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 22, 23, 24, 25 e 26 de fevereiro de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35229"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.229
 

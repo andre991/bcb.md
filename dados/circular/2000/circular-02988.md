@@ -1,15 +1,20 @@
 ---
-id: "circular-2988"
+id: "bcb:circular:2988"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2988"
 titulo: "Circular Nº 2.988"
-data_publicacao: "2000-06-29"
+data: "2000-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Institui obrigatoriedade para a remessa diária de informações, pelas bolsas de mercadorias e de futuros, relativas a contratos nelas registrados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2988"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-29"
 ementa: "Institui obrigatoriedade para a remessa diária de informações, pelas bolsas de mercadorias e de futuros, relativas a contratos nelas registrados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2988"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.988
 

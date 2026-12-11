@@ -1,15 +1,20 @@
 ---
-id: "circular-3085"
+id: "bcb:circular:3085"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3085"
 titulo: "Circular Nº 3.085"
-data_publicacao: "2002-02-15"
+data: "2002-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre procedimentos a serem observados pelas administradoras de consórcio na contratação de operações e na prestação de serviços aos consorciados."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3085"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-02-15"
 ementa: "Dispõe sobre procedimentos a serem observados pelas administradoras de consórcio na contratação de operações e na prestação de serviços aos consorciados."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3085"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.085
 

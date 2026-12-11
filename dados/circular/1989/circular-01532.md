@@ -1,15 +1,20 @@
 ---
-id: "circular-1532"
+id: "bcb:circular:1532"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1532"
 titulo: "Circular Nº 1.532"
-data_publicacao: "1989-09-13"
+data: "1989-09-13"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa em NCz$ 399,99 o valor limite dos cheques a serem trocados nas sessões especificas de que trata o MNI 4-3-6-6."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1532"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-09-13"
 ementa: "Fixa em NCz$ 399,99 o valor limite dos cheques a serem trocados nas sessões especificas de que trata o MNI 4-3-6-6."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1532"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.532
 

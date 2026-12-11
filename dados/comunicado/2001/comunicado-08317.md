@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8317"
+id: "bcb:comunicado:8317"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8317"
 titulo: "COMUNICADO N. 008317"
-data_publicacao: "2001-03-29"
+data: "2001-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as instituicoes financeiras e bolsas de valores a decretacao da liqui- dacao extrajudicial da empresa Uruguaia- na Administradora de Consorcios Ltda., a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens dos controladores e dos ex- administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8317"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-29"
 ementa: "Comunica as instituicoes financeiras e bolsas de valores a decretacao da liqui- dacao extrajudicial da empresa Uruguaia- na Administradora de Consorcios Ltda., a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens dos controladores e dos ex- administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8317"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008317
 

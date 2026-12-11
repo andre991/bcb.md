@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31043"
+id: "bcb:comunicado:31043"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31043"
 titulo: "Comunicado N° 31.043"
-data_publicacao: "2017-08-01"
+data: "2017-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 29, 30 e 31 de julho de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31043"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-08-01"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 29, 30 e 31 de julho de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31043"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.043
 

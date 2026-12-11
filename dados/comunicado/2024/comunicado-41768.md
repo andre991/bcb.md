@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41768"
+id: "bcb:comunicado:41768"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41768"
 titulo: "Comunicado N° 41.768"
-data_publicacao: "2024-06-21"
+data: "2024-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 20 de junho de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41768"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-06-21"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 20 de junho de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41768"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.768
 

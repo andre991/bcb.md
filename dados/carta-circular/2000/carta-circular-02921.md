@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2921"
+id: "bcb:carta-circular:2921"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2921"
 titulo: "Carta Circular Nº 2.921"
-data_publicacao: "2000-06-21"
+data: "2000-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "Cria desdobramentos de subgrupo, títulos e subtítulos, elimina subtítulos e altera função de títulos no COSIF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2921"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-21"
 ementa: "Cria desdobramentos de subgrupo, títulos e subtítulos, elimina subtítulos e altera função de títulos no COSIF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2921"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.921
 

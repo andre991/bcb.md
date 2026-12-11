@@ -1,15 +1,20 @@
 ---
-id: "circular-2798"
+id: "bcb:circular:2798"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2798"
 titulo: "Circular Nº 2.798"
-data_publicacao: "1997-12-23"
+data: "1997-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe acerca da atuação de fundos de investimento financeiro e de fundos de renda fixa - capital estrangeiro nos mercados de derivativos, bem como prorroga o prazo para adaptação ao disposto na Circular nº 2.786, de 27.11.97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2798"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-23"
 ementa: "Dispõe acerca da atuação de fundos de investimento financeiro e de fundos de renda fixa - capital estrangeiro nos mercados de derivativos, bem como prorroga o prazo para adaptação ao disposto na Circular nº 2.786, de 27.11.97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2798"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.798
 

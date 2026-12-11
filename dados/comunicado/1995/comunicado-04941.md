@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4941"
+id: "bcb:comunicado:4941"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4941"
 titulo: "COMUNICADO N. 004941"
-data_publicacao: "1995-12-27"
+data: "1995-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite, as Instituicoes Financeiras e Bolsas de Valores, solicitacaoda SU- SEP sobre levantamento de indisponibili- dade de bens."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4941"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-12-27"
 ementa: "Transmite, as Instituicoes Financeiras e Bolsas de Valores, solicitacaoda SU- SEP sobre levantamento de indisponibili- dade de bens."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4941"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004941
 

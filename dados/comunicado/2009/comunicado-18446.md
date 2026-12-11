@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18446"
+id: "bcb:comunicado:18446"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18446"
 titulo: "COMUNICADO N. 018446"
-data_publicacao: "2009-05-12"
+data: "2009-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alterações nas Instruções de Preenchimento do Demonstrativo de Limites Operacionais (DLO), de que tratam a Circular nº 3.398 e Carta-Circular nº 3.368, ambas de 2008, a partir da data-base de maio de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18446"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-05-12"
 ementa: "Comunica alterações nas Instruções de Preenchimento do Demonstrativo de Limites Operacionais (DLO), de que tratam a Circular nº 3.398 e Carta-Circular nº 3.368, ambas de 2008, a partir da data-base de maio de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18446"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018446
 

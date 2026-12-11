@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3633"
+id: "bcb:carta-circular:3633"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3633"
 titulo: "Carta Circular Nº 3.633"
-data_publicacao: "2014-02-03"
+data: "2014-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca das disposições da Resolução nº 4.271, de 30 de setembro de 2013, que dispõe sobre os critérios de concessão de financiamento imobiliário e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3633"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-02-03"
 ementa: "Esclarece acerca das disposições da Resolução nº 4.271, de 30 de setembro de 2013, que dispõe sobre os critérios de concessão de financiamento imobiliário e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3633"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.633
 

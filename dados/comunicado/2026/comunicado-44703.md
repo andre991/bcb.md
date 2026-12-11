@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44703"
+id: "bcb:comunicado:44703"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44703"
 titulo: "Comunicado N° 44.703"
-data_publicacao: "2026-02-10"
+data: "2026-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44703"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-02-10"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44703"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.703
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-648"
+id: "bcb:circular:648"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "648"
 titulo: "Circular Nº 648"
-data_publicacao: "1981-08-05"
+data: "1981-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "RESOLUCAO 63, DE 21/08/67 - EMPRESTIMOS EXTERNOS - REPASSES A ENTIDADES DO SETOR PUBLICO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=648"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-08-05"
 ementa: "RESOLUCAO 63, DE 21/08/67 - EMPRESTIMOS EXTERNOS - REPASSES A ENTIDADES DO SETOR PUBLICO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=648"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 648
 

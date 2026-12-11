@@ -1,15 +1,20 @@
 ---
-id: "circular-2961"
+id: "bcb:circular:2961"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2961"
 titulo: "Circular Nº 2.961"
-data_publicacao: "2000-01-20"
+data: "2000-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o prazo para implementação e atendimento às disposições da Circular nº 2.958, de 2000."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2961"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-01-20"
 ementa: "Altera o prazo para implementação e atendimento às disposições da Circular nº 2.958, de 2000."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2961"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.961
 

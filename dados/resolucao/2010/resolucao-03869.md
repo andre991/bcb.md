@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3869"
+id: "bcb:resolucao:3869"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3869"
 titulo: "Resolução Nº 3.869"
-data_publicacao: "2010-06-17"
+data: "2010-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "Define as condições aplicáveis aos financiamentos com recursos do Fundo de Terras e da Reforma Agrária, de que tratam a Lei Complementar nº 93, de 4 de fevereiro de 1998, e o Decreto nº 4.892, de 25 de novembro de 2003, efetuados a partir de 1º de julho de 2010, e altera a Resolução nº 3.231, de 31 de agosto de 2004."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3869"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-17"
 ementa: "Define as condições aplicáveis aos financiamentos com recursos do Fundo de Terras e da Reforma Agrária, de que tratam a Lei Complementar nº 93, de 4 de fevereiro de 1998, e o Decreto nº 4.892, de 25 de novembro de 2003, efetuados a partir de 1º de julho de 2010, e altera a Resolução nº 3.231, de 31 de agosto de 2004."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3869"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.869
 

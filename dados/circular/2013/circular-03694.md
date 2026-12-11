@@ -1,15 +1,20 @@
 ---
-id: "circular-3694"
+id: "bcb:circular:3694"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3694"
 titulo: "Circular Nº 3.694"
-data_publicacao: "2013-12-26"
+data: "2013-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga a Circular nº 3.668, de 25 de setembro de 2013, que estabelece procedimentos para elaboração e remessa do Balancete Patrimonial Analítico – Conglomerado Prudencial."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3694"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-26"
 ementa: "Revoga a Circular nº 3.668, de 25 de setembro de 2013, que estabelece procedimentos para elaboração e remessa do Balancete Patrimonial Analítico – Conglomerado Prudencial."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3694"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.694
 

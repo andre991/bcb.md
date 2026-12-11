@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7626"
+id: "bcb:comunicado:7626"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7626"
 titulo: "COMUNICADO N. 007626"
-data_publicacao: "2000-06-15"
+data: "2000-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para fornecimento de informacoes para atualizacao do Cadastro Informativo de creditos nao quitados do setor publico federal (CADIN)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7626"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-15"
 ementa: "Divulga procedimentos para fornecimento de informacoes para atualizacao do Cadastro Informativo de creditos nao quitados do setor publico federal (CADIN)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7626"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007626
 

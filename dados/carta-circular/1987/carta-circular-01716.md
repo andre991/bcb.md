@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1716"
+id: "bcb:carta-circular:1716"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1716"
 titulo: "Carta Circular Nº 1.716"
-data_publicacao: "1987-09-09"
+data: "1987-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "BAIXA NORMAS COMPLEMENTARES A RES CMN 1385/87, DISPONDO QUE AS SOCIEDADES DE CREDITO IMOBILIARIO, CAIXAS ECONOMICAS E ASSOCIACOES DE POUPANCA E EMPRESTIMO DEVEM INFORMAR AO BCB, ATRAVES DO SISBACEN, O SALDO DAS OPERACOES DE CAPTACAO DE RECURSOS EM DEPOSITO DE POUPANCA, CONFORME OS CRITERIOS QUE ESTABELECE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1716"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-09-09"
 ementa: "BAIXA NORMAS COMPLEMENTARES A RES CMN 1385/87, DISPONDO QUE AS SOCIEDADES DE CREDITO IMOBILIARIO, CAIXAS ECONOMICAS E ASSOCIACOES DE POUPANCA E EMPRESTIMO DEVEM INFORMAR AO BCB, ATRAVES DO SISBACEN, O SALDO DAS OPERACOES DE CAPTACAO DE RECURSOS EM DEPOSITO DE POUPANCA, CONFORME OS CRITERIOS QUE ESTABELECE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1716"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.716
 

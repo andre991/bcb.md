@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33551"
+id: "bcb:comunicado:33551"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33551"
 titulo: "Comunicado N° 33.551"
-data_publicacao: "2019-05-13"
+data: "2019-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Badesul Desenvolvimento S.A. Agência de Fomento/RS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33551"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-05-13"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Badesul Desenvolvimento S.A. Agência de Fomento/RS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33551"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.551
 

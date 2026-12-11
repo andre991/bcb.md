@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5003"
+id: "bcb:resolucao-cmn:5003"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5003"
 titulo: "Resolução CMN N° 5.003"
-data_publicacao: "2022-03-24"
+data: "2022-03-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Revoga expressamente Resoluções do Conselho Monetário Nacional já revogadas tacitamente ou cujos efeitos tenham se exaurido no tempo, conforme determina o Decreto nº 10.139, de 28 de novembro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5003"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-24"
 ementa: "Revoga expressamente Resoluções do Conselho Monetário Nacional já revogadas tacitamente ou cujos efeitos tenham se exaurido no tempo, conforme determina o Decreto nº 10.139, de 28 de novembro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5003"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.003
 

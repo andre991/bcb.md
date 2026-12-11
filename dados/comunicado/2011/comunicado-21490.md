@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21490"
+id: "bcb:comunicado:21490"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21490"
 titulo: "COMUNICADO N. 021490"
-data_publicacao: "2011-09-15"
+data: "2011-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação de liquidação extrajudicial da Marcos Marcelino Administradora de Consórcios S/S Ltda., nomeação do respectivo liquidante, incidência de indisponibilidade sobre os bens dos controladores e dos ex- administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21490"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-15"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação de liquidação extrajudicial da Marcos Marcelino Administradora de Consórcios S/S Ltda., nomeação do respectivo liquidante, incidência de indisponibilidade sobre os bens dos controladores e dos ex- administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21490"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021490
 

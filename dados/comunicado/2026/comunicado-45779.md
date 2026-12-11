@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45779"
+id: "bcb:comunicado:45779"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45779"
 titulo: "Comunicado N° 45.779"
-data_publicacao: "2026-08-19"
+data: "2026-08-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 18 de agosto de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45779"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-08-19"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 18 de agosto de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45779"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.779
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19373"
+id: "bcb:comunicado:19373"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19373"
 titulo: "COMUNICADO N. 019373"
-data_publicacao: "2010-02-22"
+data: "2010-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa a cancelamento da autorização para administrar grupos de consórcios da Aureum - Sociedade Corretora de Câmbio e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19373"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-02-22"
 ementa: "Divulga Declaração de Propósito relativa a cancelamento da autorização para administrar grupos de consórcios da Aureum - Sociedade Corretora de Câmbio e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19373"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019373
 

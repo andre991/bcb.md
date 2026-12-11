@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-715"
+id: "bcb:ato-do-presidente:715"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "715"
 titulo: "ATO-PRESI N. 000715"
-data_publicacao: "1997-08-11"
+data: "1997-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do BANCO PORTO SEGURO S.A. (CGC n. 62.153.721/0001-99), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=715"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-08-11"
 ementa: "I - decretar a liquidacao extrajudicial do BANCO PORTO SEGURO S.A. (CGC n. 62.153.721/0001-99), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=715"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000715
 

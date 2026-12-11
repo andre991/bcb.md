@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22815"
+id: "bcb:comunicado:22815"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22815"
 titulo: "Comunicado Nº 22.815"
-data_publicacao: "2012-08-09"
+data: "2012-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar autorização para funcionamento do Brasbanco S.A. Banco Comercial - Em Liquidação Ordinária e da Brasbanco Distribuidora de Títulos e Valores Mobiliários Ltda. - Em Liquidação Ordinária, em consonância com o disposto no inciso III e parágrafo único do artigo 18 do Regulamento Anexo à Resolução nº 3.040, de 28 de novembro de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22815"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-09"
 ementa: "Divulga intenção de cancelar autorização para funcionamento do Brasbanco S.A. Banco Comercial - Em Liquidação Ordinária e da Brasbanco Distribuidora de Títulos e Valores Mobiliários Ltda. - Em Liquidação Ordinária, em consonância com o disposto no inciso III e parágrafo único do artigo 18 do Regulamento Anexo à Resolução nº 3.040, de 28 de novembro de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22815"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.815
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30733"
+id: "bcb:comunicado:30733"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30733"
 titulo: "Comunicado N° 30.733"
-data_publicacao: "2017-05-12"
+data: "2017-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Banrisul S.A. Corretora de Valores Mobiliários e Câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30733"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-05-12"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Banrisul S.A. Corretora de Valores Mobiliários e Câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30733"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.733
 

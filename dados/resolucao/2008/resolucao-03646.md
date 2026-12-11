@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3646"
+id: "bcb:resolucao:3646"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3646"
 titulo: "Resolução Nº 3.646"
-data_publicacao: "2008-11-26"
+data: "2008-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.575, de 29 de maio de 2008, que trata da renegociação de dívidas rurais."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3646"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-11-26"
 ementa: "Altera a Resolução nº 3.575, de 29 de maio de 2008, que trata da renegociação de dívidas rurais."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3646"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.646
 

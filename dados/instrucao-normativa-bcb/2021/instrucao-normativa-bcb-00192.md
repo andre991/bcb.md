@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-192"
+id: "bcb:instrucao-normativa-bcb:192"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "192"
 titulo: "Instrução Normativa BCB N° 192"
-data_publicacao: "2021-11-30"
+data: "2021-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a tabela de serviços e valores do Sistema de Informações Banco Central (Sisbacen), de que trata o art. 17 do Regulamento do Sistema de Informações Banco Central (Sisbacen), anexo à Circular nº 3.913, de 5 de setembro de 2018, e do Sistema de Pagamentos Instantâneos (SPI), de que trata o art. 44 do Regulamento anexo à Circular nº 4.027, de 12 de junho de 2020, bem como do Sistema de Transferência de Reservas (STR), de que trata o art. 62 do Regulamento anexo à Resolução BCB nº 105, de 9 de junho de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=192"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-11-30"
 ementa: "Divulga a tabela de serviços e valores do Sistema de Informações Banco Central (Sisbacen), de que trata o art. 17 do Regulamento do Sistema de Informações Banco Central (Sisbacen), anexo à Circular nº 3.913, de 5 de setembro de 2018, e do Sistema de Pagamentos Instantâneos (SPI), de que trata o art. 44 do Regulamento anexo à Circular nº 4.027, de 12 de junho de 2020, bem como do Sistema de Transferência de Reservas (STR), de que trata o art. 62 do Regulamento anexo à Resolução BCB nº 105, de 9 de junho de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=192"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 192
 

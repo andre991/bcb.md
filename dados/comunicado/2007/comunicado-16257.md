@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16257"
+id: "bcb:comunicado:16257"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16257"
 titulo: "COMUNICADO N. 016257"
-data_publicacao: "2007-11-09"
+data: "2007-11-09"
 orgao: "Banco Central do Brasil"
+resumo: "Designa substituto de Liquidante, por motivo de afastamento temporário do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16257"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-11-09"
 ementa: "Designa substituto de Liquidante, por motivo de afastamento temporário do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16257"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016257
 

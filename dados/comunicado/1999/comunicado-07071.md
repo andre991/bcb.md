@@ -1,14 +1,18 @@
 ---
-id: "comunicado-7071"
+id: "bcb:comunicado:7071"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7071"
 titulo: "COMUNICADO N. 007071"
-data_publicacao: "1999-11-19"
+data: "1999-11-19"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7071"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-19"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7071"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007071
 

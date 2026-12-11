@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2966"
+id: "bcb:carta-circular:2966"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2966"
 titulo: "Carta Circular Nº 2.966"
-data_publicacao: "2001-06-05"
+data: "2001-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o motivo de devolução nº 57, do Serviço de Compensação de Cheques e Outros Papéis (SCCOP)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2966"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-05"
 ementa: "Altera o motivo de devolução nº 57, do Serviço de Compensação de Cheques e Outros Papéis (SCCOP)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2966"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.966
 

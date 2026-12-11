@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23975"
+id: "bcb:comunicado:23975"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23975"
 titulo: "Comunicado Nº 23.975"
-data_publicacao: "2013-05-22"
+data: "2013-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito Mútuo dos Servidores da União no Paraná e em Santa Catarina - Federalcred Sul."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23975"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-22"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito Mútuo dos Servidores da União no Paraná e em Santa Catarina - Federalcred Sul."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23975"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.975
 

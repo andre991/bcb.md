@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31378"
+id: "bcb:comunicado:31378"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31378"
 titulo: "Comunicado N° 31.378"
-data_publicacao: "2017-11-14"
+data: "2017-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Magliano S.A. CCVM."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31378"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-11-14"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Magliano S.A. CCVM."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31378"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.378
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41604"
+id: "bcb:comunicado:41604"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41604"
 titulo: "Comunicado N° 41.604"
-data_publicacao: "2024-05-10"
+data: "2024-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41604"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-05-10"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41604"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.604
 

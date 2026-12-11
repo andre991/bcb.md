@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3348"
+id: "bcb:comunicado:3348"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3348"
 titulo: "COMUNICADO N. 003348"
-data_publicacao: "1993-06-03"
+data: "1993-06-03"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3348"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-06-03"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3348"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003348
 

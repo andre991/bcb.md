@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3824"
+id: "bcb:resolucao:3824"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3824"
 titulo: "Resolução Nº 3.824"
-data_publicacao: "2009-12-16"
+data: "2009-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o registro de instrumentos financeiros derivativos contratados por instituições financeiras no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3824"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-16"
 ementa: "Dispõe sobre o registro de instrumentos financeiros derivativos contratados por instituições financeiras no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3824"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.824
 

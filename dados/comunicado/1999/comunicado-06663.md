@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6663"
+id: "bcb:comunicado:6663"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6663"
 titulo: "COMUNICADO N. 006663"
-data_publicacao: "1999-03-23"
+data: "1999-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial do BANCO CREFISUL S.A., da BANQUEIROZ DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA., da DISTRIBUIDORA UNITED DE TITULOS E VALORES MOBILIARIOS LTDA., da CREFISUL LEASING S.A. ARRENDAMENTO MERCANTIL e do CONSORCIO \"M\" LTDA., a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens do controlador e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6663"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-23"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial do BANCO CREFISUL S.A., da BANQUEIROZ DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA., da DISTRIBUIDORA UNITED DE TITULOS E VALORES MOBILIARIOS LTDA., da CREFISUL LEASING S.A. ARRENDAMENTO MERCANTIL e do CONSORCIO \"M\" LTDA., a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens do controlador e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6663"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006663
 

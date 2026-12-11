@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1774"
+id: "bcb:resolucao:1774"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1774"
 titulo: "Resolução Nº 1.774"
-data_publicacao: "1990-11-28"
+data: "1990-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "ATUALIZA NORMAS REFERENTES A FERIADOS BANCÁRIOS - RESOLUÇÃO Nº 1.344, DE 18.06.87 FIM DE COMEMORAÇÕES ANTECIPADAS - LEIS NºS. 7.320, DE 11.06.85, 7.765, DE 11.05.89, E 8.087, DE 29.10.90 - CIRCULAR Nº 1.537, DE 04.10.89."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1774"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-28"
 ementa: "ATUALIZA NORMAS REFERENTES A FERIADOS BANCÁRIOS - RESOLUÇÃO Nº 1.344, DE 18.06.87 FIM DE COMEMORAÇÕES ANTECIPADAS - LEIS NºS. 7.320, DE 11.06.85, 7.765, DE 11.05.89, E 8.087, DE 29.10.90 - CIRCULAR Nº 1.537, DE 04.10.89."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1774"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.774
 

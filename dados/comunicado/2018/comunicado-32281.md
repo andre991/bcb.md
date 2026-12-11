@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32281"
+id: "bcb:comunicado:32281"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32281"
 titulo: "Comunicado N° 32.281"
-data_publicacao: "2018-07-05"
+data: "2018-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32281"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-07-05"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32281"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.281
 

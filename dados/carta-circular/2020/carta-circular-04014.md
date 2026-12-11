@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4014"
+id: "bcb:carta-circular:4014"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4014"
 titulo: "Carta Circular N° 4.014"
-data_publicacao: "2020-03-16"
+data: "2020-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece as especificações técnicas do BR Code."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4014"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-16"
 ementa: "Estabelece as especificações técnicas do BR Code."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4014"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.014
 

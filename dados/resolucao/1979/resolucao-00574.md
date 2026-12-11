@@ -1,15 +1,20 @@
 ---
-id: "resolucao-574"
+id: "bcb:resolucao:574"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "574"
 titulo: "Resolução Nº 574"
-data_publicacao: "1979-11-29"
+data: "1979-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "EQUIPARACAO DOS \"DEPOSITO DE AVISO PREVIO\", DE QUE TRATA A RESOLUCAO 15, DE 28/01/66, AOS DEPOSITOS A VISTA, PARA OS EFEITOS DA RESOLUCAO 533, DE 18/04/79 - DETERMINACAO DOS PERCENTUAIS DO RECOLHIMENTO COMPULSORIO A QUE ESTAO SUJEITOS OS BANCOS. VER VOTO CMN 283/79. VER VOTO BCB 455/79."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=574"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-11-29"
 ementa: "EQUIPARACAO DOS \"DEPOSITO DE AVISO PREVIO\", DE QUE TRATA A RESOLUCAO 15, DE 28/01/66, AOS DEPOSITOS A VISTA, PARA OS EFEITOS DA RESOLUCAO 533, DE 18/04/79 - DETERMINACAO DOS PERCENTUAIS DO RECOLHIMENTO COMPULSORIO A QUE ESTAO SUJEITOS OS BANCOS. VER VOTO CMN 283/79. VER VOTO BCB 455/79."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=574"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 574
 

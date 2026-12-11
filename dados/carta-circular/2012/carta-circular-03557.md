@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3557"
+id: "bcb:carta-circular:3557"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3557"
 titulo: "Carta Circular Nº 3.557"
-data_publicacao: "2012-06-04"
+data: "2012-06-04"
 orgao: "Banco Central do Brasil"
+resumo: "Cria títulos e subtítulos contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) para controle de captações por meio de operações compromissadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3557"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-04"
 ementa: "Cria títulos e subtítulos contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) para controle de captações por meio de operações compromissadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3557"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.557
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3295"
+id: "bcb:resolucao:3295"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3295"
 titulo: "Resolução Nº 3.295"
-data_publicacao: "2005-06-30"
+data: "2005-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre alterações em programas de investimento, amparados em recursos equalizados pelo Tesouro Nacional junto ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES) e sobre a linha de crédito Finame Agrícola Especial."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3295"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-06-30"
 ementa: "Dispõe sobre alterações em programas de investimento, amparados em recursos equalizados pelo Tesouro Nacional junto ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES) e sobre a linha de crédito Finame Agrícola Especial."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3295"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.295
 

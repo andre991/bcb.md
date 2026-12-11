@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3629"
+id: "bcb:carta-circular:3629"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3629"
 titulo: "Carta Circular Nº 3.629"
-data_publicacao: "2014-01-28"
+data: "2014-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza o MCR – DOCUMENTO 5-A – Sicor, com alteração do Campo 33 e inclusão do Campo 33-A."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3629"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-01-28"
 ementa: "Atualiza o MCR – DOCUMENTO 5-A – Sicor, com alteração do Campo 33 e inclusão do Campo 33-A."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3629"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.629
 

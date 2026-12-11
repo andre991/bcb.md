@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1197"
+id: "bcb:resolucao:1197"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1197"
 titulo: "Resolução Nº 1.197"
-data_publicacao: "1986-09-25"
+data: "1986-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza o BCB a estabelecer condições para a negociação de contratos admitidos nas bolsas de mercadorias e de futuros, relacionadas a boi gordo e garrote, aplicáveis inclusive às operações em curso."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1197"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-09-25"
 ementa: "Autoriza o BCB a estabelecer condições para a negociação de contratos admitidos nas bolsas de mercadorias e de futuros, relacionadas a boi gordo e garrote, aplicáveis inclusive às operações em curso."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1197"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.197
 

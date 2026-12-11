@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7219"
+id: "bcb:comunicado:7219"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7219"
 titulo: "COMUNICADO N. 007219"
-data_publicacao: "2000-01-17"
+data: "2000-01-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de administracao na Nossa Caixa-Nosso Banco S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7219"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-01-17"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de administracao na Nossa Caixa-Nosso Banco S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7219"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007219
 

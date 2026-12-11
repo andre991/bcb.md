@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19569"
+id: "bcb:comunicado:19569"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19569"
 titulo: "COMUNICADO N. 019569"
-data_publicacao: "2010-04-12"
+data: "2010-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Futurainvest Distribuidora de Títulos e Valores Mobiliários Ltda. e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19569"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-12"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Futurainvest Distribuidora de Títulos e Valores Mobiliários Ltda. e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19569"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019569
 

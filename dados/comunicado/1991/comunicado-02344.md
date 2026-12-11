@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2344"
+id: "bcb:comunicado:2344"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2344"
 titulo: "COMUNICADO N. 002344"
-data_publicacao: "1991-03-27"
+data: "1991-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA O VALOR DA UNIDADE PADRAO DE CAPITAL (UPC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2344"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-03-27"
 ementa: "DIVULGA O VALOR DA UNIDADE PADRAO DE CAPITAL (UPC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2344"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002344
 

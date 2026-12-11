@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5292"
+id: "bcb:resolucao-cmn:5292"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5292"
 titulo: "Resolução CMN N° 5.292"
-data_publicacao: "2026-04-16"
+data: "2026-04-16"
 orgao: "Conselho Monetário Nacional"
+resumo: "Estabelece as condições, os encargos financeiros, os prazos e as demais normas regulamentadoras das linhas de financiamento de que trata a Medida Provisória nº 1.345, de 24 de março de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5292"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-16"
 ementa: "Estabelece as condições, os encargos financeiros, os prazos e as demais normas regulamentadoras das linhas de financiamento de que trata a Medida Provisória nº 1.345, de 24 de março de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5292"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.292
 

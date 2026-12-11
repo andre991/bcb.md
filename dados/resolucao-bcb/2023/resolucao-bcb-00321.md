@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-321"
+id: "bcb:resolucao-bcb:321"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "321"
 titulo: "Resolução BCB N° 321"
-data_publicacao: "2023-06-02"
+data: "2023-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 264, de 25 de novembro de 2022, que dispõe sobre o registro de recebíveis decorrentes de transações no âmbito de arranjo de pagamento baseado em conta pós-paga e de depósito à vista integrante do Sistema de Pagamentos Brasileiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=321"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-06-02"
 ementa: "Altera a Resolução BCB nº 264, de 25 de novembro de 2022, que dispõe sobre o registro de recebíveis decorrentes de transações no âmbito de arranjo de pagamento baseado em conta pós-paga e de depósito à vista integrante do Sistema de Pagamentos Brasileiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=321"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 321
 

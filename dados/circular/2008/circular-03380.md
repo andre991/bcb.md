@@ -1,15 +1,20 @@
 ---
-id: "circular-3380"
+id: "bcb:circular:3380"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3380"
 titulo: "Circular Nº 3.380"
-data_publicacao: "2008-03-20"
+data: "2008-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a aplicação de prerrogativas e obrigações aos bancos de câmbio, de investimento e múltiplos sem carteira comercial."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3380"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-03-20"
 ementa: "Dispõe sobre a aplicação de prerrogativas e obrigações aos bancos de câmbio, de investimento e múltiplos sem carteira comercial."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3380"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.380
 

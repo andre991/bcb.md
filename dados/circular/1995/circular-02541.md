@@ -1,15 +1,20 @@
 ---
-id: "circular-2541"
+id: "bcb:circular:2541"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2541"
 titulo: "Circular Nº 2.541"
-data_publicacao: "1995-01-25"
+data: "1995-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o redutor \"R\" fixado no art. 3º, parágrafo único, inciso I, alínea \"b\", da Resolução nº 2.097, de 27.07.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2541"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-25"
 ementa: "Altera o redutor \"R\" fixado no art. 3º, parágrafo único, inciso I, alínea \"b\", da Resolução nº 2.097, de 27.07.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2541"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.541
 

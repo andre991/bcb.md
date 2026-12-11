@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28881"
+id: "bcb:comunicado:28881"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28881"
 titulo: "Comunicado N° 28.881"
-data_publicacao: "2015-12-14"
+data: "2015-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Economia e Credito Mutuo Dos Medicos e Demais Profissionais da Saude de Teofilo Otoni Ltda Unicred Três Vales."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28881"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-14"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Economia e Credito Mutuo Dos Medicos e Demais Profissionais da Saude de Teofilo Otoni Ltda Unicred Três Vales."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28881"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.881
 

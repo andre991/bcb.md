@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5252"
+id: "bcb:resolucao-cmn:5252"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5252"
 titulo: "Resolução CMN N° 5.252"
-data_publicacao: "2025-09-25"
+data: "2025-09-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre os conceitos e os critérios contábeis a serem observados pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil na mensuração, no reconhecimento, na baixa e na evidenciação contábeis de ativos e de passivos de sustentabilidade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5252"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-09-25"
 ementa: "Dispõe sobre os conceitos e os critérios contábeis a serem observados pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil na mensuração, no reconhecimento, na baixa e na evidenciação contábeis de ativos e de passivos de sustentabilidade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5252"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.252
 

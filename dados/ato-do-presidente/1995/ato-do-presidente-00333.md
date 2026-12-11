@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-333"
+id: "bcb:ato-do-presidente:333"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "333"
 titulo: "ATO-PRESI N. 000333"
-data_publicacao: "1995-07-20"
+data: "1995-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO na empresa ADMINISTRADORA UBAENSE DE CONSORCIOS LTDA., em liquidacao extrajudicial e com sede em Uba (MG), a comissao composta pelo Sr. DANILO FERNANDES ROCHA (matricula n. 2.263.384-7), na funcao de Presidente, e pelos Srs. HUGO REINALDO NICACIO LEITE (matricula n. 4.286.926-9) e SAULO BOTELHO DE ALMEIDA (matricula n. 8.963.700-3), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=333"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-07-20"
 ementa: "nomear, para proceder a INQUERITO na empresa ADMINISTRADORA UBAENSE DE CONSORCIOS LTDA., em liquidacao extrajudicial e com sede em Uba (MG), a comissao composta pelo Sr. DANILO FERNANDES ROCHA (matricula n. 2.263.384-7), na funcao de Presidente, e pelos Srs. HUGO REINALDO NICACIO LEITE (matricula n. 4.286.926-9) e SAULO BOTELHO DE ALMEIDA (matricula n. 8.963.700-3), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=333"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000333
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39123"
+id: "bcb:comunicado:39123"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39123"
 titulo: "Comunicado N° 39.123"
-data_publicacao: "2022-09-09"
+data: "2022-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em participar do controle de Sociedade de Crédito Direto."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39123"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-09-09"
 ementa: "Divulga nome de pessoa com interesse em participar do controle de Sociedade de Crédito Direto."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39123"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.123
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-27"
+id: "bcb:ato-do-presidente:27"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "27"
 titulo: "ATO-PRESI N. 000027"
-data_publicacao: "1994-06-01"
+data: "1994-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. WAGNER ORMANES das funcoes de li- quidante da BELAUTO ADMINISTRADORA LTDA - Em Liquidacao Extrajudi- cial, com sede na cidade de Belem (PA);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=27"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-01"
 ementa: "I - dispensar o Sr. WAGNER ORMANES das funcoes de li- quidante da BELAUTO ADMINISTRADORA LTDA - Em Liquidacao Extrajudi- cial, com sede na cidade de Belem (PA);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=27"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000027
 

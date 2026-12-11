@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-474"
+id: "bcb:ato-do-presidente:474"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "474"
 titulo: "ATO-PRESI N. 000474"
-data_publicacao: "1996-02-07"
+data: "1996-02-07"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar, por extensao, a intervencao na ECONOMICO S/A EMPREENDIMENTOS (CGC n. 13.587.050/0001-69), com sede em Salvador (BA);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=474"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-07"
 ementa: "I - decretar, por extensao, a intervencao na ECONOMICO S/A EMPREENDIMENTOS (CGC n. 13.587.050/0001-69), com sede em Salvador (BA);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=474"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000474
 

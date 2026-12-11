@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3793"
+id: "bcb:carta-circular:3793"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3793"
 titulo: "Carta Circular N° 3.793"
-data_publicacao: "2016-12-15"
+data: "2016-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Leiaute do Documento 3040 - Dados de Risco de Crédito, de que trata a Circular nº 3.567, de 12 de dezembro de 2011, e a Carta Circular nº 3.540, de 23 de fevereiro de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3793"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-12-15"
 ementa: "Altera o Leiaute do Documento 3040 - Dados de Risco de Crédito, de que trata a Circular nº 3.567, de 12 de dezembro de 2011, e a Carta Circular nº 3.540, de 23 de fevereiro de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3793"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.793
 

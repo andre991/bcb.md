@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-322"
+id: "bcb:instrucao-normativa-bcb:322"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "322"
 titulo: "Instrução Normativa BCB N° 322"
-data_publicacao: "2022-11-11"
+data: "2022-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os modelos dos relatórios do Processo Interno de Avaliação da Adequação de Capital (Icaap) e do Processo Interno Simplificado de Avaliação da Adequação de Capital (IcaapSimp), de que trata a Circular nº 3.846, de 13 de setembro de 2017."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=322"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-11"
 ementa: "Divulga os modelos dos relatórios do Processo Interno de Avaliação da Adequação de Capital (Icaap) e do Processo Interno Simplificado de Avaliação da Adequação de Capital (IcaapSimp), de que trata a Circular nº 3.846, de 13 de setembro de 2017."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=322"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 322
 

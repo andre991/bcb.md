@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5012"
+id: "bcb:resolucao-cmn:5012"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5012"
 titulo: "Resolução CMN N° 5.012"
-data_publicacao: "2022-03-24"
+data: "2022-03-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Revoga o art. 1º da Resolução nº 1.764, de 31 de outubro de 1990, que autoriza a celebração de convênios para a prestação de serviços."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5012"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-24"
 ementa: "Revoga o art. 1º da Resolução nº 1.764, de 31 de outubro de 1990, que autoriza a celebração de convênios para a prestação de serviços."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5012"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.012
 

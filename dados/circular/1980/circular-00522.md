@@ -1,15 +1,20 @@
 ---
-id: "circular-522"
+id: "bcb:circular:522"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "522"
 titulo: "Circular Nº 522"
-data_publicacao: "1980-04-18"
+data: "1980-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO) - ADICIONAL EM FAVOR DO PROGRAMA - RECOLHIMENTO COM ATRASOS - INSTITUICAO DE MULTA PARA OS AGENTES DO PROGRAMA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=522"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-04-18"
 ementa: "PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO) - ADICIONAL EM FAVOR DO PROGRAMA - RECOLHIMENTO COM ATRASOS - INSTITUICAO DE MULTA PARA OS AGENTES DO PROGRAMA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=522"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 522
 

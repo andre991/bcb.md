@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3310"
+id: "bcb:comunicado:3310"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3310"
 titulo: "COMUNICADO N. 003310"
-data_publicacao: "1993-05-13"
+data: "1993-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA REFERENCIAL - TR RELATI- VA AO DIA 11 DE MAIO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3310"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-05-13"
 ementa: "DIVULGA A TAXA REFERENCIAL - TR RELATI- VA AO DIA 11 DE MAIO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3310"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003310
 

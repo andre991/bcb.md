@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20589"
+id: "bcb:comunicado:20589"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20589"
 titulo: "COMUNICADO N. 020589"
-data_publicacao: "2011-02-10"
+data: "2011-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa eleita para cargo de órgão estatutário de instituição financeira."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20589"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-10"
 ementa: "Divulga nome aprovado de pessoa eleita para cargo de órgão estatutário de instituição financeira."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20589"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020589
 

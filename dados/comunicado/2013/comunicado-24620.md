@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24620"
+id: "bcb:comunicado:24620"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24620"
 titulo: "Comunicado Nº 24.620"
-data_publicacao: "2013-10-07"
+data: "2013-10-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 1º de novembro de 2013, a autorização para operar no mercado de câmbio detida pela Seattle Tur Viagens e Câmbio Ltda. perderá a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24620"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-10-07"
 ementa: "Divulga que, em 1º de novembro de 2013, a autorização para operar no mercado de câmbio detida pela Seattle Tur Viagens e Câmbio Ltda. perderá a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24620"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.620
 

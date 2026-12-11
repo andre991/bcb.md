@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2528"
+id: "bcb:comunicado:2528"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2528"
 titulo: "COMUNICADO N. 002528"
-data_publicacao: "1991-09-05"
+data: "1991-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE DUVIDAS QUANTO A EQUALIZACAO DE TAXAS NO PROGRAMA DE FINANCIAMENTOS A EXPORTACAO - PROEX."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2528"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-09-05"
 ementa: "ESCLARECE DUVIDAS QUANTO A EQUALIZACAO DE TAXAS NO PROGRAMA DE FINANCIAMENTOS A EXPORTACAO - PROEX."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2528"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002528
 

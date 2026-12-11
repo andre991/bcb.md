@@ -1,15 +1,20 @@
 ---
-id: "circular-2212"
+id: "bcb:circular:2212"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2212"
 titulo: "Circular Nº 2.212"
-data_publicacao: "1992-08-06"
+data: "1992-08-06"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTO COMPULSORIO E ENCAIXE OBRIGATORIO SOBRE RECURSOS A VISTA - SUBSTITUICAO DO MECANISMO DE PERDA DA RUBRICA CAIXA NA COMPOSICAO DA EXIGIBILIDADE COMPULSORIA POR MULTA PECUNIARIA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2212"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-08-06"
 ementa: "RECOLHIMENTO COMPULSORIO E ENCAIXE OBRIGATORIO SOBRE RECURSOS A VISTA - SUBSTITUICAO DO MECANISMO DE PERDA DA RUBRICA CAIXA NA COMPOSICAO DA EXIGIBILIDADE COMPULSORIA POR MULTA PECUNIARIA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2212"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.212
 

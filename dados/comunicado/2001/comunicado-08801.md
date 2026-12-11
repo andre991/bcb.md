@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8801"
+id: "bcb:comunicado:8801"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8801"
 titulo: "COMUNICADO N. 008801"
-data_publicacao: "2001-08-30"
+data: "2001-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 29 de agosto de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8801"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-30"
 ementa: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 29 de agosto de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8801"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008801
 

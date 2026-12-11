@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1330"
+id: "bcb:ato-do-presidente:1330"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1330"
 titulo: "Ato do Presidente N° 1.330"
-data_publicacao: "2017-03-24"
+data: "2017-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta a liquidação extrajudicial da Cooperativa de Crédito Rural Horizontes Novos de Novo Sarandi - Crehnor Sarandi."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1330"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-03-24"
 ementa: "Decreta a liquidação extrajudicial da Cooperativa de Crédito Rural Horizontes Novos de Novo Sarandi - Crehnor Sarandi."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1330"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.330
 

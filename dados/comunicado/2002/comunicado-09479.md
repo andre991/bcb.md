@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9479"
+id: "bcb:comunicado:9479"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9479"
 titulo: "COMUNICADO N. 009479"
-data_publicacao: "2002-05-06"
+data: "2002-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Unibanco _ Uniao de Bancos Brasileiros S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9479"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-06"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Unibanco _ Uniao de Bancos Brasileiros S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9479"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009479
 

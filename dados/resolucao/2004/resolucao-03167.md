@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3167"
+id: "bcb:resolucao:3167"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3167"
 titulo: "Resolução Nº 3.167"
-data_publicacao: "2004-01-29"
+data: "2004-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prorrogação do prazo de vencimento de operações realizadas com recursos do Fundo de Defesa da Economia Cafeeira (Funcafé), amparadas pelas Resoluções 3.003, 3.026, 3.048, todas de 2002, e 3.100, de 2003."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3167"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-01-29"
 ementa: "Dispõe sobre prorrogação do prazo de vencimento de operações realizadas com recursos do Fundo de Defesa da Economia Cafeeira (Funcafé), amparadas pelas Resoluções 3.003, 3.026, 3.048, todas de 2002, e 3.100, de 2003."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3167"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.167
 

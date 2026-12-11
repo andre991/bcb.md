@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38632"
+id: "bcb:comunicado:38632"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38632"
 titulo: "Comunicado N° 38.632"
-data_publicacao: "2022-05-10"
+data: "2022-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 7, 8 e 9 de maio de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38632"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-05-10"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 7, 8 e 9 de maio de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38632"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.632
 

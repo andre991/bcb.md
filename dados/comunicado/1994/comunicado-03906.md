@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3906"
+id: "bcb:comunicado:3906"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3906"
 titulo: "COMUNICADO N. 003906"
-data_publicacao: "1994-05-19"
+data: "1994-05-19"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3906"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-05-19"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3906"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003906
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15151"
+id: "bcb:comunicado:15151"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15151"
 titulo: "COMUNICADO N. 015151"
-data_publicacao: "2006-12-15"
+data: "2006-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cetelem Brasil S.A. - Crédito, Financiamento e Investimento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15151"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-12-15"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cetelem Brasil S.A. - Crédito, Financiamento e Investimento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15151"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015151
 

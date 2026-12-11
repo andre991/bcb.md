@@ -1,15 +1,20 @@
 ---
-id: "circular-1719"
+id: "bcb:circular:1719"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1719"
 titulo: "Circular Nº 1.719"
-data_publicacao: "1990-05-09"
+data: "1990-05-09"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZAÇÃO ECONÔMICA TRANSFERÊNCIA DE TITULARIDADE - DÍVIDAS OBJETO DE CONTRATO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1719"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-09"
 ementa: "PLANO DE ESTABILIZAÇÃO ECONÔMICA TRANSFERÊNCIA DE TITULARIDADE - DÍVIDAS OBJETO DE CONTRATO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1719"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.719
 

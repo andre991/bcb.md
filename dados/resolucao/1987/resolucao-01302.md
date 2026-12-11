@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1302"
+id: "bcb:resolucao:1302"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1302"
 titulo: "Resolução Nº 1.302"
-data_publicacao: "1987-04-08"
+data: "1987-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "IOF - IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGUROS, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS - PROPOE A CONTINUIDADE DA REDUCAO A ZERO DA ALIQUOTA DE IOF INCIDENTE SOBRE A LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE FIO DE RAIOM ACETATO, ALVEJADO, BRANQUEADO OU DE COR NATURAL E FIO DE RAIOM ACETATO, TINTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1302"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-04-08"
 ementa: "IOF - IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGUROS, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS - PROPOE A CONTINUIDADE DA REDUCAO A ZERO DA ALIQUOTA DE IOF INCIDENTE SOBRE A LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE FIO DE RAIOM ACETATO, ALVEJADO, BRANQUEADO OU DE COR NATURAL E FIO DE RAIOM ACETATO, TINTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1302"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.302
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-4000"
+id: "bcb:circular:4000"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "4000"
 titulo: "Circular N° 4.000"
-data_publicacao: "2020-04-09"
+data: "2020-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.614, de 14 de novembro de 2012, que dispõe sobre as condições de emissão de Letra de Crédito Imobiliário."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4000"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-09"
 ementa: "Altera a Circular nº 3.614, de 14 de novembro de 2012, que dispõe sobre as condições de emissão de Letra de Crédito Imobiliário."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4000"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 4.000
 

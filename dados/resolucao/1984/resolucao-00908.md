@@ -1,15 +1,20 @@
 ---
-id: "resolucao-908"
+id: "bcb:resolucao:908"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "908"
 titulo: "Resolução Nº 908"
-data_publicacao: "1984-04-05"
+data: "1984-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "ARRENDAMENTO MERCANTIL - LEASE BACK - AUTORIZA AS SOCIEDADES ARRENDADORAS A CONTRATAR OPERACOES DE ARRENDAMENTO MERCANTIL COM O PROPRIO VENDEDOR DO BEM ARRENDADO, OBSERVADAS AS CONDICOES ESTABELECIDAS PELO ARTIGO DOZE DO REGULAMENTO ANEXO A RESOLUCAO 351, DE 17/11/75, PARA INSTITUICOES FINANCEIRAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=908"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-04-05"
 ementa: "ARRENDAMENTO MERCANTIL - LEASE BACK - AUTORIZA AS SOCIEDADES ARRENDADORAS A CONTRATAR OPERACOES DE ARRENDAMENTO MERCANTIL COM O PROPRIO VENDEDOR DO BEM ARRENDADO, OBSERVADAS AS CONDICOES ESTABELECIDAS PELO ARTIGO DOZE DO REGULAMENTO ANEXO A RESOLUCAO 351, DE 17/11/75, PARA INSTITUICOES FINANCEIRAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=908"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 908
 

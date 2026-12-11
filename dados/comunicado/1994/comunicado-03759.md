@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3759"
+id: "bcb:comunicado:3759"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3759"
 titulo: "COMUNICADO N. 003759"
-data_publicacao: "1994-03-09"
+data: "1994-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relacao de meios de hospedagem de turismo e agencias de turismo cre- denciadas a operar no Mercado de Cambio de Taxas Flutuantes."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3759"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-09"
 ementa: "Divulga relacao de meios de hospedagem de turismo e agencias de turismo cre- denciadas a operar no Mercado de Cambio de Taxas Flutuantes."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3759"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003759
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3067"
+id: "bcb:carta-circular:3067"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3067"
 titulo: "Carta Circular Nº 3.067"
-data_publicacao: "2002-12-30"
+data: "2002-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Cria títulos e subtítulos contábeis no Cosif para registro de operações compromissadas realizadas no exterior, de operações com instrumentos financeiros derivativos e estabelece outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3067"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-30"
 ementa: "Cria títulos e subtítulos contábeis no Cosif para registro de operações compromissadas realizadas no exterior, de operações com instrumentos financeiros derivativos e estabelece outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3067"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.067
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16894"
+id: "bcb:comunicado:16894"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16894"
 titulo: "COMUNICADO N. 016894"
-data_publicacao: "2008-05-14"
+data: "2008-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco de Investimentos Credit Suisse (Brasil) S.A., no Banco Credit Suisse (Brasil) S.A., na Credit Suisse (Brasil) S.A. Corretora de Títulos e Valores Mobiliários e na Credit Suisse (Brasil) Distribuidora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16894"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-14"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco de Investimentos Credit Suisse (Brasil) S.A., no Banco Credit Suisse (Brasil) S.A., na Credit Suisse (Brasil) S.A. Corretora de Títulos e Valores Mobiliários e na Credit Suisse (Brasil) Distribuidora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16894"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016894
 

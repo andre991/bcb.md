@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31621"
+id: "bcb:comunicado:31621"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31621"
 titulo: "Comunicado N° 31.621"
-data_publicacao: "2018-01-31"
+data: "2018-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Bank of America Merrill Lynch Banco Múltiplo S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31621"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-01-31"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Bank of America Merrill Lynch Banco Múltiplo S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31621"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.621
 

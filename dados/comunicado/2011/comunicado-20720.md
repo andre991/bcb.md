@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20720"
+id: "bcb:comunicado:20720"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20720"
 titulo: "COMUNICADO N. 020720"
-data_publicacao: "2011-03-11"
+data: "2011-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural do Alto São Francisco Ltda., em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20720"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-11"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural do Alto São Francisco Ltda., em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20720"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020720
 

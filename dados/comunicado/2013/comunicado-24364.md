@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24364"
+id: "bcb:comunicado:24364"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24364"
 titulo: "Comunicado Nº 24.364"
-data_publicacao: "2013-08-22"
+data: "2013-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargo de administração e de participação no controle da Corretora de Câmbio Açoriana Limitada"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24364"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-08-22"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargo de administração e de participação no controle da Corretora de Câmbio Açoriana Limitada"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24364"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.364
 

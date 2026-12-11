@@ -1,15 +1,20 @@
 ---
-id: "circular-1730"
+id: "bcb:circular:1730"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1730"
 titulo: "Circular Nº 1.730"
-data_publicacao: "1990-05-15"
+data: "1990-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE CRITÉRIO PARA A AQUISIÇÃO DE CERTIFICADOS DE PRIVATIZAÇÃO POR PARTE DE INSTITUIÇÕES FINANCEIRAS E DEMAIS INSTITUIÇÕES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL, INTEGRANTES DO MESMO CONGLOMERADO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1730"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-15"
 ementa: "ESTABELECE CRITÉRIO PARA A AQUISIÇÃO DE CERTIFICADOS DE PRIVATIZAÇÃO POR PARTE DE INSTITUIÇÕES FINANCEIRAS E DEMAIS INSTITUIÇÕES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL, INTEGRANTES DO MESMO CONGLOMERADO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1730"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.730
 

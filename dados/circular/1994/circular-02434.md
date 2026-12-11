@@ -1,15 +1,20 @@
 ---
-id: "circular-2434"
+id: "bcb:circular:2434"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2434"
 titulo: "Circular Nº 2.434"
-data_publicacao: "1994-07-01"
+data: "1994-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA DISPOSIÇÕES RELATIVAS AOS ADIANTAMENTOS SOBRE CONTRATOS DE CÂMBIO DE EXPORTAÇÃO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2434"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-01"
 ementa: "ALTERA DISPOSIÇÕES RELATIVAS AOS ADIANTAMENTOS SOBRE CONTRATOS DE CÂMBIO DE EXPORTAÇÃO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2434"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.434
 

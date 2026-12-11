@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31303"
+id: "bcb:comunicado:31303"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31303"
 titulo: "Comunicado N° 31.303"
-data_publicacao: "2017-10-18"
+data: "2017-10-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31303"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-10-18"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31303"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.303
 

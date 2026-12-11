@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44160"
+id: "bcb:comunicado:44160"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44160"
 titulo: "Comunicado N° 44.160"
-data_publicacao: "2025-11-05"
+data: "2025-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 6 de novembro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44160"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-11-05"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 6 de novembro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44160"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.160
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3231"
+id: "bcb:carta-circular:3231"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3231"
 titulo: "Carta Circular Nº 3.231"
-data_publicacao: "2006-04-25"
+data: "2006-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relação das instituições financeiras pertencentes ao \"Grupo A\" e ao \"Grupo B\", para fins do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3231"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-04-25"
 ementa: "Divulga relação das instituições financeiras pertencentes ao \"Grupo A\" e ao \"Grupo B\", para fins do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3231"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.231
 

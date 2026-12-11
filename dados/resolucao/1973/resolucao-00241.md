@@ -1,15 +1,20 @@
 ---
-id: "resolucao-241"
+id: "bcb:resolucao:241"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "241"
 titulo: "Resolução Nº 241"
-data_publicacao: "1973-01-16"
+data: "1973-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA MONETARIA - MEDIDAS PARA REDUCAO DA TAXA DE JUROS - INCENTIVO A POUPANCA - PACOTE DE MEDIDAS PARA CONTENCAO DA INFLACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=241"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-01-16"
 ementa: "POLITICA MONETARIA - MEDIDAS PARA REDUCAO DA TAXA DE JUROS - INCENTIVO A POUPANCA - PACOTE DE MEDIDAS PARA CONTENCAO DA INFLACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=241"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 241
 

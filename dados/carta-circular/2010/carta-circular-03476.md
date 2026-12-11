@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3476"
+id: "bcb:carta-circular:3476"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3476"
 titulo: "Carta Circular Nº 3.476"
-data_publicacao: "2010-12-20"
+data: "2010-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos a serem observados na substituição de documentos previstos no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3476"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-20"
 ementa: "Divulga procedimentos a serem observados na substituição de documentos previstos no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3476"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.476
 

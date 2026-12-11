@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27308"
+id: "bcb:comunicado:27308"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27308"
 titulo: "Comunicado Nº 27.308"
-data_publicacao: "2015-02-25"
+data: "2015-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banrisul S.A. Corretora de Valores Mobiliários e Câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27308"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-02-25"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banrisul S.A. Corretora de Valores Mobiliários e Câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27308"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.308
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11462"
+id: "bcb:comunicado:11462"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11462"
 titulo: "COMUNICADO N. 011462"
-data_publicacao: "2003-09-29"
+data: "2003-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Consórcio Divisa Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11462"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-09-29"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Consórcio Divisa Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11462"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011462
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20069"
+id: "bcb:comunicado:20069"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20069"
 titulo: "COMUNICADO N. 020069"
-data_publicacao: "2010-08-25"
+data: "2010-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito Mútuo dos Transportadores de Cargas Filiados aos Sindicatos Integrantes da FETCESP - Federação das Empresas de Transportes de Cargas do Estado de São Paulo - Sicredi Fetcoop SP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20069"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-25"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito Mútuo dos Transportadores de Cargas Filiados aos Sindicatos Integrantes da FETCESP - Federação das Empresas de Transportes de Cargas do Estado de São Paulo - Sicredi Fetcoop SP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20069"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020069
 

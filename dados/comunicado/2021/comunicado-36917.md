@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36917"
+id: "bcb:comunicado:36917"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36917"
 titulo: "Comunicado N° 36.917"
-data_publicacao: "2021-03-19"
+data: "2021-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em exercer o controle da MTBKSCD Sociedade de Crédito Direto S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36917"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-03-19"
 ementa: "Divulga nome de pessoa com interesse em exercer o controle da MTBKSCD Sociedade de Crédito Direto S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36917"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.917
 

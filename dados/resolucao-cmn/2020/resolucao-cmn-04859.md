@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4859"
+id: "bcb:resolucao-cmn:4859"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4859"
 titulo: "Resolução CMN N° 4.859"
-data_publicacao: "2020-10-23"
+data: "2020-10-23"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a remessa de informações relativas aos integrantes do grupo de controle e aos administradores das instituições financeiras e das demais instituições autorizadas a funcionar pelo Banco Central do Brasil e sobre a disponibilização de canal para comunicação de indícios de ilicitude relacionados às atividades da instituição."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4859"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-23"
 ementa: "Dispõe sobre a remessa de informações relativas aos integrantes do grupo de controle e aos administradores das instituições financeiras e das demais instituições autorizadas a funcionar pelo Banco Central do Brasil e sobre a disponibilização de canal para comunicação de indícios de ilicitude relacionados às atividades da instituição."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4859"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.859
 

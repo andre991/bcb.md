@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32507"
+id: "bcb:comunicado:32507"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32507"
 titulo: "Comunicado N° 32.507"
-data_publicacao: "2018-09-04"
+data: "2018-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 1, 2 e 3 de setembro de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32507"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-09-04"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 1, 2 e 3 de setembro de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32507"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.507
 

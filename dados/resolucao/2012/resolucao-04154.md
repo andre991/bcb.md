@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4154"
+id: "bcb:resolucao:4154"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4154"
 titulo: "Resolução Nº 4.154"
-data_publicacao: "2012-11-01"
+data: "2012-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.141, de 27 de setembro de 2012, para remanejar limites de recursos em linhas de financiamento passíveis de subvenção econômica pela União ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES) e à Financiadora de Estudos e Projetos (Finep)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4154"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-11-01"
 ementa: "Altera a Resolução nº 4.141, de 27 de setembro de 2012, para remanejar limites de recursos em linhas de financiamento passíveis de subvenção econômica pela União ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES) e à Financiadora de Estudos e Projetos (Finep)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4154"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.154
 

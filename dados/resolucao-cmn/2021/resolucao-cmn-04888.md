@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4888"
+id: "bcb:resolucao-cmn:4888"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4888"
 titulo: "Resolução CMN N° 4.888"
-data_publicacao: "2021-02-12"
+data: "2021-02-12"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 4.734, de 27 de junho de 2019, dispondo sobre a realização de novas etapas de testes homologatórios pelas instituições financeiras e prorrogando a data para entrada em vigor da referida Resolução."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4888"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-02-12"
 ementa: "Altera a Resolução nº 4.734, de 27 de junho de 2019, dispondo sobre a realização de novas etapas de testes homologatórios pelas instituições financeiras e prorrogando a data para entrada em vigor da referida Resolução."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4888"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.888
 

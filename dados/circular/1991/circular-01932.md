@@ -1,15 +1,20 @@
 ---
-id: "circular-1932"
+id: "bcb:circular:1932"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1932"
 titulo: "Circular Nº 1.932"
-data_publicacao: "1991-04-10"
+data: "1991-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "ASSISTENCIA FINANCEIRA - RESOLUCAO 1786, DE 01/02/91 - ALTERACAO DOS CUSTOS DAS OPERACOES DE EMPRESTIMO DE LIQUIDEZ."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1932"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-10"
 ementa: "ASSISTENCIA FINANCEIRA - RESOLUCAO 1786, DE 01/02/91 - ALTERACAO DOS CUSTOS DAS OPERACOES DE EMPRESTIMO DE LIQUIDEZ."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1932"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.932
 

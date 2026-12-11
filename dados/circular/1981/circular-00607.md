@@ -1,15 +1,20 @@
 ---
-id: "circular-607"
+id: "bcb:circular:607"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "607"
 titulo: "Circular Nº 607"
-data_publicacao: "1981-02-19"
+data: "1981-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES DE CREDITO COM ENTIDADES DO SETOR PUBLICO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=607"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-02-19"
 ementa: "OPERACOES DE CREDITO COM ENTIDADES DO SETOR PUBLICO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=607"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 607
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2347"
+id: "bcb:circular:2347"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2347"
 titulo: "Circular Nº 2.347"
-data_publicacao: "1993-07-28"
+data: "1993-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE A REMESSA DE INFORMAÇÕES DIÁRIAS AO BANCO CENTRAL DO BRASIL TAXAS MÉDIAS E VOLUMES DE APLICAÇÃO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2347"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-28"
 ementa: "DISPÕE SOBRE A REMESSA DE INFORMAÇÕES DIÁRIAS AO BANCO CENTRAL DO BRASIL TAXAS MÉDIAS E VOLUMES DE APLICAÇÃO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2347"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.347
 

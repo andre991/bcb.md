@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-957"
+id: "bcb:ato-do-presidente:957"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "957"
 titulo: "ATO-PRESI N. 000957"
-data_publicacao: "2002-02-21"
+data: "2002-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da UNIAUTO ADMINISTRADORA DE CONSÓRCIOS LTDA. (CNPJ 21.334.974/0001-81), com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=957"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-02-21"
 ementa: "I - decretar a liquidação extrajudicial da UNIAUTO ADMINISTRADORA DE CONSÓRCIOS LTDA. (CNPJ 21.334.974/0001-81), com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=957"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000957
 

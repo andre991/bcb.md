@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26670"
+id: "bcb:comunicado:26670"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26670"
 titulo: "Comunicado Nº 26.670"
-data_publicacao: "2014-10-29"
+data: "2014-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na HP Financial Services Arrendamento Mercantil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26670"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-10-29"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na HP Financial Services Arrendamento Mercantil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26670"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.670
 

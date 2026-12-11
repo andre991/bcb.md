@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11638"
+id: "bcb:comunicado:11638"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11638"
 titulo: "COMUNICADO N. 011638"
-data_publicacao: "2003-12-01"
+data: "2003-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituição financeira ou assemelhada sediada no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11638"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-12-01"
 ementa: "Divulga nome de representante de instituição financeira ou assemelhada sediada no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11638"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011638
 

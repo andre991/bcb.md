@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4613"
+id: "bcb:comunicado:4613"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4613"
 titulo: "COMUNICADO N. 004613"
-data_publicacao: "1995-05-31"
+data: "1995-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial - TR relativa ao dia 30 de maio de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4613"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-31"
 ementa: "Divulga a taxa referencial - TR relativa ao dia 30 de maio de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4613"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004613
 

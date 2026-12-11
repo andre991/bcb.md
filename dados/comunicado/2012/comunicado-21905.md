@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21905"
+id: "bcb:comunicado:21905"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21905"
 titulo: "Comunicado Nº 21.905"
-data_publicacao: "2012-01-17"
+data: "2012-01-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargos de direção na Companhia de Arrendamento Mercantil RCI Brasil e de administração na Companhia de Crédito, Financiamento e Investimento RCI Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21905"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-01-17"
 ementa: "Divulga Declaração de Propósito de pretendente a cargos de direção na Companhia de Arrendamento Mercantil RCI Brasil e de administração na Companhia de Crédito, Financiamento e Investimento RCI Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21905"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 21.905
 

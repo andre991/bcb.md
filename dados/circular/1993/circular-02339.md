@@ -1,15 +1,20 @@
 ---
-id: "circular-2339"
+id: "bcb:circular:2339"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2339"
 titulo: "Circular Nº 2.339"
-data_publicacao: "1993-07-14"
+data: "1993-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUI E DISCIPLINA NOVA MODALIDADE DE DEPÓSITO DE POUPANÇA PARA PESSOAS FÍSICAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2339"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-14"
 ementa: "INSTITUI E DISCIPLINA NOVA MODALIDADE DE DEPÓSITO DE POUPANÇA PARA PESSOAS FÍSICAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2339"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.339
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-144"
+id: "bcb:circular:144"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "144"
 titulo: "Circular Nº 144"
-data_publicacao: "1970-09-15"
+data: "1970-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "IMOBILIZACOES BANCARIAS - SUBSTITUICAO DE DEMONSTRATIVO PARA CALCULO DO INDICE DE IMOBILIZACAO DOS BANCOS - REVOGA A CIRCULAR 84, DE 21/03/67 E TORNA SEM EFEITO O DEPOSITO NO ITEM I DA CIRCULAR 127, DE 04/07/69."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=144"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-09-15"
 ementa: "IMOBILIZACOES BANCARIAS - SUBSTITUICAO DE DEMONSTRATIVO PARA CALCULO DO INDICE DE IMOBILIZACAO DOS BANCOS - REVOGA A CIRCULAR 84, DE 21/03/67 E TORNA SEM EFEITO O DEPOSITO NO ITEM I DA CIRCULAR 127, DE 04/07/69."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=144"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 144
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2366"
+id: "bcb:resolucao:2366"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2366"
 titulo: "Resolução Nº 2.366"
-data_publicacao: "1997-03-17"
+data: "1997-03-17"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a Caixa Econômica Federal a adquirir créditos junto ao Sistema Financeiro Nacional, ao amparo do Programa de Apoio à Reestruturação e ao Ajuste Fiscal dos Estados e promove ajustes nos limites do contingenciamento do crédito ao setor público de que tratam as Resoluções nº 2.008, de 28.07.93, e nº 2.237, de 31.01.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2366"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-03-17"
 ementa: "Autoriza a Caixa Econômica Federal a adquirir créditos junto ao Sistema Financeiro Nacional, ao amparo do Programa de Apoio à Reestruturação e ao Ajuste Fiscal dos Estados e promove ajustes nos limites do contingenciamento do crédito ao setor público de que tratam as Resoluções nº 2.008, de 28.07.93, e nº 2.237, de 31.01.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2366"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.366
 

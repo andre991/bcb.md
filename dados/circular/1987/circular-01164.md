@@ -1,15 +1,20 @@
 ---
-id: "circular-1164"
+id: "bcb:circular:1164"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1164"
 titulo: "Circular Nº 1.164"
-data_publicacao: "1987-04-29"
+data: "1987-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "FIXACAO DE LIMITE ENTRE TAXA DE CAPTACAO E CONTRATACAO DE OPERACOES DE CREDITO - RESOLUCAO 1307, 23/04/87 E CIRCULAR 1162, DE 24/04/87 - OPERACIONALIZACAO - NORMAS COMPLEMENTARES A RESOLUCAO 1307, DE 23/04/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1164"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-04-29"
 ementa: "FIXACAO DE LIMITE ENTRE TAXA DE CAPTACAO E CONTRATACAO DE OPERACOES DE CREDITO - RESOLUCAO 1307, 23/04/87 E CIRCULAR 1162, DE 24/04/87 - OPERACIONALIZACAO - NORMAS COMPLEMENTARES A RESOLUCAO 1307, DE 23/04/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1164"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.164
 

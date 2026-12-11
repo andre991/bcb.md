@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6797"
+id: "bcb:comunicado:6797"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6797"
 titulo: "COMUNICADO N. 006797"
-data_publicacao: "1999-06-21"
+data: "1999-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "Define tipos de custodia integrantes do Sistema Especial de Liquidacao e de Custodia (SELIC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6797"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-21"
 ementa: "Define tipos de custodia integrantes do Sistema Especial de Liquidacao e de Custodia (SELIC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6797"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006797
 

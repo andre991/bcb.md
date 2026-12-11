@@ -1,15 +1,20 @@
 ---
-id: "resolucao-277"
+id: "bcb:resolucao:277"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "277"
 titulo: "Resolução Nº 277"
-data_publicacao: "1974-02-05"
+data: "1974-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE FORMACAO DO PATRIMONIO DO SERVIDOR PUBLICO (PASEP). ALTERACAO DO ITEM XVIII DA RESOLUCAO 254, DE 15/03/73, QUE REGULAMENTA OS SAQUES DA PARCELA CORRESPONDENTE AOS JUROS, CORRECAO MONETARIA E RESULTADO LIQUIDO OPERACIONAL. TAIS PARCELAS, SE NAO FOREM SACADAS NO PERIODO ESTABELECIDO SERAO INCORPORADAS AO PRINCIPAL EM NOME DO RESPECTIVO BENEFICIARIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=277"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-02-05"
 ementa: "PROGRAMA DE FORMACAO DO PATRIMONIO DO SERVIDOR PUBLICO (PASEP). ALTERACAO DO ITEM XVIII DA RESOLUCAO 254, DE 15/03/73, QUE REGULAMENTA OS SAQUES DA PARCELA CORRESPONDENTE AOS JUROS, CORRECAO MONETARIA E RESULTADO LIQUIDO OPERACIONAL. TAIS PARCELAS, SE NAO FOREM SACADAS NO PERIODO ESTABELECIDO SERAO INCORPORADAS AO PRINCIPAL EM NOME DO RESPECTIVO BENEFICIARIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=277"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 277
 

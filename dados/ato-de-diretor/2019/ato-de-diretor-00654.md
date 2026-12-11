@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-654"
+id: "bcb:ato-de-diretor:654"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "654"
 titulo: "Ato de Diretor N° 654"
-data_publicacao: "2019-05-07"
+data: "2019-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para conclusão do inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=654"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-05-07"
 ementa: "Prorroga o prazo para conclusão do inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=654"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 654
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2610"
+id: "bcb:resolucao:2610"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2610"
 titulo: "Resolução Nº 2.610"
-data_publicacao: "1999-06-08"
+data: "1999-06-08"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece as condições aplicáveis aos financiamentos ao amparo de recursos do Fundo de Terras e da Reforma Agrária - Banco da Terra, de que tratam a Lei Complementar nº 93, de 4 de fevereiro de 1998, e o Decreto nº 3.027, de 13 de abril de 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2610"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-08"
 ementa: "Estabelece as condições aplicáveis aos financiamentos ao amparo de recursos do Fundo de Terras e da Reforma Agrária - Banco da Terra, de que tratam a Lei Complementar nº 93, de 4 de fevereiro de 1998, e o Decreto nº 3.027, de 13 de abril de 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2610"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.610
 

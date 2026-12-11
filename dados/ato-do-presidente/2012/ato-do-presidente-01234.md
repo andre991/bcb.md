@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1234"
+id: "bcb:ato-do-presidente:1234"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1234"
 titulo: "Ato-Presi Nº 1.234"
-data_publicacao: "2012-09-14"
+data: "2012-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta, por extensão, a liquidação extrajudicial da Cruzeiro do Sul S.A. Companhia Securitizadora de Créditos Financeiros."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1234"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-09-14"
 ementa: "Decreta, por extensão, a liquidação extrajudicial da Cruzeiro do Sul S.A. Companhia Securitizadora de Créditos Financeiros."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1234"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato-Presi Nº 1.234
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32973"
+id: "bcb:comunicado:32973"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32973"
 titulo: "Comunicado N° 32.973"
-data_publicacao: "2019-01-02"
+data: "2019-01-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) TERRA INVESTIMENTOS - DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32973"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-01-02"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) TERRA INVESTIMENTOS - DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32973"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.973
 

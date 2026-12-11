@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4357"
+id: "bcb:resolucao:4357"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4357"
 titulo: "Resolução Nº 4.357"
-data_publicacao: "2014-07-31"
+data: "2014-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Amplia montante de recursos autorizados para a contratação de novas operações de crédito destinadas ao Programa de Geração e Transmissão de Energia Elétrica, no âmbito da Resolução nº 2.827, de 30 de março de 2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4357"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-07-31"
 ementa: "Amplia montante de recursos autorizados para a contratação de novas operações de crédito destinadas ao Programa de Geração e Transmissão de Energia Elétrica, no âmbito da Resolução nº 2.827, de 30 de março de 2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4357"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.357
 

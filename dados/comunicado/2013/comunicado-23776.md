@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23776"
+id: "bcb:comunicado:23776"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23776"
 titulo: "Comunicado Nº 23.776"
-data_publicacao: "2013-04-17"
+data: "2013-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Empregados do Grupo Pão de Açúcar"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23776"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-17"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Empregados do Grupo Pão de Açúcar"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23776"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.776
 

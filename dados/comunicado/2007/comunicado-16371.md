@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16371"
+id: "bcb:comunicado:16371"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16371"
 titulo: "COMUNICADO N. 016371"
-data_publicacao: "2007-12-20"
+data: "2007-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito dos Empresários da Foz do Rio Itajaí-Açú - CREDIFOZ"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16371"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-12-20"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito dos Empresários da Foz do Rio Itajaí-Açú - CREDIFOZ"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16371"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016371
 

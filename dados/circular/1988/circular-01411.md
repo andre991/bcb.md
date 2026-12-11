@@ -1,15 +1,20 @@
 ---
-id: "circular-1411"
+id: "bcb:circular:1411"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1411"
 titulo: "Circular Nº 1.411"
-data_publicacao: "1988-12-29"
+data: "1988-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDOS DE APLICACOES DE CURTO PRAZO - DIRECIONAMENTO DAS APLICACOES. MODIFICACAO DA SISTEMATICA DE RESGATE DE QUOTAS, REVOGACAO DA ALINEA \"A\" DO ITEM 1 DA CIRCULAR 1274, DE 29/12/87 E DAS CIRCULARES 1147, DE 20/03/87 E 1279, DE 14/01/88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1411"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-12-29"
 ementa: "FUNDOS DE APLICACOES DE CURTO PRAZO - DIRECIONAMENTO DAS APLICACOES. MODIFICACAO DA SISTEMATICA DE RESGATE DE QUOTAS, REVOGACAO DA ALINEA \"A\" DO ITEM 1 DA CIRCULAR 1274, DE 29/12/87 E DAS CIRCULARES 1147, DE 20/03/87 E 1279, DE 14/01/88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1411"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.411
 

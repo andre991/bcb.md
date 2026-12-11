@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29823"
+id: "bcb:comunicado:29823"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29823"
 titulo: "Comunicado N° 29.823"
-data_publicacao: "2016-08-15"
+data: "2016-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29823"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-08-15"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29823"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.823
 

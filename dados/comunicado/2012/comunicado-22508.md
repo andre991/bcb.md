@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22508"
+id: "bcb:comunicado:22508"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22508"
 titulo: "Comunicado Nº 22.508"
-data_publicacao: "2012-05-18"
+data: "2012-05-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados do Médio Sul Baiano - SICOOB COSTA DO DESCOBRIMENTO"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22508"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-18"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados do Médio Sul Baiano - SICOOB COSTA DO DESCOBRIMENTO"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22508"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.508
 

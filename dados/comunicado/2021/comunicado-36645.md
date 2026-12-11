@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36645"
+id: "bcb:comunicado:36645"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36645"
 titulo: "Comunicado N° 36.645"
-data_publicacao: "2021-01-15"
+data: "2021-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36645"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-01-15"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36645"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.645
 

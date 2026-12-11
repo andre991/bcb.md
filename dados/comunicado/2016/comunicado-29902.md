@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29902"
+id: "bcb:comunicado:29902"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29902"
 titulo: "Comunicado N° 29.902"
-data_publicacao: "2016-09-02"
+data: "2016-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco do Estado de Sergipe S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29902"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-09-02"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco do Estado de Sergipe S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29902"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.902
 

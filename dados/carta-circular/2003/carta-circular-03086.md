@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3086"
+id: "bcb:carta-circular:3086"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3086"
 titulo: "Carta Circular Nº 3.086"
-data_publicacao: "2003-02-14"
+data: "2003-02-14"
 orgao: "Banco Central do Brasil"
+resumo: "Exclui e mantém títulos e subtítulos contábeis, altera função de títulos no Cosif e estabelece outros procedimentos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3086"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-02-14"
 ementa: "Exclui e mantém títulos e subtítulos contábeis, altera função de títulos no Cosif e estabelece outros procedimentos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3086"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.086
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16858"
+id: "bcb:comunicado:16858"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16858"
 titulo: "COMUNICADO N. 016858"
-data_publicacao: "2008-05-07"
+data: "2008-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco do Estado de Sergipe S/A - Banese"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16858"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-07"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco do Estado de Sergipe S/A - Banese"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16858"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016858
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3582"
+id: "bcb:comunicado:3582"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3582"
 titulo: "COMUNICADO N. 003582"
-data_publicacao: "1993-11-10"
+data: "1993-11-10"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 06, 07 E 08 DE NOVEMBRO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3582"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-11-10"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 06, 07 E 08 DE NOVEMBRO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3582"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003582
 

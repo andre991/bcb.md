@@ -1,15 +1,20 @@
 ---
-id: "circular-876"
+id: "bcb:circular:876"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "876"
 titulo: "Circular Nº 876"
-data_publicacao: "1984-08-13"
+data: "1984-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ESTABELECE OS VALORES BASICOS PARA O FINANCIAMENTO DO CUSTEIO AGRICOLA DE DIVERSOS PRODUTOS DA SAFRA 1984 1985."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=876"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-08-13"
 ementa: "CREDITO RURAL - ESTABELECE OS VALORES BASICOS PARA O FINANCIAMENTO DO CUSTEIO AGRICOLA DE DIVERSOS PRODUTOS DA SAFRA 1984 1985."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=876"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 876
 

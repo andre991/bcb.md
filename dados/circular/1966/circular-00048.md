@@ -1,15 +1,20 @@
 ---
-id: "circular-48"
+id: "bcb:circular:48"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "48"
 titulo: "Circular Nº 48"
-data_publicacao: "1966-08-15"
+data: "1966-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "NORMAS COMPLEMENTARES A RESOLUCAO 31, DE 30/07/66 - AUTORIZACAO AOS BANCOS DE RECEBEREM DEPOSITOS A PRAZO FIXO DE PESSOAS FISICAS E EFETUAR EMPRESTIMOS, AMBOS COM CLAUSULA DE CORRECAO MONETARIA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=48"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-08-15"
 ementa: "NORMAS COMPLEMENTARES A RESOLUCAO 31, DE 30/07/66 - AUTORIZACAO AOS BANCOS DE RECEBEREM DEPOSITOS A PRAZO FIXO DE PESSOAS FISICAS E EFETUAR EMPRESTIMOS, AMBOS COM CLAUSULA DE CORRECAO MONETARIA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=48"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 48
 

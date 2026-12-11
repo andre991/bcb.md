@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2153"
+id: "bcb:carta-circular:2153"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2153"
 titulo: "Carta Circular Nº 2.153"
-data_publicacao: "1991-03-05"
+data: "1991-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA ALTERACOES NO MANUAL DE NORMAS E INSTRUCOES - MNI IMPOSTAS PELAS LEIS 8177 E 8178, AMBAS DE 01/03/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2153"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-03-05"
 ementa: "DIVULGA ALTERACOES NO MANUAL DE NORMAS E INSTRUCOES - MNI IMPOSTAS PELAS LEIS 8177 E 8178, AMBAS DE 01/03/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2153"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.153
 

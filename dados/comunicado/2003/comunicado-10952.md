@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10952"
+id: "bcb:comunicado:10952"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10952"
 titulo: "COMUNICADO N. 010952"
-data_publicacao: "2003-04-22"
+data: "2003-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operação de compra de títulos com com- promisso de revenda ao Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10952"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-04-22"
 ementa: "Divulga condições para a realização de operação de compra de títulos com com- promisso de revenda ao Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10952"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010952
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-306"
+id: "bcb:resolucao:306"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "306"
 titulo: "Resolução Nº 306"
-data_publicacao: "1974-10-24"
+data: "1974-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES DE CREDITO AO CONSUMIDOR (PESSOA FISICA) - INSTITUICAO DE LINHA ESPECIAL DE REFINANCIAMENTO ATE O LIMITE DE CR$2 BILHOES UTILIZAVEL NO PRAZO DE 90 (NOVENTA) DIAS, PARA AMPARAR OPERACOES DE CREDITO AO CONSUMIDOR PARA AQUISICAO DE BENS NAO OBJETO DE ALIENACAO FIDUCIARIA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=306"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-10-24"
 ementa: "OPERACOES DE CREDITO AO CONSUMIDOR (PESSOA FISICA) - INSTITUICAO DE LINHA ESPECIAL DE REFINANCIAMENTO ATE O LIMITE DE CR$2 BILHOES UTILIZAVEL NO PRAZO DE 90 (NOVENTA) DIAS, PARA AMPARAR OPERACOES DE CREDITO AO CONSUMIDOR PARA AQUISICAO DE BENS NAO OBJETO DE ALIENACAO FIDUCIARIA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=306"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 306
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4396"
+id: "bcb:resolucao:4396"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4396"
 titulo: "Resolução Nº 4.396"
-data_publicacao: "2014-12-30"
+data: "2014-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta normas do Programa de Modernização da Frota de Tratores Agrícolas e Implementos Associados e Colheitadeiras (Moderfrota) amparado em recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4396"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-30"
 ementa: "Ajusta normas do Programa de Modernização da Frota de Tratores Agrícolas e Implementos Associados e Colheitadeiras (Moderfrota) amparado em recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4396"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.396
 

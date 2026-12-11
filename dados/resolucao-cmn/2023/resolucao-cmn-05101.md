@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5101"
+id: "bcb:resolucao-cmn:5101"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5101"
 titulo: "Resolução CMN N° 5.101"
-data_publicacao: "2023-08-24"
+data: "2023-08-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 4.975, de 16 de dezembro de 2021, que dispõe sobre os critérios contábeis aplicáveis às operações de arrendamento mercantil pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5101"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-08-24"
 ementa: "Altera a Resolução CMN nº 4.975, de 16 de dezembro de 2021, que dispõe sobre os critérios contábeis aplicáveis às operações de arrendamento mercantil pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5101"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.101
 

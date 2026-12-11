@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3006"
+id: "bcb:carta-circular:3006"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3006"
 titulo: "Carta Circular Nº 3.006"
-data_publicacao: "2002-04-19"
+data: "2002-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Cria subtitulos, mantem titulo no Cosif e altera o Conef."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3006"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-19"
 ementa: "Cria subtitulos, mantem titulo no Cosif e altera o Conef."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3006"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.006
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4692"
+id: "bcb:resolucao:4692"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4692"
 titulo: "Resolução N° 4.692"
-data_publicacao: "2018-10-29"
+data: "2018-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.655, de 26 de abril de 2018, que dispõe sobre a cobrança de encargos em decorrência de atraso no pagamento ou na liquidação de obrigações relacionadas com faturas de cartão de crédito e de demais instrumentos de pagamento pós-pagos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4692"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-10-29"
 ementa: "Altera a Resolução nº 4.655, de 26 de abril de 2018, que dispõe sobre a cobrança de encargos em decorrência de atraso no pagamento ou na liquidação de obrigações relacionadas com faturas de cartão de crédito e de demais instrumentos de pagamento pós-pagos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4692"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.692
 

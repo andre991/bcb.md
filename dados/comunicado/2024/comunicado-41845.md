@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41845"
+id: "bcb:comunicado:41845"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41845"
 titulo: "Comunicado N° 41.845"
-data_publicacao: "2024-07-10"
+data: "2024-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga informações relativas ao pedido de cancelamento de autorização para funcionamento da Minauto Administradora de Consórcio Ltda., de 12 de junho de 2024 (PE271595)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41845"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-07-10"
 ementa: "Divulga informações relativas ao pedido de cancelamento de autorização para funcionamento da Minauto Administradora de Consórcio Ltda., de 12 de junho de 2024 (PE271595)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41845"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.845
 

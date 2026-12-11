@@ -1,15 +1,20 @@
 ---
-id: "circular-750"
+id: "bcb:circular:750"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "750"
 titulo: "Circular Nº 750"
-data_publicacao: "1982-12-20"
+data: "1982-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica aprovação de normas relativas à reedição dos Planos Contábeis das Sociedades de Crédito, Financiamento e Investimento (COFIN), Sociedades Corretoras (CODIC) e Sociedades Distribuidoras (CODIS)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=750"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-12-20"
 ementa: "Comunica aprovação de normas relativas à reedição dos Planos Contábeis das Sociedades de Crédito, Financiamento e Investimento (COFIN), Sociedades Corretoras (CODIC) e Sociedades Distribuidoras (CODIS)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=750"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 750
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3699"
+id: "bcb:circular:3699"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3699"
 titulo: "Circular Nº 3.699"
-data_publicacao: "2014-02-12"
+data: "2014-02-12"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para a remessa de informações relativas ao atendimento a limites e padrões mínimos regulamentares que devem ser observados pelas cooperativas de crédito que optarem pela apuração do montante dos ativos ponderados pelo risco na forma simplificada (RWArps), de que trata a Resolução nº 4.194, de 1º de março de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3699"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-02-12"
 ementa: "Prorroga o prazo para a remessa de informações relativas ao atendimento a limites e padrões mínimos regulamentares que devem ser observados pelas cooperativas de crédito que optarem pela apuração do montante dos ativos ponderados pelo risco na forma simplificada (RWArps), de que trata a Resolução nº 4.194, de 1º de março de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3699"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.699
 

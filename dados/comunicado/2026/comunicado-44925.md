@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44925"
+id: "bcb:comunicado:44925"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44925"
 titulo: "Comunicado N° 44.925"
-data_publicacao: "2026-03-19"
+data: "2026-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44925"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-19"
 ementa: "Divulga o resultado de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44925"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.925
 

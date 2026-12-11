@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2298"
+id: "bcb:carta-circular:2298"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2298"
 titulo: "Carta Circular Nº 2.298"
-data_publicacao: "1992-07-15"
+data: "1992-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA DEMONSTRATIVO DE CONTROLE DE APLICACOES DE RECURSOS EXTERNOS PARA FINANCIAMENTO DE CUSTEIO E COMERCIALIZACAO DE PRODUTOS AGRICOLAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2298"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-07-15"
 ementa: "DIVULGA DEMONSTRATIVO DE CONTROLE DE APLICACOES DE RECURSOS EXTERNOS PARA FINANCIAMENTO DE CUSTEIO E COMERCIALIZACAO DE PRODUTOS AGRICOLAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2298"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.298
 

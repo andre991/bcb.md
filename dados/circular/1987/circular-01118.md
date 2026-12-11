@@ -1,15 +1,20 @@
 ---
-id: "circular-1118"
+id: "bcb:circular:1118"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1118"
 titulo: "Circular Nº 1.118"
-data_publicacao: "1987-01-28"
+data: "1987-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDO DE GARANTIA DO TEMPO DE SERVICO (FGTS) - RETORNO DE CRONOGRAMA DE TRANSFERENCIA DOS RECURSOS AO BANCO DO BRASIL, ATE MAIO DE 1986 - REVOGACAO DA CIRCULAR 1037."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1118"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-01-28"
 ementa: "FUNDO DE GARANTIA DO TEMPO DE SERVICO (FGTS) - RETORNO DE CRONOGRAMA DE TRANSFERENCIA DOS RECURSOS AO BANCO DO BRASIL, ATE MAIO DE 1986 - REVOGACAO DA CIRCULAR 1037."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1118"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.118
 

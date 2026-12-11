@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27886"
+id: "bcb:comunicado:27886"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27886"
 titulo: "Comunicado Nº 27.886"
-data_publicacao: "2015-05-18"
+data: "2015-05-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Merrill Lynch S.A. Corretora de Títulos e Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27886"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-18"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Merrill Lynch S.A. Corretora de Títulos e Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27886"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.886
 

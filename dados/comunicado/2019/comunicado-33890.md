@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33890"
+id: "bcb:comunicado:33890"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33890"
 titulo: "Comunicado N° 33.890"
-data_publicacao: "2019-07-23"
+data: "2019-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a cessação da liquidação extrajudicial da GRADUAL Corretora de Câmbio, Títulos e Valores Mobiliários S/A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33890"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-07-23"
 ementa: "Comunica a cessação da liquidação extrajudicial da GRADUAL Corretora de Câmbio, Títulos e Valores Mobiliários S/A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33890"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.890
 

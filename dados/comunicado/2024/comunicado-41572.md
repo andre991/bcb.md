@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41572"
+id: "bcb:comunicado:41572"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41572"
 titulo: "Comunicado N° 41.572"
-data_publicacao: "2024-05-02"
+data: "2024-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controlador de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 10 de janeiro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41572"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-05-02"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controlador de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 10 de janeiro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41572"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.572
 

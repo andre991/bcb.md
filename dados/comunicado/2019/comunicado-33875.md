@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33875"
+id: "bcb:comunicado:33875"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33875"
 titulo: "Comunicado N° 33.875"
-data_publicacao: "2019-07-19"
+data: "2019-07-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33875"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-07-19"
 ementa: "Divulga a realização de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33875"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.875
 

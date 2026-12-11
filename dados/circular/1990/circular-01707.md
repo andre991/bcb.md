@@ -1,15 +1,20 @@
 ---
-id: "circular-1707"
+id: "bcb:circular:1707"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1707"
 titulo: "Circular Nº 1.707"
-data_publicacao: "1990-05-02"
+data: "1990-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - CONVERSAO DE CRUZADOS NOVOS PARA CRUZEIROS - ENTIDADES SINDICAIS DE EMPREGADORES - PORTARIA 212 DO MINISTERIO DA ECONOMIA, FAZENDA E PLANEJAMENTO, DE 25/04/90 - NORMAS OPERACIONAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1707"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-02"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - CONVERSAO DE CRUZADOS NOVOS PARA CRUZEIROS - ENTIDADES SINDICAIS DE EMPREGADORES - PORTARIA 212 DO MINISTERIO DA ECONOMIA, FAZENDA E PLANEJAMENTO, DE 25/04/90 - NORMAS OPERACIONAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1707"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.707
 

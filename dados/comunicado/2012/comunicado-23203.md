@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23203"
+id: "bcb:comunicado:23203"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23203"
 titulo: "Comunicado Nº 23.203"
-data_publicacao: "2012-12-05"
+data: "2012-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Servidores Públicos Federais em Mato Grosso do Sul - Sicredi Federal MS, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23203"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-05"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Servidores Públicos Federais em Mato Grosso do Sul - Sicredi Federal MS, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23203"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.203
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4766"
+id: "bcb:resolucao:4766"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4766"
 titulo: "Resolução N° 4.766"
-data_publicacao: "2019-12-19"
+data: "2019-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta normas da Seção 5 (Utilização) do Capítulo 2 (Condições Básicas) do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4766"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-19"
 ementa: "Ajusta normas da Seção 5 (Utilização) do Capítulo 2 (Condições Básicas) do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4766"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.766
 

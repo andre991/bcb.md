@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2469"
+id: "bcb:resolucao:2469"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2469"
 titulo: "Resolução Nº 2.469"
-data_publicacao: "1998-02-19"
+data: "1998-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre financiamento destinado à aquisição de Cédulas de Produto Rural (CPR), ao amparo de Recursos Obrigatórios (MCR 6-2), e ajustes nas condições para concessão de Empréstimo do Governo Federal Sem Opção de Venda (EGF/SOV)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2469"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-02-19"
 ementa: "Dispõe sobre financiamento destinado à aquisição de Cédulas de Produto Rural (CPR), ao amparo de Recursos Obrigatórios (MCR 6-2), e ajustes nas condições para concessão de Empréstimo do Governo Federal Sem Opção de Venda (EGF/SOV)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2469"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.469
 

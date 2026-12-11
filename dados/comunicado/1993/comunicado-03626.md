@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3626"
+id: "bcb:comunicado:3626"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3626"
 titulo: "COMUNICADO N. 003626"
-data_publicacao: "1993-12-08"
+data: "1993-12-08"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a constituicao/libera- cao, junto ao Banco Central, dos depo- sitos compulsorios sobre os recursos dos Fundos de Aplicacao Financeira - FAF processada em 08.12.93."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3626"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-08"
 ementa: "Esclarece sobre a constituicao/libera- cao, junto ao Banco Central, dos depo- sitos compulsorios sobre os recursos dos Fundos de Aplicacao Financeira - FAF processada em 08.12.93."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3626"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003626
 

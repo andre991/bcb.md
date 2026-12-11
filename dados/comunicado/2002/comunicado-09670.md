@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9670"
+id: "bcb:comunicado:9670"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9670"
 titulo: "COMUNICADO N. 009670"
-data_publicacao: "2002-06-26"
+data: "2002-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o lancamento de cedula de 20 Reais, de circulacao comum."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9670"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-26"
 ementa: "Divulga o lancamento de cedula de 20 Reais, de circulacao comum."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9670"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009670
 

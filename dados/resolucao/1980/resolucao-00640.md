@@ -1,15 +1,20 @@
 ---
-id: "resolucao-640"
+id: "bcb:resolucao:640"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "640"
 titulo: "Resolução Nº 640"
-data_publicacao: "1980-09-24"
+data: "1980-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "IOF - REDUCAO PARA ZERO DA ALIQUOTA DO IMPOSTO SOBRE OPERACOES DE CREDITO REALIZADAS PELAS INSTITUICOES FINANCEIRAS, REFERENTES A REPASSES DE RECURSOS DO TESOURO NACIONAL DESTINADOS AO FINANCIAMENTO DE PROGRAMAS DE ABASTECIMENTO E FORMACAO DE ESTOQUES REGULADORES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=640"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-09-24"
 ementa: "IOF - REDUCAO PARA ZERO DA ALIQUOTA DO IMPOSTO SOBRE OPERACOES DE CREDITO REALIZADAS PELAS INSTITUICOES FINANCEIRAS, REFERENTES A REPASSES DE RECURSOS DO TESOURO NACIONAL DESTINADOS AO FINANCIAMENTO DE PROGRAMAS DE ABASTECIMENTO E FORMACAO DE ESTOQUES REGULADORES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=640"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 640
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4341"
+id: "bcb:resolucao:4341"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4341"
 titulo: "Resolução Nº 4.341"
-data_publicacao: "2014-06-20"
+data: "2014-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera, para 31 de dezembro de 2014, o prazo previsto no inciso VII do § 1º do art. 9º da Resolução nº 2.827, de 30 de março de 2001, que consolida e redefine as regras para o contingenciamento do crédito ao setor público."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4341"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-06-20"
 ementa: "Altera, para 31 de dezembro de 2014, o prazo previsto no inciso VII do § 1º do art. 9º da Resolução nº 2.827, de 30 de março de 2001, que consolida e redefine as regras para o contingenciamento do crédito ao setor público."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4341"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.341
 

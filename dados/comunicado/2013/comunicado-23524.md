@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23524"
+id: "bcb:comunicado:23524"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23524"
 titulo: "Comunicado Nº 23.524"
-data_publicacao: "2013-02-25"
+data: "2013-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à aquisição do controle societário do NBC Bank Brasil S.A. -Banco Múltiplo"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23524"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-02-25"
 ementa: "Divulga Declaração de Propósito relativa à aquisição do controle societário do NBC Bank Brasil S.A. -Banco Múltiplo"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23524"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.524
 

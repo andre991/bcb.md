@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32522"
+id: "bcb:comunicado:32522"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32522"
 titulo: "Comunicado N° 32.522"
-data_publicacao: "2018-09-05"
+data: "2018-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da BTG Pactual Corretora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32522"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-09-05"
 ementa: "Divulga Declaração de Propósito de responsabilidade da BTG Pactual Corretora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32522"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.522
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2143"
+id: "bcb:resolucao:2143"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2143"
 titulo: "Resolução Nº 2.143"
-data_publicacao: "1995-02-22"
+data: "1995-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe acerca da aplicação de recursos por parte das instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e entidades fechadas de previdência privada."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2143"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-02-22"
 ementa: "Dispõe acerca da aplicação de recursos por parte das instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e entidades fechadas de previdência privada."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2143"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.143
 

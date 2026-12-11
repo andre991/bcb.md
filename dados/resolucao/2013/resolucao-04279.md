@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4279"
+id: "bcb:resolucao:4279"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4279"
 titulo: "Resolução Nº 4.279"
-data_publicacao: "2013-10-31"
+data: "2013-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre critérios para a extinção do saldo devedor de instrumentos autorizados a compor o Capital Complementar e o Nível II do Patrimônio de Referência (PR) das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil e para a conversão desses instrumentos em ações da instituição emitente, bem como altera as disposições da Resolução nº 4.122, de 2 de agosto de 2012."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4279"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-10-31"
 ementa: "Dispõe sobre critérios para a extinção do saldo devedor de instrumentos autorizados a compor o Capital Complementar e o Nível II do Patrimônio de Referência (PR) das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil e para a conversão desses instrumentos em ações da instituição emitente, bem como altera as disposições da Resolução nº 4.122, de 2 de agosto de 2012."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4279"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.279
 

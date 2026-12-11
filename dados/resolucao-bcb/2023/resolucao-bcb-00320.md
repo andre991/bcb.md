@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-320"
+id: "bcb:resolucao-bcb:320"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "320"
 titulo: "Resolução BCB N° 320"
-data_publicacao: "2023-05-31"
+data: "2023-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 92, de 6 de maio de 2021, que dispõe sobre a utilização do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif) pelas administradoras de consórcio e instituições de pagamento e sobre a estrutura do elenco de contas do Cosif a ser observado pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=320"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-05-31"
 ementa: "Altera a Resolução BCB nº 92, de 6 de maio de 2021, que dispõe sobre a utilização do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif) pelas administradoras de consórcio e instituições de pagamento e sobre a estrutura do elenco de contas do Cosif a ser observado pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=320"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 320
 

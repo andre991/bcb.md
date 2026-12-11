@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16541"
+id: "bcb:comunicado:16541"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16541"
 titulo: "COMUNICADO N. 016541"
-data_publicacao: "2008-02-21"
+data: "2008-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Cacique S/A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16541"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-02-21"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Cacique S/A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16541"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016541
 

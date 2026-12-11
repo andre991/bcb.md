@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2423"
+id: "bcb:carta-circular:2423"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2423"
 titulo: "Carta Circular Nº 2.423"
-data_publicacao: "1993-12-13"
+data: "1993-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteracao no valor-limite dos cheques trocados nas sessoes especificas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2423"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-13"
 ementa: "Divulga alteracao no valor-limite dos cheques trocados nas sessoes especificas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2423"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.423
 

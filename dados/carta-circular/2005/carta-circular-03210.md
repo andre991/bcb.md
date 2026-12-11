@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3210"
+id: "bcb:carta-circular:3210"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3210"
 titulo: "Carta Circular Nº 3.210"
-data_publicacao: "2005-09-22"
+data: "2005-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Carta-Circular nº 3.003, de 16 de abril de 2002"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3210"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-22"
 ementa: "Altera a Carta-Circular nº 3.003, de 16 de abril de 2002"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3210"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.210
 

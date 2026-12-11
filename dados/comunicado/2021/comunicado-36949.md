@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36949"
+id: "bcb:comunicado:36949"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36949"
 titulo: "Comunicado N° 36.949"
-data_publicacao: "2021-03-25"
+data: "2021-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 03/05/2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36949"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-03-25"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 03/05/2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36949"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.949
 

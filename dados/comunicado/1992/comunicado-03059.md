@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3059"
+id: "bcb:comunicado:3059"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3059"
 titulo: "COMUNICADO N. 003059"
-data_publicacao: "1992-10-19"
+data: "1992-10-19"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3059"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-10-19"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3059"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003059
 

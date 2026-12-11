@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13049"
+id: "bcb:comunicado:13049"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13049"
 titulo: "COMUNICADO N. 013049"
-data_publicacao: "2005-03-01"
+data: "2005-03-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13049"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-01"
 ementa: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13049"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013049
 

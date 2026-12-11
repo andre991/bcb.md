@@ -1,15 +1,20 @@
 ---
-id: "circular-3386"
+id: "bcb:circular:3386"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3386"
 titulo: "Circular Nº 3.386"
-data_publicacao: "2008-06-03"
+data: "2008-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos relativos ao registro contábil de reavaliação de imóveis de uso próprio por parte de administradoras de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3386"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-06-03"
 ementa: "Estabelece procedimentos relativos ao registro contábil de reavaliação de imóveis de uso próprio por parte de administradoras de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3386"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.386
 

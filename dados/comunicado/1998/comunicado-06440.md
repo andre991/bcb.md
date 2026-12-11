@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6440"
+id: "bcb:comunicado:6440"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6440"
 titulo: "COMUNICADO N. 006440"
-data_publicacao: "1998-10-30"
+data: "1998-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA NOVOS ENDERECOS PARA ENCAMINHAMENTO DE ASSUNTOS RELACIONADOS AO ENDIVIDAMENTO DO SETOR PUBLICO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6440"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-10-30"
 ementa: "COMUNICA NOVOS ENDERECOS PARA ENCAMINHAMENTO DE ASSUNTOS RELACIONADOS AO ENDIVIDAMENTO DO SETOR PUBLICO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6440"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006440
 

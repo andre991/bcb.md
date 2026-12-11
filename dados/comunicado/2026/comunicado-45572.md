@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45572"
+id: "bcb:comunicado:45572"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45572"
 titulo: "Comunicado N° 45.572"
-data_publicacao: "2026-07-15"
+data: "2026-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para conclusão de inquérito"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45572"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-15"
 ementa: "Prorroga o prazo para conclusão de inquérito"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45572"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.572
 

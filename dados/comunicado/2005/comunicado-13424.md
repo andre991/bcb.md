@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13424"
+id: "bcb:comunicado:13424"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13424"
 titulo: "COMUNICADO N. 013424"
-data_publicacao: "2005-06-07"
+data: "2005-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da vedação à realização de operações compromissadas de que trata o Regulamento anexo à Resolução 2.950, de 2002, com cláusula de reajuste de valor com base em variação cambial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13424"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-06-07"
 ementa: "Esclarece acerca da vedação à realização de operações compromissadas de que trata o Regulamento anexo à Resolução 2.950, de 2002, com cláusula de reajuste de valor com base em variação cambial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13424"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013424
 

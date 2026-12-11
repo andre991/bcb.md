@@ -1,15 +1,20 @@
 ---
-id: "portaria-conjunta-17"
+id: "bcb:portaria-conjunta:17"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Portaria Conjunta"
 numero: "17"
 titulo: "Portaria Conjunta N° 17"
-data_publicacao: "2026-09-14"
+data: "2026-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para o processo de Prestação de Contas do Banco Central do Brasil (BC) referente ao exercício de 2026, para julgamento pelo Tribunal de Contas da União (TCU), incluindo a elaboração do Relatório Integrado (RIG) e do Annual Report (AR) referentes ao exercício de 2026 e a atualização do Portal de Transparência e Prestação de Contas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Portaria%20Conjunta&numero=17"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-09-14"
 ementa: "Estabelece procedimentos para o processo de Prestação de Contas do Banco Central do Brasil (BC) referente ao exercício de 2026, para julgamento pelo Tribunal de Contas da União (TCU), incluindo a elaboração do Relatório Integrado (RIG) e do Annual Report (AR) referentes ao exercício de 2026 e a atualização do Portal de Transparência e Prestação de Contas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Portaria%20Conjunta&numero=17"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Portaria Conjunta N° 17
 

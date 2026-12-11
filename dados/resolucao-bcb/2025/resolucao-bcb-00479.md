@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-479"
+id: "bcb:resolucao-bcb:479"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "479"
 titulo: "Resolução BCB N° 479"
-data_publicacao: "2025-06-04"
+data: "2025-06-04"
 orgao: "Banco Central do Brasil"
+resumo: "Constitui o grupo de trabalho interdepartamental GTI Diversidade, com a finalidade de conduzir estudos técnicos, elaborar proposta de política institucional e estruturar plano de ação voltado à promoção da diversidade, equidade e inclusão no âmbito do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=479"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-04"
 ementa: "Constitui o grupo de trabalho interdepartamental GTI Diversidade, com a finalidade de conduzir estudos técnicos, elaborar proposta de política institucional e estruturar plano de ação voltado à promoção da diversidade, equidade e inclusão no âmbito do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=479"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 479
 

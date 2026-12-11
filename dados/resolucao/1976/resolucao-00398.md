@@ -1,15 +1,20 @@
 ---
-id: "resolucao-398"
+id: "bcb:resolucao:398"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "398"
 titulo: "Resolução Nº 398"
-data_publicacao: "1976-12-22"
+data: "1976-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=398"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-12-22"
 ementa: "ESTABELECE PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=398"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 398
 

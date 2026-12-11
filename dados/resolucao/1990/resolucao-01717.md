@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1717"
+id: "bcb:resolucao:1717"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1717"
 titulo: "Resolução Nº 1.717"
-data_publicacao: "1990-05-29"
+data: "1990-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUI LINHA ESPECIAL DE LIQUIDEZ A BANCOS COMERCIAIS, CAIXAS ECONÔMICAS E INSTITUIÇÕES DETENTORAS DE CARTEIRA COMERCIAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1717"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-29"
 ementa: "INSTITUI LINHA ESPECIAL DE LIQUIDEZ A BANCOS COMERCIAIS, CAIXAS ECONÔMICAS E INSTITUIÇÕES DETENTORAS DE CARTEIRA COMERCIAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1717"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.717
 

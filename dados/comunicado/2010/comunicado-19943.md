@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19943"
+id: "bcb:comunicado:19943"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19943"
 titulo: "COMUNICADO N. 019943"
-data_publicacao: "2010-07-22"
+data: "2010-07-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Profissionais da Área de Saúde de Francisco Beltrão - UNICRED FRANCISCO BELTRÃO, em transformação para cooperativa de crédito de empresários"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19943"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-22"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Profissionais da Área de Saúde de Francisco Beltrão - UNICRED FRANCISCO BELTRÃO, em transformação para cooperativa de crédito de empresários"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19943"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019943
 

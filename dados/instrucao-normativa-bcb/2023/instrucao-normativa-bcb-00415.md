@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-415"
+id: "bcb:instrucao-normativa-bcb:415"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "415"
 titulo: "Instrução Normativa BCB N° 415"
-data_publicacao: "2023-10-19"
+data: "2023-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos referentes ao Segundo Ciclo do Programa de Gestão e Desempenho (PGD) do Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=415"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-10-19"
 ementa: "Estabelece procedimentos referentes ao Segundo Ciclo do Programa de Gestão e Desempenho (PGD) do Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=415"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 415
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33836"
+id: "bcb:comunicado:33836"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33836"
 titulo: "Comunicado N° 33.836"
-data_publicacao: "2019-07-09"
+data: "2019-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "EXTRATO DO TERMO DE AJUSTAMENTO DE CONDUTA"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33836"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-07-09"
 ementa: "EXTRATO DO TERMO DE AJUSTAMENTO DE CONDUTA"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33836"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.836
 

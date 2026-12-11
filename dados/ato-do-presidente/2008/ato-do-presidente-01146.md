@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1146"
+id: "bcb:ato-do-presidente:1146"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1146"
 titulo: "ATO-PRESI N. 001146"
-data_publicacao: "2008-07-10"
+data: "2008-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "I) - decretar a liquidação extrajudicial do CONSÓRCIO NACIONAL SANTA IGNEZ S/C LTDA. (CNPJ 03.658.697/0001-80), com sede em Brasília (DF);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1146"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-10"
 ementa: "I) - decretar a liquidação extrajudicial do CONSÓRCIO NACIONAL SANTA IGNEZ S/C LTDA. (CNPJ 03.658.697/0001-80), com sede em Brasília (DF);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1146"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001146
 

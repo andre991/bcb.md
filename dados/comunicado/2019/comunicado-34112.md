@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34112"
+id: "bcb:comunicado:34112"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34112"
 titulo: "Comunicado N° 34.112"
-data_publicacao: "2019-08-30"
+data: "2019-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a realização de leilão de venda à vista de dólares dos Estados Unidos referenciado à taxa Ptax."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34112"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-30"
 ementa: "Comunica a realização de leilão de venda à vista de dólares dos Estados Unidos referenciado à taxa Ptax."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34112"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.112
 

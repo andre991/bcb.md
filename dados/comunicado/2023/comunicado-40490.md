@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40490"
+id: "bcb:comunicado:40490"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40490"
 titulo: "Comunicado N° 40.490"
-data_publicacao: "2023-08-02"
+data: "2023-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 3 de agosto de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40490"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-08-02"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 3 de agosto de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40490"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.490
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17926"
+id: "bcb:comunicado:17926"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17926"
 titulo: "COMUNICADO N. 017926"
-data_publicacao: "2009-01-14"
+data: "2009-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a suspensão temporária da recepção do documento \"Informações Financeiras Trimestrais - IFT\"."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17926"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-01-14"
 ementa: "Comunica a suspensão temporária da recepção do documento \"Informações Financeiras Trimestrais - IFT\"."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17926"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017926
 

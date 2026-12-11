@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-291"
+id: "bcb:ato-de-diretor:291"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "291"
 titulo: "ATO-DE-DIRETOR N. 000291"
-data_publicacao: "2005-02-23"
+data: "2005-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "I - designar, para proceder a INQUÉRITO na COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES PÚBLICOS MILITARES E DEFESA CIVIL DO RIO DE JANEIRO, em liquidação extrajudicial (CNPJ 03.626.764/0001-85), situada no Rio de janeiro (RJ), COMISSÃO composta por Luiz Antonio Costa de Oliveira(matrícula 6.388.230-2), na função de Presidente, Paulo Eurico Paz Tatsch (matrícula 8.094.528-7), na função de Relator, e José Rafael Albuquerque Cunha (matrícula 5.798.052-7), como Secretário, todos servidores do Banco Central do Brasil;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=291"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-02-23"
 ementa: "I - designar, para proceder a INQUÉRITO na COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES PÚBLICOS MILITARES E DEFESA CIVIL DO RIO DE JANEIRO, em liquidação extrajudicial (CNPJ 03.626.764/0001-85), situada no Rio de janeiro (RJ), COMISSÃO composta por Luiz Antonio Costa de Oliveira(matrícula 6.388.230-2), na função de Presidente, Paulo Eurico Paz Tatsch (matrícula 8.094.528-7), na função de Relator, e José Rafael Albuquerque Cunha (matrícula 5.798.052-7), como Secretário, todos servidores do Banco Central do Brasil;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=291"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000291
 

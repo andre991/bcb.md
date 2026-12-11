@@ -1,15 +1,20 @@
 ---
-id: "circular-2742"
+id: "bcb:circular:2742"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2742"
 titulo: "Circular Nº 2.742"
-data_publicacao: "1997-02-28"
+data: "1997-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Define condições de acesso ao Programa de Incentivo à Redução do Setor Público Estadual na Atividade Bancária (PROES)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2742"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-28"
 ementa: "Define condições de acesso ao Programa de Incentivo à Redução do Setor Público Estadual na Atividade Bancária (PROES)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2742"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.742
 

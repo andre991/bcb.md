@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-390"
+id: "bcb:ato-de-diretor:390"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "390"
 titulo: "ATO-DE-DIRETOR N. 000390"
-data_publicacao: "2009-08-25"
+data: "2009-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "I - designar, para proceder a INQUÉRITO na empresa IATTO EMPREENDIMENTOS LTDA. (CNPJ 25.575.481/0001-94), em liquidação extrajudicial, com sede em Belo Horizonte (MG), COMISSÃO composta por Domingos Antônio Reis (matrícula 2.507.718-X), na função de Presidente; Ronaldo Sérgio Gonçalves (matrícula 8.770.092-1), na função de Relator e Enrique Montero Dias (matrícula 2.945.672-X), na função de Secretário, todos servidores do Banco Central do Brasil;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=390"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-08-25"
 ementa: "I - designar, para proceder a INQUÉRITO na empresa IATTO EMPREENDIMENTOS LTDA. (CNPJ 25.575.481/0001-94), em liquidação extrajudicial, com sede em Belo Horizonte (MG), COMISSÃO composta por Domingos Antônio Reis (matrícula 2.507.718-X), na função de Presidente; Ronaldo Sérgio Gonçalves (matrícula 8.770.092-1), na função de Relator e Enrique Montero Dias (matrícula 2.945.672-X), na função de Secretário, todos servidores do Banco Central do Brasil;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=390"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000390
 

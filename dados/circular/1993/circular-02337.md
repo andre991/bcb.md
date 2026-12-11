@@ -1,15 +1,20 @@
 ---
-id: "circular-2337"
+id: "bcb:circular:2337"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2337"
 titulo: "Circular Nº 2.337"
-data_publicacao: "1993-07-14"
+data: "1993-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE A ADAPTAÇÃO GRADATIVA AO DIRECIONAMENTO DOS RECURSOS CAPTADOS EM DEPÓSITOS DE POUPANÇA PARA FINANCIAMENTOS HABITACIONAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2337"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-14"
 ementa: "DISPÕE SOBRE A ADAPTAÇÃO GRADATIVA AO DIRECIONAMENTO DOS RECURSOS CAPTADOS EM DEPÓSITOS DE POUPANÇA PARA FINANCIAMENTOS HABITACIONAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2337"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.337
 

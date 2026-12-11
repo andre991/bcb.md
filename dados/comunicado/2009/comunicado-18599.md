@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18599"
+id: "bcb:comunicado:18599"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18599"
 titulo: "COMUNICADO N. 018599"
-data_publicacao: "2009-06-18"
+data: "2009-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap, tendo por objetivo a rolagem do vencimento do dia 1º de julho de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18599"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-18"
 ementa: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap, tendo por objetivo a rolagem do vencimento do dia 1º de julho de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18599"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018599
 

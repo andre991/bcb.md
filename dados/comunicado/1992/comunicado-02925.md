@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2925"
+id: "bcb:comunicado:2925"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2925"
 titulo: "COMUNICADO N. 002925"
-data_publicacao: "1992-07-10"
+data: "1992-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TR PARA O MES DE JULHO DE 1992 E A TRD PARA OS DIAS 13, 14, 15, 16, 17, 20, 21, 22, 23, 24, 27, 28, 29, 30 E 31 DE JULHO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2925"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-07-10"
 ementa: "FIXA A TR PARA O MES DE JULHO DE 1992 E A TRD PARA OS DIAS 13, 14, 15, 16, 17, 20, 21, 22, 23, 24, 27, 28, 29, 30 E 31 DE JULHO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2925"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002925
 

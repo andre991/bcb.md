@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3011"
+id: "bcb:resolucao:3011"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3011"
 titulo: "Resolução Nº 3.011"
-data_publicacao: "2002-08-16"
+data: "2002-08-16"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições para a concessão de financiamento pela União ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES) na forma prevista no art. 2º da Medida Provisória 59, de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3011"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-16"
 ementa: "Estabelece condições para a concessão de financiamento pela União ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES) na forma prevista no art. 2º da Medida Provisória 59, de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3011"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.011
 

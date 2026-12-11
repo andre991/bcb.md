@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14939"
+id: "bcb:comunicado:14939"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14939"
 titulo: "COMUNICADO N. 014939"
-data_publicacao: "2006-10-03"
+data: "2006-10-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 30 de setembro e 01 e 02 de outubro de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14939"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-10-03"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 30 de setembro e 01 e 02 de outubro de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14939"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014939
 

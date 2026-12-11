@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3028"
+id: "bcb:comunicado:3028"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3028"
 titulo: "COMUNICADO N. 003028"
-data_publicacao: "1992-10-01"
+data: "1992-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "INFORMA A DISPONIBILIDADE DE TRANSACOES DE SISCOMEX E CAMBIO NO SISBACEN PARA FINS DE TESTES E SIMULACOES A PARTIR DESTA DATA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3028"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-10-01"
 ementa: "INFORMA A DISPONIBILIDADE DE TRANSACOES DE SISCOMEX E CAMBIO NO SISBACEN PARA FINS DE TESTES E SIMULACOES A PARTIR DESTA DATA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3028"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003028
 

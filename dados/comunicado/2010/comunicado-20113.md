@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20113"
+id: "bcb:comunicado:20113"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20113"
 titulo: "COMUNICADO N. 020113"
-data_publicacao: "2010-09-06"
+data: "2010-09-06"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Libra Administradora de Consórcios Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens do controlador e ex-administrador."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20113"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-09-06"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Libra Administradora de Consórcios Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens do controlador e ex-administrador."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20113"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020113
 

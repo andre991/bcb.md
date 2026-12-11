@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28180"
+id: "bcb:comunicado:28180"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28180"
 titulo: "Comunicado Nº 28.180"
-data_publicacao: "2015-07-20"
+data: "2015-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de São Roque de Minas Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28180"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-07-20"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de São Roque de Minas Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28180"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.180
 

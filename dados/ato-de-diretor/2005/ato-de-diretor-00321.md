@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-321"
+id: "bcb:ato-de-diretor:321"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "321"
 titulo: "ATO-DE-DIRETOR N. 000321"
-data_publicacao: "2005-11-29"
+data: "2005-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 60 (sessenta) dias, a contar do dia 04.12.2005, o prazo para conclusão do inquérito procedido na UNYAMA CONSÓRCIO UNIÃO DOS REVENDEDORES DE MOTOCICLETAS LTDA. - Em liquidação extrajudicial (CNPJ 30.902.415/0001-11), com sede no Rio de Janeiro (RJ)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=321"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-11-29"
 ementa: "prorrogar, por 60 (sessenta) dias, a contar do dia 04.12.2005, o prazo para conclusão do inquérito procedido na UNYAMA CONSÓRCIO UNIÃO DOS REVENDEDORES DE MOTOCICLETAS LTDA. - Em liquidação extrajudicial (CNPJ 30.902.415/0001-11), com sede no Rio de Janeiro (RJ)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=321"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000321
 

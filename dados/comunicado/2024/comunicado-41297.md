@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41297"
+id: "bcb:comunicado:41297"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41297"
 titulo: "Comunicado N° 41.297"
-data_publicacao: "2024-02-29"
+data: "2024-02-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em assumir a condição de controlador de SCD"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41297"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-02-29"
 ementa: "Divulga nome de pessoa com interesse em assumir a condição de controlador de SCD"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41297"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.297
 

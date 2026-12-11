@@ -1,15 +1,20 @@
 ---
-id: "circular-1487"
+id: "bcb:circular:1487"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1487"
 titulo: "Circular Nº 1.487"
-data_publicacao: "1989-05-19"
+data: "1989-05-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre atualização monetária do patrimônio líquido das instituições financeiras habilitadas à realização de operações compromissadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1487"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-05-19"
 ementa: "Dispõe sobre atualização monetária do patrimônio líquido das instituições financeiras habilitadas à realização de operações compromissadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1487"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.487
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12247"
+id: "bcb:comunicado:12247"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12247"
 titulo: "COMUNICADO N. 012247"
-data_publicacao: "2004-06-15"
+data: "2004-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operação junto às instituições credenciadas a operar com o Demab."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12247"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-06-15"
 ementa: "Divulga condições para a realização de operação junto às instituições credenciadas a operar com o Demab."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12247"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012247
 

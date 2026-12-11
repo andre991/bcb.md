@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27540"
+id: "bcb:comunicado:27540"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27540"
 titulo: "Comunicado Nº 27.540"
-data_publicacao: "2015-03-26"
+data: "2015-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Standard de Investimentos S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27540"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-26"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Standard de Investimentos S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27540"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.540
 

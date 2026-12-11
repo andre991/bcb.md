@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-17"
+id: "bcb:resolucao-bcb:17"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "17"
 titulo: "Resolução BCB N° 17"
-data_publicacao: "2020-09-17"
+data: "2020-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Circulares ns. 3.644, de 4 de março de 2013, e 3.748, de 27 de fevereiro de 2015, relativas ao procedimento para cálculo do requerimento de capital das exposições sujeitas a risco de crédito sujeitas ao cálculo do requerimento de capital mediante abordagem padronizada (RWACPAD) e à metodologia de apuração da Razão de Alavancagem, respectivamente."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=17"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-09-17"
 ementa: "Altera as Circulares ns. 3.644, de 4 de março de 2013, e 3.748, de 27 de fevereiro de 2015, relativas ao procedimento para cálculo do requerimento de capital das exposições sujeitas a risco de crédito sujeitas ao cálculo do requerimento de capital mediante abordagem padronizada (RWACPAD) e à metodologia de apuração da Razão de Alavancagem, respectivamente."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=17"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 17
 

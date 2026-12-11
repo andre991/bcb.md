@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19360"
+id: "bcb:comunicado:19360"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19360"
 titulo: "COMUNICADO N. 019360"
-data_publicacao: "2010-02-17"
+data: "2010-02-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Turmalina Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19360"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-02-17"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Turmalina Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19360"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019360
 

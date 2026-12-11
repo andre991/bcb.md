@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4161"
+id: "bcb:resolucao:4161"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4161"
 titulo: "Resolução Nº 4.161"
-data_publicacao: "2012-12-12"
+data: "2012-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a renegociação de operações de crédito rural contratadas por produtores rurais de arroz."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4161"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-12"
 ementa: "Autoriza a renegociação de operações de crédito rural contratadas por produtores rurais de arroz."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4161"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.161
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32373"
+id: "bcb:comunicado:32373"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32373"
 titulo: "Comunicado N° 32.373"
-data_publicacao: "2018-07-31"
+data: "2018-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a0\" vigentes em agosto de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32373"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-07-31"
 ementa: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a0\" vigentes em agosto de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32373"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.373
 

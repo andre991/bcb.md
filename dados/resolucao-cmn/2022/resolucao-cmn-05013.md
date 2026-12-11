@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5013"
+id: "bcb:resolucao-cmn:5013"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5013"
 titulo: "Resolução CMN N° 5.013"
-data_publicacao: "2022-04-28"
+data: "2022-04-28"
 orgao: "Conselho Monetário Nacional"
+resumo: "Define a metodologia de cálculo dos encargos financeiros incidentes sobre os financiamentos de operações de crédito não rural com recursos dos Fundos Constitucionais de Financiamento do Norte, do Nordeste e do Centro-Oeste de que trata o art. 1º-A da Lei nº 10.177, de 12 de janeiro de 2001"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5013"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-04-28"
 ementa: "Define a metodologia de cálculo dos encargos financeiros incidentes sobre os financiamentos de operações de crédito não rural com recursos dos Fundos Constitucionais de Financiamento do Norte, do Nordeste e do Centro-Oeste de que trata o art. 1º-A da Lei nº 10.177, de 12 de janeiro de 2001"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5013"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.013
 

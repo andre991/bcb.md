@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6293"
+id: "bcb:comunicado:6293"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6293"
 titulo: "COMUNICADO N. 006293"
-data_publicacao: "1998-07-31"
+data: "1998-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financei- ras e Bolsas de Valores comunicacao de autoridade judiciaria, referente a decretacao de falencia do Consocio Norte Sul Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6293"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-07-31"
 ementa: "Transmite as Instituicoes Financei- ras e Bolsas de Valores comunicacao de autoridade judiciaria, referente a decretacao de falencia do Consocio Norte Sul Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6293"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006293
 

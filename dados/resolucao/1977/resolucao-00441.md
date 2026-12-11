@@ -1,15 +1,20 @@
 ---
-id: "resolucao-441"
+id: "bcb:resolucao:441"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "441"
 titulo: "Resolução Nº 441"
-data_publicacao: "1977-08-17"
+data: "1977-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "SOJA E DERIVADOS - SUSPENSAO DA QUOTA DE CONTIBUICAO A ZERO E ELIMINACAO DO SUBSIDIO AS INDUSTRIAS PRODUTORAS NAS VENDAS DE OLEO DE SOJA NO MERCADO INTERNO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=441"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-08-17"
 ementa: "SOJA E DERIVADOS - SUSPENSAO DA QUOTA DE CONTIBUICAO A ZERO E ELIMINACAO DO SUBSIDIO AS INDUSTRIAS PRODUTORAS NAS VENDAS DE OLEO DE SOJA NO MERCADO INTERNO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=441"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 441
 

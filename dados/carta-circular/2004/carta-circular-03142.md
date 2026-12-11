@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3142"
+id: "bcb:carta-circular:3142"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3142"
 titulo: "Carta Circular Nº 3.142"
-data_publicacao: "2004-07-14"
+data: "2004-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a remessa das informações relativas à exposição em ouro, em moedas estrangeiras e em ativos e passivos sujeitos à variação cambial, em bases consolidadas, de que tratam a Circular 2.894, de 1999, e a Circular 3.229, de 2004."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3142"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-07-14"
 ementa: "Estabelece procedimentos para a remessa das informações relativas à exposição em ouro, em moedas estrangeiras e em ativos e passivos sujeitos à variação cambial, em bases consolidadas, de que tratam a Circular 2.894, de 1999, e a Circular 3.229, de 2004."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3142"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.142
 

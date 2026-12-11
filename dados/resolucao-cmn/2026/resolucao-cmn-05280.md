@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5280"
+id: "bcb:resolucao-cmn:5280"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5280"
 titulo: "Resolução CMN N° 5.280"
-data_publicacao: "2026-02-26"
+data: "2026-02-26"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a inclusão das sociedades prestadoras de serviços de ativos virtuais no escopo da Lei Complementar nº 105, de 10 de janeiro de 2001, que dispõe sobre o sigilo das operações de instituições financeiras e dá outras providências."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5280"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-02-26"
 ementa: "Dispõe sobre a inclusão das sociedades prestadoras de serviços de ativos virtuais no escopo da Lei Complementar nº 105, de 10 de janeiro de 2001, que dispõe sobre o sigilo das operações de instituições financeiras e dá outras providências."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5280"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.280
 

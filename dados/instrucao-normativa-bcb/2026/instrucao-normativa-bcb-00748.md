@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-748"
+id: "bcb:instrucao-normativa-bcb:748"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "748"
 titulo: "Instrução Normativa BCB N° 748"
-data_publicacao: "2026-06-18"
+data: "2026-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Define os procedimentos para a verificação do cumprimento dos limites mínimos de capital social integralizado e de patrimônio líquido, para fins de participação no Pix na modalidade de provedor de conta transacional, bem como o prazo para a sua recomposição."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=748"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-18"
 ementa: "Define os procedimentos para a verificação do cumprimento dos limites mínimos de capital social integralizado e de patrimônio líquido, para fins de participação no Pix na modalidade de provedor de conta transacional, bem como o prazo para a sua recomposição."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=748"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 748
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30952"
+id: "bcb:comunicado:30952"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30952"
 titulo: "Comunicado N° 30.952"
-data_publicacao: "2017-07-06"
+data: "2017-07-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco do Estado do Rio Grande do Sul S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30952"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-07-06"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco do Estado do Rio Grande do Sul S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30952"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.952
 

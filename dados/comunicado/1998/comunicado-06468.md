@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6468"
+id: "bcb:comunicado:6468"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6468"
 titulo: "COMUNICADO N. 006468"
-data_publicacao: "1998-11-16"
+data: "1998-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga edital de venda com liquida- cao em data futura de Notas do Banco Central do Brasil - Serie Especial (NBCE) por esta Autarquia."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6468"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-11-16"
 ementa: "Divulga edital de venda com liquida- cao em data futura de Notas do Banco Central do Brasil - Serie Especial (NBCE) por esta Autarquia."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6468"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006468
 

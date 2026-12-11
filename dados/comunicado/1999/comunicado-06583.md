@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6583"
+id: "bcb:comunicado:6583"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6583"
 titulo: "COMUNICADO N. 006583"
-data_publicacao: "1999-01-28"
+data: "1999-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores alteracao de endereco das empresas Banco Pontual S.A., Pontual Leasing S.A. Arrendamento Mercantil, Breeding Participacoes S.A. e Banco Martinelli S.A., todas sob intervencao."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6583"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-01-28"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores alteracao de endereco das empresas Banco Pontual S.A., Pontual Leasing S.A. Arrendamento Mercantil, Breeding Participacoes S.A. e Banco Martinelli S.A., todas sob intervencao."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6583"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006583
 

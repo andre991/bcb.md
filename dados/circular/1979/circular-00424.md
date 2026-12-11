@@ -1,15 +1,20 @@
 ---
-id: "circular-424"
+id: "bcb:circular:424"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "424"
 titulo: "Circular Nº 424"
-data_publicacao: "1979-03-07"
+data: "1979-03-07"
 orgao: "Banco Central do Brasil"
+resumo: "REDESCONTO DE COMERCIALIZACAO DE SAFRAS AGROPECUARIAS - PROGRAMACAO 1979/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=424"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-03-07"
 ementa: "REDESCONTO DE COMERCIALIZACAO DE SAFRAS AGROPECUARIAS - PROGRAMACAO 1979/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=424"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 424
 

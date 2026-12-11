@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6234"
+id: "bcb:comunicado:6234"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6234"
 titulo: "COMUNICADO N. 006234"
-data_publicacao: "1998-06-25"
+data: "1998-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financei- ras e Bolsas de Valores comunicacao de autoridade judiciaria, referente a ex-administradores do Banco Vega S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6234"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-06-25"
 ementa: "Transmite as Instituicoes Financei- ras e Bolsas de Valores comunicacao de autoridade judiciaria, referente a ex-administradores do Banco Vega S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6234"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006234
 

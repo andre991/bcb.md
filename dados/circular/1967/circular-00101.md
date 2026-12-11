@@ -1,15 +1,20 @@
 ---
-id: "circular-101"
+id: "bcb:circular:101"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "101"
 titulo: "Circular Nº 101"
-data_publicacao: "1967-10-26"
+data: "1967-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUICOES FINANCEIRAS - REMESSA OBRIGATORIA DE DOCUMENTACAO A QUE SE REFEREM OS ARTIGOS 32 E 33 DA LEI 4595."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=101"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-10-26"
 ementa: "INSTITUICOES FINANCEIRAS - REMESSA OBRIGATORIA DE DOCUMENTACAO A QUE SE REFEREM OS ARTIGOS 32 E 33 DA LEI 4595."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=101"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 101
 

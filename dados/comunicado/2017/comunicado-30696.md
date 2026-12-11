@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30696"
+id: "bcb:comunicado:30696"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30696"
 titulo: "Comunicado N° 30.696"
-data_publicacao: "2017-05-05"
+data: "2017-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento do Estado de Pernambuco S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30696"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-05-05"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento do Estado de Pernambuco S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30696"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.696
 

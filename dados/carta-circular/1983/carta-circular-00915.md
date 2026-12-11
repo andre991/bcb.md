@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-915"
+id: "bcb:carta-circular:915"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "915"
 titulo: "Carta Circular Nº 915"
-data_publicacao: "1983-07-29"
+data: "1983-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza o MNI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=915"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-07-29"
 ementa: "Atualiza o MNI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=915"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 915
 

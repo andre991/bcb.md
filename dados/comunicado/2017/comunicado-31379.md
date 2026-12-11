@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31379"
+id: "bcb:comunicado:31379"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31379"
 titulo: "Comunicado N° 31.379"
-data_publicacao: "2017-11-16"
+data: "2017-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Alerta sobre os riscos decorrentes de operações de guarda e negociação das denominadas moedas virtuais."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31379"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-11-16"
 ementa: "Alerta sobre os riscos decorrentes de operações de guarda e negociação das denominadas moedas virtuais."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31379"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.379
 

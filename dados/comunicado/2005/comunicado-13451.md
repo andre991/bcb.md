@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13451"
+id: "bcb:comunicado:13451"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13451"
 titulo: "COMUNICADO N. 013451"
-data_publicacao: "2005-06-15"
+data: "2005-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa SELIC, a partir de 16 de junho de 2005."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13451"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-06-15"
 ementa: "Divulga a meta para a Taxa SELIC, a partir de 16 de junho de 2005."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13451"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013451
 

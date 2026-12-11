@@ -1,15 +1,20 @@
 ---
-id: "resolucao-998"
+id: "bcb:resolucao:998"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "998"
 titulo: "Resolução Nº 998"
-data_publicacao: "1985-01-30"
+data: "1985-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - DILATACAO DO PRAZO PARA INTERNACAO DO FEIJAO DE CORES IMPORTADO. APLICACAO DE ALIQUOTA ZERO NO IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=998"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-01-30"
 ementa: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - DILATACAO DO PRAZO PARA INTERNACAO DO FEIJAO DE CORES IMPORTADO. APLICACAO DE ALIQUOTA ZERO NO IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=998"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 998
 

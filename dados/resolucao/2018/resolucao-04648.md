@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4648"
+id: "bcb:resolucao:4648"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4648"
 titulo: "Resolução N° 4.648"
-data_publicacao: "2018-03-28"
+data: "2018-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o recebimento de boleto de pagamento com a utilização de recursos em espécie."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4648"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-28"
 ementa: "Dispõe sobre o recebimento de boleto de pagamento com a utilização de recursos em espécie."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4648"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.648
 

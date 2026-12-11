@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3547"
+id: "bcb:comunicado:3547"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3547"
 titulo: "COMUNICADO N. 003547"
-data_publicacao: "1993-10-13"
+data: "1993-10-13"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3547"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-10-13"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3547"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003547
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42850"
+id: "bcb:comunicado:42850"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42850"
 titulo: "Comunicado N° 42.850"
-data_publicacao: "2025-02-18"
+data: "2025-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42850"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-02-18"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42850"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.850
 

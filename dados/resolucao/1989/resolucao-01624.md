@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1624"
+id: "bcb:resolucao:1624"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1624"
 titulo: "Resolução Nº 1.624"
-data_publicacao: "1989-08-03"
+data: "1989-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "MILHO E ARROZ DE SEQUEIRO - PROPOE PRAZO DE ESPERA PARA FINANCIAMENTOS VENCIDOS E VINCENDOS, ATE 10/08/89, NOS ESTADOS DO MATO GROSSO, MATO GROSSO DO SUL, GOIAS, TOCANTINS E MARANHAO. PRORROGACAO PARA 08/09/89 DO PRAZO PARA LIQUIDACAO DOS FINANCIAMENTOS DAS LAVOURAS DE MILHO E DE ARROZ IRRIGADO E DE SEQUEIRO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1624"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-08-03"
 ementa: "MILHO E ARROZ DE SEQUEIRO - PROPOE PRAZO DE ESPERA PARA FINANCIAMENTOS VENCIDOS E VINCENDOS, ATE 10/08/89, NOS ESTADOS DO MATO GROSSO, MATO GROSSO DO SUL, GOIAS, TOCANTINS E MARANHAO. PRORROGACAO PARA 08/09/89 DO PRAZO PARA LIQUIDACAO DOS FINANCIAMENTOS DAS LAVOURAS DE MILHO E DE ARROZ IRRIGADO E DE SEQUEIRO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1624"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.624
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16443"
+id: "bcb:comunicado:16443"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16443"
 titulo: "COMUNICADO N. 016443"
-data_publicacao: "2008-01-22"
+data: "2008-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de representantes de instituições financeiras ou assemelhadas sediadas no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16443"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-01-22"
 ementa: "Divulga nomes de representantes de instituições financeiras ou assemelhadas sediadas no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16443"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016443
 

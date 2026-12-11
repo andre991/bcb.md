@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9077"
+id: "bcb:comunicado:9077"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9077"
 titulo: "COMUNICADO N. 009077"
-data_publicacao: "2001-12-06"
+data: "2001-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Define os procedimentos a serem observados nos dias 24 e 31 de dezembro de 2001, relativamente as operacoes de cambio e respectivos registros no Sisbacen."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9077"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-12-06"
 ementa: "Define os procedimentos a serem observados nos dias 24 e 31 de dezembro de 2001, relativamente as operacoes de cambio e respectivos registros no Sisbacen."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9077"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009077
 

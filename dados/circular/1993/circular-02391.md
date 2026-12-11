@@ -1,15 +1,20 @@
 ---
-id: "circular-2391"
+id: "bcb:circular:2391"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2391"
 titulo: "Circular Nº 2.391"
-data_publicacao: "1993-12-22"
+data: "1993-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe acerca do cumprimento dos limites de composição e de diversificação das aplicações dos Fundos de Investimento em \"Commodities\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2391"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-22"
 ementa: "Dispõe acerca do cumprimento dos limites de composição e de diversificação das aplicações dos Fundos de Investimento em \"Commodities\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2391"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.391
 

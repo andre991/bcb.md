@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1357"
+id: "bcb:resolucao:1357"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1357"
 titulo: "Resolução Nº 1.357"
-data_publicacao: "1987-07-10"
+data: "1987-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ESTABELECE OS VALORES BASICOS PARA FINANCIAMENTO DO CUSTEIO AGRICOLA DE DIVERSOS PRODUTOS - SAFRA DAS AGUAS 1987 1988 - E O CALENDARIO DE DE LIBERACOES, SENDO QUE PARA OS ESTADOS DA BAHIA, MARANHAO E PIAUI SAO VALIDOS APENAS PARA PLANTIOS REALIZADOS ATE 31/12/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1357"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-07-10"
 ementa: "CREDITO RURAL - ESTABELECE OS VALORES BASICOS PARA FINANCIAMENTO DO CUSTEIO AGRICOLA DE DIVERSOS PRODUTOS - SAFRA DAS AGUAS 1987 1988 - E O CALENDARIO DE DE LIBERACOES, SENDO QUE PARA OS ESTADOS DA BAHIA, MARANHAO E PIAUI SAO VALIDOS APENAS PARA PLANTIOS REALIZADOS ATE 31/12/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1357"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.357
 

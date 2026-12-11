@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32535"
+id: "bcb:comunicado:32535"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32535"
 titulo: "Comunicado N° 32.535"
-data_publicacao: "2018-09-10"
+data: "2018-09-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/10/2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32535"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-09-10"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/10/2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32535"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.535
 

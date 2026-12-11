@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12465"
+id: "bcb:comunicado:12465"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12465"
 titulo: "COMUNICADO N. 012465"
-data_publicacao: "2004-08-27"
+data: "2004-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na ABN Amro Securities (Brasil) Corretora de Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12465"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-08-27"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na ABN Amro Securities (Brasil) Corretora de Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12465"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012465
 

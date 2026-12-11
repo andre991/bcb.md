@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2172"
+id: "bcb:carta-circular:2172"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2172"
 titulo: "Carta Circular Nº 2.172"
-data_publicacao: "1991-05-22"
+data: "1991-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A DATA DE ENTRADA EM VIGOR E AS INSTRUCOES DE PREENCHIMENTO DA TRANSACAO PESP550 DO SISBACEN - CIRCULAR 1954, DE 10/05/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2172"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-22"
 ementa: "DIVULGA A DATA DE ENTRADA EM VIGOR E AS INSTRUCOES DE PREENCHIMENTO DA TRANSACAO PESP550 DO SISBACEN - CIRCULAR 1954, DE 10/05/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2172"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.172
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4993"
+id: "bcb:resolucao-cmn:4993"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4993"
 titulo: "Resolução CMN N° 4.993"
-data_publicacao: "2022-03-24"
+data: "2022-03-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre as normas que disciplinam a aplicação dos recursos das reservas técnicas, das provisões e dos fundos das sociedades seguradoras, das sociedades de capitalização, das entidades abertas de previdência complementar e dos resseguradores locais, sobre as aplicações dos recursos exigidos no País para a garantia das obrigações de ressegurador admitido e sobre a carteira dos Fundos de Aposentadoria Programada Individual (Fapi)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4993"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-24"
 ementa: "Dispõe sobre as normas que disciplinam a aplicação dos recursos das reservas técnicas, das provisões e dos fundos das sociedades seguradoras, das sociedades de capitalização, das entidades abertas de previdência complementar e dos resseguradores locais, sobre as aplicações dos recursos exigidos no País para a garantia das obrigações de ressegurador admitido e sobre a carteira dos Fundos de Aposentadoria Programada Individual (Fapi)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4993"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.993
 

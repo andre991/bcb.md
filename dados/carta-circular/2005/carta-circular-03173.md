@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3173"
+id: "bcb:carta-circular:3173"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3173"
 titulo: "Carta Circular Nº 3.173"
-data_publicacao: "2005-02-28"
+data: "2005-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos relativos a instrumentos de pagamento, à liquidação interbancária de cheques e de bloquetos de cobrança e à Centralizadora da Compensação de Cheques e Outros Papéis- Compe."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3173"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-02-28"
 ementa: "Divulga procedimentos relativos a instrumentos de pagamento, à liquidação interbancária de cheques e de bloquetos de cobrança e à Centralizadora da Compensação de Cheques e Outros Papéis- Compe."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3173"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.173
 

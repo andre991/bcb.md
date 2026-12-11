@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-564"
+id: "bcb:instrucao-normativa-bcb:564"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "564"
 titulo: "Instrução Normativa BCB N° 564"
-data_publicacao: "2024-12-16"
+data: "2024-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Posterga a data-limite de remessa das informações referentes às datas-bases de janeiro e de fevereiro de 2025 de que trata o art. 1º da Resolução BCB nº 74, de 23 de fevereiro de 2021, e altera o Anexo da Instrução Normativa BCB nº 114, de 15 de junho de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=564"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-16"
 ementa: "Posterga a data-limite de remessa das informações referentes às datas-bases de janeiro e de fevereiro de 2025 de que trata o art. 1º da Resolução BCB nº 74, de 23 de fevereiro de 2021, e altera o Anexo da Instrução Normativa BCB nº 114, de 15 de junho de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=564"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 564
 

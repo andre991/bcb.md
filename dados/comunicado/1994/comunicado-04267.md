@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4267"
+id: "bcb:comunicado:4267"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4267"
 titulo: "COMUNICADO N. 004267"
-data_publicacao: "1994-11-08"
+data: "1994-11-08"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a decretacao da liquidacao ex- trajudicial da empresa que especifica; nomeacao do respectivo liquidante e in- cidencia de indisponibilidade sobre os bens do ex-administrador."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4267"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-08"
 ementa: "Comunica a decretacao da liquidacao ex- trajudicial da empresa que especifica; nomeacao do respectivo liquidante e in- cidencia de indisponibilidade sobre os bens do ex-administrador."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4267"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004267
 

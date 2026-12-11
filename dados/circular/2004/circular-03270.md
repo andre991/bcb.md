@@ -1,15 +1,20 @@
 ---
-id: "circular-3270"
+id: "bcb:circular:3270"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3270"
 titulo: "Circular Nº 3.270"
-data_publicacao: "2004-12-21"
+data: "2004-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida as disposições relativas à base de cálculo e ao recolhimento das contribuições ordinárias das instituições associadas ao Fundo Garantidor de Créditos - FGC."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3270"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-21"
 ementa: "Altera e consolida as disposições relativas à base de cálculo e ao recolhimento das contribuições ordinárias das instituições associadas ao Fundo Garantidor de Créditos - FGC."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3270"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.270
 

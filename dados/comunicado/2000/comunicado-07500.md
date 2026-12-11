@@ -1,14 +1,18 @@
 ---
-id: "comunicado-7500"
+id: "bcb:comunicado:7500"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7500"
 titulo: "COMUNICADO N. 007500"
-data_publicacao: "2000-05-05"
+data: "2000-05-05"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7500"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-05-05"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7500"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007500
 

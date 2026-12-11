@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-697"
+id: "bcb:ato-de-diretor:697"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "697"
 titulo: "Ato de Diretor N° 697"
-data_publicacao: "2026-03-25"
+data: "2026-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Encerra a liquidação extrajudicial da CHB – Companhia Hipotecária Brasileira."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=697"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-25"
 ementa: "Encerra a liquidação extrajudicial da CHB – Companhia Hipotecária Brasileira."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=697"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 697
 

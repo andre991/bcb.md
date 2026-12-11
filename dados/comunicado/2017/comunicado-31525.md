@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31525"
+id: "bcb:comunicado:31525"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31525"
 titulo: "Comunicado N° 31.525"
-data_publicacao: "2017-12-27"
+data: "2017-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 23, 24, 25 e 26 de dezembro de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31525"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-27"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 23, 24, 25 e 26 de dezembro de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31525"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.525
 

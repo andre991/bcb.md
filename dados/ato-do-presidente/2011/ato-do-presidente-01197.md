@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1197"
+id: "bcb:ato-do-presidente:1197"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1197"
 titulo: "ATO-PRESI N. 001197"
-data_publicacao: "2011-06-29"
+data: "2011-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Art. 1º Fica decretada a liquidação extrajudicial da Cooperativa de Crédito Rural do Pantanal Ltda. (CNPJ 36.946.317/0001- 62), com sede na cidade de Poconé (MT)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1197"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-29"
 ementa: "Art. 1º Fica decretada a liquidação extrajudicial da Cooperativa de Crédito Rural do Pantanal Ltda. (CNPJ 36.946.317/0001- 62), com sede na cidade de Poconé (MT)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1197"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001197
 

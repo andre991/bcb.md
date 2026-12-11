@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34777"
+id: "bcb:comunicado:34777"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34777"
 titulo: "Comunicado N° 34.777"
-data_publicacao: "2019-11-28"
+data: "2019-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34777"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-28"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34777"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.777
 

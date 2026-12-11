@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44677"
+id: "bcb:comunicado:44677"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44677"
 titulo: "Comunicado N° 44.677"
-data_publicacao: "2026-02-05"
+data: "2026-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de administradora de consórcio, conforme consta do pedido de autorização para alteração de controle de 17 de dezembro de 2025 (PE 300301)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44677"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-02-05"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de administradora de consórcio, conforme consta do pedido de autorização para alteração de controle de 17 de dezembro de 2025 (PE 300301)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44677"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.677
 

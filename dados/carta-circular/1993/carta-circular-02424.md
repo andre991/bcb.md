@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2424"
+id: "bcb:carta-circular:2424"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2424"
 titulo: "Carta Circular Nº 2.424"
-data_publicacao: "1993-12-14"
+data: "1993-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a necessidade de apresentacao de Certidao Negativa de Debito, com a Previdencia Social, para fins de registro de operacoes de creditos externos, mediante lancamento de titulos no exterior, que contem com o beneficio da reducao do imposto de renda na forma estabelecida pela Carta-Circular n. 2.372, de 16.6.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2424"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-14"
 ementa: "Comunica a necessidade de apresentacao de Certidao Negativa de Debito, com a Previdencia Social, para fins de registro de operacoes de creditos externos, mediante lancamento de titulos no exterior, que contem com o beneficio da reducao do imposto de renda na forma estabelecida pela Carta-Circular n. 2.372, de 16.6.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2424"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.424
 

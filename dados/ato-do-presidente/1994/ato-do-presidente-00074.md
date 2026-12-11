@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-74"
+id: "bcb:ato-do-presidente:74"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "74"
 titulo: "ATO-PRESI N. 000074"
-data_publicacao: "1994-08-04"
+data: "1994-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO nas empresas BANCO HERCULES S.A., HERCULES DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. e HERCULES CORRETORA DE VALORES LTDA., todas com sede em Belo Horizonte (MG), ora sob regime de Liquidacao Extrajudicial, a comissao composta pelo Sr. SERGIO MONTEIRO DE ANDRADE (matricula n. 9.084.630-3), na funcao de Presidente e pelos Srs. MANOEL DEODORO (matricula n. 6.662.598-X) e FLAVIO RAMOS TRIBUZI (matricula n. 3.312.550-3), todos funcionarios do Banco Central do Brasil, lotados na Delegacia Regional em Belo Horizonte (MG)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=74"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-04"
 ementa: "nomear, para proceder a INQUERITO nas empresas BANCO HERCULES S.A., HERCULES DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. e HERCULES CORRETORA DE VALORES LTDA., todas com sede em Belo Horizonte (MG), ora sob regime de Liquidacao Extrajudicial, a comissao composta pelo Sr. SERGIO MONTEIRO DE ANDRADE (matricula n. 9.084.630-3), na funcao de Presidente e pelos Srs. MANOEL DEODORO (matricula n. 6.662.598-X) e FLAVIO RAMOS TRIBUZI (matricula n. 3.312.550-3), todos funcionarios do Banco Central do Brasil, lotados na Delegacia Regional em Belo Horizonte (MG)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=74"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000074
 

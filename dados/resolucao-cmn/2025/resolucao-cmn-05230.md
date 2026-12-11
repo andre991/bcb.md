@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5230"
+id: "bcb:resolucao-cmn:5230"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5230"
 titulo: "Resolução CMN N° 5.230"
-data_publicacao: "2025-07-01"
+data: "2025-07-01"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta normas a serem aplicadas às operações de crédito rural contratadas no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf a partir de 1º de julho de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5230"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-01"
 ementa: "Ajusta normas a serem aplicadas às operações de crédito rural contratadas no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf a partir de 1º de julho de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5230"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.230
 

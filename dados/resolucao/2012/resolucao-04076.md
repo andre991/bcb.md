@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4076"
+id: "bcb:resolucao:4076"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4076"
 titulo: "Resolução Nº 4.076"
-data_publicacao: "2012-05-04"
+data: "2012-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha especial de crédito para produtores rurais afetados pela seca ou estiagem na área de atuação da Superintendência do Desenvolvimento do Nordeste (Sudene)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4076"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-04"
 ementa: "Institui linha especial de crédito para produtores rurais afetados pela seca ou estiagem na área de atuação da Superintendência do Desenvolvimento do Nordeste (Sudene)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4076"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.076
 

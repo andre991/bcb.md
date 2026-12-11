@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6738"
+id: "bcb:comunicado:6738"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6738"
 titulo: "COMUNICADO N. 006738"
-data_publicacao: "1999-05-11"
+data: "1999-05-11"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA A RELACAO DOS ESTADOS CUJAS DIVIDAS FORAM OBJETO DE ASSUNCAO E REFINANCIAMENTO PELA UNIAO, NO AMBITO DO PROGRAMA DE APOIO A REESTRUTURACAO E AO AJUSTE FISCAL DOS ESTADOS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6738"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-05-11"
 ementa: "ALTERA A RELACAO DOS ESTADOS CUJAS DIVIDAS FORAM OBJETO DE ASSUNCAO E REFINANCIAMENTO PELA UNIAO, NO AMBITO DO PROGRAMA DE APOIO A REESTRUTURACAO E AO AJUSTE FISCAL DOS ESTADOS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6738"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006738
 

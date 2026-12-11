@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44598"
+id: "bcb:comunicado:44598"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44598"
 titulo: "Comunicado N° 44.598"
-data_publicacao: "2026-01-26"
+data: "2026-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44598"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-01-26"
 ementa: "Divulga a realização de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44598"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.598
 

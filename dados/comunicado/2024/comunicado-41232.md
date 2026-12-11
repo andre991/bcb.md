@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41232"
+id: "bcb:comunicado:41232"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41232"
 titulo: "Comunicado N° 41.232"
-data_publicacao: "2024-02-08"
+data: "2024-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41232"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-02-08"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41232"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.232
 

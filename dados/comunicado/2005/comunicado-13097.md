@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13097"
+id: "bcb:comunicado:13097"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13097"
 titulo: "COMUNICADO N. 013097"
-data_publicacao: "2005-03-10"
+data: "2005-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Múuto dos Médicos e Profissionais da Saúde de Botucatu e Região - Sicredi Botucatu em transformação para cooperativa de crédito de empresários pequenos empresários, microempresários e microempreendedores"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13097"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-10"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Múuto dos Médicos e Profissionais da Saúde de Botucatu e Região - Sicredi Botucatu em transformação para cooperativa de crédito de empresários pequenos empresários, microempresários e microempreendedores"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13097"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013097
 

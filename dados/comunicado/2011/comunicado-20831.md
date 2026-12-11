@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20831"
+id: "bcb:comunicado:20831"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20831"
 titulo: "COMUNICADO N. 020831"
-data_publicacao: "2011-03-31"
+data: "2011-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados do Norte do Rio Grande do Sul e Oeste de Santa Catarina - SICREDI Norte RS/SC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20831"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-31"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados do Norte do Rio Grande do Sul e Oeste de Santa Catarina - SICREDI Norte RS/SC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20831"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020831
 

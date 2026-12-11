@@ -1,15 +1,20 @@
 ---
-id: "circular-299"
+id: "bcb:circular:299"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "299"
 titulo: "Circular Nº 299"
-data_publicacao: "1976-05-05"
+data: "1976-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas em aditamento a Circular nº 295/1976, que autoriza a concessão de créditos à pré-comercialização e comercialização de arroz nas regiões Sudeste, Sul e Centro-Oeste."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=299"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-05-05"
 ementa: "Baixa normas em aditamento a Circular nº 295/1976, que autoriza a concessão de créditos à pré-comercialização e comercialização de arroz nas regiões Sudeste, Sul e Centro-Oeste."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=299"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 299
 

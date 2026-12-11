@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4376"
+id: "bcb:resolucao:4376"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4376"
 titulo: "Resolução Nº 4.376"
-data_publicacao: "2014-10-30"
+data: "2014-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Faculta a utilização de fator de ponderação instituído pela Resolução nº 4.259, de 8 de agosto de 2013, para cumprimento da exigibilidade da poupança rural (MCR 6-4)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4376"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-10-30"
 ementa: "Faculta a utilização de fator de ponderação instituído pela Resolução nº 4.259, de 8 de agosto de 2013, para cumprimento da exigibilidade da poupança rural (MCR 6-4)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4376"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.376
 

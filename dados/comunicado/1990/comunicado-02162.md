@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2162"
+id: "bcb:comunicado:2162"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2162"
 titulo: "COMUNICADO N. 002162"
-data_publicacao: "1990-08-13"
+data: "1990-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O EXTRAVIO DE CERTIFICADOS"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2162"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-13"
 ementa: "COMUNICA O EXTRAVIO DE CERTIFICADOS"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2162"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002162
 

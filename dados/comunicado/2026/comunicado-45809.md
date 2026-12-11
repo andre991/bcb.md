@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45809"
+id: "bcb:comunicado:45809"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45809"
 titulo: "Comunicado N° 45.809"
-data_publicacao: "2026-08-24"
+data: "2026-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45809"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-08-24"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45809"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.809
 

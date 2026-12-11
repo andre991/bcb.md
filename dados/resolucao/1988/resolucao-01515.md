@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1515"
+id: "bcb:resolucao:1515"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1515"
 titulo: "Resolução Nº 1.515"
-data_publicacao: "1988-09-20"
+data: "1988-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "FINANCIAMENTOS COM RECURSOS DO FUNDO DA MARINHA MERCANTE - REGULAMENTACAO DA REMUNERACAO DOS AGENTES FINANCEIROS QUE POR FORCA DO DECRETO-LEI 2404/87, COM A REDACAO DADA PELO DECRETO-LEI 2414/88, PASSARAM A SUPORTAR OS RISCOS RESULTANTES DAS NOVAS OPERACOES DE FINANCIAMENTO COM RECURSOS DO FUNDO DA MARINHA MERCANTE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1515"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-09-20"
 ementa: "FINANCIAMENTOS COM RECURSOS DO FUNDO DA MARINHA MERCANTE - REGULAMENTACAO DA REMUNERACAO DOS AGENTES FINANCEIROS QUE POR FORCA DO DECRETO-LEI 2404/87, COM A REDACAO DADA PELO DECRETO-LEI 2414/88, PASSARAM A SUPORTAR OS RISCOS RESULTANTES DAS NOVAS OPERACOES DE FINANCIAMENTO COM RECURSOS DO FUNDO DA MARINHA MERCANTE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1515"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.515
 

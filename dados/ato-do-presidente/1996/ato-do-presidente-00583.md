@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-583"
+id: "bcb:ato-do-presidente:583"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "583"
 titulo: "ATO-PRESI N. 000583"
-data_publicacao: "1996-11-06"
+data: "1996-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 26.10.95, publicado no Diario Oficial da Uniao de 27.10.95, a EXINFOR - INFORMATICA, SERVICOS E PARTICIPACOES S/C LTDA. (CGC n. 68.477.066/0001-00), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=583"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-11-06"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 26.10.95, publicado no Diario Oficial da Uniao de 27.10.95, a EXINFOR - INFORMATICA, SERVICOS E PARTICIPACOES S/C LTDA. (CGC n. 68.477.066/0001-00), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=583"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000583
 

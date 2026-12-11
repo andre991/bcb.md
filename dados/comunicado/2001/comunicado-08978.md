@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8978"
+id: "bcb:comunicado:8978"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8978"
 titulo: "COMUNICADO N. 008978"
-data_publicacao: "2001-10-26"
+data: "2001-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica mensagens para teste no Sistema de Pagamentos Brasileiro no periodo de 29/10 a 01/11/2001"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8978"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-10-26"
 ementa: "Comunica mensagens para teste no Sistema de Pagamentos Brasileiro no periodo de 29/10 a 01/11/2001"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8978"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008978
 

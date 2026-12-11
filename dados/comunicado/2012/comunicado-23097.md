@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23097"
+id: "bcb:comunicado:23097"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23097"
 titulo: "Comunicado Nº 23.097"
-data_publicacao: "2012-11-05"
+data: "2012-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Rabobank International Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23097"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-11-05"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Rabobank International Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23097"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.097
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15544"
+id: "bcb:comunicado:15544"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15544"
 titulo: "COMUNICADO N. 015544"
-data_publicacao: "2007-04-04"
+data: "2007-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Cargill S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15544"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-04-04"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Cargill S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15544"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015544
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2151"
+id: "bcb:circular:2151"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2151"
 titulo: "Circular Nº 2.151"
-data_publicacao: "1992-04-02"
+data: "1992-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUI DOCUMENTOS DE REMESSA OBRIGATÓRIA AOS CONSORCIADOS PELAS ADMINISTRADORAS DE CONSÓRCIO DE BENS MÓVEIS E IMÓVEIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2151"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-04-02"
 ementa: "INSTITUI DOCUMENTOS DE REMESSA OBRIGATÓRIA AOS CONSORCIADOS PELAS ADMINISTRADORAS DE CONSÓRCIO DE BENS MÓVEIS E IMÓVEIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2151"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.151
 

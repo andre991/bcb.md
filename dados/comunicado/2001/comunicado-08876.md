@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8876"
+id: "bcb:comunicado:8876"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8876"
 titulo: "COMUNICADO N. 008876"
-data_publicacao: "2001-09-21"
+data: "2001-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Aureum Sociedade Corretora de Cambio e Valores Mobiliarios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8876"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-09-21"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Aureum Sociedade Corretora de Cambio e Valores Mobiliarios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8876"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008876
 

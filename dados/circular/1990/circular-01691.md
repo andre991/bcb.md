@@ -1,15 +1,20 @@
 ---
-id: "circular-1691"
+id: "bcb:circular:1691"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1691"
 titulo: "Circular Nº 1.691"
-data_publicacao: "1990-04-25"
+data: "1990-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - ESTABELECE PROCEDIMENTOS PARA A TRANSFERENCIA DE TITULARIDADE PARA DIVIDAS OBJETO DE CONTRATO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1691"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-25"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - ESTABELECE PROCEDIMENTOS PARA A TRANSFERENCIA DE TITULARIDADE PARA DIVIDAS OBJETO DE CONTRATO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1691"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.691
 

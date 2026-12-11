@@ -1,15 +1,20 @@
 ---
-id: "circular-1720"
+id: "bcb:circular:1720"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1720"
 titulo: "Circular Nº 1.720"
-data_publicacao: "1990-05-09"
+data: "1990-05-09"
 orgao: "Banco Central do Brasil"
+resumo: "FACULTA A AQUISIÇÃO DE TÍTULOS DE RENDA FIXA PELAS INSTITUIÇÕES ADMINISTRADORAS DE FUNDOS MÚTUOS DE RENDA FIXA E DE APLICAÇÕES DE CURTO PRAZO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1720"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-09"
 ementa: "FACULTA A AQUISIÇÃO DE TÍTULOS DE RENDA FIXA PELAS INSTITUIÇÕES ADMINISTRADORAS DE FUNDOS MÚTUOS DE RENDA FIXA E DE APLICAÇÕES DE CURTO PRAZO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1720"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.720
 

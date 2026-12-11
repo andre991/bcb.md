@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3542"
+id: "bcb:carta-circular:3542"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3542"
 titulo: "Carta Circular Nº 3.542"
-data_publicacao: "2012-03-12"
+data: "2012-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relação de operações e situações que podem configurar indícios de ocorrência dos crimes previstos na Lei nº 9.613, de 3 de março de 1998, passíveis de comunicação ao Conselho de Controle de Atividades Financeiras(Coaf)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3542"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-12"
 ementa: "Divulga relação de operações e situações que podem configurar indícios de ocorrência dos crimes previstos na Lei nº 9.613, de 3 de março de 1998, passíveis de comunicação ao Conselho de Controle de Atividades Financeiras(Coaf)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3542"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.542
 

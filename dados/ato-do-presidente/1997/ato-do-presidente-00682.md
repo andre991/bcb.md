@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-682"
+id: "bcb:ato-do-presidente:682"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "682"
 titulo: "ATO-PRESI N. 000682"
-data_publicacao: "1997-05-21"
+data: "1997-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da BANORTE PATRIMONIAL S.A. (CGC n. 10.397.495/0001-98), com sede em Recife (PE), ora sob regime de intervencao, determinado pelo Ato PRE- SI N. 534, de 24.05.96, publicado no Diario Oficial da Uniao de 28.05.96;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=682"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-21"
 ementa: "I - decretar a liquidacao extrajudicial da BANORTE PATRIMONIAL S.A. (CGC n. 10.397.495/0001-98), com sede em Recife (PE), ora sob regime de intervencao, determinado pelo Ato PRE- SI N. 534, de 24.05.96, publicado no Diario Oficial da Uniao de 28.05.96;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=682"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000682
 

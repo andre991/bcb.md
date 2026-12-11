@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40037"
+id: "bcb:comunicado:40037"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40037"
 titulo: "Comunicado N° 40.037"
-data_publicacao: "2023-04-12"
+data: "2023-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em exercer o controle de Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40037"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-04-12"
 ementa: "Divulga nome de pessoas com interesse em exercer o controle de Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40037"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.037
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2317"
+id: "bcb:comunicado:2317"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2317"
 titulo: "COMUNICADO N. 002317"
-data_publicacao: "1991-02-14"
+data: "1991-02-14"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TR PARA O MES DE FEVEREIRO DE 1991 E A TRD PARA OS DIAS 15, 18, 19, 20, 21, 22, 25, 26, 27 E 28 DE FEVEREI- RO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2317"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-14"
 ementa: "FIXA A TR PARA O MES DE FEVEREIRO DE 1991 E A TRD PARA OS DIAS 15, 18, 19, 20, 21, 22, 25, 26, 27 E 28 DE FEVEREI- RO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2317"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002317
 

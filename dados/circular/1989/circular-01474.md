@@ -1,15 +1,20 @@
 ---
-id: "circular-1474"
+id: "bcb:circular:1474"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1474"
 titulo: "Circular Nº 1.474"
-data_publicacao: "1989-04-20"
+data: "1989-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 1.465/1989, item 4, que dispõe sobre apuração dos saldos das operações de arrendamento mercantil contingenciadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1474"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-04-20"
 ementa: "Altera a Circular nº 1.465/1989, item 4, que dispõe sobre apuração dos saldos das operações de arrendamento mercantil contingenciadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1474"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.474
 

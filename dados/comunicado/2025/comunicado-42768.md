@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42768"
+id: "bcb:comunicado:42768"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42768"
 titulo: "Comunicado N° 42.768"
-data_publicacao: "2025-01-30"
+data: "2025-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 29 de janeiro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42768"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-01-30"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 29 de janeiro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42768"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.768
 

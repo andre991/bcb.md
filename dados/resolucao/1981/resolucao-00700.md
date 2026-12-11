@@ -1,15 +1,20 @@
 ---
-id: "resolucao-700"
+id: "bcb:resolucao:700"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "700"
 titulo: "Resolução Nº 700"
-data_publicacao: "1981-08-26"
+data: "1981-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "COMISSAO CONSULTIVA BANCARIA (COBAN) - AMPLIACAO - INCLUSAO DE REPRESENTANTE DO BANCO NACIONAL DA HABITACAO (BNH) - INDICACAO DE HENRIQUE C. RZEZINSKI COMO SUPLENTE DE NELSON DA MATTA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=700"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-08-26"
 ementa: "COMISSAO CONSULTIVA BANCARIA (COBAN) - AMPLIACAO - INCLUSAO DE REPRESENTANTE DO BANCO NACIONAL DA HABITACAO (BNH) - INDICACAO DE HENRIQUE C. RZEZINSKI COMO SUPLENTE DE NELSON DA MATTA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=700"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 700
 

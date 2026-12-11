@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7824"
+id: "bcb:comunicado:7824"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7824"
 titulo: "COMUNICADO N. 007824"
-data_publicacao: "2000-09-04"
+data: "2000-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco ABB S.A. _ Em constituicao."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7824"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-09-04"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco ABB S.A. _ Em constituicao."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7824"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007824
 

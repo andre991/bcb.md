@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-509"
+id: "bcb:instrucao-normativa-bcb:509"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "509"
 titulo: "Instrução Normativa BCB N° 509"
-data_publicacao: "2024-08-30"
+data: "2024-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece as orientações, as condições e os prazos para a realização de testes em produção pelas instituições participantes, o cronograma de pontos de controle do processo de publicação em produção da versão 2.0.0 (ou posterior) da application programming interface (API), e o prazo de validade do con-sentimento relativos ao compartilhamento do serviço de iniciação de transação de pagamento sem redirecionamento no Open Finance."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=509"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-08-30"
 ementa: "Estabelece as orientações, as condições e os prazos para a realização de testes em produção pelas instituições participantes, o cronograma de pontos de controle do processo de publicação em produção da versão 2.0.0 (ou posterior) da application programming interface (API), e o prazo de validade do con-sentimento relativos ao compartilhamento do serviço de iniciação de transação de pagamento sem redirecionamento no Open Finance."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=509"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 509
 

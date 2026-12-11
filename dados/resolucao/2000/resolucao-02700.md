@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2700"
+id: "bcb:resolucao:2700"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2700"
 titulo: "Resolução Nº 2.700"
-data_publicacao: "2000-03-14"
+data: "2000-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a repactuação do vencimento das parcelas de financiamento de custeio agrícola de arroz, safra 1999/2000."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2700"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-03-14"
 ementa: "Dispõe sobre a repactuação do vencimento das parcelas de financiamento de custeio agrícola de arroz, safra 1999/2000."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2700"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.700
 

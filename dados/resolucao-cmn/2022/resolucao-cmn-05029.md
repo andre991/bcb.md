@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5029"
+id: "bcb:resolucao-cmn:5029"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5029"
 titulo: "Resolução CMN N° 5.029"
-data_publicacao: "2022-06-29"
+data: "2022-06-29"
 orgao: "Conselho Monetário Nacional"
+resumo: "Autoriza, excepcionalmente no ano agrícola 2022/2023, a contratação de Financiamento para Garantia de Preços ao Produtor (FGPP), ao amparo de Recursos Obrigatórios, para a comercialização de produtos da pesca comercial por captura e da aquicultura; e admite, excepcionalmente no ano agrícola 2022/2023, o cumprimento pelas instituições financeiras de até 3,6% (três inteiros e seis décimos por cento) da exigibilidade de crédito rural dos Recursos Obrigatórios (MCR 6-2) com operações de investimento no âmbito do Programa para Redução da Emissão de Gases de Efeito Estufa na Agricultura (Programa ABC), de que trata o MCR 11-7, e de até 2,4% (dois inteiros e quatro décimos por cento) da exigibilidade de crédito rural dos Recursos Obrigatórios (MCR 6-2) com operações de investimento no âmbito do Programa para Construção e Ampliação de Armazéns (PCA), de que trata o MCR 11-9."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5029"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-06-29"
 ementa: "Autoriza, excepcionalmente no ano agrícola 2022/2023, a contratação de Financiamento para Garantia de Preços ao Produtor (FGPP), ao amparo de Recursos Obrigatórios, para a comercialização de produtos da pesca comercial por captura e da aquicultura; e admite, excepcionalmente no ano agrícola 2022/2023, o cumprimento pelas instituições financeiras de até 3,6% (três inteiros e seis décimos por cento) da exigibilidade de crédito rural dos Recursos Obrigatórios (MCR 6-2) com operações de investimento no âmbito do Programa para Redução da Emissão de Gases de Efeito Estufa na Agricultura (Programa ABC), de que trata o MCR 11-7, e de até 2,4% (dois inteiros e quatro décimos por cento) da exigibilidade de crédito rural dos Recursos Obrigatórios (MCR 6-2) com operações de investimento no âmbito do Programa para Construção e Ampliação de Armazéns (PCA), de que trata o MCR 11-9."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5029"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.029
 

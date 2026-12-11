@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3896"
+id: "bcb:comunicado:3896"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3896"
 titulo: "COMUNICADO N. 003896"
-data_publicacao: "1994-05-13"
+data: "1994-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Servico de Compensacao de Cheques e Ou- tros Papeis - Esclarece sobre a troca de cheques recebidos para pagamento de imposto de renda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3896"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-05-13"
 ementa: "Servico de Compensacao de Cheques e Ou- tros Papeis - Esclarece sobre a troca de cheques recebidos para pagamento de imposto de renda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3896"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003896
 

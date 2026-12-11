@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45901"
+id: "bcb:comunicado:45901"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45901"
 titulo: "Comunicado N° 45.901"
-data_publicacao: "2026-09-09"
+data: "2026-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para conclusão de inquérito"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45901"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-09-09"
 ementa: "Prorroga o prazo para conclusão de inquérito"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45901"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.901
 

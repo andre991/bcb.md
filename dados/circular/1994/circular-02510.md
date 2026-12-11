@@ -1,15 +1,20 @@
 ---
-id: "circular-2510"
+id: "bcb:circular:2510"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2510"
 titulo: "Circular Nº 2.510"
-data_publicacao: "1994-11-30"
+data: "1994-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina a concessão de empréstimo especial de médio prazo a bancos múltiplos com carteira comercial, bancos comerciais e caixas econômicas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2510"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-30"
 ementa: "Disciplina a concessão de empréstimo especial de médio prazo a bancos múltiplos com carteira comercial, bancos comerciais e caixas econômicas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2510"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.510
 

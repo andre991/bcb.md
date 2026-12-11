@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31701"
+id: "bcb:comunicado:31701"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31701"
 titulo: "Comunicado N° 31.701"
-data_publicacao: "2018-02-27"
+data: "2018-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banestes S.A. Banco do Estado do Espírito Santo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31701"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-02-27"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banestes S.A. Banco do Estado do Espírito Santo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31701"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.701
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1128"
+id: "bcb:circular:1128"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1128"
 titulo: "Circular Nº 1.128"
-data_publicacao: "1987-02-10"
+data: "1987-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "CORRECAO MONETARIA DE RESULTADO APURADO EM 30 DE JUNHO, POR OCASIAO DO LEVANTAMENTO DO BALANCO DE 31 DE DEZEMBRO - DISPOE SOBRE A OBRIGATORIEDADE DAS INSTITUICOES FINANCEIRAS E DEMAIS ENTIDADES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL, A PROCEDEREM A CORRECAO MONETARIA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1128"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-02-10"
 ementa: "CORRECAO MONETARIA DE RESULTADO APURADO EM 30 DE JUNHO, POR OCASIAO DO LEVANTAMENTO DO BALANCO DE 31 DE DEZEMBRO - DISPOE SOBRE A OBRIGATORIEDADE DAS INSTITUICOES FINANCEIRAS E DEMAIS ENTIDADES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL, A PROCEDEREM A CORRECAO MONETARIA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1128"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.128
 

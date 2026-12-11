@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3189"
+id: "bcb:carta-circular:3189"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3189"
 titulo: "Carta Circular Nº 3.189"
-data_publicacao: "2005-05-10"
+data: "2005-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os requisitos para prestação de serviços de tecnologia no âmbito do Sistema de Pagamentos Brasileiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3189"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-05-10"
 ementa: "Estabelece os requisitos para prestação de serviços de tecnologia no âmbito do Sistema de Pagamentos Brasileiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3189"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.189
 

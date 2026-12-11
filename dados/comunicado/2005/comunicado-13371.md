@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13371"
+id: "bcb:comunicado:13371"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13371"
 titulo: "COMUNICADO N. 013371"
-data_publicacao: "2005-05-19"
+data: "2005-05-19"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a estrutura administrativa do Departamento de Organização do Sistema Financeiro - Deorf"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13371"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-05-19"
 ementa: "Comunica a estrutura administrativa do Departamento de Organização do Sistema Financeiro - Deorf"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13371"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013371
 

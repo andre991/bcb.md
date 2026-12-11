@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2280"
+id: "bcb:resolucao:2280"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2280"
 titulo: "Resolução Nº 2.280"
-data_publicacao: "1996-05-28"
+data: "1996-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios para credenciamento de operações de crédito externo de interesse dos Estados, do Distrito Federal, dos Municípios, de suas autarquias, fundações e empresas, sem garantia da União."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2280"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-05-28"
 ementa: "Estabelece critérios para credenciamento de operações de crédito externo de interesse dos Estados, do Distrito Federal, dos Municípios, de suas autarquias, fundações e empresas, sem garantia da União."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2280"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.280
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2772"
+id: "bcb:carta-circular:2772"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2772"
 titulo: "Carta Circular Nº 2.772"
-data_publicacao: "1997-12-01"
+data: "1997-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a remessa de informacoes e recolhimento tratados na Circular 2.789, de 28.11.97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2772"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-01"
 ementa: "Estabelece procedimentos para a remessa de informacoes e recolhimento tratados na Circular 2.789, de 28.11.97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2772"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.772
 

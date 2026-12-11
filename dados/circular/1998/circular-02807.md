@@ -1,15 +1,20 @@
 ---
-id: "circular-2807"
+id: "bcb:circular:2807"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2807"
 titulo: "Circular Nº 2.807"
-data_publicacao: "1998-02-26"
+data: "1998-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece prazos mínimos para a contratação, renovação e prorrogação de operações de empréstimo externo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2807"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-02-26"
 ementa: "Estabelece prazos mínimos para a contratação, renovação e prorrogação de operações de empréstimo externo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2807"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.807
 

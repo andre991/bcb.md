@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2510"
+id: "bcb:resolucao:2510"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2510"
 titulo: "Resolução Nº 2.510"
-data_publicacao: "1998-06-17"
+data: "1998-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre financiamento destinado à aquisição de Cédulas de Produto Rural (CPR), ao amparo de Recursos Obrigatórios (MCR 6-2)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2510"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-06-17"
 ementa: "Dispõe sobre financiamento destinado à aquisição de Cédulas de Produto Rural (CPR), ao amparo de Recursos Obrigatórios (MCR 6-2)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2510"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.510
 

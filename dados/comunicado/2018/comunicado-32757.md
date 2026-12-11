@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32757"
+id: "bcb:comunicado:32757"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32757"
 titulo: "Comunicado N° 32.757"
-data_publicacao: "2018-11-08"
+data: "2018-11-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32757"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-11-08"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32757"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.757
 

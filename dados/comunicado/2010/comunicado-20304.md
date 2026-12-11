@@ -1,14 +1,18 @@
 ---
-id: "comunicado-20304"
+id: "bcb:comunicado:20304"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20304"
 titulo: "COMUNICADO N. 020304"
-data_publicacao: "2010-11-11"
+data: "2010-11-11"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20304"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-11"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20304"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020304
 

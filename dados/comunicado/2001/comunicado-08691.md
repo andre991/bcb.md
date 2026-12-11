@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8691"
+id: "bcb:comunicado:8691"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8691"
 titulo: "COMUNICADO N. 008691"
-data_publicacao: "2001-07-30"
+data: "2001-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica decisoes do Banco Central do Brasil, relativas a implementacao da Reestruturacao do Sistema de Pa- gamentos Brasileiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8691"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-30"
 ementa: "Comunica decisoes do Banco Central do Brasil, relativas a implementacao da Reestruturacao do Sistema de Pa- gamentos Brasileiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8691"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008691
 

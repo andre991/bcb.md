@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3990"
+id: "bcb:resolucao:3990"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3990"
 titulo: "Resolução Nº 3.990"
-data_publicacao: "2011-06-30"
+data: "2011-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as disposições estabelecidas no Manual de Crédito Rural MCR 1015 para o Programa de Garantia de Preços para Agricultura Familiar (PGPAF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3990"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-30"
 ementa: "Altera as disposições estabelecidas no Manual de Crédito Rural MCR 1015 para o Programa de Garantia de Preços para Agricultura Familiar (PGPAF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3990"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.990
 

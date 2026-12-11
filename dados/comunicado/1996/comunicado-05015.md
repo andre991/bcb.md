@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5015"
+id: "bcb:comunicado:5015"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5015"
 titulo: "COMUNICADO N. 005015"
-data_publicacao: "1996-02-22"
+data: "1996-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF referen- tes aos dias 17, 18, 19, 20 e 21 de fevereiro de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5015"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-22"
 ementa: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF referen- tes aos dias 17, 18, 19, 20 e 21 de fevereiro de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5015"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005015
 

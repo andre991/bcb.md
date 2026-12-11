@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4343"
+id: "bcb:resolucao:4343"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4343"
 titulo: "Resolução Nº 4.343"
-data_publicacao: "2014-06-25"
+data: "2014-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre ajustes nas normas de financiamento de custeio, de investimento e de comercialização com recursos do crédito rural, a partir de 1º de julho de 2014."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4343"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-06-25"
 ementa: "Dispõe sobre ajustes nas normas de financiamento de custeio, de investimento e de comercialização com recursos do crédito rural, a partir de 1º de julho de 2014."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4343"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.343
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9391"
+id: "bcb:comunicado:9391"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9391"
 titulo: "COMUNICADO N. 009391"
-data_publicacao: "2002-04-11"
+data: "2002-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga data a partir da qual nao mais serao aceitos lancamentos valorizados na conta Reservas Bancarias."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9391"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-11"
 ementa: "Divulga data a partir da qual nao mais serao aceitos lancamentos valorizados na conta Reservas Bancarias."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9391"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009391
 

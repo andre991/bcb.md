@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12932"
+id: "bcb:comunicado:12932"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12932"
 titulo: "COMUNICADO N. 012932"
-data_publicacao: "2005-01-28"
+data: "2005-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Estado de Sergipe S/A - BANESE"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12932"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-01-28"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Estado de Sergipe S/A - BANESE"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12932"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012932
 

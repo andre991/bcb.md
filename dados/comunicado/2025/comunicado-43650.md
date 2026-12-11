@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43650"
+id: "bcb:comunicado:43650"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43650"
 titulo: "Comunicado N° 43.650"
-data_publicacao: "2025-08-11"
+data: "2025-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilões de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43650"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-08-11"
 ementa: "Divulga o resultado de leilões de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43650"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.650
 

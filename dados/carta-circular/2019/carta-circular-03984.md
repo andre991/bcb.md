@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3984"
+id: "bcb:carta-circular:3984"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3984"
 titulo: "Carta Circular N° 3.984"
-data_publicacao: "2019-11-07"
+data: "2019-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para aferição do cumprimento da exigibilidade de aplicação de depósitos à vista, captados pelas instituições financeiras, em operações de microcrédito produtivo orientado, e estabelece procedimentos para a remessa de informações relativas às mencionadas operações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3984"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-07"
 ementa: "Divulga procedimentos para aferição do cumprimento da exigibilidade de aplicação de depósitos à vista, captados pelas instituições financeiras, em operações de microcrédito produtivo orientado, e estabelece procedimentos para a remessa de informações relativas às mencionadas operações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3984"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.984
 

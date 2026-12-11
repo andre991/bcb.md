@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3169"
+id: "bcb:carta-circular:3169"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3169"
 titulo: "Carta Circular Nº 3.169"
-data_publicacao: "2005-02-23"
+data: "2005-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Exclui atributos de título e subtítulos do Cosif."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3169"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-02-23"
 ementa: "Exclui atributos de título e subtítulos do Cosif."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3169"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.169
 

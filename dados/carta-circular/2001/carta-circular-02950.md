@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2950"
+id: "bcb:carta-circular:2950"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2950"
 titulo: "Carta Circular Nº 2.950"
-data_publicacao: "2001-01-10"
+data: "2001-01-10"
 orgao: "Banco Central do Brasil"
+resumo: "Dispoe sobre a prestacao de informacoes complementares relativamente a Circular n. 3.004, de 2.000 fundos de investimento em titulos e valores mobiliarios, fundos mutuos de privatizacao - FGTS e fundos mutuos de privatizacao FGTS carteira livre."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2950"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-01-10"
 ementa: "Dispoe sobre a prestacao de informacoes complementares relativamente a Circular n. 3.004, de 2.000 fundos de investimento em titulos e valores mobiliarios, fundos mutuos de privatizacao - FGTS e fundos mutuos de privatizacao FGTS carteira livre."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2950"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.950
 

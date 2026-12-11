@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2316"
+id: "bcb:resolucao:2316"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2316"
 titulo: "Resolução Nº 2.316"
-data_publicacao: "1996-09-25"
+data: "1996-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 1º da Resolução nº 2.236, de 31.01.96, facultando a contratação de operações de longo prazo para liquidação de operações de Antecipação da Receita Orçamentária (ARO) contratadas pelos estados até o 25.09.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2316"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-09-25"
 ementa: "Altera o art. 1º da Resolução nº 2.236, de 31.01.96, facultando a contratação de operações de longo prazo para liquidação de operações de Antecipação da Receita Orçamentária (ARO) contratadas pelos estados até o 25.09.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2316"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.316
 

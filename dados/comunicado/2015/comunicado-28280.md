@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28280"
+id: "bcb:comunicado:28280"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28280"
 titulo: "Comunicado Nº 28.280"
-data_publicacao: "2015-08-10"
+data: "2015-08-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Catedral Corretora de Câmbio e Títulos Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28280"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-08-10"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Catedral Corretora de Câmbio e Títulos Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28280"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.280
 

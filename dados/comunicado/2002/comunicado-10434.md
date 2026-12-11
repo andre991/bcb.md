@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10434"
+id: "bcb:comunicado:10434"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10434"
 titulo: "COMUNICADO N. 010434"
-data_publicacao: "2002-11-25"
+data: "2002-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições para credenciamento no Sisbacen - Sistema de Informações Banco Central, por parte das cooperativas de crédito, das administradoras de consórcio e das sociedades de crédito ao microempreendedor."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10434"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-11-25"
 ementa: "Estabelece condições para credenciamento no Sisbacen - Sistema de Informações Banco Central, por parte das cooperativas de crédito, das administradoras de consórcio e das sociedades de crédito ao microempreendedor."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10434"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010434
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3204"
+id: "bcb:resolucao:3204"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3204"
 titulo: "Resolução Nº 3.204"
-data_publicacao: "2004-06-18"
+data: "2004-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Contingenciamento de Crédito ao Setor Público e Alteração de Limites - Alterações nos incisos I, II e III do art. 9º-B da Resolução nº 2.827, de 30 de março de 2001, incluídos pela Resolução nº 3.153, de 11 de dezembro de 2003, e modificados pelas Resoluções nº 3.191, de 29 de abril de 2004, e nº 3.201, de 27 de maio de 2004."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3204"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-06-18"
 ementa: "Contingenciamento de Crédito ao Setor Público e Alteração de Limites - Alterações nos incisos I, II e III do art. 9º-B da Resolução nº 2.827, de 30 de março de 2001, incluídos pela Resolução nº 3.153, de 11 de dezembro de 2003, e modificados pelas Resoluções nº 3.191, de 29 de abril de 2004, e nº 3.201, de 27 de maio de 2004."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3204"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.204
 

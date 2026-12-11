@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24023"
+id: "bcb:comunicado:24023"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24023"
 titulo: "Comunicado Nº 24.023"
-data_publicacao: "2013-06-03"
+data: "2013-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão de Associados Sorriso - Sicredi Celeiro do MT"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24023"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-03"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão de Associados Sorriso - Sicredi Celeiro do MT"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24023"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.023
 

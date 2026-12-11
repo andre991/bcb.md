@@ -1,15 +1,20 @@
 ---
-id: "circular-2978"
+id: "bcb:circular:2978"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2978"
 titulo: "Circular Nº 2.978"
-data_publicacao: "2000-04-19"
+data: "2000-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos relativos à instrução de processos e à remessa de informações relacionadas com a contratação de correspondentes no País."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2978"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-04-19"
 ementa: "Dispõe sobre os procedimentos relativos à instrução de processos e à remessa de informações relacionadas com a contratação de correspondentes no País."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2978"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.978
 

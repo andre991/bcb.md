@@ -1,15 +1,20 @@
 ---
-id: "resolucao-conjunta-11"
+id: "bcb:resolucao-conjunta:11"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução Conjunta"
 numero: "11"
 titulo: "Resolução Conjunta N° 11"
-data_publicacao: "2024-08-22"
+data: "2024-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga a Decisão Conjunta nº 13, de 14 de março de 2003, do Banco Central do Brasil e da Comissão de Valores Mobiliários, que dispõe sobre as condições de remuneração das debêntures de distribuição pública e dos certificados de recebíveis imobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=11"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-08-22"
 ementa: "Revoga a Decisão Conjunta nº 13, de 14 de março de 2003, do Banco Central do Brasil e da Comissão de Valores Mobiliários, que dispõe sobre as condições de remuneração das debêntures de distribuição pública e dos certificados de recebíveis imobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=11"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Conjunta N° 11
 

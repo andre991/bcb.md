@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43215"
+id: "bcb:comunicado:43215"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43215"
 titulo: "Comunicado N° 43.215"
-data_publicacao: "2025-05-26"
+data: "2025-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 23 de maio de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43215"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-05-26"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 23 de maio de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43215"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.215
 

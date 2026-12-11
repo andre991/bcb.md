@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13554"
+id: "bcb:comunicado:13554"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13554"
 titulo: "COMUNICADO N. 013554"
-data_publicacao: "2005-07-25"
+data: "2005-07-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de representantes de instituições financeiras ou assemelhadas sediadas no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13554"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-07-25"
 ementa: "Divulga nomes de representantes de instituições financeiras ou assemelhadas sediadas no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13554"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013554
 

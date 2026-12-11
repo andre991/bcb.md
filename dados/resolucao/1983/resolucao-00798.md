@@ -1,15 +1,20 @@
 ---
-id: "resolucao-798"
+id: "bcb:resolucao:798"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "798"
 titulo: "Resolução Nº 798"
-data_publicacao: "1983-02-10"
+data: "1983-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - INCIDENCIA SOBRE PRODUTOS CONSTANTES DOS ANEXOS \"A\" E \"B\", DA RESOLUCAO 798, AS ALIQUOTAS ALI INDICADAS, QUANDO SE DESTINEM AOS ESTADOS UNIDOS DA AMERICA E CUJOS EMBARQUES SE EFETUEM AO AMPARO DE GUIAS DE EXPORTACAO OU DOCUMENTOS EQUIVALENTES, EMITIDOS OU FORMALIZADOS PELA CACEX DE 16/02/83 A 30/04/85, INCLUSIVE. BASES DE CALCULO DO IMPOSTO. REVOGACAO DA RESOLUCAO 776, DE 16/12/82."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=798"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-02-10"
 ementa: "IMPOSTO DE EXPORTACAO - INCIDENCIA SOBRE PRODUTOS CONSTANTES DOS ANEXOS \"A\" E \"B\", DA RESOLUCAO 798, AS ALIQUOTAS ALI INDICADAS, QUANDO SE DESTINEM AOS ESTADOS UNIDOS DA AMERICA E CUJOS EMBARQUES SE EFETUEM AO AMPARO DE GUIAS DE EXPORTACAO OU DOCUMENTOS EQUIVALENTES, EMITIDOS OU FORMALIZADOS PELA CACEX DE 16/02/83 A 30/04/85, INCLUSIVE. BASES DE CALCULO DO IMPOSTO. REVOGACAO DA RESOLUCAO 776, DE 16/12/82."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=798"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 798
 

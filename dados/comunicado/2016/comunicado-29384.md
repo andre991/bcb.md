@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29384"
+id: "bcb:comunicado:29384"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29384"
 titulo: "Comunicado N° 29.384"
-data_publicacao: "2016-04-18"
+data: "2016-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29384"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-04-18"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29384"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.384
 

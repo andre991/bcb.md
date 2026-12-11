@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-627"
+id: "bcb:ato-do-presidente:627"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "627"
 titulo: "ATO-PRESI N. 000627"
-data_publicacao: "1997-02-21"
+data: "1997-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar, por extensao, a liquidacao ex- trajudicial da VETOR CORRETORA DE VALORES E CAMBIO S.A. (CGC n. 36.159.085/0001-00), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=627"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-21"
 ementa: "I - decretar, por extensao, a liquidacao ex- trajudicial da VETOR CORRETORA DE VALORES E CAMBIO S.A. (CGC n. 36.159.085/0001-00), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=627"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000627
 

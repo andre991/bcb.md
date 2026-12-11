@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5951"
+id: "bcb:comunicado:5951"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5951"
 titulo: "COMUNICADO N. 005951"
-data_publicacao: "1997-12-15"
+data: "1997-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Define os procedimentos a ser observados nos dias 24 e 31 de dezembro de 1997, relativamente as operacoes de cambio e respectivos registros no SISBACEN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5951"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-15"
 ementa: "Define os procedimentos a ser observados nos dias 24 e 31 de dezembro de 1997, relativamente as operacoes de cambio e respectivos registros no SISBACEN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5951"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005951
 

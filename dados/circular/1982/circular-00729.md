@@ -1,15 +1,20 @@
 ---
-id: "circular-729"
+id: "bcb:circular:729"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "729"
 titulo: "Circular Nº 729"
-data_publicacao: "1982-09-03"
+data: "1982-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica que os financiamentos do Plano de Assistência Financeira à Safra Cafeeira de 1982/1983 (Plancafé), subordinam-se às normas do capítulo 38 do MCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=729"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-09-03"
 ementa: "Comunica que os financiamentos do Plano de Assistência Financeira à Safra Cafeeira de 1982/1983 (Plancafé), subordinam-se às normas do capítulo 38 do MCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=729"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 729
 

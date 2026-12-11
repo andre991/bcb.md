@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33049"
+id: "bcb:comunicado:33049"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33049"
 titulo: "Comunicado N° 33.049"
-data_publicacao: "2019-01-22"
+data: "2019-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 19, 20 e 21 de janeiro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33049"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-01-22"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 19, 20 e 21 de janeiro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33049"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.049
 

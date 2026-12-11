@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4407"
+id: "bcb:resolucao:4407"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4407"
 titulo: "Resolução Nº 4.407"
-data_publicacao: "2015-04-23"
+data: "2015-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o § 2º do art. 1º da Resolução nº 4.319, de 27 de março de 2014, que regulamenta as transferências internacionais em reais em contas de depósito em moeda nacional tituladas por organismo internacional acreditado pelo Governo brasileiro, domiciliado ou com sede no exterior."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4407"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-23"
 ementa: "Altera o § 2º do art. 1º da Resolução nº 4.319, de 27 de março de 2014, que regulamenta as transferências internacionais em reais em contas de depósito em moeda nacional tituladas por organismo internacional acreditado pelo Governo brasileiro, domiciliado ou com sede no exterior."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4407"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.407
 

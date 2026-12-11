@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2191"
+id: "bcb:comunicado:2191"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2191"
 titulo: "COMUNICADO N. 002191"
-data_publicacao: "1990-09-20"
+data: "1990-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O EXTRAVIO DE CERTIFICADO"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2191"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-20"
 ementa: "COMUNICA O EXTRAVIO DE CERTIFICADO"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2191"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002191
 

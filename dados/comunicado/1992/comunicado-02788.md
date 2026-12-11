@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2788"
+id: "bcb:comunicado:2788"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2788"
 titulo: "COMUNICADO N. 002788"
-data_publicacao: "1992-04-06"
+data: "1992-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA OS DIAS 7 E 8 DE ABRIL DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2788"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-04-06"
 ementa: "FIXA A TRD PARA OS DIAS 7 E 8 DE ABRIL DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2788"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002788
 

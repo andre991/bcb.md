@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12834"
+id: "bcb:comunicado:12834"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12834"
 titulo: "COMUNICADO N. 012834"
-data_publicacao: "2005-01-04"
+data: "2005-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 01, 02 e 03 de janeiro de 2005."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12834"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-01-04"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 01, 02 e 03 de janeiro de 2005."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12834"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012834
 

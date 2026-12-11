@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1657"
+id: "bcb:carta-circular:1657"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1657"
 titulo: "Carta Circular Nº 1.657"
-data_publicacao: "1987-06-30"
+data: "1987-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "APROVA OS PRECOS MINIMOS BASICOS PARA AS LAVOURAS DE AVEIA, CENTEIO E CEVADA CERVEJEIRA, SAFRA 1987/88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1657"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-06-30"
 ementa: "APROVA OS PRECOS MINIMOS BASICOS PARA AS LAVOURAS DE AVEIA, CENTEIO E CEVADA CERVEJEIRA, SAFRA 1987/88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1657"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.657
 

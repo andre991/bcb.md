@@ -1,15 +1,20 @@
 ---
-id: "circular-425"
+id: "bcb:circular:425"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "425"
 titulo: "Circular Nº 425"
-data_publicacao: "1979-03-09"
+data: "1979-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "LAVOURAS DE TRIGO - SAFRA 1979 1980 - LIMITE DE ADIANTAMENTO E ADESAO AO PROAGRO - PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA. VER VOTOS CMN 066/79 E 071/79."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=425"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-03-09"
 ementa: "LAVOURAS DE TRIGO - SAFRA 1979 1980 - LIMITE DE ADIANTAMENTO E ADESAO AO PROAGRO - PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA. VER VOTOS CMN 066/79 E 071/79."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=425"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 425
 

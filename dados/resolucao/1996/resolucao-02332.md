@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2332"
+id: "bcb:resolucao:2332"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2332"
 titulo: "Resolução Nº 2.332"
-data_publicacao: "1996-11-05"
+data: "1996-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre condições e procedimentos aplicáveis às operações de alongamento de dívidas originárias de crédito rural, de que tratam a Lei nº 9.138, de 29.11.95, e a Resolução nº 2.238, de 31.01.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2332"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-11-05"
 ementa: "Dispõe sobre condições e procedimentos aplicáveis às operações de alongamento de dívidas originárias de crédito rural, de que tratam a Lei nº 9.138, de 29.11.95, e a Resolução nº 2.238, de 31.01.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2332"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.332
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36639"
+id: "bcb:comunicado:36639"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36639"
 titulo: "Comunicado N° 36.639"
-data_publicacao: "2021-01-14"
+data: "2021-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36639"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-01-14"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36639"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.639
 

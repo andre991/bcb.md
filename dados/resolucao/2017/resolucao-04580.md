@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4580"
+id: "bcb:resolucao:4580"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4580"
 titulo: "Resolução N° 4.580"
-data_publicacao: "2017-06-07"
+data: "2017-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta normas do crédito rural para balanceamento dos percentuais de subdirecionamento de recursos à vista; redirecionamento de fonte de recursos para atividades comerciais e industriais de produtos agrícolas; fixação de limites de financiamento com recursos obrigatórios para regime de integração e para cooperativas de produção; alteração das condições de obrigatoriedade de informação das coordenadas geodésicas; alteração de prazos das operações de custeio agrícola; e revogação da vedação de concessão de crédito rural a taxas inferiores às praticadas nos financiamentos com recursos obrigatórios."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4580"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-06-07"
 ementa: "Ajusta normas do crédito rural para balanceamento dos percentuais de subdirecionamento de recursos à vista; redirecionamento de fonte de recursos para atividades comerciais e industriais de produtos agrícolas; fixação de limites de financiamento com recursos obrigatórios para regime de integração e para cooperativas de produção; alteração das condições de obrigatoriedade de informação das coordenadas geodésicas; alteração de prazos das operações de custeio agrícola; e revogação da vedação de concessão de crédito rural a taxas inferiores às praticadas nos financiamentos com recursos obrigatórios."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4580"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.580
 

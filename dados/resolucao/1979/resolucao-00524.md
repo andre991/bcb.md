@@ -1,15 +1,20 @@
 ---
-id: "resolucao-524"
+id: "bcb:resolucao:524"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "524"
 titulo: "Resolução Nº 524"
-data_publicacao: "1979-03-14"
+data: "1979-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "RESOLUCAO 443, DE 14/09/77 - RECOLHIMENTO RESTITUIVEL SOBRE IMPORTACOES - ISENCAO PARA PARTES, PECAS E COMPONENTES DESTINADOS A REPOSICAO, REPARO OU MANUTENCAO, IMPORTADOS POR EMPRESAS DEDICADAS A REPAROS NAVAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=524"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-03-14"
 ementa: "RESOLUCAO 443, DE 14/09/77 - RECOLHIMENTO RESTITUIVEL SOBRE IMPORTACOES - ISENCAO PARA PARTES, PECAS E COMPONENTES DESTINADOS A REPOSICAO, REPARO OU MANUTENCAO, IMPORTADOS POR EMPRESAS DEDICADAS A REPAROS NAVAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=524"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 524
 

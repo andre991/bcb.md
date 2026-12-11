@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35272"
+id: "bcb:comunicado:35272"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35272"
 titulo: "Comunicado N° 35.272"
-data_publicacao: "2020-03-06"
+data: "2020-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para conclusão de inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35272"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-06"
 ementa: "Prorroga o prazo para conclusão de inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35272"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.272
 

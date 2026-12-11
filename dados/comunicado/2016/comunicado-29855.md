@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29855"
+id: "bcb:comunicado:29855"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29855"
 titulo: "Comunicado N° 29.855"
-data_publicacao: "2016-08-23"
+data: "2016-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 22 de setembro de 2016, a autorização para operar no mercado de câmbio detida pela Ital Câmbio e Turismo Ltda. perderá a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29855"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-08-23"
 ementa: "Divulga que, em 22 de setembro de 2016, a autorização para operar no mercado de câmbio detida pela Ital Câmbio e Turismo Ltda. perderá a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29855"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.855
 

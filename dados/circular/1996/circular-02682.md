@@ -1,15 +1,20 @@
 ---
-id: "circular-2682"
+id: "bcb:circular:2682"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2682"
 titulo: "Circular Nº 2.682"
-data_publicacao: "1996-04-30"
+data: "1996-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a correção monetária patrimonial a partir de 01.01.96, ajustes de resultados de períodos anteriores e remessa de demonstrações financeiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2682"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-04-30"
 ementa: "Dispõe sobre a correção monetária patrimonial a partir de 01.01.96, ajustes de resultados de períodos anteriores e remessa de demonstrações financeiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2682"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.682
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-754"
+id: "bcb:resolucao:754"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "754"
 titulo: "Resolução Nº 754"
-data_publicacao: "1982-08-12"
+data: "1982-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - BANCOS COMERCIAIS E BANCOS DE INVESTIMENTO - APLICACOES COMPULSORIAS - 10% E 5%, PELO MENOS, DO TOTAL DE SUAS OPERACOES FINANCEIRAS SUJEITAS A LIMITE DE EXPANSAO. VER VOTO BCB 526/82, QUE ORIGINOU A CIRCULAR 727, COMPLEMENTANDO A REGULAMENTACAO PROPOSTA NESTE VOTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=754"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-08-12"
 ementa: "CREDITO RURAL - BANCOS COMERCIAIS E BANCOS DE INVESTIMENTO - APLICACOES COMPULSORIAS - 10% E 5%, PELO MENOS, DO TOTAL DE SUAS OPERACOES FINANCEIRAS SUJEITAS A LIMITE DE EXPANSAO. VER VOTO BCB 526/82, QUE ORIGINOU A CIRCULAR 727, COMPLEMENTANDO A REGULAMENTACAO PROPOSTA NESTE VOTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=754"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 754
 

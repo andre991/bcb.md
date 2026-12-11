@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32864"
+id: "bcb:comunicado:32864"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32864"
 titulo: "Comunicado N° 32.864"
-data_publicacao: "2018-12-07"
+data: "2018-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alteração nas instruções de preenchimento do documento de código 2170 - Demonstrativo do Indicador de Liquidez de Longo Prazo (DLP), de que trata a Carta Circular número 3.900, de 14 de agosto de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32864"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-12-07"
 ementa: "Comunica alteração nas instruções de preenchimento do documento de código 2170 - Demonstrativo do Indicador de Liquidez de Longo Prazo (DLP), de que trata a Carta Circular número 3.900, de 14 de agosto de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32864"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.864
 

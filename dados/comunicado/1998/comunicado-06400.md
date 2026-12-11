@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6400"
+id: "bcb:comunicado:6400"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6400"
 titulo: "COMUNICADO N. 006400"
-data_publicacao: "1998-10-01"
+data: "1998-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a numeracao das operacoes de credito registradas no CADIP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6400"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-10-01"
 ementa: "Altera a numeracao das operacoes de credito registradas no CADIP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6400"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006400
 

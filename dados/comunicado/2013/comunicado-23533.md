@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23533"
+id: "bcb:comunicado:23533"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23533"
 titulo: "Comunicado Nº 23.533"
-data_publicacao: "2013-02-28"
+data: "2013-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Badesul Desenvolvimento S.A. - Agência de Fomento/RS"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23533"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-02-28"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Badesul Desenvolvimento S.A. - Agência de Fomento/RS"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23533"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.533
 

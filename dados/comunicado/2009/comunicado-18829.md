@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18829"
+id: "bcb:comunicado:18829"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18829"
 titulo: "COMUNICADO N. 018829"
-data_publicacao: "2009-08-21"
+data: "2009-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da ERG DTVM Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18829"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-08-21"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da ERG DTVM Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18829"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018829
 

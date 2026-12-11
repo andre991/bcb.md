@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11854"
+id: "bcb:comunicado:11854"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11854"
 titulo: "COMUNICADO N. 011854"
-data_publicacao: "2004-02-03"
+data: "2004-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "Designa substituto de liquidante, por motivo de afastamento temporário do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11854"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-02-03"
 ementa: "Designa substituto de liquidante, por motivo de afastamento temporário do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11854"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011854
 

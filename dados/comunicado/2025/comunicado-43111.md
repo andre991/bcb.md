@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43111"
+id: "bcb:comunicado:43111"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43111"
 titulo: "Comunicado N° 43.111"
-data_publicacao: "2025-04-25"
+data: "2025-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de sociedade distribuidora de títulos e valores mobiliários, conforme consta do pedido de autorização para funcionamento de 12 de dezembro de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43111"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-04-25"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de sociedade distribuidora de títulos e valores mobiliários, conforme consta do pedido de autorização para funcionamento de 12 de dezembro de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43111"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.111
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3459"
+id: "bcb:resolucao:3459"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3459"
 titulo: "Resolução Nº 3.459"
-data_publicacao: "2007-06-11"
+data: "2007-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de EGF e de LEC de milho para atividades de avicultura e suinocultura exploradas sob regime de parceria e de LEC de carne suína para produtores e para suinocultura explorada em regime de parceria."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3459"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-06-11"
 ementa: "Dispõe sobre concessão de EGF e de LEC de milho para atividades de avicultura e suinocultura exploradas sob regime de parceria e de LEC de carne suína para produtores e para suinocultura explorada em regime de parceria."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3459"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.459
 

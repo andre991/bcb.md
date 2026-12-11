@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1930"
+id: "bcb:resolucao:1930"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1930"
 titulo: "Resolução Nº 1.930"
-data_publicacao: "1992-05-27"
+data: "1992-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA DISPOSIÇÕES DAS RESOLUÇÕES NºS 1.844 E 1.845, DE 31.07.91, QUE TRATAM DO PROGRAMA DE FINANCIAMENTO ÀS EXPORTAÇÕES (PROEX)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1930"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-05-27"
 ementa: "ALTERA DISPOSIÇÕES DAS RESOLUÇÕES NºS 1.844 E 1.845, DE 31.07.91, QUE TRATAM DO PROGRAMA DE FINANCIAMENTO ÀS EXPORTAÇÕES (PROEX)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1930"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.930
 

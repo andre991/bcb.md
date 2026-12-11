@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4893"
+id: "bcb:comunicado:4893"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4893"
 titulo: "COMUNICADO N. 004893"
-data_publicacao: "1995-11-23"
+data: "1995-11-23"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca do direcionamento dos recursos de Depositos Especiais Remune- rados (DER) liberados nos termos do disposto no art. 3. da Circular n. 2.631, de 01.11.95."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4893"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-11-23"
 ementa: "Esclarece acerca do direcionamento dos recursos de Depositos Especiais Remune- rados (DER) liberados nos termos do disposto no art. 3. da Circular n. 2.631, de 01.11.95."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4893"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004893
 

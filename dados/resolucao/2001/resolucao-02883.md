@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2883"
+id: "bcb:resolucao:2883"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2883"
 titulo: "Resolução Nº 2.883"
-data_publicacao: "2001-08-30"
+data: "2001-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Define critérios para a aplicação de penalidades relacionadas ao fluxo de capitais estrangeiros."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2883"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-30"
 ementa: "Define critérios para a aplicação de penalidades relacionadas ao fluxo de capitais estrangeiros."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2883"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.883
 

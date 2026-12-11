@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18879"
+id: "bcb:comunicado:18879"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18879"
 titulo: "COMUNICADO N. 018879"
-data_publicacao: "2009-09-09"
+data: "2009-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da na Cooperativa Central de Crédito de Minas Gerais Ltda. Sicoob Central Crediminas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18879"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-09-09"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da na Cooperativa Central de Crédito de Minas Gerais Ltda. Sicoob Central Crediminas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18879"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018879
 

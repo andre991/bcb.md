@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3930"
+id: "bcb:resolucao:3930"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3930"
 titulo: "Resolução Nº 3.930"
-data_publicacao: "2010-12-02"
+data: "2010-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece as condições para a concessão de financiamentos passíveis de subvenção econômica pela União ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES) destinados a capital de giro e investimento de empresas e microempreendedores individuais localizados em municípios dos estados de Alagoas e Pernambuco que decretaram situação de emergência ou calamidade pública."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3930"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-02"
 ementa: "Estabelece as condições para a concessão de financiamentos passíveis de subvenção econômica pela União ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES) destinados a capital de giro e investimento de empresas e microempreendedores individuais localizados em municípios dos estados de Alagoas e Pernambuco que decretaram situação de emergência ou calamidade pública."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3930"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.930
 

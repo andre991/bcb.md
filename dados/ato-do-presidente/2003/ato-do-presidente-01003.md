@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1003"
+id: "bcb:ato-do-presidente:1003"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1003"
 titulo: "ATO-PRESI N. 001003"
-data_publicacao: "2003-01-16"
+data: "2003-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da empresa GERAL RECORD EMPREENDIMENTOS LTDA. (CNPJ 54.707.914/0001-16), com sede em Tupã (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1003"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-01-16"
 ementa: "I - decretar a liquidação extrajudicial da empresa GERAL RECORD EMPREENDIMENTOS LTDA. (CNPJ 54.707.914/0001-16), com sede em Tupã (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1003"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001003
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4538"
+id: "bcb:resolucao:4538"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4538"
 titulo: "Resolução N° 4.538"
-data_publicacao: "2016-11-24"
+data: "2016-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a política de sucessão de administradores das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4538"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-11-24"
 ementa: "Dispõe sobre a política de sucessão de administradores das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4538"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.538
 

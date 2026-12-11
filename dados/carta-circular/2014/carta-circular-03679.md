@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3679"
+id: "bcb:carta-circular:3679"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3679"
 titulo: "Carta Circular Nº 3.679"
-data_publicacao: "2014-11-13"
+data: "2014-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Leiaute e as Instruções de Preenchimento do documento de código 2080 – Posição de Cotas e de Grupos das Operações de Consórcio – Bens Imóveis e Móveis, de que tratam a Circular nº 3.394, de 9 de julho de 2008, e a Carta Circular nº 3.335, de 1º de agosto de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3679"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-11-13"
 ementa: "Altera o Leiaute e as Instruções de Preenchimento do documento de código 2080 – Posição de Cotas e de Grupos das Operações de Consórcio – Bens Imóveis e Móveis, de que tratam a Circular nº 3.394, de 9 de julho de 2008, e a Carta Circular nº 3.335, de 1º de agosto de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3679"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.679
 

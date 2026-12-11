@@ -1,15 +1,20 @@
 ---
-id: "resolucao-940"
+id: "bcb:resolucao:940"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "940"
 titulo: "Resolução Nº 940"
-data_publicacao: "1984-08-13"
+data: "1984-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ESTABELECE OS VALORES BASICOS PARA O FINANCIAMENTO DO CUSTEIO AGRICOLA DE DIVERSOS PRODUTOS DA SAFRA 1984 1985."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=940"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-08-13"
 ementa: "CREDITO RURAL - ESTABELECE OS VALORES BASICOS PARA O FINANCIAMENTO DO CUSTEIO AGRICOLA DE DIVERSOS PRODUTOS DA SAFRA 1984 1985."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=940"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 940
 

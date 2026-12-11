@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44639"
+id: "bcb:comunicado:44639"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44639"
 titulo: "Comunicado N° 44.639"
-data_publicacao: "2026-01-30"
+data: "2026-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilões de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44639"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-01-30"
 ementa: "Divulga o resultado de leilões de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44639"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.639
 

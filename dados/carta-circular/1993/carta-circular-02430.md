@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2430"
+id: "bcb:carta-circular:2430"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2430"
 titulo: "Carta Circular Nº 2.430"
-data_publicacao: "1993-12-30"
+data: "1993-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o encerramento, a partir de 03.01.94, do Convenio de Pagamentos entre o Banco Central do Brasil e o Banco de Comercio Exterior da Bulgaria."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2430"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-30"
 ementa: "Divulga o encerramento, a partir de 03.01.94, do Convenio de Pagamentos entre o Banco Central do Brasil e o Banco de Comercio Exterior da Bulgaria."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2430"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.430
 

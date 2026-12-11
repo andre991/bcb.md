@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3078"
+id: "bcb:comunicado:3078"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3078"
 titulo: "COMUNICADO N. 003078"
-data_publicacao: "1992-11-11"
+data: "1992-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "PROAGRO - LIBERACAO DE RECURSOS PARA ATENDIMENTO DE DESPESAS EN- QUADRADAS NA RESOLUCAO N. 1.676, DE 10.01.90"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3078"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-11-11"
 ementa: "PROAGRO - LIBERACAO DE RECURSOS PARA ATENDIMENTO DE DESPESAS EN- QUADRADAS NA RESOLUCAO N. 1.676, DE 10.01.90"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3078"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003078
 

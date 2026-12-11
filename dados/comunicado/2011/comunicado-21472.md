@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21472"
+id: "bcb:comunicado:21472"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21472"
 titulo: "COMUNICADO N. 021472"
-data_publicacao: "2011-09-12"
+data: "2011-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa Central de Economia e Crédito Mútuo das Unicreds da Amazônia Ocidental Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21472"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-12"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa Central de Economia e Crédito Mútuo das Unicreds da Amazônia Ocidental Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21472"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021472
 

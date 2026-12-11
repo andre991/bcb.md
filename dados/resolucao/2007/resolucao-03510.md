@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3510"
+id: "bcb:resolucao:3510"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3510"
 titulo: "Resolução Nº 3.510"
-data_publicacao: "2007-11-30"
+data: "2007-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a garantia de preços nos financiamentos de custeio de arroz, feijão, milho, mandioca, soja, leite, café, tomate, inhame, cará e castanha de caju, concedidos no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3510"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-11-30"
 ementa: "Dispõe sobre a garantia de preços nos financiamentos de custeio de arroz, feijão, milho, mandioca, soja, leite, café, tomate, inhame, cará e castanha de caju, concedidos no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3510"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.510
 

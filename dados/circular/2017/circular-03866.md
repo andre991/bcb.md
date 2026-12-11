@@ -1,15 +1,20 @@
 ---
-id: "circular-3866"
+id: "bcb:circular:3866"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3866"
 titulo: "Circular N° 3.866"
-data_publicacao: "2017-12-13"
+data: "2017-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para registro contábil e divulgação de informações pela instituição emissora de Letra Imobiliária Garantida (LIG), na condição de administradora das carteiras de ativos submetidas ao regime fiduciário previsto no art. 69 da Lei nº 13.097, de 19 de janeiro de 2015."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3866"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-13"
 ementa: "Estabelece procedimentos para registro contábil e divulgação de informações pela instituição emissora de Letra Imobiliária Garantida (LIG), na condição de administradora das carteiras de ativos submetidas ao regime fiduciário previsto no art. 69 da Lei nº 13.097, de 19 de janeiro de 2015."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3866"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.866
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44851"
+id: "bcb:comunicado:44851"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44851"
 titulo: "Comunicado N° 44.851"
-data_publicacao: "2026-03-10"
+data: "2026-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a liberação do ambiente de homologação para a remessa do documento de código C212 - Prestação de Serviços de Ativos Virtuais no Mercado de Câmbio (arquivo ACAM212)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44851"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-10"
 ementa: "Comunica a liberação do ambiente de homologação para a remessa do documento de código C212 - Prestação de Serviços de Ativos Virtuais no Mercado de Câmbio (arquivo ACAM212)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44851"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.851
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1722"
+id: "bcb:circular:1722"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1722"
 titulo: "Circular Nº 1.722"
-data_publicacao: "1990-05-10"
+data: "1990-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "PAGAMENTO DE IMPOSTOS, TAXAS E MULTAS EM CRUZADOS NOVOS - NÃO-APLICAÇÃO DO DISPOSTO NA CIRCULAR Nº 1.709, DE 03.05.90"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1722"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-10"
 ementa: "PAGAMENTO DE IMPOSTOS, TAXAS E MULTAS EM CRUZADOS NOVOS - NÃO-APLICAÇÃO DO DISPOSTO NA CIRCULAR Nº 1.709, DE 03.05.90"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1722"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.722
 

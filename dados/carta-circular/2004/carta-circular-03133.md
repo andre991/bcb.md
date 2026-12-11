@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3133"
+id: "bcb:carta-circular:3133"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3133"
 titulo: "Carta Circular Nº 3.133"
-data_publicacao: "2004-04-22"
+data: "2004-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos a serem observados para a abertura, no Banco Central do Brasil, de conta Reservas Bancárias ou de Conta de Liquidação, de que trata a Circular 3.101, de 28 de março de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3133"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-04-22"
 ementa: "Divulga procedimentos a serem observados para a abertura, no Banco Central do Brasil, de conta Reservas Bancárias ou de Conta de Liquidação, de que trata a Circular 3.101, de 28 de março de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3133"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.133
 

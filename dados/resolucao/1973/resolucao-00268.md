@@ -1,15 +1,20 @@
 ---
-id: "resolucao-268"
+id: "bcb:resolucao:268"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "268"
 titulo: "Resolução Nº 268"
-data_publicacao: "1973-10-30"
+data: "1973-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDO DE PARTICIPACAO PARA EXECUCAO DO PROGRAMA DEINTEGRACAO SOCIAL (PIS) - PRORROGACAO DA SISTEMATICA VIGENTE PARA O RECOLHIMENTO DE CONTRIBUICOES DEVIDAS PELA INDUSTRIA E PELO COMERCIO VAREJISTA DE FUMO (CIGARRO)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=268"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-10-30"
 ementa: "FUNDO DE PARTICIPACAO PARA EXECUCAO DO PROGRAMA DEINTEGRACAO SOCIAL (PIS) - PRORROGACAO DA SISTEMATICA VIGENTE PARA O RECOLHIMENTO DE CONTRIBUICOES DEVIDAS PELA INDUSTRIA E PELO COMERCIO VAREJISTA DE FUMO (CIGARRO)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=268"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 268
 

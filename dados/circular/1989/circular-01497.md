@@ -1,15 +1,20 @@
 ---
-id: "circular-1497"
+id: "bcb:circular:1497"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1497"
 titulo: "Circular Nº 1.497"
-data_publicacao: "1989-06-21"
+data: "1989-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas sobre correção monetária das operações de crédito concedidas pelos agentes financeiros do crédito rural e agroindustrial."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1497"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-06-21"
 ementa: "Baixa normas sobre correção monetária das operações de crédito concedidas pelos agentes financeiros do crédito rural e agroindustrial."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1497"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.497
 

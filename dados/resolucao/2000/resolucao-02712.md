@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2712"
+id: "bcb:resolucao:2712"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2712"
 titulo: "Resolução Nº 2.712"
-data_publicacao: "2000-03-30"
+data: "2000-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Elimina a obrigatoriedade de apresentação de laudo veterinário para concessão de financiamento ao amparo de recursos do Programa de Incentivo à Mecanização, ao Resfriamento e ao Transporte Granelizado da Produção de Leite (PROLEITE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2712"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-03-30"
 ementa: "Elimina a obrigatoriedade de apresentação de laudo veterinário para concessão de financiamento ao amparo de recursos do Programa de Incentivo à Mecanização, ao Resfriamento e ao Transporte Granelizado da Produção de Leite (PROLEITE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2712"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.712
 

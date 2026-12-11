@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10047"
+id: "bcb:comunicado:10047"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10047"
 titulo: "COMUNICADO N. 010047"
-data_publicacao: "2002-09-10"
+data: "2002-09-10"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alteração no Dicionário de Domínios associado ao Catálogo de Mensagens do Sistema de Pagamentos Brasileiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10047"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-10"
 ementa: "Comunica alteração no Dicionário de Domínios associado ao Catálogo de Mensagens do Sistema de Pagamentos Brasileiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10047"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010047
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-102"
+id: "bcb:resolucao:102"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "102"
 titulo: "Resolução Nº 102"
-data_publicacao: "1968-11-26"
+data: "1968-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova modelos para emissão de duplicatas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=102"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1968-11-26"
 ementa: "Aprova modelos para emissão de duplicatas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=102"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 102
 

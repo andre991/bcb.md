@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-19"
+id: "bcb:instrucao-normativa-bcb:19"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "19"
 titulo: "Instrução Normativa BCB N° 19"
-data_publicacao: "2020-09-23"
+data: "2020-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga o § 2º do art. 1º da Carta Circular nº 3.968, de 7 de agosto de 2019, que dispõe sobre as regras de formação do identificador padronizado para as operações de crédito, de que trata a Circular nº 3.953, de 10 de julho de 2019, bem como o cronograma e demais condições para sua implantação."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=19"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-09-23"
 ementa: "Revoga o § 2º do art. 1º da Carta Circular nº 3.968, de 7 de agosto de 2019, que dispõe sobre as regras de formação do identificador padronizado para as operações de crédito, de que trata a Circular nº 3.953, de 10 de julho de 2019, bem como o cronograma e demais condições para sua implantação."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=19"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 19
 

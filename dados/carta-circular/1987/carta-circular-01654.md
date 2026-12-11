@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1654"
+id: "bcb:carta-circular:1654"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1654"
 titulo: "Carta Circular Nº 1.654"
-data_publicacao: "1987-06-26"
+data: "1987-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE QUE A ATUALIZACAO MONETARIA DE QUE TRATAM A RES CMN 1326/87 E A CIRC BCB 1176/87 SERA REALIZADA A PARTIR DA CONVERSAO PREVIA DOS SALDOS DEVEDORES EXISTENTES EM 27/02/87 E DAS PARCELAS LIBERADAS, APOS AQUELA DATA, EM UNIDADES DE EQUIVALENCIA, COM BASE NOS INDICES ACUMULADOS DA TAXA DE REMUNERACAO DAS LETRAS DO BANCO CENTRAL (ILBC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1654"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-06-26"
 ementa: "DISPOE QUE A ATUALIZACAO MONETARIA DE QUE TRATAM A RES CMN 1326/87 E A CIRC BCB 1176/87 SERA REALIZADA A PARTIR DA CONVERSAO PREVIA DOS SALDOS DEVEDORES EXISTENTES EM 27/02/87 E DAS PARCELAS LIBERADAS, APOS AQUELA DATA, EM UNIDADES DE EQUIVALENCIA, COM BASE NOS INDICES ACUMULADOS DA TAXA DE REMUNERACAO DAS LETRAS DO BANCO CENTRAL (ILBC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1654"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.654
 

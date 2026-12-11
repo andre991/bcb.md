@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-19"
+id: "bcb:resolucao-bcb:19"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "19"
 titulo: "Resolução BCB N° 19"
-data_publicacao: "2020-10-01"
+data: "2020-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a cobrança de tarifas de clientes pela prestação de serviços no âmbito do arranjo de pagamentos instantâneos instituído pelo Banco Central do Brasil (Pix) e pela prestação do serviço de iniciação de transação de pagamento no âmbito de arranjos de pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=19"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-01"
 ementa: "Dispõe sobre a cobrança de tarifas de clientes pela prestação de serviços no âmbito do arranjo de pagamentos instantâneos instituído pelo Banco Central do Brasil (Pix) e pela prestação do serviço de iniciação de transação de pagamento no âmbito de arranjos de pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=19"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 19
 

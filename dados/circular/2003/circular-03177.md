@@ -1,15 +1,20 @@
 ---
-id: "circular-3177"
+id: "bcb:circular:3177"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3177"
 titulo: "Circular Nº 3.177"
-data_publicacao: "2003-02-19"
+data: "2003-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a exigibilidade do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista, de que trata a Circular 3.169."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3177"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-02-19"
 ementa: "Altera a exigibilidade do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista, de que trata a Circular 3.169."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3177"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.177
 

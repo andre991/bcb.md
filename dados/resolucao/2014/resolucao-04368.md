@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4368"
+id: "bcb:resolucao:4368"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4368"
 titulo: "Resolução Nº 4.368"
-data_publicacao: "2014-09-11"
+data: "2014-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a prestação de informações pelas cooperativas singulares de crédito a respeito de seus cooperados."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4368"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-09-11"
 ementa: "Dispõe sobre a prestação de informações pelas cooperativas singulares de crédito a respeito de seus cooperados."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4368"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.368
 

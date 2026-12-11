@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19391"
+id: "bcb:comunicado:19391"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19391"
 titulo: "COMUNICADO N. 019391"
-data_publicacao: "2010-03-02"
+data: "2010-03-02"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19391"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-02"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19391"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019391
 

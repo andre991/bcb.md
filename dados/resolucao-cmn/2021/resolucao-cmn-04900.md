@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4900"
+id: "bcb:resolucao-cmn:4900"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4900"
 titulo: "Resolução CMN N° 4.900"
-data_publicacao: "2021-03-25"
+data: "2021-03-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a consolidação dos dispositivos atualmente inseridos nos Capítulos 4, 5, 7 e 12 do Manual de Crédito Rural (MCR), acerca de finalidades e instrumentos especiais da política agrícola."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4900"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-03-25"
 ementa: "Dispõe sobre a consolidação dos dispositivos atualmente inseridos nos Capítulos 4, 5, 7 e 12 do Manual de Crédito Rural (MCR), acerca de finalidades e instrumentos especiais da política agrícola."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4900"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.900
 

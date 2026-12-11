@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4349"
+id: "bcb:resolucao:4349"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4349"
 titulo: "Resolução Nº 4.349"
-data_publicacao: "2014-06-30"
+data: "2014-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera, para 1° de janeiro de 2015, o prazo previsto no art. 11 da Resolução n° 4.277, de 31 de outubro de 2013, que estabelece requisitos mínimos e ajustes prudenciais a serem observados no processo de apreçamento de instrumentos financeiros avaliados pelo valor de mercado."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4349"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-06-30"
 ementa: "Altera, para 1° de janeiro de 2015, o prazo previsto no art. 11 da Resolução n° 4.277, de 31 de outubro de 2013, que estabelece requisitos mínimos e ajustes prudenciais a serem observados no processo de apreçamento de instrumentos financeiros avaliados pelo valor de mercado."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4349"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.349
 

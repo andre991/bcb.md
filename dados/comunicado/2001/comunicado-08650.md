@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8650"
+id: "bcb:comunicado:8650"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8650"
 titulo: "COMUNICADO N. 008650"
-data_publicacao: "2001-07-16"
+data: "2001-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pre- tendente a cargo de direcao na Midas Corretora de Cambio, Titulos e Valores Mobiliarios S/A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8650"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-16"
 ementa: "Divulga Declaracao de Proposito de pre- tendente a cargo de direcao na Midas Corretora de Cambio, Titulos e Valores Mobiliarios S/A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8650"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008650
 

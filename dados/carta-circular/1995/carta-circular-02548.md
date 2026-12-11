@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2548"
+id: "bcb:carta-circular:2548"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2548"
 titulo: "Carta Circular Nº 2.548"
-data_publicacao: "1995-05-19"
+data: "1995-05-19"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa o percentual de recolhimento adicional e os fatores de que tratam as Circulares n.s 2.570 e 2.573, de 10.05.95 e 18.05.95, respectivamente."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2548"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-19"
 ementa: "Fixa o percentual de recolhimento adicional e os fatores de que tratam as Circulares n.s 2.570 e 2.573, de 10.05.95 e 18.05.95, respectivamente."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2548"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.548
 

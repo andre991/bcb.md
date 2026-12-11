@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4246"
+id: "bcb:resolucao:4246"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4246"
 titulo: "Resolução Nº 4.246"
-data_publicacao: "2013-06-28"
+data: "2013-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga a Resolução nº 3.912, de 7 de outubro de 2010, que dispõe sobre contratações simultâneas de câmbio em caso de migrações internas entre aplicações de investidor não residente no País, nas situações que especifica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4246"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-28"
 ementa: "Revoga a Resolução nº 3.912, de 7 de outubro de 2010, que dispõe sobre contratações simultâneas de câmbio em caso de migrações internas entre aplicações de investidor não residente no País, nas situações que especifica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4246"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.246
 

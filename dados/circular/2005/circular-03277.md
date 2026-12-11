@@ -1,15 +1,20 @@
 ---
-id: "circular-3277"
+id: "bcb:circular:3277"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3277"
 titulo: "Circular Nº 3.277"
-data_publicacao: "2005-02-23"
+data: "2005-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as disposições sobre a utilização de cartões de crédito internacionais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3277"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-02-23"
 ementa: "Altera as disposições sobre a utilização de cartões de crédito internacionais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3277"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.277
 

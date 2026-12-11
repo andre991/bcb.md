@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1392"
+id: "bcb:ato-do-presidente:1392"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1392"
 titulo: "Ato do Presidente N° 1.392"
-data_publicacao: "2026-10-29"
+data: "2026-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta a liquidação extrajudicial da MW Instituição de Pagamento Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1392"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-10-29"
 ementa: "Decreta a liquidação extrajudicial da MW Instituição de Pagamento Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1392"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.392
 

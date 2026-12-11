@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1714"
+id: "bcb:resolucao:1714"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1714"
 titulo: "Resolução Nº 1.714"
-data_publicacao: "1990-05-29"
+data: "1990-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "REVOGA A COMPULSORIEDADE DE AQUISIÇÃO DE LETRAS HIPOTECÁRIAS DE EMISSÃO DA CAIXA ECONÔMICA FEDERAL POR PARTE DAS SOCIEDADES DE CRÉDITO IMOBILIÁRIO E DAS CAIXAS ECONÔMICAS ESTADUAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1714"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-29"
 ementa: "REVOGA A COMPULSORIEDADE DE AQUISIÇÃO DE LETRAS HIPOTECÁRIAS DE EMISSÃO DA CAIXA ECONÔMICA FEDERAL POR PARTE DAS SOCIEDADES DE CRÉDITO IMOBILIÁRIO E DAS CAIXAS ECONÔMICAS ESTADUAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1714"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.714
 

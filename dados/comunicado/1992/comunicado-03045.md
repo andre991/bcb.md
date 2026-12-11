@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3045"
+id: "bcb:comunicado:3045"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3045"
 titulo: "COMUNICADO N. 003045"
-data_publicacao: "1992-10-08"
+data: "1992-10-08"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3045"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-10-08"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3045"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003045
 

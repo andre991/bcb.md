@@ -1,15 +1,20 @@
 ---
-id: "circular-1967"
+id: "bcb:circular:1967"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1967"
 titulo: "Circular Nº 1.967"
-data_publicacao: "1991-05-28"
+data: "1991-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza os bancos múltiplos com carteira comercial de investimento ou de desenvolvimento, os bancos comerciais, os bancos de os bancos de investimento e os bancos de desenvolvimento a emitirem cédulas pignoratícias de debêntures."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1967"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-28"
 ementa: "Autoriza os bancos múltiplos com carteira comercial de investimento ou de desenvolvimento, os bancos comerciais, os bancos de os bancos de investimento e os bancos de desenvolvimento a emitirem cédulas pignoratícias de debêntures."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1967"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.967
 

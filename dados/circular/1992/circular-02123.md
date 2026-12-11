@@ -1,15 +1,20 @@
 ---
-id: "circular-2123"
+id: "bcb:circular:2123"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2123"
 titulo: "Circular Nº 2.123"
-data_publicacao: "1992-01-24"
+data: "1992-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERACAO DO PRAZO PARA ENTREGA DE BENS ADQUIRIDOS POR MEIO DE CONSORCIOS E ESTABELECE PROCEDIMENTOS QUE DEVERAO SER OBSERVADOS PELAS ADMINISTRADORAS DE CONSORCIO DE GRUPOS REFERENCIADOS EM BENS MOVEIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2123"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-24"
 ementa: "ALTERACAO DO PRAZO PARA ENTREGA DE BENS ADQUIRIDOS POR MEIO DE CONSORCIOS E ESTABELECE PROCEDIMENTOS QUE DEVERAO SER OBSERVADOS PELAS ADMINISTRADORAS DE CONSORCIO DE GRUPOS REFERENCIADOS EM BENS MOVEIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2123"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.123
 

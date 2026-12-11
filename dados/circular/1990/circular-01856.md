@@ -1,15 +1,20 @@
 ---
-id: "circular-1856"
+id: "bcb:circular:1856"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1856"
 titulo: "Circular Nº 1.856"
-data_publicacao: "1990-12-06"
+data: "1990-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Torna obrigatória a inclusão, no Cadastro de emitentes de Cheques sem Fundos (CCF), dos nomes da instituição e dos responsáveis pela emissão do cheque devolvido pelo motivo 11."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1856"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-06"
 ementa: "Torna obrigatória a inclusão, no Cadastro de emitentes de Cheques sem Fundos (CCF), dos nomes da instituição e dos responsáveis pela emissão do cheque devolvido pelo motivo 11."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1856"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.856
 

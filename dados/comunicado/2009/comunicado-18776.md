@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18776"
+id: "bcb:comunicado:18776"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18776"
 titulo: "COMUNICADO N. 018776"
-data_publicacao: "2009-08-05"
+data: "2009-08-05"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18776"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-08-05"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18776"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018776
 

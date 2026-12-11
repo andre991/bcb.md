@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3098"
+id: "bcb:carta-circular:3098"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3098"
 titulo: "Carta Circular Nº 3.098"
-data_publicacao: "2003-06-11"
+data: "2003-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre o registro de depósitos e retiradas em espécie, bem como de pedidos de provisionamento para saques."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3098"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-06-11"
 ementa: "Esclarece sobre o registro de depósitos e retiradas em espécie, bem como de pedidos de provisionamento para saques."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3098"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.098
 

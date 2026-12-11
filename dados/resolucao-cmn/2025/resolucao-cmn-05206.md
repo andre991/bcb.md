@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5206"
+id: "bcb:resolucao-cmn:5206"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5206"
 titulo: "Resolução CMN N° 5.206"
-data_publicacao: "2025-04-28"
+data: "2025-04-28"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 4.072, de 26 de abril de 2012, que altera e consolida as normas sobre a instalação, no País, de dependências de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5206"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-04-28"
 ementa: "Altera a Resolução nº 4.072, de 26 de abril de 2012, que altera e consolida as normas sobre a instalação, no País, de dependências de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5206"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.206
 

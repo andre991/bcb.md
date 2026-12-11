@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20053"
+id: "bcb:comunicado:20053"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20053"
 titulo: "COMUNICADO N. 020053"
-data_publicacao: "2010-08-23"
+data: "2010-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga anulação de decisão quanto ao indeferimento do pleito de autorização para constituição de corretora de câmbio denominada AVS CORRETORA DE CÂMBIO LTDA., tornando sem efeito a perda de validade, a partir de 21 de agosto de 2010, da autorização detida pela AVS TURISMO LTDA. para operar no mercado de câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20053"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-23"
 ementa: "Divulga anulação de decisão quanto ao indeferimento do pleito de autorização para constituição de corretora de câmbio denominada AVS CORRETORA DE CÂMBIO LTDA., tornando sem efeito a perda de validade, a partir de 21 de agosto de 2010, da autorização detida pela AVS TURISMO LTDA. para operar no mercado de câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20053"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020053
 

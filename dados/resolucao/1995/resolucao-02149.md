@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2149"
+id: "bcb:resolucao:2149"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2149"
 titulo: "Resolução Nº 2.149"
-data_publicacao: "1995-03-29"
+data: "1995-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 2.138, de 29.12.94, autorizando operações com opções cobertas no mercado de balcão."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2149"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-29"
 ementa: "Altera a Resolução nº 2.138, de 29.12.94, autorizando operações com opções cobertas no mercado de balcão."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2149"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.149
 

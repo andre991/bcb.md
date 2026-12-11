@@ -1,15 +1,20 @@
 ---
-id: "circular-1758"
+id: "bcb:circular:1758"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1758"
 titulo: "Circular Nº 1.758"
-data_publicacao: "1990-06-13"
+data: "1990-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - TRANSFERENCIA DE TITULARIDADE. CONTAS CONJUNTAS. CIRCULARES 1615, DE 22/03/90, E 1630, DE 28/03/90. PROIBICAO DE TRANSFERENCIA DE TITULARIDADE DE CONTA INDIVIDUAL PARA CONJUNTA E DA TRANSFORMACAO DA CONTA INDIVIDUAL COM VALORES EM CRUZADOS NOVOS, EM CONTA CONJUNTA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1758"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-06-13"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - TRANSFERENCIA DE TITULARIDADE. CONTAS CONJUNTAS. CIRCULARES 1615, DE 22/03/90, E 1630, DE 28/03/90. PROIBICAO DE TRANSFERENCIA DE TITULARIDADE DE CONTA INDIVIDUAL PARA CONJUNTA E DA TRANSFORMACAO DA CONTA INDIVIDUAL COM VALORES EM CRUZADOS NOVOS, EM CONTA CONJUNTA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1758"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.758
 

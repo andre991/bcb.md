@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24684"
+id: "bcb:comunicado:24684"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24684"
 titulo: "Comunicado Nº 24.684"
-data_publicacao: "2013-10-18"
+data: "2013-10-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão do Alto Paranapanema - Sicredi Capal PR/SP"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24684"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-10-18"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão do Alto Paranapanema - Sicredi Capal PR/SP"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24684"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.684
 

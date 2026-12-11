@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-361"
+id: "bcb:resolucao-bcb:361"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "361"
 titulo: "Resolução BCB N° 361"
-data_publicacao: "2023-12-07"
+data: "2023-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Anexo I à Resolução BCB nº 177, de 22 de dezembro de 2021, que aprova o Manual de Penalidades do Pix, para ajustar e inserir dispositivos relacionados à aplicação de penalidade em caso de descumprimento de regras relativas ao Pix Automático."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=361"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-12-07"
 ementa: "Altera o Anexo I à Resolução BCB nº 177, de 22 de dezembro de 2021, que aprova o Manual de Penalidades do Pix, para ajustar e inserir dispositivos relacionados à aplicação de penalidade em caso de descumprimento de regras relativas ao Pix Automático."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=361"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 361
 

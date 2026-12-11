@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18185"
+id: "bcb:comunicado:18185"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18185"
 titulo: "COMUNICADO N. 018185"
-data_publicacao: "2009-03-17"
+data: "2009-03-17"
 orgao: "Banco Central do Brasil"
+resumo: "No âmbito da Carta-Circular nº 3.378, de 13 de fevereiro de 2009 altera leiaute de documentos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18185"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-17"
 ementa: "No âmbito da Carta-Circular nº 3.378, de 13 de fevereiro de 2009 altera leiaute de documentos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18185"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018185
 

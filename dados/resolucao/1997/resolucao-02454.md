@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2454"
+id: "bcb:resolucao:2454"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2454"
 titulo: "Resolução Nº 2.454"
-data_publicacao: "1997-12-18"
+data: "1997-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre limite de crédito destinado a financiamento de despesas de custeio ao amparo do Programa Especial de Crédito para a Reforma Agrária (PROCERA)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2454"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-18"
 ementa: "Dispõe sobre limite de crédito destinado a financiamento de despesas de custeio ao amparo do Programa Especial de Crédito para a Reforma Agrária (PROCERA)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2454"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.454
 

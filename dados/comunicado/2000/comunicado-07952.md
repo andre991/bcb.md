@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7952"
+id: "bcb:comunicado:7952"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7952"
 titulo: "COMUNICADO N. 007952"
-data_publicacao: "2000-10-26"
+data: "2000-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA O LANCAMENTO DE MOEDAS DE OURO E PRATA EM COMEMORACAO AOS 500 ANOS DO DESCOBRIMENTO DO BRA- SIL."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7952"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-10-26"
 ementa: "DIVULGA O LANCAMENTO DE MOEDAS DE OURO E PRATA EM COMEMORACAO AOS 500 ANOS DO DESCOBRIMENTO DO BRA- SIL."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7952"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007952
 

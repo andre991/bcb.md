@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31580"
+id: "bcb:comunicado:31580"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31580"
 titulo: "Comunicado N° 31.580"
-data_publicacao: "2018-01-17"
+data: "2018-01-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Pilla Corretora de Valores Mobiliários e Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31580"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-01-17"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Pilla Corretora de Valores Mobiliários e Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31580"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.580
 

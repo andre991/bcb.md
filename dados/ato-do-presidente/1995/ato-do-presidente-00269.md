@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-269"
+id: "bcb:ato-do-presidente:269"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "269"
 titulo: "ATO-PRESI N. 000269"
-data_publicacao: "1995-05-08"
+data: "1995-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO na empresa TRANS-AMERICANA CONSORCIO NACIONAL LTDA., com sede em Brasilia (DF), ora sob regime de liquidacao extrajudicial, a comissao composta pelo Sr. CASSIOMAR GARCIA SILVA (matricula n. 1.924.774-5), na funcao de Presidente, e pelos Srs. MARCELO BARBOZA RIBEIRO (matricula n. 6.765.713-3) e MERCEDES ANUAR ATTIE (matricula n. 7.114.364-5), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=269"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-08"
 ementa: "nomear, para proceder a INQUERITO na empresa TRANS-AMERICANA CONSORCIO NACIONAL LTDA., com sede em Brasilia (DF), ora sob regime de liquidacao extrajudicial, a comissao composta pelo Sr. CASSIOMAR GARCIA SILVA (matricula n. 1.924.774-5), na funcao de Presidente, e pelos Srs. MARCELO BARBOZA RIBEIRO (matricula n. 6.765.713-3) e MERCEDES ANUAR ATTIE (matricula n. 7.114.364-5), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=269"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000269
 

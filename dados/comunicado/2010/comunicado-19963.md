@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19963"
+id: "bcb:comunicado:19963"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19963"
 titulo: "COMUNICADO N. 019963"
-data_publicacao: "2010-07-27"
+data: "2010-07-27"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19963"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-27"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19963"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019963
 

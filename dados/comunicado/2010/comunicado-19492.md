@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19492"
+id: "bcb:comunicado:19492"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19492"
 titulo: "COMUNICADO N. 019492"
-data_publicacao: "2010-03-25"
+data: "2010-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa Crédito de Livre Admissão Serro Azul - SICREDI Serro Azul RS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19492"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-25"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa Crédito de Livre Admissão Serro Azul - SICREDI Serro Azul RS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19492"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019492
 

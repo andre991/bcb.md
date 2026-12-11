@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46401"
+id: "bcb:comunicado:46401"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46401"
 titulo: "Comunicado N° 46.401"
-data_publicacao: "2026-12-01"
+data: "2026-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 28, 29 e 30 de novembro de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46401"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-12-01"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 28, 29 e 30 de novembro de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46401"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.401
 

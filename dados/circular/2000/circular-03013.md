@@ -1,15 +1,20 @@
 ---
-id: "circular-3013"
+id: "bcb:circular:3013"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3013"
 titulo: "Circular Nº 3.013"
-data_publicacao: "2000-11-23"
+data: "2000-11-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento do Mercado de Câmbio de Taxas Flutuantes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3013"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-11-23"
 ementa: "Altera o Regulamento do Mercado de Câmbio de Taxas Flutuantes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3013"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.013
 

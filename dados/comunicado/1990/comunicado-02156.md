@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2156"
+id: "bcb:comunicado:2156"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2156"
 titulo: "COMUNICADO N. 002156"
-data_publicacao: "1990-08-01"
+data: "1990-08-01"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2156"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-01"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2156"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002156
 

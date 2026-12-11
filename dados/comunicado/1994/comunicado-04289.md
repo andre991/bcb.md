@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4289"
+id: "bcb:comunicado:4289"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4289"
 titulo: "COMUNICADO N. 004289"
-data_publicacao: "1994-11-17"
+data: "1994-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais - TR relativas aos dias 15 e 16 de novembro de 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4289"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-17"
 ementa: "Divulga as taxas referenciais - TR relativas aos dias 15 e 16 de novembro de 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4289"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004289
 

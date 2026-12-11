@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-529"
+id: "bcb:ato-do-presidente:529"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "529"
 titulo: "ATO-PRESI N. 000529"
-data_publicacao: "1996-05-21"
+data: "1996-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 08.11.94, publicado no Diario Oficial da Uniao de 09.11.94, a CONABEN ADMINISTRADORA DE CONSORCIOS S/C LTDA. (CGC n. 57.812.760/0001-10), com sede em Itu (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=529"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-05-21"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 08.11.94, publicado no Diario Oficial da Uniao de 09.11.94, a CONABEN ADMINISTRADORA DE CONSORCIOS S/C LTDA. (CGC n. 57.812.760/0001-10), com sede em Itu (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=529"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000529
 

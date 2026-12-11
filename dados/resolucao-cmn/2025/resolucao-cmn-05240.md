@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5240"
+id: "bcb:resolucao-cmn:5240"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5240"
 titulo: "Resolução CMN N° 5.240"
-data_publicacao: "2025-08-22"
+data: "2025-08-22"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 5.095, de 24 de agosto de 2023, que dispõe sobre os financiamentos ao amparo de recursos do Fundo Nacional sobre Mudança do Clima – FNMC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5240"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-08-22"
 ementa: "Altera a Resolução CMN nº 5.095, de 24 de agosto de 2023, que dispõe sobre os financiamentos ao amparo de recursos do Fundo Nacional sobre Mudança do Clima – FNMC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5240"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.240
 

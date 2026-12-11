@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17172"
+id: "bcb:comunicado:17172"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17172"
 titulo: "COMUNICADO N. 017172"
-data_publicacao: "2008-07-28"
+data: "2008-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na J Malucelli Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17172"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-28"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na J Malucelli Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17172"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017172
 

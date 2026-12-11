@@ -1,15 +1,20 @@
 ---
-id: "circular-1331"
+id: "bcb:circular:1331"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1331"
 titulo: "Circular Nº 1.331"
-data_publicacao: "1988-07-13"
+data: "1988-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA FINANCEIRO DA HABITACAO (SFH), - ESTABELECE CONDICOES COMPLEMENTARES PARA OS CONTRATOS DE FINANCIAMENTOS FIRMADOS NO AMBITO DO SISTEMA FINANCEIRO DA HABITACAO, VINCULADOS AO PLANO DE EQUIVALENCIA SALARIAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1331"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-07-13"
 ementa: "SISTEMA FINANCEIRO DA HABITACAO (SFH), - ESTABELECE CONDICOES COMPLEMENTARES PARA OS CONTRATOS DE FINANCIAMENTOS FIRMADOS NO AMBITO DO SISTEMA FINANCEIRO DA HABITACAO, VINCULADOS AO PLANO DE EQUIVALENCIA SALARIAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1331"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.331
 

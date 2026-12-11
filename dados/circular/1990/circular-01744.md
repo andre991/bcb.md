@@ -1,15 +1,20 @@
 ---
-id: "circular-1744"
+id: "bcb:circular:1744"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1744"
 titulo: "Circular Nº 1.744"
-data_publicacao: "1990-05-31"
+data: "1990-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "CONVERSAO DE CRUZADOS NOVOS PARA CRUZEIROS - COMUNICACAO AO BANCO CENTRAL - SOCIEDADES BENEFICENTES E ENTIDADES DO SERVICO SOCIAL, SEM FINS LUCRATIVOS - PORTARIA MEFP 099/90 - DILACAO DILACAO DO PRAZO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1744"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-31"
 ementa: "CONVERSAO DE CRUZADOS NOVOS PARA CRUZEIROS - COMUNICACAO AO BANCO CENTRAL - SOCIEDADES BENEFICENTES E ENTIDADES DO SERVICO SOCIAL, SEM FINS LUCRATIVOS - PORTARIA MEFP 099/90 - DILACAO DILACAO DO PRAZO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1744"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.744
 

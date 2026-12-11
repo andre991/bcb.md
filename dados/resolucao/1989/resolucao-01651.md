@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1651"
+id: "bcb:resolucao:1651"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1651"
 titulo: "Resolução Nº 1.651"
-data_publicacao: "1989-10-25"
+data: "1989-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "REPASSES AO SETOR PUBLICO - ROLAGEM DE COMPROMISSOS RELACIONADOS COM OPERACOES DE CREDITO CONTRATADAS AO AMPARO DA RESOLUCAO 63, DE 21/08/67, POR ENTIDADES DO SETOR PUBLICO, MEDIANTE A UTILIZACAO DOS RECURSOS CAPTADOS SOB A MODALIDADE DA LEI 4131, DE 03/09/62 - RELENDING - ALTERACAO DAS RESOLUCOES 1134, DE 15/05/86, 1540 E 1541, AMBAS DE 30/11/88. PRONUNCIAMENTO DO MINISTRO DA FAZENDA, REGISTRADO EM ATA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1651"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-10-25"
 ementa: "REPASSES AO SETOR PUBLICO - ROLAGEM DE COMPROMISSOS RELACIONADOS COM OPERACOES DE CREDITO CONTRATADAS AO AMPARO DA RESOLUCAO 63, DE 21/08/67, POR ENTIDADES DO SETOR PUBLICO, MEDIANTE A UTILIZACAO DOS RECURSOS CAPTADOS SOB A MODALIDADE DA LEI 4131, DE 03/09/62 - RELENDING - ALTERACAO DAS RESOLUCOES 1134, DE 15/05/86, 1540 E 1541, AMBAS DE 30/11/88. PRONUNCIAMENTO DO MINISTRO DA FAZENDA, REGISTRADO EM ATA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1651"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.651
 

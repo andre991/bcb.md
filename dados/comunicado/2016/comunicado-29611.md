@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29611"
+id: "bcb:comunicado:29611"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29611"
 titulo: "Comunicado N° 29.611"
-data_publicacao: "2016-06-20"
+data: "2016-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Direção S.A. Crédito Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29611"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-06-20"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Direção S.A. Crédito Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29611"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.611
 

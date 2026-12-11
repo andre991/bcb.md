@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2331"
+id: "bcb:carta-circular:2331"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2331"
 titulo: "Carta Circular Nº 2.331"
-data_publicacao: "1992-10-26"
+data: "1992-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA A PADRONIZACAO DO DOCUMENTO DE CREDITO - DOC, MODELO C."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2331"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-10-26"
 ementa: "ALTERA A PADRONIZACAO DO DOCUMENTO DE CREDITO - DOC, MODELO C."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2331"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.331
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38562"
+id: "bcb:comunicado:38562"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38562"
 titulo: "Comunicado N° 38.562"
-data_publicacao: "2022-04-22"
+data: "2022-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38562"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-04-22"
 ementa: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38562"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.562
 

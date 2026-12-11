@@ -1,15 +1,20 @@
 ---
-id: "circular-2536"
+id: "bcb:circular:2536"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2536"
 titulo: "Circular Nº 2.536"
-data_publicacao: "1995-01-19"
+data: "1995-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "Suspende a obrigatoriedade de remessa de informações ao Banco Central relativamente à realização de operações compromissadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2536"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-19"
 ementa: "Suspende a obrigatoriedade de remessa de informações ao Banco Central relativamente à realização de operações compromissadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2536"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.536
 

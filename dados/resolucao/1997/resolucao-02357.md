@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2357"
+id: "bcb:resolucao:2357"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2357"
 titulo: "Resolução Nº 2.357"
-data_publicacao: "1997-01-23"
+data: "1997-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a exigibilidade de aplicações em crédito rural (MCR 6-2), de que trata o art. 1º, inciso II, da Resolução nº 2.353, de 23.01.97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2357"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-23"
 ementa: "Dispõe sobre a exigibilidade de aplicações em crédito rural (MCR 6-2), de que trata o art. 1º, inciso II, da Resolução nº 2.353, de 23.01.97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2357"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.357
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46130"
+id: "bcb:comunicado:46130"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46130"
 titulo: "Comunicado N° 46.130"
-data_publicacao: "2026-10-16"
+data: "2026-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 15 de outubro de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46130"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-10-16"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 15 de outubro de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46130"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.130
 

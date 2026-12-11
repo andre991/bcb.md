@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35047"
+id: "bcb:comunicado:35047"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35047"
 titulo: "Comunicado N° 35.047"
-data_publicacao: "2020-01-16"
+data: "2020-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Portoseg S.A. - Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35047"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-01-16"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Portoseg S.A. - Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35047"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.047
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20708"
+id: "bcb:comunicado:20708"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20708"
 titulo: "COMUNICADO N. 020708"
-data_publicacao: "2011-03-10"
+data: "2011-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à reorganização societária da Acredita Sociedade de Crédito ao Microempreendedor e Empresa de Pequeno Porte Ltda., com mudança do objeto social para Acredita S.A. Sociedade de Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20708"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-10"
 ementa: "Divulga Declaração de Propósito relativa à reorganização societária da Acredita Sociedade de Crédito ao Microempreendedor e Empresa de Pequeno Porte Ltda., com mudança do objeto social para Acredita S.A. Sociedade de Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20708"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020708
 

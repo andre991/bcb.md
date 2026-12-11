@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12683"
+id: "bcb:comunicado:12683"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12683"
 titulo: "COMUNICADO N. 012683"
-data_publicacao: "2004-11-23"
+data: "2004-11-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de São Roque de Minas Ltda. Saromcredi em transformação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12683"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-11-23"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de São Roque de Minas Ltda. Saromcredi em transformação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12683"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012683
 

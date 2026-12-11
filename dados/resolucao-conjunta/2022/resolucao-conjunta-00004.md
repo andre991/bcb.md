@@ -1,15 +1,20 @@
 ---
-id: "resolucao-conjunta-4"
+id: "bcb:resolucao-conjunta:4"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução Conjunta"
 numero: "4"
 titulo: "Resolução Conjunta N° 4"
-data_publicacao: "2022-03-24"
+data: "2022-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução Conjunta nº 1, de 4 de maio de 2020, para dispor sobre o Open Finance."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=4"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-24"
 ementa: "Altera a Resolução Conjunta nº 1, de 4 de maio de 2020, para dispor sobre o Open Finance."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=4"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Conjunta N° 4
 

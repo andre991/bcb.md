@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29916"
+id: "bcb:comunicado:29916"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29916"
 titulo: "Comunicado N° 29.916"
-data_publicacao: "2016-09-08"
+data: "2016-09-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a alteração de denominação e estrutura administrativa do Departamento de Regimes de Resolução (Deres)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29916"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-09-08"
 ementa: "Divulga a alteração de denominação e estrutura administrativa do Departamento de Regimes de Resolução (Deres)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29916"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.916
 

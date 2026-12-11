@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4887"
+id: "bcb:resolucao-cmn:4887"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4887"
 titulo: "Resolução CMN N° 4.887"
-data_publicacao: "2021-01-28"
+data: "2021-01-28"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre auditoria cooperativa das cooperativas de crédito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4887"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-01-28"
 ementa: "Dispõe sobre auditoria cooperativa das cooperativas de crédito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4887"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.887
 

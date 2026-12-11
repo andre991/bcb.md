@@ -1,15 +1,20 @@
 ---
-id: "resolucao-483"
+id: "bcb:resolucao:483"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "483"
 titulo: "Resolução Nº 483"
-data_publicacao: "1978-06-20"
+data: "1978-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE INTEGRACAO SOCIAL (PIS) E PROGRAMA DE FORMACAO DO PATRIMONIO DO SERVIDOR PUBLICO (PASEP) - COMISSOES PARA COBERTURA DAS DESPESAS DE CUSTEIO DO BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO (BNDE), DA CAIXA ECONOMICA FEDERAL (CEF) E BANCO DO BRASIL S/A, A PARTIR DE 01/07/78."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=483"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-06-20"
 ementa: "PROGRAMA DE INTEGRACAO SOCIAL (PIS) E PROGRAMA DE FORMACAO DO PATRIMONIO DO SERVIDOR PUBLICO (PASEP) - COMISSOES PARA COBERTURA DAS DESPESAS DE CUSTEIO DO BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO (BNDE), DA CAIXA ECONOMICA FEDERAL (CEF) E BANCO DO BRASIL S/A, A PARTIR DE 01/07/78."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=483"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 483
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-64"
+id: "bcb:ato-do-presidente:64"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "64"
 titulo: "ATO-PRESI N. 000064"
-data_publicacao: "1994-08-02"
+data: "1994-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. RONALDO JOSE DE SOUZA das funcoes de liquidante da GRANDE RIO S.A. CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS - Em Liquidacao Extrajudicial, com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=64"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-02"
 ementa: "I - dispensar o Sr. RONALDO JOSE DE SOUZA das funcoes de liquidante da GRANDE RIO S.A. CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS - Em Liquidacao Extrajudicial, com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=64"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000064
 

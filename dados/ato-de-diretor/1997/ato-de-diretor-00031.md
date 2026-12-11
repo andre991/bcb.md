@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-31"
+id: "bcb:ato-de-diretor:31"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "31"
 titulo: "ATO-DE-DIRETOR N. 000031"
-data_publicacao: "1997-03-17"
+data: "1997-03-17"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. WALDEMIRO LAZARO MENDES FERREIRA da funcao de Presidente da Comissao nomeada para proceder a inquerito no BANCO INTERUNION S.A. (CGC n. 33.861.907/0001-02) e na INTERUNION S.A. CORRETORA DE TITULOS, VALORES E CAMBIO (CGC n. 29.621.281/0001-81), ambas em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ), mantendo-o como membro daquela Comissao;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=31"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-03-17"
 ementa: "I - dispensar o Sr. WALDEMIRO LAZARO MENDES FERREIRA da funcao de Presidente da Comissao nomeada para proceder a inquerito no BANCO INTERUNION S.A. (CGC n. 33.861.907/0001-02) e na INTERUNION S.A. CORRETORA DE TITULOS, VALORES E CAMBIO (CGC n. 29.621.281/0001-81), ambas em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ), mantendo-o como membro daquela Comissao;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=31"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000031
 

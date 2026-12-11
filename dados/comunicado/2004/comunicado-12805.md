@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12805"
+id: "bcb:comunicado:12805"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12805"
 titulo: "COMUNICADO N. 012805"
-data_publicacao: "2004-12-23"
+data: "2004-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a revogação do Comunicado 11.471, de 2003."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12805"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-23"
 ementa: "Comunica a revogação do Comunicado 11.471, de 2003."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12805"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012805
 

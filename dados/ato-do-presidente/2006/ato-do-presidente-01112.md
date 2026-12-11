@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1112"
+id: "bcb:ato-do-presidente:1112"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1112"
 titulo: "ATO-PRESI N. 001112"
-data_publicacao: "2006-02-02"
+data: "2006-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 1.085, de 09.12.2004, publicado no Diário Oficial da União de 10.12.2004, a CONSLAR ADMINISTRAÇÃO DE CONSÓRCIOS S/C LTDA. (CNPJ 32.601.460/0001-61), com sede em Salvador (BA);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1112"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-02-02"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 1.085, de 09.12.2004, publicado no Diário Oficial da União de 10.12.2004, a CONSLAR ADMINISTRAÇÃO DE CONSÓRCIOS S/C LTDA. (CNPJ 32.601.460/0001-61), com sede em Salvador (BA);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1112"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001112
 

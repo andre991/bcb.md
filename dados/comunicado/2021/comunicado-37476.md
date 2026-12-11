@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37476"
+id: "bcb:comunicado:37476"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37476"
 titulo: "Comunicado N° 37.476"
-data_publicacao: "2021-08-02"
+data: "2021-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições de pagamento"
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37476"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-08-02"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições de pagamento"
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37476"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.476
 

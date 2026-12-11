@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43022"
+id: "bcb:comunicado:43022"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43022"
 titulo: "Comunicado N° 43.022"
-data_publicacao: "2025-04-01"
+data: "2025-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43022"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-04-01"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43022"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.022
 

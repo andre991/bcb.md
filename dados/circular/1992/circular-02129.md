@@ -1,15 +1,20 @@
 ---
-id: "circular-2129"
+id: "bcb:circular:2129"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2129"
 titulo: "Circular Nº 2.129"
-data_publicacao: "1992-01-30"
+data: "1992-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE ACERCA DA NEGOCIAÇÃO DE QUOTAS DOS FUNDOS MÚTUOS DE RENDA FIXA COM APLICAÇÕES EM CÉDULAS DE CRÉDITO RURAL, INDUSTRIAL E COMERCIAL, REGULAMENTADOS PELA CIRCULAR Nº 2.076, DE 07.11.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2129"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-30"
 ementa: "DISPÕE ACERCA DA NEGOCIAÇÃO DE QUOTAS DOS FUNDOS MÚTUOS DE RENDA FIXA COM APLICAÇÕES EM CÉDULAS DE CRÉDITO RURAL, INDUSTRIAL E COMERCIAL, REGULAMENTADOS PELA CIRCULAR Nº 2.076, DE 07.11.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2129"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.129
 

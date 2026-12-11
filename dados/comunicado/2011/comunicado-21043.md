@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21043"
+id: "bcb:comunicado:21043"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21043"
 titulo: "COMUNICADO N. 021043"
-data_publicacao: "2011-05-12"
+data: "2011-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Mercedes- Benz do Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21043"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-05-12"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Mercedes- Benz do Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21043"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021043
 

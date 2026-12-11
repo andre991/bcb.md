@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4465"
+id: "bcb:resolucao:4465"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4465"
 titulo: "Resolução N° 4.465"
-data_publicacao: "2016-02-25"
+data: "2016-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.395, de 30 de dezembro de 2014, que define os encargos financeiros e o bônus de adimplência das operações realizadas com recursos dos Fundos Constitucionais de Financiamento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4465"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-02-25"
 ementa: "Altera a Resolução nº 4.395, de 30 de dezembro de 2014, que define os encargos financeiros e o bônus de adimplência das operações realizadas com recursos dos Fundos Constitucionais de Financiamento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4465"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.465
 

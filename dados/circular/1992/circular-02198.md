@@ -1,15 +1,20 @@
 ---
-id: "circular-2198"
+id: "bcb:circular:2198"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2198"
 titulo: "Circular Nº 2.198"
-data_publicacao: "1992-07-08"
+data: "1992-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "GRUPOS DE CONSÓRCIO REFERENCIADOS EM MOTOCICLETAS - PRORROGA PRAZO PARA A CONCESSAO DE COTAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2198"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-07-08"
 ementa: "GRUPOS DE CONSÓRCIO REFERENCIADOS EM MOTOCICLETAS - PRORROGA PRAZO PARA A CONCESSAO DE COTAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2198"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.198
 

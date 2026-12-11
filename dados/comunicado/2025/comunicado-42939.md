@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42939"
+id: "bcb:comunicado:42939"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42939"
 titulo: "Comunicado N° 42.939"
-data_publicacao: "2025-03-13"
+data: "2025-03-13"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração dos procedimentos e prazos para a versão 5.10, ordinária, do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42939"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-03-13"
 ementa: "Comunica a alteração dos procedimentos e prazos para a versão 5.10, ordinária, do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42939"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.939
 

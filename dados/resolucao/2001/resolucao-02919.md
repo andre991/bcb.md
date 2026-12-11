@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2919"
+id: "bcb:resolucao:2919"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2919"
 titulo: "Resolução Nº 2.919"
-data_publicacao: "2001-12-26"
+data: "2001-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre alterações nas condições aplicáveis às operações renegociadas ao amparo das Resoluções 2.238, de 1996, 2.471, de 1998 e 2.666, de 1999, em função do disposto na Medida Provisória 9, de 31 de outubro de 2001, e na Medida Provisória 15, de 21 de dezembro de 2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2919"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-12-26"
 ementa: "Dispõe sobre alterações nas condições aplicáveis às operações renegociadas ao amparo das Resoluções 2.238, de 1996, 2.471, de 1998 e 2.666, de 1999, em função do disposto na Medida Provisória 9, de 31 de outubro de 2001, e na Medida Provisória 15, de 21 de dezembro de 2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2919"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.919
 

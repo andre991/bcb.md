@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-744"
+id: "bcb:carta-circular:744"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "744"
 titulo: "Carta Circular Nº 744"
-data_publicacao: "1982-04-14"
+data: "1982-04-14"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o MNI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=744"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-04-14"
 ementa: "Altera o MNI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=744"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 744
 

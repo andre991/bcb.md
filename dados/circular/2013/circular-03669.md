@@ -1,15 +1,20 @@
 ---
-id: "circular-3669"
+id: "bcb:circular:3669"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3669"
 titulo: "Circular Nº 3.669"
-data_publicacao: "2013-10-02"
+data: "2013-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para elaboração e remessa do Balancete Combinado do Sistema Cooperativo e elaboração e divulgação do Balanço Combinado do Sistema Cooperativo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3669"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-10-02"
 ementa: "Estabelece procedimentos para elaboração e remessa do Balancete Combinado do Sistema Cooperativo e elaboração e divulgação do Balanço Combinado do Sistema Cooperativo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3669"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.669
 

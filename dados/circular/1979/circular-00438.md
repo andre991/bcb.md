@@ -1,15 +1,20 @@
 ---
-id: "circular-438"
+id: "bcb:circular:438"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "438"
 titulo: "Circular Nº 438"
-data_publicacao: "1979-06-13"
+data: "1979-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "ENTIDADES DA AREA DE MERCADO DE CAPITAIS - CRITERIOS DE APROPRIACAO DE RECEITAS E DESPESAS PRORROGACAO DO PRAZO DE ADAPTACAO DAS ENTIDADES DA AREA DE MERCADO DE CAPITAIS AOS NOVOS PLANOS CONTABEIS (CODAM, COFIN, CODIS, COBIN)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=438"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-06-13"
 ementa: "ENTIDADES DA AREA DE MERCADO DE CAPITAIS - CRITERIOS DE APROPRIACAO DE RECEITAS E DESPESAS PRORROGACAO DO PRAZO DE ADAPTACAO DAS ENTIDADES DA AREA DE MERCADO DE CAPITAIS AOS NOVOS PLANOS CONTABEIS (CODAM, COFIN, CODIS, COBIN)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=438"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 438
 

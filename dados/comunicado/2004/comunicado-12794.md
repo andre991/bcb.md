@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12794"
+id: "bcb:comunicado:12794"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12794"
 titulo: "COMUNICADO N. 012794"
-data_publicacao: "2004-12-22"
+data: "2004-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento do Bank Of America - Brasil S/A (Banco de Investimento)"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12794"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-22"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento do Bank Of America - Brasil S/A (Banco de Investimento)"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12794"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012794
 

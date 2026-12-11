@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29693"
+id: "bcb:comunicado:29693"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29693"
 titulo: "Comunicado N° 29.693"
-data_publicacao: "2016-07-11"
+data: "2016-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Regional de Desenvolvimento do Extremo Sul (BRDE)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29693"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-07-11"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Regional de Desenvolvimento do Extremo Sul (BRDE)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29693"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.693
 

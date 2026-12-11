@@ -1,15 +1,20 @@
 ---
-id: "circular-81"
+id: "bcb:circular:81"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "81"
 titulo: "Circular Nº 81"
-data_publicacao: "1967-03-14"
+data: "1967-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "EXCLUSAO DA INCIDENCIA DO \"IOF - IMPOSTO SOBRE OPERACOES FINANCEIRAS\" SOBRE A PARCELA CORRESPONDENTE A \"CORRECAO MONETARIA\" E OUTROS ONUS, NAS TRANSACOES REALIZADAS ENTRE 01/01/67, INCLUSIVE, E A DATA DA EXPEDICAO DA CIRCULAR 74, DE 10/02/67."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=81"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-03-14"
 ementa: "EXCLUSAO DA INCIDENCIA DO \"IOF - IMPOSTO SOBRE OPERACOES FINANCEIRAS\" SOBRE A PARCELA CORRESPONDENTE A \"CORRECAO MONETARIA\" E OUTROS ONUS, NAS TRANSACOES REALIZADAS ENTRE 01/01/67, INCLUSIVE, E A DATA DA EXPEDICAO DA CIRCULAR 74, DE 10/02/67."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=81"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 81
 

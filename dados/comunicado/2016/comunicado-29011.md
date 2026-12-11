@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29011"
+id: "bcb:comunicado:29011"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29011"
 titulo: "Comunicado N° 29.011"
-data_publicacao: "2016-01-19"
+data: "2016-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Jatai e Região Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29011"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-01-19"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Jatai e Região Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29011"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.011
 

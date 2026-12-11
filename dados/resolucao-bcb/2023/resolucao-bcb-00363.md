@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-363"
+id: "bcb:resolucao-bcb:363"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "363"
 titulo: "Resolução BCB N° 363"
-data_publicacao: "2023-12-14"
+data: "2023-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "Altera circulares e resoluções BCB que estabelecem procedimentos para cálculo das parcelas do montante de ativos ponderados pelo risco (RWA) para o risco de crédito, o risco operacional e os riscos associados a serviço de pagamentos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=363"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-12-14"
 ementa: "Altera circulares e resoluções BCB que estabelecem procedimentos para cálculo das parcelas do montante de ativos ponderados pelo risco (RWA) para o risco de crédito, o risco operacional e os riscos associados a serviço de pagamentos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=363"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 363
 

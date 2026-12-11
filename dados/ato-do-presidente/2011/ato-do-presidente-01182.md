@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1182"
+id: "bcb:ato-do-presidente:1182"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1182"
 titulo: "ATO-PRESI N. 001182"
-data_publicacao: "2011-03-04"
+data: "2011-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da ATRIUM S/A DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS (CNPJ 62.122.718/0001- 08), com sede na cidade de São Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1182"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-04"
 ementa: "I - decretar a liquidação extrajudicial da ATRIUM S/A DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS (CNPJ 62.122.718/0001- 08), com sede na cidade de São Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1182"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001182
 

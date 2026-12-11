@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3949"
+id: "bcb:carta-circular:3949"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3949"
 titulo: "Carta Circular N° 3.949"
-data_publicacao: "2019-04-30"
+data: "2019-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga esclarecimentos e modelos relativos à instrução de pedido de autorização de arranjos de pagamento integrantes do Sistema de Pagamentos Brasileiro (SPB), nos termos da Circular nº 3.682, de 4 de novembro de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3949"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-30"
 ementa: "Divulga esclarecimentos e modelos relativos à instrução de pedido de autorização de arranjos de pagamento integrantes do Sistema de Pagamentos Brasileiro (SPB), nos termos da Circular nº 3.682, de 4 de novembro de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3949"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.949
 

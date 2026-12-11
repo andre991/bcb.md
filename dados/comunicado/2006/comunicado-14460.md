@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14460"
+id: "bcb:comunicado:14460"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14460"
 titulo: "COMUNICADO N. 014460"
-data_publicacao: "2006-05-03"
+data: "2006-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente ao cargo de direção no Banco ABN AMRO Real S.A., Banco Sudameris Brasil S.A.,Banco Comercial e de Investimento Sudameris S.A., Banco Sudameris de Investimento S.A., Sudameris Distribuidora de Títulos e Valores Mobiliários S.A.e ABN AMRO Asset Management Distribuidora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14460"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-05-03"
 ementa: "Divulga Declaração de Propósito de pretendente ao cargo de direção no Banco ABN AMRO Real S.A., Banco Sudameris Brasil S.A.,Banco Comercial e de Investimento Sudameris S.A., Banco Sudameris de Investimento S.A., Sudameris Distribuidora de Títulos e Valores Mobiliários S.A.e ABN AMRO Asset Management Distribuidora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14460"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014460
 

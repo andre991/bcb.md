@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36355"
+id: "bcb:comunicado:36355"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36355"
 titulo: "Comunicado N° 36.355"
-data_publicacao: "2020-11-05"
+data: "2020-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 4 de novembro de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36355"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-05"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 4 de novembro de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36355"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.355
 

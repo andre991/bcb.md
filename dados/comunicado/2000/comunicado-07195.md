@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7195"
+id: "bcb:comunicado:7195"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7195"
 titulo: "COMUNICADO N. 007195"
-data_publicacao: "2000-01-04"
+data: "2000-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A ATUACAO DO BANCO CENTRAL DO BRASIL NO MERCADO DE CAMBIO EM 4 DE JANEIRO DE 2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7195"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-01-04"
 ementa: "DIVULGA A ATUACAO DO BANCO CENTRAL DO BRASIL NO MERCADO DE CAMBIO EM 4 DE JANEIRO DE 2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7195"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007195
 

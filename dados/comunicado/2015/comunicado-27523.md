@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27523"
+id: "bcb:comunicado:27523"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27523"
 titulo: "Comunicado Nº 27.523"
-data_publicacao: "2015-03-24"
+data: "2015-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a não renovação do programa de leilões de swap cambial e de venda de dólares com compromisso de recompra estabelecido pelo Comunicado nº 27.023, de 30 de dezembro de 2014."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27523"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-24"
 ementa: "Comunica a não renovação do programa de leilões de swap cambial e de venda de dólares com compromisso de recompra estabelecido pelo Comunicado nº 27.023, de 30 de dezembro de 2014."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27523"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.523
 

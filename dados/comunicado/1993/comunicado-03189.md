@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3189"
+id: "bcb:comunicado:3189"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3189"
 titulo: "COMUNICADO N. 003189"
-data_publicacao: "1993-02-08"
+data: "1993-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA O DIA 09 DE FEVEREIRO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3189"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-02-08"
 ementa: "FIXA A TRD PARA O DIA 09 DE FEVEREIRO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3189"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003189
 

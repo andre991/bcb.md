@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-989"
+id: "bcb:ato-do-presidente:989"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "989"
 titulo: "ATO-PRESI N. 000989"
-data_publicacao: "2002-10-24"
+data: "2002-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetido, pelo Ato PRESI 916, de 28.03.2001, publicado no Diário Oficial da União de 29.03.2001, o BANCO INTERPART S.A. (CNPJ 59.531.103/0001-20), com sede em São Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=989"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-24"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetido, pelo Ato PRESI 916, de 28.03.2001, publicado no Diário Oficial da União de 29.03.2001, o BANCO INTERPART S.A. (CNPJ 59.531.103/0001-20), com sede em São Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=989"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000989
 

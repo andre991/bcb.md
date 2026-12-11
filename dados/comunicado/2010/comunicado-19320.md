@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19320"
+id: "bcb:comunicado:19320"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19320"
 titulo: "COMUNICADO N. 019320"
-data_publicacao: "2010-02-02"
+data: "2010-02-02"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19320"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-02-02"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19320"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019320
 

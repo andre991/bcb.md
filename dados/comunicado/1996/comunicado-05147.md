@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5147"
+id: "bcb:comunicado:5147"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5147"
 titulo: "COMUNICADO N. 005147"
-data_publicacao: "1996-05-31"
+data: "1996-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica, as Instituicoes Finan- ceiras e Bolsas de Valores, a in- cidencia de indisponibilidade so- bre os bens de ex-administrador do BANCO GNPP S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5147"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-05-31"
 ementa: "Comunica, as Instituicoes Finan- ceiras e Bolsas de Valores, a in- cidencia de indisponibilidade so- bre os bens de ex-administrador do BANCO GNPP S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5147"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005147
 

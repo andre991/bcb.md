@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3003"
+id: "bcb:resolucao:3003"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3003"
 titulo: "Resolução Nº 3.003"
-data_publicacao: "2002-07-24"
+data: "2002-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre alterações nas condições aplicáveis ao alongamento de dívidas amparadas em recursos do Fundo de Defesa da Economia Cafeeira (Funcafé) e sobre os prazos de vencimento dos financiamentos de lavouras de café, amparados em recursos do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3003"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-24"
 ementa: "Dispõe sobre alterações nas condições aplicáveis ao alongamento de dívidas amparadas em recursos do Fundo de Defesa da Economia Cafeeira (Funcafé) e sobre os prazos de vencimento dos financiamentos de lavouras de café, amparados em recursos do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3003"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.003
 

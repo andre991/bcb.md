@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4331"
+id: "bcb:resolucao:4331"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4331"
 titulo: "Resolução Nº 4.331"
-data_publicacao: "2014-05-26"
+data: "2014-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o funcionamento do Sistema de Pagamentos em Moeda Local (SML) e estabelece diretrizes para regulamentação de convênios bilaterais entre participantes do referido sistema celebrados no âmbito do Mercosul."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4331"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-05-26"
 ementa: "Dispõe sobre o funcionamento do Sistema de Pagamentos em Moeda Local (SML) e estabelece diretrizes para regulamentação de convênios bilaterais entre participantes do referido sistema celebrados no âmbito do Mercosul."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4331"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.331
 

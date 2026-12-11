@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12901"
+id: "bcb:comunicado:12901"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12901"
 titulo: "COMUNICADO N. 012901"
-data_publicacao: "2005-01-20"
+data: "2005-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição do Banco Moneo S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12901"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-01-20"
 ementa: "Divulga Declaração de Propósito de constituição do Banco Moneo S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12901"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012901
 

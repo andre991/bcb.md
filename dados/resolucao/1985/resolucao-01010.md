@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1010"
+id: "bcb:resolucao:1010"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1010"
 titulo: "Resolução Nº 1.010"
-data_publicacao: "1985-05-02"
+data: "1985-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "ENDIVIDAMENTO PUBLICO - PROPOSTA DE ALTERACAO DA RESOLUCAO 991, DE 13/12/84 - REVOGACAO DA CIRCULAR 910, DE 16/01/85 E DA RESOLUCAO 991, DE 13/12/84."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1010"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-05-02"
 ementa: "ENDIVIDAMENTO PUBLICO - PROPOSTA DE ALTERACAO DA RESOLUCAO 991, DE 13/12/84 - REVOGACAO DA CIRCULAR 910, DE 16/01/85 E DA RESOLUCAO 991, DE 13/12/84."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1010"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.010
 

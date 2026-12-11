@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12085"
+id: "bcb:comunicado:12085"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12085"
 titulo: "COMUNICADO N. 012085"
-data_publicacao: "2004-04-27"
+data: "2004-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a integrar o grupo de controle societário do Unyama Consórcio União de Revendedores de Motocicletas Ltda. S/C"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12085"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-04-27"
 ementa: "Divulga Declaração de Propósito de pretendente a integrar o grupo de controle societário do Unyama Consórcio União de Revendedores de Motocicletas Ltda. S/C"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12085"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012085
 

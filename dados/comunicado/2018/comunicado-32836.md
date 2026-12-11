@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32836"
+id: "bcb:comunicado:32836"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32836"
 titulo: "Comunicado N° 32.836"
-data_publicacao: "2018-11-30"
+data: "2018-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os componentes prefixados da Taxa de Juros dos Fundos Constitucionais (TFC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32836"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-11-30"
 ementa: "Divulga os componentes prefixados da Taxa de Juros dos Fundos Constitucionais (TFC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32836"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.836
 

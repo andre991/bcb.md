@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-469"
+id: "bcb:resolucao-bcb:469"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "469"
 titulo: "Resolução BCB N° 469"
-data_publicacao: "2025-04-30"
+data: "2025-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento anexo à Resolução BCB nº 304, de 20 de março de 2023, com o objetivo de permitir que as câmaras e os prestadores de serviços de compensação e de liquidação aceitem o aporte de garantias no exterior de investidores residentes."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=469"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-04-30"
 ementa: "Altera o Regulamento anexo à Resolução BCB nº 304, de 20 de março de 2023, com o objetivo de permitir que as câmaras e os prestadores de serviços de compensação e de liquidação aceitem o aporte de garantias no exterior de investidores residentes."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=469"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 469
 

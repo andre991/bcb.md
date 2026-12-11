@@ -1,15 +1,20 @@
 ---
-id: "circular-1420"
+id: "bcb:circular:1420"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1420"
 titulo: "Circular Nº 1.420"
-data_publicacao: "1989-01-16"
+data: "1989-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece que poderão ser atualizadas por índice de preços, livremente pactuado entre as partes, as operações realizadas no mercado financeiro com prazo superior a noventa dias, na forma que indica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1420"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-01-16"
 ementa: "Estabelece que poderão ser atualizadas por índice de preços, livremente pactuado entre as partes, as operações realizadas no mercado financeiro com prazo superior a noventa dias, na forma que indica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1420"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.420
 

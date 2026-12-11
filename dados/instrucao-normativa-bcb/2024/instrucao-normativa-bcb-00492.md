@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-492"
+id: "bcb:instrucao-normativa-bcb:492"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "492"
 titulo: "Instrução Normativa BCB N° 492"
-data_publicacao: "2024-07-24"
+data: "2024-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o MCR Documento 2 - Comunicação de Perdas (COP), o MCR Documento 3 - Relatório de Comprovação de Perdas (RCP) e o MCR Documento 4 - Súmula de Julgamento e de Revisão do Pedido de Cobertura, do Manual de Crédito Rural (MCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=492"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-07-24"
 ementa: "Altera o MCR Documento 2 - Comunicação de Perdas (COP), o MCR Documento 3 - Relatório de Comprovação de Perdas (RCP) e o MCR Documento 4 - Súmula de Julgamento e de Revisão do Pedido de Cobertura, do Manual de Crédito Rural (MCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=492"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 492
 

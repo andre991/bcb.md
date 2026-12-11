@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3123"
+id: "bcb:resolucao:3123"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3123"
 titulo: "Resolução Nº 3.123"
-data_publicacao: "2003-09-25"
+data: "2003-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre alterações no Regulamento do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3123"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-09-25"
 ementa: "Dispõe sobre alterações no Regulamento do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3123"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.123
 

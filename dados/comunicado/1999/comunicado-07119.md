@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7119"
+id: "bcb:comunicado:7119"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7119"
 titulo: "COMUNICADO N. 007119"
-data_publicacao: "1999-12-06"
+data: "1999-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao de autoridade judiciaria referente a ex- administradores da Carvalho & Carvalho Corretora de Titulos e Valores Mobiliarios S/A _ Em Liquidacao Ordinaria."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7119"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-06"
 ementa: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao de autoridade judiciaria referente a ex- administradores da Carvalho & Carvalho Corretora de Titulos e Valores Mobiliarios S/A _ Em Liquidacao Ordinaria."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7119"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007119
 

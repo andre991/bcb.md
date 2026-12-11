@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19408"
+id: "bcb:comunicado:19408"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19408"
 titulo: "COMUNICADO N. 019408"
-data_publicacao: "2010-03-04"
+data: "2010-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa GOL INVEST - Distribuidora de Títulos e Valores Mobiliários Ltda. e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19408"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-04"
 ementa: "Divulga Declaração de Propósito de constituição da empresa GOL INVEST - Distribuidora de Títulos e Valores Mobiliários Ltda. e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19408"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019408
 

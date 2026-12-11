@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1723"
+id: "bcb:resolucao:1723"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1723"
 titulo: "Resolução Nº 1.723"
-data_publicacao: "1990-06-27"
+data: "1990-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a emissão e notas promissórias, como valor mobiliário, pelas sociedades por ações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1723"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-06-27"
 ementa: "Autoriza a emissão e notas promissórias, como valor mobiliário, pelas sociedades por ações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1723"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.723
 

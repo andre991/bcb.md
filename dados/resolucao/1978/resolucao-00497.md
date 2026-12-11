@@ -1,15 +1,20 @@
 ---
-id: "resolucao-497"
+id: "bcb:resolucao:497"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "497"
 titulo: "Resolução Nº 497"
-data_publicacao: "1978-11-22"
+data: "1978-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "NOVO SISTEMA DE LIBERACAO DO CONTRAVALOR EM CRUZEIROS DE EMPRESTIMOS EXTERNOS - OS DEPOSITOS QUE VENHAM A SER CONSTITUIDOS, NOS TERMOS DA RESOLUCAO 479, DE 20/06/78, SERAO DISPONIVEIS DE ACORDO COM O CRONOGRAMA ESTABELECIDO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=497"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-11-22"
 ementa: "NOVO SISTEMA DE LIBERACAO DO CONTRAVALOR EM CRUZEIROS DE EMPRESTIMOS EXTERNOS - OS DEPOSITOS QUE VENHAM A SER CONSTITUIDOS, NOS TERMOS DA RESOLUCAO 479, DE 20/06/78, SERAO DISPONIVEIS DE ACORDO COM O CRONOGRAMA ESTABELECIDO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=497"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 497
 

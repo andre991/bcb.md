@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2438"
+id: "bcb:comunicado:2438"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2438"
 titulo: "COMUNICADO N. 002438"
-data_publicacao: "1991-06-27"
+data: "1991-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE A RESPEITO DO DISPOSTO NO ART. 1. DA CIRCULAR N. 1.978, 26.06.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2438"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-27"
 ementa: "ESCLARECE A RESPEITO DO DISPOSTO NO ART. 1. DA CIRCULAR N. 1.978, 26.06.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2438"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002438
 

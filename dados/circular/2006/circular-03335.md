@@ -1,15 +1,20 @@
 ---
-id: "circular-3335"
+id: "bcb:circular:3335"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3335"
 titulo: "Circular Nº 3.335"
-data_publicacao: "2006-12-14"
+data: "2006-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "Institui a Transferência Especial de Crédito, dispõe sobre sua liquidação interbancária e sobre a liquidação interbancária da Transferência Eletrônica Disponível e do Documento de Crédito, bem como sobre o momento do crédito dos recursos na conta do beneficiário."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3335"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-12-14"
 ementa: "Institui a Transferência Especial de Crédito, dispõe sobre sua liquidação interbancária e sobre a liquidação interbancária da Transferência Eletrônica Disponível e do Documento de Crédito, bem como sobre o momento do crédito dos recursos na conta do beneficiário."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3335"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.335
 

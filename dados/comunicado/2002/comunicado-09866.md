@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9866"
+id: "bcb:comunicado:9866"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9866"
 titulo: "COMUNICADO N. 009866"
-data_publicacao: "2002-08-07"
+data: "2002-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores retificação de endereço de administradora de consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9866"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-07"
 ementa: "Comunica às instituições financeiras e bolsas de valores retificação de endereço de administradora de consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9866"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009866
 

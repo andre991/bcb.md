@@ -1,15 +1,20 @@
 ---
-id: "circular-1846"
+id: "bcb:circular:1846"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1846"
 titulo: "Circular Nº 1.846"
-data_publicacao: "1990-11-20"
+data: "1990-11-20"
 orgao: "Banco Central do Brasil"
+resumo: "Regula a cessão de direitos de crédito, de que sejam titulares exportadores brasileiros, gerados em contratos de vendas de bens e serviços para o exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1846"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-20"
 ementa: "Regula a cessão de direitos de crédito, de que sejam titulares exportadores brasileiros, gerados em contratos de vendas de bens e serviços para o exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1846"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.846
 

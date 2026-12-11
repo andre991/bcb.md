@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26163"
+id: "bcb:comunicado:26163"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26163"
 titulo: "Comunicado Nº 26.163"
-data_publicacao: "2014-07-18"
+data: "2014-07-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão da Região de Guaranésia Ltda. - SICOOB RURALCREDI."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26163"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-07-18"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão da Região de Guaranésia Ltda. - SICOOB RURALCREDI."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26163"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.163
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1578"
+id: "bcb:circular:1578"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1578"
 titulo: "Circular Nº 1.578"
-data_publicacao: "1990-02-12"
+data: "1990-02-12"
 orgao: "Banco Central do Brasil"
+resumo: "ARBITRAGEM INTERNACIONAL DE OURO - EXPORTACAO DE JOIAS, GEMAS E ARTEFATOS DE OURO E PEDRAS PRECIOSAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1578"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-02-12"
 ementa: "ARBITRAGEM INTERNACIONAL DE OURO - EXPORTACAO DE JOIAS, GEMAS E ARTEFATOS DE OURO E PEDRAS PRECIOSAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1578"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.578
 

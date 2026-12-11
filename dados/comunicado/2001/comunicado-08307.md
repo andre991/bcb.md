@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8307"
+id: "bcb:comunicado:8307"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8307"
 titulo: "COMUNICADO N. 008307"
-data_publicacao: "2001-03-28"
+data: "2001-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as instituicoes financeiras e bolsas de valores a decretacao da liqui- dacao extrajudicial das empresas Banco Araucaria S.A. e Araucaria Corretora de Cambio, Titulos e Valores Mobiliarios S.A., a nomeacao do respectivo liquidan- te e a incidencia de indisponibilidade sobre os bens dos controladores e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8307"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-28"
 ementa: "Comunica as instituicoes financeiras e bolsas de valores a decretacao da liqui- dacao extrajudicial das empresas Banco Araucaria S.A. e Araucaria Corretora de Cambio, Titulos e Valores Mobiliarios S.A., a nomeacao do respectivo liquidan- te e a incidencia de indisponibilidade sobre os bens dos controladores e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8307"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008307
 

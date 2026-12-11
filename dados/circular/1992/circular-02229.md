@@ -1,15 +1,20 @@
 ---
-id: "circular-2229"
+id: "bcb:circular:2229"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2229"
 titulo: "Circular Nº 2.229"
-data_publicacao: "1992-09-23"
+data: "1992-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA CRITÉRIO PARA FINS DE COBRANÇA DE CUSTOS/PENAS SOBRE DEFICIÊNCIAS NA CONTA \"RESERVAS BANCÁRIAS\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2229"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-23"
 ementa: "ALTERA CRITÉRIO PARA FINS DE COBRANÇA DE CUSTOS/PENAS SOBRE DEFICIÊNCIAS NA CONTA \"RESERVAS BANCÁRIAS\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2229"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.229
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1933"
+id: "bcb:circular:1933"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1933"
 titulo: "Circular Nº 1.933"
-data_publicacao: "1991-04-10"
+data: "1991-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "DILATA HORÁRIO DE EXPEDIENTE PARA QUITAÇÃO DE FINANCIAMENTOS HABITACIONAIS FIRMADOS NO ÂMBITO DO SISTEMA FINANCEIRO DA HABITAÇÃO (SFH)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1933"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-10"
 ementa: "DILATA HORÁRIO DE EXPEDIENTE PARA QUITAÇÃO DE FINANCIAMENTOS HABITACIONAIS FIRMADOS NO ÂMBITO DO SISTEMA FINANCEIRO DA HABITAÇÃO (SFH)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1933"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.933
 

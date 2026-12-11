@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7557"
+id: "bcb:comunicado:7557"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7557"
 titulo: "COMUNICADO N. 007557"
-data_publicacao: "2000-05-19"
+data: "2000-05-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao no Banco Paulista S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7557"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-05-19"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao no Banco Paulista S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7557"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007557
 

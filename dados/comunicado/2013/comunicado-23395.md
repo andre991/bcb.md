@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23395"
+id: "bcb:comunicado:23395"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23395"
 titulo: "Comunicado Nº 23.395"
-data_publicacao: "2013-01-22"
+data: "2013-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Foco Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23395"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-22"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Foco Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23395"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.395
 

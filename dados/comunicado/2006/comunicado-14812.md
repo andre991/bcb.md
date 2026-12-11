@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14812"
+id: "bcb:comunicado:14812"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14812"
 titulo: "COMUNICADO N. 014812"
-data_publicacao: "2006-08-28"
+data: "2006-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 25 de agosto de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14812"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-08-28"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 25 de agosto de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14812"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014812
 

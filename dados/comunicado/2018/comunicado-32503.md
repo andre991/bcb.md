@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32503"
+id: "bcb:comunicado:32503"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32503"
 titulo: "Comunicado N° 32.503"
-data_publicacao: "2018-09-03"
+data: "2018-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32503"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-09-03"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32503"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.503
 

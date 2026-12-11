@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3002"
+id: "bcb:carta-circular:3002"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3002"
 titulo: "Carta Circular Nº 3.002"
-data_publicacao: "2002-04-15"
+data: "2002-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos quanto à prestação de informações relativas aos recolhimentos compulsórios, aos encaixes obrigatórios e ao direcionamento obrigatório de recursos de poupança."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3002"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-15"
 ementa: "Divulga procedimentos quanto à prestação de informações relativas aos recolhimentos compulsórios, aos encaixes obrigatórios e ao direcionamento obrigatório de recursos de poupança."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3002"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.002
 

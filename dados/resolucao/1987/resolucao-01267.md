@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1267"
+id: "bcb:resolucao:1267"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1267"
 titulo: "Resolução Nº 1.267"
-data_publicacao: "1987-03-11"
+data: "1987-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "MEDIDAS ESPECIAIS DE APOIO AOS PRODUTORES RURAIS PREJUDICADOS PELA ESTIAGEM QUE ESTA OCORRENDO NO NORDESTE, NORTE DE MINAS GERAIS E VALE DO JEQUITINHONHA (MG) - PRORROGACAO DOS SALDOS DEVEDORES DE CREDITOS RURAIS DE CUSTEIO AGRICOLA - SAFRA 1986 1987 - ANEXA RELACAO DE MUNICIPIOS DECRETADOS EM ESTADO DE EMERGENCIA EM DECORRENCIA DA SECA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1267"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-11"
 ementa: "MEDIDAS ESPECIAIS DE APOIO AOS PRODUTORES RURAIS PREJUDICADOS PELA ESTIAGEM QUE ESTA OCORRENDO NO NORDESTE, NORTE DE MINAS GERAIS E VALE DO JEQUITINHONHA (MG) - PRORROGACAO DOS SALDOS DEVEDORES DE CREDITOS RURAIS DE CUSTEIO AGRICOLA - SAFRA 1986 1987 - ANEXA RELACAO DE MUNICIPIOS DECRETADOS EM ESTADO DE EMERGENCIA EM DECORRENCIA DA SECA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1267"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.267
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20645"
+id: "bcb:comunicado:20645"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20645"
 titulo: "COMUNICADO N. 020645"
-data_publicacao: "2011-02-24"
+data: "2011-02-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Caixa Estadual S.A. - Agência de Fomento/RS (CaixaRS)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20645"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-24"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Caixa Estadual S.A. - Agência de Fomento/RS (CaixaRS)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20645"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020645
 

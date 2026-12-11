@@ -1,15 +1,20 @@
 ---
-id: "circular-2184"
+id: "bcb:circular:2184"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2184"
 titulo: "Circular Nº 2.184"
-data_publicacao: "1992-06-11"
+data: "1992-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE METODOLOGIA DE CÁLCULO DE ENCARGOS FINANCEIROS INCIDENTES SOBRE PAGAMENTOS E RESSARCIMENTOS À CONTA DO PROAGRO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2184"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-06-11"
 ementa: "DISPÕE SOBRE METODOLOGIA DE CÁLCULO DE ENCARGOS FINANCEIROS INCIDENTES SOBRE PAGAMENTOS E RESSARCIMENTOS À CONTA DO PROAGRO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2184"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.184
 

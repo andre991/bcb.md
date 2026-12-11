@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19736"
+id: "bcb:comunicado:19736"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19736"
 titulo: "COMUNICADO N. 019736"
-data_publicacao: "2010-05-20"
+data: "2010-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o lançamento de moedas de prata em comemoração à Copa do Mundo da FIFA - África do Sul - 2010."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19736"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-20"
 ementa: "Divulga o lançamento de moedas de prata em comemoração à Copa do Mundo da FIFA - África do Sul - 2010."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19736"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019736
 

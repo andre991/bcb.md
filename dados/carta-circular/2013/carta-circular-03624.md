@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3624"
+id: "bcb:carta-circular:3624"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3624"
 titulo: "Carta Circular Nº 3.624"
-data_publicacao: "2013-12-26"
+data: "2013-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Cria, exclui e altera nomenclatura de rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3624"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-26"
 ementa: "Cria, exclui e altera nomenclatura de rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3624"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.624
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3985"
+id: "bcb:circular:3985"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3985"
 titulo: "Circular N° 3.985"
-data_publicacao: "2020-02-18"
+data: "2020-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece as disposições relacionadas às modalidades e aos critérios de participação no arranjo de pagamentos instantâneos e no Sistema de Pagamentos Instantâneos (SPI) e aos critérios de acesso direto ao Diretório de Identificadores de Contas Transacionais (DICT)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3985"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-02-18"
 ementa: "Estabelece as disposições relacionadas às modalidades e aos critérios de participação no arranjo de pagamentos instantâneos e no Sistema de Pagamentos Instantâneos (SPI) e aos critérios de acesso direto ao Diretório de Identificadores de Contas Transacionais (DICT)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3985"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.985
 

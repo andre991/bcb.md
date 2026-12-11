@@ -1,15 +1,20 @@
 ---
-id: "circular-3355"
+id: "bcb:circular:3355"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3355"
 titulo: "Circular Nº 3.355"
-data_publicacao: "2007-07-11"
+data: "2007-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a amostra de que trata o art. 1º da Resolução 3.354, de 2006, para fins de cálculo da Taxa Básica Financeira (TBF) e da Taxa Referencial (TR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3355"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-07-11"
 ementa: "Divulga a amostra de que trata o art. 1º da Resolução 3.354, de 2006, para fins de cálculo da Taxa Básica Financeira (TBF) e da Taxa Referencial (TR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3355"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.355
 

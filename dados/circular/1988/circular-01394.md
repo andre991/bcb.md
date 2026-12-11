@@ -1,15 +1,20 @@
 ---
-id: "circular-1394"
+id: "bcb:circular:1394"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1394"
 titulo: "Circular Nº 1.394"
-data_publicacao: "1988-12-09"
+data: "1988-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "BANCO MULTIPLO - INSTITUICOES FINANCEIRAS - COMUNICA QUE AS INSTITUICOES ORGANIZADAS SOB A FORMA MULTIPLA NOS TERMOS DA RESOLUCAO 1524, DE 21/09/88, ALEM DA CRIACAO DA CARTEIRA DE INVESTIMENTOS, PODERAO CONTROLAR ADICIONALMENTE E A SEU CRITERIO UM BANCO DE INVESTIMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1394"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-12-09"
 ementa: "BANCO MULTIPLO - INSTITUICOES FINANCEIRAS - COMUNICA QUE AS INSTITUICOES ORGANIZADAS SOB A FORMA MULTIPLA NOS TERMOS DA RESOLUCAO 1524, DE 21/09/88, ALEM DA CRIACAO DA CARTEIRA DE INVESTIMENTOS, PODERAO CONTROLAR ADICIONALMENTE E A SEU CRITERIO UM BANCO DE INVESTIMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1394"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.394
 

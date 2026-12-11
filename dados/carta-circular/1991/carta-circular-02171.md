@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2171"
+id: "bcb:carta-circular:2171"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2171"
 titulo: "Carta Circular Nº 2.171"
-data_publicacao: "1991-05-21"
+data: "1991-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PROCEDIMENTOS PARA INFORMACOES DE DADOS AO BANCO CENTRAL DO BRASIL DE QUE TRATA A CIRCULAR 1854, DE 30/11/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2171"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-21"
 ementa: "ESTABELECE PROCEDIMENTOS PARA INFORMACOES DE DADOS AO BANCO CENTRAL DO BRASIL DE QUE TRATA A CIRCULAR 1854, DE 30/11/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2171"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.171
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-342"
+id: "bcb:ato-de-diretor:342"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "342"
 titulo: "ATO-DE-DIRETOR N. 000342"
-data_publicacao: "2007-03-02"
+data: "2007-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a pedido, a partir desta data, SÉRGIO SALGADO PINHA JUNIOR, carteira de identidade 280.083 - SSP/DF e CPF 296.845.447-15, das funções de liquidante da OBJETIVA - DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA. - Em liquidação extrajudicial - (CNPJ 30.456.180/0001-81), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=342"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-03-02"
 ementa: "I - dispensar, a pedido, a partir desta data, SÉRGIO SALGADO PINHA JUNIOR, carteira de identidade 280.083 - SSP/DF e CPF 296.845.447-15, das funções de liquidante da OBJETIVA - DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA. - Em liquidação extrajudicial - (CNPJ 30.456.180/0001-81), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=342"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000342
 

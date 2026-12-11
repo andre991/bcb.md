@@ -1,15 +1,20 @@
 ---
-id: "circular-314"
+id: "bcb:circular:314"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "314"
 titulo: "Circular Nº 314"
-data_publicacao: "1976-11-01"
+data: "1976-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Introduz, com vigência a partir de 1º/1/1977, alterações na padronização da contabilidade dos estabelecimentos bancários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=314"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-11-01"
 ementa: "Introduz, com vigência a partir de 1º/1/1977, alterações na padronização da contabilidade dos estabelecimentos bancários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=314"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 314
 

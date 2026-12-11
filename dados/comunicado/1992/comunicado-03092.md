@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3092"
+id: "bcb:comunicado:3092"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3092"
 titulo: "COMUNICADO N. 003092"
-data_publicacao: "1992-11-18"
+data: "1992-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "INFORMA SOBRE A DIVULGACAO DOS NUMEROS DE REFERENCIA BACEN A SEREM UTILIZADOS EM OPERACOES DE CREDITO RURAL"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3092"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-11-18"
 ementa: "INFORMA SOBRE A DIVULGACAO DOS NUMEROS DE REFERENCIA BACEN A SEREM UTILIZADOS EM OPERACOES DE CREDITO RURAL"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3092"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003092
 

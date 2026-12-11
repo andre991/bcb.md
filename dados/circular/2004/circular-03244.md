@@ -1,15 +1,20 @@
 ---
-id: "circular-3244"
+id: "bcb:circular:3244"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3244"
 titulo: "Circular Nº 3.244"
-data_publicacao: "2004-06-30"
+data: "2004-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Regula a remessa de informações a consorciados e altera o art. 22 da Circular 2.381, de 1993, que trata do arquivamento de documentos na sede da administradora."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3244"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-06-30"
 ementa: "Regula a remessa de informações a consorciados e altera o art. 22 da Circular 2.381, de 1993, que trata do arquivamento de documentos na sede da administradora."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3244"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.244
 

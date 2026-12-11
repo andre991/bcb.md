@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22182"
+id: "bcb:comunicado:22182"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22182"
 titulo: "Comunicado Nº 22.182"
-data_publicacao: "2012-03-26"
+data: "2012-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap, tendo por objetivo a rolagem do dia 2 de abril de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22182"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-26"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap, tendo por objetivo a rolagem do dia 2 de abril de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22182"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.182
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4046"
+id: "bcb:carta-circular:4046"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4046"
 titulo: "Carta Circular N° 4.046"
-data_publicacao: "2020-05-06"
+data: "2020-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a atualização e para a solicitação de desconstituição de gravames sobre ativos financeiros e valores mobiliários relativos à Linha Temporária Especial de Liquidez via emissão de Letra Financeira com garantia (LTEL-LFG) de que tratam a Resolução nº 4.795, de 2 de abril de 2020, e a Circular nº 3.996, de 6 de abril de 2020."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4046"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-06"
 ementa: "Estabelece procedimentos para a atualização e para a solicitação de desconstituição de gravames sobre ativos financeiros e valores mobiliários relativos à Linha Temporária Especial de Liquidez via emissão de Letra Financeira com garantia (LTEL-LFG) de que tratam a Resolução nº 4.795, de 2 de abril de 2020, e a Circular nº 3.996, de 6 de abril de 2020."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4046"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.046
 

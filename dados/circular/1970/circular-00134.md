@@ -1,15 +1,20 @@
 ---
-id: "circular-134"
+id: "bcb:circular:134"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "134"
 titulo: "Circular Nº 134"
-data_publicacao: "1970-04-28"
+data: "1970-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "NORMAS A SEREM INCLUIDAS NO MANUAL DE CREDITO RURAL - APLICACOES EM CREDITO RURAL. ALTERACOES NOS CAPITULOS I, III E IV DO MANUAL DO CREDITO RURAL. RESOLUCAO 140."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=134"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-04-28"
 ementa: "NORMAS A SEREM INCLUIDAS NO MANUAL DE CREDITO RURAL - APLICACOES EM CREDITO RURAL. ALTERACOES NOS CAPITULOS I, III E IV DO MANUAL DO CREDITO RURAL. RESOLUCAO 140."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=134"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 134
 

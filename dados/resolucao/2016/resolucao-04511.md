@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4511"
+id: "bcb:resolucao:4511"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4511"
 titulo: "Resolução N° 4.511"
-data_publicacao: "2016-07-28"
+data: "2016-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as normas relativas às aplicações em crédito rural, constantes do Capítulo 6 do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4511"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-07-28"
 ementa: "Altera as normas relativas às aplicações em crédito rural, constantes do Capítulo 6 do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4511"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.511
 

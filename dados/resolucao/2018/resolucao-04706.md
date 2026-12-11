@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4706"
+id: "bcb:resolucao:4706"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4706"
 titulo: "Resolução N° 4.706"
-data_publicacao: "2018-12-19"
+data: "2018-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre procedimentos para o registro contábil de remuneração do capital pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, exceto cooperativas de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4706"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-12-19"
 ementa: "Dispõe sobre procedimentos para o registro contábil de remuneração do capital pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, exceto cooperativas de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4706"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.706
 

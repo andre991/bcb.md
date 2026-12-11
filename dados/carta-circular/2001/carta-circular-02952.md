@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2952"
+id: "bcb:carta-circular:2952"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2952"
 titulo: "Carta Circular Nº 2.952"
-data_publicacao: "2001-01-24"
+data: "2001-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o demonstrativo \"SFH - contratos com cobertura do FCVS\", instituído pela Circular nº 2.649, de 27.12.95, destinado a avaliar e acompanhar a dívida vencida e vincenda do Fundo de Compensação de Variações Salariais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2952"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-01-24"
 ementa: "Altera o demonstrativo \"SFH - contratos com cobertura do FCVS\", instituído pela Circular nº 2.649, de 27.12.95, destinado a avaliar e acompanhar a dívida vencida e vincenda do Fundo de Compensação de Variações Salariais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2952"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.952
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19976"
+id: "bcb:comunicado:19976"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19976"
 titulo: "COMUNICADO N. 019976"
-data_publicacao: "2010-07-28"
+data: "2010-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Comerciantes de Confecções de São Sebastião do Paraíso - Sicoob Paraisocred, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19976"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-28"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Comerciantes de Confecções de São Sebastião do Paraíso - Sicoob Paraisocred, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19976"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019976
 

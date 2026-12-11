@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4502"
+id: "bcb:comunicado:4502"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4502"
 titulo: "COMUNICADO N. 004502"
-data_publicacao: "1995-03-16"
+data: "1995-03-16"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4502"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-16"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4502"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004502
 

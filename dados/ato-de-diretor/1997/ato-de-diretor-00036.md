@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-36"
+id: "bcb:ato-de-diretor:36"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "36"
 titulo: "ATO-DE-DIRETOR N. 000036"
-data_publicacao: "1997-04-24"
+data: "1997-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. ALVARO LUIZ TORRES AS- SUMPCAO da Comissao nomeada para proceder a INQUERITO nas empresas BANCO DO PROGRESSO S.A. (CGC n. 22.531.842/0001-02) e LEASING PRO- GRESSO S.A. - ARRENDAMENTO MERCANTIL (CGC n. 42.507.152/0001-25), ambas em liquidacao extrajudicial, com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=36"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-04-24"
 ementa: "I - dispensar o Sr. ALVARO LUIZ TORRES AS- SUMPCAO da Comissao nomeada para proceder a INQUERITO nas empresas BANCO DO PROGRESSO S.A. (CGC n. 22.531.842/0001-02) e LEASING PRO- GRESSO S.A. - ARRENDAMENTO MERCANTIL (CGC n. 42.507.152/0001-25), ambas em liquidacao extrajudicial, com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=36"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000036
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20532"
+id: "bcb:comunicado:20532"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20532"
 titulo: "COMUNICADO N. 020532"
-data_publicacao: "2011-01-26"
+data: "2011-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga forma de encaminhamento de consultas, solicitações de informações e esclarecimentos de quaisquer naturezas ao Departamento de Monitoramento do Sistema Financeiro e de Gestão da Informação (Desig)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20532"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-01-26"
 ementa: "Divulga forma de encaminhamento de consultas, solicitações de informações e esclarecimentos de quaisquer naturezas ao Departamento de Monitoramento do Sistema Financeiro e de Gestão da Informação (Desig)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20532"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020532
 

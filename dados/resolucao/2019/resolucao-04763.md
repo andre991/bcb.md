@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4763"
+id: "bcb:resolucao:4763"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4763"
 titulo: "Resolução N° 4.763"
-data_publicacao: "2019-11-27"
+data: "2019-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a autorização para captação de depósitos de poupança no âmbito do Sistema Brasileiro de Poupança e Empréstimo (SBPE) pelas cooperativas de crédito e altera normas sobre as instituições integrantes do SBPE, sobre o cumprimento da exigibilidade de aplicação dos recursos captados em depósitos de poupança e sobre as instituições autorizadas a emitir Letra Imobiliária Garantida."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4763"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-27"
 ementa: "Dispõe sobre a autorização para captação de depósitos de poupança no âmbito do Sistema Brasileiro de Poupança e Empréstimo (SBPE) pelas cooperativas de crédito e altera normas sobre as instituições integrantes do SBPE, sobre o cumprimento da exigibilidade de aplicação dos recursos captados em depósitos de poupança e sobre as instituições autorizadas a emitir Letra Imobiliária Garantida."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4763"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.763
 

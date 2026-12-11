@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4968"
+id: "bcb:resolucao-cmn:4968"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4968"
 titulo: "Resolução CMN N° 4.968"
-data_publicacao: "2021-11-25"
+data: "2021-11-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre os sistemas de controles internos das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4968"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-11-25"
 ementa: "Dispõe sobre os sistemas de controles internos das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4968"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.968
 

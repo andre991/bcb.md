@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4213"
+id: "bcb:resolucao:4213"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4213"
 titulo: "Resolução Nº 4.213"
-data_publicacao: "2013-04-30"
+data: "2013-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Define a remuneração das instituições financeiras nas operações contratadas com recursos dos Fundos Constitucionais de Financiamento do Norte, Nordeste e Centro-Oeste no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4213"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-30"
 ementa: "Define a remuneração das instituições financeiras nas operações contratadas com recursos dos Fundos Constitucionais de Financiamento do Norte, Nordeste e Centro-Oeste no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4213"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.213
 

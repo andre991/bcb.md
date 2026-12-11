@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3425"
+id: "bcb:carta-circular:3425"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3425"
 titulo: "Carta Circular Nº 3.425"
-data_publicacao: "2009-12-17"
+data: "2009-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o percentual máximo da remuneração da Instituição Custodiante."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3425"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-17"
 ementa: "Altera o percentual máximo da remuneração da Instituição Custodiante."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3425"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.425
 

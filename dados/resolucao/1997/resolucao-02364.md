@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2364"
+id: "bcb:resolucao:2364"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2364"
 titulo: "Resolução Nº 2.364"
-data_publicacao: "1997-02-28"
+data: "1997-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de prazo para operações de crédito rural e para renegociação de valor excedente a R$200.000,00, de que trata o art. 1º, inciso IX, da Resolução nº 2.238, de 31.01.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2364"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-28"
 ementa: "Dispõe sobre concessão de prazo para operações de crédito rural e para renegociação de valor excedente a R$200.000,00, de que trata o art. 1º, inciso IX, da Resolução nº 2.238, de 31.01.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2364"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.364
 

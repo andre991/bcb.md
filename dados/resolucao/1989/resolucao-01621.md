@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1621"
+id: "bcb:resolucao:1621"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1621"
 titulo: "Resolução Nº 1.621"
-data_publicacao: "1989-07-27"
+data: "1989-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "DESDOBRAMENTO DE DEPENDENCIAS - NORMAS PARA INSTALACAO DE POSTOS BANCARIOS DE ARRECADACAO E PAGAMENTOS (PAP) E DE UNIDADES ADMINISTRATIVAS DESMEMBRADAS. ANEXA REGULAMENTACAO. OS POSTOS DE ATENDIMENTO BANCARIO (PAB) CONTINUAM REGIDOS PELAS NORMAS ESPECIFICAS REVOGACAO DA CIRCULAR 403, DE 07/11/78. VER VOTOS CMN 098/87 E BCB 123/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1621"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-07-27"
 ementa: "DESDOBRAMENTO DE DEPENDENCIAS - NORMAS PARA INSTALACAO DE POSTOS BANCARIOS DE ARRECADACAO E PAGAMENTOS (PAP) E DE UNIDADES ADMINISTRATIVAS DESMEMBRADAS. ANEXA REGULAMENTACAO. OS POSTOS DE ATENDIMENTO BANCARIO (PAB) CONTINUAM REGIDOS PELAS NORMAS ESPECIFICAS REVOGACAO DA CIRCULAR 403, DE 07/11/78. VER VOTOS CMN 098/87 E BCB 123/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1621"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.621
 

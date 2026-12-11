@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5886"
+id: "bcb:comunicado:5886"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5886"
 titulo: "COMUNICADO N. 005886"
-data_publicacao: "1997-11-05"
+data: "1997-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 04 de novembro de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5886"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-05"
 ementa: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 04 de novembro de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5886"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005886
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3796"
+id: "bcb:circular:3796"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3796"
 titulo: "Circular N° 3.796"
-data_publicacao: "2016-06-16"
+data: "2016-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos a serem observados pelas instituições financeiras integrantes do Sistema Nacional de Crédito Rural (SNCR) na contratação e na fiscalização de operações de crédito rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3796"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-06-16"
 ementa: "Estabelece procedimentos a serem observados pelas instituições financeiras integrantes do Sistema Nacional de Crédito Rural (SNCR) na contratação e na fiscalização de operações de crédito rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3796"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.796
 

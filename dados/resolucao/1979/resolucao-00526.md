@@ -1,15 +1,20 @@
 ---
-id: "resolucao-526"
+id: "bcb:resolucao:526"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "526"
 titulo: "Resolução Nº 526"
-data_publicacao: "1979-03-20"
+data: "1979-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "ADMINISTRADORES DE INSTITUICOES FINANCEIRAS - ARTIGO 10, INCISO X, DA LEI 4595, DE 31/12/64. AMPLIACAO DOS REQUISITOS EXIGIDOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=526"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-03-20"
 ementa: "ADMINISTRADORES DE INSTITUICOES FINANCEIRAS - ARTIGO 10, INCISO X, DA LEI 4595, DE 31/12/64. AMPLIACAO DOS REQUISITOS EXIGIDOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=526"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 526
 

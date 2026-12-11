@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-2"
+id: "bcb:ato-de-diretor:2"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "2"
 titulo: "ATO-DE-DIRETOR N. 000002"
-data_publicacao: "1996-09-18"
+data: "1996-09-18"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO na empresa COOPERATIVA DE CREDITO RURAL DE MACAE LTDA. - CREDI-NORTE (CGC n. 73.634.503/0001-92), em liquidacao extrajudicial, com sede em Macae (RJ), COMISSAO composta pelo Sr. AMILTON FERREIRA DA SILVA (matricula n. 0.712.158-X), na funcao de Presidente, e pelos Srs. ANTONIO PINTO DA SILVA E SA (ma- tricula n. 1.076.904-8) e VALTER VEIGA (matricula n² 9.452.710-5), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=2"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-09-18"
 ementa: "nomear, para proceder a INQUERITO na empresa COOPERATIVA DE CREDITO RURAL DE MACAE LTDA. - CREDI-NORTE (CGC n. 73.634.503/0001-92), em liquidacao extrajudicial, com sede em Macae (RJ), COMISSAO composta pelo Sr. AMILTON FERREIRA DA SILVA (matricula n. 0.712.158-X), na funcao de Presidente, e pelos Srs. ANTONIO PINTO DA SILVA E SA (ma- tricula n. 1.076.904-8) e VALTER VEIGA (matricula n² 9.452.710-5), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=2"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000002
 

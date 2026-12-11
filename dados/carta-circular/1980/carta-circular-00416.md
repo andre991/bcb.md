@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-416"
+id: "bcb:carta-circular:416"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "416"
 titulo: "Carta Circular Nº 416"
-data_publicacao: "1980-03-06"
+data: "1980-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O MNI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=416"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-03-06"
 ementa: "ALTERA O MNI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=416"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 416
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3068"
+id: "bcb:comunicado:3068"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3068"
 titulo: "COMUNICADO N. 003068"
-data_publicacao: "1992-11-04"
+data: "1992-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA OS DIAS 05 E 06 DE NO- VEMBRO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3068"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-11-04"
 ementa: "FIXA A TRD PARA OS DIAS 05 E 06 DE NO- VEMBRO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3068"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003068
 

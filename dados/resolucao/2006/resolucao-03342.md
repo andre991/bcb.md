@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3342"
+id: "bcb:resolucao:3342"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3342"
 titulo: "Resolução Nº 3.342"
-data_publicacao: "2006-02-02"
+data: "2006-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "Reprograma parcelas de financiamentos destinados à recuperação de áreas de pastagens cultivadas degradadas localizadas no Estado do Acre, contratados com recursos administrados pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES), no âmbito do Programa de Modernização da Agricultura e Conservação de Recursos Naturais (Moderagro)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3342"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-02-02"
 ementa: "Reprograma parcelas de financiamentos destinados à recuperação de áreas de pastagens cultivadas degradadas localizadas no Estado do Acre, contratados com recursos administrados pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES), no âmbito do Programa de Modernização da Agricultura e Conservação de Recursos Naturais (Moderagro)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3342"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.342
 

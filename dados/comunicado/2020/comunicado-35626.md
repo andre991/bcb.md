@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35626"
+id: "bcb:comunicado:35626"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35626"
 titulo: "Comunicado N° 35.626"
-data_publicacao: "2020-05-04"
+data: "2020-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a publicação de novas versões de especificações dos Dados Abertos do Sistema Financeiro Nacional."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35626"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-04"
 ementa: "Comunica a publicação de novas versões de especificações dos Dados Abertos do Sistema Financeiro Nacional."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35626"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.626
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22889"
+id: "bcb:comunicado:22889"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22889"
 titulo: "Comunicado Nº 22.889"
-data_publicacao: "2012-08-29"
+data: "2012-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Petra S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22889"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-29"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Petra S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22889"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.889
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4415"
+id: "bcb:comunicado:4415"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4415"
 titulo: "COMUNICADO N. 004415"
-data_publicacao: "1995-01-25"
+data: "1995-01-25"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4415"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-25"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4415"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004415
 

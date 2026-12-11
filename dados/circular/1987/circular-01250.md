@@ -1,15 +1,20 @@
 ---
-id: "circular-1250"
+id: "bcb:circular:1250"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1250"
 titulo: "Circular Nº 1.250"
-data_publicacao: "1987-10-30"
+data: "1987-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "OTN - DIVULGACAO DE VALOR NOMINAL MENSAL - ITEM V DA RESOLUCAO 1338, DE 15/06/87, PARA O MES DE NOVEMBRO DE E 1987 DE 1,09180198."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1250"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-10-30"
 ementa: "OTN - DIVULGACAO DE VALOR NOMINAL MENSAL - ITEM V DA RESOLUCAO 1338, DE 15/06/87, PARA O MES DE NOVEMBRO DE E 1987 DE 1,09180198."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1250"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.250
 

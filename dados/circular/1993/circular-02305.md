@@ -1,15 +1,20 @@
 ---
-id: "circular-2305"
+id: "bcb:circular:2305"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2305"
 titulo: "Circular Nº 2.305"
-data_publicacao: "1993-05-07"
+data: "1993-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE NORMAS COMPLEMENTARES À RESOLUÇÃO Nº 1.979, DE 30.04.93, RELATIVAMENTE AO PRAZO PARA REMESSA DE INFORMAÇÕES E AO CÁLCULO DA MÉDIA MÓVEL AJUSTADA, PARA FINS DE CÁLCULO DA TAXA REFERENCIAL - TR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2305"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-05-07"
 ementa: "ESTABELECE NORMAS COMPLEMENTARES À RESOLUÇÃO Nº 1.979, DE 30.04.93, RELATIVAMENTE AO PRAZO PARA REMESSA DE INFORMAÇÕES E AO CÁLCULO DA MÉDIA MÓVEL AJUSTADA, PARA FINS DE CÁLCULO DA TAXA REFERENCIAL - TR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2305"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.305
 

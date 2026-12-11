@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16666"
+id: "bcb:comunicado:16666"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16666"
 titulo: "COMUNICADO N. 016666"
-data_publicacao: "2008-03-19"
+data: "2008-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Economia e Crédito Mútuo dos Empresários de Mogi Guaçu e Região - SICOOB CREDIACIMG"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16666"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-03-19"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Economia e Crédito Mútuo dos Empresários de Mogi Guaçu e Região - SICOOB CREDIACIMG"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16666"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016666
 

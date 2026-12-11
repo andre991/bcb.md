@@ -1,15 +1,20 @@
 ---
-id: "resolucao-272"
+id: "bcb:resolucao:272"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "272"
 titulo: "Resolução Nº 272"
-data_publicacao: "1973-12-17"
+data: "1973-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES A TERMO EM BOLSAS DE MERCADORIAS NO EXTERIOR - HEDGE - PERMITE A REALIZACAO DE OPERACOES DE CAMBIO REFERENTES A TRANSACOES EFETIVADAS NO MERCADO A TERMO, EM BOLSAS DE MERCADORIAS SEDIADAS NO EXTERIOR, COM VISTA A COBERTURA DE RISCOS INERENTES AS OSCILACOES DE PRECOS A QUE ESTAO SUJEITAS MERCADORIAS DE IMPORTACAO OU EXPORTACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=272"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-12-17"
 ementa: "OPERACOES A TERMO EM BOLSAS DE MERCADORIAS NO EXTERIOR - HEDGE - PERMITE A REALIZACAO DE OPERACOES DE CAMBIO REFERENTES A TRANSACOES EFETIVADAS NO MERCADO A TERMO, EM BOLSAS DE MERCADORIAS SEDIADAS NO EXTERIOR, COM VISTA A COBERTURA DE RISCOS INERENTES AS OSCILACOES DE PRECOS A QUE ESTAO SUJEITAS MERCADORIAS DE IMPORTACAO OU EXPORTACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=272"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 272
 

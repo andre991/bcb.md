@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-941"
+id: "bcb:ato-do-presidente:941"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "941"
 titulo: "ATO-PRESI N. 000941"
-data_publicacao: "2001-09-13"
+data: "2001-09-13"
 orgao: "Banco Central do Brasil"
+resumo: "I _ decretar a liquidacao extrajudicial da CONVERT ADMINISTRADORA NACIONAL DE BENS S/C LTDA. (CNPJ 61.303.897/0001-17), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=941"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-09-13"
 ementa: "I _ decretar a liquidacao extrajudicial da CONVERT ADMINISTRADORA NACIONAL DE BENS S/C LTDA. (CNPJ 61.303.897/0001-17), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=941"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000941
 

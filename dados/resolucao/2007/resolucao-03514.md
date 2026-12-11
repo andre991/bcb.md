@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3514"
+id: "bcb:resolucao:3514"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3514"
 titulo: "Resolução Nº 3.514"
-data_publicacao: "2007-11-30"
+data: "2007-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera normas de crédito rural relativas ao Programa Nacional de Fortalecimento da Agricultura Familiar - PRONAF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3514"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-11-30"
 ementa: "Altera normas de crédito rural relativas ao Programa Nacional de Fortalecimento da Agricultura Familiar - PRONAF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3514"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.514
 

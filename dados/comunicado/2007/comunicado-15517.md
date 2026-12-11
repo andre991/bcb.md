@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15517"
+id: "bcb:comunicado:15517"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15517"
 titulo: "COMUNICADO N. 015517"
-data_publicacao: "2007-03-29"
+data: "2007-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento do Amapá S/A - AFAP"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15517"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-03-29"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento do Amapá S/A - AFAP"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15517"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015517
 

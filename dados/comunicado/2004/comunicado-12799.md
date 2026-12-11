@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12799"
+id: "bcb:comunicado:12799"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12799"
 titulo: "COMUNICADO N. 012799"
-data_publicacao: "2004-12-22"
+data: "2004-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a atuação do Banco Central do Brasil no Mercado de Câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12799"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-22"
 ementa: "Divulga a atuação do Banco Central do Brasil no Mercado de Câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12799"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012799
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2795"
+id: "bcb:carta-circular:2795"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2795"
 titulo: "Carta Circular Nº 2.795"
-data_publicacao: "1998-04-15"
+data: "1998-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta o Registro Declaratório Eletrônico - RDE de operações de transferência de tecnologia, serviços técnicos complementares e importação de intangíveis instituída pela Circular nº 2.816, de 15.04.98."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2795"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-04-15"
 ementa: "Regulamenta o Registro Declaratório Eletrônico - RDE de operações de transferência de tecnologia, serviços técnicos complementares e importação de intangíveis instituída pela Circular nº 2.816, de 15.04.98."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2795"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.795
 

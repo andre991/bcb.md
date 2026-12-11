@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27814"
+id: "bcb:comunicado:27814"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27814"
 titulo: "Comunicado Nº 27.814"
-data_publicacao: "2015-05-07"
+data: "2015-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão do Sudoeste da Amazônia Ltda. - Sicoob Credisul."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27814"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-07"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão do Sudoeste da Amazônia Ltda. - Sicoob Credisul."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27814"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.814
 

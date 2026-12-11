@@ -1,14 +1,18 @@
 ---
-id: "comunicado-21177"
+id: "bcb:comunicado:21177"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21177"
 titulo: "COMUNICADO N. 021177"
-data_publicacao: "2011-06-16"
+data: "2011-06-16"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21177"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-16"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21177"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021177
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19421"
+id: "bcb:comunicado:19421"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19421"
 titulo: "COMUNICADO N. 019421"
-data_publicacao: "2010-03-09"
+data: "2010-03-09"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19421"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-09"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19421"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019421
 

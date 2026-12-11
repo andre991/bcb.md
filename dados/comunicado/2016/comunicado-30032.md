@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30032"
+id: "bcb:comunicado:30032"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30032"
 titulo: "Comunicado N° 30.032"
-data_publicacao: "2016-10-13"
+data: "2016-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Euroinvest S.A. Corretora de Câmbio, Títulos E Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30032"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-10-13"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Euroinvest S.A. Corretora de Câmbio, Títulos E Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30032"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.032
 

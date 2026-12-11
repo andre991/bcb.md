@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-608"
+id: "bcb:ato-do-presidente:608"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "608"
 titulo: "ATO-PRESI N. 000608"
-data_publicacao: "1997-01-14"
+data: "1997-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "I - determinar a cessacao, a partir desta data, do regime de intervencao a que foi submetida, por Ato de 11.01.96, publicado no Diario Oficial da Uniao de 12.01.96, e prorro- gado por Ato de 10.07.96, publicado no Diario Oficial da Uniao de 12.07.96, a IEP ITAPIRACEM EMPREENDIMENTOS E PARTICIPACOES S.A. (CGC n. 00.266.723/0001-37), com sede em Salvador (BA); II - autorizar o interventor a promover os atos que, neste sentido, se tornem necessarios;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=608"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-14"
 ementa: "I - determinar a cessacao, a partir desta data, do regime de intervencao a que foi submetida, por Ato de 11.01.96, publicado no Diario Oficial da Uniao de 12.01.96, e prorro- gado por Ato de 10.07.96, publicado no Diario Oficial da Uniao de 12.07.96, a IEP ITAPIRACEM EMPREENDIMENTOS E PARTICIPACOES S.A. (CGC n. 00.266.723/0001-37), com sede em Salvador (BA); II - autorizar o interventor a promover os atos que, neste sentido, se tornem necessarios;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=608"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000608
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3063"
+id: "bcb:carta-circular:3063"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3063"
 titulo: "Carta Circular Nº 3.063"
-data_publicacao: "2002-12-12"
+data: "2002-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre o cálculo dos valores a serem comparados aos valores referenciais de que trata o art. 8. do Regulamento anexo à Circular 3.057, de 31 de agosto de 2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3063"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-12"
 ementa: "Esclarece sobre o cálculo dos valores a serem comparados aos valores referenciais de que trata o art. 8. do Regulamento anexo à Circular 3.057, de 31 de agosto de 2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3063"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.063
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-286"
+id: "bcb:resolucao:286"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "286"
 titulo: "Resolução Nº 286"
-data_publicacao: "1974-05-03"
+data: "1974-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "TAXA DE JUROS - FIXACAO PARA COLOCACAO DE TITULOS DE RENDA DE FIXA, LETRAS IMOBILIARIAS, LETRAS DE CAMBIO, DEBENTURES - TAXAS MAXIMAS PARA CAPTACAO DE RECURSOS, COM CORRECAO MONETARIA PREFIXADA E JUROS - REVOGADOS O ITEM II DA RESOLUCAO 95, DE 19/07/68, E A RESOLUCAO 244, DE 16/01/73."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=286"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-05-03"
 ementa: "TAXA DE JUROS - FIXACAO PARA COLOCACAO DE TITULOS DE RENDA DE FIXA, LETRAS IMOBILIARIAS, LETRAS DE CAMBIO, DEBENTURES - TAXAS MAXIMAS PARA CAPTACAO DE RECURSOS, COM CORRECAO MONETARIA PREFIXADA E JUROS - REVOGADOS O ITEM II DA RESOLUCAO 95, DE 19/07/68, E A RESOLUCAO 244, DE 16/01/73."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=286"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 286
 

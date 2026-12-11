@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10134"
+id: "bcb:comunicado:10134"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10134"
 titulo: "COMUNICADO N. 010134"
-data_publicacao: "2002-09-24"
+data: "2002-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco DaimlerChrysler S/A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10134"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-24"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco DaimlerChrysler S/A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10134"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010134
 

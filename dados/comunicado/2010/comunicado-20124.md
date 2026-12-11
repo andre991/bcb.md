@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20124"
+id: "bcb:comunicado:20124"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20124"
 titulo: "COMUNICADO N. 020124"
-data_publicacao: "2010-09-10"
+data: "2010-09-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa eleita para cargo de órgão estatutário de instituição financeira."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20124"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-09-10"
 ementa: "Divulga nome aprovado de pessoa eleita para cargo de órgão estatutário de instituição financeira."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20124"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020124
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43126"
+id: "bcb:comunicado:43126"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43126"
 titulo: "Comunicado N° 43.126"
-data_publicacao: "2025-04-29"
+data: "2025-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43126"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-04-29"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43126"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.126
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3009"
+id: "bcb:resolucao:3009"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3009"
 titulo: "Resolução Nº 3.009"
-data_publicacao: "2002-08-14"
+data: "2002-08-14"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece encaixe obrigatório adicional de 5% (cinco por cento) sobre os recursos de depósitos de poupança captados pelas entidades integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE) e sobre os recursos captados em depósitos de poupança rural pelo Banco da Amazônia S.A., Banco do Brasil S.A. e Banco do Nordeste do Brasil S.A."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3009"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-14"
 ementa: "Estabelece encaixe obrigatório adicional de 5% (cinco por cento) sobre os recursos de depósitos de poupança captados pelas entidades integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE) e sobre os recursos captados em depósitos de poupança rural pelo Banco da Amazônia S.A., Banco do Brasil S.A. e Banco do Nordeste do Brasil S.A."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3009"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.009
 

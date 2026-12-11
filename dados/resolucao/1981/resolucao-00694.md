@@ -1,15 +1,20 @@
 ---
-id: "resolucao-694"
+id: "bcb:resolucao:694"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "694"
 titulo: "Resolução Nº 694"
-data_publicacao: "1981-06-17"
+data: "1981-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO - INCLUSAO DOS BANCOS DE DESENVOLVIMENTO E DAS CARTEIRAS DE DESENVOLVIMENTO DOS BANCOS COMERCIAIS ESTADUAIS ENTRE OS AGENTES - RESOLUCAO 674, DE 22/01/81."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=694"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-06-17"
 ementa: "PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO - INCLUSAO DOS BANCOS DE DESENVOLVIMENTO E DAS CARTEIRAS DE DESENVOLVIMENTO DOS BANCOS COMERCIAIS ESTADUAIS ENTRE OS AGENTES - RESOLUCAO 674, DE 22/01/81."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=694"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 694
 

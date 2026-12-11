@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2357"
+id: "bcb:comunicado:2357"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2357"
 titulo: "COMUNICADO N. 002357"
-data_publicacao: "1991-04-08"
+data: "1991-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TR PARA O MES DE ABRIL DE 1991 E A TRD PARA OS DIAS 09, 10, 11, 12, 15, 16, 17, 18, 19, 22, 23, 24, 25, 26, 29 E 30 DE ABRIL DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2357"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-08"
 ementa: "FIXA A TR PARA O MES DE ABRIL DE 1991 E A TRD PARA OS DIAS 09, 10, 11, 12, 15, 16, 17, 18, 19, 22, 23, 24, 25, 26, 29 E 30 DE ABRIL DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2357"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002357
 

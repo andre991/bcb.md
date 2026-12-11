@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-39"
+id: "bcb:ato-do-presidente:39"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "39"
 titulo: "ATO-PRESI N. 000039"
-data_publicacao: "1994-07-11"
+data: "1994-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar liquidacao extrajudicial da C.R. 500 Dis- tribuidora de Titulos e Valores Mobiliarios Ltda., CGC n. 62.274.857, com sede na cidade do Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=39"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-11"
 ementa: "I - decretar liquidacao extrajudicial da C.R. 500 Dis- tribuidora de Titulos e Valores Mobiliarios Ltda., CGC n. 62.274.857, com sede na cidade do Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=39"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000039
 

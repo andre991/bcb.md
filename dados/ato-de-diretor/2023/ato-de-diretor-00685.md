@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-685"
+id: "bcb:ato-de-diretor:685"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "685"
 titulo: "Ato de Diretor N° 685"
-data_publicacao: "2023-05-16"
+data: "2023-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "Designa membros de Comissão para proceder a inquérito e fixa prazo para conclusão dos trabalhos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=685"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-05-16"
 ementa: "Designa membros de Comissão para proceder a inquérito e fixa prazo para conclusão dos trabalhos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=685"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 685
 

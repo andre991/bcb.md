@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3695"
+id: "bcb:comunicado:3695"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3695"
 titulo: "COMUNICADO N. 003695"
-data_publicacao: "1994-01-19"
+data: "1994-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 15, 16 E 17 DE JANEIRO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3695"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-01-19"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 15, 16 E 17 DE JANEIRO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3695"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003695
 

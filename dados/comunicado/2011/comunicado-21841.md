@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21841"
+id: "bcb:comunicado:21841"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21841"
 titulo: "COMUNICADO N. 021841"
-data_publicacao: "2011-12-28"
+data: "2011-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão de Associados de Pato Branco - Sicoob Pato Branco."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21841"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-28"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão de Associados de Pato Branco - Sicoob Pato Branco."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21841"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021841
 

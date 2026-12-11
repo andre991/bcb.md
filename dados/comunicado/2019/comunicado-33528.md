@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33528"
+id: "bcb:comunicado:33528"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33528"
 titulo: "Comunicado N° 33.528"
-data_publicacao: "2019-05-08"
+data: "2019-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco de Desenvolvimento do Espírito Santo S.A. BANDES."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33528"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-05-08"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco de Desenvolvimento do Espírito Santo S.A. BANDES."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33528"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.528
 

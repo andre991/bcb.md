@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-206"
+id: "bcb:ato-do-presidente:206"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "206"
 titulo: "ATO-PRESI N. 000206"
-data_publicacao: "1995-02-02"
+data: "1995-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar regime de administracao especial tempo- raria, pelo prazo de 12 (doze) meses, no BANCO DO ESTADO DE MATO GROSSO S.A. (CGC n. 03.468.907), com sede em Cuiaba (MT);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=206"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-02-02"
 ementa: "I - decretar regime de administracao especial tempo- raria, pelo prazo de 12 (doze) meses, no BANCO DO ESTADO DE MATO GROSSO S.A. (CGC n. 03.468.907), com sede em Cuiaba (MT);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=206"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000206
 

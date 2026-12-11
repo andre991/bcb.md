@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4545"
+id: "bcb:resolucao:4545"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4545"
 titulo: "Resolução N° 4.545"
-data_publicacao: "2016-12-21"
+data: "2016-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a composição de dívidas por meio da contratação de operação de crédito para liquidação de operações contratadas por produtores rurais ao amparo do art. 1º da Lei nº 12.096, de 24 de novembro de 2009, ou do art. 4º da Lei nº 12.409, de 25 de maio de 2011."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4545"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-12-21"
 ementa: "Autoriza a composição de dívidas por meio da contratação de operação de crédito para liquidação de operações contratadas por produtores rurais ao amparo do art. 1º da Lei nº 12.096, de 24 de novembro de 2009, ou do art. 4º da Lei nº 12.409, de 25 de maio de 2011."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4545"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.545
 

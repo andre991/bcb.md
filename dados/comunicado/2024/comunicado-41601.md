@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41601"
+id: "bcb:comunicado:41601"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41601"
 titulo: "Comunicado N° 41.601"
-data_publicacao: "2024-05-09"
+data: "2024-05-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41601"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-05-09"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41601"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.601
 

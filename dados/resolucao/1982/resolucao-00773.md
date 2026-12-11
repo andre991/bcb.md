@@ -1,15 +1,20 @@
 ---
-id: "resolucao-773"
+id: "bcb:resolucao:773"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "773"
 titulo: "Resolução Nº 773"
-data_publicacao: "1982-11-26"
+data: "1982-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - INCIDENCIA SOBRE CORDOALHA DE ACO PARA CONCRETO PROTENDIDO, EXCLUSIVAMENTE PARA EXPORTACOES PARA OS ESTADOS UNIDOS DA AMERICA - FIXACAO DA ALIQUOTA EM 13,89%."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=773"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-11-26"
 ementa: "IMPOSTO DE EXPORTACAO - INCIDENCIA SOBRE CORDOALHA DE ACO PARA CONCRETO PROTENDIDO, EXCLUSIVAMENTE PARA EXPORTACOES PARA OS ESTADOS UNIDOS DA AMERICA - FIXACAO DA ALIQUOTA EM 13,89%."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=773"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 773
 

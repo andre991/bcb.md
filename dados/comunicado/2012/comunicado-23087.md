@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23087"
+id: "bcb:comunicado:23087"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23087"
 titulo: "Comunicado Nº 23.087"
-data_publicacao: "2012-10-31"
+data: "2012-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural dos Empreendedores Rurais de Rio Verde e Região - Sicredi Verde GO, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23087"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-10-31"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural dos Empreendedores Rurais de Rio Verde e Região - Sicredi Verde GO, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23087"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.087
 

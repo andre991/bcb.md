@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29714"
+id: "bcb:comunicado:29714"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29714"
 titulo: "Comunicado N° 29.714"
-data_publicacao: "2016-07-15"
+data: "2016-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito de que trata o Requerimento de Instituição de CPI nº 16, de 2015, da Câmara dos Deputados CPI / FUNAI-INCRA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29714"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-07-15"
 ementa: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito de que trata o Requerimento de Instituição de CPI nº 16, de 2015, da Câmara dos Deputados CPI / FUNAI-INCRA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29714"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.714
 

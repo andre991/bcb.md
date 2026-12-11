@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45369"
+id: "bcb:comunicado:45369"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45369"
 titulo: "Comunicado N° 45.369"
-data_publicacao: "2026-06-10"
+data: "2026-06-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilões de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45369"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-10"
 ementa: "Divulga o resultado de leilões de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45369"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.369
 

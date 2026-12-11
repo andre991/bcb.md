@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-674"
+id: "bcb:ato-do-presidente:674"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "674"
 titulo: "ATO-PRESI N. 000674"
-data_publicacao: "1997-05-15"
+data: "1997-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do BANCO EMPRESARIAL S.A. (CGC n. 32.067.787/0001-03), com sede em Sao Jose do Rio Preto (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=674"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-15"
 ementa: "I - decretar a liquidacao extrajudicial do BANCO EMPRESARIAL S.A. (CGC n. 32.067.787/0001-03), com sede em Sao Jose do Rio Preto (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=674"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000674
 

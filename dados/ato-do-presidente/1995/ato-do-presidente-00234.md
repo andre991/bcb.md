@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-234"
+id: "bcb:ato-do-presidente:234"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "234"
 titulo: "ATO-PRESI N. 000234"
-data_publicacao: "1995-03-03"
+data: "1995-03-03"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da DUARTE ROSA S.A. CORRETORA DE CAMBIO E VALORES (CGC n. 35.768.001-0001-65), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=234"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-03"
 ementa: "I - decretar a liquidacao extrajudicial da DUARTE ROSA S.A. CORRETORA DE CAMBIO E VALORES (CGC n. 35.768.001-0001-65), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=234"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000234
 

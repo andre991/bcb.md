@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16658"
+id: "bcb:comunicado:16658"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16658"
 titulo: "COMUNICADO N. 016658"
-data_publicacao: "2008-03-18"
+data: "2008-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Volvo Administradora de Consórcio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16658"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-03-18"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Volvo Administradora de Consórcio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16658"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016658
 

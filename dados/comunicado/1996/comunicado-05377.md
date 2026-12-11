@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5377"
+id: "bcb:comunicado:5377"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5377"
 titulo: "COMUNICADO N. 005377"
-data_publicacao: "1996-11-18"
+data: "1996-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para o cadastramento de instituicoes participantes do Sistema SELIC e de seus Sistemas Modulares Complementares no Sistema LOGON, previsto no Regulamento do SELIC aprovado pela Circular n. 2.727, de 14.11.96."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5377"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-11-18"
 ementa: "Estabelece procedimentos para o cadastramento de instituicoes participantes do Sistema SELIC e de seus Sistemas Modulares Complementares no Sistema LOGON, previsto no Regulamento do SELIC aprovado pela Circular n. 2.727, de 14.11.96."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5377"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005377
 

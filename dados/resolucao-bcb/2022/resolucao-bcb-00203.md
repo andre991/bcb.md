@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-203"
+id: "bcb:resolucao-bcb:203"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "203"
 titulo: "Resolução BCB N° 203"
-data_publicacao: "2022-03-17"
+data: "2022-03-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Regulamento do Comitê de Integridade do Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=203"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-17"
 ementa: "Divulga o Regulamento do Comitê de Integridade do Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=203"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 203
 

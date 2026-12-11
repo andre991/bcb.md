@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-18"
+id: "bcb:ato-de-diretor:18"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "18"
 titulo: "ATO-DE-DIRETOR N. 000018"
-data_publicacao: "1997-01-23"
+data: "1997-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o INQUERITO a que procedeu na BANORTE PATRIMONIAL S.A. (CGC n. 10.397.495/0001-98), com sede em Recife (PE)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=18"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-23"
 ementa: "arquivar o INQUERITO a que procedeu na BANORTE PATRIMONIAL S.A. (CGC n. 10.397.495/0001-98), com sede em Recife (PE)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=18"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000018
 

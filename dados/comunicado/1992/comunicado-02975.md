@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2975"
+id: "bcb:comunicado:2975"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2975"
 titulo: "COMUNICADO N. 002975"
-data_publicacao: "1992-08-13"
+data: "1992-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE A NECESSIDADE DE MANU- TENCAO DE INFORMACOES ENQUANTO NAO INS- TITUIDA A TRANSACAO PREVISTA NO ART. 1., PARAGRAFO 3., DA CIRCULAR N. 2.207, DE 30.07.92, BEM COMO SOBRE A DATA DO INICIO DA CORRECAO DE QUE TRATA O ART. 7. DA RESOLUCAO N. 1.946, DE 29.07.92"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2975"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-08-13"
 ementa: "ESCLARECE SOBRE A NECESSIDADE DE MANU- TENCAO DE INFORMACOES ENQUANTO NAO INS- TITUIDA A TRANSACAO PREVISTA NO ART. 1., PARAGRAFO 3., DA CIRCULAR N. 2.207, DE 30.07.92, BEM COMO SOBRE A DATA DO INICIO DA CORRECAO DE QUE TRATA O ART. 7. DA RESOLUCAO N. 1.946, DE 29.07.92"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2975"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002975
 

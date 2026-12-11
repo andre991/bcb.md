@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-161"
+id: "bcb:instrucao-normativa-bcb:161"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "161"
 titulo: "Instrução Normativa BCB N° 161"
-data_publicacao: "2021-10-01"
+data: "2021-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 148, de 3 de setembro de 2021, que estabelece o formato, a periodicidade e as informações a serem publicadas pelos participantes do Pix relacionados à prestação de serviço de saque."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=161"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-01"
 ementa: "Altera a Instrução Normativa BCB nº 148, de 3 de setembro de 2021, que estabelece o formato, a periodicidade e as informações a serem publicadas pelos participantes do Pix relacionados à prestação de serviço de saque."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=161"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 161
 

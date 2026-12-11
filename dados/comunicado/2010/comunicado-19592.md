@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19592"
+id: "bcb:comunicado:19592"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19592"
 titulo: "COMUNICADO N. 019592"
-data_publicacao: "2010-04-16"
+data: "2010-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na CM Capital Markets Corretora de Câmbio, Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19592"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-16"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na CM Capital Markets Corretora de Câmbio, Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19592"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019592
 

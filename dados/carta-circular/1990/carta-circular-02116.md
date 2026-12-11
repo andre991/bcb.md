@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2116"
+id: "bcb:carta-circular:2116"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2116"
 titulo: "Carta Circular Nº 2.116"
-data_publicacao: "1990-10-09"
+data: "1990-10-09"
 orgao: "Banco Central do Brasil"
+resumo: "Solicita informações sobre a composição da carteira dos fundos de aplicações de curto prazo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2116"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-10-09"
 ementa: "Solicita informações sobre a composição da carteira dos fundos de aplicações de curto prazo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2116"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.116
 

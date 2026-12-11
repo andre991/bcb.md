@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-93"
+id: "bcb:resolucao-bcb:93"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "93"
 titulo: "Resolução BCB N° 93"
-data_publicacao: "2021-05-06"
+data: "2021-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a atividade de auditoria interna nas administradoras de consórcio, nas instituições de pagamento, nas sociedades corretoras de títulos e valores mobiliários, nas sociedades distribuidoras de títulos e valores mobiliários e nas sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=93"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-05-06"
 ementa: "Dispõe sobre a atividade de auditoria interna nas administradoras de consórcio, nas instituições de pagamento, nas sociedades corretoras de títulos e valores mobiliários, nas sociedades distribuidoras de títulos e valores mobiliários e nas sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=93"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 93
 

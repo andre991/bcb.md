@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1202"
+id: "bcb:ato-do-presidente:1202"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1202"
 titulo: "ATO-PRESI N. 001202"
-data_publicacao: "2011-09-15"
+data: "2011-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "Art. 1º Fica decretada, por extensão, a intervenção na Oboé Distribuidora de Títulos e Valores Mobiliários S.A., CNPJ 01.581.283/0001-75, com sede na cidade de Fortaleza (CE)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1202"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-15"
 ementa: "Art. 1º Fica decretada, por extensão, a intervenção na Oboé Distribuidora de Títulos e Valores Mobiliários S.A., CNPJ 01.581.283/0001-75, com sede na cidade de Fortaleza (CE)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1202"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001202
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3702"
+id: "bcb:comunicado:3702"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3702"
 titulo: "COMUNICADO N. 003702"
-data_publicacao: "1994-01-26"
+data: "1994-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 22, 23 E 24 DE JANEIRO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3702"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-01-26"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 22, 23 E 24 DE JANEIRO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3702"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003702
 

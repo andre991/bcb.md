@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2085"
+id: "bcb:resolucao:2085"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2085"
 titulo: "Resolução Nº 2.085"
-data_publicacao: "1994-06-30"
+data: "1994-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 1.951, de 07.08.92, que dispõe sobre a Unidade de Referência Rural e Agroindustrial UREF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2085"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-30"
 ementa: "Altera a Resolução nº 1.951, de 07.08.92, que dispõe sobre a Unidade de Referência Rural e Agroindustrial UREF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2085"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.085
 

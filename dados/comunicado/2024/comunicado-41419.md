@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41419"
+id: "bcb:comunicado:41419"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41419"
 titulo: "Comunicado N° 41.419"
-data_publicacao: "2024-03-27"
+data: "2024-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Instituição de Pagamento, conforme consta do pedido de autorização para funcionamento de 13 de setembro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41419"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-03-27"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Instituição de Pagamento, conforme consta do pedido de autorização para funcionamento de 13 de setembro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41419"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.419
 

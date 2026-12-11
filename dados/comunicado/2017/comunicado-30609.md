@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30609"
+id: "bcb:comunicado:30609"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30609"
 titulo: "Comunicado N° 30.609"
-data_publicacao: "2017-04-10"
+data: "2017-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga designação de substituto de liquidante, por motivo de afastamento temporário do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30609"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-04-10"
 ementa: "Divulga designação de substituto de liquidante, por motivo de afastamento temporário do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30609"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.609
 

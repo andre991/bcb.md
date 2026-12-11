@@ -1,15 +1,20 @@
 ---
-id: "circular-1611"
+id: "bcb:circular:1611"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1611"
 titulo: "Circular Nº 1.611"
-data_publicacao: "1990-03-22"
+data: "1990-03-22"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA DECISÃO DA DIRETORIA RELACIONADA COM A LIBERAÇÃO DE DEPÓSITOS REGISTRADOS EM MOEDA ESTRANGEIRA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1611"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-22"
 ementa: "DIVULGA DECISÃO DA DIRETORIA RELACIONADA COM A LIBERAÇÃO DE DEPÓSITOS REGISTRADOS EM MOEDA ESTRANGEIRA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1611"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.611
 

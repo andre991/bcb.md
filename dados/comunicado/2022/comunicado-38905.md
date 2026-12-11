@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38905"
+id: "bcb:comunicado:38905"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38905"
 titulo: "Comunicado N° 38.905"
-data_publicacao: "2022-07-21"
+data: "2022-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/09/2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38905"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-07-21"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/09/2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38905"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.905
 

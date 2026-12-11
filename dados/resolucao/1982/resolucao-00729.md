@@ -1,15 +1,20 @@
 ---
-id: "resolucao-729"
+id: "bcb:resolucao:729"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "729"
 titulo: "Resolução Nº 729"
-data_publicacao: "1982-03-24"
+data: "1982-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "RESERVAS TECNICAS DAS ENTIDADES FECHADAS DE PRIVIDENCIA PRIVADA - ELEVACAO DO TETO MINIMO DE APLICACOES EM TITULOS PUBLICOS FEDERAIS E ESTADUAIS - ALTERACAO DA RESOLUCAO 460, DE 23/02/78."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=729"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-03-24"
 ementa: "RESERVAS TECNICAS DAS ENTIDADES FECHADAS DE PRIVIDENCIA PRIVADA - ELEVACAO DO TETO MINIMO DE APLICACOES EM TITULOS PUBLICOS FEDERAIS E ESTADUAIS - ALTERACAO DA RESOLUCAO 460, DE 23/02/78."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=729"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 729
 

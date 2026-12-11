@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2251"
+id: "bcb:carta-circular:2251"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2251"
 titulo: "Carta Circular Nº 2.251"
-data_publicacao: "1992-01-21"
+data: "1992-01-21"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o recolhimento da insuficiência no direcionamento de recursos captados via emissão de Títulos de Desenvolvimento Econômico, na forma prevista na Circular 1.944, de 18/04/91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2251"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-21"
 ementa: "Dispõe sobre o recolhimento da insuficiência no direcionamento de recursos captados via emissão de Títulos de Desenvolvimento Econômico, na forma prevista na Circular 1.944, de 18/04/91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2251"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.251
 

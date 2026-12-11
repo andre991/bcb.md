@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37313"
+id: "bcb:comunicado:37313"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37313"
 titulo: "Comunicado N° 37.313"
-data_publicacao: "2021-06-24"
+data: "2021-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a elevação da versão mínima à TLS v1.2 para acesso às aplicações web e webservices do Banco Central do Brasil."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37313"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-24"
 ementa: "Comunica a elevação da versão mínima à TLS v1.2 para acesso às aplicações web e webservices do Banco Central do Brasil."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37313"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.313
 

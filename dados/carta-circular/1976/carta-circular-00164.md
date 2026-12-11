@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-164"
+id: "bcb:carta-circular:164"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "164"
 titulo: "Carta Circular Nº 164"
-data_publicacao: "1976-02-16"
+data: "1976-02-16"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE SOBRE O PROGRAMA DE SUBSIDIOS AO PRECO DE FERTILIZANTES(PROFERT)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=164"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-02-16"
 ementa: "DISPOE SOBRE O PROGRAMA DE SUBSIDIOS AO PRECO DE FERTILIZANTES(PROFERT)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=164"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 164
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41441"
+id: "bcb:comunicado:41441"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41441"
 titulo: "Comunicado N° 41.441"
-data_publicacao: "2024-04-02"
+data: "2024-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41441"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-04-02"
 ementa: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41441"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.441
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2427"
+id: "bcb:resolucao:2427"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2427"
 titulo: "Resolução Nº 2.427"
-data_publicacao: "1997-10-01"
+data: "1997-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre zoneamento agrícola para as culturas de algodão de sequeiro e de arroz irrigado e retroação das medidas divulgadas pela Resolução nº 2.422, de 10.09.97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2427"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-10-01"
 ementa: "Dispõe sobre zoneamento agrícola para as culturas de algodão de sequeiro e de arroz irrigado e retroação das medidas divulgadas pela Resolução nº 2.422, de 10.09.97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2427"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.427
 

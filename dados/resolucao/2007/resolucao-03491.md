@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3491"
+id: "bcb:resolucao:3491"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3491"
 titulo: "Resolução Nº 3.491"
-data_publicacao: "2007-08-29"
+data: "2007-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha de crédito especial, mediante subvenção econômica pela União, para financiamentos e empréstimos a empresas dos setores de calçados e artefatos de couro, de têxteis, exceto fiação, de confecção, inclusive linha lar e de móveis de madeira."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3491"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-08-29"
 ementa: "Institui linha de crédito especial, mediante subvenção econômica pela União, para financiamentos e empréstimos a empresas dos setores de calçados e artefatos de couro, de têxteis, exceto fiação, de confecção, inclusive linha lar e de móveis de madeira."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3491"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.491
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-654"
+id: "bcb:circular:654"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "654"
 titulo: "Circular Nº 654"
-data_publicacao: "1981-11-16"
+data: "1981-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica que o regulamento do Programa Nacional de Armazenagem a Nível de Fazenda (Pronazem/rural) foi incluído no capítulo 30 do MCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=654"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-11-16"
 ementa: "Comunica que o regulamento do Programa Nacional de Armazenagem a Nível de Fazenda (Pronazem/rural) foi incluído no capítulo 30 do MCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=654"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 654
 

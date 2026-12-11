@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9372"
+id: "bcb:comunicado:9372"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9372"
 titulo: "COMUNICADO N. 009372"
-data_publicacao: "2002-04-05"
+data: "2002-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alteração na forma do repasse ao Instituto Nacional do Seguro Social - INSS de valores relativos aos depósitos judiciais."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9372"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-05"
 ementa: "Comunica alteração na forma do repasse ao Instituto Nacional do Seguro Social - INSS de valores relativos aos depósitos judiciais."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9372"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009372
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-965"
+id: "bcb:circular:965"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "965"
 titulo: "Circular Nº 965"
-data_publicacao: "1985-10-17"
+data: "1985-10-17"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO CONTABIL DOS BANCOS DE DESENVOLVIMENTO (CODES) - REVISAO, ATUALIZACAO E APERFEICOAMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=965"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-10-17"
 ementa: "PLANO CONTABIL DOS BANCOS DE DESENVOLVIMENTO (CODES) - REVISAO, ATUALIZACAO E APERFEICOAMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=965"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 965
 

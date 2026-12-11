@@ -1,15 +1,20 @@
 ---
-id: "circular-2839"
+id: "bcb:circular:2839"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2839"
 titulo: "Circular Nº 2.839"
-data_publicacao: "1998-09-17"
+data: "1998-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a forma do recolhimento compulsório/encaixe obrigatório sobre depósitos a prazo, recursos de aceites cambiais, cédulas de debêntures e títulos de emissão própria."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2839"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-09-17"
 ementa: "Altera a forma do recolhimento compulsório/encaixe obrigatório sobre depósitos a prazo, recursos de aceites cambiais, cédulas de debêntures e títulos de emissão própria."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2839"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.839
 

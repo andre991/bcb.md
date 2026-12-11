@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35076"
+id: "bcb:comunicado:35076"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35076"
 titulo: "Comunicado N° 35.076"
-data_publicacao: "2020-01-27"
+data: "2020-01-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 24 de janeiro de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35076"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-01-27"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 24 de janeiro de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35076"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.076
 

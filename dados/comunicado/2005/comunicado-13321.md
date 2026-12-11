@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13321"
+id: "bcb:comunicado:13321"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13321"
 titulo: "COMUNICADO N. 013321"
-data_publicacao: "2005-05-10"
+data: "2005-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco de Investimentos Credit Suisse First Boston S.A., no Banco Credit Suisse First Boston S.A., na Credit Suisse First Boston Distribuidora de Títulos e Valores Mobiliários S.A. e na Credit Suisse First Boston S.A. Corretora de Títulos e Valores Mobiliários"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13321"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-05-10"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco de Investimentos Credit Suisse First Boston S.A., no Banco Credit Suisse First Boston S.A., na Credit Suisse First Boston Distribuidora de Títulos e Valores Mobiliários S.A. e na Credit Suisse First Boston S.A. Corretora de Títulos e Valores Mobiliários"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13321"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013321
 

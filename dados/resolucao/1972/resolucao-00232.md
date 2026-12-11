@@ -1,15 +1,20 @@
 ---
-id: "resolucao-232"
+id: "bcb:resolucao:232"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "232"
 titulo: "Resolução Nº 232"
-data_publicacao: "1972-09-01"
+data: "1972-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "COMPRA E VENDA DE TITULOS E VALORES MOBILIARIOS EM BOLSAS DE VALORES - TABELA DE CORRETAGEM."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=232"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-09-01"
 ementa: "COMPRA E VENDA DE TITULOS E VALORES MOBILIARIOS EM BOLSAS DE VALORES - TABELA DE CORRETAGEM."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=232"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 232
 

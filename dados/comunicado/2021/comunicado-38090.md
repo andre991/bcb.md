@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38090"
+id: "bcb:comunicado:38090"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38090"
 titulo: "Comunicado N° 38.090"
-data_publicacao: "2021-12-21"
+data: "2021-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 18, 19 e 20 de dezembro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38090"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-21"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 18, 19 e 20 de dezembro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38090"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.090
 

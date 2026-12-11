@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5110"
+id: "bcb:resolucao-cmn:5110"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5110"
 titulo: "Resolução CMN N° 5.110"
-data_publicacao: "2023-12-21"
+data: "2023-12-21"
 orgao: "Conselho Monetário Nacional"
+resumo: "Define condições especiais para o financiamento de capital de giro destinado a cooperativas agropecuárias do setor leiteiro, no âmbito do Crédito de Investimento para Agregação de Renda (Pronaf Agroindústria) e do Programa de Capitalização de Cooperativas Agropecuárias (Procap-Agro)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5110"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-12-21"
 ementa: "Define condições especiais para o financiamento de capital de giro destinado a cooperativas agropecuárias do setor leiteiro, no âmbito do Crédito de Investimento para Agregação de Renda (Pronaf Agroindústria) e do Programa de Capitalização de Cooperativas Agropecuárias (Procap-Agro)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5110"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.110
 

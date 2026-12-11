@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3834"
+id: "bcb:resolucao:3834"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3834"
 titulo: "Resolução Nº 3.834"
-data_publicacao: "2010-01-28"
+data: "2010-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Resoluções ns. 2.828, de 30 de março de 2001, que dispõe sobre a constituição e o funcionamento de agências de fomento, e 394, de 3 de novembro de 1976, que disciplina as atividades dos bancos de desenvolvimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3834"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-01-28"
 ementa: "Altera as Resoluções ns. 2.828, de 30 de março de 2001, que dispõe sobre a constituição e o funcionamento de agências de fomento, e 394, de 3 de novembro de 1976, que disciplina as atividades dos bancos de desenvolvimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3834"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.834
 

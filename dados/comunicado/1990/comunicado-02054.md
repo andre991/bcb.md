@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2054"
+id: "bcb:comunicado:2054"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2054"
 titulo: "COMUNICADO N. 002054"
-data_publicacao: "1990-03-09"
+data: "1990-03-09"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2054"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-09"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2054"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002054
 

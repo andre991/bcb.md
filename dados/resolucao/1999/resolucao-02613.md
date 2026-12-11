@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2613"
+id: "bcb:resolucao:2613"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2613"
 titulo: "Resolução Nº 2.613"
-data_publicacao: "1999-06-30"
+data: "1999-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a realização de operações de compra de títulos de renda fixa com base em taxas de mercado e estabelece condições relativamente a operações ativas e passivas praticadas no mercado financeiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2613"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-30"
 ementa: "Dispõe sobre a realização de operações de compra de títulos de renda fixa com base em taxas de mercado e estabelece condições relativamente a operações ativas e passivas praticadas no mercado financeiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2613"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.613
 

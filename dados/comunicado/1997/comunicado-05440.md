@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5440"
+id: "bcb:comunicado:5440"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5440"
 titulo: "COMUNICADO N. 005440"
-data_publicacao: "1997-01-06"
+data: "1997-01-06"
 orgao: "Banco Central do Brasil"
+resumo: "Designa substituto de Liquidante, por motivo de ferias regulamenta- res."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5440"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-06"
 ementa: "Designa substituto de Liquidante, por motivo de ferias regulamenta- res."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5440"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005440
 

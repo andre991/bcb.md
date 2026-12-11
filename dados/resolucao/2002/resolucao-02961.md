@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2961"
+id: "bcb:resolucao:2961"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2961"
 titulo: "Resolução Nº 2.961"
-data_publicacao: "2002-04-25"
+data: "2002-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre ajustes nas normas de programas amparados em recursos administrados pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2961"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-25"
 ementa: "Dispõe sobre ajustes nas normas de programas amparados em recursos administrados pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2961"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.961
 

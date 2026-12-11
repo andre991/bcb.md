@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39165"
+id: "bcb:comunicado:39165"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39165"
 titulo: "Comunicado N° 39.165"
-data_publicacao: "2022-09-20"
+data: "2022-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 17, 18 e 19 de setembro de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39165"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-09-20"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 17, 18 e 19 de setembro de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39165"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.165
 

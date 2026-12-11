@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17841"
+id: "bcb:comunicado:17841"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17841"
 titulo: "COMUNICADO N. 017841"
-data_publicacao: "2008-12-23"
+data: "2008-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a prestação de informações relativas às operações de crédito praticadas no mercado financeiro, de que trata a Circular nº 2.957, de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17841"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-23"
 ementa: "Esclarece sobre a prestação de informações relativas às operações de crédito praticadas no mercado financeiro, de que trata a Circular nº 2.957, de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17841"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017841
 

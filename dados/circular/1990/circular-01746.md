@@ -1,15 +1,20 @@
 ---
-id: "circular-1746"
+id: "bcb:circular:1746"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1746"
 titulo: "Circular Nº 1.746"
-data_publicacao: "1990-06-04"
+data: "1990-06-04"
 orgao: "Banco Central do Brasil"
+resumo: "COMPLEMENTA CRITÉRIOS DE TRATAMENTO PARA TÍTULOS ESTADUAIS E MUNICIPAIS PREVISTOS NA CIRCULAR Nº 1.729, DE 15.05.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1746"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-06-04"
 ementa: "COMPLEMENTA CRITÉRIOS DE TRATAMENTO PARA TÍTULOS ESTADUAIS E MUNICIPAIS PREVISTOS NA CIRCULAR Nº 1.729, DE 15.05.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1746"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.746
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4502"
+id: "bcb:resolucao:4502"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4502"
 titulo: "Resolução N° 4.502"
-data_publicacao: "2016-06-30"
+data: "2016-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece requisitos mínimos a serem observados na elaboração e na execução de planos de recuperação por instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4502"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-06-30"
 ementa: "Estabelece requisitos mínimos a serem observados na elaboração e na execução de planos de recuperação por instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4502"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.502
 

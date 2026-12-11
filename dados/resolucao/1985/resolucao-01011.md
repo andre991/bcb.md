@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1011"
+id: "bcb:resolucao:1011"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1011"
 titulo: "Resolução Nº 1.011"
-data_publicacao: "1985-05-06"
+data: "1985-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA AS ALIQUOTAS DO IMPOSTO DE EXPORTACAO PARA OS ESTADOS UNIDOS, COM A FINALIDADE DE ANULAR OS SUBSIDIOS OBTIDOS PELOS EXPORTADORES BRASILEIROS PARA CALCADOS FEMININOS, MATERIAIS TEXTEIS E SUAS OBRAS DE COURO, CHAPAS DE FERRO OU DE ACO LAMINADAS. ESTABELECE UMA ALIQUOTA ADICIONAL SOBRE AS EXPORTACOES DE SUCO DE LARANJA CONCENTRADO - REVOGACAO DA RESOLUCAO 879, DE 20/12/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1011"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-05-06"
 ementa: "FIXA AS ALIQUOTAS DO IMPOSTO DE EXPORTACAO PARA OS ESTADOS UNIDOS, COM A FINALIDADE DE ANULAR OS SUBSIDIOS OBTIDOS PELOS EXPORTADORES BRASILEIROS PARA CALCADOS FEMININOS, MATERIAIS TEXTEIS E SUAS OBRAS DE COURO, CHAPAS DE FERRO OU DE ACO LAMINADAS. ESTABELECE UMA ALIQUOTA ADICIONAL SOBRE AS EXPORTACOES DE SUCO DE LARANJA CONCENTRADO - REVOGACAO DA RESOLUCAO 879, DE 20/12/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1011"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.011
 

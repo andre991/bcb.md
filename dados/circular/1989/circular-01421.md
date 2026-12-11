@@ -1,15 +1,20 @@
 ---
-id: "circular-1421"
+id: "bcb:circular:1421"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1421"
 titulo: "Circular Nº 1.421"
-data_publicacao: "1989-01-16"
+data: "1989-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece que a parcela do recolhimento compulsório sobre depósitos à vista e sob aviso dos bancos comerciais, composta em OTN, não poderá sofrer acréscimo em relação ao valor nominal utilizado durante os períodos de movimentação que menciona."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1421"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-01-16"
 ementa: "Estabelece que a parcela do recolhimento compulsório sobre depósitos à vista e sob aviso dos bancos comerciais, composta em OTN, não poderá sofrer acréscimo em relação ao valor nominal utilizado durante os períodos de movimentação que menciona."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1421"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.421
 

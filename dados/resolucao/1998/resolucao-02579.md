@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2579"
+id: "bcb:resolucao:2579"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2579"
 titulo: "Resolução Nº 2.579"
-data_publicacao: "1998-12-23"
+data: "1998-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre alteração dos encargos financeiros incidentes em operações ao amparo do Programa de Cooperação Nipo-Brasileira para o Desenvolvimento dos Cerrados."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2579"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-12-23"
 ementa: "Dispõe sobre alteração dos encargos financeiros incidentes em operações ao amparo do Programa de Cooperação Nipo-Brasileira para o Desenvolvimento dos Cerrados."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2579"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.579
 

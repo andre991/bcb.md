@@ -1,15 +1,20 @@
 ---
-id: "circular-3069"
+id: "bcb:circular:3069"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3069"
 titulo: "Circular Nº 3.069"
-data_publicacao: "2001-11-28"
+data: "2001-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as aplicações de recursos dos fundos de aplicação em quotas de fundos de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3069"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-11-28"
 ementa: "Dispõe sobre as aplicações de recursos dos fundos de aplicação em quotas de fundos de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3069"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.069
 

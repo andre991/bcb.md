@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31618"
+id: "bcb:comunicado:31618"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31618"
 titulo: "Comunicado N° 31.618"
-data_publicacao: "2018-01-31"
+data: "2018-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito, Poupança e Investimento União dos Estados de Mato Grosso do Sul, Tocantins e Oeste da Bahia Sicredi União MS/TO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31618"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-01-31"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito, Poupança e Investimento União dos Estados de Mato Grosso do Sul, Tocantins e Oeste da Bahia Sicredi União MS/TO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31618"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.618
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3021"
+id: "bcb:carta-circular:3021"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3021"
 titulo: "Carta Circular Nº 3.021"
-data_publicacao: "2002-05-29"
+data: "2002-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a condição de autônomo ou subordinado, a partir de 3 de junho de 2002, dos participantes não-liquidantes que menciona."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3021"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-29"
 ementa: "Esclarece sobre a condição de autônomo ou subordinado, a partir de 3 de junho de 2002, dos participantes não-liquidantes que menciona."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3021"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.021
 

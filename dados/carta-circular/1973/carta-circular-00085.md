@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-85"
+id: "bcb:carta-circular:85"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "85"
 titulo: "Carta Circular Nº 85"
-data_publicacao: "1973-04-03"
+data: "1973-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "SUSPENDE, PARA O CASO QUE ESPECIFICA, A SANCAO DA CARTA CIRCULAR BCB 84/1973, QUE DISPOE NAO ACEITAR EM REFINANCIAMENTO OS PAPEIS EM QUE FIGURAREM COMO DEVEDORES OU FAVORECIDOS, AS EMPRESAS QUE RELACIONA, BEM COMO SEUS SOCIOS OU DIRETORES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=85"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-04-03"
 ementa: "SUSPENDE, PARA O CASO QUE ESPECIFICA, A SANCAO DA CARTA CIRCULAR BCB 84/1973, QUE DISPOE NAO ACEITAR EM REFINANCIAMENTO OS PAPEIS EM QUE FIGURAREM COMO DEVEDORES OU FAVORECIDOS, AS EMPRESAS QUE RELACIONA, BEM COMO SEUS SOCIOS OU DIRETORES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=85"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 85
 

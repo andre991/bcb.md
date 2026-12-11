@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4233"
+id: "bcb:comunicado:4233"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4233"
 titulo: "COMUNICADO N. 004233"
-data_publicacao: "1994-10-18"
+data: "1994-10-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais - TR relativas aos dias 15, 16 e 17 de outubro de 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4233"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-18"
 ementa: "Divulga as taxas referenciais - TR relativas aos dias 15, 16 e 17 de outubro de 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4233"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004233
 

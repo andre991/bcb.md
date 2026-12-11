@@ -1,14 +1,18 @@
 ---
-id: "comunicado-21352"
+id: "bcb:comunicado:21352"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21352"
 titulo: "COMUNICADO N. 021352"
-data_publicacao: "2011-08-09"
+data: "2011-08-09"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21352"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-09"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21352"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021352
 

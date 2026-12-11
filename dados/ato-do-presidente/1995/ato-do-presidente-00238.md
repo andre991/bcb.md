@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-238"
+id: "bcb:ato-do-presidente:238"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "238"
 titulo: "ATO-PRESI N. 000238"
-data_publicacao: "1995-03-06"
+data: "1995-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. ELSO BRITO DE MELO TAVARES das funcoes de liquidante da UNIPLAN ADMINISTRACAO E CONSORCIOS LTDA. - Em Liquidacao Extrajudicial, com sede na cidade do Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=238"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-06"
 ementa: "I - dispensar o Sr. ELSO BRITO DE MELO TAVARES das funcoes de liquidante da UNIPLAN ADMINISTRACAO E CONSORCIOS LTDA. - Em Liquidacao Extrajudicial, com sede na cidade do Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=238"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000238
 

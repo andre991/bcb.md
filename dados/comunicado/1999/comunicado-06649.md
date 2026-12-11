@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6649"
+id: "bcb:comunicado:6649"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6649"
 titulo: "COMUNICADO N. 006649"
-data_publicacao: "1999-03-15"
+data: "1999-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas para compra de Bonus do Banco Central do Brasil - Serie A (BBCA)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6649"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-15"
 ementa: "Divulga condicoes para acolhimento de propostas para compra de Bonus do Banco Central do Brasil - Serie A (BBCA)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6649"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006649
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-187"
+id: "bcb:ato-do-presidente:187"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "187"
 titulo: "ATO-PRESI N. 000187"
-data_publicacao: "1995-01-23"
+data: "1995-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do BANCO OPEN S.A. (CGC n. 42.466.284/0001-74), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=187"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-23"
 ementa: "I - decretar a liquidacao extrajudicial do BANCO OPEN S.A. (CGC n. 42.466.284/0001-74), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=187"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000187
 

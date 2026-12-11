@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29659"
+id: "bcb:comunicado:29659"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29659"
 titulo: "Comunicado N° 29.659"
-data_publicacao: "2016-06-30"
+data: "2016-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Calendário das Reuniões Ordinárias do Comitê de Política Monetária (Copom) para o ano de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29659"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-06-30"
 ementa: "Divulga o Calendário das Reuniões Ordinárias do Comitê de Política Monetária (Copom) para o ano de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29659"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.659
 

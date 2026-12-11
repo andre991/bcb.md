@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1298"
+id: "bcb:resolucao:1298"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1298"
 titulo: "Resolução Nº 1.298"
-data_publicacao: "1987-03-26"
+data: "1987-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "CAPTACAO DE DEPOSITOS DE POUPANCA PESSOAS FISICAS, NA MODALIDADE DE CADERNETA VINCULADA, DESTINADAS A CONCESSAO DE CREDITO HABITACIONAL - REGULAMENTACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1298"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-26"
 ementa: "CAPTACAO DE DEPOSITOS DE POUPANCA PESSOAS FISICAS, NA MODALIDADE DE CADERNETA VINCULADA, DESTINADAS A CONCESSAO DE CREDITO HABITACIONAL - REGULAMENTACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1298"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.298
 

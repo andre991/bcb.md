@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20006"
+id: "bcb:comunicado:20006"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20006"
 titulo: "COMUNICADO N. 020006"
-data_publicacao: "2010-08-05"
+data: "2010-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Concórdia S/A Corretora de Valores Mobiliários, Câmbio e Commodities."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20006"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-05"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Concórdia S/A Corretora de Valores Mobiliários, Câmbio e Commodities."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20006"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020006
 

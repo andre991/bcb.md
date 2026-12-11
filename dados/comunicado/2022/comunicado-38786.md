@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38786"
+id: "bcb:comunicado:38786"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38786"
 titulo: "Comunicado N° 38.786"
-data_publicacao: "2022-06-21"
+data: "2022-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 18, 19 e 20 de junho de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38786"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-06-21"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 18, 19 e 20 de junho de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38786"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.786
 

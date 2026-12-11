@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4389"
+id: "bcb:resolucao:4389"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4389"
 titulo: "Resolução Nº 4.389"
-data_publicacao: "2014-12-18"
+data: "2014-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.277, de 31 de outubro de 2013, que estabelece procedimentos mínimos a serem observados no processo de apreçamento de instrumentos financeiros avaliados pelo valor de mercado."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4389"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-18"
 ementa: "Altera a Resolução nº 4.277, de 31 de outubro de 2013, que estabelece procedimentos mínimos a serem observados no processo de apreçamento de instrumentos financeiros avaliados pelo valor de mercado."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4389"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.389
 

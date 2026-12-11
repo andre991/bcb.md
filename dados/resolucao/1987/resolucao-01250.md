@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1250"
+id: "bcb:resolucao:1250"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1250"
 titulo: "Resolução Nº 1.250"
-data_publicacao: "1987-01-28"
+data: "1987-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "AUTORIZACAO PARA OPERAR EM CAMBIO - POSSIBILIDADE DE DUPLO CREDENCIAMENTO DE BANCO COMERCIAL DE BANCO DE INVESTIMENTO LIGADOS, NA EXISTENCIA DE ACIONISTAS MINIRITARIOS EXCLUSIVOS DO BANCO DE INVESTIMENTO, DETENTORES DE PERCENTUAL MINIMO DE SEU CAPITAL VOTANTE, A SER FIXADO PELO BANCO CENTRAL - REVOGACAO DAS RESOLUCOES 944, DE 21/08/84 E 1018, DE 05/06/85."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1250"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-01-28"
 ementa: "AUTORIZACAO PARA OPERAR EM CAMBIO - POSSIBILIDADE DE DUPLO CREDENCIAMENTO DE BANCO COMERCIAL DE BANCO DE INVESTIMENTO LIGADOS, NA EXISTENCIA DE ACIONISTAS MINIRITARIOS EXCLUSIVOS DO BANCO DE INVESTIMENTO, DETENTORES DE PERCENTUAL MINIMO DE SEU CAPITAL VOTANTE, A SER FIXADO PELO BANCO CENTRAL - REVOGACAO DAS RESOLUCOES 944, DE 21/08/84 E 1018, DE 05/06/85."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1250"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.250
 

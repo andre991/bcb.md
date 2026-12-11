@@ -1,15 +1,20 @@
 ---
-id: "circular-2483"
+id: "bcb:circular:2483"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2483"
 titulo: "Circular Nº 2.483"
-data_publicacao: "1994-09-15"
+data: "1994-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "REDEFINE REGRAS ACERCA DO RECOLHIMENTO DO ENCAIXE OBRIGATÓRIO SOBRE OS RECURSOS DE DEPÓSITOS DE POUPANÇA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2483"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-15"
 ementa: "REDEFINE REGRAS ACERCA DO RECOLHIMENTO DO ENCAIXE OBRIGATÓRIO SOBRE OS RECURSOS DE DEPÓSITOS DE POUPANÇA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2483"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.483
 

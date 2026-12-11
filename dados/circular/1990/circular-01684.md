@@ -1,15 +1,20 @@
 ---
-id: "circular-1684"
+id: "bcb:circular:1684"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1684"
 titulo: "Circular Nº 1.684"
-data_publicacao: "1990-04-20"
+data: "1990-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - POSICAO DE CAMBIO COMPRADA - DEPOSITO NO BANCO CENTRAL DO QUE EXCEDER O MONTANTE DE MILHAO DE DOLARES, EM CONDICOES SEMELHANTES AS DOS DEPOSITOS PREVISTOS NA RESOLUCAO 1691, 18/03/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1684"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-20"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - POSICAO DE CAMBIO COMPRADA - DEPOSITO NO BANCO CENTRAL DO QUE EXCEDER O MONTANTE DE MILHAO DE DOLARES, EM CONDICOES SEMELHANTES AS DOS DEPOSITOS PREVISTOS NA RESOLUCAO 1691, 18/03/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1684"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.684
 

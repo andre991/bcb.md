@@ -1,15 +1,20 @@
 ---
-id: "circular-2502"
+id: "bcb:circular:2502"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2502"
 titulo: "Circular Nº 2.502"
-data_publicacao: "1994-10-26"
+data: "1994-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre autorização para funcionamento, transferência de controle societário e reorganização das instituições autorizadas a funcionar pelo Banco Central do Brasil, exceto cooperativas de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2502"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-26"
 ementa: "Dispõe sobre autorização para funcionamento, transferência de controle societário e reorganização das instituições autorizadas a funcionar pelo Banco Central do Brasil, exceto cooperativas de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2502"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.502
 

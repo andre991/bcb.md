@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18428"
+id: "bcb:comunicado:18428"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18428"
 titulo: "COMUNICADO N. 018428"
-data_publicacao: "2009-05-07"
+data: "2009-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Finansinos S.A. - Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18428"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-05-07"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Finansinos S.A. - Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18428"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018428
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41341"
+id: "bcb:comunicado:41341"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41341"
 titulo: "Comunicado N° 41.341"
-data_publicacao: "2024-03-08"
+data: "2024-03-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controlador de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 11 de setembro de 2023"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41341"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-03-08"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controlador de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 11 de setembro de 2023"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41341"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.341
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5015"
+id: "bcb:resolucao-cmn:5015"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5015"
 titulo: "Resolução CMN N° 5.015"
-data_publicacao: "2022-04-28"
+data: "2022-04-28"
 orgao: "Conselho Monetário Nacional"
+resumo: "Revoga a Resolução nº 437, de 20 de julho de 1977, em cumprimento ao Decreto nº 10.139, de 28 de novembro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5015"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-04-28"
 ementa: "Revoga a Resolução nº 437, de 20 de julho de 1977, em cumprimento ao Decreto nº 10.139, de 28 de novembro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5015"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.015
 

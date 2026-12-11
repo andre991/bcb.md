@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3855"
+id: "bcb:resolucao:3855"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3855"
 titulo: "Resolução Nº 3.855"
-data_publicacao: "2010-05-27"
+data: "2010-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o direcionamento de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3855"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-27"
 ementa: "Dispõe sobre o direcionamento de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3855"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.855
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4262"
+id: "bcb:resolucao:4262"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4262"
 titulo: "Resolução Nº 4.262"
-data_publicacao: "2013-08-22"
+data: "2013-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a redação do inciso VIII do § 1º do art. 9º da Resolução nº 2.827, de 30 de março de 2001, excluindo do limite global de contingenciamento operações de empresas estatais do setor de saneamento destinadas ao pagamento de dívidas contraídas junto ao Sistema Financeiro Nacional."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4262"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-08-22"
 ementa: "Altera a redação do inciso VIII do § 1º do art. 9º da Resolução nº 2.827, de 30 de março de 2001, excluindo do limite global de contingenciamento operações de empresas estatais do setor de saneamento destinadas ao pagamento de dívidas contraídas junto ao Sistema Financeiro Nacional."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4262"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.262
 

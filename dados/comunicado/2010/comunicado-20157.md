@@ -1,14 +1,18 @@
 ---
-id: "comunicado-20157"
+id: "bcb:comunicado:20157"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20157"
 titulo: "COMUNICADO N. 020157"
-data_publicacao: "2010-09-22"
+data: "2010-09-22"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20157"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-09-22"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20157"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020157
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13156"
+id: "bcb:comunicado:13156"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13156"
 titulo: "COMUNICADO N. 013156"
-data_publicacao: "2005-03-23"
+data: "2005-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras que o roteiro mínimo de testes do BACEN JUD 2.0 está disponível na Internet."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13156"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-23"
 ementa: "Comunica às instituições financeiras que o roteiro mínimo de testes do BACEN JUD 2.0 está disponível na Internet."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13156"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013156
 

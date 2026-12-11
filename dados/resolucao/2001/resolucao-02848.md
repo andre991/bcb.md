@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2848"
+id: "bcb:resolucao:2848"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2848"
 titulo: "Resolução Nº 2.848"
-data_publicacao: "2001-06-29"
+data: "2001-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre condições e procedimentos a serem observados na formalização das operações de alongamento de dívidas vinculadas ao Programa de Recuperação da Lavoura Cacaueira Baiana e na aplicação do saldo de recursos do citado Programa."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2848"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-29"
 ementa: "Dispõe sobre condições e procedimentos a serem observados na formalização das operações de alongamento de dívidas vinculadas ao Programa de Recuperação da Lavoura Cacaueira Baiana e na aplicação do saldo de recursos do citado Programa."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2848"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.848
 

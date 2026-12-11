@@ -1,15 +1,20 @@
 ---
-id: "circular-1682"
+id: "bcb:circular:1682"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1682"
 titulo: "Circular Nº 1.682"
-data_publicacao: "1990-04-19"
+data: "1990-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS (SCCOP) -AUTORIZACAO PARA O TRANSITO PELO SERVICO DE DOCUMENTOS EMITIDOS EM CRUZADOS NOVOS, ACOLHIDOS PELO BANCO NACIONAL DE CREDITO COOPERATIVO S/A - EM LIQUIDACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1682"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-19"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS (SCCOP) -AUTORIZACAO PARA O TRANSITO PELO SERVICO DE DOCUMENTOS EMITIDOS EM CRUZADOS NOVOS, ACOLHIDOS PELO BANCO NACIONAL DE CREDITO COOPERATIVO S/A - EM LIQUIDACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1682"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.682
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9338"
+id: "bcb:comunicado:9338"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9338"
 titulo: "COMUNICADO N. 009338"
-data_publicacao: "2002-03-21"
+data: "2002-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Cargill S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9338"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-21"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Cargill S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9338"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009338
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7058"
+id: "bcb:comunicado:7058"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7058"
 titulo: "COMUNICADO N. 007058"
-data_publicacao: "1999-11-16"
+data: "1999-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de administracao na Barigui S/A _ Credito, Financiamento e Investimentos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7058"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-16"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de administracao na Barigui S/A _ Credito, Financiamento e Investimentos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7058"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007058
 

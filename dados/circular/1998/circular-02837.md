@@ -1,15 +1,20 @@
 ---
-id: "circular-2837"
+id: "bcb:circular:2837"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2837"
 titulo: "Circular Nº 2.837"
-data_publicacao: "1998-09-16"
+data: "1998-09-16"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a realização de operações compromissadas tendo por objeto as Notas do Banco Central do Brasil que menciona."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2837"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-09-16"
 ementa: "Autoriza a realização de operações compromissadas tendo por objeto as Notas do Banco Central do Brasil que menciona."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2837"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.837
 

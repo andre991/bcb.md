@@ -1,15 +1,20 @@
 ---
-id: "resolucao-45"
+id: "bcb:resolucao:45"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "45"
 titulo: "Resolução Nº 45"
-data_publicacao: "1966-12-30"
+data: "1966-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamentação de aceite de Letras de Câmbio, incluído o crédito direto ao consumidor."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=45"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-12-30"
 ementa: "Regulamentação de aceite de Letras de Câmbio, incluído o crédito direto ao consumidor."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=45"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 45
 

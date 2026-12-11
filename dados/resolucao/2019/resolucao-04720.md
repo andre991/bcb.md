@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4720"
+id: "bcb:resolucao:4720"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4720"
 titulo: "Resolução N° 4.720"
-data_publicacao: "2019-05-30"
+data: "2019-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os critérios gerais para elaboração e divulgação de demonstrações financeiras pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4720"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-05-30"
 ementa: "Dispõe sobre os critérios gerais para elaboração e divulgação de demonstrações financeiras pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4720"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.720
 

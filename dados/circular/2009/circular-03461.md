@@ -1,15 +1,20 @@
 ---
-id: "circular-3461"
+id: "bcb:circular:3461"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3461"
 titulo: "Circular Nº 3.461"
-data_publicacao: "2009-07-24"
+data: "2009-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida as regras sobre os procedimentos a serem adotados na prevenção e combate às atividades relacionadas com os crimes previstos na Lei nº 9.613, de 3 de março de 1998."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3461"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-24"
 ementa: "Consolida as regras sobre os procedimentos a serem adotados na prevenção e combate às atividades relacionadas com os crimes previstos na Lei nº 9.613, de 3 de março de 1998."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3461"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.461
 

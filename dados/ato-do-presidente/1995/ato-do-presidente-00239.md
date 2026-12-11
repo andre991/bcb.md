@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-239"
+id: "bcb:ato-do-presidente:239"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "239"
 titulo: "ATO-PRESI N. 000239"
-data_publicacao: "1995-03-09"
+data: "1995-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. ANTONIO ROBERTO NOBREGA TELLES DE MENEZES das funcoes de liquidante do BANCO OPEN S.A., ora sob re- gime de liquidacao extrajudicial, com sede na cidade do Rio de Janei- ro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=239"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-09"
 ementa: "I - dispensar o Sr. ANTONIO ROBERTO NOBREGA TELLES DE MENEZES das funcoes de liquidante do BANCO OPEN S.A., ora sob re- gime de liquidacao extrajudicial, com sede na cidade do Rio de Janei- ro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=239"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000239
 

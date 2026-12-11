@@ -1,15 +1,20 @@
 ---
-id: "circular-343"
+id: "bcb:circular:343"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "343"
 titulo: "Circular Nº 343"
-data_publicacao: "1977-04-22"
+data: "1977-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a relação dos órgãos do Governo Federal aos quais compete decidir, em cada caso, sobre a isenção do recolhimento restituível incidente sobre importações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=343"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-04-22"
 ementa: "Altera a relação dos órgãos do Governo Federal aos quais compete decidir, em cada caso, sobre a isenção do recolhimento restituível incidente sobre importações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=343"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 343
 

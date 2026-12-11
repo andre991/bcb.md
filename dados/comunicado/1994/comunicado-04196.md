@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4196"
+id: "bcb:comunicado:4196"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4196"
 titulo: "COMUNICADO N. 004196"
-data_publicacao: "1994-09-26"
+data: "1994-09-26"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4196"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-26"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4196"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004196
 

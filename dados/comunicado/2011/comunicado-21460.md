@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21460"
+id: "bcb:comunicado:21460"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21460"
 titulo: "COMUNICADO N. 021460"
-data_publicacao: "2011-09-09"
+data: "2011-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "Designa substituto de Liquidante, por motivo de afastamento tempo- rario do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21460"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-09"
 ementa: "Designa substituto de Liquidante, por motivo de afastamento tempo- rario do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21460"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021460
 

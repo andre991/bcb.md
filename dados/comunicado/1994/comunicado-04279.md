@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4279"
+id: "bcb:comunicado:4279"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4279"
 titulo: "COMUNICADO N. 004279"
-data_publicacao: "1994-11-10"
+data: "1994-11-10"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre alteracao de informa- coes relativas a Circular n. 2.499, de 20.10.94, em decorrencia da edicao da Circular n. 2.506, de 10.11.94."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4279"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-10"
 ementa: "Esclarece sobre alteracao de informa- coes relativas a Circular n. 2.499, de 20.10.94, em decorrencia da edicao da Circular n. 2.506, de 10.11.94."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4279"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004279
 

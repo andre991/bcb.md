@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4313"
+id: "bcb:resolucao:4313"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4313"
 titulo: "Resolução Nº 4.313"
-data_publicacao: "2014-03-27"
+data: "2014-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as disposições referentes aos beneficiários do crédito rural, de que trata o Manual de Crédito Rural (MCR 1-4)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4313"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-03-27"
 ementa: "Altera as disposições referentes aos beneficiários do crédito rural, de que trata o Manual de Crédito Rural (MCR 1-4)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4313"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.313
 

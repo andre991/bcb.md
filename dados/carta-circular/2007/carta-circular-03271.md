@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3271"
+id: "bcb:carta-circular:3271"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3271"
 titulo: "Carta Circular Nº 3.271"
-data_publicacao: "2007-03-22"
+data: "2007-03-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga instruções para o registro de contratações de operações de crédito no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3271"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-03-22"
 ementa: "Divulga instruções para o registro de contratações de operações de crédito no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3271"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.271
 

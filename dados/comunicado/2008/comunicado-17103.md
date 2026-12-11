@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17103"
+id: "bcb:comunicado:17103"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17103"
 titulo: "COMUNICADO N. 017103"
-data_publicacao: "2008-07-10"
+data: "2008-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco de La Nación Agentina"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17103"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-10"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco de La Nación Agentina"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17103"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017103
 

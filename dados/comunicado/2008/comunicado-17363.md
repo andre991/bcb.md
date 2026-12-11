@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17363"
+id: "bcb:comunicado:17363"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17363"
 titulo: "COMUNICADO N. 017363"
-data_publicacao: "2008-09-05"
+data: "2008-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Mútuo dos Médicos e Demais Profissionais da Área de Saúde da Região Noroeste de São Paulo, em transformação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17363"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-09-05"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Mútuo dos Médicos e Demais Profissionais da Área de Saúde da Região Noroeste de São Paulo, em transformação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17363"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017363
 

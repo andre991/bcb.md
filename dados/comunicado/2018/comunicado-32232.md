@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32232"
+id: "bcb:comunicado:32232"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32232"
 titulo: "Comunicado N° 32.232"
-data_publicacao: "2018-06-25"
+data: "2018-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da C6 Corretora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32232"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-06-25"
 ementa: "Divulga Declaração de Propósito de responsabilidade da C6 Corretora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32232"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.232
 

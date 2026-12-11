@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14259"
+id: "bcb:comunicado:14259"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14259"
 titulo: "COMUNICADO N. 014259"
-data_publicacao: "2006-03-10"
+data: "2006-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica procedimentos para a convergência das normas de contabilidade e auditoria aplicáveis às instituições financeiras e às demais instituições autorizadas a funcionar pelo Banco Central do Brasil com as normas internacionais promulgadas pelo International Accounting Standards Board (IASB) e pela International Federation of Accountants (IFAC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14259"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-10"
 ementa: "Comunica procedimentos para a convergência das normas de contabilidade e auditoria aplicáveis às instituições financeiras e às demais instituições autorizadas a funcionar pelo Banco Central do Brasil com as normas internacionais promulgadas pelo International Accounting Standards Board (IASB) e pela International Federation of Accountants (IFAC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14259"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014259
 

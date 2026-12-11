@@ -1,15 +1,20 @@
 ---
-id: "circular-242"
+id: "bcb:circular:242"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "242"
 titulo: "Circular Nº 242"
-data_publicacao: "1974-12-26"
+data: "1974-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas sobre o desmembramento da Gerência de Coordenação do Crédito Rural e Industrial (GECRI) em duas unidades distintas: a Gerência do Crédito Rural (GERUR) e a Gerência do Crédito Industrial e Programas Especiais (GESPE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=242"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-12-26"
 ementa: "Baixa normas sobre o desmembramento da Gerência de Coordenação do Crédito Rural e Industrial (GECRI) em duas unidades distintas: a Gerência do Crédito Rural (GERUR) e a Gerência do Crédito Industrial e Programas Especiais (GESPE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=242"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 242
 

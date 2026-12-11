@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1150"
+id: "bcb:ato-do-presidente:1150"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1150"
 titulo: "ATO-PRESI N. 001150"
-data_publicacao: "2009-01-09"
+data: "2009-01-09"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da AGENTE BR SOCIEDADE CORRETORA DE CÂMBIO LTDA. (CNPJ 66.595.083/0001-17), com sede em São Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1150"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-01-09"
 ementa: "I - decretar a liquidação extrajudicial da AGENTE BR SOCIEDADE CORRETORA DE CÂMBIO LTDA. (CNPJ 66.595.083/0001-17), com sede em São Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1150"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001150
 

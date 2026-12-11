@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2437"
+id: "bcb:resolucao:2437"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2437"
 titulo: "Resolução Nº 2.437"
-data_publicacao: "1997-10-30"
+data: "1997-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a metodologia de cálculo da Taxa Referencial - TR de dias não-úteis e consolida as normas relativas à TR e à Taxa Básica Financeira - TBF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2437"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-10-30"
 ementa: "Altera a metodologia de cálculo da Taxa Referencial - TR de dias não-úteis e consolida as normas relativas à TR e à Taxa Básica Financeira - TBF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2437"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.437
 

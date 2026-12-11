@@ -1,15 +1,20 @@
 ---
-id: "resolucao-coseg-1"
+id: "bcb:resolucao-coseg:1"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução Coseg"
 numero: "1"
 titulo: "Resolução Coseg N° 1"
-data_publicacao: "2026-03-25"
+data: "2026-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Regulamento das edificações do Banco Central do Brasil, em Brasília."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Coseg&numero=1"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-25"
 ementa: "Divulga o Regulamento das edificações do Banco Central do Brasil, em Brasília."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Coseg&numero=1"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Coseg N° 1
 

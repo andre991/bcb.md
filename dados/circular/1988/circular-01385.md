@@ -1,15 +1,20 @@
 ---
-id: "circular-1385"
+id: "bcb:circular:1385"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1385"
 titulo: "Circular Nº 1.385"
-data_publicacao: "1988-11-30"
+data: "1988-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO BRASILEIRO DE FINANCIAMENTO (PBF) - FASE IV - PROPOE NORMATIVOS REGULAMENTANDO A IMPLEMENTACAO DAS MEDIDAS APROVADAS NOS CONTRATOS FIRMADOS COM A COMUNIDADE FINANCEIRA INTERNACIONAL, EM 22/09/88 - \"RELENDING\" - ALTERACAO DA RESOLUCAO 595, DE 16/01/80 E DA CIRCULAR 1302, DE 18/03/88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1385"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-11-30"
 ementa: "PLANO BRASILEIRO DE FINANCIAMENTO (PBF) - FASE IV - PROPOE NORMATIVOS REGULAMENTANDO A IMPLEMENTACAO DAS MEDIDAS APROVADAS NOS CONTRATOS FIRMADOS COM A COMUNIDADE FINANCEIRA INTERNACIONAL, EM 22/09/88 - \"RELENDING\" - ALTERACAO DA RESOLUCAO 595, DE 16/01/80 E DA CIRCULAR 1302, DE 18/03/88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1385"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.385
 

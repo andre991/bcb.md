@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25018"
+id: "bcb:comunicado:25018"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25018"
 titulo: "Comunicado Nº 25.018"
-data_publicacao: "2013-12-20"
+data: "2013-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga às instituições financeiras e às bolsas de valores o teor de ofício subscrito pela Juí-za de Direito da Quadragésima Vara Cível da Comarca de São Paulo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25018"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-20"
 ementa: "Divulga às instituições financeiras e às bolsas de valores o teor de ofício subscrito pela Juí-za de Direito da Quadragésima Vara Cível da Comarca de São Paulo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25018"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.018
 

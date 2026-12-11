@@ -1,15 +1,20 @@
 ---
-id: "circular-1496"
+id: "bcb:circular:1496"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1496"
 titulo: "Circular Nº 1.496"
-data_publicacao: "1989-06-16"
+data: "1989-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga os capítulos 16 (Créditos Fundiários) e 21 (Créditos para Aviação Agrícola) do Manual de Crédito Rural - MCR, sem prejuízo da possibilidade de concessão de créditos da espécie, com observância das normas vigentes no Crédito Rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1496"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-06-16"
 ementa: "Revoga os capítulos 16 (Créditos Fundiários) e 21 (Créditos para Aviação Agrícola) do Manual de Crédito Rural - MCR, sem prejuízo da possibilidade de concessão de créditos da espécie, com observância das normas vigentes no Crédito Rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1496"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.496
 

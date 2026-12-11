@@ -1,15 +1,20 @@
 ---
-id: "resolucao-93"
+id: "bcb:resolucao:93"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "93"
 titulo: "Resolução Nº 93"
-data_publicacao: "1968-06-26"
+data: "1968-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS ESTADUAIS E INTERESTADUAIS DE DESENVOLVIMENTO - CONSTITUICAO E FUNCIONAMENTO. REGULAMENTACAO E NORMAS. SUGESTOES DA COMISSAO INDICADA PELO PLENARIO DA I REUNIAO DE BANCOS OFICIAIS ESTADUAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=93"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1968-06-26"
 ementa: "BANCOS ESTADUAIS E INTERESTADUAIS DE DESENVOLVIMENTO - CONSTITUICAO E FUNCIONAMENTO. REGULAMENTACAO E NORMAS. SUGESTOES DA COMISSAO INDICADA PELO PLENARIO DA I REUNIAO DE BANCOS OFICIAIS ESTADUAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=93"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 93
 

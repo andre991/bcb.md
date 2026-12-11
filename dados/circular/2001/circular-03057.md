@@ -1,15 +1,20 @@
 ---
-id: "circular-3057"
+id: "bcb:circular:3057"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3057"
 titulo: "Circular Nº 3.057"
-data_publicacao: "2001-08-31"
+data: "2001-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova regulamento que disciplina o funcionamento dos sistemas operados pelas câmaras e pelos prestadores de serviços de compensação e de liquidação que integram o sistema de pagamentos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3057"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-31"
 ementa: "Aprova regulamento que disciplina o funcionamento dos sistemas operados pelas câmaras e pelos prestadores de serviços de compensação e de liquidação que integram o sistema de pagamentos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3057"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.057
 

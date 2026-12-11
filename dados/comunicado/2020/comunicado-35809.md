@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35809"
+id: "bcb:comunicado:35809"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35809"
 titulo: "Comunicado N° 35.809"
-data_publicacao: "2020-06-15"
+data: "2020-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Corretora Amazonense de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35809"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-15"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Corretora Amazonense de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35809"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.809
 

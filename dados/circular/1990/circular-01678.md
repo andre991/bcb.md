@@ -1,15 +1,20 @@
 ---
-id: "circular-1678"
+id: "bcb:circular:1678"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1678"
 titulo: "Circular Nº 1.678"
-data_publicacao: "1990-04-18"
+data: "1990-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTA A REMUNERACAO, CONVERSAO E AJUSTE DO ENCAIXE OBRIGATORIO SOBRE DEPOSITOS DE POUPANCA MANTIDOS JUNTO AO BANCO CENTRAL. REVOGA A CIRCULAR 1668, DE 11/04/90 E FIXA NORMAS PARA CONVERSAO E AJUSTES. VER VOTO BCB 353/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1678"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-18"
 ementa: "REGULAMENTA A REMUNERACAO, CONVERSAO E AJUSTE DO ENCAIXE OBRIGATORIO SOBRE DEPOSITOS DE POUPANCA MANTIDOS JUNTO AO BANCO CENTRAL. REVOGA A CIRCULAR 1668, DE 11/04/90 E FIXA NORMAS PARA CONVERSAO E AJUSTES. VER VOTO BCB 353/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1678"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.678
 

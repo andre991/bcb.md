@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5216"
+id: "bcb:resolucao-cmn:5216"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5216"
 titulo: "Resolução CMN N° 5.216"
-data_publicacao: "2025-05-22"
+data: "2025-05-22"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera o percentual da exigibilidade e das subexigibilidades dos recursos obrigatórios (MCR 6-2), estende às cooperativas de crédito a exigibilidade do MCR 6-2, altera o percentual da exigibilidade dos recursos da poupança rural (MCR 6-4) e dos recursos captados por meio da emissão de Letra de Crédito do Agronegócio (MCR 6-7) e ajusta outros dispositivos do MCR 6-7."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5216"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-05-22"
 ementa: "Altera o percentual da exigibilidade e das subexigibilidades dos recursos obrigatórios (MCR 6-2), estende às cooperativas de crédito a exigibilidade do MCR 6-2, altera o percentual da exigibilidade dos recursos da poupança rural (MCR 6-4) e dos recursos captados por meio da emissão de Letra de Crédito do Agronegócio (MCR 6-7) e ajusta outros dispositivos do MCR 6-7."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5216"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.216
 

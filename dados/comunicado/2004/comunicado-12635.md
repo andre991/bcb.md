@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12635"
+id: "bcb:comunicado:12635"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12635"
 titulo: "COMUNICADO N. 012635"
-data_publicacao: "2004-11-03"
+data: "2004-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 30 e 31 de outubro e 01 de novembro de 2004."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12635"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-11-03"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 30 e 31 de outubro e 01 de novembro de 2004."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12635"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012635
 

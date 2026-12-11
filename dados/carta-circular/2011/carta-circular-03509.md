@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3509"
+id: "bcb:carta-circular:3509"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3509"
 titulo: "Carta Circular Nº 3.509"
-data_publicacao: "2011-05-02"
+data: "2011-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga instruções aplicáveis às instituições financeiras e às demais instituições para as quais tenha sido decretado o regime de liquidação extrajudicial em relação ao documento de código 3050, de que trata a Carta Circular nº 3.463, de 6 de agosto de 2010."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3509"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-05-02"
 ementa: "Divulga instruções aplicáveis às instituições financeiras e às demais instituições para as quais tenha sido decretado o regime de liquidação extrajudicial em relação ao documento de código 3050, de que trata a Carta Circular nº 3.463, de 6 de agosto de 2010."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3509"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.509
 

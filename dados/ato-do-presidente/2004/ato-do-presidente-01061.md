@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1061"
+id: "bcb:ato-do-presidente:1061"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1061"
 titulo: "ATO-PRESI N. 001061"
-data_publicacao: "2004-04-08"
+data: "2004-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da COOPERATIVA DE CRÉDITO POPULAR DE OLÍMPIA LTDA. (CNPJ 53.224.630/0001 06), com sede em Olímpia (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1061"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-04-08"
 ementa: "I - decretar a liquidação extrajudicial da COOPERATIVA DE CRÉDITO POPULAR DE OLÍMPIA LTDA. (CNPJ 53.224.630/0001 06), com sede em Olímpia (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1061"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001061
 

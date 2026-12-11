@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24118"
+id: "bcb:comunicado:24118"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24118"
 titulo: "Comunicado Nº 24.118"
-data_publicacao: "2013-06-25"
+data: "2013-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às instituições financei-ras e bolsas de valores determinação de autoridade judiciária referente ao levantamento da indisponibilidade de bens dos controladores e ex-administradores do Consórcio Fiorelli Administração de Bens Ltda. (CNPJ 45.793.684/0001-64)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24118"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-25"
 ementa: "Transmite às instituições financei-ras e bolsas de valores determinação de autoridade judiciária referente ao levantamento da indisponibilidade de bens dos controladores e ex-administradores do Consórcio Fiorelli Administração de Bens Ltda. (CNPJ 45.793.684/0001-64)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24118"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.118
 

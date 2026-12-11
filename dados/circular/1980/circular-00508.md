@@ -1,15 +1,20 @@
 ---
-id: "circular-508"
+id: "bcb:circular:508"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "508"
 titulo: "Circular Nº 508"
-data_publicacao: "1980-03-05"
+data: "1980-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTA A RES CMN 602/80, QUE DISPOE SOBRE O PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=508"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-03-05"
 ementa: "REGULAMENTA A RES CMN 602/80, QUE DISPOE SOBRE O PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=508"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 508
 

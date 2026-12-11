@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-17"
+id: "bcb:ato-de-diretor:17"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "17"
 titulo: "ATO-DE-DIRETOR N. 000017"
-data_publicacao: "1997-01-14"
+data: "1997-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO na empresa INTERUNION S.A. CORRETO- RA DE TITULOS, VALORES E CAMBIO (C.G.C. n. 29.621.281/0001-81), em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ), COMISSAO composta pelo Sr. WALDEMIRO LAZARO MENDES FERREIRA (matricula n. 9.622.500-9), na funcao de Presidente, e pelos Srs. RICARDO FARIA DE REZENDE (matricula n. 8.598.980-0) e MARIA AUXILIADORA DE PAIVA MENE- ZES (matricula n² 6.830.690-3), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=17"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-14"
 ementa: "nomear, para proceder a INQUERITO na empresa INTERUNION S.A. CORRETO- RA DE TITULOS, VALORES E CAMBIO (C.G.C. n. 29.621.281/0001-81), em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ), COMISSAO composta pelo Sr. WALDEMIRO LAZARO MENDES FERREIRA (matricula n. 9.622.500-9), na funcao de Presidente, e pelos Srs. RICARDO FARIA DE REZENDE (matricula n. 8.598.980-0) e MARIA AUXILIADORA DE PAIVA MENE- ZES (matricula n² 6.830.690-3), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=17"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000017
 

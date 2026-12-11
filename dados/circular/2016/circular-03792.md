@@ -1,15 +1,20 @@
 ---
-id: "circular-3792"
+id: "bcb:circular:3792"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3792"
 titulo: "Circular N° 3.792"
-data_publicacao: "2016-06-01"
+data: "2016-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Circulares ns. 3.090, de 1º de março de 2002, 3.093, de 1º de março de 2002, 3.569, de 22 de dezembro de 2011, e 3.632, de 21 de fevereiro de 2013, no que diz respeito à regra de replicação de informação na hipótese de ausência de dados relativos a um ou mais dias do período de cálculo de recolhimentos compulsórios e encaixe obrigatório."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3792"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-06-01"
 ementa: "Altera as Circulares ns. 3.090, de 1º de março de 2002, 3.093, de 1º de março de 2002, 3.569, de 22 de dezembro de 2011, e 3.632, de 21 de fevereiro de 2013, no que diz respeito à regra de replicação de informação na hipótese de ausência de dados relativos a um ou mais dias do período de cálculo de recolhimentos compulsórios e encaixe obrigatório."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3792"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.792
 

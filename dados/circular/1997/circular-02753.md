@@ -1,15 +1,20 @@
 ---
-id: "circular-2753"
+id: "bcb:circular:2753"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2753"
 titulo: "Circular Nº 2.753"
-data_publicacao: "1997-05-07"
+data: "1997-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O REGULAMENTO DE IMPORTAÇÃO, INSTITUÍDO PELA CIRCULAR Nº 2.730, DE 13.12.96"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2753"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-07"
 ementa: "ALTERA O REGULAMENTO DE IMPORTAÇÃO, INSTITUÍDO PELA CIRCULAR Nº 2.730, DE 13.12.96"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2753"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.753
 

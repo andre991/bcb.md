@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2419"
+id: "bcb:resolucao:2419"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2419"
 titulo: "Resolução Nº 2.419"
-data_publicacao: "1997-09-02"
+data: "1997-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Programa de Apoio à Reestruturação e ao Ajuste Fiscal de Estados - Altera o parágrafo 1º do art. 1º da Resolução nº 2.366, de 17.03.97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2419"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-02"
 ementa: "Programa de Apoio à Reestruturação e ao Ajuste Fiscal de Estados - Altera o parágrafo 1º do art. 1º da Resolução nº 2.366, de 17.03.97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2419"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.419
 

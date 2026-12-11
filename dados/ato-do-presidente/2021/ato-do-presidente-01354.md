@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1354"
+id: "bcb:ato-do-presidente:1354"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1354"
 titulo: "Ato do Presidente N° 1.354"
-data_publicacao: "2021-03-11"
+data: "2021-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta a liquidação extrajudicial da CHB - Companhia Hipotecária Brasileira."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1354"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-03-11"
 ementa: "Decreta a liquidação extrajudicial da CHB - Companhia Hipotecária Brasileira."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1354"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.354
 

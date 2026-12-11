@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38010"
+id: "bcb:comunicado:38010"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38010"
 titulo: "Comunicado N° 38.010"
-data_publicacao: "2021-12-07"
+data: "2021-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 4, 5 e 6 de dezembro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38010"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-07"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 4, 5 e 6 de dezembro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38010"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.010
 

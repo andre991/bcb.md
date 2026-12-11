@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4795"
+id: "bcb:resolucao:4795"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4795"
 titulo: "Resolução N° 4.795"
-data_publicacao: "2020-04-02"
+data: "2020-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza o Banco Central do Brasil a conceder operações de empréstimo por meio de Linha Temporária Especial de Liquidez para aquisição de Letra Financeira com garantia em ativos financeiros ou valores mobiliários (LTEL-LFG)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4795"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-02"
 ementa: "Autoriza o Banco Central do Brasil a conceder operações de empréstimo por meio de Linha Temporária Especial de Liquidez para aquisição de Letra Financeira com garantia em ativos financeiros ou valores mobiliários (LTEL-LFG)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4795"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.795
 

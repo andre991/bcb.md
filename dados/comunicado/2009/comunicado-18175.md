@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18175"
+id: "bcb:comunicado:18175"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18175"
 titulo: "COMUNICADO N. 018175"
-data_publicacao: "2009-03-13"
+data: "2009-03-13"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica os períodos de realização de testes e de implantação de nova versão do Bacen Jud 2.0 - Sistema de Atendimento ao Poder Judiciário, definidos pelo Grupo Gestor do referido Sistema."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18175"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-13"
 ementa: "Comunica os períodos de realização de testes e de implantação de nova versão do Bacen Jud 2.0 - Sistema de Atendimento ao Poder Judiciário, definidos pelo Grupo Gestor do referido Sistema."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18175"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018175
 

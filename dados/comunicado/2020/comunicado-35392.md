@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35392"
+id: "bcb:comunicado:35392"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35392"
 titulo: "Comunicado N° 35.392"
-data_publicacao: "2020-03-23"
+data: "2020-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 20 de março de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35392"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-23"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 20 de março de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35392"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.392
 

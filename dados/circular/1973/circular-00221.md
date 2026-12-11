@@ -1,15 +1,20 @@
 ---
-id: "circular-221"
+id: "bcb:circular:221"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "221"
 titulo: "Circular Nº 221"
-data_publicacao: "1973-11-14"
+data: "1973-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDOS FISCAIS - NORMAS COMPLEMENTARES BAIXADAS PELO BANCO CENTRAL DEFINIDAS PELAS RESOLUCOES 263, DE 23/08/73, 221, DE 10/05/72 E DECRETO-LEI 157, DE 10/02/67, QUE CONCEDE ESTIMULOS FISCAIS A CAPITALIZACAO DAS EMPRESAS; REFORCA OS INCENTIVOS A COMPRAS DE ACOES; FACILITA O PAGAMENTO DE DEBITOS FISCAIS (FUNDO 157) - CRITERIO PARA RECOLHIMENTO E LIBERACOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=221"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-11-14"
 ementa: "FUNDOS FISCAIS - NORMAS COMPLEMENTARES BAIXADAS PELO BANCO CENTRAL DEFINIDAS PELAS RESOLUCOES 263, DE 23/08/73, 221, DE 10/05/72 E DECRETO-LEI 157, DE 10/02/67, QUE CONCEDE ESTIMULOS FISCAIS A CAPITALIZACAO DAS EMPRESAS; REFORCA OS INCENTIVOS A COMPRAS DE ACOES; FACILITA O PAGAMENTO DE DEBITOS FISCAIS (FUNDO 157) - CRITERIO PARA RECOLHIMENTO E LIBERACOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=221"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 221
 

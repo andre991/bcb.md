@@ -1,15 +1,20 @@
 ---
-id: "circular-330"
+id: "bcb:circular:330"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "330"
 titulo: "Circular Nº 330"
-data_publicacao: "1977-01-24"
+data: "1977-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "EXIMBANK - EXPORT IMPORT BANK OF THE UNITED STATES - FACILIDADES DE FINANCIAMENTO COOPERATIVO - NORMAS PARA A ABERTURA DE LINHAS DE CREDITO - CIRCULAR 198, DE 24/01/73."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=330"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-01-24"
 ementa: "EXIMBANK - EXPORT IMPORT BANK OF THE UNITED STATES - FACILIDADES DE FINANCIAMENTO COOPERATIVO - NORMAS PARA A ABERTURA DE LINHAS DE CREDITO - CIRCULAR 198, DE 24/01/73."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=330"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 330
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6493"
+id: "bcb:comunicado:6493"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6493"
 titulo: "COMUNICADO N. 006493"
-data_publicacao: "1998-12-02"
+data: "1998-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes ao dia 1 de dezembro de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6493"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-12-02"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes ao dia 1 de dezembro de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6493"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006493
 

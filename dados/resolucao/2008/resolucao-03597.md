@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3597"
+id: "bcb:resolucao:3597"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3597"
 titulo: "Resolução Nº 3.597"
-data_publicacao: "2008-08-29"
+data: "2008-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivos das Resoluções nºs 3.575, 3.576, 3.577 e 3.578, todas de 29 de maio de 2008."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3597"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-08-29"
 ementa: "Altera dispositivos das Resoluções nºs 3.575, 3.576, 3.577 e 3.578, todas de 29 de maio de 2008."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3597"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.597
 

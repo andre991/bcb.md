@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4261"
+id: "bcb:comunicado:4261"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4261"
 titulo: "COMUNICADO N. 004261"
-data_publicacao: "1994-11-03"
+data: "1994-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Informa sobre a disponibilidade de transacao no Sistema de Informacoes Banco Central (SISBACEN) destinada a insercao de dados relativos ao recolhi- mento compulsorio/encaixe obrigatorio instituido pela Circular n. 2.499, de 20.10.94, e presta outros esclarecimen- tos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4261"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-03"
 ementa: "Informa sobre a disponibilidade de transacao no Sistema de Informacoes Banco Central (SISBACEN) destinada a insercao de dados relativos ao recolhi- mento compulsorio/encaixe obrigatorio instituido pela Circular n. 2.499, de 20.10.94, e presta outros esclarecimen- tos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4261"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004261
 

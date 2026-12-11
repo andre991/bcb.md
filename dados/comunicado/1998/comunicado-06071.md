@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6071"
+id: "bcb:comunicado:6071"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6071"
 titulo: "COMUNICADO N. 006071"
-data_publicacao: "1998-03-10"
+data: "1998-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o valor da Unidade Padrao de Capital (UPC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6071"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-03-10"
 ementa: "Divulga o valor da Unidade Padrao de Capital (UPC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6071"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006071
 

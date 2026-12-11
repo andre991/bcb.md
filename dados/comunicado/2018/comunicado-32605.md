@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32605"
+id: "bcb:comunicado:32605"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32605"
 titulo: "Comunicado N° 32.605"
-data_publicacao: "2018-09-28"
+data: "2018-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa de Juros de Longo Prazo (TJLP) para o quarto trimestre de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32605"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-09-28"
 ementa: "Divulga a Taxa de Juros de Longo Prazo (TJLP) para o quarto trimestre de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32605"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.605
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29280"
+id: "bcb:comunicado:29280"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29280"
 titulo: "Comunicado N° 29.280"
-data_publicacao: "2016-03-29"
+data: "2016-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão do Vale do Rio Grande Ltda. SICOOB Uberaba."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29280"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-03-29"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão do Vale do Rio Grande Ltda. SICOOB Uberaba."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29280"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.280
 

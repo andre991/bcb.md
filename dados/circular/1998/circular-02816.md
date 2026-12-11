@@ -1,15 +1,20 @@
 ---
-id: "circular-2816"
+id: "bcb:circular:2816"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2816"
 titulo: "Circular Nº 2.816"
-data_publicacao: "1998-04-15"
+data: "1998-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o Registro Declaratório Eletrônico - RDE de operações de transferência de tecnologia, serviços técnicos complementares e importação de intangíveis."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2816"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-04-15"
 ementa: "Institui o Registro Declaratório Eletrônico - RDE de operações de transferência de tecnologia, serviços técnicos complementares e importação de intangíveis."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2816"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.816
 

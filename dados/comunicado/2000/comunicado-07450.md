@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7450"
+id: "bcb:comunicado:7450"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7450"
 titulo: "COMUNICADO N. 007450"
-data_publicacao: "2000-04-13"
+data: "2000-04-13"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial das empresas BANCO LAVRA S.A. e LAVRA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A., a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens dos controladores e dos ex- administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7450"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-04-13"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial das empresas BANCO LAVRA S.A. e LAVRA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A., a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens dos controladores e dos ex- administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7450"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007450
 

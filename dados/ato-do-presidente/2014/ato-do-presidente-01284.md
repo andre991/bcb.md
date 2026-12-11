@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1284"
+id: "bcb:ato-do-presidente:1284"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1284"
 titulo: "Ato do Presidente Nº 1.284"
-data_publicacao: "2014-12-17"
+data: "2014-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta a liquidação extrajudicial da Fluxo Corretora de Câmbio S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1284"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-17"
 ementa: "Decreta a liquidação extrajudicial da Fluxo Corretora de Câmbio S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1284"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente Nº 1.284
 

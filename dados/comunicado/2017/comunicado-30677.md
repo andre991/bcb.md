@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30677"
+id: "bcb:comunicado:30677"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30677"
 titulo: "Comunicado N° 30.677"
-data_publicacao: "2017-04-28"
+data: "2017-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30677"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-04-28"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30677"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.677
 

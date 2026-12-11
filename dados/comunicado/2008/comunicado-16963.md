@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16963"
+id: "bcb:comunicado:16963"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16963"
 titulo: "COMUNICADO N. 016963"
-data_publicacao: "2008-05-30"
+data: "2008-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento de Goiás S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16963"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-30"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento de Goiás S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16963"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016963
 

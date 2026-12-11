@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3790"
+id: "bcb:resolucao:3790"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3790"
 titulo: "Resolução Nº 3.790"
-data_publicacao: "2009-09-24"
+data: "2009-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as aplicações dos recursos em moeda corrente dos regimes próprios de previdência social instituídos pela União, Estados, Distrito Federal e Municípios."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3790"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-09-24"
 ementa: "Dispõe sobre as aplicações dos recursos em moeda corrente dos regimes próprios de previdência social instituídos pela União, Estados, Distrito Federal e Municípios."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3790"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.790
 

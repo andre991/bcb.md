@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1901"
+id: "bcb:resolucao:1901"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1901"
 titulo: "Resolução Nº 1.901"
-data_publicacao: "1992-01-29"
+data: "1992-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "FACULTA A REALIZAÇÃO DE INVESTIMENTOS DE CAPITAIS ENTRE OS PAÍSES SIGNATÁRIOS DO TRATADO MERCOSUL, ATRAVÉS DAS BOLSAS DE VALORES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1901"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-29"
 ementa: "FACULTA A REALIZAÇÃO DE INVESTIMENTOS DE CAPITAIS ENTRE OS PAÍSES SIGNATÁRIOS DO TRATADO MERCOSUL, ATRAVÉS DAS BOLSAS DE VALORES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1901"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.901
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3849"
+id: "bcb:resolucao:3849"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3849"
 titulo: "Resolução Nº 3.849"
-data_publicacao: "2010-03-25"
+data: "2010-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a instituição de componente organizacional de ouvidoria pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3849"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-25"
 ementa: "Dispõe sobre a instituição de componente organizacional de ouvidoria pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3849"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.849
 

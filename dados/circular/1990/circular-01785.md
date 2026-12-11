@@ -1,15 +1,20 @@
 ---
-id: "circular-1785"
+id: "bcb:circular:1785"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1785"
 titulo: "Circular Nº 1.785"
-data_publicacao: "1990-07-27"
+data: "1990-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "PERMITE A LIBERAÇÃO DE VALORES DE LUCROS, DIVIDENDOS, BONIFICAÇÕES E RETORNOS DE CAPITAL DEPOSITADOS AO AMPARO DA RESOLUÇÃO Nº 1.564, DE 16.01.89, PARA O FIM E NAS CONDIÇÕES QUE MENCIONA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1785"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-27"
 ementa: "PERMITE A LIBERAÇÃO DE VALORES DE LUCROS, DIVIDENDOS, BONIFICAÇÕES E RETORNOS DE CAPITAL DEPOSITADOS AO AMPARO DA RESOLUÇÃO Nº 1.564, DE 16.01.89, PARA O FIM E NAS CONDIÇÕES QUE MENCIONA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1785"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.785
 

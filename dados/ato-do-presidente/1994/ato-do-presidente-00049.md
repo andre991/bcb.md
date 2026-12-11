@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-49"
+id: "bcb:ato-do-presidente:49"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "49"
 titulo: "ATO-PRESI N. 000049"
-data_publicacao: "1994-07-21"
+data: "1994-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da SAKAKURA ADMINISTRADORA DE CONSORCIOS S/C LTDA., CGC n. 26.446.351, com sede em Brasilia (DF);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=49"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-21"
 ementa: "I - decretar a liquidacao extrajudicial da SAKAKURA ADMINISTRADORA DE CONSORCIOS S/C LTDA., CGC n. 26.446.351, com sede em Brasilia (DF);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=49"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000049
 

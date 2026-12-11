@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31632"
+id: "bcb:comunicado:31632"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31632"
 titulo: "Comunicado N° 31.632"
-data_publicacao: "2018-02-05"
+data: "2018-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/03/2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31632"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-02-05"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/03/2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31632"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.632
 

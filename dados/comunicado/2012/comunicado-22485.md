@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22485"
+id: "bcb:comunicado:22485"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22485"
 titulo: "Comunicado Nº 22.485"
-data_publicacao: "2012-05-16"
+data: "2012-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Itaú BBA S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22485"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-16"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Itaú BBA S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22485"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.485
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2491"
+id: "bcb:carta-circular:2491"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2491"
 titulo: "Carta Circular Nº 2.491"
-data_publicacao: "1994-09-08"
+data: "1994-09-08"
 orgao: "Banco Central do Brasil"
+resumo: "Cria titulos contabeis no COSIF, para registro das participacoes societarias em administradoras de consorcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2491"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-08"
 ementa: "Cria titulos contabeis no COSIF, para registro das participacoes societarias em administradoras de consorcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2491"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.491
 

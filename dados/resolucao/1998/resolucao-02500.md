@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2500"
+id: "bcb:resolucao:2500"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2500"
 titulo: "Resolução Nº 2.500"
-data_publicacao: "1998-05-28"
+data: "1998-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a regulamentação acerca da captação de recursos no mercado externo para concessão de empréstimos ou financiamentos a atividades rurais e agroindustriais, de que trata a Resolução nº 2.483, de 26.03.98."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2500"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-05-28"
 ementa: "Altera a regulamentação acerca da captação de recursos no mercado externo para concessão de empréstimos ou financiamentos a atividades rurais e agroindustriais, de que trata a Resolução nº 2.483, de 26.03.98."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2500"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.500
 

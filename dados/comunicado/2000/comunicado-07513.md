@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7513"
+id: "bcb:comunicado:7513"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7513"
 titulo: "COMUNICADO N. 007513"
-data_publicacao: "2000-05-10"
+data: "2000-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 09 de maio de 2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7513"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-05-10"
 ementa: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 09 de maio de 2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7513"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007513
 

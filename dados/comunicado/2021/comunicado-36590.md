@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36590"
+id: "bcb:comunicado:36590"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36590"
 titulo: "Comunicado N° 36.590"
-data_publicacao: "2021-01-04"
+data: "2021-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a data de homologação para os serviços relacionados às Linhas Financeiras de Liquidez (LFL) do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36590"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-01-04"
 ementa: "Comunica a data de homologação para os serviços relacionados às Linhas Financeiras de Liquidez (LFL) do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36590"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.590
 

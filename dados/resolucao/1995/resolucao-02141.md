@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2141"
+id: "bcb:resolucao:2141"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2141"
 titulo: "Resolução Nº 2.141"
-data_publicacao: "1995-01-30"
+data: "1995-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera condições para venda a termo de Letras do Banco Central do Brasil, de que trata a Resolução nº 2.081, de 24.06.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2141"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-30"
 ementa: "Altera condições para venda a termo de Letras do Banco Central do Brasil, de que trata a Resolução nº 2.081, de 24.06.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2141"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.141
 

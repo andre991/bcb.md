@@ -1,15 +1,20 @@
 ---
-id: "circular-2856"
+id: "bcb:circular:2856"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2856"
 titulo: "Circular Nº 2.856"
-data_publicacao: "1999-01-20"
+data: "1999-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o valor-base Para a concessão de assistência financeira aos bancos múltiplos com carteira comercial, bancos comerciais e caixas econômicas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2856"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-01-20"
 ementa: "Altera o valor-base Para a concessão de assistência financeira aos bancos múltiplos com carteira comercial, bancos comerciais e caixas econômicas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2856"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.856
 

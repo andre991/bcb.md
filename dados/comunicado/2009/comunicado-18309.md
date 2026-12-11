@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18309"
+id: "bcb:comunicado:18309"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18309"
 titulo: "COMUNICADO N. 018309"
-data_publicacao: "2009-04-08"
+data: "2009-04-08"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18309"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-08"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18309"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018309
 

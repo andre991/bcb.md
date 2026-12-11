@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2505"
+id: "bcb:resolucao:2505"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2505"
 titulo: "Resolução Nº 2.505"
-data_publicacao: "1998-06-05"
+data: "1998-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Veda a aplicação de recursos dos investidores institucionais que especifica em debêntures de emissão de entidades do setor público."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2505"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-06-05"
 ementa: "Veda a aplicação de recursos dos investidores institucionais que especifica em debêntures de emissão de entidades do setor público."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2505"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.505
 

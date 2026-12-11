@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3240"
+id: "bcb:carta-circular:3240"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3240"
 titulo: "Carta Circular Nº 3.240"
-data_publicacao: "2006-09-08"
+data: "2006-09-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos necessários à atualização e à conformidade aos dados registrados no Sistema de Informações sobre Entidades de Interesse do Banco Central - Unicad."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3240"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-09-08"
 ementa: "Divulga procedimentos necessários à atualização e à conformidade aos dados registrados no Sistema de Informações sobre Entidades de Interesse do Banco Central - Unicad."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3240"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.240
 

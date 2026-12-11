@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-593"
+id: "bcb:ato-do-presidente:593"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "593"
 titulo: "ATO-PRESI N. 000593"
-data_publicacao: "1996-11-20"
+data: "1996-11-20"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, pelo prazo de 06 (seis) meses, o regime de intervencao decretado pelo Ato PRESI N. 534, de 24.05.96, publicado no Diario Oficial da Uniao de 28.05.96, na BANORTE PATRIMONIAL S.A. (CGC n. 10.397.495/0001-98), com sede em Recife (PE)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=593"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-11-20"
 ementa: "prorrogar, pelo prazo de 06 (seis) meses, o regime de intervencao decretado pelo Ato PRESI N. 534, de 24.05.96, publicado no Diario Oficial da Uniao de 28.05.96, na BANORTE PATRIMONIAL S.A. (CGC n. 10.397.495/0001-98), com sede em Recife (PE)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=593"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000593
 

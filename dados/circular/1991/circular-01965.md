@@ -1,15 +1,20 @@
 ---
-id: "circular-1965"
+id: "bcb:circular:1965"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1965"
 titulo: "Circular Nº 1.965"
-data_publicacao: "1991-05-28"
+data: "1991-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE PROCEDIMENTOS PARA CUMPRIMENTO DAS DISPOSIÇÕES DA CIRCULAR Nº 1.951, DE 08.05.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1965"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-28"
 ementa: "ESCLARECE PROCEDIMENTOS PARA CUMPRIMENTO DAS DISPOSIÇÕES DA CIRCULAR Nº 1.951, DE 08.05.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1965"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.965
 

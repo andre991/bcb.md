@@ -1,15 +1,20 @@
 ---
-id: "circular-2185"
+id: "bcb:circular:2185"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2185"
 titulo: "Circular Nº 2.185"
-data_publicacao: "1992-06-11"
+data: "1992-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA E CONSOLIDA NORMAS SOBRE A EXIGIBILIDADE DO CRÉDITO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2185"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-06-11"
 ementa: "ALTERA E CONSOLIDA NORMAS SOBRE A EXIGIBILIDADE DO CRÉDITO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2185"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.185
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3928"
+id: "bcb:circular:3928"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3928"
 titulo: "Circular N° 3.928"
-data_publicacao: "2019-02-13"
+data: "2019-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.924, de 19 de dezembro de 2018, que dispõe sobre a utilização de recebíveis de arranjo de pagamento em garantia de operações de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3928"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-02-13"
 ementa: "Altera a Circular nº 3.924, de 19 de dezembro de 2018, que dispõe sobre a utilização de recebíveis de arranjo de pagamento em garantia de operações de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3928"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.928
 

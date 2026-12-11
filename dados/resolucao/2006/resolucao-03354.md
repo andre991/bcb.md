@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3354"
+id: "bcb:resolucao:3354"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3354"
 titulo: "Resolução Nº 3.354"
-data_publicacao: "2006-03-31"
+data: "2006-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida as normas relativas à metodologia de cálculo da Taxa Básica Financeira - TBF e da Taxa Referencial - TR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3354"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-31"
 ementa: "Altera e consolida as normas relativas à metodologia de cálculo da Taxa Básica Financeira - TBF e da Taxa Referencial - TR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3354"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.354
 

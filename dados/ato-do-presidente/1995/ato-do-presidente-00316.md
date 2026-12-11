@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-316"
+id: "bcb:ato-do-presidente:316"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "316"
 titulo: "ATO-PRESI N. 000316"
-data_publicacao: "1995-06-30"
+data: "1995-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. JOSE COSTA DO MONTE das funcoes de liquidante da MERCANTE DISTRIBUIDORA DE TITULOS E VALORES MOBILIA- RIOS LTDA., ora sob regime de liquidacao extrajudicial, com sede na cidade do Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=316"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-30"
 ementa: "I - dispensar o Sr. JOSE COSTA DO MONTE das funcoes de liquidante da MERCANTE DISTRIBUIDORA DE TITULOS E VALORES MOBILIA- RIOS LTDA., ora sob regime de liquidacao extrajudicial, com sede na cidade do Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=316"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000316
 

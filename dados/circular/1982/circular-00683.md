@@ -1,15 +1,20 @@
 ---
-id: "circular-683"
+id: "bcb:circular:683"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "683"
 titulo: "Circular Nº 683"
-data_publicacao: "1982-03-23"
+data: "1982-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alteração no item 3 do MCR 35-3, que trata de financiamentos no Programa Nacional de Aproveitamento de Várzeas Irrigáveis."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=683"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-03-23"
 ementa: "Comunica alteração no item 3 do MCR 35-3, que trata de financiamentos no Programa Nacional de Aproveitamento de Várzeas Irrigáveis."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=683"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 683
 

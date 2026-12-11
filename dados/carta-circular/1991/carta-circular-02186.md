@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2186"
+id: "bcb:carta-circular:2186"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2186"
 titulo: "Carta Circular Nº 2.186"
-data_publicacao: "1991-07-16"
+data: "1991-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O REGULAMENTO DO MERCADO DE CAMBIO DE TAXAS FLUTUANTES - ATUALIZACAO N. 13. INCLUI CODIGO DE NATUREZA DE OPERACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2186"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-16"
 ementa: "ALTERA O REGULAMENTO DO MERCADO DE CAMBIO DE TAXAS FLUTUANTES - ATUALIZACAO N. 13. INCLUI CODIGO DE NATUREZA DE OPERACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2186"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.186
 

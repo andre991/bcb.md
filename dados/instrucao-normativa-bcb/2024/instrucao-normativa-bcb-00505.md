@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-505"
+id: "bcb:instrucao-normativa-bcb:505"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "505"
 titulo: "Instrução Normativa BCB N° 505"
-data_publicacao: "2024-08-23"
+data: "2024-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 142, de 16 de agosto de 2021, que divulga os procedimentos para a remessa de demonstrações financeiras pelas instituições em regime de liquidação extrajudicial, de que trata a Resolução BCB nº 13, de 9 de setembro de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=505"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-08-23"
 ementa: "Altera a Instrução Normativa BCB nº 142, de 16 de agosto de 2021, que divulga os procedimentos para a remessa de demonstrações financeiras pelas instituições em regime de liquidação extrajudicial, de que trata a Resolução BCB nº 13, de 9 de setembro de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=505"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 505
 

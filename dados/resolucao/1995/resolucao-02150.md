@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2150"
+id: "bcb:resolucao:2150"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2150"
 titulo: "Resolução Nº 2.150"
-data_publicacao: "1995-03-29"
+data: "1995-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a data fixada no art. 4º da Resolução nº 2.080, que dispõe sobre renegociação de dívidas de produtores rurais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2150"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-29"
 ementa: "Altera a data fixada no art. 4º da Resolução nº 2.080, que dispõe sobre renegociação de dívidas de produtores rurais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2150"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.150
 

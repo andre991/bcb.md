@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35110"
+id: "bcb:comunicado:35110"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35110"
 titulo: "Comunicado N° 35.110"
-data_publicacao: "2020-01-31"
+data: "2020-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições de pagamento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35110"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-01-31"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições de pagamento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35110"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.110
 

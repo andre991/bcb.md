@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4306"
+id: "bcb:resolucao:4306"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4306"
 titulo: "Resolução Nº 4.306"
-data_publicacao: "2014-01-30"
+data: "2014-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre ajustes nas normas de financiamento com recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4306"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-01-30"
 ementa: "Dispõe sobre ajustes nas normas de financiamento com recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4306"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.306
 

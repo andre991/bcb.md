@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5337"
+id: "bcb:resolucao-cmn:5337"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5337"
 titulo: "Resolução CMN N° 5.337"
-data_publicacao: "2026-08-27"
+data: "2026-08-27"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 5.304, de 20 de maio de 2026, para ampliar o prazo de reembolso e o valor máximo dos automóveis financiáveis no âmbito das linhas de financiamento de que trata o art. 2º da Medida Provisória nº 1.359, de 19 de maio de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5337"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-08-27"
 ementa: "Altera a Resolução CMN nº 5.304, de 20 de maio de 2026, para ampliar o prazo de reembolso e o valor máximo dos automóveis financiáveis no âmbito das linhas de financiamento de que trata o art. 2º da Medida Provisória nº 1.359, de 19 de maio de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5337"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.337
 

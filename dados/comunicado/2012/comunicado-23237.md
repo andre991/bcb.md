@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23237"
+id: "bcb:comunicado:23237"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23237"
 titulo: "Comunicado Nº 23.237"
-data_publicacao: "2012-12-12"
+data: "2012-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na direção da Cooperativa de Crédito de Livre Admissão do Sul e Sudoeste Mineiro Ltda. - SICOOB CREDIACIP"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23237"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-12"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na direção da Cooperativa de Crédito de Livre Admissão do Sul e Sudoeste Mineiro Ltda. - SICOOB CREDIACIP"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23237"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.237
 

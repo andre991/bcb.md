@@ -1,15 +1,20 @@
 ---
-id: "circular-237"
+id: "bcb:circular:237"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "237"
 titulo: "Circular Nº 237"
-data_publicacao: "1974-11-19"
+data: "1974-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas sobre a concessão, pelos bancos comerciais, de adiantamento a seus depositantes - assim conceituados os descobertos em contas de depósitos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=237"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-11-19"
 ementa: "Baixa normas sobre a concessão, pelos bancos comerciais, de adiantamento a seus depositantes - assim conceituados os descobertos em contas de depósitos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=237"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 237
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2170"
+id: "bcb:carta-circular:2170"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2170"
 titulo: "Carta Circular Nº 2.170"
-data_publicacao: "1991-05-20"
+data: "1991-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE OS PRAZOS DE PERMANENCIA NO PAIS DOS RECURSOS ORIUNDOS DE CONVERSOES EM INVESTIMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2170"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-20"
 ementa: "ESCLARECE SOBRE OS PRAZOS DE PERMANENCIA NO PAIS DOS RECURSOS ORIUNDOS DE CONVERSOES EM INVESTIMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2170"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.170
 

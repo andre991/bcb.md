@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1495"
+id: "bcb:resolucao:1495"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1495"
 titulo: "Resolução Nº 1.495"
-data_publicacao: "1988-06-29"
+data: "1988-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "CONSIDERACOES DO MINISTRO DA FAZENDA, MAILSON DA NOBREGA, ACERCA DOS VOTOS CMN 190/88 E 191/88, (REGISTRO EM ATA) - OPERACOES DE CURTO PRAZO. IMPOSTO DE RENDA NA FONTE. ALTERACAO DE ALIQUOTAS - PROPOE REDUCAO DA ALIQUOTA PARA: A) 7% NAS OPERACOES REALIZADAS EM PRAZO IGUAL OU INFERIOR A 07 DIAS; B) 5% NOS CASOS EM QUE A OPERACAO TIVER PRAZO DE 08 A 15 DIAS; C) 3% QUANDO A OPERACAOA TIVER APRAZO DE 16 A 28 DIAS - ALTERACAO DA RESOLUCAO 1449, DE 08/01/88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1495"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-06-29"
 ementa: "CONSIDERACOES DO MINISTRO DA FAZENDA, MAILSON DA NOBREGA, ACERCA DOS VOTOS CMN 190/88 E 191/88, (REGISTRO EM ATA) - OPERACOES DE CURTO PRAZO. IMPOSTO DE RENDA NA FONTE. ALTERACAO DE ALIQUOTAS - PROPOE REDUCAO DA ALIQUOTA PARA: A) 7% NAS OPERACOES REALIZADAS EM PRAZO IGUAL OU INFERIOR A 07 DIAS; B) 5% NOS CASOS EM QUE A OPERACAO TIVER PRAZO DE 08 A 15 DIAS; C) 3% QUANDO A OPERACAOA TIVER APRAZO DE 16 A 28 DIAS - ALTERACAO DA RESOLUCAO 1449, DE 08/01/88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1495"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.495
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2658"
+id: "bcb:circular:2658"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2658"
 titulo: "Circular Nº 2.658"
-data_publicacao: "1996-01-31"
+data: "1996-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a base de cálculo para a determinação das contribuições das participantes do Fundo Garantidor de Créditos - FGC."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2658"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-31"
 ementa: "Altera a base de cálculo para a determinação das contribuições das participantes do Fundo Garantidor de Créditos - FGC."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2658"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.658
 

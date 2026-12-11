@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31612"
+id: "bcb:comunicado:31612"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31612"
 titulo: "Comunicado N° 31.612"
-data_publicacao: "2018-01-30"
+data: "2018-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituição financeira sediada no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31612"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-01-30"
 ementa: "Divulga nome de representante de instituição financeira sediada no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31612"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.612
 

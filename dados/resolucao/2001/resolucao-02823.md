@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2823"
+id: "bcb:resolucao:2823"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2823"
 titulo: "Resolução Nº 2.823"
-data_publicacao: "2001-02-22"
+data: "2001-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prorrogação de prazo para pagamento de financiamentos amparados por recursos do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2823"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-02-22"
 ementa: "Dispõe sobre prorrogação de prazo para pagamento de financiamentos amparados por recursos do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2823"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.823
 

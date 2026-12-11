@@ -1,15 +1,20 @@
 ---
-id: "circular-2604"
+id: "bcb:circular:2604"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2604"
 titulo: "Circular Nº 2.604"
-data_publicacao: "1995-08-17"
+data: "1995-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a alíquota do recolhimento compulsório/encaixe obrigatório sobre depósitos a prazo, recursos de aceites cambiais, cédulas pignoratícias de debêntures e títulos de emissão própria de que trata a Circular nº 2.580, de 07.06.95."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2604"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-17"
 ementa: "Altera a alíquota do recolhimento compulsório/encaixe obrigatório sobre depósitos a prazo, recursos de aceites cambiais, cédulas pignoratícias de debêntures e títulos de emissão própria de que trata a Circular nº 2.580, de 07.06.95."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2604"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.604
 

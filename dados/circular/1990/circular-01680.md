@@ -1,15 +1,20 @@
 ---
-id: "circular-1680"
+id: "bcb:circular:1680"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1680"
 titulo: "Circular Nº 1.680"
-data_publicacao: "1990-04-19"
+data: "1990-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - DILACAO DOS PRAZOS DEFINIDOS PELA CIRCULAR 1656, DE 06/04/90, PARA COMUNICACAO DAS CONVERSOES DE CRUZADOS NOVOS PARA CRUZEIROS, ATRAVES DO SISBACEN, DE 10/04/90 PARA 20/04/90 E DE18/04/90 PARA 27/04/90. ."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1680"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-19"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - DILACAO DOS PRAZOS DEFINIDOS PELA CIRCULAR 1656, DE 06/04/90, PARA COMUNICACAO DAS CONVERSOES DE CRUZADOS NOVOS PARA CRUZEIROS, ATRAVES DO SISBACEN, DE 10/04/90 PARA 20/04/90 E DE18/04/90 PARA 27/04/90. ."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1680"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.680
 

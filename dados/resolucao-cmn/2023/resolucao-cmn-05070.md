@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5070"
+id: "bcb:resolucao-cmn:5070"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5070"
 titulo: "Resolução CMN N° 5.070"
-data_publicacao: "2023-04-20"
+data: "2023-04-20"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a realização de operações de derivativos de crédito no País por instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5070"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-04-20"
 ementa: "Dispõe sobre a realização de operações de derivativos de crédito no País por instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5070"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.070
 

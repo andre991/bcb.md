@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32786"
+id: "bcb:comunicado:32786"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32786"
 titulo: "Comunicado N° 32.786"
-data_publicacao: "2018-11-19"
+data: "2018-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga atualização do documento \"Instruções para Elaboração e Remessa de Informações Relativas aos Arranjos de Pagamento - Instituidores de Arranjo de Pagamento\"."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32786"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-11-19"
 ementa: "Divulga atualização do documento \"Instruções para Elaboração e Remessa de Informações Relativas aos Arranjos de Pagamento - Instituidores de Arranjo de Pagamento\"."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32786"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.786
 

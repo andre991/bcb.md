@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14236"
+id: "bcb:comunicado:14236"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14236"
 titulo: "COMUNICADO N. 014236"
-data_publicacao: "2006-03-03"
+data: "2006-03-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes na participação do controle societário da Tágide Administradora Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14236"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-03"
 ementa: "Divulga Declaração de Propósito de pretendentes na participação do controle societário da Tágide Administradora Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14236"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014236
 

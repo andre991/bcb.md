@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13347"
+id: "bcb:comunicado:13347"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13347"
 titulo: "COMUNICADO N. 013347"
-data_publicacao: "2005-05-13"
+data: "2005-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes aos cargos de direção no Consórcio Rossi Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13347"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-05-13"
 ementa: "Divulga Declaração de Propósito de pretendentes aos cargos de direção no Consórcio Rossi Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13347"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013347
 

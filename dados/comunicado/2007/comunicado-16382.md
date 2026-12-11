@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16382"
+id: "bcb:comunicado:16382"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16382"
 titulo: "COMUNICADO N. 016382"
-data_publicacao: "2007-12-24"
+data: "2007-12-24"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica publicação de nova versão do Catálogo de Mensagens do Siste- ma de Pagamentos Brasileiro e do Dicionário de Domínios."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16382"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-12-24"
 ementa: "Comunica publicação de nova versão do Catálogo de Mensagens do Siste- ma de Pagamentos Brasileiro e do Dicionário de Domínios."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16382"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016382
 

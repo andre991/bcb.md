@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19550"
+id: "bcb:comunicado:19550"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19550"
 titulo: "COMUNICADO N. 019550"
-data_publicacao: "2010-04-07"
+data: "2010-04-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Campos Altos Ltda. - SICOOB CREDIAGRO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19550"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-07"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Campos Altos Ltda. - SICOOB CREDIAGRO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19550"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019550
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1542"
+id: "bcb:resolucao:1542"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1542"
 titulo: "Resolução Nº 1.542"
-data_publicacao: "1988-12-01"
+data: "1988-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "MERCADO DE CAMBIO, TAXA FLUTUANTE - SEGMENTO VIAGENS - AUTORIZACAO AOS BANCOS COMERCIAIS A OPERAR EM CAMBIO E AS AGENCIAS DE TURISMO A OPERAR EM CAMBIO MANUAL A TAXAS LIVREMENTE CONVENCIONADAS ENTRE AS PARTES - COMPRA E VENDA DE CAMBIO DE VIAJANTE, NO LIMITE DE US$4.000,00 POR VIAJANTE E POR VIAGEM."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1542"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-12-01"
 ementa: "MERCADO DE CAMBIO, TAXA FLUTUANTE - SEGMENTO VIAGENS - AUTORIZACAO AOS BANCOS COMERCIAIS A OPERAR EM CAMBIO E AS AGENCIAS DE TURISMO A OPERAR EM CAMBIO MANUAL A TAXAS LIVREMENTE CONVENCIONADAS ENTRE AS PARTES - COMPRA E VENDA DE CAMBIO DE VIAJANTE, NO LIMITE DE US$4.000,00 POR VIAJANTE E POR VIAGEM."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1542"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.542
 

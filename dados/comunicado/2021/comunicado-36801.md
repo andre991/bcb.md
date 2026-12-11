@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36801"
+id: "bcb:comunicado:36801"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36801"
 titulo: "Comunicado N° 36.801"
-data_publicacao: "2021-02-26"
+data: "2021-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 25 de fevereiro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36801"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-02-26"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 25 de fevereiro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36801"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.801
 

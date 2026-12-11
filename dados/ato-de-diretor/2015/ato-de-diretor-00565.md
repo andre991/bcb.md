@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-565"
+id: "bcb:ato-de-diretor:565"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "565"
 titulo: "Ato de Diretor N° 565"
-data_publicacao: "2015-09-15"
+data: "2015-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "Distri-Cash Distribuidora de Títulos e Valores Mobiliários S.A. - Em liquidação extrajudicial - prorrogação do prazo para conclusão do inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=565"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-09-15"
 ementa: "Distri-Cash Distribuidora de Títulos e Valores Mobiliários S.A. - Em liquidação extrajudicial - prorrogação do prazo para conclusão do inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=565"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 565
 

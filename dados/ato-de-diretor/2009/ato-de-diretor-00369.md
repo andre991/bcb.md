@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-369"
+id: "bcb:ato-de-diretor:369"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "369"
 titulo: "ATO-DE-DIRETOR N. 000369"
-data_publicacao: "2009-01-08"
+data: "2009-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 120 (cento e vinte) dias, a contar do dia 15.01.2009, o prazo para conclusão do inquérito procedido no CONSÓRCIO NACIONAL SANTA IGNEZ S/C LTDA. - Em liquidação extrajudicial (CNPJ 03.658.697/0001-80), com sede em Brasília (DF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=369"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-01-08"
 ementa: "prorrogar, por 120 (cento e vinte) dias, a contar do dia 15.01.2009, o prazo para conclusão do inquérito procedido no CONSÓRCIO NACIONAL SANTA IGNEZ S/C LTDA. - Em liquidação extrajudicial (CNPJ 03.658.697/0001-80), com sede em Brasília (DF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=369"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000369
 

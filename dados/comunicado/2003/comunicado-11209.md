@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11209"
+id: "bcb:comunicado:11209"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11209"
 titulo: "COMUNICADO N. 011209"
-data_publicacao: "2003-07-11"
+data: "2003-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na BBA Investimentos Distribuidora de Títulos e Valores Mobiliários S.A., em alteração para Itaú Distribuidora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11209"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-07-11"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na BBA Investimentos Distribuidora de Títulos e Valores Mobiliários S.A., em alteração para Itaú Distribuidora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11209"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011209
 

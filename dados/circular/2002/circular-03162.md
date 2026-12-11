@@ -1,15 +1,20 @@
 ---
-id: "circular-3162"
+id: "bcb:circular:3162"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3162"
 titulo: "Circular Nº 3.162"
-data_publicacao: "2002-11-06"
+data: "2002-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a realização, pelo Banco Central do Brasil, de operações de compra ou de venda de moeda estrangeira no mercado interbancário de câmbio, para liquidação futura, tendo por base a taxa de câmbio do boletim \"Fechamento Ptax\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3162"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-11-06"
 ementa: "Dispõe sobre a realização, pelo Banco Central do Brasil, de operações de compra ou de venda de moeda estrangeira no mercado interbancário de câmbio, para liquidação futura, tendo por base a taxa de câmbio do boletim \"Fechamento Ptax\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3162"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.162
 

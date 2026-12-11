@@ -1,15 +1,20 @@
 ---
-id: "circular-1834"
+id: "bcb:circular:1834"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1834"
 titulo: "Circular Nº 1.834"
-data_publicacao: "1990-10-31"
+data: "1990-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTACAO - SISTEMA FINANCEIRO DA HABITACAO - SIMPLIFICACAO DE NORMAS - COMPROVACAO DA RENDA COMPROVACAO DA RENDA FAMILIAR DO MUTUARIO - FIXACAO DAS CONDICOES PELOS AGENTES FINANCEIROS - REVOGACAO DA CIRCULAR 1479."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1834"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-10-31"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTACAO - SISTEMA FINANCEIRO DA HABITACAO - SIMPLIFICACAO DE NORMAS - COMPROVACAO DA RENDA COMPROVACAO DA RENDA FAMILIAR DO MUTUARIO - FIXACAO DAS CONDICOES PELOS AGENTES FINANCEIROS - REVOGACAO DA CIRCULAR 1479."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1834"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.834
 

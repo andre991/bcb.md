@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3347"
+id: "bcb:comunicado:3347"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3347"
 titulo: "COMUNICADO N. 003347"
-data_publicacao: "1993-06-02"
+data: "1993-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RE- LATIVAS AOS DIAS 29, 30 E 31 DE MAIO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3347"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-06-02"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RE- LATIVAS AOS DIAS 29, 30 E 31 DE MAIO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3347"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003347
 

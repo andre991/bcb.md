@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28420"
+id: "bcb:comunicado:28420"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28420"
 titulo: "Comunicado N° 28.420"
-data_publicacao: "2015-09-09"
+data: "2015-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a publicação, no ambiente de homologação, de nova versão do Sistema de Recolhimentos Compulsórios."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28420"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-09-09"
 ementa: "Comunica a publicação, no ambiente de homologação, de nova versão do Sistema de Recolhimentos Compulsórios."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28420"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.420
 

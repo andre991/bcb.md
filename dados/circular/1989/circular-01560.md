@@ -1,15 +1,20 @@
 ---
-id: "circular-1560"
+id: "bcb:circular:1560"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1560"
 titulo: "Circular Nº 1.560"
-data_publicacao: "1989-12-26"
+data: "1989-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece novo critério para apuração dos limites operacionais para a realização de operações compromissadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1560"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-12-26"
 ementa: "Estabelece novo critério para apuração dos limites operacionais para a realização de operações compromissadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1560"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.560
 

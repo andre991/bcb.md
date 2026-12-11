@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30537"
+id: "bcb:comunicado:30537"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30537"
 titulo: "Comunicado N° 30.537"
-data_publicacao: "2017-03-21"
+data: "2017-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Clear Corretora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30537"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-03-21"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Clear Corretora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30537"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.537
 

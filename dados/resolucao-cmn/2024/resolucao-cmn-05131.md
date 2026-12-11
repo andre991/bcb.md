@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5131"
+id: "bcb:resolucao-cmn:5131"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5131"
 titulo: "Resolução CMN N° 5.131"
-data_publicacao: "2024-04-25"
+data: "2024-04-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 5.051, de 25 de novembro de 2022, que dispõe sobre a organização e o funcionamento de cooperativas de crédito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5131"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-04-25"
 ementa: "Altera a Resolução CMN nº 5.051, de 25 de novembro de 2022, que dispõe sobre a organização e o funcionamento de cooperativas de crédito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5131"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.131
 

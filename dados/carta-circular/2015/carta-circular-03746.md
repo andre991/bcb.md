@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3746"
+id: "bcb:carta-circular:3746"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3746"
 titulo: "Carta Circular N° 3.746"
-data_publicacao: "2015-12-30"
+data: "2015-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Instruções de preenchimento dos documentos de códigos 2061 e 2071 - Demonstrativo de Limites Operacionais (DLO), de que tratam as Cartas Circulares ns. 3.663, de 27 de junho de 2014, e 3.681, de 24 de novembro de 2014."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3746"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-30"
 ementa: "Altera as Instruções de preenchimento dos documentos de códigos 2061 e 2071 - Demonstrativo de Limites Operacionais (DLO), de que tratam as Cartas Circulares ns. 3.663, de 27 de junho de 2014, e 3.681, de 24 de novembro de 2014."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3746"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.746
 

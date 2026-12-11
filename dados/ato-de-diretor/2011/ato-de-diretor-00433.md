@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-433"
+id: "bcb:ato-de-diretor:433"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "433"
 titulo: "ATO-DE-DIRETOR N. 000433"
-data_publicacao: "2011-10-20"
+data: "2011-10-20"
 orgao: "Banco Central do Brasil"
+resumo: "Art. 1º Fica designada, para proceder a Inquérito na EQUIPE S.A. DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS - Em liquidação extrajudicial (CNPJ 33.739.715/0001-10), com sede no Rio de Janeiro (RJ), Comissão composta por Valter Guedes dos Santos (Matrícula 9.450.600-0), na função de Presidente, Marcelo Marques Perrut (Matrícula 6.769.761-5), na função de Relator e Fabiano Alberton de Alencar Nogueira (Matrícula 3.152.715-9), na função de Secretário, todos servidores do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=433"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-10-20"
 ementa: "Art. 1º Fica designada, para proceder a Inquérito na EQUIPE S.A. DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS - Em liquidação extrajudicial (CNPJ 33.739.715/0001-10), com sede no Rio de Janeiro (RJ), Comissão composta por Valter Guedes dos Santos (Matrícula 9.450.600-0), na função de Presidente, Marcelo Marques Perrut (Matrícula 6.769.761-5), na função de Relator e Fabiano Alberton de Alencar Nogueira (Matrícula 3.152.715-9), na função de Secretário, todos servidores do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=433"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000433
 

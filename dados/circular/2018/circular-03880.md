@@ -1,15 +1,20 @@
 ---
-id: "circular-3880"
+id: "bcb:circular:3880"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3880"
 titulo: "Circular N° 3.880"
-data_publicacao: "2018-03-07"
+data: "2018-03-07"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga as Circulares ns. 3.318, de 31 de março de 2006, e 3.455, de 22 de maio de 2009, que dispõem sobre o fornecimento de informações e a metodologia para a apuração da Taxa Básica Financeira (TBF) e da Taxa Referencial (TR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3880"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-07"
 ementa: "Revoga as Circulares ns. 3.318, de 31 de março de 2006, e 3.455, de 22 de maio de 2009, que dispõem sobre o fornecimento de informações e a metodologia para a apuração da Taxa Básica Financeira (TBF) e da Taxa Referencial (TR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3880"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.880
 

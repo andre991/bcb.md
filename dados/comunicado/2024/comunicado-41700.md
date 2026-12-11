@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41700"
+id: "bcb:comunicado:41700"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41700"
 titulo: "Comunicado N° 41.700"
-data_publicacao: "2024-06-04"
+data: "2024-06-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de sociedade corretora de câmbio, conforme consta do pedido de autorização para funcionamento de 8.11.2022"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41700"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-06-04"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de sociedade corretora de câmbio, conforme consta do pedido de autorização para funcionamento de 8.11.2022"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41700"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.700
 

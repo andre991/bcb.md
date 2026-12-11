@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8013"
+id: "bcb:comunicado:8013"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8013"
 titulo: "COMUNICADO N. 008013"
-data_publicacao: "2000-11-21"
+data: "2000-11-21"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A ATUACAO DO BANCO CENTRAL DO BRASIL NO MERCADO DE CAMBIO EM 21 DE NOVEMBRO DE 2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8013"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-11-21"
 ementa: "DIVULGA A ATUACAO DO BANCO CENTRAL DO BRASIL NO MERCADO DE CAMBIO EM 21 DE NOVEMBRO DE 2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8013"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008013
 

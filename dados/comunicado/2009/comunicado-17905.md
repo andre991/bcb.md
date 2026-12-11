@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17905"
+id: "bcb:comunicado:17905"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17905"
 titulo: "COMUNICADO N. 017905"
-data_publicacao: "2009-01-12"
+data: "2009-01-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Western Union Corretora de Câmbio S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17905"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-01-12"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Western Union Corretora de Câmbio S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17905"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017905
 

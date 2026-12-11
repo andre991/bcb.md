@@ -1,15 +1,20 @@
 ---
-id: "circular-526"
+id: "bcb:circular:526"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "526"
 titulo: "Circular Nº 526"
-data_publicacao: "1980-05-02"
+data: "1980-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - VALORES BASICOS DE CUSTEIO PARA A SAFRA DE TRIGO 1980 - NORMAS PARA UTILIZACAO - CONCESSAO AOS ANTIGOS MUTUARIOS DE CREDITO DE CUSTEIO DE TRIGO QUE NUNCA SOLICITARAM (OU RECEBERAM) INDENIZACOES DO PROAGRO A COBERTURA INTEGRAL DOS VBC, INCLUIDA A PARCELA DE RECURSOS PROPRIOS - ALTERACAO DO ITEM 2-B-II, DA CIRCULAR 512, DE 14/03/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=526"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-05-02"
 ementa: "CREDITO RURAL - VALORES BASICOS DE CUSTEIO PARA A SAFRA DE TRIGO 1980 - NORMAS PARA UTILIZACAO - CONCESSAO AOS ANTIGOS MUTUARIOS DE CREDITO DE CUSTEIO DE TRIGO QUE NUNCA SOLICITARAM (OU RECEBERAM) INDENIZACOES DO PROAGRO A COBERTURA INTEGRAL DOS VBC, INCLUIDA A PARCELA DE RECURSOS PROPRIOS - ALTERACAO DO ITEM 2-B-II, DA CIRCULAR 512, DE 14/03/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=526"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 526
 

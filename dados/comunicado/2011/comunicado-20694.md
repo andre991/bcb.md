@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20694"
+id: "bcb:comunicado:20694"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20694"
 titulo: "COMUNICADO N. 020694"
-data_publicacao: "2011-03-04"
+data: "2011-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores decretação de liquidação extrajudicial da Atrium S.A. Distribuidora de Títulos e Valores Mobiliários e da Atrium Participações, Consultoria e Administração Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20694"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-04"
 ementa: "Comunica às instituições financeiras e bolsas de valores decretação de liquidação extrajudicial da Atrium S.A. Distribuidora de Títulos e Valores Mobiliários e da Atrium Participações, Consultoria e Administração Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20694"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020694
 

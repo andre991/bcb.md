@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27295"
+id: "bcb:comunicado:27295"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27295"
 titulo: "Comunicado Nº 27.295"
-data_publicacao: "2015-02-25"
+data: "2015-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente na participação do controle societário e de pretendente a cargo de administração na Administradora de Consórcio Regional Way Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27295"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-02-25"
 ementa: "Divulga Declaração de Propósito de pretendente na participação do controle societário e de pretendente a cargo de administração na Administradora de Consórcio Regional Way Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27295"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.295
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4679"
+id: "bcb:comunicado:4679"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4679"
 titulo: "COMUNICADO N. 004679"
-data_publicacao: "1995-07-17"
+data: "1995-07-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial-TR e a taxa basi- ca financeira-TBF relativas ao dia 14 de ju- lho de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4679"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-07-17"
 ementa: "Divulga a taxa referencial-TR e a taxa basi- ca financeira-TBF relativas ao dia 14 de ju- lho de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4679"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004679
 

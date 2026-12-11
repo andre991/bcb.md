@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7443"
+id: "bcb:comunicado:7443"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7443"
 titulo: "COMUNICADO N. 007443"
-data_publicacao: "2000-04-11"
+data: "2000-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Brazilian Mortgages Companhia Hipotecaria"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7443"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-04-11"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Brazilian Mortgages Companhia Hipotecaria"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7443"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007443
 

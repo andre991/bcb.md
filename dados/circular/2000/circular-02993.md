@@ -1,15 +1,20 @@
 ---
-id: "circular-2993"
+id: "bcb:circular:2993"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2993"
 titulo: "Circular Nº 2.993"
-data_publicacao: "2000-07-14"
+data: "2000-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os critérios de seleção das instituições credenciadas a operar com o Departamento de Operações do Mercado Aberto (DEMAB)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2993"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-07-14"
 ementa: "Estabelece os critérios de seleção das instituições credenciadas a operar com o Departamento de Operações do Mercado Aberto (DEMAB)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2993"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.993
 

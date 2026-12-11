@@ -1,15 +1,20 @@
 ---
-id: "circular-661"
+id: "bcb:circular:661"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "661"
 titulo: "Circular Nº 661"
-data_publicacao: "1981-12-07"
+data: "1981-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE DESENVOLVIMENTO AGROINDUSTRIAL (PRODAGRI). ALTERACAO DE NORMA MNI 28-6-1-3 PERMITINDO UTILIZACAO DE RECURSOS DO PROGRAMA NAS AREAS PAGRI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=661"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-12-07"
 ementa: "PROGRAMA DE DESENVOLVIMENTO AGROINDUSTRIAL (PRODAGRI). ALTERACAO DE NORMA MNI 28-6-1-3 PERMITINDO UTILIZACAO DE RECURSOS DO PROGRAMA NAS AREAS PAGRI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=661"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 661
 

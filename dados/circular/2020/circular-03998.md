@@ -1,15 +1,20 @@
 ---
-id: "circular-3998"
+id: "bcb:circular:3998"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3998"
 titulo: "Circular N° 3.998"
-data_publicacao: "2020-04-09"
+data: "2020-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.644, de 4 de março de 2013, que estabelece os procedimentos para o cálculo da parcela dos ativos ponderados pelo risco (RWA) referente às exposições ao risco de crédito sujeitas ao cálculo do requerimento de capital mediante abordagem padronizada (RWACPAD) de que trata a Resolução nº 4.193, de 1º de março de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3998"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-09"
 ementa: "Altera a Circular nº 3.644, de 4 de março de 2013, que estabelece os procedimentos para o cálculo da parcela dos ativos ponderados pelo risco (RWA) referente às exposições ao risco de crédito sujeitas ao cálculo do requerimento de capital mediante abordagem padronizada (RWACPAD) de que trata a Resolução nº 4.193, de 1º de março de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3998"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.998
 

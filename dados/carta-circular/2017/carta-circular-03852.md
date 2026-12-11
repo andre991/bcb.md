@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3852"
+id: "bcb:carta-circular:3852"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3852"
 titulo: "Carta Circular N° 3.852"
-data_publicacao: "2017-12-19"
+data: "2017-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Detalha rubricas contábeis a serem utilizadas na apuração da parcela dos ativos ponderados pelo risco na forma simplificada (RWAS5) referente à exposição em ouro, em moeda estrangeira e em ativos sujeitos à variação cambial mediante abordagem padronizada simplificada (RWACAMSimp)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3852"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-19"
 ementa: "Detalha rubricas contábeis a serem utilizadas na apuração da parcela dos ativos ponderados pelo risco na forma simplificada (RWAS5) referente à exposição em ouro, em moeda estrangeira e em ativos sujeitos à variação cambial mediante abordagem padronizada simplificada (RWACAMSimp)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3852"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.852
 

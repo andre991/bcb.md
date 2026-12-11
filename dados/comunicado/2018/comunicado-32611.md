@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32611"
+id: "bcb:comunicado:32611"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32611"
 titulo: "Comunicado N° 32.611"
-data_publicacao: "2018-09-28"
+data: "2018-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco J.P. Morgan S.A., da J.P. Morgan Corretora de Câmbio e Valores Mobiliários S.A., da J.P. Morgan S.A. Distribuidora de Títulos e Valores Mobiliários e do JPMorgan Chase Bank, National Association."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32611"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-09-28"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco J.P. Morgan S.A., da J.P. Morgan Corretora de Câmbio e Valores Mobiliários S.A., da J.P. Morgan S.A. Distribuidora de Títulos e Valores Mobiliários e do JPMorgan Chase Bank, National Association."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32611"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.611
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9715"
+id: "bcb:comunicado:9715"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9715"
 titulo: "COMUNICADO N. 009715"
-data_publicacao: "2002-07-05"
+data: "2002-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimento alternativo pa- ra registro e liquidação de opera- ções decorrentes de \"go around\" de reservas bancárias que especifica."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9715"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-05"
 ementa: "Divulga procedimento alternativo pa- ra registro e liquidação de opera- ções decorrentes de \"go around\" de reservas bancárias que especifica."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9715"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009715
 

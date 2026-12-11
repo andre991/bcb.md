@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42085"
+id: "bcb:comunicado:42085"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42085"
 titulo: "Comunicado N° 42.085"
-data_publicacao: "2024-09-03"
+data: "2024-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42085"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-03"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42085"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.085
 

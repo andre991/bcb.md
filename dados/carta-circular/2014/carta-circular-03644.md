@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3644"
+id: "bcb:carta-circular:3644"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3644"
 titulo: "Carta Circular Nº 3.644"
-data_publicacao: "2014-03-28"
+data: "2014-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga instruções a respeito da utilização do sistema de Controle de Remessa de Documentos (CRD)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3644"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-03-28"
 ementa: "Divulga instruções a respeito da utilização do sistema de Controle de Remessa de Documentos (CRD)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3644"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.644
 

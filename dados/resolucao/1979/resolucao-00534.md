@@ -1,15 +1,20 @@
 ---
-id: "resolucao-534"
+id: "bcb:resolucao:534"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "534"
 titulo: "Resolução Nº 534"
-data_publicacao: "1979-04-18"
+data: "1979-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "LIMITACAO EM 5% DA COMISSAO DE ABERTURA DE CREDITO COBRADA NAS OPERACOES DE EMPRESTIMOS CONCEDIDOS A EMPRESARIOS E/OU INCORPORADORES PARA A PRODUCAO DE HABITACOES OU AQUISICAO DE CREDITOS HIPOTECARIOS, RESPEITADAS AS NORMAS BASICAS PREVISTAS NO ITEM 5 DA RESOLUCAO 36, DE 23/12/74, DO CONSELHO DE ADMINISTRACAO DO BANCO NACIONAL DA HABITACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=534"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-04-18"
 ementa: "LIMITACAO EM 5% DA COMISSAO DE ABERTURA DE CREDITO COBRADA NAS OPERACOES DE EMPRESTIMOS CONCEDIDOS A EMPRESARIOS E/OU INCORPORADORES PARA A PRODUCAO DE HABITACOES OU AQUISICAO DE CREDITOS HIPOTECARIOS, RESPEITADAS AS NORMAS BASICAS PREVISTAS NO ITEM 5 DA RESOLUCAO 36, DE 23/12/74, DO CONSELHO DE ADMINISTRACAO DO BANCO NACIONAL DA HABITACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=534"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 534
 

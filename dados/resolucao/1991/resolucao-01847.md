@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1847"
+id: "bcb:resolucao:1847"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1847"
 titulo: "Resolução Nº 1.847"
-data_publicacao: "1991-07-31"
+data: "1991-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE OS ENCARGOS FINANCEIROS APLICÁVEIS ÀS OPERAÇÕES REGIDAS PELAS RESOLUÇÕES NºS 1.131 E 1.132, DE 15.05.86, E PELA CIRCULAR Nº 1.062, DE 27.08.86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1847"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-31"
 ementa: "DISPÕE SOBRE OS ENCARGOS FINANCEIROS APLICÁVEIS ÀS OPERAÇÕES REGIDAS PELAS RESOLUÇÕES NºS 1.131 E 1.132, DE 15.05.86, E PELA CIRCULAR Nº 1.062, DE 27.08.86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1847"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.847
 

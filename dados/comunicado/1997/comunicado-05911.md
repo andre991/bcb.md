@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5911"
+id: "bcb:comunicado:5911"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5911"
 titulo: "COMUNICADO N. 005911"
-data_publicacao: "1997-11-18"
+data: "1997-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financei- ras e Bolsas de Valores alteracao de endereco da SEQUEVEL ADMINIS- TRADORA DE CONSORCIOS S/C LTDA - em liquidacao extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5911"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-18"
 ementa: "Comunica as Instituicoes Financei- ras e Bolsas de Valores alteracao de endereco da SEQUEVEL ADMINIS- TRADORA DE CONSORCIOS S/C LTDA - em liquidacao extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5911"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005911
 

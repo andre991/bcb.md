@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31452"
+id: "bcb:comunicado:31452"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31452"
 titulo: "Comunicado N° 31.452"
-data_publicacao: "2017-12-08"
+data: "2017-12-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Plantae S.A. Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31452"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-08"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Plantae S.A. Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31452"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.452
 

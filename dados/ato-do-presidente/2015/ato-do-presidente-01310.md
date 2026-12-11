@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1310"
+id: "bcb:ato-do-presidente:1310"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1310"
 titulo: "Ato do Presidente N° 1.310"
-data_publicacao: "2015-11-11"
+data: "2015-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "Declara cessada a liquidação extrajudicial do Banco São Jorge S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1310"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-11-11"
 ementa: "Declara cessada a liquidação extrajudicial do Banco São Jorge S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1310"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.310
 

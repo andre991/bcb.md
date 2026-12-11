@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4153"
+id: "bcb:resolucao:4153"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4153"
 titulo: "Resolução Nº 4.153"
-data_publicacao: "2012-10-30"
+data: "2012-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.000, de 25 de agosto de 2011, que dispõe sobre a realização de operações de microcrédito destinadas à população de baixa renda e a microempreendedores."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4153"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-10-30"
 ementa: "Altera a Resolução nº 4.000, de 25 de agosto de 2011, que dispõe sobre a realização de operações de microcrédito destinadas à população de baixa renda e a microempreendedores."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4153"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.153
 

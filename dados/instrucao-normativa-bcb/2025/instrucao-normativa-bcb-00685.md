@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-685"
+id: "bcb:instrucao-normativa-bcb:685"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "685"
 titulo: "Instrução Normativa BCB N° 685"
-data_publicacao: "2025-12-05"
+data: "2025-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos para a remessa, ao Banco Central do Brasil, das informações quantitativas relativas ao Processo Interno de Avaliação da Adequação de Capital (Icaap), ao Processo Interno Simplificado de Avaliação da Adequação de Capital (IcaapSimp) e aos testes de estresse com cenários fornecidos pelo Banco Central do Brasil, de que trata a Resolução BCB nº 527, de 3 de dezembro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=685"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-05"
 ementa: "Estabelece os procedimentos para a remessa, ao Banco Central do Brasil, das informações quantitativas relativas ao Processo Interno de Avaliação da Adequação de Capital (Icaap), ao Processo Interno Simplificado de Avaliação da Adequação de Capital (IcaapSimp) e aos testes de estresse com cenários fornecidos pelo Banco Central do Brasil, de que trata a Resolução BCB nº 527, de 3 de dezembro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=685"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 685
 

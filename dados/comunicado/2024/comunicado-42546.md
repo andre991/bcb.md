@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42546"
+id: "bcb:comunicado:42546"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42546"
 titulo: "Comunicado N° 42.546"
-data_publicacao: "2024-12-13"
+data: "2024-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42546"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-13"
 ementa: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42546"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.546
 

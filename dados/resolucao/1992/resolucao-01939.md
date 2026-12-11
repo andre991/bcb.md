@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1939"
+id: "bcb:resolucao:1939"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1939"
 titulo: "Resolução Nº 1.939"
-data_publicacao: "1992-07-08"
+data: "1992-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE MEDIDAS DE AMPARO AOS PEQUENOS PRODUTORES DA REGIÃO SUL DO PAÍS, PREJUDICADOS POR FENÔMENOS CLIMÁTICOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1939"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-07-08"
 ementa: "DISPÕE SOBRE MEDIDAS DE AMPARO AOS PEQUENOS PRODUTORES DA REGIÃO SUL DO PAÍS, PREJUDICADOS POR FENÔMENOS CLIMÁTICOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1939"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.939
 

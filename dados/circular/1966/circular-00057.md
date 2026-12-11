@@ -1,15 +1,20 @@
 ---
-id: "circular-57"
+id: "bcb:circular:57"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "57"
 titulo: "Circular Nº 57"
-data_publicacao: "1966-11-14"
+data: "1966-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "EMPRESTIMO BANCARIO COM CORRECAO MONETARIA - ESTABELECE QUE O SALDO DAS CONTAS DE EMPRESTIMO COM CLAUSULA DE CORRECAO MONETARIA, NAO PODERA EXCEDER O TOTAL DOS DEPOSITOS CAPTADOS PELO BANCO - REVOGACAO DO ITEM V DA CIRCULAR 50, DE 03/09/66, QUE DETERMINA QUE AS DIFERENCAS ENTRE TOTAL DE DEPOSITOS A PRAZO COM CORRECAO MONETARIA E O SALDO DAS CONTAS DE EMPRESTIMOS DO MESMO TIPO DEVERAO ESTAR REPRESENTADAS POR ORTN'S."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=57"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-11-14"
 ementa: "EMPRESTIMO BANCARIO COM CORRECAO MONETARIA - ESTABELECE QUE O SALDO DAS CONTAS DE EMPRESTIMO COM CLAUSULA DE CORRECAO MONETARIA, NAO PODERA EXCEDER O TOTAL DOS DEPOSITOS CAPTADOS PELO BANCO - REVOGACAO DO ITEM V DA CIRCULAR 50, DE 03/09/66, QUE DETERMINA QUE AS DIFERENCAS ENTRE TOTAL DE DEPOSITOS A PRAZO COM CORRECAO MONETARIA E O SALDO DAS CONTAS DE EMPRESTIMOS DO MESMO TIPO DEVERAO ESTAR REPRESENTADAS POR ORTN'S."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=57"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 57
 

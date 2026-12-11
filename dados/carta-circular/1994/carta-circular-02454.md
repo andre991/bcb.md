@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2454"
+id: "bcb:carta-circular:2454"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2454"
 titulo: "Carta Circular Nº 2.454"
-data_publicacao: "1994-05-09"
+data: "1994-05-09"
 orgao: "Banco Central do Brasil"
+resumo: "- Programa Federal de Desregulamentacao Decreto n. 99.179, de 15.03.90 Cooperativas de Credito Eleicao de Membros de Orgaos Estatutarios - Instrucao de Processos Institui modelo de declaracao."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2454"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-05-09"
 ementa: "- Programa Federal de Desregulamentacao Decreto n. 99.179, de 15.03.90 Cooperativas de Credito Eleicao de Membros de Orgaos Estatutarios - Instrucao de Processos Institui modelo de declaracao."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2454"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.454
 

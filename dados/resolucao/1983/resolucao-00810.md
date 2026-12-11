@@ -1,15 +1,20 @@
 ---
-id: "resolucao-810"
+id: "bcb:resolucao:810"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "810"
 titulo: "Resolução Nº 810"
-data_publicacao: "1983-03-16"
+data: "1983-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - REDUCAO DA ALIQUOTA PARA MINERIOS METALURGICOS: HEMATITA, MANGANES, ITABIRITO, FERRO, ALUMINIO, TUNGSTENIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=810"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-03-16"
 ementa: "IMPOSTO DE EXPORTACAO - REDUCAO DA ALIQUOTA PARA MINERIOS METALURGICOS: HEMATITA, MANGANES, ITABIRITO, FERRO, ALUMINIO, TUNGSTENIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=810"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 810
 

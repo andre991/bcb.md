@@ -1,15 +1,20 @@
 ---
-id: "circular-3089"
+id: "bcb:circular:3089"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3089"
 titulo: "Circular Nº 3.089"
-data_publicacao: "2002-03-01"
+data: "2002-03-01"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine e consolida as regras do recolhimento compulsório e do encaixe obrigatório sobre adiantamentos relativos a operações de câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3089"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-01"
 ementa: "Redefine e consolida as regras do recolhimento compulsório e do encaixe obrigatório sobre adiantamentos relativos a operações de câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3089"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.089
 

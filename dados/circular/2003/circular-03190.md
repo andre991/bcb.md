@@ -1,15 +1,20 @@
 ---
-id: "circular-3190"
+id: "bcb:circular:3190"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3190"
 titulo: "Circular Nº 3.190"
-data_publicacao: "2003-04-28"
+data: "2003-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga a Circular 3.146, de 30 de agosto de 2002, e normas afins, que tratam da realização pelo Banco Central do Brasil de leilões de moeda estrangeira vinculados à concessão de adiantamentos sobre contratos de câmbio de exportação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3190"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-04-28"
 ementa: "Revoga a Circular 3.146, de 30 de agosto de 2002, e normas afins, que tratam da realização pelo Banco Central do Brasil de leilões de moeda estrangeira vinculados à concessão de adiantamentos sobre contratos de câmbio de exportação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3190"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.190
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-822"
+id: "bcb:resolucao:822"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "822"
 titulo: "Resolução Nº 822"
-data_publicacao: "1983-05-25"
+data: "1983-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO DA ALIQUOTA NAS IMPORTACOES DEMINERIO DE CHUMBO (NBM 26.01.06.00)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=822"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-05-25"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO DA ALIQUOTA NAS IMPORTACOES DEMINERIO DE CHUMBO (NBM 26.01.06.00)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=822"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 822
 

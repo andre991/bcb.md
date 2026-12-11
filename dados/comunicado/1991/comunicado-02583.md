@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2583"
+id: "bcb:comunicado:2583"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2583"
 titulo: "COMUNICADO N. 002583"
-data_publicacao: "1991-11-06"
+data: "1991-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA O DIA 07 DE NOVEMBRO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2583"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-06"
 ementa: "FIXA A TRD PARA O DIA 07 DE NOVEMBRO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2583"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002583
 

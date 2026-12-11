@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25105"
+id: "bcb:comunicado:25105"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25105"
 titulo: "Comunicado Nº 25.105"
-data_publicacao: "2014-01-13"
+data: "2014-01-13"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25105"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-01-13"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25105"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.105
 

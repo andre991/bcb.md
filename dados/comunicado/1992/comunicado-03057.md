@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3057"
+id: "bcb:comunicado:3057"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3057"
 titulo: "COMUNICADO N. 003057"
-data_publicacao: "1992-10-16"
+data: "1992-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "PRORROGACAO DO PRAZO DE PAGAMENTO DAS OPERACOES DE EMPRESTIMO DO GOVERNO FE- DERAL (EGF) DE ALGODAO DOS TIPOS 7, 7/8, 8 OU 9 RELATIVAS A SAFRA 1991/92."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3057"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-10-16"
 ementa: "PRORROGACAO DO PRAZO DE PAGAMENTO DAS OPERACOES DE EMPRESTIMO DO GOVERNO FE- DERAL (EGF) DE ALGODAO DOS TIPOS 7, 7/8, 8 OU 9 RELATIVAS A SAFRA 1991/92."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3057"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003057
 

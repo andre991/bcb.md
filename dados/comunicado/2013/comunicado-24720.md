@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24720"
+id: "bcb:comunicado:24720"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24720"
 titulo: "Comunicado Nº 24.720"
-data_publicacao: "2013-10-24"
+data: "2013-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Fundo Garantidor do Cooperativismo de Crédito (FGCoop) - em constituição."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24720"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-10-24"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Fundo Garantidor do Cooperativismo de Crédito (FGCoop) - em constituição."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24720"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.720
 

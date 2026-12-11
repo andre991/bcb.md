@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-735"
+id: "bcb:carta-circular:735"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "735"
 titulo: "Carta Circular Nº 735"
-data_publicacao: "1982-03-24"
+data: "1982-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o MCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=735"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-03-24"
 ementa: "Altera o MCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=735"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 735
 

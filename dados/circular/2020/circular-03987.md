@@ -1,15 +1,20 @@
 ---
-id: "circular-3987"
+id: "bcb:circular:3987"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3987"
 titulo: "Circular N° 3.987"
-data_publicacao: "2020-02-20"
+data: "2020-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.916, de 22 de novembro de 2018, que define as regras do recolhimento compulsório sobre recursos a prazo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3987"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-02-20"
 ementa: "Altera a Circular nº 3.916, de 22 de novembro de 2018, que define as regras do recolhimento compulsório sobre recursos a prazo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3987"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.987
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3620"
+id: "bcb:circular:3620"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3620"
 titulo: "Circular Nº 3.620"
-data_publicacao: "2012-12-21"
+data: "2012-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o Sistema de Operações do Crédito Rural e do Proagro (Sicor)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3620"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-21"
 ementa: "Institui o Sistema de Operações do Crédito Rural e do Proagro (Sicor)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3620"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.620
 

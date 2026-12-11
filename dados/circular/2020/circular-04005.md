@@ -1,15 +1,20 @@
 ---
-id: "circular-4005"
+id: "bcb:circular:4005"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "4005"
 titulo: "Circular N° 4.005"
-data_publicacao: "2020-04-16"
+data: "2020-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a data de entrada em vigor da Circular nº 3.978, de 23 de janeiro de 2020, que dispõe sobre a política, os procedimentos e os controles internos a serem adotados pelas instituições autorizadas a funcionar pelo Banco Central do Brasil visando à prevenção da utilização do sistema financeiro para a prática dos crimes de \"lavagem\" ou ocultação de bens, direitos e valores, de que trata a Lei nº 9.613, de 3 de março de 1998, e de financiamento do terrorismo, previsto na Lei nº 13.260, de 16 de março de 2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4005"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-16"
 ementa: "Altera a data de entrada em vigor da Circular nº 3.978, de 23 de janeiro de 2020, que dispõe sobre a política, os procedimentos e os controles internos a serem adotados pelas instituições autorizadas a funcionar pelo Banco Central do Brasil visando à prevenção da utilização do sistema financeiro para a prática dos crimes de \"lavagem\" ou ocultação de bens, direitos e valores, de que trata a Lei nº 9.613, de 3 de março de 1998, e de financiamento do terrorismo, previsto na Lei nº 13.260, de 16 de março de 2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4005"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 4.005
 

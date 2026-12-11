@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45324"
+id: "bcb:comunicado:45324"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45324"
 titulo: "Comunicado N° 45.324"
-data_publicacao: "2026-05-29"
+data: "2026-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a cessação da liquidação extrajudicial da Administradora de Consórcio Nacional Valor S.A. – Em liquidação extrajudicial e a dispensa do liquidante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45324"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-05-29"
 ementa: "Comunica a cessação da liquidação extrajudicial da Administradora de Consórcio Nacional Valor S.A. – Em liquidação extrajudicial e a dispensa do liquidante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45324"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.324
 

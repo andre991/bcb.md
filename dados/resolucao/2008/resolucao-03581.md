@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3581"
+id: "bcb:resolucao:3581"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3581"
 titulo: "Resolução Nº 3.581"
-data_publicacao: "2008-06-16"
+data: "2008-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o estabelecimento de alíquota de adicional do Programa de Garantia da Atividade Agropecuária (Proagro) para enquadramento no programa de operações de custeio agrícola de canola, observadas as condições do Zoneamento Agrícola de Risco Climático."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3581"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-06-16"
 ementa: "Dispõe sobre o estabelecimento de alíquota de adicional do Programa de Garantia da Atividade Agropecuária (Proagro) para enquadramento no programa de operações de custeio agrícola de canola, observadas as condições do Zoneamento Agrícola de Risco Climático."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3581"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.581
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2154"
+id: "bcb:carta-circular:2154"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2154"
 titulo: "Carta Circular Nº 2.154"
-data_publicacao: "1991-03-05"
+data: "1991-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "SOLICITA INFORMACOES SOBRE OS FUNDOS DE APLICACAO FINANCEIRA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2154"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-03-05"
 ementa: "SOLICITA INFORMACOES SOBRE OS FUNDOS DE APLICACAO FINANCEIRA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2154"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.154
 

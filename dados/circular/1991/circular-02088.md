@@ -1,15 +1,20 @@
 ---
-id: "circular-2088"
+id: "bcb:circular:2088"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2088"
 titulo: "Circular Nº 2.088"
-data_publicacao: "1991-11-27"
+data: "1991-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece sistemática de cobrança de taxas de serviço em favor do Fundo para promoção do uso adequado do cheque - Funcheque."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2088"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-27"
 ementa: "Estabelece sistemática de cobrança de taxas de serviço em favor do Fundo para promoção do uso adequado do cheque - Funcheque."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2088"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.088
 

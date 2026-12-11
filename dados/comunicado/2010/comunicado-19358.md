@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19358"
+id: "bcb:comunicado:19358"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19358"
 titulo: "COMUNICADO N. 019358"
-data_publicacao: "2010-02-17"
+data: "2010-02-17"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19358"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-02-17"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19358"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019358
 

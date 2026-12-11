@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-121"
+id: "bcb:ato-de-diretor:121"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "121"
 titulo: "ATO-DE-DIRETOR N. 000121"
-data_publicacao: "1999-04-27"
+data: "1999-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido na empresa GERAES ADMINISTRADORA DE CONSORCIOS LTDA. (CGC n. 25.463.506/0001-68), em liquidacao extrajudicial, com sede em Belo Horizonte (MG)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=121"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-04-27"
 ementa: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido na empresa GERAES ADMINISTRADORA DE CONSORCIOS LTDA. (CGC n. 25.463.506/0001-68), em liquidacao extrajudicial, com sede em Belo Horizonte (MG)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=121"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000121
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33379"
+id: "bcb:comunicado:33379"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33379"
 titulo: "Comunicado N° 33.379"
-data_publicacao: "2019-04-09"
+data: "2019-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade a Cooperativa de Crédito, Poupança e Investimento Sicredi Pioneira RS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33379"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-09"
 ementa: "Divulga Declaração de Propósito de responsabilidade a Cooperativa de Crédito, Poupança e Investimento Sicredi Pioneira RS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33379"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.379
 

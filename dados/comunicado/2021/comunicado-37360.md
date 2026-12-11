@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37360"
+id: "bcb:comunicado:37360"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37360"
 titulo: "Comunicado N° 37.360"
-data_publicacao: "2021-07-05"
+data: "2021-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Simpala Lançadora e Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37360"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-07-05"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Simpala Lançadora e Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37360"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.360
 

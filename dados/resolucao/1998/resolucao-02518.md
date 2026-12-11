@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2518"
+id: "bcb:resolucao:2518"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2518"
 titulo: "Resolução Nº 2.518"
-data_publicacao: "1998-06-29"
+data: "1998-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Faculta a aplicação de recursos das entidades abertas e fechadas de previdência privada, sociedades seguradoras e sociedades de capitalização em Certificados de Recebíveis Imobiliários - CRI, de que trata o art. 6º da Lei nº 9.514, de 20.11.97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2518"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-06-29"
 ementa: "Faculta a aplicação de recursos das entidades abertas e fechadas de previdência privada, sociedades seguradoras e sociedades de capitalização em Certificados de Recebíveis Imobiliários - CRI, de que trata o art. 6º da Lei nº 9.514, de 20.11.97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2518"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.518
 

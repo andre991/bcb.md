@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21642"
+id: "bcb:comunicado:21642"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21642"
 titulo: "COMUNICADO N. 021642"
-data_publicacao: "2011-10-31"
+data: "2011-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito dos Empresários de Arapongas - Sicoob Arapongas, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21642"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-10-31"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito dos Empresários de Arapongas - Sicoob Arapongas, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21642"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021642
 

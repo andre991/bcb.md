@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3441"
+id: "bcb:carta-circular:3441"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3441"
 titulo: "Carta Circular Nº 3.441"
-data_publicacao: "2010-04-13"
+data: "2010-04-13"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a remessa do documento de código 4050 - Consolidado Econômico-Financeiro (Conef) pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3441"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-13"
 ementa: "Esclarece sobre a remessa do documento de código 4050 - Consolidado Econômico-Financeiro (Conef) pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3441"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.441
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8139"
+id: "bcb:comunicado:8139"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8139"
 titulo: "COMUNICADO N. 008139"
-data_publicacao: "2001-01-15"
+data: "2001-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao no Banco Banestado S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8139"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-01-15"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao no Banco Banestado S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8139"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008139
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6997"
+id: "bcb:comunicado:6997"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6997"
 titulo: "COMUNICADO N. 006997"
-data_publicacao: "1999-10-15"
+data: "1999-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial da COOPERATIVA DE CREDITO RURAL DE NOVA FRIBURGO LTDA., a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6997"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-15"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial da COOPERATIVA DE CREDITO RURAL DE NOVA FRIBURGO LTDA., a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6997"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006997
 

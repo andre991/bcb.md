@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5898"
+id: "bcb:comunicado:5898"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5898"
 titulo: "COMUNICADO N. 005898"
-data_publicacao: "1997-11-12"
+data: "1997-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Calendario das Reunioes Ordinarias do Comite de Politica Monetaria (COPOM) para o ano de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5898"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-12"
 ementa: "Divulga o Calendario das Reunioes Ordinarias do Comite de Politica Monetaria (COPOM) para o ano de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5898"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005898
 

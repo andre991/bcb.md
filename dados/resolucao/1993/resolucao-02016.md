@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2016"
+id: "bcb:resolucao:2016"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2016"
 titulo: "Resolução Nº 2.016"
-data_publicacao: "1993-09-23"
+data: "1993-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga normas complementares para concessão de financiamento de custeio de lavoura de soja e admite a utilização de recursos constitutivos das contas de Depósitos Especiais Remunerados nas operações de custeio que especifica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2016"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-09-23"
 ementa: "Divulga normas complementares para concessão de financiamento de custeio de lavoura de soja e admite a utilização de recursos constitutivos das contas de Depósitos Especiais Remunerados nas operações de custeio que especifica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2016"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.016
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5210"
+id: "bcb:resolucao-cmn:5210"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5210"
 titulo: "Resolução CMN N° 5.210"
-data_publicacao: "2025-05-09"
+data: "2025-05-09"
 orgao: "Conselho Monetário Nacional"
+resumo: "Estabelece regras para os recursos captados por meio de emissão de Letra de Crédito do Agronegócio – LCA por cooperativas de crédito integrantes de sistemas cooperativos e disciplina o cumprimento do direcionamento de aplicação em crédito rural advindo dessa captação, de que trata a Seção 7 (Letra de Crédito do Agronegócio – LCA) do Capítulo 6 (Recursos) do Manual de Crédito Rural – MCR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5210"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-05-09"
 ementa: "Estabelece regras para os recursos captados por meio de emissão de Letra de Crédito do Agronegócio – LCA por cooperativas de crédito integrantes de sistemas cooperativos e disciplina o cumprimento do direcionamento de aplicação em crédito rural advindo dessa captação, de que trata a Seção 7 (Letra de Crédito do Agronegócio – LCA) do Capítulo 6 (Recursos) do Manual de Crédito Rural – MCR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5210"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.210
 

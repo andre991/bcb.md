@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-444"
+id: "bcb:instrucao-normativa-bcb:444"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "444"
 titulo: "Instrução Normativa BCB N° 444"
-data_publicacao: "2023-12-21"
+data: "2023-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 33, de 29 de outubro de 2020, que estabelece os procedimentos para a remessa do Documento 5050 (DRO – Demonstrativo de Risco Operacional) de que trata a Circular nº 3.979, de 30 de janeiro de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=444"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-12-21"
 ementa: "Altera a Instrução Normativa BCB nº 33, de 29 de outubro de 2020, que estabelece os procedimentos para a remessa do Documento 5050 (DRO – Demonstrativo de Risco Operacional) de que trata a Circular nº 3.979, de 30 de janeiro de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=444"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 444
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2217"
+id: "bcb:resolucao:2217"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2217"
 titulo: "Resolução Nº 2.217"
-data_publicacao: "1995-12-05"
+data: "1995-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a concessão de crédito a estados para liquidação de saldos devedores de operaçoes de ARO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2217"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-12-05"
 ementa: "Autoriza a concessão de crédito a estados para liquidação de saldos devedores de operaçoes de ARO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2217"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.217
 

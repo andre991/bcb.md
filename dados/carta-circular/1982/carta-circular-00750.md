@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-750"
+id: "bcb:carta-circular:750"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "750"
 titulo: "Carta Circular Nº 750"
-data_publicacao: "1982-05-04"
+data: "1982-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Alterar o MNI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=750"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-05-04"
 ementa: "Alterar o MNI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=750"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 750
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-465"
+id: "bcb:instrucao-normativa-bcb:465"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "465"
 titulo: "Instrução Normativa BCB N° 465"
-data_publicacao: "2024-04-15"
+data: "2024-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza o MCR Documento 1 (Requisitos e Instruções de Preenchimento do Sistema de Operações do Crédito Rural e do Proagro - Sicor) do Manual de Crédito Rural."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=465"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-04-15"
 ementa: "Atualiza o MCR Documento 1 (Requisitos e Instruções de Preenchimento do Sistema de Operações do Crédito Rural e do Proagro - Sicor) do Manual de Crédito Rural."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=465"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 465
 

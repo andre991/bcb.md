@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-149"
+id: "bcb:instrucao-normativa-bcb:149"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "149"
 titulo: "Instrução Normativa BCB N° 149"
-data_publicacao: "2021-09-03"
+data: "2021-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 129, de 22 de julho de 2021, que estabelece os procedimentos necessários para a adesão ao Pix."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=149"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-03"
 ementa: "Altera a Instrução Normativa BCB nº 129, de 22 de julho de 2021, que estabelece os procedimentos necessários para a adesão ao Pix."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=149"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 149
 

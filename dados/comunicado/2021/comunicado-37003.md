@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37003"
+id: "bcb:comunicado:37003"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37003"
 titulo: "Comunicado N° 37.003"
-data_publicacao: "2021-04-09"
+data: "2021-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/06/2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37003"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-04-09"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/06/2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37003"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.003
 

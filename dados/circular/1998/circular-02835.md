@@ -1,15 +1,20 @@
 ---
-id: "circular-2835"
+id: "bcb:circular:2835"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2835"
 titulo: "Circular Nº 2.835"
-data_publicacao: "1998-09-04"
+data: "1998-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o valor-base para a concessão de assistência financeira aos bancos múltiplos com carteira comercial, bancos comerciais e caixas econômicas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2835"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-09-04"
 ementa: "Altera o valor-base para a concessão de assistência financeira aos bancos múltiplos com carteira comercial, bancos comerciais e caixas econômicas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2835"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.835
 

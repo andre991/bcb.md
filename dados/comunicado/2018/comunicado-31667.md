@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31667"
+id: "bcb:comunicado:31667"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31667"
 titulo: "Comunicado N° 31.667"
-data_publicacao: "2018-02-15"
+data: "2018-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito Cocre SICOOB COCRE."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31667"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-02-15"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito Cocre SICOOB COCRE."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31667"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.667
 

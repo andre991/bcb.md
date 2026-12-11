@@ -1,15 +1,20 @@
 ---
-id: "circular-3712"
+id: "bcb:circular:3712"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3712"
 titulo: "Circular Nº 3.712"
-data_publicacao: "2014-07-24"
+data: "2014-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.622, de 27 de dezembro de 2012, que dispõe sobre o cumprimento da exigibilidade de recolhimento compulsório sobre recursos à vista, e a Circular nº 3.569, de 22 de dezembro de 2011, que define as regras do recolhimento compulsório sobre recursos a prazo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3712"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-07-24"
 ementa: "Altera a Circular nº 3.622, de 27 de dezembro de 2012, que dispõe sobre o cumprimento da exigibilidade de recolhimento compulsório sobre recursos à vista, e a Circular nº 3.569, de 22 de dezembro de 2011, que define as regras do recolhimento compulsório sobre recursos a prazo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3712"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.712
 

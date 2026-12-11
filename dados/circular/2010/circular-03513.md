@@ -1,15 +1,20 @@
 ---
-id: "circular-3513"
+id: "bcb:circular:3513"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3513"
 titulo: "Circular Nº 3.513"
-data_publicacao: "2010-12-03"
+data: "2010-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Circulares ns. 3.091, de 1º de março de 2002, e 3.485, de 24 de fevereiro de 2010, que tratam do recolhimento compulsório e do encaixe obrigatório sobre recursos a prazo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3513"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-03"
 ementa: "Altera as Circulares ns. 3.091, de 1º de março de 2002, e 3.485, de 24 de fevereiro de 2010, que tratam do recolhimento compulsório e do encaixe obrigatório sobre recursos a prazo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3513"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.513
 

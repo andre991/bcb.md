@@ -1,15 +1,20 @@
 ---
-id: "circular-1083"
+id: "bcb:circular:1083"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1083"
 titulo: "Circular Nº 1.083"
-data_publicacao: "1986-10-30"
+data: "1986-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS INTERFINANCEIROS - ALTERACAO DO ITEM \"A\" DA CIRCULAR 1067, DE 04/09/86, POSSIBILITANDO QUE O LIMITE DOS DEPOSITOS PASSE DE 10% PARA 20% DO PATRIMONIO LIQUIDO AJUSTADO DA INSTITUICAO DEPOSITANTE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1083"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-10-30"
 ementa: "DEPOSITOS INTERFINANCEIROS - ALTERACAO DO ITEM \"A\" DA CIRCULAR 1067, DE 04/09/86, POSSIBILITANDO QUE O LIMITE DOS DEPOSITOS PASSE DE 10% PARA 20% DO PATRIMONIO LIQUIDO AJUSTADO DA INSTITUICAO DEPOSITANTE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1083"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.083
 

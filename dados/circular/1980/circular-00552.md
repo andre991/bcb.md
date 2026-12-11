@@ -1,15 +1,20 @@
 ---
-id: "circular-552"
+id: "bcb:circular:552"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "552"
 titulo: "Circular Nº 552"
-data_publicacao: "1980-07-11"
+data: "1980-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "Inclui o regulamento do Programa de Desenvolvimento de Áreas Integradas do Nordeste no MCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=552"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-07-11"
 ementa: "Inclui o regulamento do Programa de Desenvolvimento de Áreas Integradas do Nordeste no MCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=552"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 552
 

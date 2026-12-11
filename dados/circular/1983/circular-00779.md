@@ -1,15 +1,20 @@
 ---
-id: "circular-779"
+id: "bcb:circular:779"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "779"
 titulo: "Circular Nº 779"
-data_publicacao: "1983-05-30"
+data: "1983-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "COOPERATIVAS DE CREDITO RURAL - AUTORIZACAO PARA A CONCESSAO DE FINANCIAMENTO A PEQUENOS E MINIPRODUTORES PARA COMPRA DE MEDICAMENTOS, AGASALHOS, ROUPAS E UTILIDADES DOMESTICAS PARA MANUTENCAO FAMILIAR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=779"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-05-30"
 ementa: "COOPERATIVAS DE CREDITO RURAL - AUTORIZACAO PARA A CONCESSAO DE FINANCIAMENTO A PEQUENOS E MINIPRODUTORES PARA COMPRA DE MEDICAMENTOS, AGASALHOS, ROUPAS E UTILIDADES DOMESTICAS PARA MANUTENCAO FAMILIAR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=779"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 779
 

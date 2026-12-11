@@ -1,15 +1,20 @@
 ---
-id: "resolucao-403"
+id: "bcb:resolucao:403"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "403"
 titulo: "Resolução Nº 403"
-data_publicacao: "1976-12-22"
+data: "1976-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "AGENCIAS BANCARIAS - POLITICA DE TRANSFERENCIA E INSTALACAO - PRORROGACAO ATE 30/06/77, DO PRAZO ESTIPULADO NO ITEM I DA RESOLUCAO 266, DE 15/10/73 - SUSPENSAO DA CONCESSAO DE NOVAS AUTORIZACOES PARA INSTALACAO DE AGENCIAS DE ESTABELECIMENTOS BANCARIOS E CAIXAS ECONOMICAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=403"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-12-22"
 ementa: "AGENCIAS BANCARIAS - POLITICA DE TRANSFERENCIA E INSTALACAO - PRORROGACAO ATE 30/06/77, DO PRAZO ESTIPULADO NO ITEM I DA RESOLUCAO 266, DE 15/10/73 - SUSPENSAO DA CONCESSAO DE NOVAS AUTORIZACOES PARA INSTALACAO DE AGENCIAS DE ESTABELECIMENTOS BANCARIOS E CAIXAS ECONOMICAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=403"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 403
 

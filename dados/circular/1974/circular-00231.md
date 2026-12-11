@@ -1,15 +1,20 @@
 ---
-id: "circular-231"
+id: "bcb:circular:231"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "231"
 titulo: "Circular Nº 231"
-data_publicacao: "1974-08-29"
+data: "1974-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica ao BNDE, aos bancos de investimento e aos bancos autorizados a operar em câmbio, normas sobre empréstimo externo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=231"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-08-29"
 ementa: "Comunica ao BNDE, aos bancos de investimento e aos bancos autorizados a operar em câmbio, normas sobre empréstimo externo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=231"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 231
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-780"
+id: "bcb:resolucao:780"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "780"
 titulo: "Resolução Nº 780"
-data_publicacao: "1982-12-16"
+data: "1982-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS DE INVESTIMENTO E SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - LIMITACAO EM 10% DO CRESCIMENTO DAS APLICACOES NO PRIMEIRO TRIMESTRE DE 1983 - REVOGACAO DA RESOLUCAO 717, DE 22/12/81, E DOS ITENS II E III, DA RESOLUCAO 753, DE 12/08/82."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=780"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-12-16"
 ementa: "BANCOS DE INVESTIMENTO E SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - LIMITACAO EM 10% DO CRESCIMENTO DAS APLICACOES NO PRIMEIRO TRIMESTRE DE 1983 - REVOGACAO DA RESOLUCAO 717, DE 22/12/81, E DOS ITENS II E III, DA RESOLUCAO 753, DE 12/08/82."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=780"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 780
 

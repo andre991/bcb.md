@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-588"
+id: "bcb:instrucao-normativa-bcb:588"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "588"
 titulo: "Instrução Normativa BCB N° 588"
-data_publicacao: "2025-01-31"
+data: "2025-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 4.0 do Manual de Serviços Prestados pela Estrutura de Governança do Open Finance."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=588"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-01-31"
 ementa: "Divulga a versão 4.0 do Manual de Serviços Prestados pela Estrutura de Governança do Open Finance."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=588"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 588
 

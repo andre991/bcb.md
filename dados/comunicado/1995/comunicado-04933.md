@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4933"
+id: "bcb:comunicado:4933"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4933"
 titulo: "COMUNICADO N. 004933"
-data_publicacao: "1995-12-20"
+data: "1995-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da remessa de informa- coes diarias ao Banco Central quando do encerramento dos Fundos de Aplicacao Financeira, dos Fundos de Renda Fixa - Curto Prazo e dos Depositos Especiais Remunerados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4933"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-12-20"
 ementa: "Esclarece acerca da remessa de informa- coes diarias ao Banco Central quando do encerramento dos Fundos de Aplicacao Financeira, dos Fundos de Renda Fixa - Curto Prazo e dos Depositos Especiais Remunerados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4933"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004933
 

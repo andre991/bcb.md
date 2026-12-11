@@ -1,15 +1,20 @@
 ---
-id: "resolucao-642"
+id: "bcb:resolucao:642"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "642"
 titulo: "Resolução Nº 642"
-data_publicacao: "1980-10-22"
+data: "1980-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - REDUCAO A ZERO DA ALIQUOTA INCIDENTE SOBRE OLEO DE MAMONA E FUMO E RESTRINGINDO A VIGENTE SOBRE ALGODAO EM RAMA, NAO CARDADO NEM PENTEADO, AOS TIPOS 2 ATE 7. ALTERACAO DA RELACAO ANEXA A RESOLUCAO 636, DE 27/08/80. REVOGACAO DA RESOLUCAO 636, DE 27/08/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=642"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-10-22"
 ementa: "IMPOSTO DE EXPORTACAO - REDUCAO A ZERO DA ALIQUOTA INCIDENTE SOBRE OLEO DE MAMONA E FUMO E RESTRINGINDO A VIGENTE SOBRE ALGODAO EM RAMA, NAO CARDADO NEM PENTEADO, AOS TIPOS 2 ATE 7. ALTERACAO DA RELACAO ANEXA A RESOLUCAO 636, DE 27/08/80. REVOGACAO DA RESOLUCAO 636, DE 27/08/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=642"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 642
 

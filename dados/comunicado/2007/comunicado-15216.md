@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15216"
+id: "bcb:comunicado:15216"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15216"
 titulo: "COMUNICADO N. 015216"
-data_publicacao: "2007-01-08"
+data: "2007-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas nomeadas para cargo de administração em administradora de consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15216"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-01-08"
 ementa: "Divulga nomes aprovados de pessoas nomeadas para cargo de administração em administradora de consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15216"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015216
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2754"
+id: "bcb:carta-circular:2754"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2754"
 titulo: "Carta Circular Nº 2.754"
-data_publicacao: "1997-07-31"
+data: "1997-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Cria e mantem titulos e subtitulos contabeis no COSIF para o registro de operacoes de \"swap\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2754"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-07-31"
 ementa: "Cria e mantem titulos e subtitulos contabeis no COSIF para o registro de operacoes de \"swap\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2754"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.754
 

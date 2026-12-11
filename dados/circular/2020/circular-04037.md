@@ -1,15 +1,20 @@
 ---
-id: "circular-4037"
+id: "bcb:circular:4037"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "4037"
 titulo: "Circular N° 4.037"
-data_publicacao: "2020-07-15"
+data: "2020-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 4.032, de 23 de junho de 2020, que dispõe sobre a estrutura inicial responsável pela governança do processo de implementação no País do Sistema Financeiro Aberto (Open Banking)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4037"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-07-15"
 ementa: "Altera a Circular nº 4.032, de 23 de junho de 2020, que dispõe sobre a estrutura inicial responsável pela governança do processo de implementação no País do Sistema Financeiro Aberto (Open Banking)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4037"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 4.037
 

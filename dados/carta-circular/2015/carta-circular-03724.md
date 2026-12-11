@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3724"
+id: "bcb:carta-circular:3724"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3724"
 titulo: "Carta Circular N° 3.724"
-data_publicacao: "2015-09-15"
+data: "2015-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos para a remessa das informações sobre o indicador Liquidez de Curto Prazo (LCR), de que trata a Circular nº 3.761, de 20 de agosto de 2015."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3724"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-09-15"
 ementa: "Divulga os procedimentos para a remessa das informações sobre o indicador Liquidez de Curto Prazo (LCR), de que trata a Circular nº 3.761, de 20 de agosto de 2015."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3724"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.724
 

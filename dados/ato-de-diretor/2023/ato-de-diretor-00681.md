@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-681"
+id: "bcb:ato-de-diretor:681"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "681"
 titulo: "Ato de Diretor N° 681"
-data_publicacao: "2023-03-22"
+data: "2023-03-22"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa e nomeia liquidante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=681"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-03-22"
 ementa: "Dispensa e nomeia liquidante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=681"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 681
 

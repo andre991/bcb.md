@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2679"
+id: "bcb:carta-circular:2679"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2679"
 titulo: "Carta Circular Nº 2.679"
-data_publicacao: "1996-09-09"
+data: "1996-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa a prestação de informações relativas ao recolhimento compulsório/encaixe obrigatório sobre a concessão de aval, fiança ou outras garantias, de que trata a Circular nº 2.563, de 27.04.95."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2679"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-09-09"
 ementa: "Dispensa a prestação de informações relativas ao recolhimento compulsório/encaixe obrigatório sobre a concessão de aval, fiança ou outras garantias, de que trata a Circular nº 2.563, de 27.04.95."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2679"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.679
 

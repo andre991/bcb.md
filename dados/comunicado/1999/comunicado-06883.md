@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6883"
+id: "bcb:comunicado:6883"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6883"
 titulo: "COMUNICADO N. 006883"
-data_publicacao: "1999-08-03"
+data: "1999-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a redefinicao das areas de jurisdicao do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6883"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-08-03"
 ementa: "Comunica a redefinicao das areas de jurisdicao do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6883"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006883
 

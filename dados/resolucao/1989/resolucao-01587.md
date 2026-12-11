@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1587"
+id: "bcb:resolucao:1587"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1587"
 titulo: "Resolução Nº 1.587"
-data_publicacao: "1989-03-07"
+data: "1989-03-07"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - FINANCIAMENTO DE CUSTEIO DAS CULTURAS DE TRIGO, TRITICALE, AVEIA, CENTEIO E CEVADA - SAFRA 1989 - PROPOE, EM CARATER PROVISORIO, QUE AS INSTITUICOES FINANCEIRAS SEJAM AUTORIZADAS A INICIAREM OS FINANCIAMENTOS DE CUSTEIO, COM BASE NAS REGRAS E VALORES ADOTADOS NA SAFRA PASSADA, COM ALTERACOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1587"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-03-07"
 ementa: "CREDITO RURAL - FINANCIAMENTO DE CUSTEIO DAS CULTURAS DE TRIGO, TRITICALE, AVEIA, CENTEIO E CEVADA - SAFRA 1989 - PROPOE, EM CARATER PROVISORIO, QUE AS INSTITUICOES FINANCEIRAS SEJAM AUTORIZADAS A INICIAREM OS FINANCIAMENTOS DE CUSTEIO, COM BASE NAS REGRAS E VALORES ADOTADOS NA SAFRA PASSADA, COM ALTERACOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1587"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.587
 

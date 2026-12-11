@@ -1,15 +1,20 @@
 ---
-id: "circular-3534"
+id: "bcb:circular:3534"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3534"
 titulo: "Circular Nº 3.534"
-data_publicacao: "2011-05-06"
+data: "2011-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivo da regulamentação sobre a Transferência Eletrônica Disponível (TED)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3534"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-05-06"
 ementa: "Altera dispositivo da regulamentação sobre a Transferência Eletrônica Disponível (TED)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3534"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.534
 

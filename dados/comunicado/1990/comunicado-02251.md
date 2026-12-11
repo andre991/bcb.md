@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2251"
+id: "bcb:comunicado:2251"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2251"
 titulo: "COMUNICADO N. 002251"
-data_publicacao: "1990-12-14"
+data: "1990-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "PRESTA ESCLARECIMENTOS SOBRE LIBERACAO DE CREDITO RURAL CONCEDIDO SOB ENCARGOS FINANCEIROS LIVREMENTE AJUSTADOS ENTRE FINANCIADO E FINANCIADOR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2251"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-14"
 ementa: "PRESTA ESCLARECIMENTOS SOBRE LIBERACAO DE CREDITO RURAL CONCEDIDO SOB ENCARGOS FINANCEIROS LIVREMENTE AJUSTADOS ENTRE FINANCIADO E FINANCIADOR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2251"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002251
 

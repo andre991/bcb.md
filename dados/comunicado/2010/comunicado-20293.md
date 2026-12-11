@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20293"
+id: "bcb:comunicado:20293"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20293"
 titulo: "COMUNICADO N. 020293"
-data_publicacao: "2010-11-09"
+data: "2010-11-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituição financeira."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20293"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-09"
 ementa: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituição financeira."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20293"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020293
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2499"
+id: "bcb:carta-circular:2499"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2499"
 titulo: "Carta Circular Nº 2.499"
-data_publicacao: "1994-09-28"
+data: "1994-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga inclusao de codigos no Regulamento sobre Contratos de Cambio e Classificacao de Operacoes divulgado pela Circular n. 2.231, de 25.09.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2499"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-28"
 ementa: "Divulga inclusao de codigos no Regulamento sobre Contratos de Cambio e Classificacao de Operacoes divulgado pela Circular n. 2.231, de 25.09.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2499"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.499
 

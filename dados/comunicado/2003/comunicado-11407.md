@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11407"
+id: "bcb:comunicado:11407"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11407"
 titulo: "COMUNICADO N. 011407"
-data_publicacao: "2003-09-11"
+data: "2003-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Informa a entrada em circulação de nova estampa da cédula de R$1,00 e divulga suas características."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11407"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-09-11"
 ementa: "Informa a entrada em circulação de nova estampa da cédula de R$1,00 e divulga suas características."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11407"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011407
 

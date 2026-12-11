@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-750"
+id: "bcb:ato-do-presidente:750"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "750"
 titulo: "ATO-PRESI N. 000750"
-data_publicacao: "1997-10-16"
+data: "1997-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a pedido, a partir de 15.10.97, o Sr. JOSE FABIANO VILELA das funcoes de liquidante da AF ADMINISTRADORA DE CONSORCIOS S/C LTDA, em liquidacao extrajudicial (CGC n. 20.116.463/0001-20), com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=750"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-10-16"
 ementa: "I - dispensar, a pedido, a partir de 15.10.97, o Sr. JOSE FABIANO VILELA das funcoes de liquidante da AF ADMINISTRADORA DE CONSORCIOS S/C LTDA, em liquidacao extrajudicial (CGC n. 20.116.463/0001-20), com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=750"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000750
 

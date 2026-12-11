@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11919"
+id: "bcb:comunicado:11919"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11919"
 titulo: "COMUNICADO N. 011919"
-data_publicacao: "2004-02-20"
+data: "2004-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Itaú Holding Financeira S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11919"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-02-20"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Itaú Holding Financeira S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11919"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011919
 

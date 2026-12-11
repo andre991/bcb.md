@@ -1,15 +1,20 @@
 ---
-id: "resolucao-510"
+id: "bcb:resolucao:510"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "510"
 titulo: "Resolução Nº 510"
-data_publicacao: "1979-01-24"
+data: "1979-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - REDUCAO DE 24 PARA 18 MESES, DO PRAZO MAXIMO DE FINANCIAMENTO, DE VEICULOS FABRICADOS NO PAIS, MANTIDOS INALTERADOS OS PRAZOS MAXIMOS EM VIGOR PARA O FINANCIAMENTO DE MAQUINAS E EQUIPAMENTOS, ONIBUS, CAMINHOES, TRATORES E AVIOES, DE PRODUCAO NACIONAL, DE QUE TRATA O ITEM 19-7-2-3 DO MNI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=510"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-01-24"
 ementa: "SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - REDUCAO DE 24 PARA 18 MESES, DO PRAZO MAXIMO DE FINANCIAMENTO, DE VEICULOS FABRICADOS NO PAIS, MANTIDOS INALTERADOS OS PRAZOS MAXIMOS EM VIGOR PARA O FINANCIAMENTO DE MAQUINAS E EQUIPAMENTOS, ONIBUS, CAMINHOES, TRATORES E AVIOES, DE PRODUCAO NACIONAL, DE QUE TRATA O ITEM 19-7-2-3 DO MNI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=510"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 510
 

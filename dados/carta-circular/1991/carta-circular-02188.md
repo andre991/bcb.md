@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2188"
+id: "bcb:carta-circular:2188"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2188"
 titulo: "Carta Circular Nº 2.188"
-data_publicacao: "1991-07-23"
+data: "1991-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTACAO. DISPOE SOBRE OS PROCEDIMENTOS A SEREM OBSERVADOS NOS PAGAMENTOS DE JUROS DE MORA SOBRE COMPROMISSOS COM O EXTERIOR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2188"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-23"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTACAO. DISPOE SOBRE OS PROCEDIMENTOS A SEREM OBSERVADOS NOS PAGAMENTOS DE JUROS DE MORA SOBRE COMPROMISSOS COM O EXTERIOR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2188"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.188
 

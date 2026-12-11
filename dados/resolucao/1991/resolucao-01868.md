@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1868"
+id: "bcb:resolucao:1868"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1868"
 titulo: "Resolução Nº 1.868"
-data_publicacao: "1991-09-23"
+data: "1991-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a aquisição dos certificados de privatização de que trata a Lei nº 8.018, de 11.04.90, mediante cessão de dívidas bancárias internas contra a união ou por ela avalizadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1868"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-09-23"
 ementa: "Autoriza a aquisição dos certificados de privatização de que trata a Lei nº 8.018, de 11.04.90, mediante cessão de dívidas bancárias internas contra a união ou por ela avalizadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1868"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.868
 

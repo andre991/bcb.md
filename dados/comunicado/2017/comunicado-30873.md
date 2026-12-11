@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30873"
+id: "bcb:comunicado:30873"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30873"
 titulo: "Comunicado N° 30.873"
-data_publicacao: "2017-06-19"
+data: "2017-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco De Lage Landen Brasil S.A."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30873"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-06-19"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco De Lage Landen Brasil S.A."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30873"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.873
 

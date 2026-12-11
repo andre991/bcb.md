@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-877"
+id: "bcb:ato-do-presidente:877"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "877"
 titulo: "ATO-PRESI N. 000877"
-data_publicacao: "1999-10-29"
+data: "1999-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "I _ decretar, por extensao, a liquidacao extrajudicial do BANCO MARTINELLI S.A. (CNPJ n. 61.083.697/0001-04), com sede em Sao Paulo (SP), ora sob regime de intervencao, decretado pelo Ato PRESI n. 837, de 30.10.98 (D.O.U. de 04.11.98) e prorrogado pelo Ato PRESI n. 853, de 29.04.99 (D.O.U. de 30.04.99);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=877"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-29"
 ementa: "I _ decretar, por extensao, a liquidacao extrajudicial do BANCO MARTINELLI S.A. (CNPJ n. 61.083.697/0001-04), com sede em Sao Paulo (SP), ora sob regime de intervencao, decretado pelo Ato PRESI n. 837, de 30.10.98 (D.O.U. de 04.11.98) e prorrogado pelo Ato PRESI n. 853, de 29.04.99 (D.O.U. de 30.04.99);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=877"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000877
 

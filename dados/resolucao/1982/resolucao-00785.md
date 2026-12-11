@@ -1,15 +1,20 @@
 ---
-id: "resolucao-785"
+id: "bcb:resolucao:785"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "785"
 titulo: "Resolução Nº 785"
-data_publicacao: "1982-12-16"
+data: "1982-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "IMPORTACOES SUJEITAS AOS PRAZOS MINIMOS DE PAGAMENTO, A QUE SE REFERE A RESOLUCAO 767, DE 06/10/82 - CANCELAMENTO DA DISPENSA CONCEDIDA AS IMPORTACOES ATRAVES DA ZONA FRANCA DE MANAUS - DILACAO DO PRAZO MINIMO PARA PAGAMENTO DAS IMPORTACOES - ALTERACAO DA RESOLUCAO 767."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=785"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-12-16"
 ementa: "IMPORTACOES SUJEITAS AOS PRAZOS MINIMOS DE PAGAMENTO, A QUE SE REFERE A RESOLUCAO 767, DE 06/10/82 - CANCELAMENTO DA DISPENSA CONCEDIDA AS IMPORTACOES ATRAVES DA ZONA FRANCA DE MANAUS - DILACAO DO PRAZO MINIMO PARA PAGAMENTO DAS IMPORTACOES - ALTERACAO DA RESOLUCAO 767."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=785"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 785
 

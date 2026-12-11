@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-653"
+id: "bcb:instrucao-normativa-bcb:653"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "653"
 titulo: "Instrução Normativa BCB N° 653"
-data_publicacao: "2025-08-28"
+data: "2025-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 32, de 26 de outubro de 2020, que estabelece o formato, a periodicidade e as informações a serem prestadas pelos participantes do Pix, para inserir novas obrigações decorrentes do aperfeiçoamento do Mecanismo Especial de Devolução do Pix."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=653"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-08-28"
 ementa: "Altera a Instrução Normativa BCB nº 32, de 26 de outubro de 2020, que estabelece o formato, a periodicidade e as informações a serem prestadas pelos participantes do Pix, para inserir novas obrigações decorrentes do aperfeiçoamento do Mecanismo Especial de Devolução do Pix."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=653"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 653
 

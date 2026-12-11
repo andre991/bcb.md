@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3451"
+id: "bcb:resolucao:3451"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3451"
 titulo: "Resolução Nº 3.451"
-data_publicacao: "2007-04-05"
+data: "2007-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre linhas de crédito destinadas aos financiamentos de custeio, colheita, estocagem de café e para Financiamento para Aquisição de Café (FAC), ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3451"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-04-05"
 ementa: "Dispõe sobre linhas de crédito destinadas aos financiamentos de custeio, colheita, estocagem de café e para Financiamento para Aquisição de Café (FAC), ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3451"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.451
 

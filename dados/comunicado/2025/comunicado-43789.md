@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43789"
+id: "bcb:comunicado:43789"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43789"
 titulo: "Comunicado N° 43.789"
-data_publicacao: "2025-09-03"
+data: "2025-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a atualização de certificados digitais do Banco Central do Brasil para uso exclusivo nas mensagerias dos domínios MES e SPB, nos ambientes de homologação e de produção, na Rede do Sistema Financeiro Nacional (RSFN)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43789"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-09-03"
 ementa: "Comunica a atualização de certificados digitais do Banco Central do Brasil para uso exclusivo nas mensagerias dos domínios MES e SPB, nos ambientes de homologação e de produção, na Rede do Sistema Financeiro Nacional (RSFN)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43789"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.789
 

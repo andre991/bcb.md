@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-310"
+id: "bcb:ato-de-diretor:310"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "310"
 titulo: "ATO-DE-DIRETOR N. 000310"
-data_publicacao: "2005-09-05"
+data: "2005-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "I - designar, para proceder a INQUÉRITO na empresa UNYAMA CONSÓRCIO UNIÃO DOS REVENDEDORES DE MOTOCICLETAS LTDA. S/C - Em liquidação extrajudicial (CNPJ 30.902.415/0001-11), com sede no Rio de Janeiro (RJ), COMISSÃO composta por Luiz Antonio Costa de Oliveira (matrícula 6.388.230-2), na função de Presidente, Paulo Eurico Paz Tatsch (matrícula 8.094.528-7), na função de Relator, José Rafael Albuquerque Cunha (matrícula 5.798.052-7), como Secretário, todos servidores do Banco Central do Brasil;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=310"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-05"
 ementa: "I - designar, para proceder a INQUÉRITO na empresa UNYAMA CONSÓRCIO UNIÃO DOS REVENDEDORES DE MOTOCICLETAS LTDA. S/C - Em liquidação extrajudicial (CNPJ 30.902.415/0001-11), com sede no Rio de Janeiro (RJ), COMISSÃO composta por Luiz Antonio Costa de Oliveira (matrícula 6.388.230-2), na função de Presidente, Paulo Eurico Paz Tatsch (matrícula 8.094.528-7), na função de Relator, José Rafael Albuquerque Cunha (matrícula 5.798.052-7), como Secretário, todos servidores do Banco Central do Brasil;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=310"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000310
 

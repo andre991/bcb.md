@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1044"
+id: "bcb:resolucao:1044"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1044"
 titulo: "Resolução Nº 1.044"
-data_publicacao: "1985-08-15"
+data: "1985-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza as Sociedades de Crédito, Financiamento e Investimento a repassar aos mutuários os custos relativos à concessão de créditos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1044"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-08-15"
 ementa: "Autoriza as Sociedades de Crédito, Financiamento e Investimento a repassar aos mutuários os custos relativos à concessão de créditos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1044"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.044
 

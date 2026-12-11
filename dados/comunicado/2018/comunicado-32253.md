@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32253"
+id: "bcb:comunicado:32253"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32253"
 titulo: "Comunicado N° 32.253"
-data_publicacao: "2018-06-29"
+data: "2018-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa de Juros de Longo Prazo (TJLP) para o terceiro trimestre de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32253"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-06-29"
 ementa: "Divulga a Taxa de Juros de Longo Prazo (TJLP) para o terceiro trimestre de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32253"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.253
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2176"
+id: "bcb:comunicado:2176"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2176"
 titulo: "COMUNICADO N. 002176"
-data_publicacao: "1990-09-05"
+data: "1990-09-05"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2176"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-05"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2176"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002176
 

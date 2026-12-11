@@ -1,15 +1,20 @@
 ---
-id: "circular-3082"
+id: "bcb:circular:3082"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3082"
 titulo: "Circular Nº 3.082"
-data_publicacao: "2002-01-30"
+data: "2002-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece e consolida critérios para registro e avaliação contábil de instrumentos financeiros derivativos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3082"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-30"
 ementa: "Estabelece e consolida critérios para registro e avaliação contábil de instrumentos financeiros derivativos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3082"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.082
 

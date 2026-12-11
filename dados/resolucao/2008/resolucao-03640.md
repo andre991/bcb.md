@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3640"
+id: "bcb:resolucao:3640"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3640"
 titulo: "Resolução Nº 3.640"
-data_publicacao: "2008-11-26"
+data: "2008-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha de crédito ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé), destinada ao financiamento da recuperação de lavouras de café afetadas por chuva de granizo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3640"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-11-26"
 ementa: "Institui linha de crédito ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé), destinada ao financiamento da recuperação de lavouras de café afetadas por chuva de granizo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3640"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.640
 

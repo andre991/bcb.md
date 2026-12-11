@@ -1,15 +1,20 @@
 ---
-id: "resolucao-486"
+id: "bcb:resolucao:486"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "486"
 titulo: "Resolução Nº 486"
-data_publicacao: "1978-07-19"
+data: "1978-07-19"
 orgao: "Banco Central do Brasil"
+resumo: "EMPRESAS COMERCIAIS EXPORTADORAS - LIMITA EM 2/3 DO CAPITAL SOCIAL A EMISSAO DE ACOES PREFERENCIAIS AO PORTADOR E NOMINATIVAS SEM DIREITO A VOTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=486"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-07-19"
 ementa: "EMPRESAS COMERCIAIS EXPORTADORAS - LIMITA EM 2/3 DO CAPITAL SOCIAL A EMISSAO DE ACOES PREFERENCIAIS AO PORTADOR E NOMINATIVAS SEM DIREITO A VOTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=486"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 486
 

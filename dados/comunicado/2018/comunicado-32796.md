@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32796"
+id: "bcb:comunicado:32796"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32796"
 titulo: "Comunicado N° 32.796"
-data_publicacao: "2018-11-22"
+data: "2018-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Senso Corretora de Câmbio e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32796"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-11-22"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Senso Corretora de Câmbio e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32796"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.796
 

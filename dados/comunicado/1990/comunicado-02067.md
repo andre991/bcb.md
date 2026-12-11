@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2067"
+id: "bcb:comunicado:2067"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2067"
 titulo: "COMUNICADO N. 002067"
-data_publicacao: "1990-03-30"
+data: "1990-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DAS CONTAS DE POUPANCA, O VALOR DA UNIDADE PADRAO DE CAPITAL - UPC E O FATOR DE CONVERSAO DOS LIMITES OPERA- CIONAIS E DE GARANTIA (VALOR REFEREN- CIAL DE FINANCIAMENTO - VRF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2067"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-30"
 ementa: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DAS CONTAS DE POUPANCA, O VALOR DA UNIDADE PADRAO DE CAPITAL - UPC E O FATOR DE CONVERSAO DOS LIMITES OPERA- CIONAIS E DE GARANTIA (VALOR REFEREN- CIAL DE FINANCIAMENTO - VRF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2067"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002067
 

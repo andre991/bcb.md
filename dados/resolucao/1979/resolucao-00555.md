@@ -1,15 +1,20 @@
 ---
-id: "resolucao-555"
+id: "bcb:resolucao:555"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "555"
 titulo: "Resolução Nº 555"
-data_publicacao: "1979-06-27"
+data: "1979-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "ISENCAO DO RECOLHIMENTO RESTITUIVEL SOBRE IMPORTACOES DE QUE TRATA A RESOLUCAO 443, DE 14/09/77, DE EQUIPAMENTOS PARA IMPRESSAO DE JORNAIS, REVISTAS E LIVROS, SEM SIMILAR NACIONAL, REALIZADAS POR EMPRESAS JORNALISTICAS E/OU ESPECIFICAMENTE EDITORAS DE LIVROS, OUVIDO PREVIAMENTE, EM QUALQUER CASO, O CONSELHO DE DESENVOLVIMENTO INDUSTRIAL (CDI)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=555"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-06-27"
 ementa: "ISENCAO DO RECOLHIMENTO RESTITUIVEL SOBRE IMPORTACOES DE QUE TRATA A RESOLUCAO 443, DE 14/09/77, DE EQUIPAMENTOS PARA IMPRESSAO DE JORNAIS, REVISTAS E LIVROS, SEM SIMILAR NACIONAL, REALIZADAS POR EMPRESAS JORNALISTICAS E/OU ESPECIFICAMENTE EDITORAS DE LIVROS, OUVIDO PREVIAMENTE, EM QUALQUER CASO, O CONSELHO DE DESENVOLVIMENTO INDUSTRIAL (CDI)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=555"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 555
 

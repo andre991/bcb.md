@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23703"
+id: "bcb:comunicado:23703"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23703"
 titulo: "Comunicado Nº 23.703"
-data_publicacao: "2013-04-03"
+data: "2013-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Arapongas - Sicoob Arapongas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23703"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-03"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Arapongas - Sicoob Arapongas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23703"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.703
 

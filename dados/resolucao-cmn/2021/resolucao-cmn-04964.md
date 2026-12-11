@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4964"
+id: "bcb:resolucao-cmn:4964"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4964"
 titulo: "Resolução CMN N° 4.964"
-data_publicacao: "2021-11-25"
+data: "2021-11-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 4.589, de 29 de junho de 2017, para esclarecer aspectos associados ao cálculo do limite de 45% (quarenta e cinco por cento) do Patrimônio de Referência, instituir limite para o custo das operações de crédito com garantia em transferências da União e criar sublimite para a contratação de operações de crédito por empresas estatais estaduais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4964"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-11-25"
 ementa: "Altera a Resolução nº 4.589, de 29 de junho de 2017, para esclarecer aspectos associados ao cálculo do limite de 45% (quarenta e cinco por cento) do Patrimônio de Referência, instituir limite para o custo das operações de crédito com garantia em transferências da União e criar sublimite para a contratação de operações de crédito por empresas estatais estaduais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4964"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.964
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44540"
+id: "bcb:comunicado:44540"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44540"
 titulo: "Comunicado N° 44.540"
-data_publicacao: "2026-01-15"
+data: "2026-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica o início do exercício do Teste de Estresse Bottom-Up (TEBU) para a data-base de 2025, a ser enviado por meio do documento de código 2090 - Informações relativas ao Icaap, IcaapSimp e aos testes de estresse com cenários fornecidos pelo Banco Central do Brasil (TEBU), de que trata a Instrução Normativa BCB nº 685, de 5 de dezembro de 2025, e informa alterações em relação ao exercício anterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44540"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-01-15"
 ementa: "Comunica o início do exercício do Teste de Estresse Bottom-Up (TEBU) para a data-base de 2025, a ser enviado por meio do documento de código 2090 - Informações relativas ao Icaap, IcaapSimp e aos testes de estresse com cenários fornecidos pelo Banco Central do Brasil (TEBU), de que trata a Instrução Normativa BCB nº 685, de 5 de dezembro de 2025, e informa alterações em relação ao exercício anterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44540"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.540
 

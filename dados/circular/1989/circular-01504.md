@@ -1,15 +1,20 @@
 ---
-id: "circular-1504"
+id: "bcb:circular:1504"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1504"
 titulo: "Circular Nº 1.504"
-data_publicacao: "1989-06-30"
+data: "1989-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas sobre remessa de valores em moeda estrangeira para o exterior."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1504"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-06-30"
 ementa: "Baixa normas sobre remessa de valores em moeda estrangeira para o exterior."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1504"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.504
 

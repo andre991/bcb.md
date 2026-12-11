@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21722"
+id: "bcb:comunicado:21722"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21722"
 titulo: "COMUNICADO N. 021722"
-data_publicacao: "2011-11-24"
+data: "2011-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a integrar o grupo de controle societário do Banco Daycoval S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21722"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-11-24"
 ementa: "Divulga Declaração de Propósito de pretendentes a integrar o grupo de controle societário do Banco Daycoval S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21722"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021722
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14561"
+id: "bcb:comunicado:14561"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14561"
 titulo: "COMUNICADO N. 014561"
-data_publicacao: "2006-06-01"
+data: "2006-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural do Extremo Sudoeste do Paraná - Sicredi Fronteira, em transformação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14561"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-06-01"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural do Extremo Sudoeste do Paraná - Sicredi Fronteira, em transformação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14561"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014561
 

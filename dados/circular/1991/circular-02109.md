@@ -1,15 +1,20 @@
 ---
-id: "circular-2109"
+id: "bcb:circular:2109"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2109"
 titulo: "Circular Nº 2.109"
-data_publicacao: "1991-12-30"
+data: "1991-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE SUPLEMENTAÇÃO DE CRÉDITO COM ENQUADRAMENTO NO PROAGRO E ELEVA O LIMITE DE RISCO DO PROGRAMA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2109"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-30"
 ementa: "DISPÕE SOBRE SUPLEMENTAÇÃO DE CRÉDITO COM ENQUADRAMENTO NO PROAGRO E ELEVA O LIMITE DE RISCO DO PROGRAMA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2109"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.109
 

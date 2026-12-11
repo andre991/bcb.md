@@ -1,15 +1,20 @@
 ---
-id: "resolucao-812"
+id: "bcb:resolucao:812"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "812"
 titulo: "Resolução Nº 812"
-data_publicacao: "1983-03-30"
+data: "1983-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - INCIDENCIA SOBRE \"BARRAS E FIO MAQUINA DE ACO-LIGA INOXIDAVEL\" NAS EXPORTACOES PARA OS ESTADOS UNIDOS DA AMERICA - ISENCAO DO PRODUTO \"CORDOALHA DE ACO PARA CONCRETO PROTENDIDO\" - ALTERACAO DA RESOLUCAO 798, DE 10/02/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=812"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-03-30"
 ementa: "IMPOSTO DE EXPORTACAO - INCIDENCIA SOBRE \"BARRAS E FIO MAQUINA DE ACO-LIGA INOXIDAVEL\" NAS EXPORTACOES PARA OS ESTADOS UNIDOS DA AMERICA - ISENCAO DO PRODUTO \"CORDOALHA DE ACO PARA CONCRETO PROTENDIDO\" - ALTERACAO DA RESOLUCAO 798, DE 10/02/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=812"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 812
 

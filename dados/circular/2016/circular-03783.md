@@ -1,15 +1,20 @@
 ---
-id: "circular-3783"
+id: "bcb:circular:3783"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3783"
 titulo: "Circular N° 3.783"
-data_publicacao: "2016-01-26"
+data: "2016-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a última data-base para envio de informações ao Banco Central do Brasil estabelecida pela Circular no 3.689, de 16 de dezembro de 2013, que regulamenta, no âmbito do Banco Central do Brasil, as disposições sobre o capital estrangeiro no País e sobre o capital brasileiro no exterior."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3783"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-01-26"
 ementa: "Altera a última data-base para envio de informações ao Banco Central do Brasil estabelecida pela Circular no 3.689, de 16 de dezembro de 2013, que regulamenta, no âmbito do Banco Central do Brasil, as disposições sobre o capital estrangeiro no País e sobre o capital brasileiro no exterior."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3783"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.783
 

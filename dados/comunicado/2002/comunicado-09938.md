@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9938"
+id: "bcb:comunicado:9938"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9938"
 titulo: "COMUNICADO N. 009938"
-data_publicacao: "2002-08-22"
+data: "2002-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Multistock S/A Corretora de Cambio e Valores"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9938"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-22"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Multistock S/A Corretora de Cambio e Valores"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9938"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009938
 

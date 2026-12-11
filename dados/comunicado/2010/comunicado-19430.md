@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19430"
+id: "bcb:comunicado:19430"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19430"
 titulo: "COMUNICADO N. 019430"
-data_publicacao: "2010-03-10"
+data: "2010-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Mensagens e de Ar- quivos da RSFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19430"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-10"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Mensagens e de Ar- quivos da RSFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19430"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019430
 

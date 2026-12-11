@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29430"
+id: "bcb:comunicado:29430"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29430"
 titulo: "Comunicado N° 29.430"
-data_publicacao: "2016-04-29"
+data: "2016-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Máxima S.A. e Máxima S.A. Corretora de Câmbio, Tìtulos e Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29430"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-04-29"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Máxima S.A. e Máxima S.A. Corretora de Câmbio, Tìtulos e Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29430"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.430
 

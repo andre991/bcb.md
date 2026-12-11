@@ -1,15 +1,20 @@
 ---
-id: "circular-2058"
+id: "bcb:circular:2058"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2058"
 titulo: "Circular Nº 2.058"
-data_publicacao: "1991-10-09"
+data: "1991-10-09"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o percentual mínimo de aplicação dos recursos correspondentes aos depósitos especiais remunerados em operações de crédito rural destinadas a custeio e a remuneração do depósito junto ao banco central efetuado por insuficiência em aplicações da espécie."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2058"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-09"
 ementa: "Altera o percentual mínimo de aplicação dos recursos correspondentes aos depósitos especiais remunerados em operações de crédito rural destinadas a custeio e a remuneração do depósito junto ao banco central efetuado por insuficiência em aplicações da espécie."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2058"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.058
 

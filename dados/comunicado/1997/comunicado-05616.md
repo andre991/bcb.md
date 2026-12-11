@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5616"
+id: "bcb:comunicado:5616"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5616"
 titulo: "COMUNICADO N. 005616"
-data_publicacao: "1997-05-02"
+data: "1997-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Informa a liberacao do acesso a transacao PCIF400 do SISBACEN"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5616"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-02"
 ementa: "Informa a liberacao do acesso a transacao PCIF400 do SISBACEN"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5616"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005616
 

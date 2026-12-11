@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12143"
+id: "bcb:comunicado:12143"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12143"
 titulo: "COMUNICADO N. 012143"
-data_publicacao: "2004-05-12"
+data: "2004-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção e de participação do controle da Talarico Corretora de Cãmbio e Títulos Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12143"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-05-12"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção e de participação do controle da Talarico Corretora de Cãmbio e Títulos Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12143"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012143
 

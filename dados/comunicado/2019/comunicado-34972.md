@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34972"
+id: "bcb:comunicado:34972"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34972"
 titulo: "Comunicado N° 34.972"
-data_publicacao: "2019-12-26"
+data: "2019-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica que ficam tornados sem efeito Comunicados relativos aos documentos de código 2041, 2051 e 2071 - Demonstrativo de Limites Operacionais (DLO)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34972"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-26"
 ementa: "Comunica que ficam tornados sem efeito Comunicados relativos aos documentos de código 2041, 2051 e 2071 - Demonstrativo de Limites Operacionais (DLO)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34972"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.972
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-953"
+id: "bcb:resolucao:953"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "953"
 titulo: "Resolução Nº 953"
-data_publicacao: "1984-09-12"
+data: "1984-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "PRAZOS MINIMOS DE PAGAMENTO NAS IMPORTACOES - RESOLUCAO 767, DE 06/10/82 - PASSAM A SER REVISTOS, PERIODICAMENTE, COM VISTAS A ADEQUA-LOS AS CONDICOES PREVALECENTES NOS MERCADOS FINANCEIROS INTERNACIONAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=953"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-09-12"
 ementa: "PRAZOS MINIMOS DE PAGAMENTO NAS IMPORTACOES - RESOLUCAO 767, DE 06/10/82 - PASSAM A SER REVISTOS, PERIODICAMENTE, COM VISTAS A ADEQUA-LOS AS CONDICOES PREVALECENTES NOS MERCADOS FINANCEIROS INTERNACIONAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=953"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 953
 

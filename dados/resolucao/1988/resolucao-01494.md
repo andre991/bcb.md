@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1494"
+id: "bcb:resolucao:1494"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1494"
 titulo: "Resolução Nº 1.494"
-data_publicacao: "1988-06-29"
+data: "1988-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA FINANCEIRO DA HABITACAO - REAJUSTAMENTO DE PRESTACAO - PROPOE MANTER EM 3%, O PERCENTUAL DE GANHO REAL DE SALARIO APLICAVEL AOS REAJUSTES DAS PRESTACOES MENSAIS DOS FINANCIAMENTOS HABITACIONAIS VINCULADOS AO PLANO DE EQUIVALENCIA SALARIAL POR CATEGORIA PROFISSIONAL, RELATIVAMENTE AS DATAS-BASE A PARTIR DE JUNHO DE 1988."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1494"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-06-29"
 ementa: "SISTEMA FINANCEIRO DA HABITACAO - REAJUSTAMENTO DE PRESTACAO - PROPOE MANTER EM 3%, O PERCENTUAL DE GANHO REAL DE SALARIO APLICAVEL AOS REAJUSTES DAS PRESTACOES MENSAIS DOS FINANCIAMENTOS HABITACIONAIS VINCULADOS AO PLANO DE EQUIVALENCIA SALARIAL POR CATEGORIA PROFISSIONAL, RELATIVAMENTE AS DATAS-BASE A PARTIR DE JUNHO DE 1988."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1494"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.494
 

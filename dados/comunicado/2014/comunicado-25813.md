@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25813"
+id: "bcb:comunicado:25813"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25813"
 titulo: "Comunicado Nº 25.813"
-data_publicacao: "2014-05-09"
+data: "2014-05-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão da Região Central de Rondônia - SICOOB OUROCREDI."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25813"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-05-09"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão da Região Central de Rondônia - SICOOB OUROCREDI."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25813"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.813
 

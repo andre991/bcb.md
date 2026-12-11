@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10233"
+id: "bcb:comunicado:10233"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10233"
 titulo: "COMUNICADO N. 010233"
-data_publicacao: "2002-10-10"
+data: "2002-10-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga autorização para funcionamento da Central de Custódia e de Liquidação Financeira de Títulos - Cetip."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10233"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-10"
 ementa: "Divulga autorização para funcionamento da Central de Custódia e de Liquidação Financeira de Títulos - Cetip."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10233"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010233
 

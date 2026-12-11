@@ -1,15 +1,20 @@
 ---
-id: "circular-669"
+id: "bcb:circular:669"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "669"
 titulo: "Circular Nº 669"
-data_publicacao: "1981-12-29"
+data: "1981-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "EMPRESTIMOS EXTERNOS - RESOLUCAO 63, DE 21/08/67, REPASSE AO SETOR PUBLICO - RENOVACOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=669"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-12-29"
 ementa: "EMPRESTIMOS EXTERNOS - RESOLUCAO 63, DE 21/08/67, REPASSE AO SETOR PUBLICO - RENOVACOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=669"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 669
 

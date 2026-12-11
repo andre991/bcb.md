@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-300"
+id: "bcb:resolucao-bcb:300"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "300"
 titulo: "Resolução BCB N° 300"
-data_publicacao: "2023-03-16"
+data: "2023-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivos da Resolução BCB nº 237, de 24 de agosto de 2022, que dispõe sobre movimentações financeiras relativas à manutenção, no Banco Central do Brasil, de recursos em espécie correspondentes ao valor de moedas eletrônicas mantidas em conta de pagamento, para disciplinar a remuneração do saldo da Conta Correspondente a Moeda Eletrônica (CCME) de titularidade das instituições de pagamento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=300"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-03-16"
 ementa: "Altera dispositivos da Resolução BCB nº 237, de 24 de agosto de 2022, que dispõe sobre movimentações financeiras relativas à manutenção, no Banco Central do Brasil, de recursos em espécie correspondentes ao valor de moedas eletrônicas mantidas em conta de pagamento, para disciplinar a remuneração do saldo da Conta Correspondente a Moeda Eletrônica (CCME) de titularidade das instituições de pagamento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=300"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 300
 

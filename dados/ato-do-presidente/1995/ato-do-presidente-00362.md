@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-362"
+id: "bcb:ato-do-presidente:362"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "362"
 titulo: "ATO-PRESI N. 000362"
-data_publicacao: "1995-08-24"
+data: "1995-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. JOAO MAXIMO IURK das funcoes de liquidante da DANDAUTO ADMINISTRADORA DE CONSORCIOS S/C LTDA. - Em liquidacao extrajudicial, com sede em Cianorte (PR);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=362"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-24"
 ementa: "I - dispensar o Sr. JOAO MAXIMO IURK das funcoes de liquidante da DANDAUTO ADMINISTRADORA DE CONSORCIOS S/C LTDA. - Em liquidacao extrajudicial, com sede em Cianorte (PR);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=362"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000362
 

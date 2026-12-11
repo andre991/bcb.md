@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3924"
+id: "bcb:carta-circular:3924"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3924"
 titulo: "Carta Circular N° 3.924"
-data_publicacao: "2018-12-21"
+data: "2018-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza as telas de preenchimento dos Dados Cadastrais das operações de crédito, da transação PDIP500 do Sisbacen, e altera o Leiaute e as Instruções de Preenchimento do documento 1010 - Cadip - Dados cadastrais, de que tratam as Circulares ns. 2.367, de 23 de setembro de 1993, e 2.544, de 23 de fevereiro de 1995, e o Comunicado nº 7.367, de 20 de março de 2000."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3924"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-12-21"
 ementa: "Atualiza as telas de preenchimento dos Dados Cadastrais das operações de crédito, da transação PDIP500 do Sisbacen, e altera o Leiaute e as Instruções de Preenchimento do documento 1010 - Cadip - Dados cadastrais, de que tratam as Circulares ns. 2.367, de 23 de setembro de 1993, e 2.544, de 23 de fevereiro de 1995, e o Comunicado nº 7.367, de 20 de março de 2000."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3924"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.924
 

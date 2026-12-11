@@ -1,15 +1,20 @@
 ---
-id: "circular-3759"
+id: "bcb:circular:3759"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3759"
 titulo: "Circular Nº 3.759"
-data_publicacao: "2015-06-10"
+data: "2015-06-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.737, de 4 de dezembro de 2014, que dispõe sobre a remessa de informações relativas a captações de recursos no exterior ao Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3759"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-06-10"
 ementa: "Altera a Circular nº 3.737, de 4 de dezembro de 2014, que dispõe sobre a remessa de informações relativas a captações de recursos no exterior ao Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3759"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.759
 

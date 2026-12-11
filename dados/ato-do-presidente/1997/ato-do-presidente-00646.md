@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-646"
+id: "bcb:ato-do-presidente:646"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "646"
 titulo: "ATO-PRESI N. 000646"
-data_publicacao: "1997-03-14"
+data: "1997-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada, a partir desta data, a liquidacao extrajudicial a que foi submetida, por Ato de 14.11.94, publicado no Diario Oficial da Uniao de 16.11.94, a ADOLPHO OLIVEIRA & ASSOCIADOS CORRETORA DE VALORES E CAMBIO S.A. (CGC n. 35.937.283/0001-87), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=646"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-03-14"
 ementa: "I - declarar cessada, a partir desta data, a liquidacao extrajudicial a que foi submetida, por Ato de 14.11.94, publicado no Diario Oficial da Uniao de 16.11.94, a ADOLPHO OLIVEIRA & ASSOCIADOS CORRETORA DE VALORES E CAMBIO S.A. (CGC n. 35.937.283/0001-87), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=646"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000646
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2282"
+id: "bcb:resolucao:2282"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2282"
 titulo: "Resolução Nº 2.282"
-data_publicacao: "1996-06-05"
+data: "1996-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a aquisição e a retrocessão de direitos creditórios e a intermediação de notas promissórias emitidas por sociedades por ações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2282"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-05"
 ementa: "Dispõe sobre a aquisição e a retrocessão de direitos creditórios e a intermediação de notas promissórias emitidas por sociedades por ações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2282"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.282
 

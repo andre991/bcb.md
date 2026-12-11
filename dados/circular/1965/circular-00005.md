@@ -1,15 +1,20 @@
 ---
-id: "circular-5"
+id: "bcb:circular:5"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "5"
 titulo: "Circular Nº 5"
-data_publicacao: "1965-07-19"
+data: "1965-07-19"
 orgao: "Banco Central do Brasil"
+resumo: "Determina procedimentos para que se efetuem os recolhimentos compulsórios."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=5"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1965-07-19"
 ementa: "Determina procedimentos para que se efetuem os recolhimentos compulsórios."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=5"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 5
 

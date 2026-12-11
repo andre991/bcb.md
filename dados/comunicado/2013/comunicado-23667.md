@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23667"
+id: "bcb:comunicado:23667"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23667"
 titulo: "Comunicado Nº 23.667"
-data_publicacao: "2013-03-27"
+data: "2013-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Cooperativo do Brasil S.A. - Bancoob"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23667"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-27"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Cooperativo do Brasil S.A. - Bancoob"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23667"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.667
 

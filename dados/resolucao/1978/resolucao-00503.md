@@ -1,15 +1,20 @@
 ---
-id: "resolucao-503"
+id: "bcb:resolucao:503"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "503"
 titulo: "Resolução Nº 503"
-data_publicacao: "1978-12-20"
+data: "1978-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "TRIBUTACAO DE RENDIMENTOS DE TITULOS COM CORRECAO MONETARIA PREFIXADA - ELEVACAO PARA 50% DO RENDIMENTO REAL DA ALIQUOTA DO IMPOSTO DE RENDA INCIDENTE SOBRE OS RENDIMENTOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=503"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-12-20"
 ementa: "TRIBUTACAO DE RENDIMENTOS DE TITULOS COM CORRECAO MONETARIA PREFIXADA - ELEVACAO PARA 50% DO RENDIMENTO REAL DA ALIQUOTA DO IMPOSTO DE RENDA INCIDENTE SOBRE OS RENDIMENTOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=503"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 503
 

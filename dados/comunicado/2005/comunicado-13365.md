@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13365"
+id: "bcb:comunicado:13365"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13365"
 titulo: "COMUNICADO N. 013365"
-data_publicacao: "2005-05-18"
+data: "2005-05-18"
 orgao: "Banco Central do Brasil"
+resumo: "Informa critérios de divulgação de paridades de moedas e de cotações de taxas de juros internacionais e do ouro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13365"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-05-18"
 ementa: "Informa critérios de divulgação de paridades de moedas e de cotações de taxas de juros internacionais e do ouro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13365"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013365
 

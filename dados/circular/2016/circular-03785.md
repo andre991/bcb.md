@@ -1,15 +1,20 @@
 ---
-id: "circular-3785"
+id: "bcb:circular:3785"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3785"
 titulo: "Circular N° 3.785"
-data_publicacao: "2016-02-04"
+data: "2016-02-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.432, de 3 de fevereiro de 2009, que dispõe sobre a constituição e o funcionamento de grupos de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3785"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-02-04"
 ementa: "Altera a Circular nº 3.432, de 3 de fevereiro de 2009, que dispõe sobre a constituição e o funcionamento de grupos de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3785"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.785
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3687"
+id: "bcb:resolucao:3687"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3687"
 titulo: "Resolução Nº 3.687"
-data_publicacao: "2009-02-19"
+data: "2009-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a elevação dos limites de crédito, ao amparo de recursos obrigatórios (Manual de Crédito Rural 6-2), destinados ao financiamento das despesas de custeio da avicultura de corte e da suinocultura exploradas sob regime de parceria e a autorização para a concessão de créditos a fim de reter matrizes suínas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3687"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-19"
 ementa: "Dispõe sobre a elevação dos limites de crédito, ao amparo de recursos obrigatórios (Manual de Crédito Rural 6-2), destinados ao financiamento das despesas de custeio da avicultura de corte e da suinocultura exploradas sob regime de parceria e a autorização para a concessão de créditos a fim de reter matrizes suínas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3687"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.687
 

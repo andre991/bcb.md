@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-275"
+id: "bcb:ato-de-diretor:275"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "275"
 titulo: "ATO-DE-DIRETOR N. 000275"
-data_publicacao: "2004-05-06"
+data: "2004-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "I - designar, para proceder a INQUÉRITO na COOPERATIVA DE CRÉDITO POPULAR DE OLÍMPIA LTDA., em liquidação extrajudicial (CNPJ 53.224.630/0001-06), situada em Olímpia (SP), COMISSÃO composta por Raimundo Nonato Almeida Filho (matrícula 8.393.928-8), na função de Presidente, Valter Guedes dos Santos (matrícula 9.450.600-0), na função de Relator, e José Azevedo Santos (matrícula 5.300.104-4), como Secretário, todos servidores do Banco Central do Brasil;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=275"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-05-06"
 ementa: "I - designar, para proceder a INQUÉRITO na COOPERATIVA DE CRÉDITO POPULAR DE OLÍMPIA LTDA., em liquidação extrajudicial (CNPJ 53.224.630/0001-06), situada em Olímpia (SP), COMISSÃO composta por Raimundo Nonato Almeida Filho (matrícula 8.393.928-8), na função de Presidente, Valter Guedes dos Santos (matrícula 9.450.600-0), na função de Relator, e José Azevedo Santos (matrícula 5.300.104-4), como Secretário, todos servidores do Banco Central do Brasil;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=275"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000275
 

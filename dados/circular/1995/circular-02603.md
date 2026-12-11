@@ -1,15 +1,20 @@
 ---
-id: "circular-2603"
+id: "bcb:circular:2603"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2603"
 titulo: "Circular Nº 2.603"
-data_publicacao: "1995-08-18"
+data: "1995-08-18"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine regras para efeito do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2603"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-18"
 ementa: "Redefine regras para efeito do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2603"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.603
 

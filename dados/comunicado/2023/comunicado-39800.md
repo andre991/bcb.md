@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39800"
+id: "bcb:comunicado:39800"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39800"
 titulo: "Comunicado N° 39.800"
-data_publicacao: "2023-02-13"
+data: "2023-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39800"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-02-13"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39800"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.800
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23957"
+id: "bcb:comunicado:23957"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23957"
 titulo: "Comunicado Nº 23.957"
-data_publicacao: "2013-05-16"
+data: "2013-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na SG Equipment Finance S.A. Arrendamento Mercantil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23957"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-16"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na SG Equipment Finance S.A. Arrendamento Mercantil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23957"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.957
 

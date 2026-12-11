@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4542"
+id: "bcb:resolucao:4542"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4542"
 titulo: "Resolução N° 4.542"
-data_publicacao: "2016-12-21"
+data: "2016-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Define os encargos financeiros e o bônus de adimplência dos financiamentos realizados ao amparo de recursos dos Fundos Constitucionais de Financiamento do Norte (FNO), Nordeste (FNE) e Centro-Oeste (FCO), para o período de 1º de janeiro a 31 de março de 2017, e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4542"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-12-21"
 ementa: "Define os encargos financeiros e o bônus de adimplência dos financiamentos realizados ao amparo de recursos dos Fundos Constitucionais de Financiamento do Norte (FNO), Nordeste (FNE) e Centro-Oeste (FCO), para o período de 1º de janeiro a 31 de março de 2017, e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4542"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.542
 

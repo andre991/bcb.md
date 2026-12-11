@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9410"
+id: "bcb:comunicado:9410"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9410"
 titulo: "COMUNICADO N. 009410"
-data_publicacao: "2002-04-16"
+data: "2002-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Lloyds TSB Leasing S.A. Arrendamento Mercantil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9410"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-16"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Lloyds TSB Leasing S.A. Arrendamento Mercantil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9410"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009410
 

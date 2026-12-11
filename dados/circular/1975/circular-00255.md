@@ -1,15 +1,20 @@
 ---
-id: "circular-255"
+id: "bcb:circular:255"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "255"
 titulo: "Circular Nº 255"
-data_publicacao: "1975-05-16"
+data: "1975-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa data para a perda do poder liberatório das antigas cédulas de dez mil cruzeiros, e baixa normas para o seu recolhimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=255"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-05-16"
 ementa: "Fixa data para a perda do poder liberatório das antigas cédulas de dez mil cruzeiros, e baixa normas para o seu recolhimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=255"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 255
 

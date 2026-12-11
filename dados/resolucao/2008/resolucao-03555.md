@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3555"
+id: "bcb:resolucao:3555"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3555"
 titulo: "Resolução Nº 3.555"
-data_publicacao: "2008-03-27"
+data: "2008-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 1º da Resolução nº 3.537, de 31 de janeiro de 2008, para estender o período de abrangência ali referenciado."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3555"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-03-27"
 ementa: "Altera o art. 1º da Resolução nº 3.537, de 31 de janeiro de 2008, para estender o período de abrangência ali referenciado."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3555"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.555
 

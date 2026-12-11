@@ -1,15 +1,20 @@
 ---
-id: "circular-3308"
+id: "bcb:circular:3308"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3308"
 titulo: "Circular Nº 3.308"
-data_publicacao: "2006-01-04"
+data: "2006-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a seção 13 do capítulo 12 do título 1 do Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI), que trata sobre multa em operações de importação, tendo em vista a Lei 11.196, de 2005."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3308"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-01-04"
 ementa: "Altera a seção 13 do capítulo 12 do título 1 do Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI), que trata sobre multa em operações de importação, tendo em vista a Lei 11.196, de 2005."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3308"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.308
 

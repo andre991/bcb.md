@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27354"
+id: "bcb:comunicado:27354"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27354"
 titulo: "Comunicado Nº 27.354"
-data_publicacao: "2015-03-04"
+data: "2015-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados do Noroeste do Estado de São Paulo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27354"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-04"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados do Noroeste do Estado de São Paulo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27354"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.354
 

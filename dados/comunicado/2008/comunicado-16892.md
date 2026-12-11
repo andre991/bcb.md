@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16892"
+id: "bcb:comunicado:16892"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16892"
 titulo: "COMUNICADO N. 016892"
-data_publicacao: "2008-05-14"
+data: "2008-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito Mútuo do Cone Leste Paulista - SICREDI Cone Leste Paulista"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16892"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-14"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito Mútuo do Cone Leste Paulista - SICREDI Cone Leste Paulista"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16892"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016892
 

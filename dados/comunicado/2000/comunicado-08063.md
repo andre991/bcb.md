@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8063"
+id: "bcb:comunicado:8063"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8063"
 titulo: "COMUNICADO N. 008063"
-data_publicacao: "2000-12-11"
+data: "2000-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Pilla Corretora de Valores Mobiliarios e Cambio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8063"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-11"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Pilla Corretora de Valores Mobiliarios e Cambio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8063"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008063
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3206"
+id: "bcb:circular:3206"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3206"
 titulo: "Circular Nº 3.206"
-data_publicacao: "2003-09-25"
+data: "2003-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular 2.905, de 1999, que dispõe sobre prazos mínimos e remuneração das operações ativas e passivas realizadas no mercado financeiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3206"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-09-25"
 ementa: "Altera a Circular 2.905, de 1999, que dispõe sobre prazos mínimos e remuneração das operações ativas e passivas realizadas no mercado financeiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3206"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.206
 

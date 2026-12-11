@@ -1,15 +1,20 @@
 ---
-id: "circular-2157"
+id: "bcb:circular:2157"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2157"
 titulo: "Circular Nº 2.157"
-data_publicacao: "1992-04-08"
+data: "1992-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "SUSPENDE A CONCESSAO DE COTAS RELATIVAS A MOTOCICLETAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2157"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-04-08"
 ementa: "SUSPENDE A CONCESSAO DE COTAS RELATIVAS A MOTOCICLETAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2157"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.157
 

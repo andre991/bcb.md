@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16020"
+id: "bcb:comunicado:16020"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16020"
 titulo: "COMUNICADO N. 016020"
-data_publicacao: "2007-08-23"
+data: "2007-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Bancorbrás Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16020"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-08-23"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Bancorbrás Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16020"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016020
 

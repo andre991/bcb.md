@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22315"
+id: "bcb:comunicado:22315"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22315"
 titulo: "Comunicado Nº 22.315"
-data_publicacao: "2012-04-17"
+data: "2012-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para a participação de instituições financeiras na oferta pública de recursos do Programa Minha Casa, Minha Vida (PMCMV), integrante do Programa Nacional de Habitação Urbana - PNHU, estabelecido pela Lei nº 11.977, de 7 de julho de 2009, e pela Portaria Interministerial nº 152, de 9 de abril de 2012 - Circular nº 3.561, de 26 de outubro de 2011."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22315"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-17"
 ementa: "Divulga procedimentos para a participação de instituições financeiras na oferta pública de recursos do Programa Minha Casa, Minha Vida (PMCMV), integrante do Programa Nacional de Habitação Urbana - PNHU, estabelecido pela Lei nº 11.977, de 7 de julho de 2009, e pela Portaria Interministerial nº 152, de 9 de abril de 2012 - Circular nº 3.561, de 26 de outubro de 2011."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22315"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.315
 

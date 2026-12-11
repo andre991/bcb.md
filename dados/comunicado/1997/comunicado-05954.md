@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5954"
+id: "bcb:comunicado:5954"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5954"
 titulo: "COMUNICADO N. 005954"
-data_publicacao: "1997-12-16"
+data: "1997-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o valor da Unidade Padrao de Capital (UPC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5954"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-16"
 ementa: "Divulga o valor da Unidade Padrao de Capital (UPC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5954"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005954
 

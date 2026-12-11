@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2695"
+id: "bcb:carta-circular:2695"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2695"
 titulo: "Carta Circular Nº 2.695"
-data_publicacao: "1996-10-28"
+data: "1996-10-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera procedimentos para pagamentos do Banco Central relativos aos instrumentos recebidos para curso no Convenio de Pagamentos e Creditos Reciprocos (CCR), passando a exigir previo registro de creditos vincendos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2695"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-10-28"
 ementa: "Altera procedimentos para pagamentos do Banco Central relativos aos instrumentos recebidos para curso no Convenio de Pagamentos e Creditos Reciprocos (CCR), passando a exigir previo registro de creditos vincendos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2695"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.695
 

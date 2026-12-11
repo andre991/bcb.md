@@ -1,15 +1,20 @@
 ---
-id: "circular-2810"
+id: "bcb:circular:2810"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2810"
 titulo: "Circular Nº 2.810"
-data_publicacao: "1998-03-18"
+data: "1998-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os fatores de ponderação de constantes na Tabela de Classificação dos Ativos anexa à Resolução nº 2.099, de 17.08.94, e cria títulos no COSIF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2810"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-03-18"
 ementa: "Altera os fatores de ponderação de constantes na Tabela de Classificação dos Ativos anexa à Resolução nº 2.099, de 17.08.94, e cria títulos no COSIF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2810"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.810
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14273"
+id: "bcb:comunicado:14273"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14273"
 titulo: "COMUNICADO N. 014273"
-data_publicacao: "2006-03-15"
+data: "2006-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga novos códigos de empreendimentos para o registro de operações de crédito rural."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14273"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-15"
 ementa: "Divulga novos códigos de empreendimentos para o registro de operações de crédito rural."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14273"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014273
 

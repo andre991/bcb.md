@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1707"
+id: "bcb:resolucao:1707"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1707"
 titulo: "Resolução Nº 1.707"
-data_publicacao: "1990-05-14"
+data: "1990-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA DISPOSIÇÕES RELATIVAS A OPERAÇÕES COMPROMISSADAS DE QUE TRATA O REGULAMENTO ANEXO À RESOLUÇÃO Nº 1.088, DE 30.01.86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1707"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-14"
 ementa: "ALTERA DISPOSIÇÕES RELATIVAS A OPERAÇÕES COMPROMISSADAS DE QUE TRATA O REGULAMENTO ANEXO À RESOLUÇÃO Nº 1.088, DE 30.01.86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1707"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.707
 

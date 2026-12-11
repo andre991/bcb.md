@@ -1,15 +1,20 @@
 ---
-id: "circular-2902"
+id: "bcb:circular:2902"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2902"
 titulo: "Circular Nº 2.902"
-data_publicacao: "1999-06-30"
+data: "1999-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre operações de câmbio interbancárias a termo, de que trata a Resolução nº 2.614, de 30 de junho de 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2902"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-30"
 ementa: "Dispõe sobre operações de câmbio interbancárias a termo, de que trata a Resolução nº 2.614, de 30 de junho de 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2902"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.902
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4194"
+id: "bcb:resolucao:4194"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4194"
 titulo: "Resolução Nº 4.194"
-data_publicacao: "2013-03-01"
+data: "2013-03-01"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a metodologia facultativa para apuração dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I e de Capital Principal para as cooperativas de crédito que optarem pela apuração do montante dos ativos ponderados pelo risco na forma simplificada (RWArps) e institui o Adicional de Capital Principal para essas cooperativas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4194"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-01"
 ementa: "Dispõe sobre a metodologia facultativa para apuração dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I e de Capital Principal para as cooperativas de crédito que optarem pela apuração do montante dos ativos ponderados pelo risco na forma simplificada (RWArps) e institui o Adicional de Capital Principal para essas cooperativas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4194"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.194
 

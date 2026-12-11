@@ -1,15 +1,20 @@
 ---
-id: "circular-2621"
+id: "bcb:circular:2621"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2621"
 titulo: "Circular Nº 2.621"
-data_publicacao: "1995-09-27"
+data: "1995-09-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteração no Regulamento sobre Contratos de Câmbio e Classificação de Operações instituído pela Circular nº 2.231, de 25.09.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2621"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-27"
 ementa: "Divulga alteração no Regulamento sobre Contratos de Câmbio e Classificação de Operações instituído pela Circular nº 2.231, de 25.09.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2621"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.621
 

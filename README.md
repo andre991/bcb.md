@@ -18,19 +18,26 @@ Pasta [`dados/`](dados/), em `<tipo>/<ano>/<tipo>-<número>.md`, por exemplo
 
 ## Formato de cada norma
 
+O frontmatter segue o formato comum dos repositórios de documentos oficiais (`dou.md`, `bcb.md`, `cvm.md`): primeiro os campos comuns, sempre com os mesmos nomes e na mesma ordem em todas as fontes; depois os campos próprios das normas.
+
 ```markdown
 ---
-id: "resolucao-cmn-5200"
+id: "bcb:resolucao-cmn:5200"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5200"
 titulo: "Resolução CMN nº 5.200"
-data_publicacao: "2026-11-27"
+data: "2026-11-27"
 orgao: "Departamento de Regulação do Sistema Financeiro"
+resumo: "Dispõe sobre ..."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=..."
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-11-27"
 ementa: "Dispõe sobre ..."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=..."
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN nº 5.200
 
@@ -38,6 +45,16 @@ fonte: "Banco Central do Brasil - Busca de Normas"
 
 Texto da norma, com negrito, listas e tabelas em Markdown.
 ```
+
+| Campo comum | O que é |
+|---|---|
+| `id` | `fonte:tipo:número`, único entre todas as fontes |
+| `fonte` | código curto da fonte (`dou`, `bcb`, `cvm`...) |
+| `categoria` | `norma` aqui; outras fontes usam `ato`, `edital`, `decisao`, `proposicao` |
+| `data` | data principal do documento (aqui, a de publicação), no formato AAAA-MM-DD |
+| `resumo` | ementa ou resumo do documento |
+| `situacao` | `vigente`, `revogada` ou `cancelada` |
+| `fonte_nome` | nome por extenso da fonte |
 
 ## Como funciona
 
@@ -55,5 +72,6 @@ python -m bcb_md sondar --de 2026-11-01 --ate 2026-11-30            # guarda res
 python -m bcb_md coletar --de 2026-11-01 --ate 2026-11-30 --saida dados
 python -m bcb_md coletar --dias 10                                   # o que o bot diário faz
 python -m bcb_md historico --anos 1                                  # próximo ano do histórico
+python -m bcb_md normalizar                                          # leva o frontmatter de dados/ ao formato comum
 python -m pytest -q
 ```

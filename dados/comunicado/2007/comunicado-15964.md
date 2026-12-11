@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15964"
+id: "bcb:comunicado:15964"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15964"
 titulo: "COMUNICADO N. 015964"
-data_publicacao: "2007-08-06"
+data: "2007-08-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na FAR S/A Distribuidora de Títulos e Valores Mobiliários"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15964"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-08-06"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na FAR S/A Distribuidora de Títulos e Valores Mobiliários"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15964"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015964
 

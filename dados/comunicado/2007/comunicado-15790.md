@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15790"
+id: "bcb:comunicado:15790"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15790"
 titulo: "COMUNICADO N. 015790"
-data_publicacao: "2007-06-15"
+data: "2007-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa nomeada para cargo de administração de Administradora de Consórcio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15790"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-06-15"
 ementa: "Divulga nome aprovado de pessoa nomeada para cargo de administração de Administradora de Consórcio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15790"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015790
 

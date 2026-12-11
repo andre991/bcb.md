@@ -1,15 +1,20 @@
 ---
-id: "circular-3316"
+id: "bcb:circular:3316"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3316"
 titulo: "Circular Nº 3.316"
-data_publicacao: "2006-03-09"
+data: "2006-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova novo Regulamento do Sistema Especial de Liquidação e de Custódia (Selic)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3316"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-09"
 ementa: "Aprova novo Regulamento do Sistema Especial de Liquidação e de Custódia (Selic)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3316"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.316
 

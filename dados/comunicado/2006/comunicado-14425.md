@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14425"
+id: "bcb:comunicado:14425"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14425"
 titulo: "COMUNICADO N. 014425"
-data_publicacao: "2006-04-25"
+data: "2006-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 21, 22, 23 e 24 de abril de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14425"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-04-25"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 21, 22, 23 e 24 de abril de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14425"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014425
 

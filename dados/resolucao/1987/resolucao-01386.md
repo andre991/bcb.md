@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1386"
+id: "bcb:resolucao:1386"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1386"
 titulo: "Resolução Nº 1.386"
-data_publicacao: "1987-08-27"
+data: "1987-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE RENDA SOBRE OPERACOES FINANCEIRAS DE CURTO PRAZO - PROPOE A TRIBUTACAO, A ALIQUOTA DE 10%, DAS OPERACOES DE CURTO PRAZO, ASSIM CONSIDERADAS AQUELAS REALIZADAS EM PRAZO IGUAL OU INFERIOR A 28 DIAS - EXCLUSAO DAS OPERACOES REALIZADAS EM LETRAS DO BANCO CENTRAL, TITULOS PUBLICOS ESTADUAIS E MUNICIPAIS E ENTRE INSTITUICOES FINANCEIRAS - REVOGACAO DA RESOLUCAO 1375, DE 13/08/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1386"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-08-27"
 ementa: "IMPOSTO DE RENDA SOBRE OPERACOES FINANCEIRAS DE CURTO PRAZO - PROPOE A TRIBUTACAO, A ALIQUOTA DE 10%, DAS OPERACOES DE CURTO PRAZO, ASSIM CONSIDERADAS AQUELAS REALIZADAS EM PRAZO IGUAL OU INFERIOR A 28 DIAS - EXCLUSAO DAS OPERACOES REALIZADAS EM LETRAS DO BANCO CENTRAL, TITULOS PUBLICOS ESTADUAIS E MUNICIPAIS E ENTRE INSTITUICOES FINANCEIRAS - REVOGACAO DA RESOLUCAO 1375, DE 13/08/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1386"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.386
 

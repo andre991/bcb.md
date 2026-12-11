@@ -1,15 +1,20 @@
 ---
-id: "resolucao-344"
+id: "bcb:resolucao:344"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "344"
 titulo: "Resolução Nº 344"
-data_publicacao: "1975-10-22"
+data: "1975-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas referentes à liberação adicional de parcelas do recolhimento compulsório a que se sujeitam os bancos comerciais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=344"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-10-22"
 ementa: "Baixa normas referentes à liberação adicional de parcelas do recolhimento compulsório a que se sujeitam os bancos comerciais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=344"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 344
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2306"
+id: "bcb:resolucao:2306"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2306"
 titulo: "Resolução Nº 2.306"
-data_publicacao: "1996-08-08"
+data: "1996-08-08"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza o alongamento do prazo de vencimento das operações de Empréstimo do Governo Federal (EGF)/semente de produtos da safra 1995/96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2306"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-08-08"
 ementa: "Autoriza o alongamento do prazo de vencimento das operações de Empréstimo do Governo Federal (EGF)/semente de produtos da safra 1995/96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2306"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.306
 

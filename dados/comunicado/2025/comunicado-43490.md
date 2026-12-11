@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43490"
+id: "bcb:comunicado:43490"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43490"
 titulo: "Comunicado N° 43.490"
-data_publicacao: "2025-07-11"
+data: "2025-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda conjugado com leilão de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic, para fins de rolagem do vencimento de 4/8/2025."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43490"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-11"
 ementa: "Divulga a realização de leilão de venda conjugado com leilão de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic, para fins de rolagem do vencimento de 4/8/2025."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43490"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.490
 

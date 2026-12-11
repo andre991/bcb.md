@@ -1,15 +1,20 @@
 ---
-id: "circular-3922"
+id: "bcb:circular:3922"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3922"
 titulo: "Circular N° 3.922"
-data_publicacao: "2018-12-06"
+data: "2018-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.590, de 26 de abril de 2012, que dispõe sobre a análise de atos de concentração no Sistema Financeiro Nacional pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3922"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-12-06"
 ementa: "Altera a Circular nº 3.590, de 26 de abril de 2012, que dispõe sobre a análise de atos de concentração no Sistema Financeiro Nacional pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3922"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.922
 

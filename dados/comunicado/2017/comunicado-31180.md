@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31180"
+id: "bcb:comunicado:31180"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31180"
 titulo: "Comunicado N° 31.180"
-data_publicacao: "2017-09-12"
+data: "2017-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece a aplicabilidade das novas regras para a apuração do valor de cobertura em operações enquadradas no Programa de Garantia da Atividade Agropecuária (Proagro)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31180"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-09-12"
 ementa: "Esclarece a aplicabilidade das novas regras para a apuração do valor de cobertura em operações enquadradas no Programa de Garantia da Atividade Agropecuária (Proagro)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31180"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.180
 

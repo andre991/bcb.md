@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2960"
+id: "bcb:resolucao:2960"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2960"
 titulo: "Resolução Nº 2.960"
-data_publicacao: "2002-04-25"
+data: "2002-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre condições e procedimentos a serem observados na formalização das operações de alongamento de dívidas vinculadas ao Programa de Recuperação da Lavoura Cacaueira Baiana e na aplicação do saldo de recursos do citado programa."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2960"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-25"
 ementa: "Dispõe sobre condições e procedimentos a serem observados na formalização das operações de alongamento de dívidas vinculadas ao Programa de Recuperação da Lavoura Cacaueira Baiana e na aplicação do saldo de recursos do citado programa."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2960"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.960
 

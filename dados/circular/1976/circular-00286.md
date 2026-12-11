@@ -1,15 +1,20 @@
 ---
-id: "circular-286"
+id: "bcb:circular:286"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "286"
 titulo: "Circular Nº 286"
-data_publicacao: "1976-01-14"
+data: "1976-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE CREDITO EDUCATIVO - ESTABELECE NORMAS OPERACIONAIS DOS FINANCIAMENTOS A SEREM CONCEDIDOS PELA REDE BANCARIA, OBJETO DA RESOLUCAO 356, DE 12/01/76."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=286"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-01-14"
 ementa: "PROGRAMA DE CREDITO EDUCATIVO - ESTABELECE NORMAS OPERACIONAIS DOS FINANCIAMENTOS A SEREM CONCEDIDOS PELA REDE BANCARIA, OBJETO DA RESOLUCAO 356, DE 12/01/76."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=286"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 286
 

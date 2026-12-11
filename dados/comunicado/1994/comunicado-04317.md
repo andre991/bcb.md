@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4317"
+id: "bcb:comunicado:4317"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4317"
 titulo: "COMUNICADO N. 004317"
-data_publicacao: "1994-12-01"
+data: "1994-12-01"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4317"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-01"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4317"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004317
 

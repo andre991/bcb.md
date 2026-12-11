@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9339"
+id: "bcb:comunicado:9339"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9339"
 titulo: "COMUNICADO N. 009339"
-data_publicacao: "2002-03-21"
+data: "2002-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Citibank Leasing S.A. _ Arrendamento Mercantil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9339"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-21"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Citibank Leasing S.A. _ Arrendamento Mercantil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9339"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009339
 

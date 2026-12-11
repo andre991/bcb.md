@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-679"
+id: "bcb:ato-de-diretor:679"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "679"
 titulo: "Ato de Diretor N° 679"
-data_publicacao: "2022-05-11"
+data: "2022-05-11"
 orgao: "Banco Central do Brasil"
+resumo: "Encerra a liquidação extrajudicial da Uniletra Corretora De Câmbio, Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=679"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-05-11"
 ementa: "Encerra a liquidação extrajudicial da Uniletra Corretora De Câmbio, Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=679"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 679
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11040"
+id: "bcb:comunicado:11040"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11040"
 titulo: "COMUNICADO N. 011040"
-data_publicacao: "2003-05-20"
+data: "2003-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Consórcio Nacional Brastemp Sociedade Simples Limitada."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11040"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-05-20"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Consórcio Nacional Brastemp Sociedade Simples Limitada."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11040"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011040
 

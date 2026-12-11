@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29813"
+id: "bcb:comunicado:29813"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29813"
 titulo: "Comunicado N° 29.813"
-data_publicacao: "2016-08-15"
+data: "2016-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "Reitera as orientações divulgadas no Comunicado nº 29.108, de 16 de fevereiro de 2016, sobre a abertura de contas de depósitos à vista de partidos políticos e de candidatos destinadas às campanhas eleitorais."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29813"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-08-15"
 ementa: "Reitera as orientações divulgadas no Comunicado nº 29.108, de 16 de fevereiro de 2016, sobre a abertura de contas de depósitos à vista de partidos políticos e de candidatos destinadas às campanhas eleitorais."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29813"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.813
 

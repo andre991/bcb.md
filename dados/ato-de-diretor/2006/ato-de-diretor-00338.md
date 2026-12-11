@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-338"
+id: "bcb:ato-de-diretor:338"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "338"
 titulo: "ATO-DE-DIRETOR N. 000338"
-data_publicacao: "2006-10-31"
+data: "2006-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a pedido, a partir de 6.11.2006, JORGE KAWASSAKI, carteira de identidade 8.795.531 - SSP/SP e CPF 389.828.208-25, das funções de liquidante da REGIONAL CORRETORA, ADMINISTRAÇÃO E CONSÓRCIOS S/C LTDA. - Em liquidação extrajudicial - (CNPJ 50.422.625/0001-10), com sede em Ribeirão Preto (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=338"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-10-31"
 ementa: "I - dispensar, a pedido, a partir de 6.11.2006, JORGE KAWASSAKI, carteira de identidade 8.795.531 - SSP/SP e CPF 389.828.208-25, das funções de liquidante da REGIONAL CORRETORA, ADMINISTRAÇÃO E CONSÓRCIOS S/C LTDA. - Em liquidação extrajudicial - (CNPJ 50.422.625/0001-10), com sede em Ribeirão Preto (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=338"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000338
 

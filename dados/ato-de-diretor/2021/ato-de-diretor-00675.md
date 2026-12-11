@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-675"
+id: "bcb:ato-de-diretor:675"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "675"
 titulo: "Ato de Diretor N° 675"
-data_publicacao: "2021-06-28"
+data: "2021-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa e nomeia liquidante."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=675"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-28"
 ementa: "Dispensa e nomeia liquidante."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=675"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 675
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-423"
+id: "bcb:circular:423"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "423"
 titulo: "Circular Nº 423"
-data_publicacao: "1979-03-07"
+data: "1979-03-07"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS COMERCIAIS - CREDITOS EM LIQUIDACAO - PRAZO PARA INSCRICAO DE OPERACOES DE CREDITO INDUSTRIAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=423"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-03-07"
 ementa: "BANCOS COMERCIAIS - CREDITOS EM LIQUIDACAO - PRAZO PARA INSCRICAO DE OPERACOES DE CREDITO INDUSTRIAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=423"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 423
 

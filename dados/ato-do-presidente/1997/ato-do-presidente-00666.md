@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-666"
+id: "bcb:ato-do-presidente:666"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "666"
 titulo: "ATO-PRESI N. 000666"
-data_publicacao: "1997-04-25"
+data: "1997-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada, a partir desta data, a liquidacao extrajudicial a que foi submetido, por Ato de 13.11.90, publicado no Diario Oficial da Uniao de 16.11.90, o BANCO COLUMBIA DE INVESTIMENTO S.A. (CGC n. 59.652.578/0001-75), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=666"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-04-25"
 ementa: "I - declarar cessada, a partir desta data, a liquidacao extrajudicial a que foi submetido, por Ato de 13.11.90, publicado no Diario Oficial da Uniao de 16.11.90, o BANCO COLUMBIA DE INVESTIMENTO S.A. (CGC n. 59.652.578/0001-75), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=666"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000666
 

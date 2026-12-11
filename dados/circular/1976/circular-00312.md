@@ -1,15 +1,20 @@
 ---
-id: "circular-312"
+id: "bcb:circular:312"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "312"
 titulo: "Circular Nº 312"
-data_publicacao: "1976-10-27"
+data: "1976-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "CIRCULAR 150 - REVOGACAO. APROPRIACAO DE RECEITAS DE SEMESTRE FUTURO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=312"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-10-27"
 ementa: "CIRCULAR 150 - REVOGACAO. APROPRIACAO DE RECEITAS DE SEMESTRE FUTURO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=312"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 312
 

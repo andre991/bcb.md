@@ -1,15 +1,20 @@
 ---
-id: "circular-1792"
+id: "bcb:circular:1792"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1792"
 titulo: "Circular Nº 1.792"
-data_publicacao: "1990-08-08"
+data: "1990-08-08"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS JUDICIAIS COM REMUNERACAO - FIXACAO DE CRITERIOS PARA DEDUCAO DE VALORES A ORDEM DO BANCO CENTRAL - CIRCULAR 1780 - PROCESSAR A DEDUCAO DESDE 19/03/90, REFAZENDO TODOS OS DEMONSTRATIVOS PARA CALCULO DO LIMITE DE DEFICIENCIA, OU DESDE UMA DETERMINADA DATA INICIO DE PERIODO DE VIGENCIA, REDUZINDO- SE O LIMITE EM IGUAL VALOR, NA MESMA DATA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1792"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-08"
 ementa: "DEPOSITOS JUDICIAIS COM REMUNERACAO - FIXACAO DE CRITERIOS PARA DEDUCAO DE VALORES A ORDEM DO BANCO CENTRAL - CIRCULAR 1780 - PROCESSAR A DEDUCAO DESDE 19/03/90, REFAZENDO TODOS OS DEMONSTRATIVOS PARA CALCULO DO LIMITE DE DEFICIENCIA, OU DESDE UMA DETERMINADA DATA INICIO DE PERIODO DE VIGENCIA, REDUZINDO- SE O LIMITE EM IGUAL VALOR, NA MESMA DATA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1792"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.792
 

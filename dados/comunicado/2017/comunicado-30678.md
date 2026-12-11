@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30678"
+id: "bcb:comunicado:30678"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30678"
 titulo: "Comunicado N° 30.678"
-data_publicacao: "2017-05-02"
+data: "2017-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o percentual e o limite máximo de taxa de juros para utilização em contratos de financiamento prefixados celebrados no âmbito do Sistema Financeiro da Habitação (SFH), de que trata a Resolução 3.409, de 2006, ambos relativos ao mês de maio de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30678"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-05-02"
 ementa: "Divulga o percentual e o limite máximo de taxa de juros para utilização em contratos de financiamento prefixados celebrados no âmbito do Sistema Financeiro da Habitação (SFH), de que trata a Resolução 3.409, de 2006, ambos relativos ao mês de maio de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30678"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.678
 

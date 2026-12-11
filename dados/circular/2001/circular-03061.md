@@ -1,15 +1,20 @@
 ---
-id: "circular-3061"
+id: "bcb:circular:3061"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3061"
 titulo: "Circular Nº 3.061"
-data_publicacao: "2001-09-20"
+data: "2001-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a prestação de informações para o sistema Central de Risco de Crédito por parte das sociedades de crédito ao microempreendedor."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3061"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-09-20"
 ementa: "Dispõe sobre a prestação de informações para o sistema Central de Risco de Crédito por parte das sociedades de crédito ao microempreendedor."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3061"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.061
 

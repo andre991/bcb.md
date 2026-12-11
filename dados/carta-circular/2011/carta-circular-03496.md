@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3496"
+id: "bcb:carta-circular:3496"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3496"
 titulo: "Carta Circular Nº 3.496"
-data_publicacao: "2011-03-30"
+data: "2011-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos relativos ao recolhimento compulsório sobre posição vendida de câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3496"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-30"
 ementa: "Divulga procedimentos relativos ao recolhimento compulsório sobre posição vendida de câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3496"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.496
 

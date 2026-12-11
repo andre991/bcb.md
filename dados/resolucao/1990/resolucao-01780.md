@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1780"
+id: "bcb:resolucao:1780"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1780"
 titulo: "Resolução Nº 1.780"
-data_publicacao: "1990-12-21"
+data: "1990-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Cria os Bônus do Banco Central do Brasil (BBC), para fins de execução da política monetária."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1780"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-21"
 ementa: "Cria os Bônus do Banco Central do Brasil (BBC), para fins de execução da política monetária."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1780"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.780
 

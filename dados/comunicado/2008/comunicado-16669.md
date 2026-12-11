@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16669"
+id: "bcb:comunicado:16669"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16669"
 titulo: "COMUNICADO N. 016669"
-data_publicacao: "2008-03-20"
+data: "2008-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica procedimentos para a adequação das normas de contabilidade e auditoria aplicáveis às instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil às disposições constantes da Lei nº 11.638, de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16669"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-03-20"
 ementa: "Comunica procedimentos para a adequação das normas de contabilidade e auditoria aplicáveis às instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil às disposições constantes da Lei nº 11.638, de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16669"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016669
 

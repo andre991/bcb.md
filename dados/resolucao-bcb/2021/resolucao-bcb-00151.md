@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-151"
+id: "bcb:resolucao-bcb:151"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "151"
 titulo: "Resolução BCB N° 151"
-data_publicacao: "2021-10-06"
+data: "2021-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a remessa de informações relativas a riscos sociais, ambientais e climáticos de que tratam a Resolução nº 4.557, de 23 de fevereiro de 2017, e a Resolução CMN nº 4.945, de 15 de setembro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=151"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-06"
 ementa: "Dispõe sobre a remessa de informações relativas a riscos sociais, ambientais e climáticos de que tratam a Resolução nº 4.557, de 23 de fevereiro de 2017, e a Resolução CMN nº 4.945, de 15 de setembro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=151"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 151
 

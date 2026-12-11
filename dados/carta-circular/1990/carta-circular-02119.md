@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2119"
+id: "bcb:carta-circular:2119"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2119"
 titulo: "Carta Circular Nº 2.119"
-data_publicacao: "1990-10-25"
+data: "1990-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para a remessa das informações de que trata a Carta-Circular nº. 2.118/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2119"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-10-25"
 ementa: "Prorroga o prazo para a remessa das informações de que trata a Carta-Circular nº. 2.118/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2119"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.119
 

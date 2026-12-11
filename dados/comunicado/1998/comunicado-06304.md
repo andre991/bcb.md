@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6304"
+id: "bcb:comunicado:6304"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6304"
 titulo: "COMUNICADO N. 006304"
-data_publicacao: "1998-08-07"
+data: "1998-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece a documentacao necessaria a instrucao de processos relativos as operacoes de credito por antecipacao de receita orcamentaria e por divida fundada, bem como apresenta a metodologia de calcu- lo do Resultado Primario e da Receita Li- quida Real, nos termos do disposto na Reso lucao n. 78,de 01.07.98,do Senado Federal."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6304"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-07"
 ementa: "Esclarece a documentacao necessaria a instrucao de processos relativos as operacoes de credito por antecipacao de receita orcamentaria e por divida fundada, bem como apresenta a metodologia de calcu- lo do Resultado Primario e da Receita Li- quida Real, nos termos do disposto na Reso lucao n. 78,de 01.07.98,do Senado Federal."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6304"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006304
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13640"
+id: "bcb:comunicado:13640"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13640"
 titulo: "COMUNICADO N. 013640"
-data_publicacao: "2005-08-19"
+data: "2005-08-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente ao cargo de direção na Dourada Corretora de Câmbio e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13640"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-08-19"
 ementa: "Divulga Declaração de Propósito de pretendente ao cargo de direção na Dourada Corretora de Câmbio e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13640"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013640
 

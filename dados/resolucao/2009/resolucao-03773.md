@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3773"
+id: "bcb:resolucao:3773"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3773"
 titulo: "Resolução Nº 3.773"
-data_publicacao: "2009-08-26"
+data: "2009-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a autorização antecipada para prorrogação de operações de crédito de investimento rural contratadas no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3773"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-08-26"
 ementa: "Dispõe sobre a autorização antecipada para prorrogação de operações de crédito de investimento rural contratadas no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3773"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.773
 

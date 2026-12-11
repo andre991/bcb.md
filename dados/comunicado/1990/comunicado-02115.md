@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2115"
+id: "bcb:comunicado:2115"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2115"
 titulo: "COMUNICADO N. 002115"
-data_publicacao: "1990-06-05"
+data: "1990-06-05"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2115"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-06-05"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2115"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002115
 

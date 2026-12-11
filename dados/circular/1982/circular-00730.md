@@ -1,15 +1,20 @@
 ---
-id: "circular-730"
+id: "bcb:circular:730"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "730"
 titulo: "Circular Nº 730"
-data_publicacao: "1982-09-09"
+data: "1982-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa regulamento de linha especial de credito para financiamento de estoques de açúcar e álcool (\"warrantagem\")."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=730"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-09-09"
 ementa: "Baixa regulamento de linha especial de credito para financiamento de estoques de açúcar e álcool (\"warrantagem\")."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=730"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 730
 

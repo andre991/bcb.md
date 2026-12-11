@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18125"
+id: "bcb:comunicado:18125"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18125"
 titulo: "COMUNICADO N. 018125"
-data_publicacao: "2009-03-03"
+data: "2009-03-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão Fronteira do Iguaçu - SICREDI Fronteira."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18125"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-03"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão Fronteira do Iguaçu - SICREDI Fronteira."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18125"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018125
 

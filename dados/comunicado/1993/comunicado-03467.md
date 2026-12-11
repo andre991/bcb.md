@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3467"
+id: "bcb:comunicado:3467"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3467"
 titulo: "COMUNICADO N. 003467"
-data_publicacao: "1993-08-20"
+data: "1993-08-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica o impedimento para a pratica de operacoes de credito rural e agroin- dustrial, na forma do MCR 1-6-7-A e MCA 1-4-10-A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3467"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-08-20"
 ementa: "Comunica o impedimento para a pratica de operacoes de credito rural e agroin- dustrial, na forma do MCR 1-6-7-A e MCA 1-4-10-A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3467"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003467
 

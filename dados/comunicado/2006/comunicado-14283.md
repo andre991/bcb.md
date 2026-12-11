@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14283"
+id: "bcb:comunicado:14283"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14283"
 titulo: "COMUNICADO N. 014283"
-data_publicacao: "2006-03-16"
+data: "2006-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Florisa Administradora de Consórcios S/C Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens do ex-administrador."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14283"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-16"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Florisa Administradora de Consórcios S/C Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens do ex-administrador."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14283"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014283
 

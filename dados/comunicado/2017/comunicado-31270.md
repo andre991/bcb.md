@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31270"
+id: "bcb:comunicado:31270"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31270"
 titulo: "Comunicado N° 31.270"
-data_publicacao: "2017-10-06"
+data: "2017-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira, o Redutor-R e a Taxa Referencial-TR relativos ao dia 05 de outubro de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31270"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-10-06"
 ementa: "Divulga a Taxa Básica Financeira, o Redutor-R e a Taxa Referencial-TR relativos ao dia 05 de outubro de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31270"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.270
 

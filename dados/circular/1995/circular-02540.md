@@ -1,15 +1,20 @@
 ---
-id: "circular-2540"
+id: "bcb:circular:2540"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2540"
 titulo: "Circular Nº 2.540"
-data_publicacao: "1995-01-25"
+data: "1995-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o valor do Coeficiente de Equiparação Salarial (CES) para os financiamentos habitacionais regidos pela Lei nº 8.692, de 28.07.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2540"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-25"
 ementa: "Altera o valor do Coeficiente de Equiparação Salarial (CES) para os financiamentos habitacionais regidos pela Lei nº 8.692, de 28.07.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2540"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.540
 

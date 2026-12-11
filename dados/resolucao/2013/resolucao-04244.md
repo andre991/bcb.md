@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4244"
+id: "bcb:resolucao:4244"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4244"
 titulo: "Resolução Nº 4.244"
-data_publicacao: "2013-06-28"
+data: "2013-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a redação do inciso III do § 2º do art. 9º-N da Resolução nº 2.827, de 30 de março de 2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4244"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-28"
 ementa: "Altera a redação do inciso III do § 2º do art. 9º-N da Resolução nº 2.827, de 30 de março de 2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4244"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.244
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13395"
+id: "bcb:comunicado:13395"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13395"
 titulo: "COMUNICADO N. 013395"
-data_publicacao: "2005-05-31"
+data: "2005-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores, a exclusão de José Sydnei de Godoy Júnior (CPF 110.542.238-07) do rol dos ex- administradores da Tedesco Administradora de Bens S/C Ltda. - Em liquidação extrajudicial (CNPJ 54.708.375/0001-30)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13395"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-05-31"
 ementa: "Comunica às instituições financeiras e bolsas de valores, a exclusão de José Sydnei de Godoy Júnior (CPF 110.542.238-07) do rol dos ex- administradores da Tedesco Administradora de Bens S/C Ltda. - Em liquidação extrajudicial (CNPJ 54.708.375/0001-30)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13395"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013395
 

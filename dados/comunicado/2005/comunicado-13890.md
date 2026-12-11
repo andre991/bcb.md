@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13890"
+id: "bcb:comunicado:13890"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13890"
 titulo: "COMUNICADO N. 013890"
-data_publicacao: "2005-11-23"
+data: "2005-11-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa SELIC, a partir de 24 de novembro de 2005."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13890"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-11-23"
 ementa: "Divulga a meta para a Taxa SELIC, a partir de 24 de novembro de 2005."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13890"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013890
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3343"
+id: "bcb:resolucao:3343"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3343"
 titulo: "Resolução Nº 3.343"
-data_publicacao: "2006-02-02"
+data: "2006-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera condições estabelecidas para financiamentos de custeio de soja e dispõe sobre comercialização de café, safra 2004/2005."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3343"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-02-02"
 ementa: "Altera condições estabelecidas para financiamentos de custeio de soja e dispõe sobre comercialização de café, safra 2004/2005."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3343"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.343
 

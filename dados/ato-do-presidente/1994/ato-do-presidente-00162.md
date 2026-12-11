@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-162"
+id: "bcb:ato-do-presidente:162"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "162"
 titulo: "ATO-PRESI N. 000162"
-data_publicacao: "1994-12-15"
+data: "1994-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. JOSE COSTA DO MONTE das funcoes de liquidante da CELTON CORRETORA DE TITULOS E VALORES MOBILIARIOS LTDA. - Em Liquidacao Extrajudicial, com sede na cidade do Rio de Ja- neiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=162"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-15"
 ementa: "I - dispensar o Sr. JOSE COSTA DO MONTE das funcoes de liquidante da CELTON CORRETORA DE TITULOS E VALORES MOBILIARIOS LTDA. - Em Liquidacao Extrajudicial, com sede na cidade do Rio de Ja- neiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=162"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000162
 

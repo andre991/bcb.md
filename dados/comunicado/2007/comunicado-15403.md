@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15403"
+id: "bcb:comunicado:15403"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15403"
 titulo: "COMUNICADO N. 015403"
-data_publicacao: "2007-03-01"
+data: "2007-03-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de representantes de instituições financeiras ou assemelhadas sediadas no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15403"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-03-01"
 ementa: "Divulga nomes de representantes de instituições financeiras ou assemelhadas sediadas no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15403"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015403
 

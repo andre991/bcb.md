@@ -1,15 +1,20 @@
 ---
-id: "circular-3829"
+id: "bcb:circular:3829"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3829"
 titulo: "Circular N° 3.829"
-data_publicacao: "2017-03-09"
+data: "2017-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.691, de 16 de dezembro de 2013, a fim de permitir a utilização de assinaturas eletrônicas em contratos de câmbio em qualquer formato admitido pelas partes como válido e aceito pela pessoa a quem for oposto o documento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3829"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-03-09"
 ementa: "Altera a Circular nº 3.691, de 16 de dezembro de 2013, a fim de permitir a utilização de assinaturas eletrônicas em contratos de câmbio em qualquer formato admitido pelas partes como válido e aceito pela pessoa a quem for oposto o documento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3829"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.829
 

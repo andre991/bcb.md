@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13360"
+id: "bcb:comunicado:13360"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13360"
 titulo: "COMUNICADO N. 013360"
-data_publicacao: "2005-05-18"
+data: "2005-05-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente ao cargo de direção no Banco Pecúnia S/A e na Frizzo Pecúnia Distribuidora de Títulos e Valares Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13360"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-05-18"
 ementa: "Divulga Declaração de Propósito de pretendente ao cargo de direção no Banco Pecúnia S/A e na Frizzo Pecúnia Distribuidora de Títulos e Valares Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13360"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013360
 

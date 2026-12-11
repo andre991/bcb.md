@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-535"
+id: "bcb:ato-do-presidente:535"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "535"
 titulo: "ATO-PRESI N. 000535"
-data_publicacao: "1996-05-28"
+data: "1996-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da ADMINISTRADORA DE CONSORCIOS CAXIENSE LTDA. (CGC n. 89.567.929/0001- 00), com sede em Caxias do Sul (RS);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=535"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-05-28"
 ementa: "I - decretar a liquidacao extrajudicial da ADMINISTRADORA DE CONSORCIOS CAXIENSE LTDA. (CGC n. 89.567.929/0001- 00), com sede em Caxias do Sul (RS);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=535"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000535
 

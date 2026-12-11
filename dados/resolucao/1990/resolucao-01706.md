@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1706"
+id: "bcb:resolucao:1706"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1706"
 titulo: "Resolução Nº 1.706"
-data_publicacao: "1990-05-14"
+data: "1990-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA ALÍQUOTAS E BASE DE CÁLCULO DO IMPOSTO SOBRE OPERAÇÕES DE CRÉDITO, CÂMBIO E SEGURO, E SOBRE OPERAÇÕES RELATIVAS A TÍTULOS E VALORES MOBILIÁRIOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1706"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-14"
 ementa: "ALTERA ALÍQUOTAS E BASE DE CÁLCULO DO IMPOSTO SOBRE OPERAÇÕES DE CRÉDITO, CÂMBIO E SEGURO, E SOBRE OPERAÇÕES RELATIVAS A TÍTULOS E VALORES MOBILIÁRIOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1706"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.706
 

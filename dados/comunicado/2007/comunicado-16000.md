@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16000"
+id: "bcb:comunicado:16000"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16000"
 titulo: "COMUNICADO N. 016000"
-data_publicacao: "2007-08-16"
+data: "2007-08-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Braúna Financeira S.A. - Crédito, Financiamento e Investimento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16000"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-08-16"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Braúna Financeira S.A. - Crédito, Financiamento e Investimento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16000"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016000
 

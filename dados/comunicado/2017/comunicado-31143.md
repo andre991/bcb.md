@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31143"
+id: "bcb:comunicado:31143"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31143"
 titulo: "Comunicado N° 31.143"
-data_publicacao: "2017-08-30"
+data: "2017-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da AGORACRED S.A. Sociedade de Crédito Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31143"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-08-30"
 ementa: "Divulga Declaração de Propósito de responsabilidade da AGORACRED S.A. Sociedade de Crédito Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31143"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.143
 

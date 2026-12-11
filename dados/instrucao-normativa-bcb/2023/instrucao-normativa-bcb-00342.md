@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-342"
+id: "bcb:instrucao-normativa-bcb:342"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "342"
 titulo: "Instrução Normativa BCB N° 342"
-data_publicacao: "2023-01-02"
+data: "2023-01-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 299, de 30 de agosto de 2022, que divulga procedimentos, documentos, prazos e informações necessários à instrução dos pedidos de autorização relacionados ao funcionamento das instituições de que trata a Resolução CMN nº 4.970, de 25 de novembro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=342"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-01-02"
 ementa: "Altera a Instrução Normativa BCB nº 299, de 30 de agosto de 2022, que divulga procedimentos, documentos, prazos e informações necessários à instrução dos pedidos de autorização relacionados ao funcionamento das instituições de que trata a Resolução CMN nº 4.970, de 25 de novembro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=342"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 342
 

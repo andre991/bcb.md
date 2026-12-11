@@ -1,15 +1,20 @@
 ---
-id: "resolucao-617"
+id: "bcb:resolucao:617"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "617"
 titulo: "Resolução Nº 617"
-data_publicacao: "1980-05-08"
+data: "1980-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - RESOLUCAO 592, DE 07/12/79 - NORMAS COMPLEMENTARES. REVOGACAO DAS RESOLUCOES 596, DE 16/01/80, 600, DE 05/02/80, 606, DE 02/04/80 E 611, DE 29/04/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=617"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-05-08"
 ementa: "IMPOSTO DE EXPORTACAO - RESOLUCAO 592, DE 07/12/79 - NORMAS COMPLEMENTARES. REVOGACAO DAS RESOLUCOES 596, DE 16/01/80, 600, DE 05/02/80, 606, DE 02/04/80 E 611, DE 29/04/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=617"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 617
 

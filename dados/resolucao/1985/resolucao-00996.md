@@ -1,15 +1,20 @@
 ---
-id: "resolucao-996"
+id: "bcb:resolucao:996"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "996"
 titulo: "Resolução Nº 996"
-data_publicacao: "1985-01-08"
+data: "1985-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - IOF - REDUZ PARA ZERO A ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE ARROZ PARTIDO, EXCETO QUIRERA, QUANDO PROVENIENTES DE PAISES MEMBROS DA ALADI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=996"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-01-08"
 ementa: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - IOF - REDUZ PARA ZERO A ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE ARROZ PARTIDO, EXCETO QUIRERA, QUANDO PROVENIENTES DE PAISES MEMBROS DA ALADI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=996"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 996
 

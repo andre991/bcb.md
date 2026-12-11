@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-730"
+id: "bcb:ato-do-presidente:730"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "730"
 titulo: "ATO-PRESI N. 000730"
-data_publicacao: "1997-09-04"
+data: "1997-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da ANDORFATO ASSESSORIA FINANCEIRA LTDA. (CGC n. 44.423.333/0001-07), com sede em Aracatuba (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=730"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-04"
 ementa: "I - decretar a liquidacao extrajudicial da ANDORFATO ASSESSORIA FINANCEIRA LTDA. (CGC n. 44.423.333/0001-07), com sede em Aracatuba (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=730"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000730
 

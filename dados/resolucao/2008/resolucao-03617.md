@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3617"
+id: "bcb:resolucao:3617"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3617"
 titulo: "Resolução Nº 3.617"
-data_publicacao: "2008-09-30"
+data: "2008-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre critérios para registro contábil de ativos imobilizados e diferidos por parte de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3617"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-09-30"
 ementa: "Dispõe sobre critérios para registro contábil de ativos imobilizados e diferidos por parte de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3617"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.617
 

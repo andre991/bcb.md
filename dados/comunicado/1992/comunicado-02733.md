@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2733"
+id: "bcb:comunicado:2733"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2733"
 titulo: "COMUNICADO N. 002733"
-data_publicacao: "1992-03-09"
+data: "1992-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA O DIA 10 DE MARCO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2733"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-03-09"
 ementa: "FIXA A TRD PARA O DIA 10 DE MARCO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2733"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002733
 

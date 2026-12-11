@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1546"
+id: "bcb:resolucao:1546"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1546"
 titulo: "Resolução Nº 1.546"
-data_publicacao: "1988-12-22"
+data: "1988-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA FINANCEIRO DA HABITACAO - LIMITES OPERACIONAIS - LETRAS HIPOTECARIAS DETERMINA QUE O SALDO DAS APLICACOES DOS AGENTES EM LETRAS HIPOTECARIAS SEJAM COMPUTADOS COMO FINANCIAMENTO NO AMBITO DO SFH ATE O NIVEL DE 10% DO VALOR DIRECIONADO PARA FINANCIAMENTOS HABITACIONAIS PELA RESOLUCAO 1446, DE 05/01/88 - REVOGACAO DA RESOLUCAO 1283, DE 20/03/87, E ALTERACAO DA RESOLUCAO 1446, DE 05/01/88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1546"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-12-22"
 ementa: "SISTEMA FINANCEIRO DA HABITACAO - LIMITES OPERACIONAIS - LETRAS HIPOTECARIAS DETERMINA QUE O SALDO DAS APLICACOES DOS AGENTES EM LETRAS HIPOTECARIAS SEJAM COMPUTADOS COMO FINANCIAMENTO NO AMBITO DO SFH ATE O NIVEL DE 10% DO VALOR DIRECIONADO PARA FINANCIAMENTOS HABITACIONAIS PELA RESOLUCAO 1446, DE 05/01/88 - REVOGACAO DA RESOLUCAO 1283, DE 20/03/87, E ALTERACAO DA RESOLUCAO 1446, DE 05/01/88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1546"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.546
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42381"
+id: "bcb:comunicado:42381"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42381"
 titulo: "Comunicado N° 42.381"
-data_publicacao: "2024-11-07"
+data: "2024-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42381"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-11-07"
 ementa: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42381"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.381
 

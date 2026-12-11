@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21537"
+id: "bcb:comunicado:21537"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21537"
 titulo: "COMUNICADO N. 021537"
-data_publicacao: "2011-09-28"
+data: "2011-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no BANCO PSA FINANCE BRASIL S/A. e do PSA FINANCE ARRENDAMENTO MERCANTIL S/A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21537"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-28"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no BANCO PSA FINANCE BRASIL S/A. e do PSA FINANCE ARRENDAMENTO MERCANTIL S/A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21537"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021537
 

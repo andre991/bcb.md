@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-259"
+id: "bcb:resolucao-bcb:259"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "259"
 titulo: "Resolução BCB N° 259"
-data_publicacao: "2022-11-21"
+data: "2022-11-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 67, de 3 de fevereiro de 2021, que regulamenta o Programa de Gestão e Desempenho do Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=259"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-21"
 ementa: "Altera a Resolução BCB nº 67, de 3 de fevereiro de 2021, que regulamenta o Programa de Gestão e Desempenho do Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=259"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 259
 

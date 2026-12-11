@@ -1,15 +1,20 @@
 ---
-id: "circular-1483"
+id: "bcb:circular:1483"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1483"
 titulo: "Circular Nº 1.483"
-data_publicacao: "1989-05-16"
+data: "1989-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece normas referentes a investimento coletivo em ouro sob a forma de clube."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1483"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-05-16"
 ementa: "Estabelece normas referentes a investimento coletivo em ouro sob a forma de clube."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1483"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.483
 

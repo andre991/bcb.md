@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11905"
+id: "bcb:comunicado:11905"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11905"
 titulo: "COMUNICADO N. 011905"
-data_publicacao: "2004-02-18"
+data: "2004-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito dos Pequenos Empresários, Microempresários e Microempreendedores das Regiões Metropolitana, Vale dos Sinos e Paranhana - Sicredi Empreendedores"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11905"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-02-18"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito dos Pequenos Empresários, Microempresários e Microempreendedores das Regiões Metropolitana, Vale dos Sinos e Paranhana - Sicredi Empreendedores"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11905"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011905
 

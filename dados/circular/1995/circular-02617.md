@@ -1,15 +1,20 @@
 ---
-id: "circular-2617"
+id: "bcb:circular:2617"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2617"
 titulo: "Circular Nº 2.617"
-data_publicacao: "1995-09-20"
+data: "1995-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a prestação de informações relativas aos depósitos a prazo de reaplicação automática."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2617"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-20"
 ementa: "Dispõe sobre a prestação de informações relativas aos depósitos a prazo de reaplicação automática."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2617"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.617
 

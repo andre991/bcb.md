@@ -1,15 +1,20 @@
 ---
-id: "circular-923"
+id: "bcb:circular:923"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "923"
 titulo: "Circular Nº 923"
-data_publicacao: "1985-04-19"
+data: "1985-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga as operações de crédito dos agropecuaristas do Nordeste em decorrência das enchentes. Autoriza concessão de crédito ao MNI e pequeno produtor."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=923"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-04-19"
 ementa: "Prorroga as operações de crédito dos agropecuaristas do Nordeste em decorrência das enchentes. Autoriza concessão de crédito ao MNI e pequeno produtor."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=923"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 923
 

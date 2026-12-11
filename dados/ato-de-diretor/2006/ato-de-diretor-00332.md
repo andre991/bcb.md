@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-332"
+id: "bcb:ato-de-diretor:332"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "332"
 titulo: "ATO-DE-DIRETOR N. 000332"
-data_publicacao: "2006-08-07"
+data: "2006-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a pedido, NEY KIKUO MIYAMOTO, carteira de identidade 4.388.092 - SSP/SP e CPF 460.901.698-20, das funções de liquidante do BANCO SÃO JORGE S.A. - Em liquidação extrajudicial (CNPJ 60.663.655/0001-71), com sede em São Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=332"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-08-07"
 ementa: "I - dispensar, a pedido, NEY KIKUO MIYAMOTO, carteira de identidade 4.388.092 - SSP/SP e CPF 460.901.698-20, das funções de liquidante do BANCO SÃO JORGE S.A. - Em liquidação extrajudicial (CNPJ 60.663.655/0001-71), com sede em São Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=332"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000332
 

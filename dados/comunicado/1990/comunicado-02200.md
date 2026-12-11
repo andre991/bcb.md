@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2200"
+id: "bcb:comunicado:2200"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2200"
 titulo: "COMUNICADO N. 002200"
-data_publicacao: "1990-09-26"
+data: "1990-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA CREDENCIAMENTO DE EMPRESA DE TRANSPORTE AEREO INTERNACIONAL NOS TER- MOS DO COMUNICADO DECAM N. 1.025, DE 10.07.87."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2200"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-26"
 ementa: "DIVULGA CREDENCIAMENTO DE EMPRESA DE TRANSPORTE AEREO INTERNACIONAL NOS TER- MOS DO COMUNICADO DECAM N. 1.025, DE 10.07.87."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2200"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002200
 

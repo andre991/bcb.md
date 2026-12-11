@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-265"
+id: "bcb:resolucao-bcb:265"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "265"
 titulo: "Resolução BCB N° 265"
-data_publicacao: "2022-11-25"
+data: "2022-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a estrutura de gerenciamento de riscos, a estrutura de gerenciamento de capital e a política de divulgação de informações de conglomerado prudencial classificado como Tipo 3 enquadrado no Segmento 2 (S2), Segmento 3 (S3) ou Segmento 4 (S4)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=265"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-25"
 ementa: "Dispõe sobre a estrutura de gerenciamento de riscos, a estrutura de gerenciamento de capital e a política de divulgação de informações de conglomerado prudencial classificado como Tipo 3 enquadrado no Segmento 2 (S2), Segmento 3 (S3) ou Segmento 4 (S4)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=265"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 265
 

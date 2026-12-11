@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4830"
+id: "bcb:resolucao:4830"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4830"
 titulo: "Resolução N° 4.830"
-data_publicacao: "2020-06-18"
+data: "2020-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta regras relativas ao Programa de Garantia da Atividade Agropecuária (Proagro), acerca da comprovação de ocorrência de evento causador de perdas pelo agente, da definição das alíquotas do programa e das obrigações do beneficiário e do agente decorrentes da exigência de apresentação de coordenadas geodésicas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4830"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-18"
 ementa: "Ajusta regras relativas ao Programa de Garantia da Atividade Agropecuária (Proagro), acerca da comprovação de ocorrência de evento causador de perdas pelo agente, da definição das alíquotas do programa e das obrigações do beneficiário e do agente decorrentes da exigência de apresentação de coordenadas geodésicas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4830"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.830
 

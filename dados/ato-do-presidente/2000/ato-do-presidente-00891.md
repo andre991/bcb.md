@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-891"
+id: "bcb:ato-do-presidente:891"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "891"
 titulo: "ATO-PRESI N. 000891"
-data_publicacao: "2000-04-13"
+data: "2000-04-13"
 orgao: "Banco Central do Brasil"
+resumo: "I _ decretar, por extensao, a liquidacao extrajudicial da LAVRA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A. (CNPJ n. 61.780.391/0001-07), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=891"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-04-13"
 ementa: "I _ decretar, por extensao, a liquidacao extrajudicial da LAVRA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A. (CNPJ n. 61.780.391/0001-07), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=891"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000891
 

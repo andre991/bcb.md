@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19055"
+id: "bcb:comunicado:19055"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19055"
 titulo: "COMUNICADO N. 019055"
-data_publicacao: "2009-11-10"
+data: "2009-11-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a nova forma de atendimento a consultas, a solicitações de informações e de esclarecimentos e a apresentação de questionamentos de qualquer natureza relacionados ao registro de capitais internacionais e a operações de câmbio, bem como apresentação de defesa e de recursos relativos a processos administrativos instaurados para aplicação de penalidades que envolvam a prestação de informações sobre operações de câmbio, no âmbito da Resolução nº 2.901, de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19055"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-11-10"
 ementa: "Divulga a nova forma de atendimento a consultas, a solicitações de informações e de esclarecimentos e a apresentação de questionamentos de qualquer natureza relacionados ao registro de capitais internacionais e a operações de câmbio, bem como apresentação de defesa e de recursos relativos a processos administrativos instaurados para aplicação de penalidades que envolvam a prestação de informações sobre operações de câmbio, no âmbito da Resolução nº 2.901, de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19055"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019055
 

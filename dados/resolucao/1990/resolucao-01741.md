@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1741"
+id: "bcb:resolucao:1741"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1741"
 titulo: "Resolução Nº 1.741"
-data_publicacao: "1990-08-30"
+data: "1990-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO ALTERA PROCEDIMENTOS RELATIVOS ÀS CARTEIRAS DE DESENVOLVIMENTO DOS BANCOS COMERCIAIS ESTADUAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1741"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-30"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO ALTERA PROCEDIMENTOS RELATIVOS ÀS CARTEIRAS DE DESENVOLVIMENTO DOS BANCOS COMERCIAIS ESTADUAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1741"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.741
 

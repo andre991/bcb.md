@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2693"
+id: "bcb:comunicado:2693"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2693"
 titulo: "COMUNICADO N. 002693"
-data_publicacao: "1992-01-30"
+data: "1992-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "PRORROGA PRAZO PARA ENTREGA DOS MAPAS DEMONSTRATIVOS DAS QUITACOES DE CONTRA- TOS DE FINANCIAMENTO HABITACIONAL COM COBERTURA DO FCVS, DE QUE TRATA A CIR- CULAR N. 2.111, DE 30.12.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2693"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-30"
 ementa: "PRORROGA PRAZO PARA ENTREGA DOS MAPAS DEMONSTRATIVOS DAS QUITACOES DE CONTRA- TOS DE FINANCIAMENTO HABITACIONAL COM COBERTURA DO FCVS, DE QUE TRATA A CIR- CULAR N. 2.111, DE 30.12.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2693"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002693
 

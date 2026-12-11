@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42589"
+id: "bcb:comunicado:42589"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42589"
 titulo: "Comunicado N° 42.589"
-data_publicacao: "2024-12-19"
+data: "2024-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilão de venda à vista de moeda estrangeira pela Ptax no mercado interbancário de câmbio"
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42589"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-19"
 ementa: "Divulga o resultado de leilão de venda à vista de moeda estrangeira pela Ptax no mercado interbancário de câmbio"
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42589"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.589
 

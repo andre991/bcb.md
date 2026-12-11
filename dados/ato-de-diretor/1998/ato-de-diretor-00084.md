@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-84"
+id: "bcb:ato-de-diretor:84"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "84"
 titulo: "ATO-DE-DIRETOR N. 000084"
-data_publicacao: "1998-02-18"
+data: "1998-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO nas empresas MILBANCO S.A. (CGC n. 17.346.222/0001-63), MILBANCO CORRETORA DE CAMBIO E VALORES S.A. (CGC n. 17.830.340/0001-42) e MILBANCO LEASING S.A. - ARRENDAMENTO MERCAN- TIL (CGC n. 25.707.993/0001-67), todas em liquidacao extrajudicial, com sede em Belo Horizonte (MG), COMISSAO composta por ANTONIO SERGIO CARVALHO ELIZEU (matricula n. 1.111.753-2), na funcao de Presidente, SAULO BOTELHO DE ALMEIDA (matricula n. 8.963.700-3), e MARIA DO CEU MATEUS GAGO (matricula n. 6.836.114-9), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=84"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-02-18"
 ementa: "nomear, para proceder a INQUERITO nas empresas MILBANCO S.A. (CGC n. 17.346.222/0001-63), MILBANCO CORRETORA DE CAMBIO E VALORES S.A. (CGC n. 17.830.340/0001-42) e MILBANCO LEASING S.A. - ARRENDAMENTO MERCAN- TIL (CGC n. 25.707.993/0001-67), todas em liquidacao extrajudicial, com sede em Belo Horizonte (MG), COMISSAO composta por ANTONIO SERGIO CARVALHO ELIZEU (matricula n. 1.111.753-2), na funcao de Presidente, SAULO BOTELHO DE ALMEIDA (matricula n. 8.963.700-3), e MARIA DO CEU MATEUS GAGO (matricula n. 6.836.114-9), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=84"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000084
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19530"
+id: "bcb:comunicado:19530"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19530"
 titulo: "COMUNICADO N. 019530"
-data_publicacao: "2010-04-06"
+data: "2010-04-06"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19530"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-06"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19530"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019530
 

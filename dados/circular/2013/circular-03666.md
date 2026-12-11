@@ -1,15 +1,20 @@
 ---
-id: "circular-3666"
+id: "bcb:circular:3666"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3666"
 titulo: "Circular Nº 3.666"
-data_publicacao: "2013-08-30"
+data: "2013-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida as normas relativas à apuração da base de cálculo e ao recolhimento das contribuições das instituições associadas ao Fundo Garantidor de Créditos (FGC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3666"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-08-30"
 ementa: "Altera e consolida as normas relativas à apuração da base de cálculo e ao recolhimento das contribuições das instituições associadas ao Fundo Garantidor de Créditos (FGC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3666"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.666
 

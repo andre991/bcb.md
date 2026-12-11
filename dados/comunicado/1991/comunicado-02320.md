@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2320"
+id: "bcb:comunicado:2320"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2320"
 titulo: "COMUNICADO N. 002320"
-data_publicacao: "1991-02-18"
+data: "1991-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PROCEDIMENTOS A SEREM ADOTA- DOS PELAS DISTRIBUIDORAS DE TITULOS E VALORES MOBILIARIOS DOS ESTADOS DE SAO PAULO, RIO DE JANEIRO, MINAS GERAIS E RIO GRANDE DO SUL NAS OPERACOES REGIS- TRADAS NO SELIC, TENDO EM VISTA A CIR- CULAR N. 1.897, DE 15.02.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2320"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-18"
 ementa: "ESTABELECE PROCEDIMENTOS A SEREM ADOTA- DOS PELAS DISTRIBUIDORAS DE TITULOS E VALORES MOBILIARIOS DOS ESTADOS DE SAO PAULO, RIO DE JANEIRO, MINAS GERAIS E RIO GRANDE DO SUL NAS OPERACOES REGIS- TRADAS NO SELIC, TENDO EM VISTA A CIR- CULAR N. 1.897, DE 15.02.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2320"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002320
 

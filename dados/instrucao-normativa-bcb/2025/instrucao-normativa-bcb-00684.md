@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-684"
+id: "bcb:instrucao-normativa-bcb:684"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "684"
 titulo: "Instrução Normativa BCB N° 684"
-data_publicacao: "2025-12-01"
+data: "2025-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos complementares para o funcionamento do Posto de Controle do Banco Central do Brasil – PCBC, instituído para armazenamento de informações classificadas em grau de sigilo e acesso a essas informações."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=684"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-01"
 ementa: "Estabelece procedimentos complementares para o funcionamento do Posto de Controle do Banco Central do Brasil – PCBC, instituído para armazenamento de informações classificadas em grau de sigilo e acesso a essas informações."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=684"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 684
 

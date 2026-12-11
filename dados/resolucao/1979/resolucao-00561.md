@@ -1,15 +1,20 @@
 ---
-id: "resolucao-561"
+id: "bcb:resolucao:561"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "561"
 titulo: "Resolução Nº 561"
-data_publicacao: "1979-08-30"
+data: "1979-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS DE INVESTIMENTO E SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - REDUCAO DOS CUSTOS DAS OPERACOES ATIVAS DE CREDITO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=561"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-08-30"
 ementa: "BANCOS DE INVESTIMENTO E SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - REDUCAO DOS CUSTOS DAS OPERACOES ATIVAS DE CREDITO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=561"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 561
 

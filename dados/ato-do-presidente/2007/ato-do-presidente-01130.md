@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1130"
+id: "bcb:ato-do-presidente:1130"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1130"
 titulo: "ATO-PRESI N. 001130"
-data_publicacao: "2007-05-18"
+data: "2007-05-18"
 orgao: "Banco Central do Brasil"
+resumo: "I) declarar cessada a liquidação extrajudicial a que foi submetida pelo Ato Presi 1.103, de 28.09.2005, retificado pelo Ato Presi 1.113, de 23.02.2006, publicados no Diário Oficial da União de 29.9.2005 e 1.3.2006, a OBJETIVA ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. (CNPJ 79.197.976/0001-56), com sede em Curitiba (PR);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1130"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-05-18"
 ementa: "I) declarar cessada a liquidação extrajudicial a que foi submetida pelo Ato Presi 1.103, de 28.09.2005, retificado pelo Ato Presi 1.113, de 23.02.2006, publicados no Diário Oficial da União de 29.9.2005 e 1.3.2006, a OBJETIVA ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. (CNPJ 79.197.976/0001-56), com sede em Curitiba (PR);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1130"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001130
 

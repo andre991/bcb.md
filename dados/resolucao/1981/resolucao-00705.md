@@ -1,15 +1,20 @@
 ---
-id: "resolucao-705"
+id: "bcb:resolucao:705"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "705"
 titulo: "Resolução Nº 705"
-data_publicacao: "1981-09-18"
+data: "1981-09-18"
 orgao: "Banco Central do Brasil"
+resumo: "LIMITE PARA EXPANSAO DAS OPERACOES DE ARRENDAMENTO MERCANTIL EM 16,5%, NA DATA-BASE DE 31/12/80, SENDO EXCLUIDAS DESTE LIMITE AS OPERACOES DE ARRENDAMENTO MERCANTIL QUE FOREM REALIZADAS COM LASTRO EM RECURSOS EXTERNOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=705"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-09-18"
 ementa: "LIMITE PARA EXPANSAO DAS OPERACOES DE ARRENDAMENTO MERCANTIL EM 16,5%, NA DATA-BASE DE 31/12/80, SENDO EXCLUIDAS DESTE LIMITE AS OPERACOES DE ARRENDAMENTO MERCANTIL QUE FOREM REALIZADAS COM LASTRO EM RECURSOS EXTERNOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=705"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 705
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1408"
+id: "bcb:circular:1408"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1408"
 titulo: "Circular Nº 1.408"
-data_publicacao: "1988-12-29"
+data: "1988-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "CIRCULAR 1394, DE 09/12/88 - PROPOSTA DE NOVA REDACAO PARA ALINEA \"B\" DO ITEM 1, COM A FINALIDADE DE DAR MAIOR CLAREZA E INTERPRETACAO CORRETA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1408"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-12-29"
 ementa: "CIRCULAR 1394, DE 09/12/88 - PROPOSTA DE NOVA REDACAO PARA ALINEA \"B\" DO ITEM 1, COM A FINALIDADE DE DAR MAIOR CLAREZA E INTERPRETACAO CORRETA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1408"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.408
 

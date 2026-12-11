@@ -1,15 +1,20 @@
 ---
-id: "circular-3439"
+id: "bcb:circular:3439"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3439"
 titulo: "Circular Nº 3.439"
-data_publicacao: "2009-03-02"
+data: "2009-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivos relativos às ordens de transferência de fundos no Sistema de Transferência de Reservas presentes no regulamento anexo à Circular nº 3.057, de 31 de agosto de 2001, no regulamento anexo à Circular nº 3.100, de 28 de março de 2002, e na Circular nº 3.115, de 18 de abril de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3439"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-02"
 ementa: "Altera dispositivos relativos às ordens de transferência de fundos no Sistema de Transferência de Reservas presentes no regulamento anexo à Circular nº 3.057, de 31 de agosto de 2001, no regulamento anexo à Circular nº 3.100, de 28 de março de 2002, e na Circular nº 3.115, de 18 de abril de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3439"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.439
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-97"
+id: "bcb:resolucao:97"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "97"
 titulo: "Resolução Nº 97"
-data_publicacao: "1968-08-20"
+data: "1968-08-20"
 orgao: "Banco Central do Brasil"
+resumo: "NORMAS COMPLEMENTARES DA APLICACAO DOS RECURSOS DA RESOLUCAO 69, DE 22/09/67 - LIMITE DAS OPERACOES DE COMERCIALIZACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=97"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1968-08-20"
 ementa: "NORMAS COMPLEMENTARES DA APLICACAO DOS RECURSOS DA RESOLUCAO 69, DE 22/09/67 - LIMITE DAS OPERACOES DE COMERCIALIZACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=97"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 97
 

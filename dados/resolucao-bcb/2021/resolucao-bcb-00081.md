@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-81"
+id: "bcb:resolucao-bcb:81"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "81"
 titulo: "Resolução BCB N° 81"
-data_publicacao: "2021-03-25"
+data: "2021-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina os processos de autorização relacionados ao funcionamento das instituições de pagamento e à prestação de serviços de pagamento por parte de outras instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=81"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-03-25"
 ementa: "Disciplina os processos de autorização relacionados ao funcionamento das instituições de pagamento e à prestação de serviços de pagamento por parte de outras instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=81"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 81
 

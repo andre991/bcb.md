@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45923"
+id: "bcb:comunicado:45923"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45923"
 titulo: "Comunicado N° 45.923"
-data_publicacao: "2026-09-11"
+data: "2026-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Instituição de Pagamento, conforme consta do pedido de autorização para alteração de controle societário de 22.7.2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45923"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-09-11"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Instituição de Pagamento, conforme consta do pedido de autorização para alteração de controle societário de 22.7.2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45923"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.923
 

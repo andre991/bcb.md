@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34035"
+id: "bcb:comunicado:34035"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34035"
 titulo: "Comunicado N° 34.035"
-data_publicacao: "2019-08-21"
+data: "2019-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34035"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-21"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34035"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.035
 

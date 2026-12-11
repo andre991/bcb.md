@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2853"
+id: "bcb:resolucao:2853"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2853"
 titulo: "Resolução Nº 2.853"
-data_publicacao: "2001-07-03"
+data: "2001-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "Institui Linha de Crédito de Investimento, no âmbito do Programa de Geração de Emprego e Renda Rural - PROGER Rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2853"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-03"
 ementa: "Institui Linha de Crédito de Investimento, no âmbito do Programa de Geração de Emprego e Renda Rural - PROGER Rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2853"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.853
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11874"
+id: "bcb:comunicado:11874"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11874"
 titulo: "COMUNICADO N. 011874"
-data_publicacao: "2004-02-10"
+data: "2004-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de representantes de instituições financeiras ou assemelhadas sediadas no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11874"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-02-10"
 ementa: "Divulga nomes de representantes de instituições financeiras ou assemelhadas sediadas no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11874"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011874
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2339"
+id: "bcb:carta-circular:2339"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2339"
 titulo: "Carta Circular Nº 2.339"
-data_publicacao: "1992-12-08"
+data: "1992-12-08"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE ACERCA DE INFORMACOES A SEREM PRESTADAS AO BANCO CENTRAL, COM BASE NO REGULAMENTO ANEXO A CIRCULAR N. 2.209, DE 05.08.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2339"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-12-08"
 ementa: "ESCLARECE ACERCA DE INFORMACOES A SEREM PRESTADAS AO BANCO CENTRAL, COM BASE NO REGULAMENTO ANEXO A CIRCULAR N. 2.209, DE 05.08.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2339"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.339
 

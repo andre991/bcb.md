@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39215"
+id: "bcb:comunicado:39215"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39215"
 titulo: "Comunicado N° 39.215"
-data_publicacao: "2022-09-30"
+data: "2022-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa de Juros de Longo Prazo (TJLP) para o quarto trimestre de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39215"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-09-30"
 ementa: "Divulga a Taxa de Juros de Longo Prazo (TJLP) para o quarto trimestre de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39215"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.215
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4443"
+id: "bcb:resolucao:4443"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4443"
 titulo: "Resolução N° 4.443"
-data_publicacao: "2015-10-29"
+data: "2015-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.193, de 1º de março de 2013, que dispõe sobre a apuração dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I e de Capital Principal e institui o Adicional de Capital Principal."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4443"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-29"
 ementa: "Altera a Resolução nº 4.193, de 1º de março de 2013, que dispõe sobre a apuração dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I e de Capital Principal e institui o Adicional de Capital Principal."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4443"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.443
 

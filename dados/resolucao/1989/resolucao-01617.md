@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1617"
+id: "bcb:resolucao:1617"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1617"
 titulo: "Resolução Nº 1.617"
-data_publicacao: "1989-07-26"
+data: "1989-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ESTABELECE OS VALORES BASICOS DE CUSTEIO (VBC), CONVERTIDOS EM BONUS DO TESOURO NACIONAL (BTN), PARA AS LAVOURAS DE FEIJAO E MANDIOCA - SAFRA DAS AGUAS 1989 1990 - CALENDARIO DE LIBERACOES, DESTINADAS A ATUALIZACAO DO DOCUMENTO 2.1 DO MANUAL DE CREDITO RURAL (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1617"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-07-26"
 ementa: "CREDITO RURAL - ESTABELECE OS VALORES BASICOS DE CUSTEIO (VBC), CONVERTIDOS EM BONUS DO TESOURO NACIONAL (BTN), PARA AS LAVOURAS DE FEIJAO E MANDIOCA - SAFRA DAS AGUAS 1989 1990 - CALENDARIO DE LIBERACOES, DESTINADAS A ATUALIZACAO DO DOCUMENTO 2.1 DO MANUAL DE CREDITO RURAL (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1617"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.617
 

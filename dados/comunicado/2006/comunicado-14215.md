@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14215"
+id: "bcb:comunicado:14215"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14215"
 titulo: "COMUNICADO N. 014215"
-data_publicacao: "2006-02-23"
+data: "2006-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes aos cargos de direção na Cooperativa de Economia e Crédito Mútuo dos Pequenos Empresários, Microempresários e Microempreendedores da Produção Industrial do Distrito Federal LTDA - SICOOB CREDINDÚSTRIA"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14215"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-02-23"
 ementa: "Divulga Declaração de Propósito de pretendentes aos cargos de direção na Cooperativa de Economia e Crédito Mútuo dos Pequenos Empresários, Microempresários e Microempreendedores da Produção Industrial do Distrito Federal LTDA - SICOOB CREDINDÚSTRIA"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14215"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014215
 

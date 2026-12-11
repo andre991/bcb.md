@@ -1,14 +1,18 @@
 ---
-id: "comunicado-21870"
+id: "bcb:comunicado:21870"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21870"
 titulo: "COMUNICADO N. 021870"
-data_publicacao: "2012-01-05"
+data: "2012-01-05"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21870"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-01-05"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21870"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021870
 

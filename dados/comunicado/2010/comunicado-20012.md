@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20012"
+id: "bcb:comunicado:20012"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20012"
 titulo: "COMUNICADO N. 020012"
-data_publicacao: "2010-08-09"
+data: "2010-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa World Currency Corretora de Câmbio Ltda. e de pretendente a cargo na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20012"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-09"
 ementa: "Divulga Declaração de Propósito de constituição da empresa World Currency Corretora de Câmbio Ltda. e de pretendente a cargo na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20012"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020012
 

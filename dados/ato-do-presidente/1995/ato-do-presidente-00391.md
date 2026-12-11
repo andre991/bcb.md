@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-391"
+id: "bcb:ato-do-presidente:391"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "391"
 titulo: "ATO-PRESI N. 000391"
-data_publicacao: "1995-10-18"
+data: "1995-10-18"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da BRASICON BRASIL ADMINISTRADORA DE SISTEMA CONSORCIO LTDA. (CGC n. 25.105.933/0001-74), com sede em Goiania (GO);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=391"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-10-18"
 ementa: "I - decretar a liquidacao extrajudicial da BRASICON BRASIL ADMINISTRADORA DE SISTEMA CONSORCIO LTDA. (CGC n. 25.105.933/0001-74), com sede em Goiania (GO);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=391"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000391
 

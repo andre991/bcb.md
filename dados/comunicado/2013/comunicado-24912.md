@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24912"
+id: "bcb:comunicado:24912"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24912"
 titulo: "Comunicado Nº 24.912"
-data_publicacao: "2013-12-02"
+data: "2013-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão Fronteira do Iguaçu - Sicredi Fronteira PR/SC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24912"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-02"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão Fronteira do Iguaçu - Sicredi Fronteira PR/SC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24912"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.912
 

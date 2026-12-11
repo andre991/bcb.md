@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21333"
+id: "bcb:comunicado:21333"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21333"
 titulo: "COMUNICADO N. 021333"
-data_publicacao: "2011-08-03"
+data: "2011-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a substituição dos documentos de códigos 3081 e 3082 nas consultas ao Sistema de Informações de Créditos (SCR)"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21333"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-03"
 ementa: "Comunica a substituição dos documentos de códigos 3081 e 3082 nas consultas ao Sistema de Informações de Créditos (SCR)"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21333"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021333
 

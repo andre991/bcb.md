@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1109"
+id: "bcb:ato-do-presidente:1109"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1109"
 titulo: "ATO-PRESI N. 001109"
-data_publicacao: "2005-12-14"
+data: "2005-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetido pelo Ato PRESI 786, de 16.2.98, publicado no Diário Oficial da União de 17.2.98, o BANCO APLICAP S.A. (CNPJ 33.861.840/0001-06), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1109"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-12-14"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetido pelo Ato PRESI 786, de 16.2.98, publicado no Diário Oficial da União de 17.2.98, o BANCO APLICAP S.A. (CNPJ 33.861.840/0001-06), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1109"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001109
 

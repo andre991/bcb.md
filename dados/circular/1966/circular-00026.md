@@ -1,15 +1,20 @@
 ---
-id: "circular-26"
+id: "bcb:circular:26"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "26"
 titulo: "Circular Nº 26"
-data_publicacao: "1966-02-28"
+data: "1966-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga normas referentes às cooperativas de crédito e às mistas, com seção de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=26"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-02-28"
 ementa: "Divulga normas referentes às cooperativas de crédito e às mistas, com seção de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=26"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 26
 

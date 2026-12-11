@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-134"
+id: "bcb:ato-de-diretor:134"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "134"
 titulo: "ATO-DE-DIRETOR N. 000134"
-data_publicacao: "1999-10-13"
+data: "1999-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido na empresa MARVEL ADMINISTRACAO DE CONSORCIOS S/C LTDA. (CNPJ n. 57.738.270/0001-11), em liquidacao extrajudicial, com sede em Santos (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=134"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-13"
 ementa: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido na empresa MARVEL ADMINISTRACAO DE CONSORCIOS S/C LTDA. (CNPJ n. 57.738.270/0001-11), em liquidacao extrajudicial, com sede em Santos (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=134"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000134
 

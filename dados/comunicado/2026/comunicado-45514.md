@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45514"
+id: "bcb:comunicado:45514"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45514"
 titulo: "Comunicado N° 45.514"
-data_publicacao: "2026-07-07"
+data: "2026-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga comunicado do Grupo de Ação Financeira contra a Lavagem de Dinheiro e o Financiamento do Terrorismo (GAFI/FATF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45514"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-07"
 ementa: "Divulga comunicado do Grupo de Ação Financeira contra a Lavagem de Dinheiro e o Financiamento do Terrorismo (GAFI/FATF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45514"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.514
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23039"
+id: "bcb:comunicado:23039"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23039"
 titulo: "Comunicado Nº 23.039"
-data_publicacao: "2012-10-16"
+data: "2012-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Santander (Brasil) S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23039"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-10-16"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Santander (Brasil) S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23039"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.039
 

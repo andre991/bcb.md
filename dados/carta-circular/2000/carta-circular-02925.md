@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2925"
+id: "bcb:carta-circular:2925"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2925"
 titulo: "Carta Circular Nº 2.925"
-data_publicacao: "2000-07-24"
+data: "2000-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "Cria no COSIF titulos e subtitulos destinados ao registro dos valores relativos a creditos securitizados pelo Tesouro Nacional."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2925"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-07-24"
 ementa: "Cria no COSIF titulos e subtitulos destinados ao registro dos valores relativos a creditos securitizados pelo Tesouro Nacional."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2925"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.925
 

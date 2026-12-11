@@ -1,15 +1,20 @@
 ---
-id: "circular-3369"
+id: "bcb:circular:3369"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3369"
 titulo: "Circular Nº 3.369"
-data_publicacao: "2007-10-19"
+data: "2007-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe acerca da comprovação do cumprimento dos requisitos de acessibilidade previstos no Decreto nº 5.296, de 2004, pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3369"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-10-19"
 ementa: "Dispõe acerca da comprovação do cumprimento dos requisitos de acessibilidade previstos no Decreto nº 5.296, de 2004, pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3369"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.369
 

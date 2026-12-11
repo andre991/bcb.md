@@ -1,15 +1,20 @@
 ---
-id: "circular-178"
+id: "bcb:circular:178"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "178"
 titulo: "Circular Nº 178"
-data_publicacao: "1972-05-11"
+data: "1972-05-11"
 orgao: "Banco Central do Brasil"
+resumo: "NORMAS COMPLEMENTARES A RESOLUCAO 220, DE 10/05/72, RELATIVAS AO REGISTRO DE AUDITORES INDEPENDENTES JUNTO AO BANCO CENTRAL E PARA REALIZACAO DE AUDITORIAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=178"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-05-11"
 ementa: "NORMAS COMPLEMENTARES A RESOLUCAO 220, DE 10/05/72, RELATIVAS AO REGISTRO DE AUDITORES INDEPENDENTES JUNTO AO BANCO CENTRAL E PARA REALIZACAO DE AUDITORIAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=178"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 178
 

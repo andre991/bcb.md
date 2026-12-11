@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3373"
+id: "bcb:comunicado:3373"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3373"
 titulo: "COMUNICADO N. 003373"
-data_publicacao: "1993-06-18"
+data: "1993-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "FACULTA A ABERTURA E PRORROGACAO DE EXPEDIENTE DAS AGENCIAS BANCA- RIAS PARA FINS DE RECEBIMENTO DE DECLARACOES DO IMPOSTO DE RENDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3373"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-06-18"
 ementa: "FACULTA A ABERTURA E PRORROGACAO DE EXPEDIENTE DAS AGENCIAS BANCA- RIAS PARA FINS DE RECEBIMENTO DE DECLARACOES DO IMPOSTO DE RENDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3373"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003373
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18359"
+id: "bcb:comunicado:18359"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18359"
 titulo: "COMUNICADO N. 018359"
-data_publicacao: "2009-04-20"
+data: "2009-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Caixa Geral - Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18359"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-20"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Caixa Geral - Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18359"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018359
 

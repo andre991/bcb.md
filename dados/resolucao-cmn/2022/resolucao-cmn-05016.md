@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5016"
+id: "bcb:resolucao-cmn:5016"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5016"
 titulo: "Resolução CMN N° 5.016"
-data_publicacao: "2022-04-28"
+data: "2022-04-28"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera o § 2º do art. 3º do Regulamento Anexo à Resolução CMN nº 4.993, de 24 de março de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5016"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-04-28"
 ementa: "Altera o § 2º do art. 3º do Regulamento Anexo à Resolução CMN nº 4.993, de 24 de março de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5016"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.016
 

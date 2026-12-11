@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1017"
+id: "bcb:resolucao:1017"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1017"
 titulo: "Resolução Nº 1.017"
-data_publicacao: "1985-06-05"
+data: "1985-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUICOES FINANCEIRAS AUTORIZADAS A REALIZACAO DE OPERACOES DE CESSAO E AQUISICAO DE CREDITOS ENTRE BANCOS DE INVESTIMENTO, SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO E BANCOS COMERCIAIS - REVOGACAO DO ITEM II DA RESOLUCAO 523, DE 14/03/79 E DA CIRCULAR 929, DE 07/05/85."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1017"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-06-05"
 ementa: "INSTITUICOES FINANCEIRAS AUTORIZADAS A REALIZACAO DE OPERACOES DE CESSAO E AQUISICAO DE CREDITOS ENTRE BANCOS DE INVESTIMENTO, SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO E BANCOS COMERCIAIS - REVOGACAO DO ITEM II DA RESOLUCAO 523, DE 14/03/79 E DA CIRCULAR 929, DE 07/05/85."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1017"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.017
 

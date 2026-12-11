@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25990"
+id: "bcb:comunicado:25990"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25990"
 titulo: "Comunicado Nº 25.990"
-data_publicacao: "2014-06-11"
+data: "2014-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Sicoob Credimontes Cooperativa de Crédito de Livre Admissão Regional de Montes Claros Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25990"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-06-11"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Sicoob Credimontes Cooperativa de Crédito de Livre Admissão Regional de Montes Claros Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25990"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.990
 

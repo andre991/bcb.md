@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-124"
+id: "bcb:instrucao-normativa-bcb:124"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "124"
 titulo: "Instrução Normativa BCB N° 124"
-data_publicacao: "2021-07-19"
+data: "2021-07-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos operacionais relacionados ao Sistema de Transferência de Reservas (STR), à conta Reservas Bancárias e à Conta de Liquidação, de que trata o Regulamento anexo à Resolução BCB nº 105, de 9 de junho de 2021."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=124"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-07-19"
 ementa: "Divulga procedimentos operacionais relacionados ao Sistema de Transferência de Reservas (STR), à conta Reservas Bancárias e à Conta de Liquidação, de que trata o Regulamento anexo à Resolução BCB nº 105, de 9 de junho de 2021."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=124"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 124
 

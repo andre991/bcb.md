@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-202"
+id: "bcb:ato-de-diretor:202"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "202"
 titulo: "ATO-DE-DIRETOR N. 000202"
-data_publicacao: "2002-06-28"
+data: "2002-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusão do inquérito procedido na empresa ADMINISTRADORA TRILHO OTERO LTDA. - Em liquidação extrajudicial - (CNPJ 88.390.166/0001-02), com sede em Pelotas (RS)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=202"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-28"
 ementa: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusão do inquérito procedido na empresa ADMINISTRADORA TRILHO OTERO LTDA. - Em liquidação extrajudicial - (CNPJ 88.390.166/0001-02), com sede em Pelotas (RS)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=202"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000202
 

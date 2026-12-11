@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13595"
+id: "bcb:comunicado:13595"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13595"
 titulo: "COMUNICADO N. 013595"
-data_publicacao: "2005-08-04"
+data: "2005-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa nomeada para cargo de administração de Administradora de Consórcio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13595"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-08-04"
 ementa: "Divulga nome aprovado de pessoa nomeada para cargo de administração de Administradora de Consórcio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13595"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013595
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3833"
+id: "bcb:carta-circular:3833"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3833"
 titulo: "Carta Circular N° 3.833"
-data_publicacao: "2017-08-02"
+data: "2017-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga instruções para o registro de contratações de operações de crédito no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3833"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-08-02"
 ementa: "Divulga instruções para o registro de contratações de operações de crédito no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3833"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.833
 

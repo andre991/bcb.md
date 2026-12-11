@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3421"
+id: "bcb:comunicado:3421"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3421"
 titulo: "COMUNICADO N. 003421"
-data_publicacao: "1993-07-21"
+data: "1993-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RE- LATIVAS AOS DIAS 17, 18 E 19 DE JULHO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3421"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-21"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RE- LATIVAS AOS DIAS 17, 18 E 19 DE JULHO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3421"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003421
 

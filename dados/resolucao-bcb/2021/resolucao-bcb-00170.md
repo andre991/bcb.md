@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-170"
+id: "bcb:resolucao-bcb:170"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "170"
 titulo: "Resolução BCB N° 170"
-data_publicacao: "2021-12-09"
+data: "2021-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os critérios a serem observados pelas administradoras de consórcio, pelas instituições de pagamento, pelas sociedades corretoras de títulos e valores mobiliários, pelas sociedades distribuidoras de títulos e valores mobiliários e pelas sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil no reconhecimento, na mensuração e na evidenciação contábeis de propriedades para investimento e de ativos não financeiros adquiridos com a finalidade de venda futura e de geração de lucros com base nas variações dos seus preços no mercado."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=170"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-09"
 ementa: "Dispõe sobre os critérios a serem observados pelas administradoras de consórcio, pelas instituições de pagamento, pelas sociedades corretoras de títulos e valores mobiliários, pelas sociedades distribuidoras de títulos e valores mobiliários e pelas sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil no reconhecimento, na mensuração e na evidenciação contábeis de propriedades para investimento e de ativos não financeiros adquiridos com a finalidade de venda futura e de geração de lucros com base nas variações dos seus preços no mercado."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=170"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 170
 

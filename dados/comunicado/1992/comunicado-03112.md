@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3112"
+id: "bcb:comunicado:3112"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3112"
 titulo: "COMUNICADO N. 003112"
-data_publicacao: "1992-12-08"
+data: "1992-12-08"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA OS DIAS 09 E 10 DE DE- ZEMBRO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3112"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-12-08"
 ementa: "FIXA A TRD PARA OS DIAS 09 E 10 DE DE- ZEMBRO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3112"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003112
 

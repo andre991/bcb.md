@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14699"
+id: "bcb:comunicado:14699"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14699"
 titulo: "COMUNICADO N. 014699"
-data_publicacao: "2006-07-19"
+data: "2006-07-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Ativa S/A Corretora de Títulos, Câmbio e Valores"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14699"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-07-19"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Ativa S/A Corretora de Títulos, Câmbio e Valores"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14699"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014699
 

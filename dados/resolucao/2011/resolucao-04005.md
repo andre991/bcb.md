@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4005"
+id: "bcb:resolucao:4005"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4005"
 titulo: "Resolução Nº 4.005"
-data_publicacao: "2011-08-25"
+data: "2011-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 9º-J da Resolução nº 2.827, de 30 de março de 2001, prorrogando o prazo para contratações de operações de crédito no âmbito do Programa Caminho da Escola."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4005"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-25"
 ementa: "Altera o art. 9º-J da Resolução nº 2.827, de 30 de março de 2001, prorrogando o prazo para contratações de operações de crédito no âmbito do Programa Caminho da Escola."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4005"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.005
 

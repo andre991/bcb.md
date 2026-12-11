@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16095"
+id: "bcb:comunicado:16095"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16095"
 titulo: "COMUNICADO N. 016095"
-data_publicacao: "2007-09-14"
+data: "2007-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "Para conhecimento e providências cabíveis, transmite às Instituições Financeiras e Bolsas de Valores ordem judicial de revogação de indisponibilidade de bens."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16095"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-09-14"
 ementa: "Para conhecimento e providências cabíveis, transmite às Instituições Financeiras e Bolsas de Valores ordem judicial de revogação de indisponibilidade de bens."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16095"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016095
 

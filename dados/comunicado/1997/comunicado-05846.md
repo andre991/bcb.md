@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5846"
+id: "bcb:comunicado:5846"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5846"
 titulo: "COMUNICADO N. 005846"
-data_publicacao: "1997-10-14"
+data: "1997-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para fornecimento de informacoes de saldo zero e para substituicao do documento Devedores do Sistema Financeiro Nacional - Sistema Central de Risco de Credito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5846"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-10-14"
 ementa: "Divulga procedimentos para fornecimento de informacoes de saldo zero e para substituicao do documento Devedores do Sistema Financeiro Nacional - Sistema Central de Risco de Credito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5846"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005846
 

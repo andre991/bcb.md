@@ -1,15 +1,20 @@
 ---
-id: "circular-2393"
+id: "bcb:circular:2393"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2393"
 titulo: "Circular Nº 2.393"
-data_publicacao: "1993-12-22"
+data: "1993-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o Regulamento de Operações de Câmbio de Natureza Financeira."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2393"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-22"
 ementa: "Institui o Regulamento de Operações de Câmbio de Natureza Financeira."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2393"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.393
 

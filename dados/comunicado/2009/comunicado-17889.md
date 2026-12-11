@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17889"
+id: "bcb:comunicado:17889"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17889"
 titulo: "COMUNICADO N. 017889"
-data_publicacao: "2009-01-08"
+data: "2009-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Interfloat HZ Corretora de Câmbio, Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17889"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-01-08"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Interfloat HZ Corretora de Câmbio, Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17889"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017889
 

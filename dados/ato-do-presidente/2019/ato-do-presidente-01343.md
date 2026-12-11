@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1343"
+id: "bcb:ato-do-presidente:1343"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1343"
 titulo: "Ato do Presidente N° 1.343"
-data_publicacao: "2019-09-20"
+data: "2019-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta a liquidação extrajudicial da Um Investimentos S/A Corretora de Títulos e Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1343"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-09-20"
 ementa: "Decreta a liquidação extrajudicial da Um Investimentos S/A Corretora de Títulos e Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1343"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.343
 

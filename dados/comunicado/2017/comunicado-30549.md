@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30549"
+id: "bcb:comunicado:30549"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30549"
 titulo: "Comunicado N° 30.549"
-data_publicacao: "2017-03-24"
+data: "2017-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 23 de março de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30549"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-03-24"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 23 de março de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30549"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.549
 

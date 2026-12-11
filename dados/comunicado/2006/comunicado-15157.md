@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15157"
+id: "bcb:comunicado:15157"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15157"
 titulo: "COMUNICADO N. 015157"
-data_publicacao: "2006-12-19"
+data: "2006-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Designa substituto de Liquidante, por motivo de afastamento temporário da titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15157"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-12-19"
 ementa: "Designa substituto de Liquidante, por motivo de afastamento temporário da titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15157"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015157
 

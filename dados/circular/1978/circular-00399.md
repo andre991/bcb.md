@@ -1,15 +1,20 @@
 ---
-id: "circular-399"
+id: "bcb:circular:399"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "399"
 titulo: "Circular Nº 399"
-data_publicacao: "1978-10-19"
+data: "1978-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Horário de funcionamento de instituições financeiras nos municípios de Belém (PA), Maceió (AL), Manaus (AM), e Rio Branco (AC), para atendimento ao público."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=399"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-10-19"
 ementa: "Horário de funcionamento de instituições financeiras nos municípios de Belém (PA), Maceió (AL), Manaus (AM), e Rio Branco (AC), para atendimento ao público."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=399"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 399
 

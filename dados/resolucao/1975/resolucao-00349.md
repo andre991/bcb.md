@@ -1,15 +1,20 @@
 ---
-id: "resolucao-349"
+id: "bcb:resolucao:349"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "349"
 titulo: "Resolução Nº 349"
-data_publicacao: "1975-11-13"
+data: "1975-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece base de cálculo para determinação dos recolhimentos compulsórios a que os bancos comerciais estão sujeitos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=349"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-11-13"
 ementa: "Estabelece base de cálculo para determinação dos recolhimentos compulsórios a que os bancos comerciais estão sujeitos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=349"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 349
 

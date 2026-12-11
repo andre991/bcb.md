@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14437"
+id: "bcb:comunicado:14437"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14437"
 titulo: "COMUNICADO N. 014437"
-data_publicacao: "2006-04-26"
+data: "2006-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente ao cargo de direção na Banif Corretora de Valores e Câmbio S.A. e no Banif Banco de Investimento (Brasil) S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14437"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-04-26"
 ementa: "Divulga Declaração de Propósito de pretendente ao cargo de direção na Banif Corretora de Valores e Câmbio S.A. e no Banif Banco de Investimento (Brasil) S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14437"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014437
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19376"
+id: "bcb:comunicado:19376"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19376"
 titulo: "COMUNICADO N. 019376"
-data_publicacao: "2010-02-23"
+data: "2010-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas para cargos de órgão estatutário de instituição financeira."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19376"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-02-23"
 ementa: "Divulga nomes aprovados de pessoas eleitas para cargos de órgão estatutário de instituição financeira."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19376"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019376
 

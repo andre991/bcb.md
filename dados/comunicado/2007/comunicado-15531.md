@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15531"
+id: "bcb:comunicado:15531"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15531"
 titulo: "COMUNICADO N. 015531"
-data_publicacao: "2007-04-02"
+data: "2007-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Economia e Crédito Mútuo de Micro e Pequenos Empresários e Microempreendedores da Região do Médio Paraíba Ltda. - SICOOB FLUMICRED"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15531"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-04-02"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Economia e Crédito Mútuo de Micro e Pequenos Empresários e Microempreendedores da Região do Médio Paraíba Ltda. - SICOOB FLUMICRED"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15531"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015531
 

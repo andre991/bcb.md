@@ -1,15 +1,20 @@
 ---
-id: "circular-696"
+id: "bcb:circular:696"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "696"
 titulo: "Circular Nº 696"
-data_publicacao: "1982-05-19"
+data: "1982-05-19"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e demais instituições autorizadas a funcionar pelo BCB, normas para a publicação de dados relativos a demonstrações financeiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=696"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-05-19"
 ementa: "Comunica às instituições financeiras e demais instituições autorizadas a funcionar pelo BCB, normas para a publicação de dados relativos a demonstrações financeiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=696"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 696
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25581"
+id: "bcb:comunicado:25581"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25581"
 titulo: "Comunicado Nº 25.581"
-data_publicacao: "2014-04-07"
+data: "2014-04-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados de Guaramirim - CREVISC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25581"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-07"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados de Guaramirim - CREVISC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25581"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.581
 

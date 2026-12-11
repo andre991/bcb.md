@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3673"
+id: "bcb:carta-circular:3673"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3673"
 titulo: "Carta Circular Nº 3.673"
-data_publicacao: "2014-09-26"
+data: "2014-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos a serem observados para a operação de participante em regime de contingência no Sistema de Transferência de Reservas (STR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3673"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-09-26"
 ementa: "Divulga procedimentos a serem observados para a operação de participante em regime de contingência no Sistema de Transferência de Reservas (STR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3673"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.673
 

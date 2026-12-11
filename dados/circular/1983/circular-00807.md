@@ -1,15 +1,20 @@
 ---
-id: "circular-807"
+id: "bcb:circular:807"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "807"
 titulo: "Circular Nº 807"
-data_publicacao: "1983-08-09"
+data: "1983-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMAS AGROINDUSTRIAIS - PRORROGACAO DE ENCARGOS DOS MUTUARIOS ATINGIDOS PELAS ENCHENTES OCORRIDAS NOS ESTADOS DO SUL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=807"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-08-09"
 ementa: "PROGRAMAS AGROINDUSTRIAIS - PRORROGACAO DE ENCARGOS DOS MUTUARIOS ATINGIDOS PELAS ENCHENTES OCORRIDAS NOS ESTADOS DO SUL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=807"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 807
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-298"
+id: "bcb:resolucao:298"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "298"
 titulo: "Resolução Nº 298"
-data_publicacao: "1974-07-30"
+data: "1974-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDO DE PARTICIPACAO DO PIS/PASEP - CONDICOES DE REPASSE DOS RECURSOS AO - BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO (BNDE), E BASES DE REMUNERACAO DOS SERVICOS DE ARRECADACAO E CONTROLE DAS CONTRIBUICOES E DISTRIBUICAO DOS RESULTADOS - LEI COMPLEMENTAR 19, DE 25/06/74."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=298"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-07-30"
 ementa: "FUNDO DE PARTICIPACAO DO PIS/PASEP - CONDICOES DE REPASSE DOS RECURSOS AO - BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO (BNDE), E BASES DE REMUNERACAO DOS SERVICOS DE ARRECADACAO E CONTROLE DAS CONTRIBUICOES E DISTRIBUICAO DOS RESULTADOS - LEI COMPLEMENTAR 19, DE 25/06/74."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=298"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 298
 

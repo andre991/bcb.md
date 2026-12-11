@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-728"
+id: "bcb:ato-do-presidente:728"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "728"
 titulo: "ATO-PRESI N. 000728"
-data_publicacao: "1997-09-03"
+data: "1997-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do BANCO DO ESTADO DO AMAPA S.A. (CGC n. 34.943.654/0001-70), com sede em Macapa (AP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=728"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-03"
 ementa: "I - decretar a liquidacao extrajudicial do BANCO DO ESTADO DO AMAPA S.A. (CGC n. 34.943.654/0001-70), com sede em Macapa (AP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=728"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000728
 

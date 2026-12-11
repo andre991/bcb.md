@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2664"
+id: "bcb:resolucao:2664"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2664"
 titulo: "Resolução Nº 2.664"
-data_publicacao: "1999-10-28"
+data: "1999-10-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a redação do caput do art. 2º da Resolução nº 1.690, de 1990, que dispõe sobre limite de posição de câmbio, e revoga o art. 10 da mesma Resolução."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2664"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-28"
 ementa: "Altera a redação do caput do art. 2º da Resolução nº 1.690, de 1990, que dispõe sobre limite de posição de câmbio, e revoga o art. 10 da mesma Resolução."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2664"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.664
 

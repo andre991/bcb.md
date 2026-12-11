@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2258"
+id: "bcb:resolucao:2258"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2258"
 titulo: "Resolução Nº 2.258"
-data_publicacao: "1996-03-11"
+data: "1996-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prorrogação dos prazos de vencimento das operações de EGF/sementes, safra 1994/95."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2258"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-03-11"
 ementa: "Dispõe sobre prorrogação dos prazos de vencimento das operações de EGF/sementes, safra 1994/95."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2258"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.258
 

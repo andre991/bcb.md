@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-623"
+id: "bcb:carta-circular:623"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "623"
 titulo: "Carta Circular Nº 623"
-data_publicacao: "1981-07-03"
+data: "1981-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA QUE AS COBERTURAS DO PROAGRO REFERENTES AS EXPLORACOES AGROPECUARIAS NO MARANHAO, PREJUDICADAS POR ESTIAGEM, PODEM SER EFETIVADAS COM BASE NOS INDICADORES DE PERDAS FORNECIDOS PELA EMATER PARA CADA MUNICIPIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=623"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-07-03"
 ementa: "COMUNICA QUE AS COBERTURAS DO PROAGRO REFERENTES AS EXPLORACOES AGROPECUARIAS NO MARANHAO, PREJUDICADAS POR ESTIAGEM, PODEM SER EFETIVADAS COM BASE NOS INDICADORES DE PERDAS FORNECIDOS PELA EMATER PARA CADA MUNICIPIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=623"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 623
 

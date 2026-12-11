@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43153"
+id: "bcb:comunicado:43153"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43153"
 titulo: "Comunicado N° 43.153"
-data_publicacao: "2025-05-07"
+data: "2025-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 8 de maio de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43153"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-05-07"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 8 de maio de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43153"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.153
 

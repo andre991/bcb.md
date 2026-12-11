@@ -1,15 +1,20 @@
 ---
-id: "circular-3923"
+id: "bcb:circular:3923"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3923"
 titulo: "Circular N° 3.923"
-data_publicacao: "2018-12-19"
+data: "2018-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.354, de 27 de junho de 2007, que estabelece critérios mínimos para classificação de operações na carteira de negociação, e a Circular nº 3.751, de 19 de março de 2015, que dispõe sobre a apuração das informações para avaliação da importância sistêmica global (IAISG) de instituições financeiras e sobre a remessa ao Banco Central do Brasil e a divulgação das referidas informações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3923"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-12-19"
 ementa: "Altera a Circular nº 3.354, de 27 de junho de 2007, que estabelece critérios mínimos para classificação de operações na carteira de negociação, e a Circular nº 3.751, de 19 de março de 2015, que dispõe sobre a apuração das informações para avaliação da importância sistêmica global (IAISG) de instituições financeiras e sobre a remessa ao Banco Central do Brasil e a divulgação das referidas informações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3923"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.923
 

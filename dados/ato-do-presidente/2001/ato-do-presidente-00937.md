@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-937"
+id: "bcb:ato-do-presidente:937"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "937"
 titulo: "ATO-PRESI N. 000937"
-data_publicacao: "2001-08-07"
+data: "2001-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar RENATO BICUDO das funcoes de liquidante do BANCO SAO JORGE S.A - Em liquidacao extrajudicial - (CNPJ 60.663.655/0001-71), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=937"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-07"
 ementa: "I - dispensar RENATO BICUDO das funcoes de liquidante do BANCO SAO JORGE S.A - Em liquidacao extrajudicial - (CNPJ 60.663.655/0001-71), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=937"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000937
 

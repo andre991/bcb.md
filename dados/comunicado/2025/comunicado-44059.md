@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44059"
+id: "bcb:comunicado:44059"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44059"
 titulo: "Comunicado N° 44.059"
-data_publicacao: "2025-10-20"
+data: "2025-10-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44059"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-20"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44059"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.059
 

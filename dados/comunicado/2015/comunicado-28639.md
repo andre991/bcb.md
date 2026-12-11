@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28639"
+id: "bcb:comunicado:28639"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28639"
 titulo: "Comunicado N° 28.639"
-data_publicacao: "2015-10-21"
+data: "2015-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituição financeira sediada no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28639"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-21"
 ementa: "Divulga nome de representante de instituição financeira sediada no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28639"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.639
 

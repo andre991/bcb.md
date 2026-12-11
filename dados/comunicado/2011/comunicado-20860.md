@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20860"
+id: "bcb:comunicado:20860"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20860"
 titulo: "COMUNICADO N. 020860"
-data_publicacao: "2011-04-05"
+data: "2011-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Carmo do Rio Claro Ltda. - SICOOB CREDICARMO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20860"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-05"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Carmo do Rio Claro Ltda. - SICOOB CREDICARMO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20860"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020860
 

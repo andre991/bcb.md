@@ -1,15 +1,20 @@
 ---
-id: "circular-2563"
+id: "bcb:circular:2563"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2563"
 titulo: "Circular Nº 2.563"
-data_publicacao: "1995-04-27"
+data: "1995-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Cria subtítulo no Cosif e institui recolhimento compulsório/encaixe obrigatório sobre a concessão de aval, fiança ou outras garantias em operações de empréstimos/financiamentos entre pessoas físicas ou jurídicas não financeiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2563"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-04-27"
 ementa: "Cria subtítulo no Cosif e institui recolhimento compulsório/encaixe obrigatório sobre a concessão de aval, fiança ou outras garantias em operações de empréstimos/financiamentos entre pessoas físicas ou jurídicas não financeiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2563"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.563
 

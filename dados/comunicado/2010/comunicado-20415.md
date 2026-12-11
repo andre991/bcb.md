@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20415"
+id: "bcb:comunicado:20415"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20415"
 titulo: "COMUNICADO N. 020415"
-data_publicacao: "2010-12-17"
+data: "2010-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alterações no Sistema LIMITES, relativas ao registro, pelas cooperativas de crédito, da opção pela forma de apuração do Patrimônio de Referência Exigido (PRE), de que tratam as Circulares nºs. 3.398, de 2008 e 3.508, de 2010, e a Carta- Circular nº 3.471, de 2010."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20415"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-17"
 ementa: "Comunica alterações no Sistema LIMITES, relativas ao registro, pelas cooperativas de crédito, da opção pela forma de apuração do Patrimônio de Referência Exigido (PRE), de que tratam as Circulares nºs. 3.398, de 2008 e 3.508, de 2010, e a Carta- Circular nº 3.471, de 2010."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20415"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020415
 

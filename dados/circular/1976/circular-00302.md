@@ -1,15 +1,20 @@
 ---
-id: "circular-302"
+id: "bcb:circular:302"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "302"
 titulo: "Circular Nº 302"
-data_publicacao: "1976-05-28"
+data: "1976-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera normas sobre o financiamento de colheitadeiras automotrizes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=302"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-05-28"
 ementa: "Altera normas sobre o financiamento de colheitadeiras automotrizes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=302"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 302
 

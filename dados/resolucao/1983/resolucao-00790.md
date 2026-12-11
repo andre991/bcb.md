@@ -1,15 +1,20 @@
 ---
-id: "resolucao-790"
+id: "bcb:resolucao:790"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "790"
 titulo: "Resolução Nº 790"
-data_publicacao: "1983-01-11"
+data: "1983-01-11"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES DE INVESTIMENTO CAPITAL ESTRANGEIRO - CONSTITUICAO E FUNCIONAMENTO - DECRETO-LEI 1986, DE 28/12/82 - REGULAMENTACAO VISANDO AS SEGUINTES ALTERACOES: A) CAPITAL, DA SOCIEDADE E DA INSTITUICAO ADMINISTRADORA EXPRESSO EM ORTN; B) EXTENSAO DA FACULDADE DE ADMINISTRACAO DE CARTEIRA AS SOCIEDADES DISTRIBUIDORAS E C) REDUCAO DO PRAZO DE PERMANENCIA DOS RECURSOS NO PAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=790"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-01-11"
 ementa: "SOCIEDADES DE INVESTIMENTO CAPITAL ESTRANGEIRO - CONSTITUICAO E FUNCIONAMENTO - DECRETO-LEI 1986, DE 28/12/82 - REGULAMENTACAO VISANDO AS SEGUINTES ALTERACOES: A) CAPITAL, DA SOCIEDADE E DA INSTITUICAO ADMINISTRADORA EXPRESSO EM ORTN; B) EXTENSAO DA FACULDADE DE ADMINISTRACAO DE CARTEIRA AS SOCIEDADES DISTRIBUIDORAS E C) REDUCAO DO PRAZO DE PERMANENCIA DOS RECURSOS NO PAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=790"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 790
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6463"
+id: "bcb:comunicado:6463"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6463"
 titulo: "COMUNICADO N. 006463"
-data_publicacao: "1998-11-13"
+data: "1998-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Informa a disponibilizacao de transacoes para acesso as informacoes da Central de Risco de Credito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6463"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-11-13"
 ementa: "Informa a disponibilizacao de transacoes para acesso as informacoes da Central de Risco de Credito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6463"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006463
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19875"
+id: "bcb:comunicado:19875"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19875"
 titulo: "COMUNICADO N. 019875"
-data_publicacao: "2010-06-30"
+data: "2010-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Órama Distribuidora de Títulos e Valores Mobiliários S/A e de pretendentes a cargos de direção na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19875"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-30"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Órama Distribuidora de Títulos e Valores Mobiliários S/A e de pretendentes a cargos de direção na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19875"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019875
 

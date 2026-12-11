@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18194"
+id: "bcb:comunicado:18194"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18194"
 titulo: "COMUNICADO N. 018194"
-data_publicacao: "2009-03-19"
+data: "2009-03-19"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18194"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-19"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18194"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018194
 

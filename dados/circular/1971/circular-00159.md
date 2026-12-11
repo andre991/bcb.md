@@ -1,15 +1,20 @@
 ---
-id: "circular-159"
+id: "bcb:circular:159"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "159"
 titulo: "Circular Nº 159"
-data_publicacao: "1971-05-20"
+data: "1971-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "INDICE DE IMOBILIZACOES TRADICIONAIS - EFEITOS DISTORSIVOS DA CORRECAO MONETARIA DO ATIVO IMOBILIZADO SOBRE A DETERMINACAO DO INDICE DE IMOBILIZACAO PARCIAL DE QUE TRATA A CIRCULAR 144, DE 15/09/70 - EXCLUSAO, DO INDICE DE IMOBILIZACAO PARCIAL ACIMA REFERIDO, DAS ACOES DE INSTITUICOES FINANCEIRAS, EXCETO DE BANCOS COMERCIAIS, DE PROPRIEDADE DOS ESTABELECIMENTOS BANCARIOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=159"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-05-20"
 ementa: "INDICE DE IMOBILIZACOES TRADICIONAIS - EFEITOS DISTORSIVOS DA CORRECAO MONETARIA DO ATIVO IMOBILIZADO SOBRE A DETERMINACAO DO INDICE DE IMOBILIZACAO PARCIAL DE QUE TRATA A CIRCULAR 144, DE 15/09/70 - EXCLUSAO, DO INDICE DE IMOBILIZACAO PARCIAL ACIMA REFERIDO, DAS ACOES DE INSTITUICOES FINANCEIRAS, EXCETO DE BANCOS COMERCIAIS, DE PROPRIEDADE DOS ESTABELECIMENTOS BANCARIOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=159"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 159
 

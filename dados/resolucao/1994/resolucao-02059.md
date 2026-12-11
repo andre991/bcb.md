@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2059"
+id: "bcb:resolucao:2059"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2059"
 titulo: "Resolução Nº 2.059"
-data_publicacao: "1994-03-23"
+data: "1994-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE O REAJUSTAMENTO DAS PRESTAÇÕES DOS CONTRATOS VINCULADOS À EQUIVALÊNCIA SALARIAL, EM DECORRÊNCIA DA MEDIDA PROVISÓRIA Nº 434, DE 27.02.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2059"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-23"
 ementa: "DISPÕE SOBRE O REAJUSTAMENTO DAS PRESTAÇÕES DOS CONTRATOS VINCULADOS À EQUIVALÊNCIA SALARIAL, EM DECORRÊNCIA DA MEDIDA PROVISÓRIA Nº 434, DE 27.02.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2059"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.059
 

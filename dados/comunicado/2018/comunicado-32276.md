@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32276"
+id: "bcb:comunicado:32276"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32276"
 titulo: "Comunicado N° 32.276"
-data_publicacao: "2018-07-05"
+data: "2018-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Santander (Brasil) S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32276"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-07-05"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Santander (Brasil) S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32276"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.276
 

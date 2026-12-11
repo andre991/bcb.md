@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37183"
+id: "bcb:comunicado:37183"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37183"
 titulo: "Comunicado N° 37.183"
-data_publicacao: "2021-05-25"
+data: "2021-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica atualização no arquivo Definições detalhadas das mensagens do Catálogo de Mensagens do SPI, na versão 5.02 do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37183"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-05-25"
 ementa: "Comunica atualização no arquivo Definições detalhadas das mensagens do Catálogo de Mensagens do SPI, na versão 5.02 do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37183"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.183
 

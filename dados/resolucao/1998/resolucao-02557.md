@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2557"
+id: "bcb:resolucao:2557"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2557"
 titulo: "Resolução Nº 2.557"
-data_publicacao: "1998-09-29"
+data: "1998-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o enquadramento de operações de custeio de lavouras de maçã no Programa de Garantia da Atividade Agropecuária (PROAGRO)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2557"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-09-29"
 ementa: "Dispõe sobre o enquadramento de operações de custeio de lavouras de maçã no Programa de Garantia da Atividade Agropecuária (PROAGRO)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2557"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.557
 

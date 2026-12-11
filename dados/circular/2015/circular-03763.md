@@ -1,15 +1,20 @@
 ---
-id: "circular-3763"
+id: "bcb:circular:3763"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3763"
 titulo: "Circular Nº 3.763"
-data_publicacao: "2015-08-21"
+data: "2015-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre procedimentos relativos ao encerramento de contas de depósito de que trata a Resolução nº 2.025, de 24 de novembro de 1993."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3763"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-08-21"
 ementa: "Dispõe sobre procedimentos relativos ao encerramento de contas de depósito de que trata a Resolução nº 2.025, de 24 de novembro de 1993."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3763"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.763
 

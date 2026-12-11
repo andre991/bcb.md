@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-673"
+id: "bcb:instrucao-normativa-bcb:673"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "673"
 titulo: "Instrução Normativa BCB N° 673"
-data_publicacao: "2025-10-03"
+data: "2025-10-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 7.2 do documento “Requisitos Mínimos para a Experiência do Usuário”, que compõe o Regulamento do Pix."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=673"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-03"
 ementa: "Divulga a versão 7.2 do documento “Requisitos Mínimos para a Experiência do Usuário”, que compõe o Regulamento do Pix."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=673"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 673
 

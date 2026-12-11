@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31553"
+id: "bcb:comunicado:31553"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31553"
 titulo: "Comunicado N° 31.553"
-data_publicacao: "2018-01-05"
+data: "2018-01-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do BANCO WOORI BANK DO BRASIL S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31553"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-01-05"
 ementa: "Divulga Declaração de Propósito de responsabilidade do BANCO WOORI BANK DO BRASIL S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31553"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.553
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-307"
+id: "bcb:ato-do-presidente:307"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "307"
 titulo: "ATO-PRESI N. 000307"
-data_publicacao: "1995-06-26"
+data: "1995-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "nomear o Sr. JOSE REYNALDO DE ALMEIDA FURLANI, funcionario do Banco Central do Brasil (matricula n. 5.809.980-8), em substituicao ao Sr. MARCELO BARBOZA RIBEIRO, para integrar a comissao que procede a inquerito na TRANS-AMERICANA CONSORCIO NACIONAL LTDA., ora sob regime de liquidacao extrajudicial e com sede em Brasilia (DF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=307"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-26"
 ementa: "nomear o Sr. JOSE REYNALDO DE ALMEIDA FURLANI, funcionario do Banco Central do Brasil (matricula n. 5.809.980-8), em substituicao ao Sr. MARCELO BARBOZA RIBEIRO, para integrar a comissao que procede a inquerito na TRANS-AMERICANA CONSORCIO NACIONAL LTDA., ora sob regime de liquidacao extrajudicial e com sede em Brasilia (DF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=307"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000307
 

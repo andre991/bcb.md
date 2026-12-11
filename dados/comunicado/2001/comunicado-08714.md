@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8714"
+id: "bcb:comunicado:8714"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8714"
 titulo: "COMUNICADO N. 008714"
-data_publicacao: "2001-08-03"
+data: "2001-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica mensagens para teste no Sistema de Pagamentos Brasileiro no período de 06/08 a 10/08/2001"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8714"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-03"
 ementa: "Comunica mensagens para teste no Sistema de Pagamentos Brasileiro no período de 06/08 a 10/08/2001"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8714"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008714
 

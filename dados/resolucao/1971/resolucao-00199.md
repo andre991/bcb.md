@@ -1,15 +1,20 @@
 ---
-id: "resolucao-199"
+id: "bcb:resolucao:199"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "199"
 titulo: "Resolução Nº 199"
-data_publicacao: "1971-12-20"
+data: "1971-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "COMEC - COMISSAO CONSULTIVA DE MERCADO DE CAPITAIS - INCLUSAO DE REPRESENTANTE DAS SOCIEDADES DISTRIBUIDORAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=199"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-12-20"
 ementa: "COMEC - COMISSAO CONSULTIVA DE MERCADO DE CAPITAIS - INCLUSAO DE REPRESENTANTE DAS SOCIEDADES DISTRIBUIDORAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=199"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 199
 

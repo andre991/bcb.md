@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36962"
+id: "bcb:comunicado:36962"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36962"
 titulo: "Comunicado N° 36.962"
-data_publicacao: "2021-03-30"
+data: "2021-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 27, 28 e 29 de março de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36962"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-03-30"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 27, 28 e 29 de março de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36962"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.962
 

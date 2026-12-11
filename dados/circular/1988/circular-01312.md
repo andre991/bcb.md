@@ -1,15 +1,20 @@
 ---
-id: "circular-1312"
+id: "bcb:circular:1312"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1312"
 titulo: "Circular Nº 1.312"
-data_publicacao: "1988-04-28"
+data: "1988-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTA A RES CMN 1479/88 QUE DISPOE SOBRE A PERCENTAGEM MINIMA DO SALDO DAS RESERVAS BANCARIAS DOS BANCOS COMERCIAIS E CAIXAS ECONOMICAS PARA EFEITO DAS EXIGIBILIDADES DE RECOLHIMENTO COMPULSORIO E ENCAIXE OBRIGATORIO SOBRE DEPOSITOS A VISTA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1312"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-04-28"
 ementa: "REGULAMENTA A RES CMN 1479/88 QUE DISPOE SOBRE A PERCENTAGEM MINIMA DO SALDO DAS RESERVAS BANCARIAS DOS BANCOS COMERCIAIS E CAIXAS ECONOMICAS PARA EFEITO DAS EXIGIBILIDADES DE RECOLHIMENTO COMPULSORIO E ENCAIXE OBRIGATORIO SOBRE DEPOSITOS A VISTA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1312"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.312
 

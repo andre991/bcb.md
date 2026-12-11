@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3577"
+id: "bcb:carta-circular:3577"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3577"
 titulo: "Carta Circular Nº 3.577"
-data_publicacao: "2012-12-17"
+data: "2012-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para a identificação das condições do crédito ou dos créditos que lastreiam a emissão de Letra de Crédito Imobiliário (LCI) registrada em sistemas de registro e liquidação financeira de ativos, de que trata a Circular n˚ 3.614, de 14 de novembro de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3577"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-17"
 ementa: "Divulga procedimentos para a identificação das condições do crédito ou dos créditos que lastreiam a emissão de Letra de Crédito Imobiliário (LCI) registrada em sistemas de registro e liquidação financeira de ativos, de que trata a Circular n˚ 3.614, de 14 de novembro de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3577"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.577
 

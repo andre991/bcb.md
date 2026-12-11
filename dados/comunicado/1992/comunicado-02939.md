@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2939"
+id: "bcb:comunicado:2939"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2939"
 titulo: "COMUNICADO N. 002939"
-data_publicacao: "1992-07-28"
+data: "1992-07-28"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2939"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-07-28"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2939"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002939
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4484"
+id: "bcb:resolucao:4484"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4484"
 titulo: "Resolução N° 4.484"
-data_publicacao: "2016-05-06"
+data: "2016-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento anexo à Resolução nº 4.444, de 13 de novembro de 2015, a qual dispõe sobre as normas que disciplinam a aplicação dos recursos das reservas técnicas, das provisões e dos fundos das sociedades seguradoras, das sociedades de capitalização, das entidades abertas de previdência complementar e dos resseguradores locais, sobre as aplicações dos recursos exigidos no País para a garantia das obrigações de ressegurador admitido e sobre a carteira dos Fundos de Aposentadoria Programada Individual (Fapi); e a Resolução nº 3.042, de 28 de novembro de 2002, que dispõe sobre a aplicação dos recursos das reservas, das provisões e dos fundos das sociedades seguradoras especializadas em seguro saúde, bem como acerca da aceitação dos ativos correspondentes como garantidores dos respectivos recursos, na forma da legislação e da regulamentação em vigor."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4484"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-05-06"
 ementa: "Altera o Regulamento anexo à Resolução nº 4.444, de 13 de novembro de 2015, a qual dispõe sobre as normas que disciplinam a aplicação dos recursos das reservas técnicas, das provisões e dos fundos das sociedades seguradoras, das sociedades de capitalização, das entidades abertas de previdência complementar e dos resseguradores locais, sobre as aplicações dos recursos exigidos no País para a garantia das obrigações de ressegurador admitido e sobre a carteira dos Fundos de Aposentadoria Programada Individual (Fapi); e a Resolução nº 3.042, de 28 de novembro de 2002, que dispõe sobre a aplicação dos recursos das reservas, das provisões e dos fundos das sociedades seguradoras especializadas em seguro saúde, bem como acerca da aceitação dos ativos correspondentes como garantidores dos respectivos recursos, na forma da legislação e da regulamentação em vigor."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4484"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.484
 

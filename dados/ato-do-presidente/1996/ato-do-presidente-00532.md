@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-532"
+id: "bcb:ato-do-presidente:532"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "532"
 titulo: "ATO-PRESI N. 000532"
-data_publicacao: "1996-05-24"
+data: "1996-05-24"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a intervencao na BANORTE LEA- SING - ARRENDAMENTO MERCANTIL S.A. (CGC no 34.260.158/0001-12), com sede em Barueri (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=532"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-05-24"
 ementa: "I - decretar a intervencao na BANORTE LEA- SING - ARRENDAMENTO MERCANTIL S.A. (CGC no 34.260.158/0001-12), com sede em Barueri (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=532"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000532
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32714"
+id: "bcb:comunicado:32714"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32714"
 titulo: "Comunicado N° 32.714"
-data_publicacao: "2018-10-26"
+data: "2018-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabili-dade da Credit Suisse Hedging-Griffo Corretora de Valores S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32714"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-10-26"
 ementa: "Divulga Declaração de Propósito de responsabili-dade da Credit Suisse Hedging-Griffo Corretora de Valores S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32714"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.714
 

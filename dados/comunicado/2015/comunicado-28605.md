@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28605"
+id: "bcb:comunicado:28605"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28605"
 titulo: "Comunicado N° 28.605"
-data_publicacao: "2015-10-13"
+data: "2015-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 09 de outubro de 2015."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28605"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-13"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 09 de outubro de 2015."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28605"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.605
 

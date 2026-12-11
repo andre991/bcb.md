@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-777"
+id: "bcb:instrucao-normativa-bcb:777"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "777"
 titulo: "Instrução Normativa BCB N° 777"
-data_publicacao: "2026-09-18"
+data: "2026-09-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 2.2 do Manual de Fluxos do Processo de Efetivação do Pix, que compõe o Regulamento do Pix."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=777"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-09-18"
 ementa: "Divulga a versão 2.2 do Manual de Fluxos do Processo de Efetivação do Pix, que compõe o Regulamento do Pix."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=777"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 777
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3619"
+id: "bcb:carta-circular:3619"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3619"
 titulo: "Carta Circular Nº 3.619"
-data_publicacao: "2013-11-14"
+data: "2013-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca dos instrumentos aptos a servir de lastro para emissão de letras de crédito imobiliário, nos termos da Circular nº 3.614, de 14 de novembro de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3619"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-11-14"
 ementa: "Esclarece acerca dos instrumentos aptos a servir de lastro para emissão de letras de crédito imobiliário, nos termos da Circular nº 3.614, de 14 de novembro de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3619"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.619
 

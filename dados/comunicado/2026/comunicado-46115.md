@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46115"
+id: "bcb:comunicado:46115"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46115"
 titulo: "Comunicado N° 46.115"
-data_publicacao: "2026-10-14"
+data: "2026-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 10, 11, 12 e 13 de outubro de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46115"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-10-14"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 10, 11, 12 e 13 de outubro de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46115"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.115
 

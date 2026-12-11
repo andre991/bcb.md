@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20829"
+id: "bcb:comunicado:20829"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20829"
 titulo: "COMUNICADO N. 020829"
-data_publicacao: "2011-03-31"
+data: "2011-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados da Grande Getulio Vargas do Rio Grande do Sul - SICREDI Estação RS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20829"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-31"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados da Grande Getulio Vargas do Rio Grande do Sul - SICREDI Estação RS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20829"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020829
 

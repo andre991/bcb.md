@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2324"
+id: "bcb:carta-circular:2324"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2324"
 titulo: "Carta Circular Nº 2.324"
-data_publicacao: "1992-10-01"
+data: "1992-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PROCEDIMENTOS PARA AUTORIZACAO E REGISTRO DE OPERACOES DE CREDITO EXTERNO MEDIANTE LANCAMENTO, NO MERCADO INTERNACIONAL, DE TITULOS CONVERSIVEIS OU PERMUTAVEIS EM ACOES, NA FORMA DA CIRCULAR N. 2.199, DE 16.07.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2324"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-10-01"
 ementa: "ESTABELECE PROCEDIMENTOS PARA AUTORIZACAO E REGISTRO DE OPERACOES DE CREDITO EXTERNO MEDIANTE LANCAMENTO, NO MERCADO INTERNACIONAL, DE TITULOS CONVERSIVEIS OU PERMUTAVEIS EM ACOES, NA FORMA DA CIRCULAR N. 2.199, DE 16.07.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2324"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.324
 

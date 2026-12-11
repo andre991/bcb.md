@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-192"
+id: "bcb:ato-de-diretor:192"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "192"
 titulo: "ATO-DE-DIRETOR N. 000192"
-data_publicacao: "2002-03-07"
+data: "2002-03-07"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUÉRITO na empresa UNIÃO DOS REVENDEDORES ADMINISTRADORA DE CONSÓRCIO LTDA. - Em liquidação extrajudicial - (CNPJ 42.178.194/0001-60), com sede no Rio de Janeiro (RJ), COMISSÃO composta por AMILTON FERREIRA DA SILVA (matrícula 0.712.158-X), na função de Presidente, JORGE ALBERTO DOS SANTOS (matrícula 5.123.642- 7), na função de Relator, LÉA MARIA DOMINGUES (matrícula 6.170.104-1) e JOSÉ AMAZONAS SANTIAGO VIEIRA (matrícula 5.236.454-2), como Secretários, todos funcionários do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=192"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-07"
 ementa: "nomear, para proceder a INQUÉRITO na empresa UNIÃO DOS REVENDEDORES ADMINISTRADORA DE CONSÓRCIO LTDA. - Em liquidação extrajudicial - (CNPJ 42.178.194/0001-60), com sede no Rio de Janeiro (RJ), COMISSÃO composta por AMILTON FERREIRA DA SILVA (matrícula 0.712.158-X), na função de Presidente, JORGE ALBERTO DOS SANTOS (matrícula 5.123.642- 7), na função de Relator, LÉA MARIA DOMINGUES (matrícula 6.170.104-1) e JOSÉ AMAZONAS SANTIAGO VIEIRA (matrícula 5.236.454-2), como Secretários, todos funcionários do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=192"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000192
 

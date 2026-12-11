@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27529"
+id: "bcb:comunicado:27529"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27529"
 titulo: "Comunicado Nº 27.529"
-data_publicacao: "2015-03-26"
+data: "2015-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Badesul Desenvolvimento S.A., Agência de Fomento/RS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27529"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-26"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Badesul Desenvolvimento S.A., Agência de Fomento/RS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27529"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.529
 

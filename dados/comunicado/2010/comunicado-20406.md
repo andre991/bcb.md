@@ -1,14 +1,18 @@
 ---
-id: "comunicado-20406"
+id: "bcb:comunicado:20406"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20406"
 titulo: "COMUNICADO N. 020406"
-data_publicacao: "2010-12-16"
+data: "2010-12-16"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20406"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-16"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20406"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020406
 

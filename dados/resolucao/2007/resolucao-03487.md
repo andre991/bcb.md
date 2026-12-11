@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3487"
+id: "bcb:resolucao:3487"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3487"
 titulo: "Resolução Nº 3.487"
-data_publicacao: "2007-08-03"
+data: "2007-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre Contingenciamento de Crédito ao Setor Público, no âmbito do Programa de Geração e Transmissão de Energia Elétrica, e inclui o inciso X no § 1º do art. 9º da Resolução nº 2.827, de 30 de março de 2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3487"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-08-03"
 ementa: "Dispõe sobre Contingenciamento de Crédito ao Setor Público, no âmbito do Programa de Geração e Transmissão de Energia Elétrica, e inclui o inciso X no § 1º do art. 9º da Resolução nº 2.827, de 30 de março de 2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3487"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.487
 

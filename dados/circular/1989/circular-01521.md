@@ -1,15 +1,20 @@
 ---
-id: "circular-1521"
+id: "bcb:circular:1521"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1521"
 titulo: "Circular Nº 1.521"
-data_publicacao: "1989-08-10"
+data: "1989-08-10"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA FINANCEIRO DA HABITAÇÃO (SFH) - LIBERAÇÃO DE RECURSOS RELATIVOS ÀS OPERAÇÕES DE FINANCIAMENTO PELOS AGENTES FINANCEIROS - ATUALIZAÇÃO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1521"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-08-10"
 ementa: "SISTEMA FINANCEIRO DA HABITAÇÃO (SFH) - LIBERAÇÃO DE RECURSOS RELATIVOS ÀS OPERAÇÕES DE FINANCIAMENTO PELOS AGENTES FINANCEIROS - ATUALIZAÇÃO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1521"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.521
 

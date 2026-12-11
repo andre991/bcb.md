@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2888"
+id: "bcb:carta-circular:2888"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2888"
 titulo: "Carta Circular Nº 2.888"
-data_publicacao: "1999-12-22"
+data: "1999-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento sobre Paises com Disposicoes Cambiais Especiais, divulgado pela Circular n. 2.945, de 21 de outubro de 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2888"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-22"
 ementa: "Altera o Regulamento sobre Paises com Disposicoes Cambiais Especiais, divulgado pela Circular n. 2.945, de 21 de outubro de 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2888"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.888
 

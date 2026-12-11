@@ -1,15 +1,20 @@
 ---
-id: "circular-220"
+id: "bcb:circular:220"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "220"
 titulo: "Circular Nº 220"
-data_publicacao: "1973-10-15"
+data: "1973-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA DE TRANSFERENCIA E INSTALACAO DE AGENCIAS BANCARIAS - REFORMULACAO DAS NORMAS VIGENTES - CLASSIFICACAO DE AGENCIAS POR CATEGORIA, TRANSFERENCIA DE AGENCIAS PARA MUNICIPIOS DESASSISTIDOS, ENCERRAMENTO ESPONTANEO DE ATIVIDADES DE AGENCIAS. REVOGADAS AS RESOLUCOES 43, DE 28/12/66; 141, DE 23/03/70; 186, DE 20/05/71 E 200, DE 20/12/71."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=220"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-10-15"
 ementa: "POLITICA DE TRANSFERENCIA E INSTALACAO DE AGENCIAS BANCARIAS - REFORMULACAO DAS NORMAS VIGENTES - CLASSIFICACAO DE AGENCIAS POR CATEGORIA, TRANSFERENCIA DE AGENCIAS PARA MUNICIPIOS DESASSISTIDOS, ENCERRAMENTO ESPONTANEO DE ATIVIDADES DE AGENCIAS. REVOGADAS AS RESOLUCOES 43, DE 28/12/66; 141, DE 23/03/70; 186, DE 20/05/71 E 200, DE 20/12/71."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=220"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 220
 

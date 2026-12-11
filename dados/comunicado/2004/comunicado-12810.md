@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12810"
+id: "bcb:comunicado:12810"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12810"
 titulo: "COMUNICADO N. 012810"
-data_publicacao: "2004-12-27"
+data: "2004-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relação de novos códigos de Fontes de Recursos/Programas para registro de operações de crédito rural no RECOR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12810"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-27"
 ementa: "Divulga relação de novos códigos de Fontes de Recursos/Programas para registro de operações de crédito rural no RECOR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12810"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012810
 

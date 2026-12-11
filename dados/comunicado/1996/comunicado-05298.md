@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5298"
+id: "bcb:comunicado:5298"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5298"
 titulo: "COMUNICADO N. 005298"
-data_publicacao: "1996-09-18"
+data: "1996-09-18"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite, as Instituicoes Finan- ceiras e Bolsas de Valores, comu- nicacao de autoridade judiciaria sobre indisponibilidade de bens de ex-administradores do BANCO GNPP S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5298"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-09-18"
 ementa: "Transmite, as Instituicoes Finan- ceiras e Bolsas de Valores, comu- nicacao de autoridade judiciaria sobre indisponibilidade de bens de ex-administradores do BANCO GNPP S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5298"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005298
 

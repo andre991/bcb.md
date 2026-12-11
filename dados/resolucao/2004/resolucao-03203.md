@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3203"
+id: "bcb:resolucao:3203"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3203"
 titulo: "Resolução Nº 3.203"
-data_publicacao: "2004-06-17"
+data: "2004-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a abertura, manutenção e movimentação de contas de depósitos à vista para pessoas físicas brasileiras que se encontrem temporariamente no exterior."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3203"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-06-17"
 ementa: "Dispõe sobre a abertura, manutenção e movimentação de contas de depósitos à vista para pessoas físicas brasileiras que se encontrem temporariamente no exterior."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3203"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.203
 

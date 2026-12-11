@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36877"
+id: "bcb:comunicado:36877"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36877"
 titulo: "Comunicado N° 36.877"
-data_publicacao: "2021-03-12"
+data: "2021-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a formação de Grupo Técnico de Segurança do SPB para a apreciação de pauta extraordinária."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36877"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-03-12"
 ementa: "Comunica a formação de Grupo Técnico de Segurança do SPB para a apreciação de pauta extraordinária."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36877"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.877
 

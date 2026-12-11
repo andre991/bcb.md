@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1294"
+id: "bcb:resolucao:1294"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1294"
 titulo: "Resolução Nº 1.294"
-data_publicacao: "1987-03-24"
+data: "1987-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE NA IMPORTACAO DE SAL GEMA E SAL MARINHO, DESTINADO EXCLUSIVAMENTE AO USO INDUSTRIAL, NA FABRICACAO DE SODA / CLORO E BARILHA (NBM 25-01-01-01 E 25-01-01-02), PARA DESEMBARACO EM PORTOS BRASILEIROS, ATE 30/07/97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1294"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-24"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE NA IMPORTACAO DE SAL GEMA E SAL MARINHO, DESTINADO EXCLUSIVAMENTE AO USO INDUSTRIAL, NA FABRICACAO DE SODA / CLORO E BARILHA (NBM 25-01-01-01 E 25-01-01-02), PARA DESEMBARACO EM PORTOS BRASILEIROS, ATE 30/07/97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1294"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.294
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-295"
+id: "bcb:ato-do-presidente:295"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "295"
 titulo: "ATO-PRESI N. 000295"
-data_publicacao: "1995-06-05"
+data: "1995-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. JOSE VIEIRA ASSUMPCAO das funcoes de liquidante da DIVALORES DISTRIBUIDORA DE TITULOS E VALORES MOBI- LIARIOS LTDA.,ora sob regime de liquidacao extrajudicial, com sede na cidade do Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=295"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-05"
 ementa: "I - dispensar o Sr. JOSE VIEIRA ASSUMPCAO das funcoes de liquidante da DIVALORES DISTRIBUIDORA DE TITULOS E VALORES MOBI- LIARIOS LTDA.,ora sob regime de liquidacao extrajudicial, com sede na cidade do Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=295"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000295
 

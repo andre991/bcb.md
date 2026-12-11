@@ -1,15 +1,20 @@
 ---
-id: "circular-1641"
+id: "bcb:circular:1641"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1641"
 titulo: "Circular Nº 1.641"
-data_publicacao: "1990-03-30"
+data: "1990-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZAÇÃO ECONÔMICA MEDIDA PROVISÓRIA Nº 168, DE 15.03.90. MEDIDAS COMPLEMENTARES - RESCISÃO DE CONTRATO DE TRABALHO - CONVERSÃO DE CRUZADOS NOVOS PARA CRUZEIROS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1641"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-30"
 ementa: "PLANO DE ESTABILIZAÇÃO ECONÔMICA MEDIDA PROVISÓRIA Nº 168, DE 15.03.90. MEDIDAS COMPLEMENTARES - RESCISÃO DE CONTRATO DE TRABALHO - CONVERSÃO DE CRUZADOS NOVOS PARA CRUZEIROS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1641"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.641
 

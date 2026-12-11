@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2050"
+id: "bcb:carta-circular:2050"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2050"
 titulo: "Carta Circular Nº 2.050"
-data_publicacao: "1990-01-24"
+data: "1990-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os Valores Básicos de Custeio (VBC) para a lavoura de cacau, safra 1990 (primeiro semestre)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2050"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-01-24"
 ementa: "Divulga os Valores Básicos de Custeio (VBC) para a lavoura de cacau, safra 1990 (primeiro semestre)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2050"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.050
 

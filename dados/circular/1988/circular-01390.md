@@ -1,15 +1,20 @@
 ---
-id: "circular-1390"
+id: "bcb:circular:1390"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1390"
 titulo: "Circular Nº 1.390"
-data_publicacao: "1988-11-30"
+data: "1988-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "DISCIPLINA OPERACOES DIRETA OU INDIRETAMENTE VINCULADAS AS ATIVIDADES NO PAIS, DE EMPRESAS QUE SE VENHAM INSTALAR EM ZONAS DE PROCESSAMENTO DE EXPORTACOES, NOS TERMOS DO DECRETO-LEI 2452, DE 29/07/88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1390"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-11-30"
 ementa: "DISCIPLINA OPERACOES DIRETA OU INDIRETAMENTE VINCULADAS AS ATIVIDADES NO PAIS, DE EMPRESAS QUE SE VENHAM INSTALAR EM ZONAS DE PROCESSAMENTO DE EXPORTACOES, NOS TERMOS DO DECRETO-LEI 2452, DE 29/07/88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1390"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.390
 

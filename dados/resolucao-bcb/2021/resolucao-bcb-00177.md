@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-177"
+id: "bcb:resolucao-bcb:177"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "177"
 titulo: "Resolução BCB N° 177"
-data_publicacao: "2021-12-22"
+data: "2021-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova o Manual de Penalidades do Pix."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=177"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-22"
 ementa: "Aprova o Manual de Penalidades do Pix."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=177"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 177
 

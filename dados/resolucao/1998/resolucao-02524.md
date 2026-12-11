@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2524"
+id: "bcb:resolucao:2524"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2524"
 titulo: "Resolução Nº 2.524"
-data_publicacao: "1998-07-30"
+data: "1998-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece normas para declaração de porte e de transporte de moeda nacional e estrangeira."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2524"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-07-30"
 ementa: "Estabelece normas para declaração de porte e de transporte de moeda nacional e estrangeira."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2524"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.524
 

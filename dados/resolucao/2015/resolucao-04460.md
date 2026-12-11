@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4460"
+id: "bcb:resolucao:4460"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4460"
 titulo: "Resolução N° 4.460"
-data_publicacao: "2015-12-31"
+data: "2015-12-31"
 orgao: "Banco Central do Brasil"
+resumo: "Institui fator de ponderação incidente sobre os saldos das operações de crédito rural contratadas com recursos do direcionamento da poupança rural (MCR 6-4)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4460"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-31"
 ementa: "Institui fator de ponderação incidente sobre os saldos das operações de crédito rural contratadas com recursos do direcionamento da poupança rural (MCR 6-4)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4460"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.460
 

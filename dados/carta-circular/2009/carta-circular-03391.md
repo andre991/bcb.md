@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3391"
+id: "bcb:carta-circular:3391"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3391"
 titulo: "Carta Circular Nº 3.391"
-data_publicacao: "2009-03-31"
+data: "2009-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Cria subtítulos para registro da captação de depósitos a prazo com garantia especial proporcionada pelo Fundo Garantidor de Créditos (FGC), altera funções de títulos relativos a depósitos a prazo e remuneração de vendedor de imóvel e exclui subtítulo no Cosif."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3391"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-31"
 ementa: "Cria subtítulos para registro da captação de depósitos a prazo com garantia especial proporcionada pelo Fundo Garantidor de Créditos (FGC), altera funções de títulos relativos a depósitos a prazo e remuneração de vendedor de imóvel e exclui subtítulo no Cosif."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3391"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.391
 

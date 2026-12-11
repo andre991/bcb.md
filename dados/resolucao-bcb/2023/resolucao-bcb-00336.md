@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-336"
+id: "bcb:resolucao-bcb:336"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "336"
 titulo: "Resolução BCB N° 336"
-data_publicacao: "2023-08-18"
+data: "2023-08-18"
 orgao: "Banco Central do Brasil"
+resumo: "Institui os grupos de trabalho consultivo e executivo para acompanhamento e execução do concurso público do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=336"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-08-18"
 ementa: "Institui os grupos de trabalho consultivo e executivo para acompanhamento e execução do concurso público do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=336"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 336
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26456"
+id: "bcb:comunicado:26456"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26456"
 titulo: "Comunicado Nº 26.456"
-data_publicacao: "2014-09-17"
+data: "2014-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à constituição da Limine Trust Distribuidora de Títulos e Valores Mobiliários Ltda. e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26456"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-09-17"
 ementa: "Divulga Declaração de Propósito relativa à constituição da Limine Trust Distribuidora de Títulos e Valores Mobiliários Ltda. e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26456"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.456
 

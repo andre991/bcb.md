@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1238"
+id: "bcb:ato-do-presidente:1238"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1238"
 titulo: "Ato-Presi Nº 1.238"
-data_publicacao: "2012-10-19"
+data: "2012-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta intervenção no Banco BVA S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1238"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-10-19"
 ementa: "Decreta intervenção no Banco BVA S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1238"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato-Presi Nº 1.238
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2844"
+id: "bcb:carta-circular:2844"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2844"
 titulo: "Carta Circular Nº 2.844"
-data_publicacao: "1999-03-31"
+data: "1999-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera titulo contabil no COSIF, para o registro de adiantamento de recursos a terceiros pelos grupos de consorcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2844"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-31"
 ementa: "Altera titulo contabil no COSIF, para o registro de adiantamento de recursos a terceiros pelos grupos de consorcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2844"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.844
 

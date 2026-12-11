@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14380"
+id: "bcb:comunicado:14380"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14380"
 titulo: "COMUNICADO N. 014380"
-data_publicacao: "2006-04-12"
+data: "2006-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento de autorização para administrar grupo de consórcio da Planinveste Administração de Consórcios S/C Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14380"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-04-12"
 ementa: "Divulga Declaração de Propósito de cancelamento de autorização para administrar grupo de consórcio da Planinveste Administração de Consórcios S/C Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14380"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014380
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22319"
+id: "bcb:comunicado:22319"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22319"
 titulo: "Comunicado Nº 22.319"
-data_publicacao: "2012-04-18"
+data: "2012-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Daycoval S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22319"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-18"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Daycoval S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22319"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.319
 

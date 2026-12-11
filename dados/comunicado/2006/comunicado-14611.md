@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14611"
+id: "bcb:comunicado:14611"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14611"
 titulo: "COMUNICADO N. 014611"
-data_publicacao: "2006-06-16"
+data: "2006-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento de autorização para administrar grupo de consórcio da Autoplan Administradora de Consórcio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14611"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-06-16"
 ementa: "Divulga Declaração de Propósito de cancelamento de autorização para administrar grupo de consórcio da Autoplan Administradora de Consórcio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14611"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014611
 

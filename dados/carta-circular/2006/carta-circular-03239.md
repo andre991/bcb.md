@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3239"
+id: "bcb:carta-circular:3239"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3239"
 titulo: "Carta Circular Nº 3.239"
-data_publicacao: "2006-07-13"
+data: "2006-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga instruções sobre operações conjugadas a serem realizadas com as instituições credenciadas a operar com o Departamento de Operações do Mercado Aberto (Demab)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3239"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-07-13"
 ementa: "Divulga instruções sobre operações conjugadas a serem realizadas com as instituições credenciadas a operar com o Departamento de Operações do Mercado Aberto (Demab)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3239"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.239
 

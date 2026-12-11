@@ -1,15 +1,20 @@
 ---
-id: "circular-1024"
+id: "bcb:circular:1024"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1024"
 titulo: "Circular Nº 1.024"
-data_publicacao: "1986-04-16"
+data: "1986-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS INTERBANCARIOS - SOCIEDADES CORRETORAS E DISTRIBUIDORAS - INTERMEDIACAO EM OPERACOES DE DEPOSITO A PRAZO FIXO - REGISTRO NA CENTRAL DE CUSTODIA E DE LIQUIDACAO FINANCEIRA DE TITULOS (CETIP)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1024"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-04-16"
 ementa: "DEPOSITOS INTERBANCARIOS - SOCIEDADES CORRETORAS E DISTRIBUIDORAS - INTERMEDIACAO EM OPERACOES DE DEPOSITO A PRAZO FIXO - REGISTRO NA CENTRAL DE CUSTODIA E DE LIQUIDACAO FINANCEIRA DE TITULOS (CETIP)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1024"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.024
 

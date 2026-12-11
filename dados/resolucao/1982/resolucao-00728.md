@@ -1,15 +1,20 @@
 ---
-id: "resolucao-728"
+id: "bcb:resolucao:728"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "728"
 titulo: "Resolução Nº 728"
-data_publicacao: "1982-03-24"
+data: "1982-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUICOES FINANCEIRAS NACIONAIS - CRITERIOS PARA INSTALACAO NO EXTERIOR, DE DEPENDENCIAS DE BANCOS COMERCIAIS NACIONAIS AUTORIZADOS A OPERAR EM CAMBIO, BEM COMO DE SUA PARTICIPACAO E DA DOS BANCOS DE INVESTIMENTO NO CAPITAL DE ENTIDADES ESTRANGEIRAS. VER VOTO BCB 085/82."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=728"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-03-24"
 ementa: "INSTITUICOES FINANCEIRAS NACIONAIS - CRITERIOS PARA INSTALACAO NO EXTERIOR, DE DEPENDENCIAS DE BANCOS COMERCIAIS NACIONAIS AUTORIZADOS A OPERAR EM CAMBIO, BEM COMO DE SUA PARTICIPACAO E DA DOS BANCOS DE INVESTIMENTO NO CAPITAL DE ENTIDADES ESTRANGEIRAS. VER VOTO BCB 085/82."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=728"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 728
 

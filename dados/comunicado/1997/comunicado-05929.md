@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5929"
+id: "bcb:comunicado:5929"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5929"
 titulo: "COMUNICADO N. 005929"
-data_publicacao: "1997-12-01"
+data: "1997-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento dos inqueritos das empresas BANCO SHECK S.A., SHECK CTVM LTDA. e DIVI- SA FACTORING LTDA., e o levantamento da indisponibilidade de bens do con- trolador e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5929"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-01"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento dos inqueritos das empresas BANCO SHECK S.A., SHECK CTVM LTDA. e DIVI- SA FACTORING LTDA., e o levantamento da indisponibilidade de bens do con- trolador e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5929"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005929
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2996"
+id: "bcb:circular:2996"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2996"
 titulo: "Circular Nº 2.996"
-data_publicacao: "2000-08-10"
+data: "2000-08-10"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições para registro de investimentos brasileiros no exterior em Certificados de Depósito de Valores Mobiliários (\"Brazilian Depositary Receipts\" - BDRs), com lastro em valores mobiliários de emissão de companhias abertas, ou assemelhadas, com sede no exterior."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2996"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-08-10"
 ementa: "Estabelece condições para registro de investimentos brasileiros no exterior em Certificados de Depósito de Valores Mobiliários (\"Brazilian Depositary Receipts\" - BDRs), com lastro em valores mobiliários de emissão de companhias abertas, ou assemelhadas, com sede no exterior."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2996"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.996
 

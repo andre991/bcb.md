@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16282"
+id: "bcb:comunicado:16282"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16282"
 titulo: "COMUNICADO N. 016282"
-data_publicacao: "2007-11-20"
+data: "2007-11-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituições financeiras ou assemelhadas sediadas no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16282"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-11-20"
 ementa: "Divulga nome de representante de instituições financeiras ou assemelhadas sediadas no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16282"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016282
 

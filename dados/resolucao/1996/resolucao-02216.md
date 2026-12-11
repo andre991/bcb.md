@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2216"
+id: "bcb:resolucao:2216"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2216"
 titulo: "Resolução Nº 2.216"
-data_publicacao: "1996-11-29"
+data: "1996-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Permite o financiamento de valor de faturas de cartões de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2216"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-11-29"
 ementa: "Permite o financiamento de valor de faturas de cartões de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2216"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.216
 

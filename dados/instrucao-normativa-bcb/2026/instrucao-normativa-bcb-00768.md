@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-768"
+id: "bcb:instrucao-normativa-bcb:768"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "768"
 titulo: "Instrução Normativa BCB N° 768"
-data_publicacao: "2026-08-13"
+data: "2026-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 715, de 6 de março de 2026, a Instrução Normativa BCB nº 555, de 2 de dezembro de 2024, e a Instrução Normativa BCB nº 557, de 2 de dezembro de 2024, para divulgar esclarecimentos acerca da dedução da exigibilidade de recolhimento compulsório sobre recursos à vista e sobre recursos a prazo, de que trata a Resolução BCB nº 551, de 3 de março de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=768"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-08-13"
 ementa: "Altera a Instrução Normativa BCB nº 715, de 6 de março de 2026, a Instrução Normativa BCB nº 555, de 2 de dezembro de 2024, e a Instrução Normativa BCB nº 557, de 2 de dezembro de 2024, para divulgar esclarecimentos acerca da dedução da exigibilidade de recolhimento compulsório sobre recursos à vista e sobre recursos a prazo, de que trata a Resolução BCB nº 551, de 3 de março de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=768"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 768
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-6"
+id: "bcb:resolucao-bcb:6"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "6"
 titulo: "Resolução BCB N° 6"
-data_publicacao: "2020-08-12"
+data: "2020-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os critérios e os procedimentos para reconhecimento e registro contábil dos componentes do ativo imobilizado de uso pelas administradoras de consórcio, pelas instituições de pagamento, pelas sociedades corretoras de títulos e valores mobiliários, pelas sociedades distribuidoras de títulos e valores mobiliários e pelas sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=6"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-12"
 ementa: "Dispõe sobre os critérios e os procedimentos para reconhecimento e registro contábil dos componentes do ativo imobilizado de uso pelas administradoras de consórcio, pelas instituições de pagamento, pelas sociedades corretoras de títulos e valores mobiliários, pelas sociedades distribuidoras de títulos e valores mobiliários e pelas sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=6"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 6
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2517"
+id: "bcb:circular:2517"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2517"
 titulo: "Circular Nº 2.517"
-data_publicacao: "1994-12-09"
+data: "1994-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe acerca da aplicação de recursos dos Fundos de Investimento em \"Commodities\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2517"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-09"
 ementa: "Dispõe acerca da aplicação de recursos dos Fundos de Investimento em \"Commodities\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2517"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.517
 

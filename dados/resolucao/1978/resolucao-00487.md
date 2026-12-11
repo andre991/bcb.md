@@ -1,15 +1,20 @@
 ---
-id: "resolucao-487"
+id: "bcb:resolucao:487"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "487"
 titulo: "Resolução Nº 487"
-data_publicacao: "1978-07-19"
+data: "1978-07-19"
 orgao: "Banco Central do Brasil"
+resumo: "Facultar aos Bancos de Investimento, Sociedades de Arrendamento Mercantil, Sociedades Corretoras e Sociedades Distribuidoras substituírem, na sua escrituração, o livro \"Diário\" pelo de \"Balancetes Diários e Balanços\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=487"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-07-19"
 ementa: "Facultar aos Bancos de Investimento, Sociedades de Arrendamento Mercantil, Sociedades Corretoras e Sociedades Distribuidoras substituírem, na sua escrituração, o livro \"Diário\" pelo de \"Balancetes Diários e Balanços\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=487"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 487
 

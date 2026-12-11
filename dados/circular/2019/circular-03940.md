@@ -1,15 +1,20 @@
 ---
-id: "circular-3940"
+id: "bcb:circular:3940"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3940"
 titulo: "Circular N° 3.940"
-data_publicacao: "2019-04-17"
+data: "2019-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o registro de responsáveis no sistema de Informações sobre Entidades de Interesse do Banco Central do Brasil (Unicad) pela remessa de informações e pelas operações de meio circulante e altera a Circular nº 3.538, de 1º de junho de 2011."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3940"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-17"
 ementa: "Dispõe sobre o registro de responsáveis no sistema de Informações sobre Entidades de Interesse do Banco Central do Brasil (Unicad) pela remessa de informações e pelas operações de meio circulante e altera a Circular nº 3.538, de 1º de junho de 2011."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3940"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.940
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18605"
+id: "bcb:comunicado:18605"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18605"
 titulo: "COMUNICADO N. 018605"
-data_publicacao: "2009-06-19"
+data: "2009-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Golden Corretora de Câmbio Ltda. e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18605"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-19"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Golden Corretora de Câmbio Ltda. e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18605"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018605
 

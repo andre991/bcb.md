@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1575"
+id: "bcb:resolucao:1575"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1575"
 titulo: "Resolução Nº 1.575"
-data_publicacao: "1989-02-02"
+data: "1989-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "ATUALIZACAO MONETARIA DO PRECO DO TRIGO E TRITICALE, PARA EFEITO DE AQUISICAO DO REMANESCENTE DA SAFRA 1988."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1575"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-02-02"
 ementa: "ATUALIZACAO MONETARIA DO PRECO DO TRIGO E TRITICALE, PARA EFEITO DE AQUISICAO DO REMANESCENTE DA SAFRA 1988."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1575"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.575
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5120"
+id: "bcb:resolucao-cmn:5120"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5120"
 titulo: "Resolução CMN N° 5.120"
-data_publicacao: "2024-02-07"
+data: "2024-02-07"
 orgao: "Conselho Monetário Nacional"
+resumo: "Institui linha emergencial de crédito rural de custeio pecuário e autoriza a renegociação de operações de crédito rural de custeio e investimento para agricultores familiares e produtores rurais cujos empreendimentos tenham sido prejudicados em decorrência da seca ou estiagem em municípios da área de atuação da Superintendência de Desenvolvimento do Nordeste (Sudene), com decretação de situação de emergência ou estado de calamidade pública reconhecidos pelo Poder Executivo Federal."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5120"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-02-07"
 ementa: "Institui linha emergencial de crédito rural de custeio pecuário e autoriza a renegociação de operações de crédito rural de custeio e investimento para agricultores familiares e produtores rurais cujos empreendimentos tenham sido prejudicados em decorrência da seca ou estiagem em municípios da área de atuação da Superintendência de Desenvolvimento do Nordeste (Sudene), com decretação de situação de emergência ou estado de calamidade pública reconhecidos pelo Poder Executivo Federal."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5120"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.120
 

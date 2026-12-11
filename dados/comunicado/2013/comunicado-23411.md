@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23411"
+id: "bcb:comunicado:23411"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23411"
 titulo: "Comunicado Nº 23.411"
-data_publicacao: "2013-01-25"
+data: "2013-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Deutsche Bank S.A. - Banco Alemão"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23411"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-25"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Deutsche Bank S.A. - Banco Alemão"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23411"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.411
 

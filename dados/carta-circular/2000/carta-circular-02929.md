@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2929"
+id: "bcb:carta-circular:2929"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2929"
 titulo: "Carta Circular Nº 2.929"
-data_publicacao: "2000-08-04"
+data: "2000-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da avaliacao da carteira de fundos de investimento a valor de mercado."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2929"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-08-04"
 ementa: "Esclarece acerca da avaliacao da carteira de fundos de investimento a valor de mercado."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2929"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.929
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-180"
+id: "bcb:ato-do-presidente:180"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "180"
 titulo: "ATO-PRESI N. 000180"
-data_publicacao: "1995-01-09"
+data: "1995-01-09"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. JEZUINO BATISTA FILHO das funcoes de liquidante da REALCAR ADMINISTRADORA DE CONSORCIO LTDA. - Em Liquidacao Extrajudicial, com sede na cidade de Lins (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=180"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-09"
 ementa: "I - dispensar o Sr. JEZUINO BATISTA FILHO das funcoes de liquidante da REALCAR ADMINISTRADORA DE CONSORCIO LTDA. - Em Liquidacao Extrajudicial, com sede na cidade de Lins (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=180"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000180
 

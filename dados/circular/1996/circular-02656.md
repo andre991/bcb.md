@@ -1,15 +1,20 @@
 ---
-id: "circular-2656"
+id: "bcb:circular:2656"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2656"
 titulo: "Circular Nº 2.656"
-data_publicacao: "1996-01-17"
+data: "1996-01-17"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta as disposições da Resolução nº 2.218, de 05.12.95, que limita as operações de crédito por Antecipação de Receita Orçamentária - ARO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2656"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-17"
 ementa: "Regulamenta as disposições da Resolução nº 2.218, de 05.12.95, que limita as operações de crédito por Antecipação de Receita Orçamentária - ARO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2656"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.656
 

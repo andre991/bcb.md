@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37505"
+id: "bcb:comunicado:37505"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37505"
 titulo: "Comunicado N° 37.505"
-data_publicacao: "2021-08-09"
+data: "2021-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a elevação, no ambiente de produção, da versão mínima à TLS v1.2 para acesso às aplicações web e webservices do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37505"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-08-09"
 ementa: "Comunica a elevação, no ambiente de produção, da versão mínima à TLS v1.2 para acesso às aplicações web e webservices do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37505"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.505
 

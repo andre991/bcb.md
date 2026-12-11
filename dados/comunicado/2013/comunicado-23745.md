@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23745"
+id: "bcb:comunicado:23745"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23745"
 titulo: "Comunicado Nº 23.745"
-data_publicacao: "2013-04-10"
+data: "2013-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Credit Suisse (Brasil) Distribuidora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23745"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-10"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Credit Suisse (Brasil) Distribuidora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23745"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.745
 

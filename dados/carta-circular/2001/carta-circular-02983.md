@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2983"
+id: "bcb:carta-circular:2983"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2983"
 titulo: "Carta Circular Nº 2.983"
-data_publicacao: "2001-10-11"
+data: "2001-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da abrangência do conceito de empresas contido na Resolução 2.707, de 2000, que dispõe sobre a contratação de correspondentes no País"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2983"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-10-11"
 ementa: "Esclarece acerca da abrangência do conceito de empresas contido na Resolução 2.707, de 2000, que dispõe sobre a contratação de correspondentes no País"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2983"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.983
 

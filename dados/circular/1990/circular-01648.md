@@ -1,15 +1,20 @@
 ---
-id: "circular-1648"
+id: "bcb:circular:1648"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1648"
 titulo: "Circular Nº 1.648"
-data_publicacao: "1990-04-03"
+data: "1990-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZAÇÃO ECONÔMICA PORTARIA Nº 072, DE 29.03.90 - MEDIDAS COMPLEMENTARES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1648"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-03"
 ementa: "PLANO DE ESTABILIZAÇÃO ECONÔMICA PORTARIA Nº 072, DE 29.03.90 - MEDIDAS COMPLEMENTARES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1648"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.648
 

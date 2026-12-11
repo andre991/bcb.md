@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14306"
+id: "bcb:comunicado:14306"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14306"
 titulo: "COMUNICADO N. 014306"
-data_publicacao: "2006-03-22"
+data: "2006-03-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Time Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14306"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-22"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Time Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14306"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014306
 

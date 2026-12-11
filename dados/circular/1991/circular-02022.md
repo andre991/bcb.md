@@ -1,15 +1,20 @@
 ---
-id: "circular-2022"
+id: "bcb:circular:2022"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2022"
 titulo: "Circular Nº 2.022"
-data_publicacao: "1991-08-22"
+data: "1991-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDOS DE APLICACOES DE CURTO PRAZO - CONDICOES PARA A CONVERSAO EM CRUZEIROS DOS RECURSOS EM CRUZADOS NOVOS CORRESPONDENTES AS QUOTAS DOS CITADOS FUNDOS EMITIDAS SOB A FORMA AO PORTADOR RECOLHIDOS AO BANCO CENTRAL NOS TERMOS DA RESOLUCAO 1711, DE 29/05/90 E DAS CIRCULARES 1743, DE 29/05/90 E 1750, DE 06/06/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2022"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-22"
 ementa: "FUNDOS DE APLICACOES DE CURTO PRAZO - CONDICOES PARA A CONVERSAO EM CRUZEIROS DOS RECURSOS EM CRUZADOS NOVOS CORRESPONDENTES AS QUOTAS DOS CITADOS FUNDOS EMITIDAS SOB A FORMA AO PORTADOR RECOLHIDOS AO BANCO CENTRAL NOS TERMOS DA RESOLUCAO 1711, DE 29/05/90 E DAS CIRCULARES 1743, DE 29/05/90 E 1750, DE 06/06/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2022"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.022
 

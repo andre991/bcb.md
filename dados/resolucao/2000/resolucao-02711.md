@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2711"
+id: "bcb:resolucao:2711"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2711"
 titulo: "Resolução Nº 2.711"
-data_publicacao: "2000-03-30"
+data: "2000-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de Empréstimos do Governo Federal Sem Opção de Venda (EGF/SOV) para a safra de inverno e para caroço de algodão."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2711"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-03-30"
 ementa: "Dispõe sobre concessão de Empréstimos do Governo Federal Sem Opção de Venda (EGF/SOV) para a safra de inverno e para caroço de algodão."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2711"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.711
 

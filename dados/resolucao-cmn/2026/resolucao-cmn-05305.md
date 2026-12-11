@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5305"
+id: "bcb:resolucao-cmn:5305"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5305"
 titulo: "Resolução CMN N° 5.305"
-data_publicacao: "2026-05-20"
+data: "2026-05-20"
 orgao: "Conselho Monetário Nacional"
+resumo: "Estabelece as condições para a concessão de financiamentos destinados a capital de giro a prestadores de serviços aéreos regulares, na forma do art. 21 da Medida Provisória nº 1.349, de 7 de abril de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5305"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-05-20"
 ementa: "Estabelece as condições para a concessão de financiamentos destinados a capital de giro a prestadores de serviços aéreos regulares, na forma do art. 21 da Medida Provisória nº 1.349, de 7 de abril de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5305"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.305
 

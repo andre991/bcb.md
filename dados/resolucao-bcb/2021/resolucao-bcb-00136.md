@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-136"
+id: "bcb:resolucao-bcb:136"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "136"
 titulo: "Resolução BCB N° 136"
-data_publicacao: "2021-09-02"
+data: "2021-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 19, de 1º de outubro de 2020, que dispõe sobre a cobrança de tarifas de clientes pela prestação de serviços no âmbito do arranjo de pagamentos instantâneos instituído pelo Banco Central do Brasil (Pix) e pela prestação do serviço de iniciação de transação de pagamento no âmbito de arranjos de pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=136"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-02"
 ementa: "Altera a Resolução BCB nº 19, de 1º de outubro de 2020, que dispõe sobre a cobrança de tarifas de clientes pela prestação de serviços no âmbito do arranjo de pagamentos instantâneos instituído pelo Banco Central do Brasil (Pix) e pela prestação do serviço de iniciação de transação de pagamento no âmbito de arranjos de pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=136"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 136
 

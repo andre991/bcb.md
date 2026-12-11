@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4576"
+id: "bcb:resolucao:4576"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4576"
 titulo: "Resolução N° 4.576"
-data_publicacao: "2017-06-07"
+data: "2017-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta normas gerais do crédito rural a partir de 1º de julho de 2017."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4576"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-06-07"
 ementa: "Ajusta normas gerais do crédito rural a partir de 1º de julho de 2017."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4576"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.576
 

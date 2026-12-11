@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17133"
+id: "bcb:comunicado:17133"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17133"
 titulo: "COMUNICADO N. 017133"
-data_publicacao: "2008-07-18"
+data: "2008-07-18"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica os procedimentos para acesso à tela inicial do Sistema Gerenciador de Séries Temporais (SGS), os códigos e os nomes das séries para consulta aos parâmetros utilizados nos cálculos da parcela referente ao risco das operações sujeitas à variação de taxas de juros PJUR, de que trata a Resolução nº 3.490, de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17133"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-18"
 ementa: "Comunica os procedimentos para acesso à tela inicial do Sistema Gerenciador de Séries Temporais (SGS), os códigos e os nomes das séries para consulta aos parâmetros utilizados nos cálculos da parcela referente ao risco das operações sujeitas à variação de taxas de juros PJUR, de que trata a Resolução nº 3.490, de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17133"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017133
 

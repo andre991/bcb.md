@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40363"
+id: "bcb:comunicado:40363"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40363"
 titulo: "Comunicado N° 40.363"
-data_publicacao: "2023-07-04"
+data: "2023-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 1, 2 e 3 de julho de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40363"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-07-04"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 1, 2 e 3 de julho de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40363"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.363
 

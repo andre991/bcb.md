@@ -1,15 +1,20 @@
 ---
-id: "circular-1296"
+id: "bcb:circular:1296"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1296"
 titulo: "Circular Nº 1.296"
-data_publicacao: "1988-02-29"
+data: "1988-02-29"
 orgao: "Banco Central do Brasil"
+resumo: "OTN - OBRIGACOES DO TESOURO NACIONAL - DIVULGACAO DO VALOR NOMINAL MENSAL - MARCO DE 1988 - ITEM V DA RESOLUCAO 1338, DE 15/06/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1296"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-02-29"
 ementa: "OTN - OBRIGACOES DO TESOURO NACIONAL - DIVULGACAO DO VALOR NOMINAL MENSAL - MARCO DE 1988 - ITEM V DA RESOLUCAO 1338, DE 15/06/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1296"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.296
 

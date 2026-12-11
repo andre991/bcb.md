@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41841"
+id: "bcb:comunicado:41841"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41841"
 titulo: "Comunicado N° 41.841"
-data_publicacao: "2024-07-09"
+data: "2024-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a liberação, em ambiente de homologação, da remessa dos documentos de código 4010 - Balancete Patrimonial Analítico e 4060 - Balancete Analítico do Conglomerado Prudencial, de que tratam, respectivamente, as Instruções Normativas BCB ns. 195, de 9 de dezembro de 2021, e 210, de 21 de dezembro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41841"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-07-09"
 ementa: "Comunica a liberação, em ambiente de homologação, da remessa dos documentos de código 4010 - Balancete Patrimonial Analítico e 4060 - Balancete Analítico do Conglomerado Prudencial, de que tratam, respectivamente, as Instruções Normativas BCB ns. 195, de 9 de dezembro de 2021, e 210, de 21 de dezembro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41841"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.841
 

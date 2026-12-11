@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1245"
+id: "bcb:resolucao:1245"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1245"
 titulo: "Resolução Nº 1.245"
-data_publicacao: "1987-01-09"
+data: "1987-01-09"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ESTABELECE VALORES BASICOS PARA FINANCIAMENTO DO CUSTEIO AGRICOLA DE DIVERSOS PRODUTOS PARA AS REGIOES NORTE E NORDESTE, FIXANDO O LIMITE DE FINANCIAMENTO EM 100%A PARA O TERRITORIO FEDERAL DE RORAIMA (ARROZ IRRIGADO, ARROZ DE SEQUEIRO, FEIJAO, MILHO, SORGO, GERGELIM, MAMONA, ALGODAO, AMENDOIM E MANDIOCA) E ESTADO DO PARA, EXCLUSIVAMENTE PARA ALGODAO HERBACEO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1245"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-01-09"
 ementa: "CREDITO RURAL - ESTABELECE VALORES BASICOS PARA FINANCIAMENTO DO CUSTEIO AGRICOLA DE DIVERSOS PRODUTOS PARA AS REGIOES NORTE E NORDESTE, FIXANDO O LIMITE DE FINANCIAMENTO EM 100%A PARA O TERRITORIO FEDERAL DE RORAIMA (ARROZ IRRIGADO, ARROZ DE SEQUEIRO, FEIJAO, MILHO, SORGO, GERGELIM, MAMONA, ALGODAO, AMENDOIM E MANDIOCA) E ESTADO DO PARA, EXCLUSIVAMENTE PARA ALGODAO HERBACEO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1245"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.245
 

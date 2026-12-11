@@ -1,15 +1,20 @@
 ---
-id: "circular-3630"
+id: "bcb:circular:3630"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3630"
 titulo: "Circular Nº 3.630"
-data_publicacao: "2013-02-19"
+data: "2013-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa as instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil da elaboração e remessa do documento Informações Financeiras Trimestrais (IFT)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3630"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-02-19"
 ementa: "Dispensa as instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil da elaboração e remessa do documento Informações Financeiras Trimestrais (IFT)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3630"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.630
 

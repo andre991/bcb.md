@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3333"
+id: "bcb:carta-circular:3333"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3333"
 titulo: "Carta Circular Nº 3.333"
-data_publicacao: "2008-07-30"
+data: "2008-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "Cria títulos contábeis no Cosif para o registro contábil de despesas de Letras de Crédito do Agronegócio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3333"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-30"
 ementa: "Cria títulos contábeis no Cosif para o registro contábil de despesas de Letras de Crédito do Agronegócio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3333"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.333
 

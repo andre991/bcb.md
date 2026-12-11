@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28706"
+id: "bcb:comunicado:28706"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28706"
 titulo: "Comunicado N° 28.706"
-data_publicacao: "2015-11-10"
+data: "2015-11-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 07, 08 e 09 de novembro de 2015"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28706"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-11-10"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 07, 08 e 09 de novembro de 2015"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28706"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.706
 

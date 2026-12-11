@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4699"
+id: "bcb:resolucao:4699"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4699"
 titulo: "Resolução N° 4.699"
-data_publicacao: "2018-11-27"
+data: "2018-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a obrigatoriedade de apuração e de divulgação do custo efetivo total nas operações de crédito rural (CETCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4699"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-11-27"
 ementa: "Dispõe sobre a obrigatoriedade de apuração e de divulgação do custo efetivo total nas operações de crédito rural (CETCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4699"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.699
 

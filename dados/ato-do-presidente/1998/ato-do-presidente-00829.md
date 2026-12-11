@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-829"
+id: "bcb:ato-do-presidente:829"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "829"
 titulo: "ATO-PRESI N. 000829"
-data_publicacao: "1998-09-03"
+data: "1998-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudicial a que foi submetido, pelo Ato PRESI N. 423, de 05.12.95, publicado no Diario Oficial da Uniao de 06.12.95, o BANCO INVESTCORP S.A. (CGC n. 76.642.859/0001-66), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=829"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-09-03"
 ementa: "I - declarar cessada a liquidacao extrajudicial a que foi submetido, pelo Ato PRESI N. 423, de 05.12.95, publicado no Diario Oficial da Uniao de 06.12.95, o BANCO INVESTCORP S.A. (CGC n. 76.642.859/0001-66), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=829"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000829
 

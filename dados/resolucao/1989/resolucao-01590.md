@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1590"
+id: "bcb:resolucao:1590"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1590"
 titulo: "Resolução Nº 1.590"
-data_publicacao: "1989-03-29"
+data: "1989-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "CAMBIO DE EXPORTACAO - DETERMINA AO BANCO CENTRAL QUE O VALOR EM MOEDA NACIONAL DO ENCARGO FINANCEIRO DE QUE TRATA A LEI 7738, DE 09/03/89, SEJA LEVADO A DEBITO DA CONTA \"RESERVAS BANCARIAS\" DO ESTABELECIMENTO COMPRADOR DA MOEDA ESTRANGEIRA, NO SEGUNDO DIA UTIL SUBSEQUENTE AO DO CANCELAMENTO OU BAIXA DO CONTRATO DE CAMBIO DE EXPORTACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1590"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-03-29"
 ementa: "CAMBIO DE EXPORTACAO - DETERMINA AO BANCO CENTRAL QUE O VALOR EM MOEDA NACIONAL DO ENCARGO FINANCEIRO DE QUE TRATA A LEI 7738, DE 09/03/89, SEJA LEVADO A DEBITO DA CONTA \"RESERVAS BANCARIAS\" DO ESTABELECIMENTO COMPRADOR DA MOEDA ESTRANGEIRA, NO SEGUNDO DIA UTIL SUBSEQUENTE AO DO CANCELAMENTO OU BAIXA DO CONTRATO DE CAMBIO DE EXPORTACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1590"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.590
 

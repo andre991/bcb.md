@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44494"
+id: "bcb:comunicado:44494"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44494"
 titulo: "Comunicado N° 44.494"
-data_publicacao: "2026-01-07"
+data: "2026-01-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44494"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-01-07"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44494"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.494
 

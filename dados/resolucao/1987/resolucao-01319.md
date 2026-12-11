@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1319"
+id: "bcb:resolucao:1319"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1319"
 titulo: "Resolução Nº 1.319"
-data_publicacao: "1987-05-13"
+data: "1987-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ADENDO AO VOTO CMN 054/87 - PROPOE REAJUSTE DOS VALORES BASICOS DE CUSTEIO (VBC) DAS LAVOURAS DE ALHO NOBRE E ALHO COMUN, SAFRA 1987, CONFORME DOCUMENTO ANEXO, PERMENECENDO EM VIGOR AS DEMAIS CONDICOES DIVULGADAS PELA CIRCULAR 1139, DE 11/03/87 - ESCLARECE QUE AS PARCELAS JA CONTRATADAS E AINDA NAO LIBERADAS DEVEM SER CORRIGIDAS DE ACORDO COM O NOVO VBC. VER VOTO CMN 054/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1319"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-05-13"
 ementa: "CREDITO RURAL - ADENDO AO VOTO CMN 054/87 - PROPOE REAJUSTE DOS VALORES BASICOS DE CUSTEIO (VBC) DAS LAVOURAS DE ALHO NOBRE E ALHO COMUN, SAFRA 1987, CONFORME DOCUMENTO ANEXO, PERMENECENDO EM VIGOR AS DEMAIS CONDICOES DIVULGADAS PELA CIRCULAR 1139, DE 11/03/87 - ESCLARECE QUE AS PARCELAS JA CONTRATADAS E AINDA NAO LIBERADAS DEVEM SER CORRIGIDAS DE ACORDO COM O NOVO VBC. VER VOTO CMN 054/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1319"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.319
 

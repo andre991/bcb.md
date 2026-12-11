@@ -1,15 +1,20 @@
 ---
-id: "circular-1816"
+id: "bcb:circular:1816"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1816"
 titulo: "Circular Nº 1.816"
-data_publicacao: "1990-09-18"
+data: "1990-09-18"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERACAO NO DEMONSTRATIVO PARA APURACAO DO LIMITE DE DEFICIENCIA EM CRUZADOS NOVOS, DE QUE TRATAM AS CIRCULARES 1663, DE 11/04/90, 1687, DE 20/04/90, 1724, DE 10/05/90, 1736, DE 24/0590, 1759, DE 15/06/90 E 1814, DE 14/09/90 E OUTROS DISPOSITIVOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1816"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-18"
 ementa: "ALTERACAO NO DEMONSTRATIVO PARA APURACAO DO LIMITE DE DEFICIENCIA EM CRUZADOS NOVOS, DE QUE TRATAM AS CIRCULARES 1663, DE 11/04/90, 1687, DE 20/04/90, 1724, DE 10/05/90, 1736, DE 24/0590, 1759, DE 15/06/90 E 1814, DE 14/09/90 E OUTROS DISPOSITIVOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1816"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.816
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5666"
+id: "bcb:comunicado:5666"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5666"
 titulo: "COMUNICADO N. 005666"
-data_publicacao: "1997-06-11"
+data: "1997-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece procedimentos relativos ao recolhimento compulsorio previsto na Circular n. 2.511, de 02.12.94."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5666"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-11"
 ementa: "Esclarece procedimentos relativos ao recolhimento compulsorio previsto na Circular n. 2.511, de 02.12.94."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5666"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005666
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4645"
+id: "bcb:resolucao:4645"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4645"
 titulo: "Resolução N° 4.645"
-data_publicacao: "2018-03-16"
+data: "2018-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "Define metodologia para cálculo da Taxa de Juros de Longo Prazo (TJLP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4645"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-16"
 ementa: "Define metodologia para cálculo da Taxa de Juros de Longo Prazo (TJLP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4645"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.645
 

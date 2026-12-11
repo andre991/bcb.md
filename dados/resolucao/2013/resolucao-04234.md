@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4234"
+id: "bcb:resolucao:4234"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4234"
 titulo: "Resolução Nº 4.234"
-data_publicacao: "2013-06-18"
+data: "2013-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece regras para captação de recursos via Depósito Interfinanceiro Vinculado ao Crédito Rural (DIR) pelas cooperativas de crédito, define fatores de ponderação para fins de cumprimento da exigibilidade e das subexigibilidades de aplicação dos recursos obrigatórios (MCR 6-2), altera as normas relativas às aplicações em Crédito Rural lastreadas com recursos livres das instituições financeiras (MCR 6-3) e introduz ajustes no Capítulo 6 do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4234"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-18"
 ementa: "Estabelece regras para captação de recursos via Depósito Interfinanceiro Vinculado ao Crédito Rural (DIR) pelas cooperativas de crédito, define fatores de ponderação para fins de cumprimento da exigibilidade e das subexigibilidades de aplicação dos recursos obrigatórios (MCR 6-2), altera as normas relativas às aplicações em Crédito Rural lastreadas com recursos livres das instituições financeiras (MCR 6-3) e introduz ajustes no Capítulo 6 do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4234"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.234
 

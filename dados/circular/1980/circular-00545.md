@@ -1,15 +1,20 @@
 ---
-id: "circular-545"
+id: "bcb:circular:545"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "545"
 titulo: "Circular Nº 545"
-data_publicacao: "1980-06-18"
+data: "1980-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas operacionais para as instituições financeiras, relativamente às suas aplicações em títulos mobiliários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=545"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-06-18"
 ementa: "Baixa normas operacionais para as instituições financeiras, relativamente às suas aplicações em títulos mobiliários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=545"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 545
 

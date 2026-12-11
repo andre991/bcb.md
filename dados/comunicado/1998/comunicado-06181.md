@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6181"
+id: "bcb:comunicado:6181"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6181"
 titulo: "COMUNICADO N. 006181"
-data_publicacao: "1998-05-21"
+data: "1998-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "Designa substituto de Liquidante, por motivo de afastamento tempora- rio do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6181"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-05-21"
 ementa: "Designa substituto de Liquidante, por motivo de afastamento tempora- rio do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6181"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006181
 

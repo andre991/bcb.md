@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4589"
+id: "bcb:comunicado:4589"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4589"
 titulo: "COMUNICADO N. 004589"
-data_publicacao: "1995-05-17"
+data: "1995-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial - TR relativa ao dia 16 de maio de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4589"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-17"
 ementa: "Divulga a taxa referencial - TR relativa ao dia 16 de maio de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4589"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004589
 

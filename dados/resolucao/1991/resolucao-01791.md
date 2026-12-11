@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1791"
+id: "bcb:resolucao:1791"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1791"
 titulo: "Resolução Nº 1.791"
-data_publicacao: "1991-02-26"
+data: "1991-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "REVOGA DECISÃO QUE DETERMINA A EXTINÇÃO DOS FUNDOS MÚTUOS DE RENDA FIXA A PARTIR DE 1º.03.91 E AUTORIZA A CONSTITUIÇÃO DE FUNDOS DE INVESTIMENTO EM QUOTAS DE FUNDOS DE APLICAÇÃO FINANCEIRA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1791"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-26"
 ementa: "REVOGA DECISÃO QUE DETERMINA A EXTINÇÃO DOS FUNDOS MÚTUOS DE RENDA FIXA A PARTIR DE 1º.03.91 E AUTORIZA A CONSTITUIÇÃO DE FUNDOS DE INVESTIMENTO EM QUOTAS DE FUNDOS DE APLICAÇÃO FINANCEIRA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1791"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.791
 

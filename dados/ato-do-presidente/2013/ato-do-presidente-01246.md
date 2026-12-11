@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1246"
+id: "bcb:ato-do-presidente:1246"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1246"
 titulo: "Ato do Presidente Nº 1.246"
-data_publicacao: "2013-06-05"
+data: "2013-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga a duração do regime de intervenção a que está submetida a Cooperativa de Crédito Rural do Litoral Vale do Itajaí e Norte Catarinense (Credialves)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1246"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-05"
 ementa: "Prorroga a duração do regime de intervenção a que está submetida a Cooperativa de Crédito Rural do Litoral Vale do Itajaí e Norte Catarinense (Credialves)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1246"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente Nº 1.246
 

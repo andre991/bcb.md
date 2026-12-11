@@ -1,15 +1,20 @@
 ---
-id: "circular-4"
+id: "bcb:circular:4"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "4"
 titulo: "Circular Nº 4"
-data_publicacao: "1965-06-21"
+data: "1965-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a colocação à venda de letras do Tesouro Nacional, de propriedade do Banco Central."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1965-06-21"
 ementa: "Comunica a colocação à venda de letras do Tesouro Nacional, de propriedade do Banco Central."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 4
 

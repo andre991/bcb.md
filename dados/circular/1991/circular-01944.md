@@ -1,15 +1,20 @@
 ---
-id: "circular-1944"
+id: "bcb:circular:1944"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1944"
 titulo: "Circular Nº 1.944"
-data_publicacao: "1991-04-18"
+data: "1991-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta a emissão de Títulos de Desenvolvimento Econômico - TDE, de que trata o art. 31 da Lei nº 8.177, de 1º.3.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1944"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-18"
 ementa: "Regulamenta a emissão de Títulos de Desenvolvimento Econômico - TDE, de que trata o art. 31 da Lei nº 8.177, de 1º.3.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1944"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.944
 

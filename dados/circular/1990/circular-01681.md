@@ -1,15 +1,20 @@
 ---
-id: "circular-1681"
+id: "bcb:circular:1681"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1681"
 titulo: "Circular Nº 1.681"
-data_publicacao: "1990-04-19"
+data: "1990-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - LINHA ESPECIAL DE CREDITO DESTINADA A FINANCIAMENTOS PARA A PRODUCAO DE IMOVEIS. DILACAO DO PRAZO PARA ENTREGA DO DEMONSTRATIVO CONTENDO O CRONOGRAMA DE LIBERACAO DE QUE TRATA O PARAGRAFO UNICO DO ARTIGO PRIMEIRO DA CIRCULAR 1669, DE 11/04/90 - DEFINICAO E CRITERIOS PARA APURACAO DA TAXA MEDIA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1681"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-19"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - LINHA ESPECIAL DE CREDITO DESTINADA A FINANCIAMENTOS PARA A PRODUCAO DE IMOVEIS. DILACAO DO PRAZO PARA ENTREGA DO DEMONSTRATIVO CONTENDO O CRONOGRAMA DE LIBERACAO DE QUE TRATA O PARAGRAFO UNICO DO ARTIGO PRIMEIRO DA CIRCULAR 1669, DE 11/04/90 - DEFINICAO E CRITERIOS PARA APURACAO DA TAXA MEDIA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1681"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.681
 

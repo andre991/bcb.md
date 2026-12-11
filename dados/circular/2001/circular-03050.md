@@ -1,15 +1,20 @@
 ---
-id: "circular-3050"
+id: "bcb:circular:3050"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3050"
 titulo: "Circular Nº 3.050"
-data_publicacao: "2001-08-02"
+data: "2001-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Cria novo motivo de devolução de cheques pelo Serviço de Compensação de Cheques e Outros Papéis (SCCOP)"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3050"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-02"
 ementa: "Cria novo motivo de devolução de cheques pelo Serviço de Compensação de Cheques e Outros Papéis (SCCOP)"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3050"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.050
 

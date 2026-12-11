@@ -1,15 +1,20 @@
 ---
-id: "circular-1550"
+id: "bcb:circular:1550"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1550"
 titulo: "Circular Nº 1.550"
-data_publicacao: "1989-12-01"
+data: "1989-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera Circular nº 1.392/1988, que dispõe sobre o credenciamento de instituições financeiras para operação no sistema de aplicação de recursos do Finex, referente à equalização de taxas de financiamento a exportação de bens e serviços."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1550"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-12-01"
 ementa: "Altera Circular nº 1.392/1988, que dispõe sobre o credenciamento de instituições financeiras para operação no sistema de aplicação de recursos do Finex, referente à equalização de taxas de financiamento a exportação de bens e serviços."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1550"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.550
 

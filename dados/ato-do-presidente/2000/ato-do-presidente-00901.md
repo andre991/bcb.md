@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-901"
+id: "bcb:ato-do-presidente:901"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "901"
 titulo: "ATO-PRESI N. 000901"
-data_publicacao: "2000-08-24"
+data: "2000-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada, a partir desta data, a liquidacao extra- judicial a que foi submetida, pelo Ato PRESI N. 677, de 15.05.97, pu- blicado no Diario Oficial da Uniao de 16.05.97, a CORRETORA BANFORT DE CAMBIO E VALORES S.A. (CNPJ 05.452.073/0001-38), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=901"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-08-24"
 ementa: "I - declarar cessada, a partir desta data, a liquidacao extra- judicial a que foi submetida, pelo Ato PRESI N. 677, de 15.05.97, pu- blicado no Diario Oficial da Uniao de 16.05.97, a CORRETORA BANFORT DE CAMBIO E VALORES S.A. (CNPJ 05.452.073/0001-38), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=901"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000901
 

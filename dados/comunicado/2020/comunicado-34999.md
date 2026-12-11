@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34999"
+id: "bcb:comunicado:34999"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34999"
 titulo: "Comunicado N° 34.999"
-data_publicacao: "2020-01-07"
+data: "2020-01-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 4, 5 e 6 de janeiro de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34999"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-01-07"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 4, 5 e 6 de janeiro de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34999"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.999
 

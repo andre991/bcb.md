@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3598"
+id: "bcb:resolucao:3598"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3598"
 titulo: "Resolução Nº 3.598"
-data_publicacao: "2008-08-29"
+data: "2008-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as condições do Programa de Garantia da Atividade Agropecuária (Proagro) - Safra 2008/2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3598"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-08-29"
 ementa: "Altera as condições do Programa de Garantia da Atividade Agropecuária (Proagro) - Safra 2008/2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3598"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.598
 

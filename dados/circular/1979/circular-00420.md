@@ -1,15 +1,20 @@
 ---
-id: "circular-420"
+id: "bcb:circular:420"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "420"
 titulo: "Circular Nº 420"
-data_publicacao: "1979-02-21"
+data: "1979-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "NORMAS E PROCEDIMENTOS DE CONTROLE INTERNO APLICAVEIS AS OPERACOES COM TITULOS DE RENDA FIXA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=420"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-02-21"
 ementa: "NORMAS E PROCEDIMENTOS DE CONTROLE INTERNO APLICAVEIS AS OPERACOES COM TITULOS DE RENDA FIXA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=420"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 420
 

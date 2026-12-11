@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2946"
+id: "bcb:resolucao:2946"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2946"
 titulo: "Resolução Nº 2.946"
-data_publicacao: "2002-03-27"
+data: "2002-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre alterações nas condições de alongamento de dívidas amparadas em recursos do Fundo de Defesa da Economia Cafeeira (Funcafé) e sobre prorrogação dos prazos de vencimento dos financiamentos de lavouras de café, amparados em recursos do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2946"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-27"
 ementa: "Dispõe sobre alterações nas condições de alongamento de dívidas amparadas em recursos do Fundo de Defesa da Economia Cafeeira (Funcafé) e sobre prorrogação dos prazos de vencimento dos financiamentos de lavouras de café, amparados em recursos do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2946"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.946
 

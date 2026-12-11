@@ -1,15 +1,20 @@
 ---
-id: "circular-772"
+id: "bcb:circular:772"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "772"
 titulo: "Circular Nº 772"
-data_publicacao: "1983-04-08"
+data: "1983-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS - CRIACAO DE GRUPO CONSULTIVO. VER VOTO BCB 141/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=772"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-04-08"
 ementa: "SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS - CRIACAO DE GRUPO CONSULTIVO. VER VOTO BCB 141/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=772"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 772
 

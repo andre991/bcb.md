@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-566"
+id: "bcb:instrucao-normativa-bcb:566"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "566"
 titulo: "Instrução Normativa BCB N° 566"
-data_publicacao: "2024-12-17"
+data: "2024-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as rubricas contábeis do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif), utilizadas como base de cálculo das contribuições ordinárias, especiais e adicionais das instituições associadas ao Fundo Garantidor de Crédito (FGC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=566"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-17"
 ementa: "Divulga as rubricas contábeis do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif), utilizadas como base de cálculo das contribuições ordinárias, especiais e adicionais das instituições associadas ao Fundo Garantidor de Crédito (FGC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=566"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 566
 

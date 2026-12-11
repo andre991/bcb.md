@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4417"
+id: "bcb:resolucao:4417"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4417"
 titulo: "Resolução Nº 4.417"
-data_publicacao: "2015-06-22"
+data: "2015-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o percentual de direcionamento da Subexigibilidade Pronamp, define fatores de ponderação para fins de cumprimento da exigibilidade e das subexigibilidades da Seção 6-2 do Manual de Crédito Rural (MCR), eleva o percentual da subexigibilidade de aplicação em crédito rural de que trata o MCR 6-4-5 e introduz outros ajustes no Capítulo 6 do MCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4417"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-06-22"
 ementa: "Altera o percentual de direcionamento da Subexigibilidade Pronamp, define fatores de ponderação para fins de cumprimento da exigibilidade e das subexigibilidades da Seção 6-2 do Manual de Crédito Rural (MCR), eleva o percentual da subexigibilidade de aplicação em crédito rural de que trata o MCR 6-4-5 e introduz outros ajustes no Capítulo 6 do MCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4417"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.417
 

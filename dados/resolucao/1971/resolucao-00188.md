@@ -1,15 +1,20 @@
 ---
-id: "resolucao-188"
+id: "bcb:resolucao:188"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "188"
 titulo: "Resolução Nº 188"
-data_publicacao: "1971-05-20"
+data: "1971-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDOS MUTUOS DE INVESTIMENTO - AUTORIZACAO TEMPORARIA DE APLICACAO EM LETRAS DE CAMBIO COM PRAZO DE RESGATE INFERIOR A 24 MESES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=188"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-05-20"
 ementa: "FUNDOS MUTUOS DE INVESTIMENTO - AUTORIZACAO TEMPORARIA DE APLICACAO EM LETRAS DE CAMBIO COM PRAZO DE RESGATE INFERIOR A 24 MESES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=188"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 188
 

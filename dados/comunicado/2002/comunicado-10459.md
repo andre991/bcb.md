@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10459"
+id: "bcb:comunicado:10459"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10459"
 titulo: "COMUNICADO N. 010459"
-data_publicacao: "2002-11-28"
+data: "2002-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Acauã Administradora de Consórcio S/C Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens do controlador e ex-administrador."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10459"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-11-28"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Acauã Administradora de Consórcio S/C Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens do controlador e ex-administrador."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10459"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010459
 

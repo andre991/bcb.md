@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16208"
+id: "bcb:comunicado:16208"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16208"
 titulo: "COMUNICADO N. 016208"
-data_publicacao: "2007-10-23"
+data: "2007-10-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 20, 21 e 22 de outubro de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16208"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-10-23"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 20, 21 e 22 de outubro de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16208"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016208
 

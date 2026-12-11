@@ -1,15 +1,20 @@
 ---
-id: "circular-3015"
+id: "bcb:circular:3015"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3015"
 titulo: "Circular Nº 3.015"
-data_publicacao: "2000-12-06"
+data: "2000-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento do Mercado de Câmbio de Taxas Flutuantes para incluir título relativo a Transferências Postais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3015"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-06"
 ementa: "Altera o Regulamento do Mercado de Câmbio de Taxas Flutuantes para incluir título relativo a Transferências Postais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3015"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.015
 

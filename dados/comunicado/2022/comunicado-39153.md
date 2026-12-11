@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39153"
+id: "bcb:comunicado:39153"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39153"
 titulo: "Comunicado N° 39.153"
-data_publicacao: "2022-09-15"
+data: "2022-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a descontinuidade do procedimento de validação de credenciamento de acesso ao Extrato do Registro de Informações no Banco Central do Brasil (Sistema Registrato) por aplicativo de instituições financeiras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39153"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-09-15"
 ementa: "Comunica a descontinuidade do procedimento de validação de credenciamento de acesso ao Extrato do Registro de Informações no Banco Central do Brasil (Sistema Registrato) por aplicativo de instituições financeiras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39153"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.153
 

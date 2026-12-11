@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44355"
+id: "bcb:comunicado:44355"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44355"
 titulo: "Comunicado N° 44.355"
-data_publicacao: "2025-12-09"
+data: "2025-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilões de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44355"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-09"
 ementa: "Divulga o resultado de leilões de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44355"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.355
 

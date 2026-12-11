@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3291"
+id: "bcb:comunicado:3291"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3291"
 titulo: "COMUNICADO N. 003291"
-data_publicacao: "1993-04-26"
+data: "1993-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE A UTILIZACAO DE BLOQUE- TOS DE COBRANCA E DOS DOCUMENTOS DE CRE- DITO, MODELOS \"A\" E \"B\"."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3291"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-04-26"
 ementa: "ESCLARECE SOBRE A UTILIZACAO DE BLOQUE- TOS DE COBRANCA E DOS DOCUMENTOS DE CRE- DITO, MODELOS \"A\" E \"B\"."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3291"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003291
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1507"
+id: "bcb:resolucao:1507"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1507"
 titulo: "Resolução Nº 1.507"
-data_publicacao: "1988-08-04"
+data: "1988-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO) - ALTERACOES NO REGULAMENTO. APRESENTA NOVA VERSAO DO REGULAMENTO DO PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO), QUE PASSA A CONSTITUIR O CAPITULO SETIMO DO MANUAL DE CREDITO RURAL. MCR, EM SUBSTITUICAO AO ANTIGO CAPITULO 19."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1507"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-08-04"
 ementa: "PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO) - ALTERACOES NO REGULAMENTO. APRESENTA NOVA VERSAO DO REGULAMENTO DO PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO), QUE PASSA A CONSTITUIR O CAPITULO SETIMO DO MANUAL DE CREDITO RURAL. MCR, EM SUBSTITUICAO AO ANTIGO CAPITULO 19."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1507"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.507
 

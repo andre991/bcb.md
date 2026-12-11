@@ -1,15 +1,20 @@
 ---
-id: "circular-976"
+id: "bcb:circular:976"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "976"
 titulo: "Circular Nº 976"
-data_publicacao: "1985-12-12"
+data: "1985-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "SERVICO DE COMPENSACAO - DOCUMENTO DE CREDITO (DOC), MODELOS \"A\", \"B\" E \"C\". AUTORIZACAO PARA TRANSITO PELO SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS DE MODELOS NAO PADRONIZADOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=976"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-12-12"
 ementa: "SERVICO DE COMPENSACAO - DOCUMENTO DE CREDITO (DOC), MODELOS \"A\", \"B\" E \"C\". AUTORIZACAO PARA TRANSITO PELO SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS DE MODELOS NAO PADRONIZADOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=976"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 976
 

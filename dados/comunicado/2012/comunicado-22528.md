@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22528"
+id: "bcb:comunicado:22528"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22528"
 titulo: "Comunicado Nº 22.528"
-data_publicacao: "2012-05-23"
+data: "2012-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os novos números de fac-símiles para encaminhamento de consultas, esclarecimentos e solicitações de informações acerca de assuntos da competência do Departamento de Monitoramento do Sistema Financeiro (Desig), divulgados pelo Comunicado nº 22.200, de 20 de março de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22528"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-23"
 ementa: "Divulga os novos números de fac-símiles para encaminhamento de consultas, esclarecimentos e solicitações de informações acerca de assuntos da competência do Departamento de Monitoramento do Sistema Financeiro (Desig), divulgados pelo Comunicado nº 22.200, de 20 de março de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22528"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.528
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-472"
+id: "bcb:resolucao:472"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "472"
 titulo: "Resolução Nº 472"
-data_publicacao: "1978-04-25"
+data: "1978-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "CAIXA ECONOMICA FEDERAL - AUTORIZACAO PARA EMITIR LETRAS IMOBILIARIAS NOMINATIVAS E INTRANSFERIVEIS, ATE O RESGATE, EXCLUSIVAMENTE PARA FINS DE APLICACAO DAS RESERVAS TECNICAS DAS ENTIDADES DE PREVIDENCIA PRIVADA DE QUE TRATA A RESOLUCAO 460, DE 23/02/78."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=472"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-04-25"
 ementa: "CAIXA ECONOMICA FEDERAL - AUTORIZACAO PARA EMITIR LETRAS IMOBILIARIAS NOMINATIVAS E INTRANSFERIVEIS, ATE O RESGATE, EXCLUSIVAMENTE PARA FINS DE APLICACAO DAS RESERVAS TECNICAS DAS ENTIDADES DE PREVIDENCIA PRIVADA DE QUE TRATA A RESOLUCAO 460, DE 23/02/78."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=472"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 472
 

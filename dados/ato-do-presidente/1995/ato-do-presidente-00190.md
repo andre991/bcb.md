@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-190"
+id: "bcb:ato-do-presidente:190"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "190"
 titulo: "ATO-PRESI N. 000190"
-data_publicacao: "1995-01-25"
+data: "1995-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar regime de Administracao Especial Tem- poraria na PRODUBAN - DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A. (CGC n. 08.624.413/0001-59), com sede em Maceio (AL);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=190"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-25"
 ementa: "I - decretar regime de Administracao Especial Tem- poraria na PRODUBAN - DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A. (CGC n. 08.624.413/0001-59), com sede em Maceio (AL);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=190"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000190
 

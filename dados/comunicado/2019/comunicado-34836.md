@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34836"
+id: "bcb:comunicado:34836"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34836"
 titulo: "Comunicado N° 34.836"
-data_publicacao: "2019-12-06"
+data: "2019-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o cronograma de disponibilização de ambiente de homologação e os critérios de participação nos testes para fins de liquidação de pagamentos instantâneos na infraestrutura centralizada de liquidação, denominada Sistema de Pagamentos Instantâneos (SPI)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34836"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-06"
 ementa: "Divulga o cronograma de disponibilização de ambiente de homologação e os critérios de participação nos testes para fins de liquidação de pagamentos instantâneos na infraestrutura centralizada de liquidação, denominada Sistema de Pagamentos Instantâneos (SPI)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34836"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.836
 

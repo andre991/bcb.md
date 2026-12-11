@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2804"
+id: "bcb:comunicado:2804"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2804"
 titulo: "COMUNICADO N. 002804"
-data_publicacao: "1992-04-30"
+data: "1992-04-30"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2804"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-04-30"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2804"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002804
 

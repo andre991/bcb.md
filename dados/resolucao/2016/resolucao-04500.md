@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4500"
+id: "bcb:resolucao:4500"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4500"
 titulo: "Resolução N° 4.500"
-data_publicacao: "2016-06-30"
+data: "2016-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre ajustes nas normas gerais do crédito rural a partir de 1º de julho de 2016."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4500"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-06-30"
 ementa: "Dispõe sobre ajustes nas normas gerais do crédito rural a partir de 1º de julho de 2016."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4500"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.500
 

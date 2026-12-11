@@ -1,15 +1,20 @@
 ---
-id: "circular-3002"
+id: "bcb:circular:3002"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3002"
 titulo: "Circular Nº 3.002"
-data_publicacao: "2000-08-24"
+data: "2000-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine regras para efeito do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3002"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-08-24"
 ementa: "Redefine regras para efeito do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3002"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.002
 

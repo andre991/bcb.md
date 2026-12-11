@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-352"
+id: "bcb:ato-do-presidente:352"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "352"
 titulo: "ATO-PRESI N. 000352"
-data_publicacao: "1995-08-11"
+data: "1995-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a intervencao no BANCO ECONOMICO S.A. (CGC n. 15.124.464/0001-87), com sede em Salvador (BA);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=352"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-11"
 ementa: "I - decretar a intervencao no BANCO ECONOMICO S.A. (CGC n. 15.124.464/0001-87), com sede em Salvador (BA);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=352"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000352
 

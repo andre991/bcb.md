@@ -1,15 +1,20 @@
 ---
-id: "circular-2500"
+id: "bcb:circular:2500"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2500"
 titulo: "Circular Nº 2.500"
-data_publicacao: "1994-10-26"
+data: "1994-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre procedimentos complementares necessários à implantação dos Regulamentos anexos II e IV à Resolução nº 2.099, de 17.08.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2500"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-26"
 ementa: "Dispõe sobre procedimentos complementares necessários à implantação dos Regulamentos anexos II e IV à Resolução nº 2.099, de 17.08.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2500"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.500
 

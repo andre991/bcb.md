@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37883"
+id: "bcb:comunicado:37883"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37883"
 titulo: "Comunicado N° 37.883"
-data_publicacao: "2021-11-03"
+data: "2021-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 30 e 31 de outubro e 1 de novembro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37883"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-11-03"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 30 e 31 de outubro e 1 de novembro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37883"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.883
 

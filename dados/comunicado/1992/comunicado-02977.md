@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2977"
+id: "bcb:comunicado:2977"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2977"
 titulo: "COMUNICADO N. 002977"
-data_publicacao: "1992-08-18"
+data: "1992-08-18"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA O VALOR DA UNIDADE DE REFERENCIA RURAL E AGROINDUSTRIAL (UREF) PARA O MES DE SETEMBRO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2977"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-08-18"
 ementa: "FIXA O VALOR DA UNIDADE DE REFERENCIA RURAL E AGROINDUSTRIAL (UREF) PARA O MES DE SETEMBRO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2977"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002977
 

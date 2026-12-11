@@ -1,15 +1,20 @@
 ---
-id: "circular-2887"
+id: "bcb:circular:2887"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2887"
 titulo: "Circular Nº 2.887"
-data_publicacao: "1999-05-13"
+data: "1999-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para registro e avaliação de títulos adquiridos nos termos das Resoluções nºs 2.440, de 1997, e 2.483, de 1998, e da Circular nº 2.781, de 1997."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2887"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-05-13"
 ementa: "Estabelece procedimentos para registro e avaliação de títulos adquiridos nos termos das Resoluções nºs 2.440, de 1997, e 2.483, de 1998, e da Circular nº 2.781, de 1997."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2887"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.887
 

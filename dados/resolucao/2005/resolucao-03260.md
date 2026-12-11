@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3260"
+id: "bcb:resolucao:3260"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3260"
 titulo: "Resolução Nº 3.260"
-data_publicacao: "2005-01-28"
+data: "2005-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução 3.203, de 2004, dispondo sobre a abertura de contas de depósitos à vista e de contas de depósitos de poupança para pessoas físicas brasileiras que se encontrem temporariamente no exterior, bem como permite a utilização de cartão de crédito para a realização de depósitos nessas contas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3260"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-01-28"
 ementa: "Altera a Resolução 3.203, de 2004, dispondo sobre a abertura de contas de depósitos à vista e de contas de depósitos de poupança para pessoas físicas brasileiras que se encontrem temporariamente no exterior, bem como permite a utilização de cartão de crédito para a realização de depósitos nessas contas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3260"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.260
 

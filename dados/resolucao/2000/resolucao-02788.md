@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2788"
+id: "bcb:resolucao:2788"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2788"
 titulo: "Resolução Nº 2.788"
-data_publicacao: "2000-11-30"
+data: "2000-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a constituição e o funcionamento de bancos comerciais e bancos múltiplos sob controle acionário de cooperativas centrais de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2788"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-11-30"
 ementa: "Dispõe sobre a constituição e o funcionamento de bancos comerciais e bancos múltiplos sob controle acionário de cooperativas centrais de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2788"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.788
 

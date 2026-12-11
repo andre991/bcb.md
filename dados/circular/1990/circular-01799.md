@@ -1,15 +1,20 @@
 ---
-id: "circular-1799"
+id: "bcb:circular:1799"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1799"
 titulo: "Circular Nº 1.799"
-data_publicacao: "1990-08-15"
+data: "1990-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE QUE A CONTRATAÇÃO DE CÂMBIO DE IMPORTAÇÃO DE MERCADORIAS PODE SER REALIZADA PARA LIQUIDAÇÃO FUTURA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1799"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-15"
 ementa: "ESTABELECE QUE A CONTRATAÇÃO DE CÂMBIO DE IMPORTAÇÃO DE MERCADORIAS PODE SER REALIZADA PARA LIQUIDAÇÃO FUTURA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1799"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.799
 

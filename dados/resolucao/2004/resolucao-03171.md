@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3171"
+id: "bcb:resolucao:3171"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3171"
 titulo: "Resolução Nº 3.171"
-data_publicacao: "2004-02-19"
+data: "2004-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a realização de operações compromissadas de que trata o Regulamento anexo à Resolução 2.950, de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3171"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-02-19"
 ementa: "Dispõe sobre a realização de operações compromissadas de que trata o Regulamento anexo à Resolução 2.950, de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3171"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.171
 

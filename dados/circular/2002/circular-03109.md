@@ -1,15 +1,20 @@
 ---
-id: "circular-3109"
+id: "bcb:circular:3109"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3109"
 titulo: "Circular Nº 3.109"
-data_publicacao: "2002-04-10"
+data: "2002-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o Sistema do Meio Circulante (CIR), que disciplina as operações de meio circulante realizadas pelas instituições financeiras titulares de conta Reservas Bancárias ou de Conta de Liquidação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3109"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-10"
 ementa: "Institui o Sistema do Meio Circulante (CIR), que disciplina as operações de meio circulante realizadas pelas instituições financeiras titulares de conta Reservas Bancárias ou de Conta de Liquidação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3109"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.109
 

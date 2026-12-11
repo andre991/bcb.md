@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-317"
+id: "bcb:ato-de-diretor:317"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "317"
 titulo: "ATO-DE-DIRETOR N. 000317"
-data_publicacao: "2005-10-07"
+data: "2005-10-07"
 orgao: "Banco Central do Brasil"
+resumo: "com fundamento no art. 44 da Lei nº 6.024, de 13.3.1974, ARQUIVAR o inquérito procedido na E-FINANCIAL TECNOLOGIA E SERVIÇOS LTDA., com sede em São Paulo-SP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=317"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-10-07"
 ementa: "com fundamento no art. 44 da Lei nº 6.024, de 13.3.1974, ARQUIVAR o inquérito procedido na E-FINANCIAL TECNOLOGIA E SERVIÇOS LTDA., com sede em São Paulo-SP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=317"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000317
 

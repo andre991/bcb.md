@@ -1,15 +1,20 @@
 ---
-id: "circular-359"
+id: "bcb:circular:359"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "359"
 titulo: "Circular Nº 359"
-data_publicacao: "1977-11-16"
+data: "1977-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "EMPRESTIMOS EXTERNOS - RETENCAO DO CONTRAVALOR EM CRUZEIROS PARA CONSTITUICAO DE DEPOSITO EM MOEDA ESTRANGEIRA, JUNTO AO BANCO CENTRAL INGRESSADOS NO PERIODO DE 17/1/77 A 20/01/78 - CRONOGRAMA DE LIBERACAO - A PARTIR DE 23/01/78, O INGRESSO DE EMPRESTIMOS OCORRERA SEM O REQUISITO DO DEPOSITO ORA AVENTADO E AS CONDICOES ENTAO PREVALECENTES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=359"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-11-16"
 ementa: "EMPRESTIMOS EXTERNOS - RETENCAO DO CONTRAVALOR EM CRUZEIROS PARA CONSTITUICAO DE DEPOSITO EM MOEDA ESTRANGEIRA, JUNTO AO BANCO CENTRAL INGRESSADOS NO PERIODO DE 17/1/77 A 20/01/78 - CRONOGRAMA DE LIBERACAO - A PARTIR DE 23/01/78, O INGRESSO DE EMPRESTIMOS OCORRERA SEM O REQUISITO DO DEPOSITO ORA AVENTADO E AS CONDICOES ENTAO PREVALECENTES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=359"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 359
 

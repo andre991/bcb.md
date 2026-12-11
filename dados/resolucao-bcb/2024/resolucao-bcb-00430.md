@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-430"
+id: "bcb:resolucao-bcb:430"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "430"
 titulo: "Resolução BCB N° 430"
-data_publicacao: "2024-11-12"
+data: "2024-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as atividades essenciais para o cumprimento da missão institucional do Banco Central do Brasil, que devem ser mantidas em funcionamento em caso de paralisação ou greve."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=430"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-11-12"
 ementa: "Dispõe sobre as atividades essenciais para o cumprimento da missão institucional do Banco Central do Brasil, que devem ser mantidas em funcionamento em caso de paralisação ou greve."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=430"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 430
 

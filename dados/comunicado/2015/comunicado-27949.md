@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27949"
+id: "bcb:comunicado:27949"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27949"
 titulo: "Comunicado Nº 27.949"
-data_publicacao: "2015-05-29"
+data: "2015-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da JSL Arrendamento Mercantil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27949"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-29"
 ementa: "Divulga Declaração de Propósito de responsabilidade da JSL Arrendamento Mercantil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27949"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.949
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39710"
+id: "bcb:comunicado:39710"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39710"
 titulo: "Comunicado N° 39.710"
-data_publicacao: "2023-01-20"
+data: "2023-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação da Relação de Códigos de Erros associada ao Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39710"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-01-20"
 ementa: "Comunica a alteração e a publicação da Relação de Códigos de Erros associada ao Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39710"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.710
 

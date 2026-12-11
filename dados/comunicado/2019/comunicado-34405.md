@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34405"
+id: "bcb:comunicado:34405"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34405"
 titulo: "Comunicado N° 34.405"
-data_publicacao: "2019-10-10"
+data: "2019-10-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34405"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-10"
 ementa: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34405"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.405
 

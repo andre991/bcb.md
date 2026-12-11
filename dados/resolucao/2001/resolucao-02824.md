@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2824"
+id: "bcb:resolucao:2824"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2824"
 titulo: "Resolução Nº 2.824"
-data_publicacao: "2001-03-29"
+data: "2001-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre atuação de administrador de carteira de títulos e valores mobiliários como contraparte."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2824"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-29"
 ementa: "Dispõe sobre atuação de administrador de carteira de títulos e valores mobiliários como contraparte."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2824"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.824
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-4012"
+id: "bcb:circular:4012"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "4012"
 titulo: "Circular N° 4.012"
-data_publicacao: "2020-04-28"
+data: "2020-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera, em função dos impactos da Covid-19 na economia, a data de disponibilização ao Banco Central do Brasil dos relatórios anuais relativos ao Processo Interno de Avaliação da Adequação de Capital (Icaap) e ao Processo Interno Simplificado de Avaliação da Adequação de Capital (IcaapSimp) com data-base de 31 de dezembro de 2019, de que trata a Circular nº 3.846, de 13 de setembro de 2017."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4012"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-28"
 ementa: "Altera, em função dos impactos da Covid-19 na economia, a data de disponibilização ao Banco Central do Brasil dos relatórios anuais relativos ao Processo Interno de Avaliação da Adequação de Capital (Icaap) e ao Processo Interno Simplificado de Avaliação da Adequação de Capital (IcaapSimp) com data-base de 31 de dezembro de 2019, de que trata a Circular nº 3.846, de 13 de setembro de 2017."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4012"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 4.012
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42463"
+id: "bcb:comunicado:42463"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42463"
 titulo: "Comunicado N° 42.463"
-data_publicacao: "2024-11-28"
+data: "2024-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controlador(es) de sociedade corretora de títulos e valores mobiliários, conforme consta do pedido de autorização para funcionamento de 31 de janeiro de 2024"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42463"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-11-28"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controlador(es) de sociedade corretora de títulos e valores mobiliários, conforme consta do pedido de autorização para funcionamento de 31 de janeiro de 2024"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42463"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.463
 

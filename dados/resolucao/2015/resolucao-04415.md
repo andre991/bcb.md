@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4415"
+id: "bcb:resolucao:4415"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4415"
 titulo: "Resolução Nº 4.415"
-data_publicacao: "2015-06-02"
+data: "2015-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o direcionamento dos recursos captados por meio da emissão de Letra de Crédito do Agronegócio (LCA) lastreada em direitos creditórios originados de operações sujeitas aos direcionamentos de que tratam o MCR 6-2 e 6-4 ou contratadas com recursos de que trata o MCR 6-1-2 e veda gravame em duplicidade na emissão desse título."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4415"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-06-02"
 ementa: "Dispõe sobre o direcionamento dos recursos captados por meio da emissão de Letra de Crédito do Agronegócio (LCA) lastreada em direitos creditórios originados de operações sujeitas aos direcionamentos de que tratam o MCR 6-2 e 6-4 ou contratadas com recursos de que trata o MCR 6-1-2 e veda gravame em duplicidade na emissão desse título."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4415"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.415
 

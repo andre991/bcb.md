@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-381"
+id: "bcb:resolucao-bcb:381"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "381"
 titulo: "Resolução BCB N° 381"
-data_publicacao: "2024-05-15"
+data: "2024-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre medidas temporárias e em caráter de excepcionalidade aplicáveis ao funcionamento de grupos de consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=381"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-05-15"
 ementa: "Dispõe sobre medidas temporárias e em caráter de excepcionalidade aplicáveis ao funcionamento de grupos de consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=381"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 381
 

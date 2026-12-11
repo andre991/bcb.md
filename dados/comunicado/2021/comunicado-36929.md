@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36929"
+id: "bcb:comunicado:36929"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36929"
 titulo: "Comunicado N° 36.929"
-data_publicacao: "2021-03-23"
+data: "2021-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36929"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-03-23"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36929"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.929
 

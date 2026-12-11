@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2982"
+id: "bcb:carta-circular:2982"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2982"
 titulo: "Carta Circular Nº 2.982"
-data_publicacao: "2001-10-03"
+data: "2001-10-03"
 orgao: "Banco Central do Brasil"
+resumo: "Efetua ajustes nos anexos a Carta-Circular 2.972, de 2001, e esclarece sobre os documentos 2310 e 2320 e sobre a remessa das informacoes relativas a Circular 3.046, de 2001, que trata do acompanhamento e controle da exposicao das operacoes denominadas em Real e remuneradas com base em taxas de juros prefixadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2982"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-10-03"
 ementa: "Efetua ajustes nos anexos a Carta-Circular 2.972, de 2001, e esclarece sobre os documentos 2310 e 2320 e sobre a remessa das informacoes relativas a Circular 3.046, de 2001, que trata do acompanhamento e controle da exposicao das operacoes denominadas em Real e remuneradas com base em taxas de juros prefixadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2982"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.982
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-319"
+id: "bcb:instrucao-normativa-bcb:319"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "319"
 titulo: "Instrução Normativa BCB N° 319"
-data_publicacao: "2022-11-04"
+data: "2022-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga a Carta Circular nº 3.429, de 11 de fevereiro de 2010, que esclarece acerca dos procedimentos para o registro contábil de obrigações tributárias em discussão judicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=319"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-04"
 ementa: "Revoga a Carta Circular nº 3.429, de 11 de fevereiro de 2010, que esclarece acerca dos procedimentos para o registro contábil de obrigações tributárias em discussão judicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=319"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 319
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27720"
+id: "bcb:comunicado:27720"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27720"
 titulo: "Comunicado Nº 27.720"
-data_publicacao: "2015-04-27"
+data: "2015-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Associados do Sudoeste de Mato Grosso - Sicredi Sudoeste MT."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27720"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-27"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Associados do Sudoeste de Mato Grosso - Sicredi Sudoeste MT."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27720"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.720
 

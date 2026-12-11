@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19000"
+id: "bcb:comunicado:19000"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19000"
 titulo: "COMUNICADO N. 019000"
-data_publicacao: "2009-10-21"
+data: "2009-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 22 de outubro de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19000"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-10-21"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 22 de outubro de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19000"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019000
 

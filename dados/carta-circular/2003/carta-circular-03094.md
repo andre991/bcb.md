@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3094"
+id: "bcb:carta-circular:3094"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3094"
 titulo: "Carta Circular Nº 3.094"
-data_publicacao: "2003-04-10"
+data: "2003-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os limites individuais de que trata a Circular 3.146, de 30 de agosto de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3094"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-04-10"
 ementa: "Dispõe sobre os limites individuais de que trata a Circular 3.146, de 30 de agosto de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3094"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.094
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-737"
+id: "bcb:carta-circular:737"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "737"
 titulo: "Carta Circular Nº 737"
-data_publicacao: "1982-03-30"
+data: "1982-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o MCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=737"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-03-30"
 ementa: "Altera o MCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=737"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 737
 

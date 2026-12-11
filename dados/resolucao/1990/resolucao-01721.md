@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1721"
+id: "bcb:resolucao:1721"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1721"
 titulo: "Resolução Nº 1.721"
-data_publicacao: "1990-06-27"
+data: "1990-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições para aquisição dos certificados de privatização de que trata a Lei 8018, de 11/04/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1721"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-06-27"
 ementa: "Estabelece condições para aquisição dos certificados de privatização de que trata a Lei 8018, de 11/04/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1721"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.721
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5331"
+id: "bcb:resolucao-cmn:5331"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5331"
 titulo: "Resolução CMN N° 5.331"
-data_publicacao: "2026-07-23"
+data: "2026-07-23"
 orgao: "Conselho Monetário Nacional"
+resumo: "Disciplina linha de crédito com recursos do Fundo Nacional de Desenvolvimento Científico e Tecnológico – FNDCT a ser executada mediante crédito descentralizado concedido por agências de fomento, bancos de desenvolvimento ou instituições de crédito oficiais credenciados pela Financiadora de Estudos e Projetos – Finep, nos termos do art. 15-A da Lei nº 11.540, de 12 de novembro de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5331"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-23"
 ementa: "Disciplina linha de crédito com recursos do Fundo Nacional de Desenvolvimento Científico e Tecnológico – FNDCT a ser executada mediante crédito descentralizado concedido por agências de fomento, bancos de desenvolvimento ou instituições de crédito oficiais credenciados pela Financiadora de Estudos e Projetos – Finep, nos termos do art. 15-A da Lei nº 11.540, de 12 de novembro de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5331"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.331
 

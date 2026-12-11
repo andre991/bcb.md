@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-274"
+id: "bcb:ato-de-diretor:274"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "274"
 titulo: "ATO-DE-DIRETOR N. 000274"
-data_publicacao: "2004-05-04"
+data: "2004-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 30 (trinta) dias, o prazo para conclusão do inquérito procedido na AUTO AMÉRICA ADMINISTRADORA DE CONSÓRCIOS LTDA.- Em liquidação extrajudicial - (CNPJ 32.087.553/0001-10), com sede no Rio de Janeiro (RJ)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=274"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-05-04"
 ementa: "prorrogar, por 30 (trinta) dias, o prazo para conclusão do inquérito procedido na AUTO AMÉRICA ADMINISTRADORA DE CONSÓRCIOS LTDA.- Em liquidação extrajudicial - (CNPJ 32.087.553/0001-10), com sede no Rio de Janeiro (RJ)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=274"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000274
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2607"
+id: "bcb:resolucao:2607"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2607"
 titulo: "Resolução Nº 2.607"
-data_publicacao: "1999-05-27"
+data: "1999-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece limites mínimos de capital realizado e patrimônio líquido das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, altera disposições da Resolução nº 2.212, de 16 de novembro de 1995, e modifica a regulamentação aplicável aos Postos de Atendimento Bancário (PAB)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2607"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-05-27"
 ementa: "Estabelece limites mínimos de capital realizado e patrimônio líquido das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, altera disposições da Resolução nº 2.212, de 16 de novembro de 1995, e modifica a regulamentação aplicável aos Postos de Atendimento Bancário (PAB)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2607"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.607
 

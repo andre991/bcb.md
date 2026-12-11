@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3890"
+id: "bcb:comunicado:3890"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3890"
 titulo: "COMUNICADO N. 003890"
-data_publicacao: "1994-05-12"
+data: "1994-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "Faculta a abertura e prorrogacao de expediente das agencias das Institui- coes Financeiras Oficiais, Federais e Estaduais, autorizadas a receber as Declaracoes do Imposto de Renda / 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3890"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-05-12"
 ementa: "Faculta a abertura e prorrogacao de expediente das agencias das Institui- coes Financeiras Oficiais, Federais e Estaduais, autorizadas a receber as Declaracoes do Imposto de Renda / 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3890"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003890
 

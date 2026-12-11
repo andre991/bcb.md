@@ -1,15 +1,20 @@
 ---
-id: "resolucao-148"
+id: "bcb:resolucao:148"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "148"
 titulo: "Resolução Nº 148"
-data_publicacao: "1970-07-15"
+data: "1970-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "INDISPONIBILIDADE DOS DEPOSITOS COMPULSORIOS EFETUADOS COM BASE NO INCREMENTO DAS RESERVAS TECNICAS DAS COMPANHIAS SEGURADORAS - DEPOSITOS EFETUADOS DE 1958 ATE 1966 E ALTERACAO DA SISTEMATICA APOS 01/01/66 - ESCALA DE BONIFICACAO - REGULAMENTACAO DO ARTIGO 7 DO DECRETO-LEI 263, DE 28/02/67."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=148"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-07-15"
 ementa: "INDISPONIBILIDADE DOS DEPOSITOS COMPULSORIOS EFETUADOS COM BASE NO INCREMENTO DAS RESERVAS TECNICAS DAS COMPANHIAS SEGURADORAS - DEPOSITOS EFETUADOS DE 1958 ATE 1966 E ALTERACAO DA SISTEMATICA APOS 01/01/66 - ESCALA DE BONIFICACAO - REGULAMENTACAO DO ARTIGO 7 DO DECRETO-LEI 263, DE 28/02/67."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=148"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 148
 

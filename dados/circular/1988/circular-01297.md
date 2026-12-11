@@ -1,15 +1,20 @@
 ---
-id: "circular-1297"
+id: "bcb:circular:1297"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1297"
 titulo: "Circular Nº 1.297"
-data_publicacao: "1988-03-02"
+data: "1988-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA FINANCEIRO DA HABITACAO (SFH) - DEPOSITOS VOLUNTARIOS NO BANCO CENTRAL - LIMITE MAXIMO. ESTABELECE QUE AS INSTITUICOES SOMENTE PODERAO DEPOSITAR EM SUAS CONTAS \"DEPOSITOS VOLUNTARIOS. AGENTES DO SFH\", VALOR CORRESPONDENTE, NO MAXIMO, A CAPTACAO LIQUIDA DE DEPOSITOS DE POUPANCA. REVOGACAO DA CIRCULAR 1191, DE 17/06/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1297"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-03-02"
 ementa: "SISTEMA FINANCEIRO DA HABITACAO (SFH) - DEPOSITOS VOLUNTARIOS NO BANCO CENTRAL - LIMITE MAXIMO. ESTABELECE QUE AS INSTITUICOES SOMENTE PODERAO DEPOSITAR EM SUAS CONTAS \"DEPOSITOS VOLUNTARIOS. AGENTES DO SFH\", VALOR CORRESPONDENTE, NO MAXIMO, A CAPTACAO LIQUIDA DE DEPOSITOS DE POUPANCA. REVOGACAO DA CIRCULAR 1191, DE 17/06/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1297"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.297
 

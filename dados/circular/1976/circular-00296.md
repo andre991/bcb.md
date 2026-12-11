@@ -1,15 +1,20 @@
 ---
-id: "circular-296"
+id: "bcb:circular:296"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "296"
 titulo: "Circular Nº 296"
-data_publicacao: "1976-04-07"
+data: "1976-04-07"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE ASSISTENCIA A PEQUENAS E MEDIAS EMPRESAS - INCLUSAO DAS EMPRESA DE PRESTACAO DE SERVICOS - RESOLUCAO 295, DE 23/07/74."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=296"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-04-07"
 ementa: "PROGRAMA DE ASSISTENCIA A PEQUENAS E MEDIAS EMPRESAS - INCLUSAO DAS EMPRESA DE PRESTACAO DE SERVICOS - RESOLUCAO 295, DE 23/07/74."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=296"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 296
 

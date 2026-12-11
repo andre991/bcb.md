@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7127"
+id: "bcb:comunicado:7127"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7127"
 titulo: "COMUNICADO N. 007127"
-data_publicacao: "1999-12-08"
+data: "1999-12-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de administracao na Interfloat HZ Distribuidora de Titulos e Valores Mobiliarios Ltda - em constituicao."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7127"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-08"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de administracao na Interfloat HZ Distribuidora de Titulos e Valores Mobiliarios Ltda - em constituicao."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7127"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007127
 

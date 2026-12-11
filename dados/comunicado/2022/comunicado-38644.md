@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38644"
+id: "bcb:comunicado:38644"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38644"
 titulo: "Comunicado N° 38.644"
-data_publicacao: "2022-05-11"
+data: "2022-05-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Govesa Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38644"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-05-11"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Govesa Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38644"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.644
 

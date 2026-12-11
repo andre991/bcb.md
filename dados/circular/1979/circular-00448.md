@@ -1,15 +1,20 @@
 ---
-id: "circular-448"
+id: "bcb:circular:448"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "448"
 titulo: "Circular Nº 448"
-data_publicacao: "1979-07-31"
+data: "1979-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "COMERCIALIZACAO DA SAFRA CAFEEIRA 1979/80 - PROGRAMACAO DE REDESCONTO - BASES DE FINANCIAMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=448"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-07-31"
 ementa: "COMERCIALIZACAO DA SAFRA CAFEEIRA 1979/80 - PROGRAMACAO DE REDESCONTO - BASES DE FINANCIAMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=448"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 448
 

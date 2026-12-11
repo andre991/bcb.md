@@ -1,15 +1,20 @@
 ---
-id: "circular-1365"
+id: "bcb:circular:1365"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1365"
 titulo: "Circular Nº 1.365"
-data_publicacao: "1988-10-06"
+data: "1988-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece que as operações ativas, passivas e acessórias das instituições financeiras e demais entidades permanecerão sujeitas ao regime das Leis 4.595/64, 4.728/65 e 6.385/76, enquanto não for editada a lei complementar reguladora do sistema financeiro nacional."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1365"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-10-06"
 ementa: "Esclarece que as operações ativas, passivas e acessórias das instituições financeiras e demais entidades permanecerão sujeitas ao regime das Leis 4.595/64, 4.728/65 e 6.385/76, enquanto não for editada a lei complementar reguladora do sistema financeiro nacional."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1365"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.365
 

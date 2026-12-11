@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10770"
+id: "bcb:comunicado:10770"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10770"
 titulo: "COMUNICADO N. 010770"
-data_publicacao: "2003-02-26"
+data: "2003-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 25 de fevereiro de 2003."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10770"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-02-26"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 25 de fevereiro de 2003."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10770"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010770
 

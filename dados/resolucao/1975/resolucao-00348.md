@@ -1,15 +1,20 @@
 ---
-id: "resolucao-348"
+id: "bcb:resolucao:348"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "348"
 titulo: "Resolução Nº 348"
-data_publicacao: "1975-11-13"
+data: "1975-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o regulamento das sociedades de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=348"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-11-13"
 ementa: "Altera o regulamento das sociedades de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=348"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 348
 

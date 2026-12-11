@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2113"
+id: "bcb:comunicado:2113"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2113"
 titulo: "COMUNICADO N. 002113"
-data_publicacao: "1990-06-01"
+data: "1990-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "DISPENSA DO DEPOSITO, SOB AS DISPOSI- COES DA RESOLUCAO N. 1.564, DE 16.01.89, AS OPERACOES QUE INDICA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2113"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-06-01"
 ementa: "DISPENSA DO DEPOSITO, SOB AS DISPOSI- COES DA RESOLUCAO N. 1.564, DE 16.01.89, AS OPERACOES QUE INDICA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2113"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002113
 

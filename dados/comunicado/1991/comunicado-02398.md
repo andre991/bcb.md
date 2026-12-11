@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2398"
+id: "bcb:comunicado:2398"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2398"
 titulo: "COMUNICADO N. 002398"
-data_publicacao: "1991-05-28"
+data: "1991-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE A RESPEITO DE PROCEDIMENTOS A SEREM ADOTADOS RELATIVAMENTE AOS VEICU- LOS MODELO SANTANA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2398"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-28"
 ementa: "ESCLARECE A RESPEITO DE PROCEDIMENTOS A SEREM ADOTADOS RELATIVAMENTE AOS VEICU- LOS MODELO SANTANA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2398"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002398
 

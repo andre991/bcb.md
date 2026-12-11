@@ -1,15 +1,20 @@
 ---
-id: "circular-1795"
+id: "bcb:circular:1795"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1795"
 titulo: "Circular Nº 1.795"
-data_publicacao: "1990-08-13"
+data: "1990-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE A OBRIGATORIEDADE DE REMESSA DE INFORMAÇÕES, POR PARTE DAS INSTITUIÇÕES AUTORIZADAS A OPERAR COM OURO, ACERCA DAS AQUISIÇÕES EFETUADAS JUNTO AO MERCADO PRODUTOR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1795"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-13"
 ementa: "ESTABELECE A OBRIGATORIEDADE DE REMESSA DE INFORMAÇÕES, POR PARTE DAS INSTITUIÇÕES AUTORIZADAS A OPERAR COM OURO, ACERCA DAS AQUISIÇÕES EFETUADAS JUNTO AO MERCADO PRODUTOR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1795"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.795
 

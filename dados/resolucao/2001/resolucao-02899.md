@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2899"
+id: "bcb:resolucao:2899"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2899"
 titulo: "Resolução Nº 2.899"
-data_publicacao: "2001-10-31"
+data: "2001-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a parcela da dívida alongada ao amparo das Resoluções 2.238, de 1996, e 2.666, de 1999, com vencimento previsto para 31 de outubro de 2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2899"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-10-31"
 ementa: "Dispõe sobre a parcela da dívida alongada ao amparo das Resoluções 2.238, de 1996, e 2.666, de 1999, com vencimento previsto para 31 de outubro de 2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2899"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.899
 

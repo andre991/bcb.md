@@ -1,15 +1,20 @@
 ---
-id: "circular-2555"
+id: "bcb:circular:2555"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2555"
 titulo: "Circular Nº 2.555"
-data_publicacao: "1995-04-20"
+data: "1995-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa novos prazos para adesão e remessa de dados relacionados com a securitização de dívidas do PROAGRO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2555"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-04-20"
 ementa: "Fixa novos prazos para adesão e remessa de dados relacionados com a securitização de dívidas do PROAGRO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2555"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.555
 

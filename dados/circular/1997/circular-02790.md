@@ -1,15 +1,20 @@
 ---
-id: "circular-2790"
+id: "bcb:circular:2790"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2790"
 titulo: "Circular Nº 2.790"
-data_publicacao: "1997-12-03"
+data: "1997-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina o funcionamento do Fundo destinado a acolher aplicações das disponibilidades financeiras do FAT, FUNCAFÉ e FNDE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2790"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-03"
 ementa: "Disciplina o funcionamento do Fundo destinado a acolher aplicações das disponibilidades financeiras do FAT, FUNCAFÉ e FNDE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2790"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.790
 

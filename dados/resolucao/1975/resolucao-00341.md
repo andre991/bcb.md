@@ -1,15 +1,20 @@
 ---
-id: "resolucao-341"
+id: "bcb:resolucao:341"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "341"
 titulo: "Resolução Nº 341"
-data_publicacao: "1975-08-15"
+data: "1975-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o regulamento baixado para as sociedades de crédito imobiliário."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=341"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-08-15"
 ementa: "Altera o regulamento baixado para as sociedades de crédito imobiliário."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=341"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 341
 

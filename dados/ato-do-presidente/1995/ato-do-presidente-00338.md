@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-338"
+id: "bcb:ato-do-presidente:338"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "338"
 titulo: "ATO-PRESI N. 000338"
-data_publicacao: "1995-08-01"
+data: "1995-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. VALERIO DE OLIVEIRA SOUZA das funcoes de liquidante da TECHCON EMPREENDIMENTOS LTDA, ora sob regime de liquidacao extrajudicial, com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=338"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-01"
 ementa: "I - dispensar o Sr. VALERIO DE OLIVEIRA SOUZA das funcoes de liquidante da TECHCON EMPREENDIMENTOS LTDA, ora sob regime de liquidacao extrajudicial, com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=338"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000338
 

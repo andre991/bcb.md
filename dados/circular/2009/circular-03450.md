@@ -1,15 +1,20 @@
 ---
-id: "circular-3450"
+id: "bcb:circular:3450"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3450"
 titulo: "Circular Nº 3.450"
-data_publicacao: "2009-04-03"
+data: "2009-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "Define o acréscimo à taxa Libor para fins de cálculo dos encargos financeiros incidentes nas operações de empréstimo em moeda estrangeira de que tratam o art. 2ºA da Resolução nº 3.672, de 17 de dezembro de 2008, e a Circular nº 3.443, de 6 de março de 2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3450"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-03"
 ementa: "Define o acréscimo à taxa Libor para fins de cálculo dos encargos financeiros incidentes nas operações de empréstimo em moeda estrangeira de que tratam o art. 2ºA da Resolução nº 3.672, de 17 de dezembro de 2008, e a Circular nº 3.443, de 6 de março de 2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3450"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.450
 

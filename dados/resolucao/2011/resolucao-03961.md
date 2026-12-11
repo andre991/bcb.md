@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3961"
+id: "bcb:resolucao:3961"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3961"
 titulo: "Resolução Nº 3.961"
-data_publicacao: "2011-03-31"
+data: "2011-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o estabelecimento de alíquota de adicional do Programa de Garantia da Atividade Agropecuária (Proagro) para enquadramento de operações de custeio agrícola de abacaxi, de açaí e de pimenta do reino."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3961"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-31"
 ementa: "Dispõe sobre o estabelecimento de alíquota de adicional do Programa de Garantia da Atividade Agropecuária (Proagro) para enquadramento de operações de custeio agrícola de abacaxi, de açaí e de pimenta do reino."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3961"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.961
 

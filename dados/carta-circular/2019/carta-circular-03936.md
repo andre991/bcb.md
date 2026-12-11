@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3936"
+id: "bcb:carta-circular:3936"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3936"
 titulo: "Carta Circular N° 3.936"
-data_publicacao: "2019-02-26"
+data: "2019-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece as tabelas padronizadas para fins da divulgação do Relatório de Pilar 3."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3936"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-02-26"
 ementa: "Estabelece as tabelas padronizadas para fins da divulgação do Relatório de Pilar 3."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3936"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.936
 

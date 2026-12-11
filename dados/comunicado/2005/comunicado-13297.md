@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13297"
+id: "bcb:comunicado:13297"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13297"
 titulo: "COMUNICADO N. 013297"
-data_publicacao: "2005-05-03"
+data: "2005-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Gerdau S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13297"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-05-03"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Gerdau S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13297"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013297
 

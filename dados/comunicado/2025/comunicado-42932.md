@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42932"
+id: "bcb:comunicado:42932"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42932"
 titulo: "Comunicado N° 42.932"
-data_publicacao: "2025-03-12"
+data: "2025-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em assumir a condição de controladora de banco de investimento, conforme consta do pedido autorização para funcionamento de 28 de novembro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42932"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-03-12"
 ementa: "Divulga nome de pessoa com interesse em assumir a condição de controladora de banco de investimento, conforme consta do pedido autorização para funcionamento de 28 de novembro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42932"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.932
 

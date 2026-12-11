@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1977"
+id: "bcb:resolucao:1977"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1977"
 titulo: "Resolução Nº 1.977"
-data_publicacao: "1993-04-02"
+data: "1993-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA VALOR DE FINANCIAMENTO PARA A CEVADA CERVEJEIRA - SAFRA 1993."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1977"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-04-02"
 ementa: "DIVULGA VALOR DE FINANCIAMENTO PARA A CEVADA CERVEJEIRA - SAFRA 1993."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1977"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.977
 

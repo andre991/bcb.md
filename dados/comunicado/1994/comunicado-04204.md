@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4204"
+id: "bcb:comunicado:4204"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4204"
 titulo: "COMUNICADO N. 004204"
-data_publicacao: "1994-09-29"
+data: "1994-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre publicacao de decisoes do Banco Central do Brasil no Diario Oficial"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4204"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-29"
 ementa: "Esclarece sobre publicacao de decisoes do Banco Central do Brasil no Diario Oficial"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4204"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004204
 

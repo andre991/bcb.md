@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32692"
+id: "bcb:comunicado:32692"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32692"
 titulo: "Comunicado N° 32.692"
-data_publicacao: "2018-10-19"
+data: "2018-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão Campos da Mantiqueira Ltda. - Sicoob Credicampo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32692"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-10-19"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão Campos da Mantiqueira Ltda. - Sicoob Credicampo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32692"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.692
 

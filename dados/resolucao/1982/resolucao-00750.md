@@ -1,15 +1,20 @@
 ---
-id: "resolucao-750"
+id: "bcb:resolucao:750"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "750"
 titulo: "Resolução Nº 750"
-data_publicacao: "1982-07-23"
+data: "1982-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - ELEVACAO DA ALIQUOTA INCIDENTE SOBRE CALCADOS EXPORTADOS - ALTERA A ALIQUOTA INCIDENTE SOBRE CALCADOS FEMININOS, COM CABEDAL OU GASPEA EM COURO NATURAL - FIXACAO DA ALIQUOTA DE 8% (OITO POR CENTO) DE IMPOSTO ADICIONAL SOBRE EXPORTACOES DE CALCADOS DE COURO E SOBRE AS EXPORTACOES DE CALCADOS FEMININOS - ALTERACAO DA RESOLUCAO 692, DE 30/04/81, E DA RESOLUCAO 709, DE 13/11/81."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=750"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-07-23"
 ementa: "IMPOSTO DE EXPORTACAO - ELEVACAO DA ALIQUOTA INCIDENTE SOBRE CALCADOS EXPORTADOS - ALTERA A ALIQUOTA INCIDENTE SOBRE CALCADOS FEMININOS, COM CABEDAL OU GASPEA EM COURO NATURAL - FIXACAO DA ALIQUOTA DE 8% (OITO POR CENTO) DE IMPOSTO ADICIONAL SOBRE EXPORTACOES DE CALCADOS DE COURO E SOBRE AS EXPORTACOES DE CALCADOS FEMININOS - ALTERACAO DA RESOLUCAO 692, DE 30/04/81, E DA RESOLUCAO 709, DE 13/11/81."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=750"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 750
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-7"
+id: "bcb:instrucao-normativa-bcb:7"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "7"
 titulo: "Instrução Normativa BCB N° 7"
-data_publicacao: "2020-08-20"
+data: "2020-08-20"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos necessários para a adesão ao Pix, na modalidade de liquidante especial, desde o seu lançamento."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=7"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-20"
 ementa: "Estabelece os procedimentos necessários para a adesão ao Pix, na modalidade de liquidante especial, desde o seu lançamento."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=7"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 7
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31753"
+id: "bcb:comunicado:31753"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31753"
 titulo: "Comunicado N° 31.753"
-data_publicacao: "2018-03-09"
+data: "2018-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 8 de março de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31753"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-09"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 8 de março de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31753"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.753
 

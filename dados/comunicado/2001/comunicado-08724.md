@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8724"
+id: "bcb:comunicado:8724"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8724"
 titulo: "COMUNICADO N. 008724"
-data_publicacao: "2001-08-08"
+data: "2001-08-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de representantes de instituicoes financeiras ou assemelhadas sediadas no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8724"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-08"
 ementa: "Divulga nomes de representantes de instituicoes financeiras ou assemelhadas sediadas no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8724"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008724
 

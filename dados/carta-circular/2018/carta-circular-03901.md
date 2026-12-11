@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3901"
+id: "bcb:carta-circular:3901"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3901"
 titulo: "Carta Circular N° 3.901"
-data_publicacao: "2018-08-15"
+data: "2018-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Instruções de Preenchimento do documento de código 2300 - Captações de Recursos no Exterior, de que trata a Circular nº 3.737, de 4 de dezembro de 2014, e divulga novos leiautes das mensagens ALCR003 e ALCR004."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3901"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-08-15"
 ementa: "Altera as Instruções de Preenchimento do documento de código 2300 - Captações de Recursos no Exterior, de que trata a Circular nº 3.737, de 4 de dezembro de 2014, e divulga novos leiautes das mensagens ALCR003 e ALCR004."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3901"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.901
 

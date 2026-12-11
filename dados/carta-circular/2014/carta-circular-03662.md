@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3662"
+id: "bcb:carta-circular:3662"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3662"
 titulo: "Carta Circular Nº 3.662"
-data_publicacao: "2014-06-06"
+data: "2014-06-06"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a custódia, no Sistema Especial de Liquidação e de Custódia (Selic), de títulos públicos federais das instituições emissoras de moeda eletrônica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3662"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-06-06"
 ementa: "Dispõe sobre a custódia, no Sistema Especial de Liquidação e de Custódia (Selic), de títulos públicos federais das instituições emissoras de moeda eletrônica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3662"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.662
 

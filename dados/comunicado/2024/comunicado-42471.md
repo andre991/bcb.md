@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42471"
+id: "bcb:comunicado:42471"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42471"
 titulo: "Comunicado N° 42.471"
-data_publicacao: "2024-11-29"
+data: "2024-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas de juros \"Pm\" e \"PMm\" vigentes em dezembro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42471"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-11-29"
 ementa: "Divulga as taxas de juros \"Pm\" e \"PMm\" vigentes em dezembro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42471"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.471
 

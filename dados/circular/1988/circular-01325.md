@@ -1,15 +1,20 @@
 ---
-id: "circular-1325"
+id: "bcb:circular:1325"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1325"
 titulo: "Circular Nº 1.325"
-data_publicacao: "1988-06-30"
+data: "1988-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "UNIDADE PADRAO DE VALOR (UPC) - DIVULGACAO DO VALOR A VIGORAR DIVULGACAO DO VALOR DA UPC PARA O TRIMESTRE DE 01/07/88 A 30/09/88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1325"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-06-30"
 ementa: "UNIDADE PADRAO DE VALOR (UPC) - DIVULGACAO DO VALOR A VIGORAR DIVULGACAO DO VALOR DA UPC PARA O TRIMESTRE DE 01/07/88 A 30/09/88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1325"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.325
 

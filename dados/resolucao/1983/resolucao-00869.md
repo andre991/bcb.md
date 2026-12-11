@@ -1,15 +1,20 @@
 ---
-id: "resolucao-869"
+id: "bcb:resolucao:869"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "869"
 titulo: "Resolução Nº 869"
-data_publicacao: "1983-12-20"
+data: "1983-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza as sociedades de crédito, financiamento e investimento a contratar operações de refinanciamento de contratos de arrendamento mercantil realizadas por sociedades arrendadoras autorizadas a funcionar pelo Banco Central."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=869"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-12-20"
 ementa: "Autoriza as sociedades de crédito, financiamento e investimento a contratar operações de refinanciamento de contratos de arrendamento mercantil realizadas por sociedades arrendadoras autorizadas a funcionar pelo Banco Central."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=869"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 869
 

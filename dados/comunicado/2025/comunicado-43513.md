@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43513"
+id: "bcb:comunicado:43513"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43513"
 titulo: "Comunicado N° 43.513"
-data_publicacao: "2025-07-16"
+data: "2025-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 15 de julho de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43513"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-16"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 15 de julho de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43513"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.513
 

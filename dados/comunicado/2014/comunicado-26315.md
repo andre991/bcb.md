@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26315"
+id: "bcb:comunicado:26315"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26315"
 titulo: "Comunicado Nº 26.315"
-data_publicacao: "2014-08-18"
+data: "2014-08-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no HSBC Bank Brasil S.A. - Banco Múltiplo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26315"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-08-18"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no HSBC Bank Brasil S.A. - Banco Múltiplo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26315"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.315
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5236"
+id: "bcb:comunicado:5236"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5236"
 titulo: "COMUNICADO N. 005236"
-data_publicacao: "1996-08-06"
+data: "1996-08-06"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores aditamento ao Comunicado nr. 005223, sobre o le- vantamento da indisponibilidade de bens de ex-administradores do Banco Auxiliar S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5236"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-08-06"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores aditamento ao Comunicado nr. 005223, sobre o le- vantamento da indisponibilidade de bens de ex-administradores do Banco Auxiliar S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5236"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005236
 

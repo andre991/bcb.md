@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-545"
+id: "bcb:instrucao-normativa-bcb:545"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "545"
 titulo: "Instrução Normativa BCB N° 545"
-data_publicacao: "2024-11-07"
+data: "2024-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Instruções para Apuração e Preenchimento das Informações do Demonstrativo de Risco de Mercado (DRM), de que tratam a Resolução BCB nº 84, de 31 de março 2021, e a Instrução Normativa nº 101, de 26 de abril de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=545"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-11-07"
 ementa: "Altera as Instruções para Apuração e Preenchimento das Informações do Demonstrativo de Risco de Mercado (DRM), de que tratam a Resolução BCB nº 84, de 31 de março 2021, e a Instrução Normativa nº 101, de 26 de abril de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=545"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 545
 

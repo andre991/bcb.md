@@ -1,15 +1,20 @@
 ---
-id: "circular-643"
+id: "bcb:circular:643"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "643"
 titulo: "Circular Nº 643"
-data_publicacao: "1981-06-24"
+data: "1981-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO - INCLUSAO DOS BANCOS DE DESENVOLVIMENTO E DAS CARTEIRAS DE DESENVOLVIMENTO DOS BANCOS COMERCIAIS ESTADUAIS ENTRE OS AGENTES - RESOLUCAO 674, DE 22/01/81."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=643"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-06-24"
 ementa: "PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO - INCLUSAO DOS BANCOS DE DESENVOLVIMENTO E DAS CARTEIRAS DE DESENVOLVIMENTO DOS BANCOS COMERCIAIS ESTADUAIS ENTRE OS AGENTES - RESOLUCAO 674, DE 22/01/81."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=643"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 643
 

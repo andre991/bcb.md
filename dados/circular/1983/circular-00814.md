@@ -1,15 +1,20 @@
 ---
-id: "circular-814"
+id: "bcb:circular:814"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "814"
 titulo: "Circular Nº 814"
-data_publicacao: "1983-09-06"
+data: "1983-09-06"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - MEDIDAS DE APOIO AO COMBATE DO \"BICUDO DO ALGODOEIRO\". A CIRCULAR 814 FOI EXPEDIDA PELO BANCO CENTRAL EM 06/09/83. VER VOTO CMN 331/84."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=814"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-09-06"
 ementa: "CREDITO RURAL - MEDIDAS DE APOIO AO COMBATE DO \"BICUDO DO ALGODOEIRO\". A CIRCULAR 814 FOI EXPEDIDA PELO BANCO CENTRAL EM 06/09/83. VER VOTO CMN 331/84."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=814"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 814
 

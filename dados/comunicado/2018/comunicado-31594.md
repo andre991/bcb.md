@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31594"
+id: "bcb:comunicado:31594"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31594"
 titulo: "Comunicado N° 31.594"
-data_publicacao: "2018-01-22"
+data: "2018-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da BMW Financeira S.A. Crédito, Financiamento e Investimento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31594"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-01-22"
 ementa: "Divulga Declaração de Propósito de responsabilidade da BMW Financeira S.A. Crédito, Financiamento e Investimento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31594"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.594
 

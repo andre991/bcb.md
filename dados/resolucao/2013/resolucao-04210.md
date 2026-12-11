@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4210"
+id: "bcb:resolucao:4210"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4210"
 titulo: "Resolução Nº 4.210"
-data_publicacao: "2013-04-18"
+data: "2013-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.147, de 25 de outubro de 2012, que instituiu linha de crédito rural, com recursos dos Fundos Constitucionais de Financiamento do Nordeste (FNE) e do Norte (FNO), para liquidação de operações de crédito rural de custeio e de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4210"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-18"
 ementa: "Altera a Resolução nº 4.147, de 25 de outubro de 2012, que instituiu linha de crédito rural, com recursos dos Fundos Constitucionais de Financiamento do Nordeste (FNE) e do Norte (FNO), para liquidação de operações de crédito rural de custeio e de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4210"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.210
 

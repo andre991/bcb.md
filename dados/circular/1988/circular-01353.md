@@ -1,15 +1,20 @@
 ---
-id: "circular-1353"
+id: "bcb:circular:1353"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1353"
 titulo: "Circular Nº 1.353"
-data_publicacao: "1988-09-08"
+data: "1988-09-08"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA BRASILEIRO DE POUPANCA E EMPRESTIMO (SBPE) - REDUCAO DAS APLICACOES EM TITULOS FEDERAIS COMPUTADOS COMO FINANCIAMENTOS HABITACIONAIS - REMUNERACAO DOS RECURSOS RECOLHIDOS AO BANCO CENTRAL DO BRASIL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1353"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-09-08"
 ementa: "SISTEMA BRASILEIRO DE POUPANCA E EMPRESTIMO (SBPE) - REDUCAO DAS APLICACOES EM TITULOS FEDERAIS COMPUTADOS COMO FINANCIAMENTOS HABITACIONAIS - REMUNERACAO DOS RECURSOS RECOLHIDOS AO BANCO CENTRAL DO BRASIL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1353"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.353
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4614"
+id: "bcb:resolucao:4614"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4614"
 titulo: "Resolução N° 4.614"
-data_publicacao: "2017-11-30"
+data: "2017-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Reduz o percentual de direcionamento para aplicação em crédito rural dos recursos captados por meio da Poupança Rural (MCR 6-4) e eleva o percentual de recursos livres para as instituições que operam essa fonte de recursos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4614"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-11-30"
 ementa: "Reduz o percentual de direcionamento para aplicação em crédito rural dos recursos captados por meio da Poupança Rural (MCR 6-4) e eleva o percentual de recursos livres para as instituições que operam essa fonte de recursos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4614"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.614
 

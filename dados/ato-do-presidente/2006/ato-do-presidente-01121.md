@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1121"
+id: "bcb:ato-do-presidente:1121"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1121"
 titulo: "ATO-PRESI N. 001121"
-data_publicacao: "2006-10-11"
+data: "2006-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "I) declarar cessada a liquidação extrajudicial a que foi submetido, pelo Ato PRESI 997, de 28.11.2002, publicado no Diário Oficial da União de 29.11.2002, o CONSÓRCIO NACIONAL SIGAE LTDA. (CNPJ 64.480.734/0001-06), com sede, à época, em Pirapora (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1121"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-10-11"
 ementa: "I) declarar cessada a liquidação extrajudicial a que foi submetido, pelo Ato PRESI 997, de 28.11.2002, publicado no Diário Oficial da União de 29.11.2002, o CONSÓRCIO NACIONAL SIGAE LTDA. (CNPJ 64.480.734/0001-06), com sede, à época, em Pirapora (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1121"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001121
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-477"
+id: "bcb:circular:477"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "477"
 titulo: "Circular Nº 477"
-data_publicacao: "1979-12-05"
+data: "1979-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS DE INVESTIMENTO E SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - REDUCAO DAS TAXAS COBRADAS NAS OPERACOES ATIVAS DE CREDITO - OPERACOES DE FINANCIAMENTO DE SERVICOS - ESCLARECE DUVIDAS EM RELACAO A RESOLUCAO 567, DE 20/09/79. VER VOTO CMN 426/79."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=477"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-12-05"
 ementa: "BANCOS DE INVESTIMENTO E SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - REDUCAO DAS TAXAS COBRADAS NAS OPERACOES ATIVAS DE CREDITO - OPERACOES DE FINANCIAMENTO DE SERVICOS - ESCLARECE DUVIDAS EM RELACAO A RESOLUCAO 567, DE 20/09/79. VER VOTO CMN 426/79."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=477"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 477
 

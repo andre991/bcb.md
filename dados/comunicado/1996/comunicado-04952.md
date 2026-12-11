@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4952"
+id: "bcb:comunicado:4952"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4952"
 titulo: "COMUNICADO N. 004952"
-data_publicacao: "1996-01-03"
+data: "1996-01-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF referen- tes aos dias 29, 30 e 31 de dezembro de 1995 e 01 e 02 de janeiro de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4952"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-03"
 ementa: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF referen- tes aos dias 29, 30 e 31 de dezembro de 1995 e 01 e 02 de janeiro de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4952"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004952
 

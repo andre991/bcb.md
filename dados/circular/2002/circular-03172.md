@@ -1,15 +1,20 @@
 ---
-id: "circular-3172"
+id: "bcb:circular:3172"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3172"
 titulo: "Circular Nº 3.172"
-data_publicacao: "2002-12-30"
+data: "2002-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos relativamente ao exercício de cargos em órgãos estatutários de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3172"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-30"
 ementa: "Estabelece procedimentos relativamente ao exercício de cargos em órgãos estatutários de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3172"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.172
 

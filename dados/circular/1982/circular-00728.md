@@ -1,15 +1,20 @@
 ---
-id: "circular-728"
+id: "bcb:circular:728"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "728"
 titulo: "Circular Nº 728"
-data_publicacao: "1982-09-01"
+data: "1982-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre aplicações em debêntures, tendo em vista a Resolução nº 756/1982 que estabelece, para os bancos comerciais e de investimento, os limites de aplicações em debêntures."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=728"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-09-01"
 ementa: "Dispõe sobre aplicações em debêntures, tendo em vista a Resolução nº 756/1982 que estabelece, para os bancos comerciais e de investimento, os limites de aplicações em debêntures."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=728"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 728
 

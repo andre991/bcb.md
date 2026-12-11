@@ -1,15 +1,20 @@
 ---
-id: "circular-3250"
+id: "bcb:circular:3250"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3250"
 titulo: "Circular Nº 3.250"
-data_publicacao: "2004-08-02"
+data: "2004-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições para registro dos recursos captados, no mercado internacional, mediante a emissão de títulos denominados em Reais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3250"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-08-02"
 ementa: "Estabelece condições para registro dos recursos captados, no mercado internacional, mediante a emissão de títulos denominados em Reais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3250"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.250
 

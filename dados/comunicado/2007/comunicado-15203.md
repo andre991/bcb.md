@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15203"
+id: "bcb:comunicado:15203"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15203"
 titulo: "COMUNICADO N. 015203"
-data_publicacao: "2007-01-04"
+data: "2007-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Economia e Crédito Mútuo dos Empresários de Presidente Venceslau - Sicoob Crediaciprev"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15203"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-01-04"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Economia e Crédito Mútuo dos Empresários de Presidente Venceslau - Sicoob Crediaciprev"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15203"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015203
 

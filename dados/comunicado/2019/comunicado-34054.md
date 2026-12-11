@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34054"
+id: "bcb:comunicado:34054"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34054"
 titulo: "Comunicado N° 34.054"
-data_publicacao: "2019-08-23"
+data: "2019-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da RB Capital Investimentos Distribuidora de Títulos e Valores Mobiliários Limitada."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34054"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-23"
 ementa: "Divulga Declaração de Propósito de responsabilidade da RB Capital Investimentos Distribuidora de Títulos e Valores Mobiliários Limitada."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34054"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.054
 

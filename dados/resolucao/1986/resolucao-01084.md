@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1084"
+id: "bcb:resolucao:1084"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1084"
 titulo: "Resolução Nº 1.084"
-data_publicacao: "1986-01-30"
+data: "1986-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "IMPORTACAO DE PELES DE OVINOS E CAPRINOS - PROPOE A PRORROGACAO, ATE 31/12/86, DA RESOLUCAO 977, DE 07/12/84, QUE REDUZ A ZERO A ALIQUOTA DO IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF), NAS IMPORTACOES DE PELES DE OVINOS E CAPRINOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1084"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-01-30"
 ementa: "IMPORTACAO DE PELES DE OVINOS E CAPRINOS - PROPOE A PRORROGACAO, ATE 31/12/86, DA RESOLUCAO 977, DE 07/12/84, QUE REDUZ A ZERO A ALIQUOTA DO IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF), NAS IMPORTACOES DE PELES DE OVINOS E CAPRINOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1084"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.084
 

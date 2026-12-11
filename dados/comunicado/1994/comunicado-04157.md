@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4157"
+id: "bcb:comunicado:4157"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4157"
 titulo: "COMUNICADO N. 004157"
-data_publicacao: "1994-09-08"
+data: "1994-09-08"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece quanto a alteracao de dados do DEMONSTRATIVO DO SALDO EXIGIVEL - DEPOSITOS A PRAZO, relativamente ao pe- riodo de calculo compreendido entre 29.08 e 02.09.94."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4157"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-08"
 ementa: "Esclarece quanto a alteracao de dados do DEMONSTRATIVO DO SALDO EXIGIVEL - DEPOSITOS A PRAZO, relativamente ao pe- riodo de calculo compreendido entre 29.08 e 02.09.94."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4157"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004157
 

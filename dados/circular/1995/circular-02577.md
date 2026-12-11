@@ -1,15 +1,20 @@
 ---
-id: "circular-2577"
+id: "bcb:circular:2577"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2577"
 titulo: "Circular Nº 2.577"
-data_publicacao: "1995-06-01"
+data: "1995-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "Revê critérios acerca do recolhimento compulsório/encaixe obrigatório sobre depósitos judiciais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2577"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-01"
 ementa: "Revê critérios acerca do recolhimento compulsório/encaixe obrigatório sobre depósitos judiciais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2577"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.577
 

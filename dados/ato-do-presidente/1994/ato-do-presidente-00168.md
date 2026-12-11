@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-168"
+id: "bcb:ato-do-presidente:168"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "168"
 titulo: "ATO-PRESI N. 000168"
-data_publicacao: "1994-12-30"
+data: "1994-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. ALTINO DA CUNHA das funcoes de liquidante do BRASBANCO S.A. - BANCO COMERCIAL - Em Liquidacao Ex- trajudicial, com sede na cidade de Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=168"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-30"
 ementa: "I - dispensar o Sr. ALTINO DA CUNHA das funcoes de liquidante do BRASBANCO S.A. - BANCO COMERCIAL - Em Liquidacao Ex- trajudicial, com sede na cidade de Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=168"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000168
 

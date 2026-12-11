@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-348"
+id: "bcb:resolucao-bcb:348"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "348"
 titulo: "Resolução BCB N° 348"
-data_publicacao: "2023-10-17"
+data: "2023-10-17"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 278, de 31 de dezembro de 2022, que regulamenta a Lei nº 14.286, de 29 de dezembro de 2021, em relação ao capital estrangeiro no País, nas operações de crédito externo e de investimento estrangeiro direto, bem como a prestação de informações ao Banco Central do Brasil, altera a Resolução BCB nº 281, de 31 de dezembro de 2022, que regulamenta disposições transitórias a serem observadas em conjunto com a Resolução BCB nº 278, de 2022, que regulamenta a Lei nº 14.286, de 2021, em relação ao capital estrangeiro no País, nas operações de crédito externo e de investimento estrangeiro direto, bem como a prestação de informações ao Banco Central do Brasil, e altera a Circular nº 3.689, de 16 de dezembro de 2013, que regulamenta, no âmbito do Banco Central do Brasil, as disposições sobre o capital estrangeiro no País e sobre o capital brasileiro no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=348"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-10-17"
 ementa: "Altera a Resolução BCB nº 278, de 31 de dezembro de 2022, que regulamenta a Lei nº 14.286, de 29 de dezembro de 2021, em relação ao capital estrangeiro no País, nas operações de crédito externo e de investimento estrangeiro direto, bem como a prestação de informações ao Banco Central do Brasil, altera a Resolução BCB nº 281, de 31 de dezembro de 2022, que regulamenta disposições transitórias a serem observadas em conjunto com a Resolução BCB nº 278, de 2022, que regulamenta a Lei nº 14.286, de 2021, em relação ao capital estrangeiro no País, nas operações de crédito externo e de investimento estrangeiro direto, bem como a prestação de informações ao Banco Central do Brasil, e altera a Circular nº 3.689, de 16 de dezembro de 2013, que regulamenta, no âmbito do Banco Central do Brasil, as disposições sobre o capital estrangeiro no País e sobre o capital brasileiro no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=348"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 348
 

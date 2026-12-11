@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2918"
+id: "bcb:carta-circular:2918"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2918"
 titulo: "Carta Circular Nº 2.918"
-data_publicacao: "2000-06-15"
+data: "2000-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a estrutura do Consolidado econômico-financeiro - CONEF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2918"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-15"
 ementa: "Divulga a estrutura do Consolidado econômico-financeiro - CONEF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2918"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.918
 

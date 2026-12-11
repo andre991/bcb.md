@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35770"
+id: "bcb:comunicado:35770"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35770"
 titulo: "Comunicado N° 35.770"
-data_publicacao: "2020-06-04"
+data: "2020-06-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Sociedade de Crédito Direto."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35770"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-04"
 ementa: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Sociedade de Crédito Direto."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35770"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.770
 

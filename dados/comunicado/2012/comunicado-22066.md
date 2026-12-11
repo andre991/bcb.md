@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22066"
+id: "bcb:comunicado:22066"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22066"
 titulo: "Comunicado Nº 22.066"
-data_publicacao: "2012-02-29"
+data: "2012-02-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa Central de Crédito do Rio de Janeiro Ltda. - Sicoob Central Rio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22066"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-29"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa Central de Crédito do Rio de Janeiro Ltda. - Sicoob Central Rio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22066"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.066
 

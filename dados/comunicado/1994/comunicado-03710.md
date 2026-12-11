@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3710"
+id: "bcb:comunicado:3710"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3710"
 titulo: "COMUNICADO N. 003710"
-data_publicacao: "1994-02-01"
+data: "1994-02-01"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3710"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-02-01"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3710"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003710
 

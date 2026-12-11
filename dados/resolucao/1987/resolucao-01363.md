@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1363"
+id: "bcb:resolucao:1363"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1363"
 titulo: "Resolução Nº 1.363"
-data_publicacao: "1987-07-30"
+data: "1987-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES SEGURADORAS, SOCIEDADES DE CAPITALIZACAO E ENTIDADES ABERTAS DE PREVIDENCIA PRIVADA - APLICACAO DOS RECURSOS GARANTIDORES DAS RESERVAS TECNICAS - PROPOE ALTERACOES NO DIRECIONAMENTO DE RECURSOS DAS APLICACOES EM COBERTURA DAS RESERVAS TECNICAS - ALTERACAO E CONSOLIDACAO DAS NORMAS EM VIGOR - REVOGACAO DAS RESOLUCOES 1185, DE 04/09/86 E 1256, 28/01/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1363"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-07-30"
 ementa: "SOCIEDADES SEGURADORAS, SOCIEDADES DE CAPITALIZACAO E ENTIDADES ABERTAS DE PREVIDENCIA PRIVADA - APLICACAO DOS RECURSOS GARANTIDORES DAS RESERVAS TECNICAS - PROPOE ALTERACOES NO DIRECIONAMENTO DE RECURSOS DAS APLICACOES EM COBERTURA DAS RESERVAS TECNICAS - ALTERACAO E CONSOLIDACAO DAS NORMAS EM VIGOR - REVOGACAO DAS RESOLUCOES 1185, DE 04/09/86 E 1256, 28/01/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1363"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.363
 

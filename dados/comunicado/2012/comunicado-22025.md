@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22025"
+id: "bcb:comunicado:22025"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22025"
 titulo: "Comunicado Nº 22.025"
-data_publicacao: "2012-02-16"
+data: "2012-02-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a integrar o grupo de controle societário da BRL Trust Distribuidora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22025"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-16"
 ementa: "Divulga Declaração de Propósito de pretendente a integrar o grupo de controle societário da BRL Trust Distribuidora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22025"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.025
 

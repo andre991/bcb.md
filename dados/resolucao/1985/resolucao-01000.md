@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1000"
+id: "bcb:resolucao:1000"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1000"
 titulo: "Resolução Nº 1.000"
-data_publicacao: "1985-03-21"
+data: "1985-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS COMPULSORIOS - MOVIMENTACAO DAS RESERVAS BANCARIAS, DETERMINA QUE NO ENCERRAMENTO DO EXPEDIENTE DIARIO, O SALDO DAS RESERVAS BANCARIAS NAO PODERA SER INFERIOR A 60% DO VALOR DO EXIGIVEL DO RECOLHIMENTO COMPULSORIO INDICADO PARA O PERIODO, REVOGACAO DA RESOLUCAO 873, DE 20/12/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1000"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-03-21"
 ementa: "DEPOSITOS COMPULSORIOS - MOVIMENTACAO DAS RESERVAS BANCARIAS, DETERMINA QUE NO ENCERRAMENTO DO EXPEDIENTE DIARIO, O SALDO DAS RESERVAS BANCARIAS NAO PODERA SER INFERIOR A 60% DO VALOR DO EXIGIVEL DO RECOLHIMENTO COMPULSORIO INDICADO PARA O PERIODO, REVOGACAO DA RESOLUCAO 873, DE 20/12/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1000"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.000
 

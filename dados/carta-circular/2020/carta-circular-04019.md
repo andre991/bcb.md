@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4019"
+id: "bcb:carta-circular:4019"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4019"
 titulo: "Carta Circular N° 4.019"
-data_publicacao: "2020-04-06"
+data: "2020-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos a serem observados para o acesso a operações de empréstimo por meio da Linha Temporária Especial de Liquidez, de que trata a Resolução nº 4.786, de 23 de março de 2020 e a Circular nº 3.994, de 24 de março de 2020."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4019"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-06"
 ementa: "Divulga procedimentos a serem observados para o acesso a operações de empréstimo por meio da Linha Temporária Especial de Liquidez, de que trata a Resolução nº 4.786, de 23 de março de 2020 e a Circular nº 3.994, de 24 de março de 2020."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4019"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.019
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2695"
+id: "bcb:circular:2695"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2695"
 titulo: "Circular Nº 2.695"
-data_publicacao: "1996-06-20"
+data: "1996-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições para a concessão de assistência financeira aos bancos múltiplos com carteira comercial, bancos comerciais e caixas econômicas, de que trata a Resolução nº 2.288, de 20.06.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2695"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-20"
 ementa: "Estabelece condições para a concessão de assistência financeira aos bancos múltiplos com carteira comercial, bancos comerciais e caixas econômicas, de que trata a Resolução nº 2.288, de 20.06.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2695"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.695
 

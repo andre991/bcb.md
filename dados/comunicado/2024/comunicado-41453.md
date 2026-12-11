@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41453"
+id: "bcb:comunicado:41453"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41453"
 titulo: "Comunicado N° 41.453"
-data_publicacao: "2024-04-04"
+data: "2024-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica prazo diverso de implementação em ambiente de homologação dos serviços da versão 5.08 do Catálogo de Serviços do SFN relacionados às Linhas Financeiras de Liquidez (LFL)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41453"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-04-04"
 ementa: "Comunica prazo diverso de implementação em ambiente de homologação dos serviços da versão 5.08 do Catálogo de Serviços do SFN relacionados às Linhas Financeiras de Liquidez (LFL)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41453"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.453
 

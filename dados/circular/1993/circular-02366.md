@@ -1,15 +1,20 @@
 ---
-id: "circular-2366"
+id: "bcb:circular:2366"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2366"
 titulo: "Circular Nº 2.366"
-data_publicacao: "1993-09-23"
+data: "1993-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a taxa de juros dos financiamentos habitacionais regidos pela Lei nº 8.692, de 28.07.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2366"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-09-23"
 ementa: "Dispõe sobre a taxa de juros dos financiamentos habitacionais regidos pela Lei nº 8.692, de 28.07.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2366"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.366
 

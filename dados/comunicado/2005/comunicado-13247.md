@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13247"
+id: "bcb:comunicado:13247"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13247"
 titulo: "COMUNICADO N. 013247"
-data_publicacao: "2005-04-18"
+data: "2005-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito Empresarial do Vale São Patrício Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13247"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-04-18"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito Empresarial do Vale São Patrício Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13247"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013247
 

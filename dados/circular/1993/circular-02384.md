@@ -1,15 +1,20 @@
 ---
-id: "circular-2384"
+id: "bcb:circular:2384"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2384"
 titulo: "Circular Nº 2.384"
-data_publicacao: "1993-11-26"
+data: "1993-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO Estabelece procedimentos para a autorização prévia e registro das operações de créditos externos mediante lançamentos de títulos no mercado internacional."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2384"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-11-26"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO Estabelece procedimentos para a autorização prévia e registro das operações de créditos externos mediante lançamentos de títulos no mercado internacional."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2384"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.384
 

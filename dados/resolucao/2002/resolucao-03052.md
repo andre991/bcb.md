@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3052"
+id: "bcb:resolucao:3052"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3052"
 titulo: "Resolução Nº 3.052"
-data_publicacao: "2002-12-03"
+data: "2002-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de Empréstimos do Governo Federal Sem Opção de Venda (EGF/SOV) para o leite - Safra de 2002/2003."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3052"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-03"
 ementa: "Dispõe sobre concessão de Empréstimos do Governo Federal Sem Opção de Venda (EGF/SOV) para o leite - Safra de 2002/2003."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3052"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.052
 

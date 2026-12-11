@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22728"
+id: "bcb:comunicado:22728"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22728"
 titulo: "Comunicado Nº 22.728"
-data_publicacao: "2012-07-13"
+data: "2012-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na TODESCREDI S.A. Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22728"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-07-13"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na TODESCREDI S.A. Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22728"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.728
 

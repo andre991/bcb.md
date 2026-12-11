@@ -1,15 +1,20 @@
 ---
-id: "circular-3287"
+id: "bcb:circular:3287"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3287"
 titulo: "Circular Nº 3.287"
-data_publicacao: "2005-07-21"
+data: "2005-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a constituição e a implementação, no Banco Central do Brasil, do Cadastro de Clientes do Sistema Financeiro Nacional - CCS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3287"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-07-21"
 ementa: "Dispõe sobre a constituição e a implementação, no Banco Central do Brasil, do Cadastro de Clientes do Sistema Financeiro Nacional - CCS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3287"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.287
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26316"
+id: "bcb:comunicado:26316"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26316"
 titulo: "Comunicado Nº 26.316"
-data_publicacao: "2014-08-18"
+data: "2014-08-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Cacoal Ltda., em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26316"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-08-18"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Cacoal Ltda., em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26316"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.316
 

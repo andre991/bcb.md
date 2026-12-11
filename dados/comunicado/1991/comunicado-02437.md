@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2437"
+id: "bcb:comunicado:2437"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2437"
 titulo: "COMUNICADO N. 002437"
-data_publicacao: "1991-06-27"
+data: "1991-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "REVOGA SANCOES CAMBIAIS IMPOSTAS EM RE- LACAO AO KUAITE - CONFLITO IRAQUE/KUAI- TE."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2437"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-27"
 ementa: "REVOGA SANCOES CAMBIAIS IMPOSTAS EM RE- LACAO AO KUAITE - CONFLITO IRAQUE/KUAI- TE."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2437"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002437
 

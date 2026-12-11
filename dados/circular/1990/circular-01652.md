@@ -1,15 +1,20 @@
 ---
-id: "circular-1652"
+id: "bcb:circular:1652"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1652"
 titulo: "Circular Nº 1.652"
-data_publicacao: "1990-04-05"
+data: "1990-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO E INSTITUICOES COM CARTEIRA DE CREDITO, FINANCIAMENTO E INVESTIMENTO - ELEVACAO DO PRAZO DE FINANCIAMENTO PARA 30 MESES DOS SEGUINTES BENS: MAQUINAS, EQUIPAMENTOS, ONIBUS, CAMINHAO, AUTOMOVEIS, TRATORES E MOTOCICLETAS NOVOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1652"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-05"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO E INSTITUICOES COM CARTEIRA DE CREDITO, FINANCIAMENTO E INVESTIMENTO - ELEVACAO DO PRAZO DE FINANCIAMENTO PARA 30 MESES DOS SEGUINTES BENS: MAQUINAS, EQUIPAMENTOS, ONIBUS, CAMINHAO, AUTOMOVEIS, TRATORES E MOTOCICLETAS NOVOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1652"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.652
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25412"
+id: "bcb:comunicado:25412"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25412"
 titulo: "Comunicado Nº 25.412"
-data_publicacao: "2014-03-12"
+data: "2014-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados da Região Centro Oeste Paulista - Sicredi Centro Oeste SP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25412"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-03-12"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados da Região Centro Oeste Paulista - Sicredi Centro Oeste SP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25412"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.412
 

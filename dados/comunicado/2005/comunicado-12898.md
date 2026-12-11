@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12898"
+id: "bcb:comunicado:12898"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12898"
 titulo: "COMUNICADO N. 012898"
-data_publicacao: "2005-01-19"
+data: "2005-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa SELIC, a partir de 20 de janeiro de 2005."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12898"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-01-19"
 ementa: "Divulga a meta para a Taxa SELIC, a partir de 20 de janeiro de 2005."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12898"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012898
 

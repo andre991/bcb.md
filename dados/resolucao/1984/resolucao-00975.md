@@ -1,15 +1,20 @@
 ---
-id: "resolucao-975"
+id: "bcb:resolucao:975"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "975"
 titulo: "Resolução Nº 975"
-data_publicacao: "1984-12-07"
+data: "1984-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "REDUCAO PARA ZERO DA ALIQUOTA DO IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO, SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF), INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE COBRE EM BRUTO - ALTERACAO DO ITEM II DA RESOLUCAO 924, DE 31/05/84."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=975"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-12-07"
 ementa: "REDUCAO PARA ZERO DA ALIQUOTA DO IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO, SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF), INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE COBRE EM BRUTO - ALTERACAO DO ITEM II DA RESOLUCAO 924, DE 31/05/84."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=975"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 975
 

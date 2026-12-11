@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3196"
+id: "bcb:comunicado:3196"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3196"
 titulo: "COMUNICADO N. 003196"
-data_publicacao: "1993-02-10"
+data: "1993-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TR PARA O MES DE FEVEREIRO DE 1993 E A TRD PARA OS DIAS 11, 12, 15, 16, 17, 18, 19, 24, 25 E 26 DE FEVEREI- RO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3196"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-02-10"
 ementa: "FIXA A TR PARA O MES DE FEVEREIRO DE 1993 E A TRD PARA OS DIAS 11, 12, 15, 16, 17, 18, 19, 24, 25 E 26 DE FEVEREI- RO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3196"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003196
 

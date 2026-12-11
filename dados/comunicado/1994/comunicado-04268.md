@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4268"
+id: "bcb:comunicado:4268"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4268"
 titulo: "COMUNICADO N. 004268"
-data_publicacao: "1994-11-09"
+data: "1994-11-09"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4268"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-09"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4268"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004268
 

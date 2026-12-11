@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3385"
+id: "bcb:carta-circular:3385"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3385"
 titulo: "Carta Circular Nº 3.385"
-data_publicacao: "2009-03-23"
+data: "2009-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Manual do Declarante de Capitais Brasileiros no Exterior Data-Base 2008"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3385"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-23"
 ementa: "Divulga o Manual do Declarante de Capitais Brasileiros no Exterior Data-Base 2008"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3385"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.385
 

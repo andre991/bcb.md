@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25599"
+id: "bcb:comunicado:25599"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25599"
 titulo: "Comunicado Nº 25.599"
-data_publicacao: "2014-04-08"
+data: "2014-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito dos Empresários da Grande Curitiba e Campos Gerais - Sicoob Sul."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25599"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-08"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito dos Empresários da Grande Curitiba e Campos Gerais - Sicoob Sul."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25599"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.599
 

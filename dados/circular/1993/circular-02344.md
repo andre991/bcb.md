@@ -1,15 +1,20 @@
 ---
-id: "circular-2344"
+id: "bcb:circular:2344"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2344"
 titulo: "Circular Nº 2.344"
-data_publicacao: "1993-07-21"
+data: "1993-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE NOVOS LIMITES PARA AS POSIÇÕES DE CÂMBIO COMPRADA E VENDIDA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2344"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-21"
 ementa: "ESTABELECE NOVOS LIMITES PARA AS POSIÇÕES DE CÂMBIO COMPRADA E VENDIDA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2344"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.344
 

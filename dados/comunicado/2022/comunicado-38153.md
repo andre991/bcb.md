@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38153"
+id: "bcb:comunicado:38153"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38153"
 titulo: "Comunicado N° 38.153"
-data_publicacao: "2022-01-05"
+data: "2022-01-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38153"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-01-05"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38153"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.153
 

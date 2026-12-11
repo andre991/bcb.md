@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25135"
+id: "bcb:comunicado:25135"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25135"
 titulo: "Comunicado Nº 25.135"
-data_publicacao: "2014-01-17"
+data: "2014-01-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração e de participação do controle societário na LA Investimentos Corretora de Câmbio e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25135"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-01-17"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração e de participação do controle societário na LA Investimentos Corretora de Câmbio e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25135"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.135
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-785"
+id: "bcb:instrucao-normativa-bcb:785"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "785"
 titulo: "Instrução Normativa BCB N° 785"
-data_publicacao: "2026-10-23"
+data: "2026-10-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Instruções de Preenchimento e o Leiaute do documento de código 2011 - Demonstrativo Diário de Acompanhamento das Parcelas de Requerimento de Capital e dos Limites Operacionais – DDR, de que tratam a Resolução BCB nº 100, de 2 de junho de 2021, e a Instrução Normativa BCB nº 118, de 24 de junho de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=785"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-10-23"
 ementa: "Altera as Instruções de Preenchimento e o Leiaute do documento de código 2011 - Demonstrativo Diário de Acompanhamento das Parcelas de Requerimento de Capital e dos Limites Operacionais – DDR, de que tratam a Resolução BCB nº 100, de 2 de junho de 2021, e a Instrução Normativa BCB nº 118, de 24 de junho de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=785"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 785
 

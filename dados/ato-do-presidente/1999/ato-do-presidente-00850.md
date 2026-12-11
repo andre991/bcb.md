@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-850"
+id: "bcb:ato-do-presidente:850"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "850"
 titulo: "ATO-PRESI N. 000850"
-data_publicacao: "1999-04-29"
+data: "1999-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, pelo prazo de 06 (seis) meses, o regime de intervencao, decretado pelo Ato PRESI n. 834, de 30.10.98, publicado no Diario Oficial da Uniao de 04.11.98, no BANCO PONTUAL S.A. (CGC n. 06.702.112/0001-70), com sede em Sao Paulo (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=850"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-04-29"
 ementa: "prorrogar, pelo prazo de 06 (seis) meses, o regime de intervencao, decretado pelo Ato PRESI n. 834, de 30.10.98, publicado no Diario Oficial da Uniao de 04.11.98, no BANCO PONTUAL S.A. (CGC n. 06.702.112/0001-70), com sede em Sao Paulo (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=850"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000850
 

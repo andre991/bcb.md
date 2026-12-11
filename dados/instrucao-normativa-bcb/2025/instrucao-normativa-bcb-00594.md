@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-594"
+id: "bcb:instrucao-normativa-bcb:594"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "594"
 titulo: "Instrução Normativa BCB N° 594"
-data_publicacao: "2025-03-19"
+data: "2025-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 491, de 23 de julho de 2024, que estabelece as diretrizes para cadastramento de dispositivo de acesso para a iniciação de transações Pix e para o gerenciamento de chaves Pix e define o valor máximo permitido para iniciar transações Pix em dispositivo de acesso não cadastrado, para ajustar regras relacionadas ao cadastramento de dispositivo de acesso."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=594"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-03-19"
 ementa: "Altera a Instrução Normativa BCB nº 491, de 23 de julho de 2024, que estabelece as diretrizes para cadastramento de dispositivo de acesso para a iniciação de transações Pix e para o gerenciamento de chaves Pix e define o valor máximo permitido para iniciar transações Pix em dispositivo de acesso não cadastrado, para ajustar regras relacionadas ao cadastramento de dispositivo de acesso."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=594"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 594
 

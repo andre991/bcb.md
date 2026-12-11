@@ -1,15 +1,20 @@
 ---
-id: "circular-464"
+id: "bcb:circular:464"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "464"
 titulo: "Circular Nº 464"
-data_publicacao: "1979-09-21"
+data: "1979-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "CONSOLIDACAO DAS NORMAS DO PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA - REGULAMENTO - ALTERACAO DO ARTIGO 14 - CAPITULO 19 DO MCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=464"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-09-21"
 ementa: "CONSOLIDACAO DAS NORMAS DO PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA - REGULAMENTO - ALTERACAO DO ARTIGO 14 - CAPITULO 19 DO MCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=464"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 464
 

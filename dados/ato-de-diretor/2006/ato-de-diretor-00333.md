@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-333"
+id: "bcb:ato-de-diretor:333"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "333"
 titulo: "ATO-DE-DIRETOR N. 000333"
-data_publicacao: "2006-06-27"
+data: "2006-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a pedido, EIGI HIGUCHI, carteira de identidade 5.033.243 - SSP/SP e CPF 496.150.688-53, das funções de liquidante da BOMSENSO PROMOÇÕES PATRIMONIAIS LTDA. - Em liquidação extrajudicial (CNPJ 46.012.332/0001-97), com sede em Campinas (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=333"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-06-27"
 ementa: "I - dispensar, a pedido, EIGI HIGUCHI, carteira de identidade 5.033.243 - SSP/SP e CPF 496.150.688-53, das funções de liquidante da BOMSENSO PROMOÇÕES PATRIMONIAIS LTDA. - Em liquidação extrajudicial (CNPJ 46.012.332/0001-97), com sede em Campinas (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=333"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000333
 

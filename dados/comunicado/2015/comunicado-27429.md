@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27429"
+id: "bcb:comunicado:27429"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27429"
 titulo: "Comunicado Nº 27.429"
-data_publicacao: "2015-03-12"
+data: "2015-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão do Vale do Rio Grande Ltda., Sicoob Uberaba."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27429"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-12"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão do Vale do Rio Grande Ltda., Sicoob Uberaba."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27429"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.429
 

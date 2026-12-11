@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13257"
+id: "bcb:comunicado:13257"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13257"
 titulo: "COMUNICADO N. 013257"
-data_publicacao: "2005-04-19"
+data: "2005-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na HSBC Leasing Arrendamento Mercantil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13257"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-04-19"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na HSBC Leasing Arrendamento Mercantil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13257"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013257
 

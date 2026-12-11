@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38594"
+id: "bcb:comunicado:38594"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38594"
 titulo: "Comunicado N° 38.594"
-data_publicacao: "2022-04-29"
+data: "2022-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Fator de Inflação Implícita (FII) aplicável às operações de crédito rural com recursos controlados para o período de 1º de julho de 2022 a 30 de junho de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38594"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-04-29"
 ementa: "Divulga o Fator de Inflação Implícita (FII) aplicável às operações de crédito rural com recursos controlados para o período de 1º de julho de 2022 a 30 de junho de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38594"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.594
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2702"
+id: "bcb:resolucao:2702"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2702"
 titulo: "Resolução Nº 2.702"
-data_publicacao: "2000-03-14"
+data: "2000-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre créditos de custeio, safra nordeste 2000, destinados a produtores rurais radicados na região Nordeste, enquadrados no Grupo \"A\" do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2702"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-03-14"
 ementa: "Dispõe sobre créditos de custeio, safra nordeste 2000, destinados a produtores rurais radicados na região Nordeste, enquadrados no Grupo \"A\" do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2702"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.702
 

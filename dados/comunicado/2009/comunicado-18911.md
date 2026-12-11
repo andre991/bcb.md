@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18911"
+id: "bcb:comunicado:18911"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18911"
 titulo: "COMUNICADO N. 018911"
-data_publicacao: "2009-09-21"
+data: "2009-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito dos Comerciantes de Confecções e ceramistas de Araguari e Região Ltda.- Sicoob Aracoop, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18911"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-09-21"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito dos Comerciantes de Confecções e ceramistas de Araguari e Região Ltda.- Sicoob Aracoop, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18911"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018911
 

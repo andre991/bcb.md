@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4996"
+id: "bcb:resolucao-cmn:4996"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4996"
 titulo: "Resolução CMN N° 4.996"
-data_publicacao: "2022-03-24"
+data: "2022-03-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Define procedimentos para as instituições financeiras contratarem operações de crédito no âmbito do Regime de Recuperação Fiscal de que trata a Lei Complementar nº 159, de 19 de maio de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4996"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-24"
 ementa: "Define procedimentos para as instituições financeiras contratarem operações de crédito no âmbito do Regime de Recuperação Fiscal de que trata a Lei Complementar nº 159, de 19 de maio de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4996"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.996
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-428"
+id: "bcb:resolucao-bcb:428"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "428"
 titulo: "Resolução BCB N° 428"
-data_publicacao: "2024-11-07"
+data: "2024-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as datas-limites para remessa de documentos contábeis relativos às datas-bases de janeiro e fevereiro de 2025 ao Banco Central do Brasil pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil e a forma de apuração do montante a ser alocado em títulos públicos federais e da base de cálculo e de recolhimento das contribuições das instituições associadas ao Fundo Garantidor de Crédito – FGC e ao Fundo Garantidor do Cooperativismo de Crédito – FGCoop."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=428"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-11-07"
 ementa: "Dispõe sobre as datas-limites para remessa de documentos contábeis relativos às datas-bases de janeiro e fevereiro de 2025 ao Banco Central do Brasil pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil e a forma de apuração do montante a ser alocado em títulos públicos federais e da base de cálculo e de recolhimento das contribuições das instituições associadas ao Fundo Garantidor de Crédito – FGC e ao Fundo Garantidor do Cooperativismo de Crédito – FGCoop."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=428"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 428
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33067"
+id: "bcb:comunicado:33067"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33067"
 titulo: "Comunicado N° 33.067"
-data_publicacao: "2019-01-28"
+data: "2019-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a entrada em produção da nova versão do sistema Limites - Limites Operacionais."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33067"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-01-28"
 ementa: "Comunica a entrada em produção da nova versão do sistema Limites - Limites Operacionais."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33067"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.067
 

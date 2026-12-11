@@ -1,15 +1,20 @@
 ---
-id: "circular-1875"
+id: "bcb:circular:1875"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1875"
 titulo: "Circular Nº 1.875"
-data_publicacao: "1990-12-27"
+data: "1990-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "ASSISTENCIA FINANCEIRA E RESERVAS BANCARIAS - ALTERACAO DE INDEXADOR PARA FINS DE FIXACAO DE ENCARGOS FINANCEIROS E COBRANCA DE CUSTOS/ PENAS SOBRE DEFICIENCIAS APRESENTADAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1875"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-27"
 ementa: "ASSISTENCIA FINANCEIRA E RESERVAS BANCARIAS - ALTERACAO DE INDEXADOR PARA FINS DE FIXACAO DE ENCARGOS FINANCEIROS E COBRANCA DE CUSTOS/ PENAS SOBRE DEFICIENCIAS APRESENTADAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1875"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.875
 

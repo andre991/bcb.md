@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1554"
+id: "bcb:resolucao:1554"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1554"
 titulo: "Resolução Nº 1.554"
-data_publicacao: "1988-12-22"
+data: "1988-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO BRASILEIRO DE FINANCIAMENTO - FASE IV, REDUCAO DAS TAXAS DE JUROS SOBRE A DIVIDA DO SETOR PUBLICO (\"CARVE OUT\" DE JUROS). PROPOE ADOCAO DE NORMATIVO ESPECIFICO PARA A REDUCAO DE CUSTOS (TAXA BASICA E \"SPREAD\") DA DIVIDA DO SETOR PUBLICO. ELETROBRAS, LIGHT, BANCO NACIONAL DE CREDITO COOPERATIVO, USIMINAS, NUCLEBRAS, COMPANHIA VALE DO RIO DOCE E BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO E SOCIAL. VER VOTO BCB 529/88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1554"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-12-22"
 ementa: "PLANO BRASILEIRO DE FINANCIAMENTO - FASE IV, REDUCAO DAS TAXAS DE JUROS SOBRE A DIVIDA DO SETOR PUBLICO (\"CARVE OUT\" DE JUROS). PROPOE ADOCAO DE NORMATIVO ESPECIFICO PARA A REDUCAO DE CUSTOS (TAXA BASICA E \"SPREAD\") DA DIVIDA DO SETOR PUBLICO. ELETROBRAS, LIGHT, BANCO NACIONAL DE CREDITO COOPERATIVO, USIMINAS, NUCLEBRAS, COMPANHIA VALE DO RIO DOCE E BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO E SOCIAL. VER VOTO BCB 529/88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1554"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.554
 

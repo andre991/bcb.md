@@ -1,15 +1,20 @@
 ---
-id: "resolucao-579"
+id: "bcb:resolucao:579"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "579"
 titulo: "Resolução Nº 579"
-data_publicacao: "1979-11-29"
+data: "1979-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTO RESTITUIVEL SOBRE IMPORTACOES - ESTENDE AOS ELETRODOS DE CARVAO A ISENCAO CONSTANTE DO SUBITEM 39, ITEM IV DA RESOLUCAO 443, DE 14/09/77 A DISPENSA DE RECOLHIMENTO RESTITUIVEL AS IMPORTACOES DE CONEXOES \"NIPLE\" DE GRAFITA. VER VOTO CMN 413/79."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=579"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-11-29"
 ementa: "RECOLHIMENTO RESTITUIVEL SOBRE IMPORTACOES - ESTENDE AOS ELETRODOS DE CARVAO A ISENCAO CONSTANTE DO SUBITEM 39, ITEM IV DA RESOLUCAO 443, DE 14/09/77 A DISPENSA DE RECOLHIMENTO RESTITUIVEL AS IMPORTACOES DE CONEXOES \"NIPLE\" DE GRAFITA. VER VOTO CMN 413/79."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=579"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 579
 

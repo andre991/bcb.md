@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-366"
+id: "bcb:ato-de-diretor:366"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "366"
 titulo: "ATO-DE-DIRETOR N. 000366"
-data_publicacao: "2008-11-03"
+data: "2008-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar MARCIO RANGEL ALVES, carteira de identidade 09587026-7 - IFP/RJ e CPF 048.847.797-20, das funções de liquidante das empresas BANCO VEGA S.A. - (CNPJ 33.822.149/0001-05) e VEGA S.A. CORRETORA DE CAMBIO E VALORES MOBILIÁRIOS - (CNPJ 36.149.557/0001-36), ambas em liquidação extrajudicial e com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=366"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-11-03"
 ementa: "I - dispensar MARCIO RANGEL ALVES, carteira de identidade 09587026-7 - IFP/RJ e CPF 048.847.797-20, das funções de liquidante das empresas BANCO VEGA S.A. - (CNPJ 33.822.149/0001-05) e VEGA S.A. CORRETORA DE CAMBIO E VALORES MOBILIÁRIOS - (CNPJ 36.149.557/0001-36), ambas em liquidação extrajudicial e com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=366"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000366
 

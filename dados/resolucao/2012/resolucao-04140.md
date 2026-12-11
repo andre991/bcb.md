@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4140"
+id: "bcb:resolucao:4140"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4140"
 titulo: "Resolução Nº 4.140"
-data_publicacao: "2012-09-27"
+data: "2012-09-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os prazos para renegociação de operações de crédito contratadas ao amparo de recursos do Fundo de Terras e da Reforma Agrária, e ao amparo do Programa Cédula da Terra, no âmbito do Acordo de Empréstimo 4.147-BR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4140"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-09-27"
 ementa: "Altera os prazos para renegociação de operações de crédito contratadas ao amparo de recursos do Fundo de Terras e da Reforma Agrária, e ao amparo do Programa Cédula da Terra, no âmbito do Acordo de Empréstimo 4.147-BR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4140"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.140
 

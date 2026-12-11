@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4037"
+id: "bcb:resolucao:4037"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4037"
 titulo: "Resolução Nº 4.037"
-data_publicacao: "2011-12-15"
+data: "2011-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Define a Taxa de Juros de Longo Prazo (TJLP) para o primeiro trimestre de 2012."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4037"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-15"
 ementa: "Define a Taxa de Juros de Longo Prazo (TJLP) para o primeiro trimestre de 2012."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4037"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.037
 

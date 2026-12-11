@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2585"
+id: "bcb:carta-circular:2585"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2585"
 titulo: "Carta Circular Nº 2.585"
-data_publicacao: "1995-09-27"
+data: "1995-09-27"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a possibilidade de efetuar depósitos interfinanceiros com garantia e cria, no COSIF, títulos e subtítulos contábeis para seu registro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2585"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-27"
 ementa: "Esclarece sobre a possibilidade de efetuar depósitos interfinanceiros com garantia e cria, no COSIF, títulos e subtítulos contábeis para seu registro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2585"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.585
 

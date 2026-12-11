@@ -1,15 +1,20 @@
 ---
-id: "circular-3957"
+id: "bcb:circular:3957"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3957"
 titulo: "Circular N° 3.957"
-data_publicacao: "2019-08-14"
+data: "2019-08-14"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.690, de 16 de dezembro de 2013, para aprimorar as informações sobre as operações de câmbio referentes ao ingresso de valores de exportação oriundos de conta do exportador no exterior."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3957"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-14"
 ementa: "Altera a Circular nº 3.690, de 16 de dezembro de 2013, para aprimorar as informações sobre as operações de câmbio referentes ao ingresso de valores de exportação oriundos de conta do exportador no exterior."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3957"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.957
 

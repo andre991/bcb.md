@@ -1,15 +1,20 @@
 ---
-id: "circular-2389"
+id: "bcb:circular:2389"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2389"
 titulo: "Circular Nº 2.389"
-data_publicacao: "1993-12-17"
+data: "1993-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o encerramento das posições em valores mobiliários de renda fixa atualmente detidas por investidores estrangeiros."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2389"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-17"
 ementa: "Dispõe sobre o encerramento das posições em valores mobiliários de renda fixa atualmente detidas por investidores estrangeiros."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2389"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.389
 

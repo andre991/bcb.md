@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6748"
+id: "bcb:comunicado:6748"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6748"
 titulo: "COMUNICADO N. 006748"
-data_publicacao: "1999-05-18"
+data: "1999-05-18"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece a documentacao necessaria a instrucao de processos relativos as operacoes de credito por antecipacao de receita orcamentaria e por divida fundada, nos termos do disposto na Resolucao n. 78, de 01.07.98, do Senado Federal."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6748"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-05-18"
 ementa: "Esclarece a documentacao necessaria a instrucao de processos relativos as operacoes de credito por antecipacao de receita orcamentaria e por divida fundada, nos termos do disposto na Resolucao n. 78, de 01.07.98, do Senado Federal."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6748"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006748
 

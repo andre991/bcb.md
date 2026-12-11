@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17719"
+id: "bcb:comunicado:17719"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17719"
 titulo: "COMUNICADO N. 017719"
-data_publicacao: "2008-11-21"
+data: "2008-11-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap, tendo por objetivo o prosseguimento da rolagem do vencimento do dia 1º de dezembro de 2008."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17719"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-11-21"
 ementa: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap, tendo por objetivo o prosseguimento da rolagem do vencimento do dia 1º de dezembro de 2008."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17719"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017719
 

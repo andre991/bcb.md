@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-497"
+id: "bcb:ato-do-presidente:497"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "497"
 titulo: "ATO-PRESI N. 000497"
-data_publicacao: "1996-03-25"
+data: "1996-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 26.07.85, publicado no Diario Oficial da Uniao de 29.07.85, a DEALER DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A. (CGC n. 62.548.219/0001-87), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=497"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-03-25"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 26.07.85, publicado no Diario Oficial da Uniao de 29.07.85, a DEALER DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A. (CGC n. 62.548.219/0001-87), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=497"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000497
 

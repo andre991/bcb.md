@@ -1,15 +1,20 @@
 ---
-id: "circular-3055"
+id: "bcb:circular:3055"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3055"
 titulo: "Circular Nº 3.055"
-data_publicacao: "2001-08-09"
+data: "2001-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para entrega de de declarações do Censo 2001 de Capitais Estrangeiros no País."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3055"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-09"
 ementa: "Prorroga o prazo para entrega de de declarações do Censo 2001 de Capitais Estrangeiros no País."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3055"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.055
 

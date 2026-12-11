@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16536"
+id: "bcb:comunicado:16536"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16536"
 titulo: "COMUNICADO N. 016536"
-data_publicacao: "2008-02-20"
+data: "2008-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargo de administração na Cooperativa de Crédito dos Empresários do Alto Vale do Rio Negro - SCRCRED"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16536"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-02-20"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargo de administração na Cooperativa de Crédito dos Empresários do Alto Vale do Rio Negro - SCRCRED"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16536"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016536
 

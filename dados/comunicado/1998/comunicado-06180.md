@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6180"
+id: "bcb:comunicado:6180"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6180"
 titulo: "COMUNICADO N. 006180"
-data_publicacao: "1998-05-21"
+data: "1998-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financei- ras e Bolsas de Valores comunicacao de autoridade judiciaria, em adita- mento ao Comunicado n. 002476."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6180"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-05-21"
 ementa: "Transmite as Instituicoes Financei- ras e Bolsas de Valores comunicacao de autoridade judiciaria, em adita- mento ao Comunicado n. 002476."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6180"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006180
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2584"
+id: "bcb:circular:2584"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2584"
 titulo: "Circular Nº 2.584"
-data_publicacao: "1995-06-28"
+data: "1995-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Sistema de Registros de Operações de Crédito com o Setor Público - prorroga o prazo para início de cobrança de multas pecuniárias, definido pela Circular nº 2.544, de 23.02.95."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2584"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-28"
 ementa: "Sistema de Registros de Operações de Crédito com o Setor Público - prorroga o prazo para início de cobrança de multas pecuniárias, definido pela Circular nº 2.544, de 23.02.95."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2584"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.584
 

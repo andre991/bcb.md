@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-364"
+id: "bcb:carta-circular:364"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "364"
 titulo: "Carta Circular Nº 364"
-data_publicacao: "1979-11-01"
+data: "1979-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "DISPENSA A REMESSA AO BCB, DOS DOCUMENTOS QUE ESPECIFICA, QUANDO DA INSTRUCAO DE PROCESSOS RELATIVOS A ELEICAO/REELEICAO OU NOMEACAO DE ADMINISTRADORES E DE COMPONENTES DE ORGAOS ESTATUTARIOS E A RENOVACAO DE INFORMES CADASTRAIS, DAS SOCIEDADES DE INVESTIMENTO - DL 1401 - E DE ARRENDAMENTO MERCANTIL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=364"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-11-01"
 ementa: "DISPENSA A REMESSA AO BCB, DOS DOCUMENTOS QUE ESPECIFICA, QUANDO DA INSTRUCAO DE PROCESSOS RELATIVOS A ELEICAO/REELEICAO OU NOMEACAO DE ADMINISTRADORES E DE COMPONENTES DE ORGAOS ESTATUTARIOS E A RENOVACAO DE INFORMES CADASTRAIS, DAS SOCIEDADES DE INVESTIMENTO - DL 1401 - E DE ARRENDAMENTO MERCANTIL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=364"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 364
 

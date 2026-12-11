@@ -1,15 +1,20 @@
 ---
-id: "circular-1735"
+id: "bcb:circular:1735"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1735"
 titulo: "Circular Nº 1.735"
-data_publicacao: "1990-05-24"
+data: "1990-05-24"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA OS PERÍODOS DE CÁLCULO E AJUSTAMENTO PARA CUMPRIMENTO DA EXIGIBILIDADE DO CRÉDITO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1735"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-24"
 ementa: "ALTERA OS PERÍODOS DE CÁLCULO E AJUSTAMENTO PARA CUMPRIMENTO DA EXIGIBILIDADE DO CRÉDITO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1735"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.735
 

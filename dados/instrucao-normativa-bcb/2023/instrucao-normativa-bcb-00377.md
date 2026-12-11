@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-377"
+id: "bcb:instrucao-normativa-bcb:377"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "377"
 titulo: "Instrução Normativa BCB N° 377"
-data_publicacao: "2023-05-02"
+data: "2023-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o calendário para os pontos de controle do processo de publicação em produção da versão 1.0.0 (ou posterior) das APIs de dados abertos de Capitalização, Previdência e Seguros Pessoais do Open Finance."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=377"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-05-02"
 ementa: "Divulga o calendário para os pontos de controle do processo de publicação em produção da versão 1.0.0 (ou posterior) das APIs de dados abertos de Capitalização, Previdência e Seguros Pessoais do Open Finance."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=377"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 377
 

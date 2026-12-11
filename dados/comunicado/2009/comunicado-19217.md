@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19217"
+id: "bcb:comunicado:19217"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19217"
 titulo: "COMUNICADO N. 019217"
-data_publicacao: "2009-12-28"
+data: "2009-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica orientações preliminares relativas à utilização de abordagens avançadas, baseadas em modelos internos, para fins de apuração da parcela POPR do Patrimônio de Referência Exigido (PRE)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19217"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-28"
 ementa: "Comunica orientações preliminares relativas à utilização de abordagens avançadas, baseadas em modelos internos, para fins de apuração da parcela POPR do Patrimônio de Referência Exigido (PRE)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19217"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019217
 

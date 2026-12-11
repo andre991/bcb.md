@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30421"
+id: "bcb:comunicado:30421"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30421"
 titulo: "Comunicado N° 30.421"
-data_publicacao: "2017-02-10"
+data: "2017-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 9 de fevereiro de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30421"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-02-10"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 9 de fevereiro de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30421"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.421
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3506"
+id: "bcb:resolucao:3506"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3506"
 titulo: "Resolução Nº 3.506"
-data_publicacao: "2007-10-26"
+data: "2007-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as aplicações dos recursos dos regimes próprios de previdência social instituídos pela União, Estados, Distrito Federal e Municípios."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3506"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-10-26"
 ementa: "Dispõe sobre as aplicações dos recursos dos regimes próprios de previdência social instituídos pela União, Estados, Distrito Federal e Municípios."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3506"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.506
 

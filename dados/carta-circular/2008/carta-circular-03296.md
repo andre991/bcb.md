@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3296"
+id: "bcb:carta-circular:3296"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3296"
 titulo: "Carta Circular Nº 3.296"
-data_publicacao: "2008-02-18"
+data: "2008-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos a respeito da prestação de informações do recolhimento compulsório e do encaixe obrigatório sobre captações de depósitos interfinanceiros de sociedades de arrendamento mercantil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3296"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-02-18"
 ementa: "Divulga procedimentos a respeito da prestação de informações do recolhimento compulsório e do encaixe obrigatório sobre captações de depósitos interfinanceiros de sociedades de arrendamento mercantil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3296"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.296
 

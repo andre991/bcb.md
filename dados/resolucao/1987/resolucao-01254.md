@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1254"
+id: "bcb:resolucao:1254"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1254"
 titulo: "Resolução Nº 1.254"
-data_publicacao: "1987-01-28"
+data: "1987-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA FINANCEIRO DA HABITACAO - CONCESSAO DE FINANCIAMENTO PARA AQUISICAO DE IMOVEIS COM PRECOS DE VENDA SUPERIORES AO PREVISTO NO ITEM V DA RESOLUCAO 1221, DE 24/11//1986, DESDE QUE A PROPOSTA DE FINANCIAMENTO OU A PROMESSA DE COMPRA E VENDA TENHA SIDO FORMULADA ANTES DA DATA DE PUBLICACAO DAQUELE NORMATIVO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1254"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-01-28"
 ementa: "SISTEMA FINANCEIRO DA HABITACAO - CONCESSAO DE FINANCIAMENTO PARA AQUISICAO DE IMOVEIS COM PRECOS DE VENDA SUPERIORES AO PREVISTO NO ITEM V DA RESOLUCAO 1221, DE 24/11//1986, DESDE QUE A PROPOSTA DE FINANCIAMENTO OU A PROMESSA DE COMPRA E VENDA TENHA SIDO FORMULADA ANTES DA DATA DE PUBLICACAO DAQUELE NORMATIVO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1254"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.254
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15044"
+id: "bcb:comunicado:15044"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15044"
 titulo: "COMUNICADO N. 015044"
-data_publicacao: "2006-11-13"
+data: "2006-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre o exame de pleitos de interesse das instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e administradoras de consórcio e revoga o Comunicado 12.716, de 2004."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15044"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-11-13"
 ementa: "Esclarece sobre o exame de pleitos de interesse das instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e administradoras de consórcio e revoga o Comunicado 12.716, de 2004."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15044"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015044
 

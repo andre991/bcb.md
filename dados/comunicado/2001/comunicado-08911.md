@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8911"
+id: "bcb:comunicado:8911"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8911"
 titulo: "COMUNICADO N. 008911"
-data_publicacao: "2001-10-03"
+data: "2001-10-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Calendário das Reuniões Ordinárias do Comitê de Política Monetária (COPOM) para o ano de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8911"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-10-03"
 ementa: "Divulga o Calendário das Reuniões Ordinárias do Comitê de Política Monetária (COPOM) para o ano de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8911"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008911
 

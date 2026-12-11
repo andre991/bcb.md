@@ -1,15 +1,20 @@
 ---
-id: "circular-3518"
+id: "bcb:circular:3518"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3518"
 titulo: "Circular Nº 3.518"
-data_publicacao: "2010-12-22"
+data: "2010-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o fornecimento, ao Banco Central do Brasil, de informações relativas a captações de recursos no exterior."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3518"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-22"
 ementa: "Dispõe sobre o fornecimento, ao Banco Central do Brasil, de informações relativas a captações de recursos no exterior."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3518"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.518
 

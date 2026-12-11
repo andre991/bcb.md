@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45577"
+id: "bcb:comunicado:45577"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45577"
 titulo: "Comunicado N° 45.577"
-data_publicacao: "2026-07-16"
+data: "2026-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45577"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-16"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45577"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.577
 

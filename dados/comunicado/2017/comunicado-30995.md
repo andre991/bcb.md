@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30995"
+id: "bcb:comunicado:30995"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30995"
 titulo: "Comunicado N° 30.995"
-data_publicacao: "2017-07-18"
+data: "2017-07-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Dillon S.A. Distribuidora de Títulos e Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30995"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-07-18"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Dillon S.A. Distribuidora de Títulos e Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30995"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.995
 

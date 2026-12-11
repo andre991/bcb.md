@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14927"
+id: "bcb:comunicado:14927"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14927"
 titulo: "COMUNICADO N. 014927"
-data_publicacao: "2006-09-29"
+data: "2006-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA O PERCENTUAL E O LIMITE MÁXIMO DE TAXA DE JUROS PARA UTILIZAÇÃO EM CONTRATOS DE FINANCIAMENTO PREFIXADOS CELEBRADOS NO ÂMBITO DO SISTEMA FINANCEIRO DA HABITAÇÃO (SFH), DE QUE TRATA A RESOLUÇÃO 3.409, DE 2006, AMBOS RELATIVOS AO MÊS DE OUTUBRO DE 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14927"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-09-29"
 ementa: "DIVULGA O PERCENTUAL E O LIMITE MÁXIMO DE TAXA DE JUROS PARA UTILIZAÇÃO EM CONTRATOS DE FINANCIAMENTO PREFIXADOS CELEBRADOS NO ÂMBITO DO SISTEMA FINANCEIRO DA HABITAÇÃO (SFH), DE QUE TRATA A RESOLUÇÃO 3.409, DE 2006, AMBOS RELATIVOS AO MÊS DE OUTUBRO DE 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14927"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014927
 

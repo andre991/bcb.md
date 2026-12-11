@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-365"
+id: "bcb:ato-do-presidente:365"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "365"
 titulo: "ATO-PRESI N. 000365"
-data_publicacao: "1995-08-25"
+data: "1995-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do BIG S.A. - BANCO IRMAOS GUIMARAES (CGC n. 62.199.039/0001-37), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=365"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-25"
 ementa: "I - decretar a liquidacao extrajudicial do BIG S.A. - BANCO IRMAOS GUIMARAES (CGC n. 62.199.039/0001-37), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=365"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000365
 

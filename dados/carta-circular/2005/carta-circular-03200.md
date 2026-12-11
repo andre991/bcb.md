@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3200"
+id: "bcb:carta-circular:3200"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3200"
 titulo: "Carta Circular Nº 3.200"
-data_publicacao: "2005-08-03"
+data: "2005-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca do procedimento a ser adotado para a comprovação da qualidade e da extensão dos poderes dos bispos e dos párocos da Igreja Católica, ou de seus representantes, mandatários ou prepostos, para figurar em negócios jurídicos celebrados com instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3200"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-08-03"
 ementa: "Esclarece acerca do procedimento a ser adotado para a comprovação da qualidade e da extensão dos poderes dos bispos e dos párocos da Igreja Católica, ou de seus representantes, mandatários ou prepostos, para figurar em negócios jurídicos celebrados com instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3200"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.200
 

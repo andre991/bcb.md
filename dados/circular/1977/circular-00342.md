@@ -1,15 +1,20 @@
 ---
-id: "circular-342"
+id: "bcb:circular:342"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "342"
 titulo: "Circular Nº 342"
-data_publicacao: "1977-03-30"
+data: "1977-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTO RESTITUIVEL SOBRE IMPORTACOES - ESTABELECIMENTO DO PRAZO MINIMO DE CINCO ANOS PARA AS OPERACOES DE CREDITO EXTERNO DESTINADAS A IMPORTACAO DOS BENS DE QUE TRATAM AS ALINEAS \"G\" E \"X\" DO ITEM IV DA RESOLUCAO 354, DE 02/12/75 - ALTERACOES INTRODUZIDAS PELA RESOLUCAO 422, DE 28/03/77."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=342"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-03-30"
 ementa: "RECOLHIMENTO RESTITUIVEL SOBRE IMPORTACOES - ESTABELECIMENTO DO PRAZO MINIMO DE CINCO ANOS PARA AS OPERACOES DE CREDITO EXTERNO DESTINADAS A IMPORTACAO DOS BENS DE QUE TRATAM AS ALINEAS \"G\" E \"X\" DO ITEM IV DA RESOLUCAO 354, DE 02/12/75 - ALTERACOES INTRODUZIDAS PELA RESOLUCAO 422, DE 28/03/77."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=342"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 342
 

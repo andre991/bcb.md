@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22256"
+id: "bcb:comunicado:22256"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22256"
 titulo: "Comunicado Nº 22.256"
-data_publicacao: "2012-04-05"
+data: "2012-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco Ford S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22256"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-05"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco Ford S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22256"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.256
 

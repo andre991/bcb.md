@@ -1,15 +1,20 @@
 ---
-id: "circular-885"
+id: "bcb:circular:885"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "885"
 titulo: "Circular Nº 885"
-data_publicacao: "1984-09-13"
+data: "1984-09-13"
 orgao: "Banco Central do Brasil"
+resumo: "AUTORIZACAO AOS BANCOS DE INVESTIMENTO E AS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO PARA PRATICAREM DE OPERACOES DE CREDITO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=885"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-09-13"
 ementa: "AUTORIZACAO AOS BANCOS DE INVESTIMENTO E AS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO PARA PRATICAREM DE OPERACOES DE CREDITO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=885"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 885
 

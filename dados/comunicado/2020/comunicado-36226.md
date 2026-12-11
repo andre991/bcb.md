@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36226"
+id: "bcb:comunicado:36226"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36226"
 titulo: "Comunicado N° 36.226"
-data_publicacao: "2020-09-30"
+data: "2020-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para conclusão de inquéritos"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36226"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-09-30"
 ementa: "Prorroga o prazo para conclusão de inquéritos"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36226"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.226
 

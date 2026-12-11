@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4208"
+id: "bcb:resolucao:4208"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4208"
 titulo: "Resolução Nº 4.208"
-data_publicacao: "2013-03-28"
+data: "2013-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as disposições do Manual de Crédito Rural (MCR 18-15) e autoriza a reprogramação do reembolso de operações de crédito rural para estocagem de café contratadas ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé), dos Recursos Obrigatórios (MCR 6-2) ou dos Recursos da Poupança Rural (MCR 6-4)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4208"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-28"
 ementa: "Altera as disposições do Manual de Crédito Rural (MCR 18-15) e autoriza a reprogramação do reembolso de operações de crédito rural para estocagem de café contratadas ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé), dos Recursos Obrigatórios (MCR 6-2) ou dos Recursos da Poupança Rural (MCR 6-4)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4208"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.208
 

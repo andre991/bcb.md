@@ -1,15 +1,20 @@
 ---
-id: "resolucao-10"
+id: "bcb:resolucao:10"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "10"
 titulo: "Resolução Nº 10"
-data_publicacao: "1965-11-26"
+data: "1965-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTO COMPULSORIO A ORDEM DO BANCO CENTRAL - CLASSIFICACAO E PERCENTAGEM - ALTERACAO DOS ITENS IV E I DA RESOLUCAO 05, DE 26/08/65. APROVADO COM OBSERVACOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=10"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1965-11-26"
 ementa: "RECOLHIMENTO COMPULSORIO A ORDEM DO BANCO CENTRAL - CLASSIFICACAO E PERCENTAGEM - ALTERACAO DOS ITENS IV E I DA RESOLUCAO 05, DE 26/08/65. APROVADO COM OBSERVACOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=10"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 10
 

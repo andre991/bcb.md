@@ -1,15 +1,20 @@
 ---
-id: "circular-2585"
+id: "bcb:circular:2585"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2585"
 titulo: "Circular Nº 2.585"
-data_publicacao: "1995-06-30"
+data: "1995-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o redutor \"R\" fixado no art. 3º, parágrafo único, inciso I, alínea \"b\", da Resolução nº 2.097, de 27.07.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2585"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-30"
 ementa: "Altera o redutor \"R\" fixado no art. 3º, parágrafo único, inciso I, alínea \"b\", da Resolução nº 2.097, de 27.07.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2585"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.585
 

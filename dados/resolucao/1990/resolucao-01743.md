@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1743"
+id: "bcb:resolucao:1743"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1743"
 titulo: "Resolução Nº 1.743"
-data_publicacao: "1990-08-30"
+data: "1990-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA A ALÍQUOTA DO IMPOSTO DE EXPORTAÇÃO FIXADA PARA AS EXPORTAÇÕES DE MOTORES ELÉTRICOS TRIFÁSICOS DESTINADOS AO CANADÁ."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1743"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-30"
 ementa: "ALTERA A ALÍQUOTA DO IMPOSTO DE EXPORTAÇÃO FIXADA PARA AS EXPORTAÇÕES DE MOTORES ELÉTRICOS TRIFÁSICOS DESTINADOS AO CANADÁ."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1743"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.743
 

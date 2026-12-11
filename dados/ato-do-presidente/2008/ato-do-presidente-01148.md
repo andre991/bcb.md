@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1148"
+id: "bcb:ato-do-presidente:1148"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1148"
 titulo: "ATO-PRESI N. 001148"
-data_publicacao: "2008-09-24"
+data: "2008-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "I) declarar cessada a liquidação extrajudicial a que o BANCO ROYAL DE INVESTIMENTO S.A.(CNPJ 21.594.726/0001-70), com sede em São Paulo (SP), foi submetido pelo Ato PRESI 1.028, de 22 de maio de 2003, publicado no Diário Oficial da União de 23 de maio de 2003;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1148"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-09-24"
 ementa: "I) declarar cessada a liquidação extrajudicial a que o BANCO ROYAL DE INVESTIMENTO S.A.(CNPJ 21.594.726/0001-70), com sede em São Paulo (SP), foi submetido pelo Ato PRESI 1.028, de 22 de maio de 2003, publicado no Diário Oficial da União de 23 de maio de 2003;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1148"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001148
 

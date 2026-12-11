@@ -1,15 +1,20 @@
 ---
-id: "circular-3867"
+id: "bcb:circular:3867"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3867"
 titulo: "Circular N° 3.867"
-data_publicacao: "2017-12-19"
+data: "2017-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.632, de 21 de fevereiro de 2013, que define e consolida as regras do recolhimento compulsório sobre recursos à vista e a Circular nº 3.569, de 22 de dezembro de 2011, que define as regras do recolhimento compulsório sobre recursos a prazo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3867"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-19"
 ementa: "Altera a Circular nº 3.632, de 21 de fevereiro de 2013, que define e consolida as regras do recolhimento compulsório sobre recursos à vista e a Circular nº 3.569, de 22 de dezembro de 2011, que define as regras do recolhimento compulsório sobre recursos a prazo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3867"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.867
 

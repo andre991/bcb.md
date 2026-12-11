@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23165"
+id: "bcb:comunicado:23165"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23165"
 titulo: "Comunicado Nº 23.165"
-data_publicacao: "2012-11-27"
+data: "2012-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural e de Micro e Pequenos Empresários do Vale do Rio Grande Ltda. - Sicoob Uberaba, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23165"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-11-27"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural e de Micro e Pequenos Empresários do Vale do Rio Grande Ltda. - Sicoob Uberaba, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23165"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.165
 

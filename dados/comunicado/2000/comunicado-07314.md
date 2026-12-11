@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7314"
+id: "bcb:comunicado:7314"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7314"
 titulo: "COMUNICADO N. 007314"
-data_publicacao: "2000-02-24"
+data: "2000-02-24"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao de autoridade judiciaria referente a ex- administradores da Mafra Distribuidora de Titulos e Valores Mobiliarios Ltda. _ Em Liquidacao Extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7314"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-02-24"
 ementa: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao de autoridade judiciaria referente a ex- administradores da Mafra Distribuidora de Titulos e Valores Mobiliarios Ltda. _ Em Liquidacao Extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7314"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007314
 

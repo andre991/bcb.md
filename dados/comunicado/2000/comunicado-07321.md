@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7321"
+id: "bcb:comunicado:7321"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7321"
 titulo: "COMUNICADO N. 007321"
-data_publicacao: "2000-02-25"
+data: "2000-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece a documentacao necessaria a instrucao de processos relativos as operacoes de credito por antecipacao de receita orcamentaria e por divida fundada, nos termos do disposto na Resolucao n. 78, de 01.07.98, do Senado Federal."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7321"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-02-25"
 ementa: "Esclarece a documentacao necessaria a instrucao de processos relativos as operacoes de credito por antecipacao de receita orcamentaria e por divida fundada, nos termos do disposto na Resolucao n. 78, de 01.07.98, do Senado Federal."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7321"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007321
 

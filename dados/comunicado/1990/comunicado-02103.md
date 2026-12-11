@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2103"
+id: "bcb:comunicado:2103"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2103"
 titulo: "COMUNICADO N. 002103"
-data_publicacao: "1990-05-17"
+data: "1990-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE O CONCEITO DE DEFICIENCIA (D) JUNTO AO BANCO CENTRAL, UTILIZADO NA FORMULA DE QUE TRATA A CIRCULAR N. 1.702, DE 30.04.90, E OUTROS ASPECTOS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2103"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-17"
 ementa: "ESCLARECE O CONCEITO DE DEFICIENCIA (D) JUNTO AO BANCO CENTRAL, UTILIZADO NA FORMULA DE QUE TRATA A CIRCULAR N. 1.702, DE 30.04.90, E OUTROS ASPECTOS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2103"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002103
 

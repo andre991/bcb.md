@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-68"
+id: "bcb:resolucao-bcb:68"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "68"
 titulo: "Resolução BCB N° 68"
-data_publicacao: "2021-02-03"
+data: "2021-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento do Comitê de Estabilidade Financeira (Comef), anexo à Circular nº 3.927, de 11 de fevereiro de 2019."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=68"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-02-03"
 ementa: "Altera o Regulamento do Comitê de Estabilidade Financeira (Comef), anexo à Circular nº 3.927, de 11 de fevereiro de 2019."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=68"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 68
 

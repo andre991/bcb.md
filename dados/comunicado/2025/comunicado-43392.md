@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43392"
+id: "bcb:comunicado:43392"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43392"
 titulo: "Comunicado N° 43.392"
-data_publicacao: "2025-06-25"
+data: "2025-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43392"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-25"
 ementa: "Divulga o resultado de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43392"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.392
 

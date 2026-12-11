@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1193"
+id: "bcb:resolucao:1193"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1193"
 titulo: "Resolução Nº 1.193"
-data_publicacao: "1986-09-24"
+data: "1986-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - IMPORTACAO DE LEITE EM PO PELO SETOR PRIVADO (IOF). REDUCAO A ZERO DA ALIQUOTA INCIDENTE SOBRE OPERACOES DE CAMBIO NA IMPORTACAO DE LEITE EM PO INTEGRAL. DISPENSA DAS EXIGENCIAS DA RESOLUCAO 767, DE 06/10/82 E DO COMUNICADO GECAM 312, DE 04/06/76. REVOGACAO DA RESOLUCAO 1151, DE 18/07/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1193"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-09-24"
 ementa: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - IMPORTACAO DE LEITE EM PO PELO SETOR PRIVADO (IOF). REDUCAO A ZERO DA ALIQUOTA INCIDENTE SOBRE OPERACOES DE CAMBIO NA IMPORTACAO DE LEITE EM PO INTEGRAL. DISPENSA DAS EXIGENCIAS DA RESOLUCAO 767, DE 06/10/82 E DO COMUNICADO GECAM 312, DE 04/06/76. REVOGACAO DA RESOLUCAO 1151, DE 18/07/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1193"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.193
 

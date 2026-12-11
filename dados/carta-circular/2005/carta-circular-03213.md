@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3213"
+id: "bcb:carta-circular:3213"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3213"
 titulo: "Carta Circular Nº 3.213"
-data_publicacao: "2005-10-24"
+data: "2005-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga critérios para credenciamento e descredenciamento de instituições \"dealers\" que operarão com o Departamento de Operações das Reservas Internacionais (Depin) - Circular n. 3083, de 30 de janeiro de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3213"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-10-24"
 ementa: "Divulga critérios para credenciamento e descredenciamento de instituições \"dealers\" que operarão com o Departamento de Operações das Reservas Internacionais (Depin) - Circular n. 3083, de 30 de janeiro de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3213"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.213
 

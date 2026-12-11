@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8249"
+id: "bcb:comunicado:8249"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8249"
 titulo: "COMUNICADO N. 008249"
-data_publicacao: "2001-03-07"
+data: "2001-03-07"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o termino do periodo pre- visto no paragrafo 6. do Comunicado 8.234, de 23 de fevereiro de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8249"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-07"
 ementa: "Prorroga o termino do periodo pre- visto no paragrafo 6. do Comunicado 8.234, de 23 de fevereiro de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8249"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008249
 

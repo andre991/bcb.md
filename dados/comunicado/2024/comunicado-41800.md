@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41800"
+id: "bcb:comunicado:41800"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41800"
 titulo: "Comunicado N° 41.800"
-data_publicacao: "2024-06-28"
+data: "2024-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 27 de junho de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41800"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-06-28"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 27 de junho de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41800"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.800
 

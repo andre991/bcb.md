@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1545"
+id: "bcb:resolucao:1545"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1545"
 titulo: "Resolução Nº 1.545"
-data_publicacao: "1988-12-22"
+data: "1988-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITOS EM LIQUIDACAO - OPERACOES DE ARRENDAMENTO MERCANTIL - PROPOSTA DE ALTERACAO - PROPOE QUE SEJA BAIXADO NORMATIVO ALTERANDO O ITEM X DA RESOLUCAO 1423, DE 27/11/87, DE MODO A DISPENSAR O MESMO TRATAMENTO PREVISTO NO ITEM IV DAQUELA RESOLUCAO AS OPERACOES DE ARRENDAMENTO MERCANTIL, LIMITADO O VALOR, NO CASO DE BENS IMOVEIS ARRENDADOS, AO VALOR DE AVALIACAO ATESTADA POR LAUDO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1545"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-12-22"
 ementa: "CREDITOS EM LIQUIDACAO - OPERACOES DE ARRENDAMENTO MERCANTIL - PROPOSTA DE ALTERACAO - PROPOE QUE SEJA BAIXADO NORMATIVO ALTERANDO O ITEM X DA RESOLUCAO 1423, DE 27/11/87, DE MODO A DISPENSAR O MESMO TRATAMENTO PREVISTO NO ITEM IV DAQUELA RESOLUCAO AS OPERACOES DE ARRENDAMENTO MERCANTIL, LIMITADO O VALOR, NO CASO DE BENS IMOVEIS ARRENDADOS, AO VALOR DE AVALIACAO ATESTADA POR LAUDO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1545"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.545
 

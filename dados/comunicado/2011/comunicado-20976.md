@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20976"
+id: "bcb:comunicado:20976"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20976"
 titulo: "COMUNICADO N. 020976"
-data_publicacao: "2011-04-29"
+data: "2011-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento do Banco Credibel S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20976"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-29"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento do Banco Credibel S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20976"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020976
 

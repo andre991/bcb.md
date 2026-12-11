@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-118"
+id: "bcb:carta-circular:118"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "118"
 titulo: "Carta Circular Nº 118"
-data_publicacao: "1974-08-16"
+data: "1974-08-16"
 orgao: "Banco Central do Brasil"
+resumo: "MODIFICA AS NORMAS CONTIDAS NO MCR 10-2-7, VISANDO A NAO DIFICULTAR A ASSISTENCIA CREDITICIA AOS PEQUENOS E MEDIOS PECUARISTAS QUE EXPLORAM A BOVINOCULTURA DE CORTE OU MISTA NAS AREAS ABRANGIDAS PELOS PROGRAMAS COORDENADOS PELO CONDEPE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=118"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-08-16"
 ementa: "MODIFICA AS NORMAS CONTIDAS NO MCR 10-2-7, VISANDO A NAO DIFICULTAR A ASSISTENCIA CREDITICIA AOS PEQUENOS E MEDIOS PECUARISTAS QUE EXPLORAM A BOVINOCULTURA DE CORTE OU MISTA NAS AREAS ABRANGIDAS PELOS PROGRAMAS COORDENADOS PELO CONDEPE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=118"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 118
 

@@ -1,14 +1,18 @@
 ---
-id: "decisao-conjunta-13"
+id: "bcb:decisao-conjunta:13"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Decisão Conjunta"
 numero: "13"
 titulo: "DECISAO-CONJUNTA N. 000013"
-data_publicacao: "2003-03-14"
+data: "2003-03-14"
 orgao: "Banco Central do Brasil"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Decis%C3%A3o%20Conjunta&numero=13"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-03-14"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Decis%C3%A3o%20Conjunta&numero=13"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # DECISAO-CONJUNTA N. 000013
 

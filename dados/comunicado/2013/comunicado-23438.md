@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23438"
+id: "bcb:comunicado:23438"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23438"
 titulo: "Comunicado Nº 23.438"
-data_publicacao: "2013-02-01"
+data: "2013-02-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados Noroeste - SICOOB Noroeste SC"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23438"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-02-01"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados Noroeste - SICOOB Noroeste SC"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23438"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.438
 

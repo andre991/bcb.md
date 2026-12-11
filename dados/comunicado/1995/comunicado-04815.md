@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4815"
+id: "bcb:comunicado:4815"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4815"
 titulo: "COMUNICADO N. 004815"
-data_publicacao: "1995-10-04"
+data: "1995-10-04"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4815"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-10-04"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4815"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004815
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3696"
+id: "bcb:resolucao:3696"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3696"
 titulo: "Resolução Nº 3.696"
-data_publicacao: "2009-03-26"
+data: "2009-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 9º-J da Resolução nº 2.827, de 30 de março de 2001, com redação dada pelas Resoluções nº 3.453, de 26 de abril de 2007, e nº 3.536, de 31 de janeiro de 2008, e amplia limite para a contratação de operações de crédito no âmbito do Programa Caminho da Escola."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3696"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-26"
 ementa: "Altera o art. 9º-J da Resolução nº 2.827, de 30 de março de 2001, com redação dada pelas Resoluções nº 3.453, de 26 de abril de 2007, e nº 3.536, de 31 de janeiro de 2008, e amplia limite para a contratação de operações de crédito no âmbito do Programa Caminho da Escola."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3696"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.696
 

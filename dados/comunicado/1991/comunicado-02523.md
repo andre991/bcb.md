@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2523"
+id: "bcb:comunicado:2523"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2523"
 titulo: "COMUNICADO N. 002523"
-data_publicacao: "1991-09-04"
+data: "1991-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA OS DIAS 05, 06 E 09 DE SETEMBRO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2523"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-09-04"
 ementa: "FIXA A TRD PARA OS DIAS 05, 06 E 09 DE SETEMBRO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2523"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002523
 
