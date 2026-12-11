@@ -1,0 +1,20 @@
+---
+id: "resolucao-83"
+tipo: "Resolução"
+numero: "83"
+titulo: "Resolução Nº 83"
+data_publicacao: "1968-01-03"
+orgao: "Banco Central do Brasil"
+ementa: "COBERTURA CAMBIAL PARA AS REMESSAS DESTINADAS AO PAGAMENTO DE EMPRESTIMOS CONTRAIDOS CONFORME RESOLUCOES 63, DE 21/08/67 E 64, DE 23/08/67 - REVOGACAO DA FACULDADE DE CONTRATAR CAMBIO PARA LIQUIDACAO FUTURA, CONCEDIDA AOS TOMADORES DE EMPRESTIMOS EXTERNOS NOS TERMOS DA INSTRUCAO SUMOC 289."
+revogada: true
+cancelada: false
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=83"
+fonte: "Banco Central do Brasil - Busca de Normas"
+---
+# Resolução Nº 83
+
+> **Ementa:** COBERTURA CAMBIAL PARA AS REMESSAS DESTINADAS AO PAGAMENTO DE EMPRESTIMOS CONTRAIDOS CONFORME RESOLUCOES 63, DE 21/08/67 E 64, DE 23/08/67 - REVOGACAO DA FACULDADE DE CONTRATAR CAMBIO PARA LIQUIDACAO FUTURA, CONCEDIDA AOS TOMADORES DE EMPRESTIMOS EXTERNOS NOS TERMOS DA INSTRUCAO SUMOC 289.
+
+> **Situação:** revogada
+
+RESOLUCAO N. 000083 ------------------- O BANCO CENTRAL DO BRASIL, na forma da deliberação do Conselho Monetário Nacional, em sessão desta data, de acordo com o disposto nos arts. 4º, incisos V e XXXI, e 9º, da Lei nº 4.595, de 31 de dezembro de 1964, R E S O L V E : I - Assegurar, nos seus respectivos vencimentos, cobertura cambial para as remessas destinadas ao pagamento do principal, juros e comissões decorrentes de empréstimos externos contraídos nas condições das Resoluções nºs 63 e 64, de 21 e 23 de agosto de 1967, respectivamente, deste Banco. II - Revogar a faculdade de contratar câmbio para liquidação futura, concedida aos tomadores de empréstimos externos ingressados nos termos da Instrução nº 289, de 14 de janeiro de 1965, da extinta Superintendência da Moeda e do Crédito. III - Esclarecer que o disposto no item II desta Resolução não se aplica aos certificados de registro já emitidos pela Carteira de Câmbio do Banco do Brasil S.A. Rio de Janeiro-GB, 3 de janeiro de 1968 Ruy Aguiar da Silva Leme Presidente
