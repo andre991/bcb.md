@@ -20,27 +20,35 @@ cancelada: false
 
 > **Ementa:** Altera a Resolução CMN nº 4.995, de 24 de março de 2022.
 
+Voto
+
+RESOLUÇÃO CMN Nº 5.354, DE 11 DE DEZEMBRO DE 2026
+
+Altera a Resolução CMN nº 4.995, de 24 de março de 2022.
+
 O Banco Central do Brasil, na forma do art. 9º da Lei nº 4.595, de 31 de dezembro de 1964, torna público que o Conselho Monetário Nacional, em sessão extraordinária realizada em 11 de dezembro de 2026, tendo em vista as disposições dos arts. 3º, _caput_, incisos IV, VI e VII, e 4º, _caput_, incisos VI, VIII e X, da mencionada Lei,
 
 R E S O L V E U :
 
 Art. 1º A Resolução CMN nº 4.995, de 24 de março de 2022, publicada no Diário Oficial da União de 28 de março de 2022, passa a vigorar com as seguintes alterações:
 
-“Art. 12. .................................................
+“Art. 12. ..................................................................................................................................
 
 I - informações relativas às operações de crédito contratadas por órgãos e entidades mencionados no art. 2º, _caput_, inciso I, que tenham personalidade jurídica de direito público; e
 
-......................................................” (NR)
+.......................................................................................................................................” (NR)
 
 Art. 2º O anexo à Resolução CMN nº 4.995, de 24 de março de 2022, publicada no Diário Oficial da União de 28 de março de 2022, passa a vigorar com as alterações constantes no anexo a esta Resolução.
 
-Art. 3º Esta Resolução entra em vigor na data de sua publicação. GABRIEL MURICCA GALÍPOLO Presidente do Banco Central do Brasil
+Art. 3º Esta Resolução entra em vigor na data de sua publicação.
+
+GABRIEL MURICCA GALÍPOLO Presidente do Banco Central do Brasil
 
 ANEXO
 
 (Anexo à Resolução CMN nº 4.995, de 24 de março de 2022)
 
-Limite anual para contratação de operações de crédito para os órgãos e entidades do setor público a ser observado pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil.
+**Limite anual para contratação de operações de crédito para os órgãos e entidades do setor público a ser observado pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil.**
 
 | **Ano** | **Operações com garantia da União** | **Operações sem garantia da União** | **Total** |
 |---|---|---|---|

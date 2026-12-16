@@ -20,6 +20,12 @@ cancelada: false
 
 > **Ementa:** Dispõe sobre a remessa de informações referentes ao valor da parcela dos ativos ponderados pelo risco – RWA relativa ao cálculo do capital requerido para as exposições ao risco de crédito dos instrumentos financeiros classificados na carteira de negociação – RWADRC e às sensibilidades dos instrumentos sujeitos ao risco de mercado – RWASENS.
 
+Resolução Nº 616
+
+RESOLUÇÃO BCB Nº 616, DE 10 DE DEZEMBRO DE 2026
+
+Dispõe sobre a remessa de informações referentes ao valor da parcela dos ativos ponderados pelo risco – RWA relativa ao cálculo do capital requerido para as exposições ao risco de crédito dos instrumentos financeiros classificados na carteira de negociação – RWADRC e às sensibilidades dos instrumentos sujeitos ao risco de mercado – RWASENS.
+
 A Diretoria Colegiada do Banco Central do Brasil, em sessão realizada em 10 de dezembro de 2026, com base nos arts. 9º, 11, _caput_, inciso VII, e 37 da Lei nº 4.595, de 31 de dezembro de 1964, no art. 9º-A da Lei nº 4.728, de 14 de julho de 1965, no art. 9º, _caput_, inciso II, da Lei nº 12.865, de 9 de outubro de 2013, nos arts. 4º e 6º da Lei nº 14.478, de 21 de dezembro de 2022, e nos arts. 1º e 2º do Decreto nº 11.563, de 13 de junho de 2023, e tendo em vista o disposto nas Resoluções ns. 4.553, de 30 de janeiro de 2017, 4.557, de 23 de fevereiro de 2017, e 4.282, de 4 de novembro de 2013, na Resolução CMN nº 4.958, de 21 de outubro de 2021, e nas Resoluções BCB ns. 200, de 11 de março de 2022, 265, de 25 de novembro de 2022, 313, de 26 de abril de 2023, 436, de 28 de novembro de 2024, e 470, de 30 de abril de 2025,
 
 R E S O L V E :
@@ -70,4 +76,8 @@ Art. 5º As instituições obrigadas a fazer o encaminhamento, nos termos do art
 
 Art. 6º O Banco Central do Brasil estabelecerá a forma, o prazo de remessa e as demais condições necessárias ao atendimento do disposto nesta Resolução.
 
-Art. 7º Esta Resolução entra em vigor em 1º de janeiro de 2027. AILTON DE AQUINO SANTOS Diretor de Fiscalização
+Art. 7º Esta Resolução entra em vigor em 1º de janeiro de 2027.
+
+AILTON DE AQUINO SANTOS
+
+Diretor de Fiscalização
