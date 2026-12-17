@@ -20,6 +20,12 @@ cancelada: false
 
 > **Ementa:** Altera as Instruções Normativas BCB ns. 426, 429 e 432, todas de 1º de dezembro de 2023, que definem rubricas contábeis do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif).
 
+Alterações do Cosif
+
+INSTRUÇÃO NORMATIVA BCB​​ Nº 796, DE 16 DE DEZEM​BRO DE 2026
+
+Altera as Instruções Normativas BCB ns. 426, 429 e 432, todas de 1º de dezembro de 2023, que definem​ rubricas contábeis do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif).
+
 O Chefe do Departamento de Regulação do Sistema Financeiro (Denor), no uso da atribuição que lhe confere o art. 23, inciso I, alínea "a", do Regimento Interno do Banco Central do Brasil, anexo à Resolução BCB nº 340, de 21 de setembro de 2023, com base nos arts. 12 da Resolução CMN nº 4.858, de 23 de outubro de 2020, e 10 da Resolução BCB nº 92, de 6 de maio de 2021,
 
 R E S O L V E :
@@ -70,7 +76,7 @@ Parágrafo único. A partir da data-base mencionada no _caput_, eventuais saldos
 
 Art. 6º Esta Instrução Normativa entra em vigor na data de sua publicação.
 
-MARDILSON FERNANDES QUEIROZ
+MARDILSON FERNAND​ES QUEIROZ
 
 NOTA 1152/2026 – BCB/DENOR, DE 16 DE DEZEMBRO DE 2026
 
@@ -102,4 +108,4 @@ De acordo.
 
 MARDILSON FERNANDES QUEIROZ
 
-Chefe de Departamento
+Chefe de Departa​mento
