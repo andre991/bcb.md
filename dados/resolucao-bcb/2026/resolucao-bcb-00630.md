@@ -20,6 +20,12 @@ cancelada: false
 
 > **Ementa:** Altera o Anexo I à Resolução BCB nº 150, de 6 de outubro de 2021, e a Resolução BCB nº 522, de 10 de novembro de 2025, para explicitar a continuidade dos deveres de conformidade após a autorização de que tratam os arts. 16 e 20 do referido anexo, tornar inequívoca a obrigatoriedade de constituição e manutenção do fundo de garantia do instituidor e estabelecer regime transitório aplicável ao monitoramento dos subcredenciadores.
 
+Resolução Nº 630
+
+RESOLUÇÃO BCB Nº 630, DE 15 DE DEZEMBRO DE 2026
+
+Altera o Anexo I à Resolução BCB nº 150, de 6 de outubro de 2021, e a Resolução BCB nº 522, de 10 de novembro de 2025, para explicitar a continuidade dos deveres de conformidade após a autorização de que tratam os arts. 16 e 20 do referido anexo, tornar inequívoca a obrigatoriedade de constituição e manutenção do fundo de garantia do instituidor e estabelecer regime transitório aplicável ao monitoramento dos subcredenciadores.
+
 A Diretoria Colegiada do Banco Central do Brasil, em sessão realizada em 15 de dezembro de 2026, com base nos arts. 6º, 7º, 9º, 12-C e 15 da Lei nº 12.865, de 9 de outubro de 2013, e tendo em vista o disposto na Resolução nº 4.282, de 4 de novembro de 2013,
 
 R E S O L V E :
@@ -34,9 +40,9 @@ I - o instituidor deve promover os ajustes necessários no regulamento e adotar 
 
 II - os participantes devem adequar suas práticas e adotar as providências que lhes couberem para o cumprimento da legislação e da regulamentação aplicáveis.” (NR)
 
-“Art. 35-C. .............................................
+“Art. 35-C. .............................................................................................................................
 
-............................................................
+................................................................................................................................................
 
 § 3º O regulamento do arranjo deverá prever a constituição e a manutenção do fundo de garantia do instituidor, bem como os critérios e as condições para sua utilização em caso de situação extrema.
 
@@ -44,7 +50,7 @@ II - os participantes devem adequar suas práticas e adotar as providências que
 
 § 4º A insuficiência de recursos no fundo de garantia do instituidor não exime o instituidor da responsabilidade de cobrir o fluxo financeiro residual das transações a serem liquidadas em situação extrema.
 
-......................................................” (NR)
+.......................................................................................................................................” (NR)
 
 Art. 2º A Resolução BCB nº 522, de 10 de novembro de 2025, publicada no Diário Oficial da União de 12 de novembro de 2025, passa a vigorar com as seguintes alterações:
 
@@ -64,4 +70,8 @@ II - a relação das regras necessárias ao cumprimento das obrigações de moni
 
 § 4º O disposto neste artigo não afasta nem limita a responsabilidade do instituidor do arranjo pelo cumprimento da regulamentação aplicável, pela gestão dos riscos do arranjo e pelo monitoramento de seus participantes, inclusive quanto ao fluxo financeiro residual das transações a serem liquidadas em situação extrema no âmbito do arranjo.” (NR)
 
-Art. 3º Esta Resolução entra em vigor na data de sua publicação. GILNEU FRANCISCO ASTOLFI VIVAN Diretor de Organização do Sistema Financeiro e de Resolução
+Art. 3º Esta Resolução entra em vigor na data de sua publicação.
+
+GILNEU FRANCISCO ASTOLFI VIVAN
+
+Diretor de Organização do Sistema Financeiro e de Resolução
