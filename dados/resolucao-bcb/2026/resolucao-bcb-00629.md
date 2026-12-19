@@ -20,6 +20,12 @@ cancelada: false
 
 > **Ementa:** Dispõe sobre a remessa ao Banco Central do Brasil das informações relativas aos ativos virtuais custodiados, às obrigações com clientes, às provas de reservas e às operações de staking de que trata a Resolução BCB nº 520, de 10 de novembro de 2025.
 
+Resolução Nº 629
+
+RESOLUÇÃO BCB Nº 629, DE 15 DE DEZEMBRO DE 2026
+
+Dispõe sobre a remessa ao Banco Central do Brasil das informações relativas aos ativos virtuais custodiados, às obrigações com clientes, às provas de reservas e às operações de _staking_ de que trata a Resolução BCB nº 520, de 10 de novembro de 2025.
+
 A Diretoria Colegiada do Banco Central do Brasil, em sessão realizada em 15 de dezembro de 2026, com base nos arts. 9º, 10, _caput_, incisos IX e X, e 37 da Lei nº 4.595, de 31 de dezembro de 1964, no art. 9º-A da Lei nº 4.728, de 14 de julho de 1965, no art. 9º, _caput_, incisos II e XIV, da Lei nº 12.865, de 9 de outubro de 2013, nos arts. 2º ao 5º, 7º, 8º e 9º da Lei nº 14.478, de 21 de dezembro de 2022, e nos arts. 1º e 2º do Decreto nº 11.563, de 13 de junho de 2023, e tendo em vista o disposto no art. 90-B da Resolução BCB nº 520, de 10 de novembro de 2025, incluído pela Resolução BCB nº 589, de 23 de setembro de 2026,
 
 R E S O L V E :
@@ -64,13 +70,13 @@ DAS DEFINIÇÕES
 
 Art. 3º Para os fins desta Resolução, consideram-se:
 
-I - contas _ off-chain_: o registro escritural interno, mantido pela instituição, exclusivamente em quantidade de ativos virtuais e sem abranger recursos em moeda fiduciária, das posições e dos respectivos fluxos na data-base, compreendendo as contas _off-chain_ de clientes e as contas _off-chain_ de tesouraria;
+I - contas _off-chain_: o registro escritural interno, mantido pela instituição, exclusivamente em quantidade de ativos virtuais e sem abranger recursos em moeda fiduciária, das posições e dos respectivos fluxos na data-base, compreendendo as contas _off-chain_ de clientes e as contas _off-chain_ de tesouraria;
 
 II - posição de cliente: a quantidade de cada ativo virtual registrada nas contas _off-chain_ de clientes em favor de cliente ou usuário, que a instituição está obrigada a entregar, constituindo direito do cliente perante a instituição e não integrando o patrimônio desta, sendo a soma das posições de clientes em cada ativo virtual a obrigação da instituição com clientes nesse ativo;
 
 III - posição própria em tesouraria: a quantidade de ativos virtuais de titularidade da instituição registrada nas contas _off-chain_ de tesouraria, qualquer que seja a finalidade para a qual seja mantida;
 
-IV - contas _ on-chain_: o registro, por ativo virtual, por rede e por endereço de carteira ou contrato, dos ativos virtuais mantidos ou controlados pela instituição, em custódia própria ou de custodiante contratado, inclusive os empregados em operações de _staking_ ou em outros protocolos, destinados a satisfazer as obrigações da instituição com seus clientes e contrapartes, a compor a sua posição própria em tesouraria ou a ambos, bem como das posições remuneradas de tesouraria referenciadas em ativos virtuais;
+IV - contas _on-chain_: o registro, por ativo virtual, por rede e por endereço de carteira ou contrato, dos ativos virtuais mantidos ou controlados pela instituição, em custódia própria ou de custodiante contratado, inclusive os empregados em operações de _staking_ ou em outros protocolos, destinados a satisfazer as obrigações da instituição com seus clientes e contrapartes, a compor a sua posição própria em tesouraria ou a ambos, bem como das posições remuneradas de tesouraria referenciadas em ativos virtuais;
 
 V - data-base: o dia corrido a que se referem as informações, inclusive sábados, domingos e feriados, com posições apuradas às 23h59min59s, horário de Brasília, observado, para as informações enviadas com periodicidade mensal, o disposto no art. 13;
 
@@ -208,7 +214,7 @@ I - em operações de _staking_; e
 
 II - em posições remuneradas de tesouraria.
 
-§ 2º As quantidades de que tratam o _caput_ e o § 1º devem ser compatíveis com o emprego declarado nas contas _ on-chain_.
+§ 2º As quantidades de que tratam o _caput_ e o § 1º devem ser compatíveis com o emprego declarado nas contas _on-chain_.
 
 § 3º O Banco Central do Brasil poderá requerer informações complementares, inclusive quanto à modalidade, às condições de liquidez e de desbloqueio e à contraparte responsável, sobre as operações e posições de que tratam o _caput_ e o § 1º.
 
@@ -342,4 +348,8 @@ III - o canal, o formato e os procedimentos de remessa e de validação; e
 
 IV - outras disposições necessárias à execução desta Resolução.
 
-Art. 21. Esta Resolução entra em vigor em 1º de janeiro de 2027. AILTON DE AQUINO SANTOS GILNEU FRANCISCO ASTOLFI VIVAN Diretor de Fiscalização Diretor de Regulação
+Art. 21. Esta Resolução entra em vigor em 1º de janeiro de 2027.
+
+AILTON DE AQUINO SANTOS GILNEU FRANCISCO ASTOLFI VIVAN
+
+Diretor de Fiscalização Diretor de Regulação
