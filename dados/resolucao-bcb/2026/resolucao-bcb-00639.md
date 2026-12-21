@@ -20,6 +20,12 @@ cancelada: false
 
 > **Ementa:** Altera a Resolução BCB nº 142, de 23 de setembro de 2021, que dispõe sobre procedimentos e controles para prevenção de fraudes na prestação de serviços de pagamento a serem adotados pelas instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e instituições de pagamento integrantes do Sistema de Pagamentos Brasileiro – SPB.
 
+Resolução Nº 639
+
+RESOLUÇÃO BCB Nº 639, DE 18 DE DEZEMBRO DE 2026
+
+Altera a Resolução BCB nº 142, de 23 de setembro de 2021, que dispõe sobre procedimentos e controles para prevenção de fraudes na prestação de serviços de pagamento a serem adotados pelas instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e instituições de pagamento integrantes do Sistema de Pagamentos Brasileiro – SPB.
+
 A Diretoria Colegiada do Banco Central do Brasil, em sessão extraordinária realizada em 18 de dezembro de 2026, com base nos arts. 9º,_ caput_, incisos II, IX e X, da Lei nº 12.865, de 9 de outubro de 2013, 4º a 6º e 9º da Lei nº 14.478, de 21 de dezembro de 2022, e 1º e 2º do Decreto nº 11.563, de 13 de junho de 2023, e tendo em vista o disposto nos arts. 3º, _caput_, incisos III, V e VI, e 14 da Resolução nº 4.282, de 4 de novembro de 2013,
 
 R E S O L V E :
@@ -76,17 +82,17 @@ III - feriados: o intervalo compreendido entre a zero hora e as vinte e quatro h
 
 § 13. Caso, em análise superveniente, seja constatada a execução de transação de pagamento em desacordo com o previsto neste artigo, deve ser elaborado documento adicional, contendo as medidas efetivamente adotadas para o tratamento do evento identificado e o aprimoramento dos sistemas de controles internos da instituição.” (NR)
 
-“Art. 3º ..................................................
+“Art. 3º ...................................................................................................................................
 
 I - o estabelecimento de limites específicos de acordo com o período de realização das transações de pagamento referidas no art. 2º, § 1º, em relação aos arts. 2º e 2º-C, observada a compatibilidade com o perfil de risco do cliente e com o regulamento ou o instrumento que discipline o funcionamento do arranjo de pagamento referente à transação de pagamento; e
 
 II - o cadastro prévio de contas de depósitos ou de pagamento pré-pagas autorizadas a receber valores acima dos limites estabelecidos no art. 2º, _caput_, inciso I, no art. 2º-C, _caput_, incisos I e II, e no inciso I do _caput_.
 
-............................................................
+.................................................................................................................................................
 
 § 3º A faculdade de que trata o inciso I do_ caput_ aplica-se inclusive à solicitação do cliente de alteração dos limites máximos estabelecidos no art. 2º, _caput_, inciso I, e no art. 2º-C, _caput_, incisos I e II.
 
-......................................................” (NR)
+.......................................................................................................................................” (NR)
 
 “Art. 6º-B O Banco Central do Brasil poderá, entre outras medidas, no desempenho de suas atribuições legais, determinar às instituições referidas no art. 1º:
 
@@ -108,4 +114,8 @@ Art. 3º Esta Resolução entra em vigor em:
 
 I - 1º de janeiro de 2027, em relação ao art. 2º; e
 
-II - 1º de março de 2027, em relação aos demais dispositivos. GILNEU FRANCISCO ASTOLFI VIVAN Diretor de Regulação
+II - 1º de março de 2027, em relação aos demais dispositivos.
+
+GILNEU FRANCISCO ASTOLFI VIVAN
+
+Diretor de Regulação

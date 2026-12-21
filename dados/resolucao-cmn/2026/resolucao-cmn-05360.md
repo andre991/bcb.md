@@ -20,13 +20,19 @@ cancelada: false
 
 > **Ementa:** Altera a Resolução CMN nº 5.330, de 23 de julho de 2026, que dispõe sobre a contratação, pelas instituições financeiras, de linha de crédito rural para composição de dívidas rurais para liquidação ou amortização de operações de crédito rural e sobre a prorrogação do vencimento de operações de crédito rural, e a Resolução CMN nº 5.340, de 4 de setembro de 2026, que autoriza a composição de dívidas não enquadradas na Resolução CMN nº 5.330, de 23 de julho de 2026, nos termos da Lei nº 15.577, de 7 de dezembro de 2026.
 
+Resolução Nº 5.360
+
+RESOLUÇÃO CMN Nº 5.360, DE 17 DE D​EZEMBRO DE 2026
+
+Altera a Resolução CMN nº 5.330, de 23 de julho de 2026, que dispõe sobre a contratação, pelas instituições financeiras, de linha de crédito rural para composição de dívidas rurais para liquidação ou amortização de operações de crédito rural e sobre a prorrogação do vencimento de operações de crédito rural, e a Resolução CMN nº 5.340, de 4 de setembro de 2026, que autoriza a composição de dívidas não enquadradas na Resolução CMN nº 5.330, de 23 de julho de 2026, nos termos da Lei nº 15.577, de 7 de dezembro de 2026.
+
 O Banco Central do Brasil, na forma do art. 9º da Lei nº 4.595, de 31 de dezembro de 1964, torna público que o Conselho Monetário Nacional, em sessão realizada em 17 de dezembro de 2026, tendo em vista as disposições do art. 4º, _caput_, inciso VI, da Lei nº 4.595, de 31 de dezembro de 1964, dos arts. 4º e 14 da Lei nº 4.829, de 5 de novembro de 1965, do art. 5º da Lei nº 10.186, de 12 de fevereiro de 2001, e dos arts. 1º, _caput_, 2º, _caput_ e § 4º, 5º, _caput_, 6º, parágrafo único, e 7º da Lei nº 15.577, de 7 de dezembro de 2026,
 
 R E S O L V E U :
 
 Art. 1º A Resolução CMN nº 5.330, de 23 de julho de 2026, publicada no Diário Oficial da União de 24 de julho de 2026, passa a vigorar com as seguintes alterações:
 
-“Art. 1º .................................................
+“Art. 1º ..................................................................................................................................
 
 I - operações de crédito rural de custeio, comercialização e industrialização, mesmo que tenham sido objeto de renegociação ou prorrogação e que estejam em situação de adimplência na data de contratação dessa linha de crédito, contratadas com recursos direcionados, livres, controlados e não controlados, ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf, do Programa Nacional de Apoio ao Médio Produtor Rural – Pronamp e das demais linhas de crédito rural;
 
@@ -48,25 +54,25 @@ a) estejam em situação de adimplência na data de contratação da linha de cr
 
 b) tenham entrado em situação de inadimplência a partir de 1º de janeiro de 2021 e que tenham permanecido inadimplentes em 31 de outubro de 2026.
 
-...........................................................
+.................................................................................................................................................
 
-§ 3º .....................................................
+§ 3º .........................................................................................................................................
 
-............................................................
+.................................................................................................................................................
 
 II - o laudo técnico deverá demonstrar a relação direta entre as perdas de que trata o § 1º ou o § 7º e as operações que serão liquidadas ou amortizadas com a nova operação de crédito de composição de dívidas.
 
-§ 4º ......................................................
+§ 4º .........................................................................................................................................
 
-............................................................
+.................................................................................................................................................
 
 IV - prazo para contratação: até 16 de abril de 2027; e
 
-............................................................
+.................................................................................................................................................
 
 § 14. Fica vedada a contratação da linha de crédito de que trata este artigo para liquidação ou amortização das operações de crédito rural de que trata o inciso I do _caput_ que tenham sido contratadas ao amparo:
 
-............................................................
+.................................................................................................................................................
 
 II - da Medida Provisória nº 1.314, de 5 de setembro de 2025, exceto:
 
@@ -74,7 +80,7 @@ a) quando se tratar de operações efetuadas com recursos livres não controlado
 
 b) quando o beneficiário comprovar, nos termos do § 1º ou do § 7º, perda de safra ou de renda relativa a evento distinto e posterior ao que fundamentou a renegociação realizada sob a Medida Provisória nº 1.314, de 5 de setembro de 2025, desde que os eventos se enquadrem no disposto neste artigo.
 
-...........................................................
+.................................................................................................................................................
 
 § 16. Incluem-se entre as operações de que tratam os incisos I, II, III e IV do _caput_ aquelas contratadas de forma coletiva ou grupal por agricultores familiares enquadrados no Pronaf, desde que se enquadrem nos referidos incisos.
 
@@ -82,21 +88,21 @@ b) quando o beneficiário comprovar, nos termos do § 1º ou do § 7º, perda de
 
 § 18. Para fins de comprovação das perdas exigidas neste artigo, quando se tratar de operações de crédito rural contratadas por micro, mini, pequeno e médio produtor rural e de operações no âmbito do Pronaf ou do Pronamp, será admitido, como prova suficiente, laudo técnico coletivo emitido por entidade, associação ou órgão governamental de reconhecida competência técnica na matéria e subscrito por profissional legalmente habilitado, desde que identifique a área geográfica, a safra e a atividade afetada, o evento causador das perdas e o grau de perda apurado, e a relação de Cadastro de Pessoas Físicas – CPF dos produtores rurais atingidos, dispensada a apresentação de laudo individual pelos produtores rurais abrangidos quando demonstrado que o produtor e a atividade financiada estão abrangidos pelo laudo coletivo, observado o disposto no § 3º.” (NR)
 
-“Art. 2º ..................................................
+“Art. 2º ...................................................................................................................................
 
-............................................................
+.................................................................................................................................................
 
-§ 2º .....................................................
+§ 2º .........................................................................................................................................
 
-............................................................
+.................................................................................................................................................
 
 III - prazo para contratação: até 16 de abril de 2027; e
 
-...................................................” (NR)
+.......................................................................................................................................” (NR)
 
 “Art. 3º A contratação dos financiamentos de que tratam os arts. 1º e 2º da Lei nº 15.577, de 7 de dezembro de 2026:
 
-...........................................................
+.......................................................................................................................................
 
 II - não abrangerão valores liquidados ou amortizados até 8 de dezembro de 2026, inclusive mediante indenização pelo Programa de Garantia da Atividade Agropecuária – Proagro ou cobertura por apólices de seguro rural.” (NR)
 
@@ -106,7 +112,7 @@ I - as operações devem enquadrar-se nos critérios de que trata o art. 1º, _c
 
 II - o mutuário deve enquadrar-se nos critérios definidos no art. 1º, § 1º ou § 7º, da Lei nº 15.577, de 7 de dezembro de 2026, e deve solicitar a contratação de uma das linhas especiais de financiamento de que trata o art. 1º ou o art. 2º da Lei nº 15.577, de 7 de dezembro de 2026; e
 
-............................................................
+.................................................................................................................................................
 
 Parágrafo único. A medida de que trata este artigo não se aplica às operações que tenham sido prorrogadas ou renegociadas até 12 de novembro de 2026 nos termos desta Resolução.” (NR)
 
@@ -114,11 +120,11 @@ Parágrafo único. A medida de que trata este artigo não se aplica às operaç�
 
 “Art. 7º O produtor rural ou a cooperativa de produção agropecuária que, por ação ou omissão dolosa, apresentar, utilizar ou se beneficiar de laudo, relatório técnico, declaração ou qualquer outro documento que contenha informação falsa ou fraudulenta para comprovação de perda de safra ou de renda, com a finalidade de obter financiamentos ao amparo da Medida Provisória nº 1.376, de 15 de julho de 2026, ou da Lei nº 15.577, de 7 de dezembro de 2026, inclusive os regulamentados por esta Resolução, ficará sujeito, sem prejuízo das sanções civis, administrativas e penais cabíveis, às seguintes penalidades:
 
-.....................................................” (NR)
+.......................................................................................................................................” (NR)
 
 Art. 2º A Resolução CMN nº 5.340, de 4 de setembro de 2026, publicada no Diário Oficial da União de 8 de setembro de 2026, passa a vigorar com as seguintes alterações:
 
-“Art. 2º ..................................................
+“Art. 2º ..................................................................................................................................
 
 I - operações de crédito rural de custeio, comercialização e industrialização, mesmo que tenham sido objeto de renegociação ou prorrogação e que estejam em situação de adimplência na data de contratação dessa linha de crédito, contratadas com recursos direcionados, livres, controlados e não controlados, ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf, do Programa Nacional de Apoio ao Médio Produtor Rural – Pronamp e das demais linhas de crédito rural;
 
@@ -140,24 +146,22 @@ a) estejam em situação de adimplência na data de contratação da linha de cr
 
 b) tenham entrado em situação de inadimplência a partir de 1º de janeiro de 2021 e que tenham permanecido inadimplentes em 31 de outubro de 2026.
 
-...........................................................
+.................................................................................................................................................
 
-§ 3º .....................................................
+§ 3º .........................................................................................................................................
 
-............................................................
+.................................................................................................................................................
 
 II - o laudo técnico deverá demonstrar a relação direta entre as perdas de que trata o § 1º e as operações que serão liquidadas ou amortizadas com a nova operação de crédito de composição de dívidas.
 
-§ 4º ......................................................
+§ 4º .........................................................................................................................................
 
-............................................................
+.................................................................................................................................................
 
 III - prazo para contratação: até 16 de abril de 2027; e
 
-.....................................................” (NR)
+.......................................................................................................................................” (NR)
 
 Art. 3º Esta Resolução entra em vigor na data de sua publicação.
 
-GABRIEL MURICCA GALÍPOLO
-
-Presidente do Banco Central do Brasil
+GABRIEL MURICCA GALÍPOLO Presidente do Banco Central do Brasil
