@@ -20,22 +20,30 @@ cancelada: false
 
 > **Ementa:** Altera a Resolução BCB nº 520, de 10 de novembro de 2025, que disciplina a constituição e o funcionamento das sociedades prestadoras de serviços de ativos virtuais e a prestação de serviços de ativos virtuais por outras instituições autorizadas a funcionar pelo Banco Central do Brasil.
 
+Minuta
+
+RESOLUÇÃO BCB Nº 638, DE 17 DE DEZEMBRO DE 2026
+
+Altera a Resolução BCB nº 520, de 10 de novembro de 2025, que disciplina a constituição e o funcionamento das sociedades prestadoras ​de serviços de ativos virtuais e a prestação de serviços de ativos virtuais por outras instituições autorizadas a funcionar pelo Banco Central do Brasil.
+
 A Diretoria Colegiada do Banco Central do Brasil, em sessão realizada em 15 de dezembro de 2026, com base nos arts. 2º ao 5º, 7º, 8º e 9º da Lei nº 14.478, de 21 de dezembro de 2022, e 1º e 2º do Decreto nº 11.563, de 13 de junho de 2023,
 
 R E S O L V E :
 
 Art. 1º A Resolução BCB nº 520, de 10 de novembro de 2025, publicada no Diário Oficial da União de 11 de novembro de 2025, passa a vigorar com as seguintes alterações:
 
-“Art. 18. .................................................
+“Art. 18. ..................................................................................................................................
 
-............................................................
+.................................................................................................................................................
 
 II - reservas de capital e de lucros realizados; ou
 
-............................................................
+.................................................................................................................................................
 
 § 1º A subscrição do capital em moeda corrente deve ser realizada mediante pagamento integral e imediato do valor subscrito.
 
-......................................................” (NR)
+.......................................................................................................................................” (NR)
 
-Art. 2º Esta Resolução entra em vigor em 15 de fevereiro de 2027. GILNEU FRANCISCO ASTOLFI VIVAN Diretor de Regulação
+Art. 2º Esta Resolução entra em vigor em 15 de fevereiro de 2027.
+
+GILNEU FRANCISCO ASTOLFI VIVAN Diretor de Regulação

@@ -20,6 +20,10 @@ cancelada: false
 
 > **Ementa:** Disciplina a Torre de Processos do Banco Central do Brasil e divulga sua Norma Operacional.
 
+INSTRUÇÃO NORMATIVA Nº 794, DE 14 DE DEZEMBRO DE 2026
+
+Disciplina a Torre de Processos do Banco Central do Brasil e divulga sua Norma Operacional.
+
 O Chefe do Departamento de Gestão de Pessoas, Educação, Saúde e Organização (Depes) do Banco Central do Brasil (BCB), no uso das atribuições que lhe confere o art. 23, inciso I, alínea “a” e o art. 61, incisos III, alíneas “a” e “d”, V e IX, do Regimento Interno do Banco Central do Brasil, anexo à Resolução BCB nº 340, de 21 de setembro de 2023, considerando o disposto nos arts. 2º, inciso III, e 3º, inciso III, do Regulamento do Comitê Estratégico de Gestão de Pessoas, anexo à Resolução BCB nº 322, de 7 de junho de 2023, e tendo em vista o disposto no Voto 2/2023–Coad, de 1º de junho de 2023 e na Comunicação 13/2026–Coad, de 8 de julho de 2026,
 
 R E S O L V E :
@@ -56,9 +60,7 @@ Anexo
 
 Norma Operacional da Torre de Processos
 
-CAPÍTULO I
-
-CRITÉRIOS OBJETIVOS DE PRIORIZAÇÃO - LISTA OBJETIVA
+CAPÍTULO I CRITÉRIOS OBJETIVOS DE PRIORIZAÇÃO - LISTA OBJETIVA
 
 Art. 1º A Lista Objetiva é instrumento intermediário da TP e apresenta priorização preliminar, em quatro faixas, dos processos de terceiro nível da Cadeia de Valor, ordenados de acordo com a soma ponderada das notas atribuídas aos critérios objetivos.
 
@@ -92,9 +94,7 @@ III - faixa 3: 25% (vinte e cinco por cento); e
 
 IV - faixa 4: 40% (quarenta por cento).
 
-CAPÍTULO II
-
-CRITÉRIOS DISCRICIONÁRIOS DE PRIORIZAÇÃO - TORRE DE PROCESSOS
+CAPÍTULO II CRITÉRIOS DISCRICIONÁRIOS DE PRIORIZAÇÃO - TORRE DE PROCESSOS
 
 Art. 7º A TP, em sua versão final, será constituída pela Lista Objetiva alterada segundo avaliações discricionárias a serem promovidas nas revisões e atualizações descritas nesta Norma Operacional.
 
@@ -110,9 +110,7 @@ III - prioridades de atuação definidas pelo Presidente ou pelos Diretores do B
 
 IV - outros critérios aprovados previamente pela autoridade ou instância competente.
 
-CAPÍTULO III
-
-REVISÃO DA TORRE DE PROCESSOS
+CAPÍTULO III REVISÃO DA TORRE DE PROCESSOS
 
 Art. 9º A equipe técnica do Depes elaborará nova versão da Lista Objetiva, nos termos dos arts. 1º a 6º desta Norma Operacional, a ser submetida ao CGP para aplicação de ajustes discricionários e proposição de nova versão da TP.
 
@@ -130,9 +128,7 @@ Art. 13. Concluídas as etapas previstas nos arts. 9º a 12 desta Norma Operacio
 
 Art. 14. A versão final da TP será institucionalizada pelo Diretor de Administração, após ajustes solicitados pelo Coad.
 
-CAPÍTULO IV
-
-ATUALIZAÇÃO DA TORRE DE PROCESSOS
+CAPÍTULO IV ATUALIZAÇÃO DA TORRE DE PROCESSOS
 
 Art. 15. A atualização extraordinária da TP ocorrerá por demanda de unidade ou área do BCB, mediante solicitação justificada enviada ao Depes, ou em decorrência de alteração relevante da Cadeia de Valor, nos termos do art. 3º, parágrafo único, desta Instrução Normativa.
 
@@ -144,10 +140,8 @@ Art. 16. O CGP avaliará as alterações propostas com base nas mudanças verifi
 
 Art. 17. A partir das proposições do CGP, o Depes submeterá a atualização da TP ao Diretor de Administração, que, se de acordo, promoverá sua formalização.
 
-CAPÍTULO V
-
-DISPOSIÇÕES FINAIS
+CAPÍTULO V DISPOSIÇÕES FINAIS
 
 Art. 18. Os procedimentos operacionais necessários à aplicação desta Norma Operacional serão definidos pelo Depes.
 
-Art. 19. Na revisão da TP, o Depes poderá propor, mediante consulta ao CGP, a instituição de grupo de trabalho para conduzir o processo de revis
+Art. 19. Na revisão da TP, o Depes poderá propor, mediante consulta ao CGP, a instituição de grupo de trabalho para conduzir o processo de revisão.

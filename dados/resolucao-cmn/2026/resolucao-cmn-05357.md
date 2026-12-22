@@ -20,6 +20,14 @@ cancelada: false
 
 > **Ementa:** Ajusta regras aplicáveis aos créditos a cooperativas de produção agropecuária para integralização de cotas-partes, aos créditos para industrialização da agroindústria familiar e à subexigibilidade dos Recursos Obrigatórios (MCR 6-2) para operações do Programa Nacional de Apoio ao Médio Produtor Rural – Pronamp.
 
+RESOLUÇÃO Nº
+
+[O texto vigente do MCR encontra-se no seguinte endereço eletrônico: www3.​bcb.gov.br/mcr.](https://www3.bcb.gov.br/mcr)
+
+RESOLUÇÃO CMN Nº 5.357, DE 17 D​E DEZEMBRO DE 2026
+
+Ajusta regras aplicáveis aos créditos a​ cooperativas de produção agropecuária para integralização de cotas-partes, aos créditos para industrialização da agroindústria familiar e à subexigibilidade dos Recursos Obrigatórios (MCR 6-2) para operações do Programa Nacional de Apoio ao Médio Produtor Rural – Pronamp.
+
 O Banco Central do Brasil, na forma do art. 9º da Lei nº 4.595, de 31 de dezembro de 1964, torna público que o Conselho Monetário Nacional, em sessão realizada em 17 de dezembro de 2026, de acordo com os arts. 4º, _caput_, inciso VI, da Lei nº 4.595, de 31 de dezembro de 1964, 4º e 14 da Lei nº 4.829, de 5 de novembro de 1965, 3º, § 3º, da Lei nº 11.326, de 24 de julho de 2006, e 15, _caput_, inciso III, alínea “a”, item 5, do Decreto nº 58.380, de 10 de maio de 1966, e tendo em vista o disposto nos arts. 10, _caput_, inciso II, da Lei nº 4.829, de 5 de novembro de 1965, e 50, _caput_, inciso II, da Lei nº 8.171, de 17 de janeiro de 1991,
 
 R E S O L V E U :
@@ -28,13 +36,13 @@ Art. 1º A Seção 3 (Integralização de Cotas-Partes) do Capítulo 5 (Crédito
 
 “2 - Os recursos provenientes da integralização de cotas-partes do capital social oriundos da operação prevista no item 1 devem ser aplicados em programas de investimento da própria cooperativa.” (NR)
 
-“3 - .......................................................
+“3 - ..........................................................................................................................................
 
-............................................................
+.................................................................................................................................................
 
 b) orçamento de aplicação dos recursos; e
 
-......................................................” (NR)
+.......................................................................................................................................” (NR)
 
 “7 - Admite-se, para o financiamento, o prazo de até seis anos, que inclui a carência.” (NR)
 
@@ -68,13 +76,13 @@ Art. 5º A Seção 11 (Crédito para Desenvolvimento da Agroindústria Familiar 
 
 Art. 6º A Seção 12 (Crédito para Integralização de Cotas-Partes por Beneficiários do Pronaf Cooperativados – Pronaf Cotas-Partes) do Capítulo 10 do MCR passa a vigorar com as seguintes alterações:
 
-“1 - .......................................................
+“1 - ..........................................................................................................................................
 
-............................................................
+.................................................................................................................................................
 
 b) finalidade: financiamento da integralização de cotas-partes por beneficiários do Pronaf associados a cooperativas de produção rural que atendam ao disposto na alínea “a”, para aplicação em programas de investimento da própria cooperativa; e
 
-......................................................” (NR)
+.......................................................................................................................................” (NR)
 
 Art. 7º Ficam revogados os seguintes dispositivos do MCR:
 
@@ -84,13 +92,15 @@ II - os incisos I e II da alínea “b” do item 1 da Seção 12 do Capítulo 1
 
 Art. 8º Esta Resolução entra em vigor na data de sua publicação.
 
-GABRIEL MURICCA GALÍPOLO
-
-Presidente do Banco Central do Brasil
+GABRIEL MURICCA GALÍPOLO Presidente do Banco Central do Brasil
 
 ANEXO
 
-TÍTULO: CRÉDITO RURAL CAPÍTULO: Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) - 10 SEÇÃO: Crédito para Desenvolvimento da Agroindústria Familiar (Pronaf Mais Agroindústria) - 11 
+TÍTULO : CRÉDITO RURAL
+
+CAPÍTULO : Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) - 10
+
+SEÇÃO : Crédito para Desenvolvimento da Agroindústria Familiar (Pronaf Mais Agroindústria) - 11
 
 1 - Os financiamentos ao amparo da Linha de Crédito para Desenvolvimento da Agroindústria Familiar (Pronaf Mais Agroindústria) podem ser concedidos para as seguintes finalidades:
 
