@@ -20,15 +20,21 @@ cancelada: false
 
 > **Ementa:** Altera a Resolução CMN nº 4.970, de 25 de novembro de 2021, que disciplina os processos de autorização relacionados ao funcionamento das instituições que especifica.
 
+Resolução Nº 5.359
+
+RESOLUÇÃO CMN Nº 5.359, DE 17 DE DEZEMBRO DE 2026
+
+Altera a Resolução CMN nº 4.970, de 25 de novembro de 2021, que disciplina os processos de autorização relacionados ao funcionamento das instituições que especifica.
+
 O Banco Central do Brasil, na forma do art. 9º da Lei nº 4.595, de 31 de dezembro de 1964, torna público que o Conselho Monetário Nacional, em sessão realizada em 17 de dezembro de 2026, com base no art. 4º, _caput_, inciso VIII, da referida Lei, no art. 20, § 1º, da Lei nº 4.864, de 29 de novembro de 1965, no art. 1º do Decreto-Lei nº 70, de 21 de novembro de 1966, na Lei nº 6.099, de 12 de setembro de 1974, no art. 7º do Decreto-Lei nº 2.291, de 21 de novembro de 1986, no art. 1º, § 4º, da Lei nº 6.855, de 18 de novembro de 1980, no art. 1º, § 2º, da Medida Provisória nº 2.192-70, de 24 de agosto de 2001, no art. 1º, _caput_, inciso II, da Lei nº 10.194, de 14 de fevereiro de 2001, e nos arts. 1º, § 1º, e 12 da Lei Complementar nº 130, de 17 de abril de 2009,
 
 R E S O L V E U :
 
 Art. 1º A Resolução CMN nº 4.970, de 25 de novembro de 2021, publicada no Diário Oficial da União de 29 de novembro de 2021, passa a vigorar com as seguintes alterações:
 
-“Art. 2º .................................................
+“Art. 2º ...................................................................................................................................
 
-............................................................
+.................................................................................................................................................
 
 VIII - capacitação técnica dos administradores, compatível com as funções a serem exercidas no curso do mandato;
 
@@ -36,7 +42,7 @@ IX - atendimento aos requerimentos mínimos de capital e de patrimônio previsto
 
 X - informação do endereço das instalações físicas da sede da instituição.
 
-............................................................
+.................................................................................................................................................
 
 § 3º Na comprovação do atendimento aos requisitos referidos no _caput_, o Banco Central do Brasil poderá:
 
@@ -46,9 +52,9 @@ II - considerar, motivadamente, a existência de apontamentos pendentes de regul
 
 § 4º O endereço de que trata o inciso X do _caput_ deve ser de uso efetivo e exclusivo da instituição, sendo vedada a indicação de endereço de escritório virtual ou de espaço compartilhado como sede da instituição, exceto no caso de instituições que integrem o mesmo conglomerado.” (NR)
 
-“Art. 3º .................................................
+“Art. 3º ...................................................................................................................................
 
-............................................................
+.................................................................................................................................................
 
 § 1º A autorização prevista no inciso VI do _caput_ não se aplica aos aumentos de capital integralizados com recursos originários de:
 
@@ -60,7 +66,7 @@ III - lucros acumulados; ou
 
 IV - créditos a acionistas a título de remuneração do capital.
 
-............................................................
+.................................................................................................................................................
 
 § 5º Fica dispensada de autorização a transferência ou alteração de controle societário para pessoas jurídicas nas quais não ocorra alteração no quadro de controladores finais da instituição.
 
@@ -70,11 +76,11 @@ I - verificar o cumprimento dos requisitos estabelecidos no art. 2º, _caput_, i
 
 II - manter as verificações referidas no inciso I à disposição do Banco Central do Brasil.” (NR)
 
-“Art. 8º .................................................
+“Art. 8º ...................................................................................................................................
 
 I - controlador: pessoa que, individualmente ou em conjunto com demais integrantes de grupo de controle de que participe, detenha direitos de sócio correspondentes à maioria do capital votante da instituição:
 
-............................................................
+.................................................................................................................................................
 
 II - grupo de controle: grupo de pessoas vinculadas por acordo de votos ou sob controle comum que assuma a condição de controlador da instituição, na forma definida no inciso I;
 
@@ -86,29 +92,29 @@ b) participação direta equivalente a 10% (dez por cento) ou mais do capital to
 
 c) controle de pessoa jurídica detentora da participação prevista na alínea "a" ou na alínea "b";
 
-............................................................
+.................................................................................................................................................
 
 IV - cadeia de controle: conjunto de pessoas jurídicas por intermédio do qual o controle da instituição é exercido; e
 
 V - integrante da cadeia de controle: pessoa jurídica integrante do conjunto de pessoas por intermédio do qual o controle da instituição é exercido, exceto a pessoa jurídica referida na alínea “b” do inciso I.
 
-............................................................
+.................................................................................................................................................
 
 § 3º Nos casos em que o controle da sociedade não seja identificado segundo os critérios mencionados nos incisos I, II e IV do _caput_, o Banco Central do Brasil poderá utilizar outros elementos para identificar os controladores, entre eles:
 
-......................................................” (NR)
+.......................................................................................................................................” (NR)
 
-“Art. 12. .................................................
+“Art. 12. ..................................................................................................................................
 
-............................................................
+.................................................................................................................................................
 
 II - processo judicial ou administrativo que tenha relação com o Sistema Financeiro Nacional, o Sistema de Consórcios, o Sistema de Pagamentos Brasileiro ou a prestação de serviços de ativos virtuais;
 
-......................................................” (NR)
+.......................................................................................................................................” (NR)
 
-“Art. 14. .................................................
+“Art. 14. ..................................................................................................................................
 
-...........................................................
+.................................................................................................................................................
 
 III - não estar declarado inabilitado ou suspenso para o exercício de cargos em órgãos estatutários ou contratuais em instituições autorizadas a funcionar pelo Banco Central do Brasil ou em entidades de previdência complementar, sociedades seguradoras, sociedades de capitalização, companhias abertas ou entidades sujeitas à supervisão da Comissão de Valores Mobiliários;
 
@@ -116,19 +122,19 @@ IV - não estar declarado falido ou insolvente; e
 
 V - não ter sido o nome objeto de decisão de indeferimento ou de revisão de decisão autorizativa em razão da apresentação de declaração falsa, omissa ou discrepante dos correspondentes fatos em pedido de autorização perante o Banco Central do Brasil nos três anos anteriores à instrução do pedido de autorização em análise.” (NR)
 
-“Art. 15. .................................................
+“Art. 15. ..................................................................................................................................
 
-I - ocupantes de cargos em órgãos de administração se estenderá ate a posse dos novos membros eleitos ou nomeados; e
+I - ocupantes de cargos em órgãos de administração se estenderá até a posse dos novos membros eleitos ou nomeados; e
 
-............................................................
+.................................................................................................................................................
 
 Parágrafo único. O disposto no inciso I do _caput_ se aplica ao conselho fiscal das cooperativas de crédito e das confederações de serviço, estendendo o mandato de seus membros até a posse dos seus substitutos.” (NR)
 
 “Art. 22. A instituição deve divulgar a seus clientes, por meio de seu sítio na internet, aplicativo em dispositivos móveis e em suas dependências, conforme aplicável, que pretende pedir o cancelamento de autorização para funcionamento, com antecedência mínima de trinta dias da data do referido pedido.” (NR)
 
-“Art. 23. ..............................................
+“Art. 23. .................................................................................................................................
 
-............................................................
+.................................................................................................................................................
 
 III - interrupção, por mais de quatro meses, sem justificativa, do envio ao Banco Central do Brasil dos demonstrativos, mapas e informações exigidos pela regulamentação em vigor;
 
@@ -136,7 +142,7 @@ IV - descumprimento do plano de negócios durante o seu período de abrangência
 
 V - inobservância, de forma contumaz e relevante, de um ou mais requisitos para autorização de que trata o art. 2º, _caput_, incisos IV, V, IX e X e § 4º.
 
-......................................................” (NR)
+.......................................................................................................................................” (NR)
 
 “CAPÍTULO VII-A
 
@@ -154,7 +160,7 @@ I - comunicará ao órgão de registro competente; e
 
 II - divulgará ao público a caducidade da autorização de funcionamento da instituição.” (NR)
 
-“Art. 24. .................................................
+“Art. 24. ..................................................................................................................................
 
 I - assunção da condição de detentor de participação qualificada;
 
@@ -162,7 +168,7 @@ II - alteração de capital decorrente da conversão de instrumentos autorizados
 
 III - os aumentos de capital de que trata o art. 3º, § 1º.
 
-......................................................” (NR)
+.......................................................................................................................................” (NR)
 
 “Art. 25. As instituições referidas no art. 1º que forem constituídas sob forma de sociedade limitada, quando permitido na legislação e na regulamentação em vigor, deverão prever em seus contratos sociais que a sociedade será regida supletivamente pela lei das sociedades anônimas, nos termos do art. 1.053, parágrafo único, da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), inclusive no que diz respeito à retenção de lucros e à constituição, reversão e utilização de reservas.” (NR)
 
