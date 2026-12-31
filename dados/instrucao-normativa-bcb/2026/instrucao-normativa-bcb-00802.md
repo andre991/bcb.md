@@ -20,9 +20,15 @@ cancelada: false
 
 > **Ementa:** Dispõe sobre os procedimentos para a remessa de informações referentes ao valor da parcela dos ativos ponderados pelo risco – RWA relativas ao cálculo do capital requerido para as exposições ao risco de crédito dos instrumentos financeiros classificados na carteira de negociação – RWADRC e às sensibilidades dos instrumentos sujeitos ao risco de mercado – RWASENS, de que trata a Resolução BCB nº 616, de 10 de dezembro de 2026.
 
+CARTA CIRCULAR CODIFICADA
+
+INSTRUÇÃO NORMATIVA BCB Nº 802, DE 29 DE DEZEMBRO 2026
+
+Dispõe sobre os procedimentos para a remessa de informações referentes ao valor da parcela dos ativos ponderados pelo risco – RWA relativas ao cálculo do capital requerido para as exposições ao risco de crédito dos instrumentos financeiros classificados na carteira de negociação – RWADRC e às sensibilidades dos instrumentos sujeitos ao risco de mercado – RWASENS, de que trata a Resolução BCB nº 616, de 10 de dezembro de 2026.
+
 O Chefe do Departamento de Monitoramento do Sistema Financeiro – Desig, no uso da atribuição que confere o art. 23, inciso I, alínea “a”, do Regimento Interno do Banco Central do Brasil, anexo à Resolução BCB nº 340, de 21 de setembro de 2023, com base no art. 85, inciso I, alíneas “a” e “b”, do referido Regimento, e tendo em vista o disposto na Resolução CMN nº 4.958, de 21 de outubro de 2021, e nas Resoluções BCB nº 200, de 11 de março de 2022, 313, de 26 de abril de 2023, 470, de 30 de abril de 2025, e 616, de 10 de dezembro de 2026.
 
-RESOLVE:
+R E S O L V E :
 
 Art. 1º Esta Instrução Normativa estabelece os procedimentos para a remessa, das informações referentes:
 
@@ -34,19 +40,19 @@ Parágrafo único. O disposto nesta Instrução Normativa se aplica às institui
 
 Art. 2º As informações de que trata o art. 1º, _caput_, devem ser enviadas ao Banco Central do Brasil por meio do documento de código 2065 – Demonstrativo de Risco do Trading Book – DRTB, observadas as instruções constantes no Anexo desta Instrução Normativa.
 
-Parágrafo único. O leiaute, as instruções de preenchimento e demais informações necessárias para a elaboração e remessa do documento indicado no _caput_ estão disponíveis na página do Banco Central do Brasil na internet, no endereço eletrônico https://www.bcb.gov.br/estabilidadefinanceira/leiautedocumentoscrd.
+Parágrafo único. O leiaute, as instruções de preenchimento e demais informações necessárias para a elaboração e remessa do documento indicado no _caput_ estão disponíveis na página do Banco Central do Brasil na internet, no endereço eletrônico [https://www.bcb.gov.br/estabilidadefinanceira/leiautedocumentoscrd](https://www.bcb.gov.br/estabilidadefinanceira/leiautedocumentoscrd).
 
 Art. 3º Conforme disposto na Resolução BCB nº 616, de 10 de dezembro de 2026, as informações de que trata o art. 1º, _caput_, compreendem:
 
-I – as informações referentes à parcela RWA relativa às exposições ao risco de crédito dos instrumentos financeiros classificados na carteira de negociação – RWADRC;
+I - as informações referentes à parcela RWA relativa às exposições ao risco de crédito dos instrumentos financeiros classificados na carteira de negociação – RWADRC;
 
 II - as seguintes informações referentes à parcela RWA relativa às sensibilidades dos instrumentos sujeitos ao risco de mercado – RWASENS:
 
-- as sensibilidades dos instrumentos sujeitos ao risco de mercado, conforme abordagem padronizada;
+a) as sensibilidades dos instrumentos sujeitos ao risco de mercado, conforme abordagem padronizada;
 
-- o requerimento de capital com base na abordagem padronizada; e
+b) o requerimento de capital com base na abordagem padronizada; e
 
-- o valor nocional dos instrumentos sujeitos ao risco residual e o respectivo requerimento de capital (RRAO).
+c) o valor nocional dos instrumentos sujeitos ao risco residual e o respectivo requerimento de capital (RRAO).
 
 Art. 4º As informações de que trata o art. 3º devem ser apuradas tendo como data-base o último dia útil do mês e devem ser remetidas mensalmente, até o quinto dia útil do mês subsequente ao da respectiva data-base.
 
@@ -72,7 +78,7 @@ Art. 9º Esta Instrução Normativa entra em vigor em 1º de janeiro de 2027.
 
 ANDRÉ MAURÍCIO TRINDADE DA ROCHA
 
-Anexo à Instrução Normativa BCB n° 802, de 29 de Dezembro de 2026.
+Anexo à Instrução Normativa BCB nº 802, de 29 de dezembro de 2026.
 
 Codificação do DRTB e suas demais características.
 
@@ -90,7 +96,7 @@ Unidade responsável pela curadoria: Departamento de Monitoramento do Sistema Fi
 
 Forma de remessa: meio eletrônico.
 
-Sistema para remessa: Sistema de Transferência de Arquivos (STA), disponível na página do Banco Central do Brasil na Internet, no endereço https://sta.bcb.gov.br/sta/
+Sistema para remessa: Sistema de Transferência de Arquivos (STA), disponível na página do Banco Central do Brasil na Internet, no endereço [https://sta.bcb.gov.br/sta/](https://sta.bcb.gov.br/sta/)
 
 Formato para remessa: XML (eXtensible Markup Language).
 
@@ -98,7 +104,7 @@ Validação da remessa: Antecipada.
 
 Esquema de validação da remessa: XSD (XML Schema Definition).
 
-Elementos adicionais para remessa: leiaute, em formato Excel; modelos, em formato Excel; esquema de validação XSD; arquivo-exemplo em formato XML; e instruções de preenchimento, disponíveis na página do Banco Central do Brasil na internet, no endereço https://www.bcb.gov.br/estabilidadefinanceira/leiautedocumentoscrd.
+Elementos adicionais para remessa: leiaute, em formato Excel; modelos, em formato Excel; esquema de validação XSD; arquivo-exemplo em formato XML; e instruções de preenchimento, disponíveis na página do Banco Central do Brasil na internet, no endereço [https://www.bcb.gov.br/estabilidadefinanceira/leiautedocumentoscrd](https://www.bcb.gov.br/estabilidadefinanceira/leiautedocumentoscrd).
 
 Diretor responsável pela remessa: Diretor resp. p/ DRTB - Res. BCB 616.
 
@@ -108,7 +114,7 @@ Empregado indicado para responder a questionamentos: indicado nos termos do art.
 
 Registro do empregado indicado para responder a questionamentos: no módulo “Vínculos – Inclusão – Auditoria Interna / Ouvidoria / Resp. p/Envio de Informações” do Unicad.
 
-Endereço eletrônico para solução de dúvidas sobre o preenchimento e a remessa do documento: drtb-preenchimento@bcb.gov.br.
+Endereço eletrônico para solução de dúvidas sobre o preenchimento e a remessa do documento: [drtb-preenchimento@bcb.gov.br](mailto:drtb-preenchimento@bcb.gov.br).
 
 Instituições obrigadas à remessa do DRTB: Todas as instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil enquadradas no Segmento 1 (S1), no Segmento 2 (S2), ou no Segmento 3 (S3), nos termos da Resolução CMN nº 4.553, de 30 de janeiro de 2017, e da Resolução BCB nº 436, de 28 de novembro de 2024.
 
@@ -124,11 +130,11 @@ I - à parcela RWA relativa às exposições ao risco de crédito dos instrument
 
 II - à parcela RWA relativa às sensibilidades dos instrumentos sujeitos ao risco de mercado – RWASENS, compreendendo:
 
-- as sensibilidades dos instrumentos sujeitos ao risco de mercado, conforme abordagem padronizada;
+a) as sensibilidades dos instrumentos sujeitos ao risco de mercado, conforme abordagem padronizada;
 
-- o requerimento de capital com base na abordagem padronizada; e
+b) o requerimento de capital com base na abordagem padronizada; e
 
-- o valor nocional dos instrumentos sujeitos ao risco residual e o respectivo requerimento de capital (RRAO).
+c) o valor nocional dos instrumentos sujeitos ao risco residual e o respectivo requerimento de capital (RRAO).
 
 4. O Decreto nº 10.411, de 30 de junho de 2020, regulamenta a realização de análise de impacto regulatório – AIR como pré-requisito à edição de ato normativo de interesse geral de agentes econômicos. Entretanto, em seu artigo 4º, o referido decreto estabelece as hipóteses de dispensa de realização de AIR. A presente IN BCB se enquadra nas hipóteses previstas no inciso II - ato normativo destinado a disciplinar direitos ou obrigações definidos em norma hierarquicamente superior que não permita, técnica ou juridicamente, diferentes alternativas regulatórias, e nas alíneas “b” e “c” do inciso V, qual seja: V - ato normativo que vise a preservar liquidez, solvência ou higidez: b) dos mercados financeiros, de capitais e de câmbio e c) dos sistemas de pagamentos.
 
@@ -136,8 +142,4 @@ II - à parcela RWA relativa às sensibilidades dos instrumentos sujeitos ao ris
 
 6. Assim, com base no disposto nos parágrafos 4 e 5, entendo que a edição da presente IN BCB está dispensada da realização de AIR.
 
-ANDRÉ MAURÍCIO TRINDADE DA ROCHA
-
-Chefe do Departamento de Monitoramento
-
-do Sistema Financeiro
+​ ANDRÉ MAURÍCIO TRINDADE DA ROCHA Chefe do Departamento de Monitoramento do Sistema Financeiro
